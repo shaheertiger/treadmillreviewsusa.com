@@ -602,6 +602,12 @@ export default {
       blurb: 'T10, T12 and T16, and the Bosch motor claim.',
       url: '/cybergoing-walking-pad/',
     },
+    {
+      kicker: 'Christmas',
+      title: 'Christmas Treadmill Deals',
+      blurb: 'Gift picks and the prices December must beat.',
+      url: '/christmas-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For most people the best walking pad is the WalkingPad Z1</strong>:

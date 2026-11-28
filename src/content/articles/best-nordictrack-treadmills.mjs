@@ -580,6 +580,12 @@ export default {
       blurb: "Six treadmills with iFIT from NordicTrack and ProForm, checked against Amazon listings on 6 November…",
       url: '/best-ifit-treadmills/',
     },
+    {
+      kicker: 'Cyber Monday',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'T Series and Commercial prices to beat.',
+      url: '/nordictrack-cyber-monday-deals/',
+    },
   ],
   bottomLine: [
     `For most buyers the <strong class="text-white">Commercial 1750</strong> is the NordicTrack

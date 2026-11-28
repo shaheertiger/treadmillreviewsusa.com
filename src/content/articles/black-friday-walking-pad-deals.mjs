@@ -555,6 +555,12 @@ export default {
       blurb: 'Every MERACH pad and treadmill, priced.',
       url: '/how-much-does-a-merach-treadmill-cost/',
     },
+    {
+      kicker: 'Christmas',
+      title: 'Christmas Treadmill Deals',
+      blurb: 'Gift picks and the prices December must beat.',
+      url: '/christmas-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `Walking pads are discounted so often that a Black Friday badge tells you very little. The

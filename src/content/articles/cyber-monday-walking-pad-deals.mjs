@@ -468,6 +468,12 @@ export default {
       blurb: 'This year’s offers across every brand.',
       url: '/treadmill-black-friday-deals/',
     },
+    {
+      kicker: 'Christmas',
+      title: 'Christmas Treadmill Deals',
+      blurb: 'Gift picks and the prices December must beat.',
+      url: '/christmas-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Three of six pads were already at a real-deal price on Black Friday.</strong> On 27 November

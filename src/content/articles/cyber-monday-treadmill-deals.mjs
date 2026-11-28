@@ -624,6 +624,18 @@ export default {
       blurb: 'Which Peloton Tread sale prices are real drops.',
       url: '/peloton-tread-black-friday-deals/',
     },
+    {
+      kicker: 'Cyber Monday',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'T Series and Commercial prices to beat.',
+      url: '/nordictrack-cyber-monday-deals/',
+    },
+    {
+      kicker: 'Christmas',
+      title: 'Christmas Treadmill Deals',
+      blurb: 'Gift picks and the prices December must beat.',
+      url: '/christmas-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `Cyber Monday 2026 is on 30 November, and it suits

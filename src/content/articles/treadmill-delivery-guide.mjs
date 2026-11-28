@@ -458,6 +458,12 @@ export default {
       blurb: 'Footprints, folded sizes and the clearance behind the deck.',
       url: '/treadmill-dimensions-space-requirements/',
     },
+    {
+      kicker: 'Christmas',
+      title: 'Christmas Treadmill Deals',
+      blurb: 'Gift picks and the prices December must beat.',
+      url: '/christmas-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Pay for the tier that matches your route.</strong> Curbside is

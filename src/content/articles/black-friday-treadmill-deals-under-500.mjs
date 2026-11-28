@@ -552,6 +552,12 @@ export default {
       blurb: 'Folding treadmills with incline, $340 to $380.',
       url: '/best-treadmills-under-400/',
     },
+    {
+      kicker: 'Christmas',
+      title: 'Christmas Treadmill Deals',
+      blurb: 'Gift picks and the prices December must beat.',
+      url: '/christmas-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `Under $500, Black Friday mostly makes good walking machines cheaper. The one to watch for a
