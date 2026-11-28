@@ -769,6 +769,18 @@ export default {
       blurb: 'T6, T9 and T16 sale prices, checked against October.',
       url: '/bowflex-treadmill-black-friday-deals/',
     },
+    {
+      kicker: 'Cyber Monday',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'T Series and Commercial prices to beat.',
+      url: '/nordictrack-cyber-monday-deals/',
+    },
+    {
+      kicker: 'Christmas',
+      title: 'Christmas Treadmill Deals',
+      blurb: 'Gift picks and the prices December must beat.',
+      url: '/christmas-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Black Friday is usually a strong time to buy a treadmill</strong>,

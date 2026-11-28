@@ -517,6 +517,12 @@ export default {
       blurb: 'Every kind of treadmill priced by type and tier.',
       url: '/how-much-does-a-treadmill-cost/',
     },
+    {
+      kicker: 'Cyber Monday',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'T Series and Commercial prices to beat.',
+      url: '/nordictrack-cyber-monday-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A NordicTrack costs about $1,599 to $2,999 this Black Friday</strong>

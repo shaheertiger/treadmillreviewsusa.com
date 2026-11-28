@@ -594,6 +594,12 @@ export default {
       blurb: 'T6, T9 and T16 sale prices, checked against October.',
       url: '/bowflex-treadmill-black-friday-deals/',
     },
+    {
+      kicker: 'Christmas',
+      title: 'Christmas Treadmill Deals',
+      blurb: 'Gift picks and the prices December must beat.',
+      url: '/christmas-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `For a running treadmill under $1,000 this Black Friday, <strong class="text-white">the Horizon

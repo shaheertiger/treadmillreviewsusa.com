@@ -387,6 +387,12 @@ export default {
       blurb: 'Fifteen checks, and the seasons when supply peaks.',
       url: '/used-treadmill-buying-checklist/',
     },
+    {
+      kicker: 'Christmas',
+      title: 'Christmas Treadmill Deals',
+      blurb: 'Gift picks and the prices December must beat.',
+      url: '/christmas-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `Buy in <strong class="text-white">late November</strong>, the

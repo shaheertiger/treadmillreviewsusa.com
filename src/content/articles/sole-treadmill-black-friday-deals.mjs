@@ -11,8 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 23, 2026',
+  updatedLong: 'November 28, 2026',
   published: '2026-11-23',
+  modified: '2026-11-28',
   socialProof: '1.4k',
   h1: ['Sole Treadmill', 'Black Friday Deals 2026'],
   standfirst:
@@ -451,6 +452,12 @@ export default {
       title: 'How Much Does a Treadmill Cost?',
       blurb: 'Typical US prices from walking pads to gym machines.',
       url: '/how-much-does-a-treadmill-cost/',
+    },
+    {
+      kicker: 'Christmas',
+      title: 'Christmas Treadmill Deals',
+      blurb: 'Gift picks and the prices December must beat.',
+      url: '/christmas-treadmill-deals/',
     },
   ],
   bottomLine: [

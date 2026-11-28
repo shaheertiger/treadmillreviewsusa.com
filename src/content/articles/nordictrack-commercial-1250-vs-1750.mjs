@@ -7,9 +7,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'November 2026',
-  updatedLong: 'November 21, 2026',
+  updatedLong: 'November 28, 2026',
   published: '2026-10-08',
-  modified: '2026-11-21',
+  modified: '2026-11-28',
   socialProof: '2.2k',
   h1: ['NordicTrack Commercial 1250', 'vs Commercial 1750'],
   standfirst:
@@ -639,6 +639,12 @@ export default {
       title: 'Is iFIT Worth It?',
       blurb: 'What the membership adds, and what the console does without it.',
       url: '/is-ifit-worth-it/',
+    },
+    {
+      kicker: 'Cyber Monday',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'T Series and Commercial prices to beat.',
+      url: '/nordictrack-cyber-monday-deals/',
     },
   ],
   bottomLine: [

@@ -1181,6 +1181,20 @@ export const SECTIONS: Section[] = [
             url: '/cyber-monday-walking-pad-deals/',
           },
           {
+            title: 'NordicTrack Cyber Monday Deals',
+            description:
+              'T Series and Commercial prices on Amazon during the Cyber Monday event, and the price Monday must beat.',
+            badge: 'NordicTrack',
+            url: '/nordictrack-cyber-monday-deals/',
+          },
+          {
+            title: 'Christmas Treadmill Deals',
+            description:
+              'Gift picks from $178 to the Commercial 1750, the prices December must beat, and published delivery times.',
+            badge: 'Christmas',
+            url: '/christmas-treadmill-deals/',
+          },
+          {
             title: 'Black Friday Walking Pad Deals 2026',
             description:
               'Walking pads are discounted all year, so price history matters most here. The pads worth watching and what to pay.',

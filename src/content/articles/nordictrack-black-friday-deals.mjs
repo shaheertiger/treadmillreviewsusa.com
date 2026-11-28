@@ -547,6 +547,12 @@ export default {
       blurb: 'Every Sole model’s Black Friday price, and which drops are real.',
       url: '/sole-treadmill-black-friday-deals/',
     },
+    {
+      kicker: 'Cyber Monday',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'T Series and Commercial prices to beat.',
+      url: '/nordictrack-cyber-monday-deals/',
+    },
   ],
   bottomLine: [
     `For most buyers the NordicTrack to watch this Black Friday is the

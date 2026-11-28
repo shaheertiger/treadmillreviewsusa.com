@@ -754,6 +754,12 @@ export default {
       blurb: "Discontinued: what is known about it, what iFIT's 2023 cut-off means, parts, buying used, and what.",
       url: '/nordictrack-c950i-treadmill/',
     },
+    {
+      kicker: 'Cyber Monday',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'T Series and Commercial prices to beat.',
+      url: '/nordictrack-cyber-monday-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">The NordicTrack T Series treadmill line is a sound choice for walkers

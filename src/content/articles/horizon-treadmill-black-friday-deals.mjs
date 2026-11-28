@@ -557,6 +557,12 @@ export default {
       blurb: 'The best-value Horizon: specs, warranty and how to judge a sale price.',
       url: '/horizon-7-0-at-treadmill/',
     },
+    {
+      kicker: 'Christmas',
+      title: 'Christmas Treadmill Deals',
+      blurb: 'Gift picks and the prices December must beat.',
+      url: '/christmas-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Horizon’s Black Friday codes are honest but mostly familiar.</strong> On

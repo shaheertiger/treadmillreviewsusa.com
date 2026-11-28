@@ -428,6 +428,12 @@ export default {
       blurb: 'Same parent company and platform — where the two actually differ.',
       url: '/nordictrack-vs-proform/',
     },
+    {
+      kicker: 'Cyber Monday',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'T Series and Commercial prices to beat.',
+      url: '/nordictrack-cyber-monday-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">The T Series is NordicTrack's walking and light-running tier;

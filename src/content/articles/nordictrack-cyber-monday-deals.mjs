@@ -58,7 +58,7 @@ export default {
             Both are well under the $1,299 and $1,199 targets on our Black Friday page.</li>
             <li><strong>A fair price, not a record:</strong> the T Series 5 at $445.75, unchanged since
             25 November and still $26.76 above the $418.99 low a price tracker recorded earlier in 2026.</li>
-            <li><strong>Close, but not there:</strong> the Commercial 1250 at $1,439.10, $159.90 below its
+            <li><strong>Close, but not there:</strong> the <a href="/nordictrack-commercial-1250-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 1250</a> at $1,439.10, $159.90 below its
             28 October Amazon price but $40.10 above our $1,399 target.</li>
             <li><strong>Not a Cyber Monday price:</strong> the Commercial 1750 ($1,960.69) and 2450
             ($2,299.00) are within $40 of what they cost all month, and the T Series 7 rose $44.95 on the
@@ -131,7 +131,7 @@ export default {
             from the $445.75 T Series 5 to the $2,299 Commercial 2450. Each is sold and shipped by Amazon.com
             on the listing we read. The specification line on each card comes from the Amazon listing’s title
             and feature bullets on 28 November 2026; figures from NordicTrack’s own product pages, recorded on
-            our earlier pages, are marked as NordicTrack’s. The T Series 7 and T 6.5 S are in the price table
+            our earlier pages, are marked as NordicTrack’s. The T Series 7 and <a href="/nordictrack-t-6-5-s-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>T 6.5 S</a> are in the price table
             above but not on the cards: at $584.35 and $616.00 they cost more than the T Series 5 for the
             same 10 mph and 10% incline on their listings. We have not tested these treadmills hands-on; they
             are chosen from the listings, NordicTrack’s published specifications and the prices we have
@@ -309,7 +309,7 @@ export default {
       navLabel: 'The Cyber Monday label',
       html: `          <p>
             Amazon’s product data attaches a deal badge, a start time and an end time to a listing when it is
-            part of a deal event. On 28 November the six NordicTrack treadmills with the badge all read
+            part of a deal event. On 28 November the six <a href="/nordictrack/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack treadmills</a> with the badge all read
             “Cyber Monday Deal”, open to all customers, ending at 07:59 UTC on 1 December. Five had started at
             08:00 UTC on 19 November, which is midnight Pacific time on Thursday 19 November; the T Series 7
             started at the same hour on 28 November. The Commercial 1750, 2450 and LE carried no badge.
@@ -353,18 +353,18 @@ export default {
             NordicTrack’s figures, a 3.6 CHP motor rating against 3.0. Our T Series review treats a gap under
             about $100 as the point where the 16 is the better buy, and this is under it.</li>
             <li><strong>T Series 16 to Commercial 1250: $399.90.</strong> Buys -3% decline, RunFlex cushioning
-            and, on NordicTrack’s figures, a 22-inch belt and a 400 lb rating against 20 inches and 325 lb,
+            and, on NordicTrack’s figures, a <a href="/best-wide-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>22-inch belt</a> and a 400 lb rating against 20 inches and 325 lb,
             with a smaller 10-inch screen. Worth it for regular runners and heavier users; hard to justify
             for walkers.</li>
             <li><strong>Commercial 1250 to Commercial 1750: $521.59.</strong> Buys a 16-inch pivoting screen,
-            a higher motor rating and a lifetime motor warranty against two years, on NordicTrack’s figures.
+            a higher motor rating and a <a href="/best-treadmills-with-long-warranty/" class="text-[#0F62FE] font-medium" data-autolink>lifetime motor warranty</a> against two years, on NordicTrack’s figures.
             On the rule in our Black Friday page, a gap of $500 or more makes the 1250 the better buy for most
             walkers and moderate runners.</li>
             <li><strong>Commercial 1750 to Commercial 2450: $338.31.</strong> Buys 14 mph and a 24-inch screen.
             Only for runners who will use speeds above 12 mph.</li>
           </ul>
           <p>
-            The Commercial LE sits beside the 1250 rather than below it. At $1,299 it is $140.10 cheaper and
+            The <a href="/sams-club-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Commercial LE</a> sits beside the 1250 rather than below it. At $1,299 it is $140.10 cheaper and
             has the same 0 to 12 mph, 12% incline to -3% decline and RunFlex cushioning on its listing, with a
             7-inch LCD and a device shelf instead of a touchscreen, and it uses iFIT Train rather than Pro.
             For a runner who would follow classes on a tablet anyway, that is the cheapest way into a
