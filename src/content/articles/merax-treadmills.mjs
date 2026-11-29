@@ -32,7 +32,7 @@ export default {
   lead: `Merax is better known for gaming chairs, dining sets and luggage than for treadmills, but search Amazon for a cheap
           folding treadmill with a handle bar and a Merax will often appear near the top, usually at well under $200. The
           range is small and repetitive: a narrow walking pad with a 15% incline, a wider 300 lb folding treadmill sold under
-          four different listings, and two 350 lb models that reach 10 mph and fold on a hydraulic strut. This guide reads
+          four different listings, and two 350 lb models that reach 10 mph and fold with a hydraulic system. This guide reads
           each listing line by line: who is behind Merax, which models Amazon sold on 29 November 2026 and at what price, who
           sells them, what the warranty says, which figures disagree from one listing to the next, and who should buy one.
           Nothing here was tested hands-on; it is built from the Amazon listings, their product details and the brand's own
@@ -92,7 +92,7 @@ export default {
       pros: [
         'The only Merax with a 3.5 HP motor, and a 350 lb rating, for $180.49',
         'Reaches 10 mph, the highest top speed in the range',
-        'Folds itself on a hydraulic strut, per the listing',
+        'Folds itself with a hydraulic structure, per the listing',
       ],
       cons: [
         'Only 6% manual incline, against 15% on the cheaper Merax models',
@@ -162,7 +162,7 @@ export default {
       ],
       cons: [
         'The bullets give no belt size and no weight limit',
-        'Tops out at 6.2 mph, below every Merax treadmill except none: the Merax models reach 7.5 to 10 mph',
+        'Tops out at 6.2 mph, where the Merax models reach 7.5 to 10 mph',
         'About $54 more than the cheapest Merax pad on 29 November 2026',
       ],
       bottomLine:
@@ -205,7 +205,7 @@ export default {
       navLabel: 'Is It Legit?',
       html: `          <p>
             <strong>Merax is a genuine company with a website, a US address and a long list of products sold through Amazon,
-            Walmart, Wayfair and other retailers. Its treadmills are an small part of that range, and whether they are any
+            Walmart, Wayfair and other retailers. Its treadmills are a small part of that range, and whether they are any
             good depends on the job: they suit walking and light jogging at home, not regular running.</strong>
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Who is behind Merax</h3>
@@ -242,8 +242,8 @@ export default {
             <li><strong>Twin listings at different prices.</strong> The 300 lb folding treadmill appears under four listings
             at $169.99 to $189.99, and the walking pad under two at $99.99 and $123.87.</li>
             <li><strong>Manual incline only.</strong> No Merax listing describes a powered incline. The 15% models are set
-            with foot pads or a wheel bracket before you start, and the 6% models with a lever or levels.</li>
-            <li><strong>Short belts for the top speeds.</strong> Two models reach 10 mph on belts of 41.73 and 43.31 inches.
+            with foot pads or a wheel bracket before you start, and the 6% models by hand as well.</li>
+            <li><strong>Short belts for the top speeds.</strong> Three listings reach 10 mph on belts of 41.73 and 43.31 inches.
             That is a walking and jogging length; a comfortable running belt is usually 55 to 60 inches.</li>
           </ul>
           <p>
@@ -414,8 +414,8 @@ export default {
             The $219.99 model gives four levels at 0, 2, 4 and 6%, the only Merax listing that spells out its incline steps.</li>
           </ul>
           <p>
-            A fixed 15% is steep. For most people it is a slow, deliberate walk rather than a brisk one, and it puts more load
-            on the calves and Achilles tendon than walking on the flat. If you are new to incline walking, or have a heart,
+            A fixed 15% is steep. For most people it is a slow, deliberate walk rather than a brisk one, and it is a big step
+            up from walking on the flat. If you are new to incline walking, or have a heart,
             joint or balance condition, ask your doctor or physical therapist what slope and speed to start at; this site
             reviews equipment and does not give medical advice. For a range of slopes you can change mid-walk, look at the
             machines in our guide to the
@@ -558,8 +558,8 @@ export default {
             budget pads, at a price well below auto-incline machines.</li>
             <li><strong>Heavier users who mainly walk.</strong> The 350 lb models state a higher capacity than many machines
             at this price, with a 3.0 or 3.5 HP motor.</li>
-            <li><strong>Small homes.</strong> All of them fold, and the three 10 mph models fold on a hydraulic strut,
-            which the listings say lowers and raises the deck for you.</li>
+            <li><strong>Small homes.</strong> All of them fold, and the three 10 mph models use a hydraulic fold,
+            which the listings describe as folding automatically or unfolding hands-free.</li>
           </ul>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A poor fit</h3>
           <ul>
@@ -614,8 +614,8 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Merax and MERACH are different brands</h3>
           <p>
             The names differ by two letters, and Amazon returned several MERACH treadmills in its results for "Merax
-            treadmill" on 29 November 2026. They are separate companies with separate ranges: MERACH sells its own app,
-            brushless motors and auto-incline models, mostly through Amazon.com and its own storefront, while the Merax
+            treadmill" on 29 November 2026. They are separate companies with separate ranges: MERACH sells auto-incline models
+            and its own app, and the T12 on our cards was sold by Amazon.com, while the Merax
             listings in this guide were all sold by Lepus. Check the brand line under the title before you compare prices.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Other budget brands read the same way</h3>
@@ -674,7 +674,7 @@ export default {
     },
     {
       title: 'Buying a Merax to run on',
-      body: 'Two models reach 10 mph, but the longest belt is 43.31 inches, a walking and jogging length. For regular running, choose a treadmill with a published 55 to 60-inch belt.',
+      body: 'Three Merax listings reach 10 mph, but the longest belt is 43.31 inches, a walking and jogging length. For regular running, choose a treadmill with a published 55 to 60-inch belt.',
     },
   ],
   relatedHeading: 'Related Budget, Folding and Brand Guides',
