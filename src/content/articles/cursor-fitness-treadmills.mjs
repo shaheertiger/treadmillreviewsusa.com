@@ -640,6 +640,12 @@ export default {
       blurb: 'Rehab and folding models on Amazon.',
       url: '/ksports-treadmills/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Merax Treadmill Reviews',
+      blurb: 'Budget folding treadmills and pads on Amazon.',
+      url: '/merax-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">CURSOR FITNESS is a real Amazon budget brand that makes incline walking pads, not

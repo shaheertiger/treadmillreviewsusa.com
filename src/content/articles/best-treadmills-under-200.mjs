@@ -411,6 +411,12 @@ export default {
       blurb: 'Who a walking pad suits, and who should buy something else.',
       url: '/are-walking-pads-worth-it/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Merax Treadmill Reviews',
+      blurb: 'Budget folding treadmills and pads on Amazon.',
+      url: '/merax-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">The best treadmill under $200 for most people is the UREVO Strol 2E</strong>:

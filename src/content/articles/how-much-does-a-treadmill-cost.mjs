@@ -863,6 +863,12 @@ export default {
       blurb: 'Every XTERRA model, sale vs regular.',
       url: '/how-much-does-an-xterra-treadmill-cost/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Schwinn Treadmill Cost?',
+      blurb: 'Every Schwinn treadmill, delivery and JRNY.',
+      url: '/how-much-does-a-schwinn-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Typical US ranges:</strong> walking pads about $200-$600, budget

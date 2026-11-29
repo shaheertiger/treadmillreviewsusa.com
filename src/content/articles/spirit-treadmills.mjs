@@ -472,6 +472,12 @@ export default {
       blurb: 'Why a console that works alone is worth more than it looks.',
       url: '/best-treadmills-without-subscriptions/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Spirit Treadmill Cost?',
+      blurb: 'XT and CT prices at Spirit, Abt and Amazon.',
+      url: '/how-much-does-a-spirit-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Spirit treadmills are dealer-sold, well-specified machines with

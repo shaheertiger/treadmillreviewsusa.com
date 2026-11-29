@@ -464,6 +464,12 @@ export default {
       blurb: 'Gift picks and the prices December must beat.',
       url: '/christmas-treadmill-deals/',
     },
+    {
+      kicker: 'Features',
+      title: 'Best No-Assembly Treadmills',
+      blurb: 'Picks that arrive fully assembled.',
+      url: '/best-no-assembly-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Pay for the tier that matches your route.</strong> Curbside is

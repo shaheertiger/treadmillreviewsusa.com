@@ -484,6 +484,12 @@ export default {
       blurb: 'Single-outlet protectors rated for the load, why a power strip is the wrong tool, and what the manual says.',
       url: '/best-surge-protectors-for-treadmills/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Precor Treadmill Troubleshooting',
+      blurb: 'Power, error log and belt, from Precor manuals.',
+      url: '/precor-treadmill-troubleshooting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Follow the fault.</strong> Plug directly into a healthy circuit

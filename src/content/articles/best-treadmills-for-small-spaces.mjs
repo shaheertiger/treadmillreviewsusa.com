@@ -470,6 +470,12 @@ export default {
       blurb: "Five lightweight folding treadmills from 44 to 66 lb, each with a weight stated by the listing or the…",
       url: '/best-portable-treadmills/',
     },
+    {
+      kicker: 'Features',
+      title: 'Best No-Assembly Treadmills',
+      blurb: 'Picks that arrive fully assembled.',
+      url: '/best-no-assembly-treadmills/',
+    },
   ],
   bottomLine: [
     `Judge the fold, not the folded dimensions. The

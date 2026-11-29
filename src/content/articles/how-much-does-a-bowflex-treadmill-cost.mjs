@@ -524,6 +524,12 @@ export default {
       blurb: 'T6, T9 and T16 sale prices, checked against October.',
       url: '/bowflex-treadmill-black-friday-deals/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Schwinn Treadmill Cost?',
+      blurb: 'Every Schwinn treadmill, delivery and JRNY.',
+      url: '/how-much-does-a-schwinn-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A Bowflex treadmill costs $899 to $1,999 on sale, plus $99 to $349 for delivery.</strong>

@@ -527,6 +527,12 @@ ${row('Star Trac', 'Core Health &amp; Fitness', 'No home range', 'Check the mode
       blurb: 'New, rebuilt and used Precor prices.',
       url: '/how-much-does-a-precor-treadmill-cost/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Precor Treadmill Troubleshooting',
+      blurb: 'Power, error log and belt, from Precor manuals.',
+      url: '/precor-treadmill-troubleshooting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A Precor treadmill is a club machine, and in 2026 a home buyer

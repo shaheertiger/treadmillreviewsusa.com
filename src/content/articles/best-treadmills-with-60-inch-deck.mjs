@@ -514,6 +514,12 @@ export default {
       blurb: 'Treadmills with the most incline for hill training.',
       url: '/best-incline-treadmills/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Spirit Treadmill Cost?',
+      blurb: 'XT and CT prices at Spirit, Abt and Amazon.',
+      url: '/how-much-does-a-spirit-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For a 60-inch deck, buy the Horizon 7.0 AT</strong> for value (about $935), the T202 for

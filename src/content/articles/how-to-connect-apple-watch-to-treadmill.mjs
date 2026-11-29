@@ -370,6 +370,12 @@ export default {
       blurb: 'Machines that work fully on their own and pair happily with any watch.',
       url: '/best-treadmills-without-subscriptions/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Treadmill Bluetooth Not Connecting',
+      blurb: 'App, watch and heart rate pairing fixes.',
+      url: '/treadmill-bluetooth-not-connecting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">If the treadmill has GymKit</strong>, tap your Apple Watch on the

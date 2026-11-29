@@ -453,6 +453,12 @@ export default {
       blurb: 'Safety key, LUBE reminders and error beeps.',
       url: '/treadmill-keeps-beeping/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Treadmill Bluetooth Not Connecting',
+      blurb: 'App, watch and heart rate pairing fixes.',
+      url: '/treadmill-bluetooth-not-connecting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Split it first:</strong> no power anywhere is a supply problem;

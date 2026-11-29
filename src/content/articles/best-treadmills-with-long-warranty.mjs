@@ -485,6 +485,12 @@ export default {
       blurb: 'Powered downhill for trail training, ranked.',
       url: '/best-treadmills-with-decline/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Spirit Treadmill Cost?',
+      blurb: 'XT and CT prices at Spirit, Abt and Amazon.',
+      url: '/how-much-does-a-spirit-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For the longest warranty, buy a Spirit XT485 or XT285</strong>: lifetime frame,

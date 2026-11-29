@@ -653,6 +653,12 @@ export default {
       blurb: 'Error codes, stopping, belt and app.',
       url: '/echelon-treadmill-troubleshooting/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Schwinn Treadmill Cost?',
+      blurb: 'Every Schwinn treadmill, delivery and JRNY.',
+      url: '/how-much-does-a-schwinn-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Seat the safety key, reset the breaker by the power switch and give the

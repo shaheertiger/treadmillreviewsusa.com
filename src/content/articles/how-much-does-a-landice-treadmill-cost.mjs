@@ -546,6 +546,12 @@ export default {
       blurb: 'This year’s offers from every major brand.',
       url: '/treadmill-black-friday-deals/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Spirit Treadmill Cost?',
+      blurb: 'XT and CT prices at Spirit, Abt and Amazon.',
+      url: '/how-much-does-a-spirit-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A Landice treadmill costs $3,999 to $8,904 at list, and $3,199 to $7,904 in this week’s sale.</strong>

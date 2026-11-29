@@ -552,6 +552,12 @@ export default {
       blurb: 'Horizon’s range and warranties at the same money.',
       url: '/how-much-does-a-horizon-treadmill-cost/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Schwinn Treadmill Cost?',
+      blurb: 'Every Schwinn treadmill, delivery and JRNY.',
+      url: '/how-much-does-a-schwinn-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">An XTERRA treadmill costs $399.99 to $2,199.99, and most buyers pay $449.99 to $1,299.99.</strong>

@@ -447,6 +447,12 @@ export default {
       blurb: 'The schedule to start on day one, from wipe-downs to lubrication.',
       url: '/treadmill-maintenance/',
     },
+    {
+      kicker: 'Features',
+      title: 'Best No-Assembly Treadmills',
+      blurb: 'Picks that arrive fully assembled.',
+      url: '/best-no-assembly-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Plan for one to three hours and two people</strong> for a typical

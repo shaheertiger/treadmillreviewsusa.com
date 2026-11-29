@@ -643,6 +643,12 @@ export default {
       blurb: 'Incline pads and a folding treadmill on Amazon.',
       url: '/ypoo-treadmills/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Merax Treadmill Reviews',
+      blurb: 'Budget folding treadmills and pads on Amazon.',
+      url: '/merax-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">SereneLife is a real budget brand that makes walking machines, not running

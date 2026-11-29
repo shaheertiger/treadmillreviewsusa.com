@@ -633,6 +633,12 @@ export default {
       blurb: 'Tension, lubrication and when the drive belt is worn.',
       url: '/treadmill-belt-slipping/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Precor Treadmill Troubleshooting',
+      blurb: 'Power, error log and belt, from Precor manuals.',
+      url: '/precor-treadmill-troubleshooting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Seat the safety key, plug the Stride into a plain grounded outlet with no

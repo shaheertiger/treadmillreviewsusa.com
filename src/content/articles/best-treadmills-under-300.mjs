@@ -514,6 +514,12 @@ export default {
       blurb: 'Folding treadmills with incline, $340 to $380.',
       url: '/best-treadmills-under-400/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Merax Treadmill Reviews',
+      blurb: 'Budget folding treadmills and pads on Amazon.',
+      url: '/merax-treadmills/',
+    },
   ],
   bottomLine: [
     `For most people with $300 to spend, the <strong class="text-white">Sunny Treadpad Compact</strong>

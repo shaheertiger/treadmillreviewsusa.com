@@ -471,6 +471,12 @@ export default {
       blurb: 'Error codes, stopping, belt and app.',
       url: '/echelon-treadmill-troubleshooting/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Treadmill Bluetooth Not Connecting',
+      blurb: 'App, watch and heart rate pairing fixes.',
+      url: '/treadmill-bluetooth-not-connecting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Grip sensors are a walking spot check, not a running

@@ -621,6 +621,18 @@ export default {
       blurb: 'Commercial-grade treadmills a home buyer can actually order.',
       url: '/commercial-treadmills/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Spirit Treadmill Cost?',
+      blurb: 'XT and CT prices at Spirit, Abt and Amazon.',
+      url: '/how-much-does-a-spirit-treadmill-cost/',
+    },
+    {
+      kicker: 'Fixes',
+      title: 'Precor Treadmill Troubleshooting',
+      blurb: 'Power, error log and belt, from Precor manuals.',
+      url: '/precor-treadmill-troubleshooting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A Precor treadmill costs $5,885 to $16,230 new and about $2,500 to $4,800 rebuilt.</strong>

@@ -476,6 +476,12 @@ export default {
       blurb: 'Picks whose listings name the FitShow app.',
       url: '/best-treadmills-with-fitshow/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Treadmill Bluetooth Not Connecting',
+      blurb: 'App, watch and heart rate pairing fixes.',
+      url: '/treadmill-bluetooth-not-connecting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For running, the Aeriflo X-T510A is the best treadmill with Kinomap</strong>:

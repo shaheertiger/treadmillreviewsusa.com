@@ -656,6 +656,12 @@ export default {
       blurb: 'Another Amazon budget brand, its models and the figures that disagree.',
       url: '/cursor-fitness-treadmills/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Merax Treadmill Reviews',
+      blurb: 'Budget folding treadmills and pads on Amazon.',
+      url: '/merax-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Ksports is a real Amazon budget brand that makes walking treadmills with app support,

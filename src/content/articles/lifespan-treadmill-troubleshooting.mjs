@@ -657,6 +657,12 @@ export default {
       blurb: 'Why under-desk motors run hot and how to stop it.',
       url: '/walking-pad-overheating/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Precor Treadmill Troubleshooting',
+      blurb: 'Power, error log and belt, from Precor manuals.',
+      url: '/precor-treadmill-troubleshooting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">If a LifeSpan desk treadmill stops, check Intelli-Guard first. If it will not start, push the safety key fully in, reseat the
