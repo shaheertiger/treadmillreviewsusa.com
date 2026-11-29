@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.7k',
   h1: ['Treadmill Heart Rate', 'Not Working?'],
   standfirst:
@@ -470,6 +470,12 @@ export default {
       title: 'Echelon Treadmill Troubleshooting',
       blurb: 'Error codes, stopping, belt and app.',
       url: '/echelon-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Fixes',
+      title: 'Treadmill Bluetooth Not Connecting',
+      blurb: 'App, watch and heart rate pairing fixes.',
+      url: '/treadmill-bluetooth-not-connecting/',
     },
   ],
   bottomLine: [

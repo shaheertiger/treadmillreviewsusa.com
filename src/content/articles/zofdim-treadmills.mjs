@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.1k',
   h1: ['Zofdim Treadmill:', 'What We Could Confirm'],
   standfirst:
@@ -135,8 +135,8 @@ export default {
             different labels. Some of those machines are perfectly serviceable for walking. The trouble
             is that the label tells you nothing about which factory, which motor or which deck you are
             getting, and the listing figures are rarely checked by anyone. We have written up similar
-            brands, such as <a href="/maxkare-treadmill/" class="text-[#0F62FE] font-medium">MaxKare</a>
-            and <a href="/famistar-treadmill/" class="text-[#0F62FE] font-medium">Famistar</a>, where
+            brands, such as <a href="/maxkare-treadmill/" class="text-[#0F62FE] font-medium">MaxKare</a>,
+            <a href="/famistar-treadmill/" class="text-[#0F62FE] font-medium">Famistar</a> and <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax</a>, where
             we could at least read the listings and compare them. Wayfair house labels can hide the maker in the same way, as our <a href="/wayfair-treadmills/" class="text-[#0F62FE] font-medium">Wayfair treadmill guide</a> sets out.
           </p>
           <p>

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Timing',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.4k',
   h1: ['Treadmill', 'Black Friday Deals'],
   standfirst: `Black Friday is Friday 27 November this year and Cyber Monday is 30 November. Here are seven machines on Amazon worth watching, one or two in every tier, with what each sold for when we checked and the price at which we would call it a good deal.`,
@@ -133,6 +133,8 @@ export default {
             page still showed a back-to-school banner whose countdown had run out. Fitness brands
             rotate named promotions through most of the year. That is useful, because it tells you
             what the machine normally sells for — the baseline any Black Friday price has to beat.
+            Schwinn’s store, for one, had the SFT4.3 at $100 off until 29 November, as our guide to
+            <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a> records.
           </p>
           <p>A practical timeline for this year:</p>
           <ul>

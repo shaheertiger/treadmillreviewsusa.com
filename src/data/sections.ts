@@ -542,6 +542,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-with-fan/',
           },
           {
+            title: 'Best No-Assembly Treadmills',
+            description:
+              'Seven treadmills and pads whose listings say they arrive fully assembled.',
+            badge: 'No assembly',
+            url: '/best-no-assembly-treadmills/',
+          },
+          {
             title: 'Best Treadmills for the Peloton App',
             description:
               'Six treadmills for Peloton classes without a Tread, from a $627 12 mph machine to the 15% incline Sole F65.',
@@ -885,6 +892,20 @@ export const SECTIONS: Section[] = [
               'Walking pads $199.99 to $282.12 and folding treadmills to $552.49, store vs Amazon, warranty.',
             badge: 'MERACH',
             url: '/how-much-does-a-merach-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a Schwinn Treadmill Cost?',
+            description:
+              'SFT3.1 to the 815, $399.99 to $1,099, $199 delivery, JRNY optional, warranty terms.',
+            badge: 'Schwinn',
+            url: '/how-much-does-a-schwinn-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a Spirit Treadmill Cost?',
+            description:
+              'XT185 to XT685ENT at Spirit, Abt and Amazon, warranty and free curbside freight.',
+            badge: 'Spirit',
+            url: '/how-much-does-a-spirit-treadmill-cost/',
           },
           {
             title: 'How Much Does an XTERRA Treadmill Cost?',
@@ -1697,6 +1718,13 @@ export const SECTIONS: Section[] = [
               'Rehab and folding treadmills and walking pads on Amazon, sold by Spreetail, 1-year warranty.',
             badge: 'Budget brand',
             url: '/ksports-treadmills/',
+          },
+          {
+            title: 'Merax Treadmill Reviews',
+            description:
+              'Folding treadmills and pads on Amazon from $99.99, sold by Lepus, warranty by listing.',
+            badge: 'Budget brand',
+            url: '/merax-treadmills/',
           },
           {
             title: 'Centr Treadmills',
@@ -3069,6 +3097,20 @@ export const SECTIONS: Section[] = [
               'Intelli-Guard stops, Omni Hub UART errors, DC codes, belt and lube, from LifeSpan manuals.',
             badge: 'LifeSpan',
             url: '/lifespan-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Precor Treadmill Troubleshooting',
+            description:
+              '20-amp circuit, reset switch, safety clip, status light and error log, from Precor manuals.',
+            badge: 'Precor',
+            url: '/precor-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Treadmill Bluetooth Not Connecting',
+            description:
+              'App permissions, in-app pairing, one device at a time, firmware, Zwift, Apple Watch and HR straps.',
+            badge: 'Bluetooth',
+            url: '/treadmill-bluetooth-not-connecting/',
           },
           {
             title: 'NordicTrack Treadmill Troubleshooting',

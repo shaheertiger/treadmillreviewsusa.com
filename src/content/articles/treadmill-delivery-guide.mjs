@@ -6,9 +6,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.6k',
   h1: ['Treadmill Delivery:', 'Curbside to White Glove'],
   standfirst:
@@ -463,6 +463,12 @@ export default {
       title: 'Christmas Treadmill Deals',
       blurb: 'Gift picks and the prices December must beat.',
       url: '/christmas-treadmill-deals/',
+    },
+    {
+      kicker: 'Features',
+      title: 'Best No-Assembly Treadmills',
+      blurb: 'Picks that arrive fully assembled.',
+      url: '/best-no-assembly-treadmills/',
     },
   ],
   bottomLine: [

@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.4k',
   h1: ['Bowflex Treadmill Troubleshooting:', 'Power, Belt, Lube and JRNY Problems'],
   standfirst: `Most Bowflex treadmill faults come down to a safety key that is not seated, an outlet the manual does not allow (GFCI, power strip or extension cord), a belt that needs a quarter-turn of tension or a centring tweak, a deck that is due for silicone, or a phone that has lost its JRNY connection. Here is the order to check them in, using Bowflex&rsquo;s own manuals and support guides.`,
@@ -53,7 +53,7 @@ export default {
             on a magnetic key, no longer magnetised.</li>
             <li><strong>Outlet second.</strong> The T6 manual asks for a dedicated circuit of at
             least 15 amps and says the treadmill is not compatible with GFCI-equipped outlets; its
-            troubleshooting steps also rule out power strips, <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium" data-autolink>surge protectors</a> and extension cords.</li>
+            troubleshooting steps also rule out power strips, <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium" data-autolink>surge protectors</a> and extension cords. Commercial-style machines can ask for more: Precor requires a dedicated 20-amp circuit, as our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> explains.</li>
             <li><strong>Belt tension a quarter-turn at a time.</strong> On the T6, turn both rear
             roller bolts a quarter-turn clockwise, test, and never more than a quarter-turn at once.</li>
             <li><strong>Lubrication on schedule.</strong> The T6 wants 100% silicone on the deck every

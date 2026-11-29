@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Best Treadmills for Beginners',
   kicker: "Buyer's Guide",
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '5.1k',
   h1: ['Best Treadmills for', 'Beginners'],
   standfirst:
@@ -89,7 +89,8 @@ export default {
             <strong>Assembly difficulty.</strong> A treadmill that takes two people and three hours
             to build is a treadmill that sits in its box for a fortnight. <a href="/how-to-assemble-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Assembly time</a> and whether
             it genuinely needs two people are worth more attention than most specifications, and
-            both are worth checking in the manual before you order.
+            both are worth checking in the manual before you order. If you would rather skip it, our list of
+            <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a> picks seven whose listings say no assembly is needed.
           </p>
           <p>
             <strong>Fold and placement.</strong> If the machine has to share a room, the fold

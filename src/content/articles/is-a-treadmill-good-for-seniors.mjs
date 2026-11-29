@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-17',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.4k',
   h1: ['Is a Treadmill Good', 'for Seniors?'],
   standfirst:
@@ -435,7 +435,8 @@ export default {
             handrail at all, and a pad without a rail removes the support many older walkers
             need. If a walking pad is the only thing that fits, choose one with a fold-up rail, and
             see our guide to
-            <a href="/best-walking-pads-for-seniors/" class="text-[#0F62FE] font-medium">walking pads for seniors</a>.
+            <a href="/best-walking-pads-for-seniors/" class="text-[#0F62FE] font-medium">walking pads for seniors</a>. If assembly is the obstacle, our list of
+            <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a> covers machines that need no build.
           </p>
           <p>
             Once it is set up, start with short, slow sessions. A structured

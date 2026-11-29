@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Treadmills by Budget', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.4k',
   h1: ['Best Treadmills Under $600', 'Real Treadmills, Not Walking Pads'],
   standfirst:
@@ -100,7 +100,8 @@ export default {
             Two of the five come from long-established brands with their own service networks (ProForm,
             part of iFIT, and Schwinn, part of Johnson Health Tech), one from Sunny Health &amp; Fitness,
             which sells through its own store as well as Amazon, and two from MERACH and BORGUSI, which
-            sell mainly online; our guide to <a href="/how-much-does-a-merach-treadmill-cost/" class="text-[#0F62FE] font-medium">what MERACH treadmills cost</a> covers MERACH's full range.
+            sell mainly online; our guide to <a href="/how-much-does-a-merach-treadmill-cost/" class="text-[#0F62FE] font-medium">what MERACH treadmills cost</a> covers MERACH's full range, and our guide to
+            <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a> does the same for Schwinn.
             That mix is deliberate. The online brands give you more capacity and
             incline for the money; the established brands give you published warranty terms and a parts
             supply that will still exist in five years. Which matters more depends on how long you want

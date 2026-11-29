@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.9k',
   h1: ['Best Treadmills', 'on Amazon'],
   standfirst:
@@ -133,7 +133,9 @@ export default {
             is the manufacturer, so there is no doubt about the warranty. The thing to check is
             that the seller name matches the brand and links to its storefront, and that the brand
             has a way to reach it outside Amazon — UREVO, for example, runs its own store and
-            warranty registration.
+            warranty registration. Not every budget brand works that way: every
+            <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmill</a> listing we found was sold by one storefront, Lepus, so get the
+            warranty term from that seller in writing.
           </p>
           <p>
             <strong>Sold by someone else.</strong> This is where the risk sits. A reseller can

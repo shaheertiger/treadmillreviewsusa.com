@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.6k',
   h1: ['The Best Treadmill Brands', 'and How to Judge Them'],
   standfirst:
@@ -206,7 +206,8 @@ export default {
             built-in programmes without any membership (our
             <a href="/best-sole-treadmills/" class="text-[#0F62FE] font-medium">best Sole treadmills</a>
             ranks the current range); its app is optional workout tracking rather
-            than a gate on features. Sole's parent also makes the heavier <a href="/spirit-treadmills/" class="text-[#0F62FE] font-medium">Spirit Fitness</a> range.
+            than a gate on features. Sole's parent also makes the heavier <a href="/spirit-treadmills/" class="text-[#0F62FE] font-medium">Spirit Fitness</a> range; our guide to
+            <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> prices the XT range at Spirit, Amazon and Abt.
           </p>
           <p>
             <strong>Strengths:</strong> base hardware per dollar, warranty terms that are strong for
@@ -279,7 +280,7 @@ export default {
             equipment and now owned by Johnson Health Tech, which also owns Horizon and Matrix. It
             sells three folding treadmills — the T6, T9 and T16 — each marketed as working without a
             subscription; our <a href="/bowflex-t6-treadmill/" class="text-[#0F62FE] font-medium">Bowflex T6 review</a> covers the entry
-            model. It is still best known in cardio for the Max Trainer, a low-impact
+            model. The same group owns Schwinn, whose folders are priced in our guide to <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a>. It is still best known in cardio for the Max Trainer, a low-impact
             elliptical-stepper hybrid with a JRNY coaching app that some shoppers consider as an
             alternative to a treadmill. The entry model, the <a href="/bowflex-max-trainer-m5/" class="text-[#0F62FE] font-medium">Max Trainer M5</a>, uses 8 resistance levels against the M7’s 14 and has no running belt at all.
           </p>

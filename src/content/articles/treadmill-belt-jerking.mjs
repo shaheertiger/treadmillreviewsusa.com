@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.9k',
   h1: ['Treadmill Belt Jerking,', 'Stuttering or Surging?'],
   standfirst:
@@ -218,7 +218,8 @@ export default {
             separates belt slip from motor slowdown. If the belt also wanders sideways, the related
             guide on
             <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">belt slipping and tracking</a>
-            covers both together.
+            covers both together. On a Precor, a belt that hesitates with each step is a tension job for a
+            technician, as our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> notes.
           </p>
           <p>
             One overlap worth flagging: a dry patch on the deck, rather than a uniformly dry deck,

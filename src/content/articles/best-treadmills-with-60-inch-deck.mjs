@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-22',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.2k',
   h1: ['Best Treadmills With', 'a 60-Inch Deck'],
   standfirst:
@@ -513,6 +513,12 @@ export default {
       title: 'Best Incline Treadmills',
       blurb: 'Treadmills with the most incline for hill training.',
       url: '/best-incline-treadmills/',
+    },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Spirit Treadmill Cost?',
+      blurb: 'XT and CT prices at Spirit, Abt and Amazon.',
+      url: '/how-much-does-a-spirit-treadmill-cost/',
     },
   ],
   bottomLine: [

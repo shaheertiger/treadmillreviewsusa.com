@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.5k',
   h1: ['Schwinn Treadmills:', 'The Current Range and the Models You Will See Used'],
   standfirst:
@@ -454,6 +454,12 @@ export default {
       title: 'Schwinn Treadmill Troubleshooting',
       blurb: 'Error codes, belt and power, from Schwinn manuals.',
       url: '/schwinn-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Schwinn Treadmill Cost?',
+      blurb: 'Every Schwinn treadmill, delivery and JRNY.',
+      url: '/how-much-does-a-schwinn-treadmill-cost/',
     },
   ],
   bottomLine: [

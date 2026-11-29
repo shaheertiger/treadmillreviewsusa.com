@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   h1: ['Merach Treadmills:', 'Are They Any Good?'],
   standfirst:
     'Merach treadmills are decent value for walking, not for serious running. Its US store sells two incline walking pads at $299.99 and four compact T12 treadmills from $369.99 to $599.99, all topping out at 7.5 mph or below, with a one-year warranty that becomes two years if you register. This guide sets out every current model, which published figures disagree, and which Merach, if any, to buy.',
@@ -536,7 +536,8 @@ export default {
             conditions of its own. Our <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium">UMAY treadmills</a>
             guide covers a smaller brand with a one-year warranty and figures that also need checking. LifeSmart is a
             different kind of purchase: its PowerTouch models are full-size, self-folding treadmills, mostly at $999 and
-            up, with a one-year warranty.
+            up, with a one-year warranty. Merax, a different home-goods brand that is easily confused with Merach, sells budget
+            folding walkers; our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> explains the difference.
           </p>
           <p>
             Against those, Merach's case is the W50 TrekPad's 400 lb rating and continuous motor figure, and the T12's

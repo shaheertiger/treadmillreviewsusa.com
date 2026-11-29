@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.6k',
   h1: ['What Is a', 'Walking Pad?'],
   standfirst:
@@ -46,7 +46,7 @@ export default {
             typically has none of the upright structure, a belt in the region of 40 inches long, a
             smaller motor, and a flat deck. Some models add a handrail that folds up from the front
             of the deck, and those often reach a higher top speed when the rail is raised; they are
-            usually sold as 2-in-1 or folding walking pads and sit between the two categories. Prices run from about $130 to $250 for a basic flat pad to $230 to $800 for one with incline, a handrail or a running mode, as our <a href="/how-much-does-a-walking-pad-cost/" class="text-[#0F62FE] font-medium">walking pad cost guide</a> shows.
+            usually sold as 2-in-1 or folding walking pads and sit between the two categories. Prices run from about $130 to $250 for a basic flat pad to $230 to $800 for one with incline, a handrail or a running mode, as our <a href="/how-much-does-a-walking-pad-cost/" class="text-[#0F62FE] font-medium">walking pad cost guide</a> shows. Pads, and some folding treadmills, arrive ready to use, as our list of <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a> shows.
           </p>
           <p>
             The name itself began as one manufacturer's product name and has become the generic

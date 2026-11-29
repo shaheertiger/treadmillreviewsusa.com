@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.2k',
   h1: ['Best Folding Treadmills With Incline', 'Real Treadmills That Climb, Then Fold Away'],
   standfirst:
@@ -178,7 +178,8 @@ export default {
       html: `          <p>
             <strong>The best folding treadmill with incline for most people is the Schwinn 810: a
             10% motorized incline, a 20 by 55-inch running path and a soft-drop fold for about $584 on
-            Amazon (21 November 2026).</strong>
+            Amazon (21 November 2026).</strong> Our guide to <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a> compares the 810 with
+            Schwinn’s other folders at Schwinn and on Amazon.
           </p>
           <ul>
             <li><strong>Want decline too?</strong> The NordicTrack <a href="/sams-club-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Commercial LE</a> folds and runs from -3% to 12%, for about $1,299.</li>
@@ -285,7 +286,7 @@ export default {
             every pick here has some kind of assisted fold: a hydraulic or gas strut that lowers the
             deck slowly (THERUN, MERACH) or a soft-drop or foot-bar release (Schwinn, NordicTrack,
             the THERUN manual model). Do not buy a folding incline treadmill without one. A heavy deck
-            that drops freely is a hazard to feet, children and pets. Our <a href="/therun-treadmills/" class="text-[#0F62FE] font-medium">THERUN treadmill guide</a> covers both THERUN models alongside the rest of the brand’s range, each listed with a one-year warranty.
+            that drops freely is a hazard to feet, children and pets. Our <a href="/therun-treadmills/" class="text-[#0F62FE] font-medium">THERUN treadmill guide</a> covers both THERUN models alongside the rest of the brand’s range, each listed with a one-year warranty. If you would rather not build one at all, our list of <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a> includes folders with a powered incline.
           </p>`,
     },
     {

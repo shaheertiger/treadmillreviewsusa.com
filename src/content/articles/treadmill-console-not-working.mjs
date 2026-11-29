@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.1k',
   h1: ['Treadmill Console', 'Not Working?'],
   standfirst:
@@ -36,7 +36,7 @@ export default {
             reset breaker), <strong>a loose cable</strong> where the console wiring runs down the
             upright, <strong>a failed keypad or its ribbon cable</strong> if the display works but
             the buttons do not, or a <strong>software fault</strong> on a touchscreen console. The
-            controller board is a real possibility but a later one. On a Peloton Tread, a passcode screen is not a fault at all but Tread Lock, as our <a href="/peloton-tread-troubleshooting/" class="text-[#0F62FE] font-medium">Peloton Tread troubleshooting</a> guide explains. An Echelon Stride console also sleeps after 10 minutes idle, one of the dead-console checks in our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a>. On a LifeSpan desk treadmill, check the 9-pin console cable early, as our <a href="/lifespan-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LifeSpan treadmill troubleshooting</a> guide explains.
+            controller board is a real possibility but a later one. On a Peloton Tread, a passcode screen is not a fault at all but Tread Lock, as our <a href="/peloton-tread-troubleshooting/" class="text-[#0F62FE] font-medium">Peloton Tread troubleshooting</a> guide explains. An Echelon Stride console also sleeps after 10 minutes idle, one of the dead-console checks in our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a>. On a LifeSpan desk treadmill, check the 9-pin console cable early, as our <a href="/lifespan-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LifeSpan treadmill troubleshooting</a> guide explains. On a Precor, a console that asks for a code has its safety code switched on, as our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> explains.
           </p>
           <p>
             Start by working out whether anything else on the machine has power. If the whole
@@ -452,6 +452,12 @@ export default {
       title: 'Why Does My Treadmill Keep Beeping?',
       blurb: 'Safety key, LUBE reminders and error beeps.',
       url: '/treadmill-keeps-beeping/',
+    },
+    {
+      kicker: 'Fixes',
+      title: 'Treadmill Bluetooth Not Connecting',
+      blurb: 'App, watch and heart rate pairing fixes.',
+      url: '/treadmill-bluetooth-not-connecting/',
     },
   ],
   bottomLine: [

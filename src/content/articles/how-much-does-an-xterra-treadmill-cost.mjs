@@ -11,8 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.0k',
   h1: ['How Much Does an', 'XTERRA Treadmill Cost?'],
   standfirst:
@@ -551,6 +552,12 @@ export default {
       title: 'How Much Does a Horizon Treadmill Cost?',
       blurb: 'Horizon’s range and warranties at the same money.',
       url: '/how-much-does-a-horizon-treadmill-cost/',
+    },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Schwinn Treadmill Cost?',
+      blurb: 'Every Schwinn treadmill, delivery and JRNY.',
+      url: '/how-much-does-a-schwinn-treadmill-cost/',
     },
   ],
   bottomLine: [

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.1k',
   h1: ['ANCHEER Treadmills:', 'What You Are Buying, and From Whom'],
   standfirst:
@@ -173,8 +173,8 @@ export default {
           <p>
             ANCHEER is not unusual in this. Many of the walking-pad brands on Amazon work the same way, and our
             guides to <a href="/maxkare-treadmill/" class="text-[#0F62FE] font-medium">MaxKare</a>
-            and <a href="/famistar-treadmill/" class="text-[#0F62FE] font-medium">Famistar</a>
-            read their listings the same way this page reads ANCHEER’s.
+            , <a href="/famistar-treadmill/" class="text-[#0F62FE] font-medium">Famistar</a>
+            and <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax</a> read their listings the same way this page reads ANCHEER’s.
           </p>`,
     },
     {

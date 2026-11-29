@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-28',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   h1: ['LifeSpan Treadmill Troubleshooting:', 'Stops, Consoles, Codes and Belts'],
   standfirst:
     'Most LifeSpan desk treadmill faults are not faults. Intelli-Guard stops the belt when it stops counting your steps. A safety key that is only half in, a speed limit left at 2 mph or a loose console cable will also look like a broken treadmill. The rest come down to a GFI outlet or extension cord, a dry belt on models that need lubricating, or a belt that needs tension or centring. Here is the order to check them in, what LifeSpan&rsquo;s own manuals say each error code means, and how its warranty and return rules work.',
@@ -656,6 +656,12 @@ export default {
       title: 'Walking Pad Overheating',
       blurb: 'Why under-desk motors run hot and how to stop it.',
       url: '/walking-pad-overheating/',
+    },
+    {
+      kicker: 'Fixes',
+      title: 'Precor Treadmill Troubleshooting',
+      blurb: 'Power, error log and belt, from Precor manuals.',
+      url: '/precor-treadmill-troubleshooting/',
     },
   ],
   bottomLine: [

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-18',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.4k',
   h1: ['What Is the Best', 'Walking Pad?'],
   standfirst:
@@ -607,6 +607,12 @@ export default {
       title: 'Christmas Treadmill Deals',
       blurb: 'Gift picks and the prices December must beat.',
       url: '/christmas-treadmill-deals/',
+    },
+    {
+      kicker: 'Features',
+      title: 'Best No-Assembly Treadmills',
+      blurb: 'Picks that arrive fully assembled.',
+      url: '/best-no-assembly-treadmills/',
     },
   ],
   bottomLine: [

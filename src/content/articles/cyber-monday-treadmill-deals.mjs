@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-28',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.1k',
   h1: ['Cyber Monday', 'Treadmill Deals 2026'],
   standfirst:
@@ -269,12 +269,14 @@ export default {
             live upstairs or the machine must go into a basement, find out before ordering who will
             carry it. Our
             <a href="/treadmill-delivery-guide/" class="text-[#0F62FE] font-medium">treadmill delivery guide</a>
-            explains each level.
+            explains each level. Schwinn, for example, charges $199 for standard delivery, $249 for room of
+            choice and $349 for white glove with assembly, as our guide to <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a> shows.
           </p>
           <p>
             <strong>Hiding a gift is harder than it sounds.</strong> A walking pad box is about the
             size of a large suitcase. A treadmill box is longer than a sofa and arrives on a pallet
-            or with a crew. If it is a surprise, plan where it will go on delivery day.
+            or with a crew. If it is a surprise, plan where it will go on delivery day. If the recipient would rather not build
+            one, our picks of <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a> skip that step.
           </p>`,
     },
     {

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.9k',
   h1: ['Best Treadmills', 'Under $200'],
   standfirst:
@@ -410,6 +410,12 @@ export default {
       title: 'Are Walking Pads Worth It?',
       blurb: 'Who a walking pad suits, and who should buy something else.',
       url: '/are-walking-pads-worth-it/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'Merax Treadmill Reviews',
+      blurb: 'Budget folding treadmills and pads on Amazon.',
+      url: '/merax-treadmills/',
     },
   ],
   bottomLine: [

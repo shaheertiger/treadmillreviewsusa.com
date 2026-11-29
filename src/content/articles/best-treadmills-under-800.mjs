@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills Under $800',
   kicker: "Buyer's Guide",
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '5.4k',
   h1: ['Best Treadmills', 'Under $800'],
   standfirst:
@@ -147,7 +147,8 @@ export default {
             <a href="/proform-505-cst-treadmill/" class="text-[#0F62FE] font-medium">ProForm 505 CST</a>
             for the highest published capacity at the price, and the
             <a href="/nordictrack-t-6-5-s-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack T 6.5 S</a>
-            as the cheapest way into a content platform.
+            as the cheapest way into a content platform. Schwinn’s SFT4.3 was $799 at Schwinn and on Amazon
+            on 29 November 2026; our guide to <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a> compares the rest of the range.
           </p>`,
     },
     {

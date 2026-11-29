@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.9k',
   h1: ['Walking Pad Buying Guide:', 'What to Look For'],
   standfirst:
@@ -54,7 +54,8 @@ export default {
             names one for each common job and our
             <a href="/under-desk-treadmills/" class="text-[#0F62FE] font-medium">under-desk treadmill roundup</a>
             covers the machines for desks; this page is about how to judge any pad you find, including ones
-            that roundup does not cover.
+            that roundup does not cover. For pads and folders that need no build, see our list of
+            <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a>.
           </p>`,
     },
     {

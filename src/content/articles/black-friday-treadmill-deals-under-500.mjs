@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-28',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.1k',
   h1: ['Black Friday Treadmill Deals', 'Under $500'],
   standfirst:
@@ -245,6 +245,8 @@ export default {
             Amazon itself or the brand's own storefront is what you want; an unrelated reseller may
             be selling old stock or a machine the brand will not warrant. A deal that only exists
             from a third-party seller with a different name from the brand deserves a second look.
+            Every listing in our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a>, for example, was sold by one storefront,
+            Lepus, and none by Amazon.com.
           </p>
           <p>
             <strong>The weight rating and belt length.</strong> Take the lower figure when a

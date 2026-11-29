@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.2k',
   h1: ['A Gym Treadmill', 'for Your Home'],
   standfirst:
@@ -144,7 +144,8 @@ export default {
             circuit — and some ship with a 20-amp plug, recognisable by one blade turned sideways,
             which will not fit a standard 15-amp receptacle. Some commercial equipment has other
             electrical requirements entirely, so read the installation manual for the specific
-            machine before you buy, not after delivery.
+            machine before you buy, not after delivery. Our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> explains why the
+            circuit is the first check when a club treadmill trips a breaker or cuts out under load.
           </p>
           <p>
             If the machine needs a circuit you do not have, that means a licensed electrician
@@ -273,7 +274,8 @@ export default {
             brand pages cover their home lineups. Above the mass-market tier, our roundup of
             <a href="/treadmills-over-2500/" class="text-[#0F62FE] font-medium">treadmills over $2,500</a>
             covers premium machines more broadly. Check the electrical, warranty and delivery terms
-            for any specific machine, as the requirements in this category vary.
+            for any specific machine, as the requirements in this category vary. Spirit is another such
+            maker, with CT commercial models alongside its XT home range; our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> covers both.
           </p>`,
     },
     {

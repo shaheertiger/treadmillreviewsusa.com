@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-26',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   h1: ['YPOO Treadmills:', 'Is YPOO a Good Brand?'],
   standfirst:
     'YPOO is a real Chinese fitness brand with a US store, a US phone line and a spare-parts shop, and its treadmills are cheap incline walking pads with side handlebars rather than running machines. On Amazon on 26 November 2026 its pads ran from $116.84 to $203.99 and its one folding treadmill was $199.99, rated 300 to 350 lb, with a one-year warranty in every listing. Several listings contradict themselves, so this guide sets out which figures hold, which do not, and what to check before you order.',
@@ -230,7 +230,8 @@ export default {
             <li><strong>The models are coded and traceable.</strong> Amazon's product details give model codes (T5, T7,
             M4138F, M4138L, M4138P, M5038, M4638) that you can match to YPOO's own store and manuals.</li>
             <li><strong>The brand sells under its own name.</strong> Most listings are sold by YPOO-US, the brand's Amazon
-            storefront, rather than an unnamed reseller.</li>
+            storefront, rather than an unnamed reseller. By contrast, every <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmill</a> listing we found was sold
+            by one storefront, Lepus.</li>
           </ul>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Why buyers end up disappointed</h3>
           <ul>

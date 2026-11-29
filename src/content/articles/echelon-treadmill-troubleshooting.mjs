@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-28',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.1k',
   h1: ['Echelon Treadmill Troubleshooting:', 'Power, Error Codes, Belt, Heart Rate and App'],
   standfirst:
@@ -632,6 +632,12 @@ export default {
       title: 'Treadmill Belt Slipping',
       blurb: 'Tension, lubrication and when the drive belt is worn.',
       url: '/treadmill-belt-slipping/',
+    },
+    {
+      kicker: 'Fixes',
+      title: 'Precor Treadmill Troubleshooting',
+      blurb: 'Power, error log and belt, from Precor manuals.',
+      url: '/precor-treadmill-troubleshooting/',
     },
   ],
   bottomLine: [

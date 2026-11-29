@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.5k',
   h1: ['UMAY Treadmills:', 'What the Figures Really Say'],
   standfirst:
@@ -158,7 +158,8 @@ export default {
             pads to <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>folding treadmills</a>, ellipticals and bikes. That gives you somewhere to go if
             something goes wrong. Brands like
             <a href="/zofdim-treadmills/" class="text-[#0F62FE] font-medium">Zofdim</a>, which we could
-            not trace at all, give you nothing of the kind.
+            not trace at all, give you nothing of the kind. Our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> covers a case in
+            between: a real home-goods brand whose Amazon treadmills are all sold through one storefront.
           </p>
           <p>
             What UMAY does not give you is much independent evidence. We found no hands-on review of the

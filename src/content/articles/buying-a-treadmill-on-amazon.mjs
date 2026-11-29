@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.4k',
   h1: ['Buying a Treadmill', 'on Amazon'],
   standfirst:
@@ -67,7 +67,8 @@ export default {
             <strong>Sold by a third party, fulfilled by Amazon.</strong> An independent seller owns
             the stock, but it sits in Amazon's network and Amazon handles shipping. This can be the
             manufacturer itself or an authorised dealer, which is often fine, or a reseller with no
-            relationship to the brand.
+            relationship to the brand. Our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> shows what to check when
+            every listing for a brand comes from one such storefront.
           </p>
           <p>
             <strong>Sold and shipped by a third party.</strong> The seller handles everything,

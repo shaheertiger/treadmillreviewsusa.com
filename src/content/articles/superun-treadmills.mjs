@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   h1: ['Superun Treadmill Reviews:', 'Walking Pads, Specs, Warranty'],
   standfirst:
     'Superun is a real, low-cost walking pad brand, not a scam, and its 6% incline pad at about $94 on Amazon is a fair buy for slow desk walking. Expect a 12-month warranty, listings that contradict each other on incline and capacity, and a brand that is cheap rather than well documented.',
@@ -472,6 +472,7 @@ export default {
             Superun.</li>
             <li><strong>Ksports</strong> is another thinly documented Amazon brand, with walking pads and a rehab
             treadmill sold by one storefront and a one-year warranty. Our guide to <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers the range.</li>
+            <li><strong>Merax</strong> is a home-goods brand whose budget folding walkers are all sold on Amazon by one storefront. Our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> reads each listing.</li>
           </ul>
           <p>
             If you are not set on a brand, our roundup of the

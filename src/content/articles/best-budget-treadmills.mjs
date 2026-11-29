@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.2k',
   h1: ['Best Affordable Treadmills:', 'Budget Picks Under $300, $500 and $1,000'],
   standfirst:
@@ -156,7 +156,8 @@ export default {
             of about 4 mph and a belt around 35 to 43 inches long. That is a walking machine, and for
             walking it can be genuinely good. Our guide to the
             <a href="/best-treadmills-under-300/" class="text-[#0F62FE] font-medium">best treadmills under $300</a>
-            covers five of them, including the cheapest pad we could verify.
+            covers five of them, including the cheapest pad we could verify. For budget folding walkers with a
+            handle bar, our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> reads one brand’s listings line by line.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Around $300 to $500: a compact folding machine</h3>
           <p>

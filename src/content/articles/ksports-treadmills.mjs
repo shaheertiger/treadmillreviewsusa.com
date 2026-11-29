@@ -10,8 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-28',
+  modified: '2026-11-29',
   h1: ['Ksports Treadmills:', 'Rehab, Folding and Walking Pad Models'],
   standfirst:
     'Ksports is a small Amazon brand selling a rehab walking treadmill with long handrails, two folding home treadmills, a treadmill bundle and four walking pads, every one sold by the same storefront, Spreetail, with a one-year warranty. On 28 November 2026 they cost $112.99 to $419.99, and the rehab treadmill carried a Cyber Monday Deal price of $211.99. They are budget walking machines with app support, not running treadmills, and several listings leave out the figures you most need, so this guide sets out what each one states and what to check.',
@@ -655,6 +656,12 @@ export default {
       title: 'CURSOR FITNESS Treadmills',
       blurb: 'Another Amazon budget brand, its models and the figures that disagree.',
       url: '/cursor-fitness-treadmills/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'Merax Treadmill Reviews',
+      blurb: 'Budget folding treadmills and pads on Amazon.',
+      url: '/merax-treadmills/',
     },
   ],
   bottomLine: [

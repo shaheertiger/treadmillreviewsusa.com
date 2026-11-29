@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.9k',
   h1: ['Treadmill Buying Mistakes', 'to Avoid'],
   standfirst:
@@ -147,7 +147,8 @@ export default {
             explains the service levels. If it will need carrying up a flight of
             stairs, read
             <a href="/how-to-move-a-treadmill/" class="text-[#0F62FE] font-medium">how to move a treadmill</a>
-            before the lorry arrives rather than after.
+            before the lorry arrives rather than after. If assembly is the worry, our list of
+            <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">no-assembly treadmills</a> picks machines whose listings say they arrive ready to use.
           </p>`,
     },
     {

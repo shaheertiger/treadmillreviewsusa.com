@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.9k',
   h1: ['Treadmill Repair Near Me:', 'How to Find a Technician Worth Booking'],
   standfirst:
@@ -69,7 +69,8 @@ export default {
             outlet works with another appliance, the treadmill's own reset button or circuit
             breaker (often near the <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a>) has not tripped, and the household breaker is on.
             Our <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>
-            works through this in order.</li>
+            works through this in order. On club Precor models the ON/OFF switch is also the treadmill&rsquo;s
+            circuit breaker, as our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> explains.</li>
             <li><strong>Belt slips or hesitates.</strong> Usually a dry deck or a loose belt, both
             fixed at home in under an hour.</li>
             <li><strong>Belt drifts to one side.</strong> A tracking adjustment at the rear roller,

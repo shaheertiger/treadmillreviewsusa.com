@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-27',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Sunny Treadmill Cost?'],
   standfirst:
@@ -257,7 +257,7 @@ export default {
             ${A('/how-much-does-a-urevo-walking-pad-cost/', 'UREVO walking pad cost')},
             ${A('/how-much-does-a-walking-pad-cost/', 'walking pad cost')} and
             ${A('/how-much-does-a-horizon-treadmill-cost/', 'Horizon cost')} guides have the details, and our guide
-            to <a href="/how-much-does-an-xterra-treadmill-cost/" class="text-[#0F62FE] font-medium">XTERRA treadmill prices</a> covers XTERRA’s Compact folders and Sport runners.
+            to <a href="/how-much-does-an-xterra-treadmill-cost/" class="text-[#0F62FE] font-medium">XTERRA treadmill prices</a> covers XTERRA’s Compact folders and Sport runners. Our guide to <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a> covers Schwinn’s folders from $399.99.
           </p>`,
     },
     {

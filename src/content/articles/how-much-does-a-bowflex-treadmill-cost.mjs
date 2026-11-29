@@ -11,8 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 24, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-24',
+  modified: '2026-11-29',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Bowflex Treadmill Cost?'],
   standfirst:
@@ -523,6 +524,12 @@ export default {
       title: 'Bowflex Treadmill Black Friday Deals',
       blurb: 'T6, T9 and T16 sale prices, checked against October.',
       url: '/bowflex-treadmill-black-friday-deals/',
+    },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Schwinn Treadmill Cost?',
+      blurb: 'Every Schwinn treadmill, delivery and JRNY.',
+      url: '/how-much-does-a-schwinn-treadmill-cost/',
     },
   ],
   bottomLine: [

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.1k',
   h1: ['Walking Pad vs', 'Folding Treadmill'],
   standfirst:
@@ -406,7 +406,8 @@ export default {
             the delivery van and the room, and whether the machine works fully without a
             subscription. Our roundup of the
             <a href="/best-folding-treadmills/" class="text-[#0F62FE] font-medium">best folding treadmills</a>
-            covers machines chosen with daily folding in mind.
+            covers machines chosen with daily folding in mind, and our list of
+            <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a> includes folders whose listings say no assembly.
           </p>
           <p>
             And if you are still unsure, the cheapest experiment is the pad. It costs less, it is

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.4k',
   h1: ['MaxKare Treadmill:', 'Models, Claims and Warranty'],
   standfirst:
@@ -98,7 +98,8 @@ export default {
             <a href="/buying-a-treadmill-on-amazon/" class="text-[#0F62FE] font-medium">buying a treadmill on Amazon</a>
             and to
             <a href="/treadmill-return-policies/" class="text-[#0F62FE] font-medium">treadmill return policies</a>
-            explain how marketplace sellers change who stands behind the machine.
+            explain how marketplace sellers change who stands behind the machine. For a budget brand that
+            does sell on Amazon, our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> reads each listing and its seller line.
           </p>`,
     },
     {

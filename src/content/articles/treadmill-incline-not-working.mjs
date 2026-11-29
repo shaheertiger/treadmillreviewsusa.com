@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.8k',
   h1: ['Treadmill Incline', 'Not Working?'],
   standfirst:
@@ -360,7 +360,8 @@ export default {
           <p>
             <strong>Shared circuits.</strong> A treadmill sharing a circuit with a space heater, a
             vacuum or an air conditioner can suffer brownouts whenever those switch on. A dedicated
-            circuit is the manufacturer's recommendation for many machines. Our guide to
+            circuit is the manufacturer's recommendation for many machines, and Precor requires one on a
+            20-amp breaker, as our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> notes. Our guide to
             <a href="/treadmill-electricity-usage/" class="text-[#0F62FE] font-medium">treadmill electricity usage</a>
             covers what a typical machine draws.
           </p>

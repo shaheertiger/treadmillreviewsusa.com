@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   h1: ['AKLUER Treadmill Reviews:', 'Models and What to Check'],
   standfirst:
     'AKLUER is a real brand selling budget walking pads on Amazon, not a scam, and its pads are a reasonable buy for slow desk walking. Every current model is rated for 330 lb, most stop at 4 mph, the motor is given only as "2.5 HP", and the one-year warranty has to be activated on AKLUER’s own site. This guide lists each model on Amazon, who sells it, and what to check before you order.',
@@ -220,7 +220,7 @@ export default {
             your order details on akluer.com (checked November 2026).</li>
             <li><strong>Sellers:</strong> mostly third-party sellers named YGZX OFFICE and FEICHISPORT, not AKLUER
             itself, so read the seller line on the listing. The same check applies to
-            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a>, all sold by one storefront, Spreetail.</li>
+            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a>, all sold by one storefront, Spreetail, and to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a>, all sold by one storefront, Lepus.</li>
           </ul>
           <p>
             That puts AKLUER in the same group as the other cheap <a href="/best-walking-pads-on-amazon/" class="text-[#0F62FE] font-medium" data-autolink>Amazon walking pad</a> brands, and the same advice applies
