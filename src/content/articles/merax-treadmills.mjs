@@ -215,7 +215,7 @@ export default {
             line and email. It sells under several lines: Merax Home (furniture), Merax Office (desks and gaming chairs),
             Merax Travel (luggage), Merax Pets, Merax Kids and Merax Active, which it says covers "treadmills, exercise
             bikes, hand weights, road bikes, vibration machines". The site is a brand page, not a store: its shop links send
-            you to Amazon, eBay, Walmart, Wayfair, Home Depot and Overstock.
+            you to Amazon, eBay, Walmart, Wayfair, <a href="/home-depot-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Home Depot</a> and Overstock.
           </p>
           <p>
             What the website does not have matters as much. We found no treadmill product pages, no treadmill manuals, no
@@ -391,7 +391,7 @@ export default {
           <p>
             Two 3.0 HP listings give 350 lb, 0.5 to 10 mph, a 43.31-inch belt (15.7 or 15.75 inches wide), a 6% manual
             incline and a hydraulic fold. They differ in their extras and their warranty wording. The $219.99 listing gives
-            four incline levels, handrail speed and volume buttons, USB and USB-C charging and a Bluetooth speaker, and no
+            four <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline levels</a>, handrail speed and volume buttons, USB and USB-C charging and a Bluetooth speaker, and no
             warranty. The $249.99 listing gives a USB port, 12 programs and a five-year machine warranty in its bullets. We
             cannot tell from the listings whether these are the same frame. If a long warranty is why you would pay $30
             more, ask Lepus to confirm the five-year term in a message before you order, and keep that message.
@@ -420,7 +420,7 @@ export default {
             reviews equipment and does not give medical advice. For a range of slopes you can change mid-walk, look at the
             machines in our guide to the
             <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with incline</a>,
-            several of which have an automatic incline.
+            several of which have an <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>automatic incline</a>.
           </p>
           <p>
             The 6% models suit people who want a gentle hill for walking and the option to jog on the flat. Six percent is
@@ -566,7 +566,7 @@ export default {
             <li><strong>Runners.</strong> The longest Merax belt is 43.31 inches. If you plan to run, budget for a treadmill
             with a published 55 to 60-inch belt.</li>
             <li><strong>Anyone who wants to change the incline mid-walk.</strong> No Merax describes a powered incline.</li>
-            <li><strong>App users.</strong> No Merax listing names a fitness app such as Kinomap, Zwift or FitShow. The
+            <li><strong>App users.</strong> No Merax listing names a fitness app such as <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium" data-autolink>Kinomap</a>, Zwift or FitShow. The
             Bluetooth on these machines is described as a speaker.</li>
             <li><strong>Buyers who want a clear warranty.</strong> The wording varies from listing to listing, and the
             brand's website publishes no treadmill warranty.</li>

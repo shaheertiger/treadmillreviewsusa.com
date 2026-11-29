@@ -67,7 +67,8 @@ export default {
             <strong>Sold by a third party, fulfilled by Amazon.</strong> An independent seller owns
             the stock, but it sits in Amazon's network and Amazon handles shipping. This can be the
             manufacturer itself or an authorised dealer, which is often fine, or a reseller with no
-            relationship to the brand.
+            relationship to the brand. Our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> shows what to check when
+            every listing for a brand comes from one such storefront.
           </p>
           <p>
             <strong>Sold and shipped by a third party.</strong> The seller handles everything,

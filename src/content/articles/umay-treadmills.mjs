@@ -158,7 +158,8 @@ export default {
             pads to <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>folding treadmills</a>, ellipticals and bikes. That gives you somewhere to go if
             something goes wrong. Brands like
             <a href="/zofdim-treadmills/" class="text-[#0F62FE] font-medium">Zofdim</a>, which we could
-            not trace at all, give you nothing of the kind.
+            not trace at all, give you nothing of the kind. Our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> covers a case in
+            between: a real home-goods brand whose Amazon treadmills are all sold through one storefront.
           </p>
           <p>
             What UMAY does not give you is much independent evidence. We found no hands-on review of the

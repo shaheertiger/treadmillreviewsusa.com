@@ -230,7 +230,8 @@ export default {
             <li><strong>The models are coded and traceable.</strong> Amazon's product details give model codes (T5, T7,
             M4138F, M4138L, M4138P, M5038, M4638) that you can match to YPOO's own store and manuals.</li>
             <li><strong>The brand sells under its own name.</strong> Most listings are sold by YPOO-US, the brand's Amazon
-            storefront, rather than an unnamed reseller.</li>
+            storefront, rather than an unnamed reseller. By contrast, every <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmill</a> listing we found was sold
+            by one storefront, Lepus.</li>
           </ul>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Why buyers end up disappointed</h3>
           <ul>

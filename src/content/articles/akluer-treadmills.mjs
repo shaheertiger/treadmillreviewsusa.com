@@ -220,7 +220,7 @@ export default {
             your order details on akluer.com (checked November 2026).</li>
             <li><strong>Sellers:</strong> mostly third-party sellers named YGZX OFFICE and FEICHISPORT, not AKLUER
             itself, so read the seller line on the listing. The same check applies to
-            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a>, all sold by one storefront, Spreetail.</li>
+            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a>, all sold by one storefront, Spreetail, and to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a>, all sold by one storefront, Lepus.</li>
           </ul>
           <p>
             That puts AKLUER in the same group as the other cheap <a href="/best-walking-pads-on-amazon/" class="text-[#0F62FE] font-medium" data-autolink>Amazon walking pad</a> brands, and the same advice applies

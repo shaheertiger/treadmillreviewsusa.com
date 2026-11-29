@@ -61,7 +61,8 @@ export default {
           </ul>
           <p>
             For the brand itself, see our ${A('/merach-treadmills/', 'MERACH treadmill guide')}; for every brand’s
-            prices, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}.
+            prices, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}. MERACH is not Merax, a
+            different brand that Amazon also returns for similar searches; our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> covers it.
           </p>`,
     },
     {

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.7k',
   h1: ['Using Zwift With a Treadmill:', 'What You Need and What to Expect'],
   standfirst:

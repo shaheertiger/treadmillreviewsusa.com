@@ -536,7 +536,8 @@ export default {
             conditions of its own. Our <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium">UMAY treadmills</a>
             guide covers a smaller brand with a one-year warranty and figures that also need checking. LifeSmart is a
             different kind of purchase: its PowerTouch models are full-size, self-folding treadmills, mostly at $999 and
-            up, with a one-year warranty.
+            up, with a one-year warranty. Merax, a different home-goods brand that is easily confused with Merach, sells budget
+            folding walkers; our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> explains the difference.
           </p>
           <p>
             Against those, Merach's case is the W50 TrekPad's 400 lb rating and continuous motor figure, and the T12's

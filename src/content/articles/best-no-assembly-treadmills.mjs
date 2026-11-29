@@ -45,11 +45,11 @@ export default {
             a 300 lb rating for $598.49 on Amazon on 29 November 2026, under a Cyber Monday Deal label.</strong>
           </p>
           <ul>
-            <li><strong>Best overall:</strong> Sunny Health &amp; Fitness Auto Incline Treadmill, $598.49. You raise and lock the handlebar, and that is the setup.</li>
+            <li><strong>Best overall:</strong> Sunny Health &amp; Fitness <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Auto Incline Treadmill</a>, $598.49. You raise and lock the handlebar, and that is the setup.</li>
             <li><strong>Best budget:</strong> JAGJOG Foldable Treadmill With 15% Auto Incline, $285.99, &ldquo;ready to use in minutes with no assembly required&rdquo;, per its listing.</li>
             <li><strong>Best for running:</strong> WalkingPad X25, $799, 10 mph on a 19.7-inch-wide belt that folds and stands upright; WalkingPad&rsquo;s own store says it &ldquo;comes fully-assembled&rdquo;.</li>
-            <li><strong>Cheapest:</strong> a FUNMILY 8% incline walking pad at $132.99 (&ldquo;Zero assembly required&rdquo;), with the Sunny Treadpad 100 ($242.22) as the brand-name walking pad.</li>
-            <li><strong>Also good:</strong> the Goplus 3HP folder ($239.99), which stands up on its own when folded, and the Rongle manual curved treadmill ($799.99), a one-piece non-electric runner.</li>
+            <li><strong>Cheapest:</strong> a <a href="/funmily-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>FUNMILY</a> 8% incline walking pad at $132.99 (&ldquo;Zero assembly required&rdquo;), with the Sunny Treadpad 100 ($242.22) as the brand-name walking pad.</li>
+            <li><strong>Also good:</strong> the Goplus 3HP folder ($239.99), which stands up on its own when folded, and the Rongle manual <a href="/curved-treadmill-guide/" class="text-[#0F62FE] font-medium" data-autolink>curved treadmill</a> ($799.99), a one-piece non-electric runner.</li>
           </ul>
           <p>
             &ldquo;No assembly&rdquo; rarely means you just plug it in. Expect to move a heavy box, unfold a
@@ -170,7 +170,7 @@ export default {
           <p>
             What none of the seven listings mentions is tightening bolts. That is the line between &ldquo;no
             assembly&rdquo; and &ldquo;minimal assembly&rdquo;: a treadmill sold with &ldquo;4-screw easy
-            assembly&rdquo;, like the RHYTHM FUN walking pad we left out, expects you to fit the handlebar with a
+            assembly&rdquo;, like the <a href="/rhythm-fun-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>RHYTHM FUN</a> walking pad we left out, expects you to fit the handlebar with a
             hex key. It is a ten-minute job, but it is assembly.
           </p>`,
     },

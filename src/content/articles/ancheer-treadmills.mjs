@@ -173,8 +173,8 @@ export default {
           <p>
             ANCHEER is not unusual in this. Many of the walking-pad brands on Amazon work the same way, and our
             guides to <a href="/maxkare-treadmill/" class="text-[#0F62FE] font-medium">MaxKare</a>
-            and <a href="/famistar-treadmill/" class="text-[#0F62FE] font-medium">Famistar</a>
-            read their listings the same way this page reads ANCHEER’s.
+            , <a href="/famistar-treadmill/" class="text-[#0F62FE] font-medium">Famistar</a>
+            and <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax</a> read their listings the same way this page reads ANCHEER’s.
           </p>`,
     },
     {

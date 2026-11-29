@@ -472,6 +472,7 @@ export default {
             Superun.</li>
             <li><strong>Ksports</strong> is another thinly documented Amazon brand, with walking pads and a rehab
             treadmill sold by one storefront and a one-year warranty. Our guide to <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers the range.</li>
+            <li><strong>Merax</strong> is a home-goods brand whose budget folding walkers are all sold on Amazon by one storefront. Our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> reads each listing.</li>
           </ul>
           <p>
             If you are not set on a brand, our roundup of the

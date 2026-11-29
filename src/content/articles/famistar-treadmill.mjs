@@ -180,7 +180,9 @@ export default {
             machine, while its title now offers 20% incline, 12 mph and “300-400LB” capacity. The
             reviews and questions under a listing like that may refer to a different machine from the
             one you would receive. Check the model name, the photographs and the specifications
-            against each other, and read reviews for the date they were written.
+            against each other, and read reviews for the date they were written. Amazon listings for
+            <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> show a related problem: the same machine under several listings at
+            different prices, with figures that disagree from one listing to the next.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Taller-user claims on a 51-inch belt</h3>
           <p>

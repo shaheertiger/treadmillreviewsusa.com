@@ -56,7 +56,7 @@ export default {
             <li><strong>810:</strong> $899 at Schwinn and on Amazon. 20 x 55 in., 10 mph, 10% incline, 275 lb,
             16 programs.</li>
             <li><strong>SFT4.3:</strong> $799 at Schwinn ($100 off its $899 regular price, ends 29 Nov), $799
-            on Amazon. 20 x 60 in., 12 mph, 12% incline, 325 lb.</li>
+            on Amazon. 20 x 60 in., 12 mph, <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% incline</a>, 325 lb.</li>
             <li><strong>815:</strong> $934 at Schwinn ($165 off its $1,099 regular price, ends 29 Nov),
             $899.99 on Amazon. Same deck as the SFT4.3, with eight programs.</li>
             <li><strong>Amazon only:</strong> SFT3.1 at $399.99 and SFT3.5 at $499.99, both on a smaller
@@ -176,7 +176,7 @@ export default {
           <p>
             For most buyers that makes the SFT4.3 the Schwinn to buy, and the 810 the hardest to justify at
             $899 unless you specifically want its lighter frame or its 16 programs. Runners who want more than
-            12% incline or a 22-inch deck should look beyond Schwinn; the brand comparison below shows where.
+            12% incline or a <a href="/best-wide-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>22-inch deck</a> should look beyond Schwinn; the brand comparison below shows where.
           </p>`,
     },
     {
@@ -288,7 +288,7 @@ export default {
             The 10-year frame and motor term is fair at this price. The short part is everything else. Console
             boards and motor controllers are among the parts that fail on budget treadmills, and from year two
             on a Schwinn those are your cost, parts and labour. That is the main thing the extra money for a
-            Bowflex T6 or Horizon 7.0 AT buys: three years of parts cover instead of one.
+            <a href="/bowflex-t6-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Bowflex T6</a> or Horizon 7.0 AT buys: three years of parts cover instead of one.
           </p>
           <p>
             We found no extended protection plan offered on Schwinn’s treadmill pages on 29 November, so there
@@ -387,14 +387,14 @@ export default {
             </tbody>
           </table></div>
           <ul>
-            <li><strong>Around $800:</strong> the SFT4.3 and Horizon T202 line up almost figure for figure on deck,
+            <li><strong>Around $800:</strong> the SFT4.3 and <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon T202</a> line up almost figure for figure on deck,
             speed, incline, weight limit and console layout, at the same price. The difference is the warranty:
             our T202 review gives it a lifetime frame and motor warranty against the Schwinn’s 10 years, with
             one year of parts and labour on both.</li>
             <li><strong>Around $900:</strong> this is where the 810 looks weakest. For the same $899, Bowflex’s
             T6 (on sale until 29 November) has a 60-inch path, 12 mph, 15 incline levels, a 325 lb limit and,
             per Bowflex on 24 November, lifetime frame and motor with three years of parts. Sole’s F50 at
-            $899.99 matches the 810’s deck and speed with a brushless motor and a lifetime frame and motor
+            $899.99 matches the 810’s deck and speed with a <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a> and a lifetime frame and motor
             warranty on Sole’s pages.</li>
             <li><strong>Around $935:</strong> the 815 and the Horizon 7.0 AT were within a dollar of each other
             on the day, and the Horizon offers 15% incline and three years of parts cover against 12% and one
@@ -473,7 +473,7 @@ export default {
             Used Schwinns are common, including the older 830 and 870, which Schwinn no longer sells. Two things
             should cap what you pay. First, the warranty: Schwinn’s help centre ties registration to proof of
             purchase, so assume a second-hand machine comes with no cover. Second, a new SFT4.1 at $590 on Amazon
-            or an SFT4.3 at $799 sets a low ceiling, with a fresh 10-year frame and motor warranty in your name.
+            or an SFT4.3 at $799 sets a <a href="/best-treadmills-for-low-ceilings/" class="text-[#0F62FE] font-medium" data-autolink>low ceiling</a>, with a fresh 10-year frame and motor warranty in your name.
           </p>
           <p>
             A used 810 is worth paying for only well below its $899 new price, given the one-year electronics

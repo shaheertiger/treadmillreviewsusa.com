@@ -195,7 +195,7 @@ export default {
             guide to <a href="/buying-a-treadmill-on-amazon/" class="text-[#0F62FE] font-medium">buying a treadmill on Amazon</a>
             explains what to look for in the buy box, and our
             <a href="/walmart-treadmills/" class="text-[#0F62FE] font-medium">Walmart treadmills</a> guide
-            covers marketplace sellers there. <a href="/famistar-treadmill/" class="text-[#0F62FE] font-medium">Famistar</a> is a similar case on Walmart, with listings that contradict themselves on motors, weight limits and even the warranty.
+            covers marketplace sellers there. <a href="/famistar-treadmill/" class="text-[#0F62FE] font-medium">Famistar</a> is a similar case on Walmart, with listings that contradict themselves on motors, weight limits and even the warranty. <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> on Amazon show the same pattern, with one machine sold under several listings at different prices.
           </p>`,
     },
     {
