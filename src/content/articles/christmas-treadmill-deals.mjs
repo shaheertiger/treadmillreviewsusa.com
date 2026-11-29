@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Christmas 2026',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-28',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.1k',
   h1: ['Christmas', 'Treadmill Deals 2026'],
   standfirst:
@@ -257,7 +257,7 @@ export default {
             fitness.
           </p>
           <ul>
-            <li><strong>It arrives as a parcel and arrives assembled.</strong> The Z1 and Strol 2E Pro listings describe ready-to-use pads weighing about 50 lb and 44 lb, which one adult can carry and slide under a bed or sofa.</li>
+            <li><strong>It arrives as a parcel and arrives assembled.</strong> The Z1 and Strol 2E Pro listings describe ready-to-use pads weighing about 50 lb and 44 lb, which one adult can carry and slide under a bed or sofa. Our list of <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a> adds folding treadmills that need no build either.</li>
             <li><strong>It does not need a dedicated room.</strong> A treadmill like the Horizon 7.0 AT is 76 inches long set up and still 44 by 35 by 68 inches folded, per Horizon. That is a piece of furniture, and the recipient has to agree to live with it.</li>
             <li><strong>It is cheaper to be wrong about.</strong> A pad around $180 to $265 that goes unused is a smaller loss than a $1,000 treadmill, and returning a parcel is simpler than booking a freight collection.</li>
           </ul>

@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.2k',
   h1: ['How Much Does a', 'Commercial Treadmill Cost?'],
   standfirst: `A new full-commercial gym treadmill listed at roughly $9,000 to $14,000 at US dealers in November 2026, and a remanufactured one from about $2,500 to $4,000. Here is what each brand charges, where the light-commercial and used prices fall, and what delivery, service and leasing add.`,
@@ -50,7 +50,8 @@ export default {
             <li><strong>Commercial machines sold to homes:</strong> Life Fitness's own consumer store
             listed new "outlet" Integrity treadmills at $5,940 and $7,183, depending on console (checked
             November 2026). Its home models are priced console by console in our
-            <a href="/how-much-does-a-life-fitness-treadmill-cost/" class="text-[#0F62FE] font-medium">Life Fitness treadmill cost</a> guide.</li>
+            <a href="/how-much-does-a-life-fitness-treadmill-cost/" class="text-[#0F62FE] font-medium">Life Fitness treadmill cost</a> guide. Spirit lists no price for its CT commercial models; our guide to
+            <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> has the dealer prices we found.</li>
             <li><strong>Remanufactured belt treadmills:</strong> a <a href="/precor-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Precor TRM</a> 835 from $2,495 and a Matrix
             T3x at $3,799 at US resellers (checked November 2026). Slat-belt machines cost more: a
             remanufactured Woodway 4Front was $9,599.</li>
@@ -128,7 +129,8 @@ export default {
             load either said "call for pricing" or were remanufactured stock. If you need a new price from
             either, ask an authorised dealer and get the quote in writing with delivery, installation and
             warranty spelled out; the next section explains why that quote may differ from anything you
-            see online.
+            see online. If you already own a Precor, our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> covers the faults club models
+            report.
           </p>`,
     },
     {

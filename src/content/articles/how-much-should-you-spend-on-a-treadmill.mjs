@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'How Much Should You Spend?',
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '4.9k',
   h1: ['How Much Should You', 'Spend on a Treadmill?'],
   standfirst:
@@ -178,7 +178,8 @@ export default {
           <p>
             <strong>The serious runner.</strong> Thirty-plus miles a week, or two runners in the
             house, or over 6'2". <strong>$1,800-$2,800.</strong> Deck width, frame mass and motor
-            margin all start to matter within your ownership window.
+            margin all start to matter within your ownership window. Our guide to
+            <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> shows what one heavy-duty brand charges at this level.
           </p>
           <p>
             <strong>The high-capacity or multi-user household.</strong> Over 250 lbs, or three-plus
@@ -235,7 +236,7 @@ export default {
             the start rather than appearing in month two. Our
             <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">subscription guide</a>
             covers what each console does unpaid, and our guide to <a href="/how-much-does-an-xterra-treadmill-cost/" class="text-[#0F62FE] font-medium">what XTERRA treadmills cost</a> covers
-            one brand with no membership at all.
+            one brand with no membership at all, and our guide to <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a> covers another.
           </p>`,
     },
     {

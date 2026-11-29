@@ -11,8 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 24, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-24',
+  modified: '2026-11-29',
   socialProof: '1.2k',
   h1: ['Bowflex Treadmill', 'Black Friday Deals 2026'],
   standfirst:
@@ -63,7 +64,8 @@ export default {
           </ul>
           <p>
             For every model’s price outside sale weeks, see
-            ${A('/how-much-does-a-bowflex-treadmill-cost/', 'how much a Bowflex treadmill costs')}; for deals
+            ${A('/how-much-does-a-bowflex-treadmill-cost/', 'how much a Bowflex treadmill costs')}, and for
+            sister brand Schwinn, <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a>; for deals
             across every brand, our ${A('/treadmill-black-friday-deals/', 'Black Friday treadmill deals')}
             guide.
           </p>`,

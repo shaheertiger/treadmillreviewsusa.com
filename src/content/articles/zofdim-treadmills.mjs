@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.1k',
   h1: ['Zofdim Treadmill:', 'What We Could Confirm'],
   standfirst:

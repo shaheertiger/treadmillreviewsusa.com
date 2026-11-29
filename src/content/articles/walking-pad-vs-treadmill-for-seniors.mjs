@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-23',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.1k',
   h1: ['Walking Pad vs Treadmill', 'for Seniors: Which Is Safer?'],
   standfirst:
@@ -285,7 +285,8 @@ export default {
           <p>
             Delivery matters too. A walking pad arrives as a parcel. A treadmill arrives heavier, sometimes
             by freight to the kerb, and needs assembling. Paying for in-home delivery and assembly is often
-            worth it for an older buyer living alone.
+            worth it for an older buyer living alone, and our list of <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a>
+            avoids the build altogether.
           </p>`,
     },
     {

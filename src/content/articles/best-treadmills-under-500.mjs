@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills Under $500',
   kicker: "Buyer's Guide",
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '6.2k',
   h1: ['Best Treadmills', 'Under $500'],
   standfirst:

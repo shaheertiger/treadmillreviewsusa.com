@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.4k',
   h1: ['Treadmill Shuts Off', 'by Itself?'],
   standfirst:
@@ -160,7 +160,7 @@ export default {
           <p>
             <strong>Idle and sleep timers.</strong> Many machines power the console down or end the
             session after a period of inactivity. If you paused to stretch or answer the door and
-            came back to a <a href="/treadmill-console-not-working/" class="text-[#0F62FE] font-medium" data-autolink>dead console</a>, that is a timer, not a fault. LifeSpan desk treadmills go further: Intelli-Guard stops the belt when it does not count steps, as our <a href="/lifespan-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LifeSpan treadmill troubleshooting</a> guide explains.
+            came back to a <a href="/treadmill-console-not-working/" class="text-[#0F62FE] font-medium" data-autolink>dead console</a>, that is a timer, not a fault. LifeSpan desk treadmills go further: Intelli-Guard stops the belt when it does not count steps, as our <a href="/lifespan-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LifeSpan treadmill troubleshooting</a> guide explains. A Precor&rsquo;s Auto Stop ends the session after two minutes with nobody on the belt, one of the timers in our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a>.
           </p>
           <p>
             <strong>Heart-rate programs.</strong> On machines with heart-rate-controlled workouts,

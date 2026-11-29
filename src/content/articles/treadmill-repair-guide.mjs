@@ -6,7 +6,7 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-08',
   socialProof: '2.2k',
   h1: ['Treadmill Repair Guide:', 'What to Fix Yourself, What to Pay For'],
@@ -189,7 +189,8 @@ export default {
             <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>
             works through each symptom in more detail, and the brand-specific guides on the site
             cover console behaviour that differs by manufacturer. Our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a>,
-            for example, sets out what each Stride error code from E00 to E09 means.
+            for example, sets out what each Stride error code from E00 to E09 means, and our
+            <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> covers the reset switch, status light and error log on Precor machines.
           </p>`,
     },
     {
@@ -601,5 +602,5 @@ export default {
             <a href="/treadmill-warranty-guide/" class="text-[#5AA9FF] font-bold no-underline">warranty guide</a>
             explains what is usually covered.`,
   ],
-  modified: '2026-11-28',
+  modified: '2026-11-29',
 };

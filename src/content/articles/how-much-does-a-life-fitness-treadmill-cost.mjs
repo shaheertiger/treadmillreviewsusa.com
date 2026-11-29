@@ -11,8 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 27, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-27',
+  modified: '2026-11-29',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Life Fitness Treadmill Cost?'],
   standfirst:
@@ -268,7 +269,9 @@ export default {
             For gym buyers, Life Fitness’s commercial treadmills are quoted by dealers rather than listed online. Our
             ${A('/how-much-does-a-commercial-treadmill-cost/', 'commercial treadmill cost guide')} has dated prices for
             club models from Life Fitness and its rivals, and our
-            ${A('/how-much-does-a-precor-treadmill-cost/', 'Precor price guide')} covers its closest competitor.
+            ${A('/how-much-does-a-precor-treadmill-cost/', 'Precor price guide')} covers its closest competitor. Spirit’s CT
+            commercial line has no price on Spirit’s site, but dealer Abt lists two models, as our guide to
+            <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> shows.
           </p>`,
     },
     {

@@ -6,9 +6,9 @@ export default {
   kicker: 'Where to Buy',
   breadcrumb: { name: 'By Price', url: '/price/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.4k',
   h1: ['Treadmill Return Policies', 'and Restocking Fees'],
   standfirst:
@@ -67,7 +67,8 @@ export default {
             There is also the question of use. A treadmill that has been assembled and run is no
             longer new in the way an unopened box is, and sellers price that in. Some draw a firm
             line between unopened and opened returns; others accept assembled machines but charge
-            more for them.
+            more for them. If you would rather skip the build, our list of <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a>
+            picks seven machines whose listings say no assembly is needed.
           </p>
           <p>
             The practical consequence is that the return policy should be part of the purchase

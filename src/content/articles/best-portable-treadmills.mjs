@@ -6,7 +6,7 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-18',
   socialProof: '2.2k',
   h1: ['Best Portable Treadmills', 'Sorted by How They Move'],
@@ -464,7 +464,8 @@ export default {
             also restrict exercise equipment or set quiet hours, and it is better to know before the box
             arrives. Our guide to
             <a href="/best-treadmills-for-apartments/" class="text-[#0F62FE] font-medium">treadmills for apartments</a>
-            covers delivery, footprint and noise for full-size machines.
+            covers delivery, footprint and noise for full-size machines, and our list of
+            <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a> covers folders and pads you can use without a build.
           </p>`,
     },
     {
@@ -748,5 +749,5 @@ export default {
             will travel, not by the word on the listing. Before the first move, read our guide to
             <a href="/how-to-move-a-treadmill/" class="text-[#5AA9FF] font-bold no-underline">moving a treadmill</a>.`,
   ],
-  modified: '2026-11-28',
+  modified: '2026-11-29',
 };

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.4k',
   h1: ['Landice Treadmills:', 'Models, Warranty and Where to Buy'],
   standfirst:
@@ -135,7 +135,8 @@ export default {
             Landice's machines are sold through its dealers and its own store, not on Amazon, so the
             cards below show the nearest Amazon alternatives to the L7, L8 and M2 Genesis: the
             non-folding <a href="/sole-tt8-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole TT8</a>, the Spirit XT485, whose warranty comes closest to Landice's, and the
-            folding NordicTrack Commercial 2450. None is a Landice, and each card says what it gives up.
+            folding NordicTrack Commercial 2450. None is a Landice, and each card says what it gives up. The XT485 was $2,649 on Amazon on
+            29 November 2026; our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> lists every Spirit model.
           </p>`,
     },
     {

@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Bowflex T6 Treadmill',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.9k',
   h1: ['Bowflex T6', 'Treadmill Review'],
   standfirst:
@@ -100,6 +100,7 @@ export default {
             The ownership has changed, and it is worth knowing why. BowFlex, Inc. — the company
             formerly called Nautilus, Inc. — filed for Chapter 11 in March 2024. Johnson Health
             Tech bought the BowFlex, Schwinn and JRNY brands, and the sale closed in April 2024.
+            Schwinn’s folders are priced in our guide to <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a>.
             Johnson Health Tech also owns Horizon, whose
             <a href="/horizon-t101-treadmill/" class="text-[#0F62FE] font-medium">T101</a>
             is a long-standing budget recommendation, and

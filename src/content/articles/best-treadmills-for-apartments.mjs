@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Best Treadmills for Apartments',
   kicker: "Buyer's Guide",
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '3.6k',
   h1: ['Best Treadmills for', 'Apartments'],
   standfirst:
@@ -131,7 +131,7 @@ export default {
             all. A <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> — a low, deck-only machine with no upright or handrails — solves
             the apartment problem almost completely: it arrives in a box one person can carry up
             stairs, it slides under a bed or sofa, it weighs 60 to 90 lbs rather than 250, and it
-            puts far less energy into the floor. Our <a href="/best-portable-treadmills/" class="text-[#0F62FE] font-medium">best portable treadmills</a> sort six machines by checked weight, led by the 51 lb WalkingPad Z1.
+            puts far less energy into the floor. Our <a href="/best-portable-treadmills/" class="text-[#0F62FE] font-medium">best portable treadmills</a> sort six machines by checked weight, led by the 51 lb WalkingPad Z1. If you want a full treadmill without the build, our list of <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a> includes folders as well as pads.
           </p>
           <p>
             The trade is real and worth stating plainly. Walking pads top out around 4 mph, have

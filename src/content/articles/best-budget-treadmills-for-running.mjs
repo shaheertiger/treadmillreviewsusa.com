@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   h1: ['Best Budget Treadmills', 'for Running'],
   standfirst:
     'The best low-cost treadmill for running is the Horizon T101 Connect: a 20 by 55-inch running area, 10 mph and a lifetime motor warranty for about $777 on Amazon. Under $800 there are only a handful of machines you can genuinely run on; here are six, and why most cheap treadmills are walking machines.',
@@ -100,7 +100,7 @@ export default {
             from brands that sell mainly on Amazon (THERUN, BORGUSI and ATEEDGE). The Amazon-first brands give
             you more listed speed, incline and capacity for the money; the established brands give you
             published warranty terms, a parts network and a specification you can check against a second
-            source. Which matters more depends on how many miles you plan to put on it. Our <a href="/therun-treadmills/" class="text-[#0F62FE] font-medium">THERUN brand guide</a> shows the trade-off in one range: six models up to $800, each with a one-year warranty, and listings that sometimes contradict their own capacity figures.
+            source. Which matters more depends on how many miles you plan to put on it. Our <a href="/therun-treadmills/" class="text-[#0F62FE] font-medium">THERUN brand guide</a> shows the trade-off in one range: six models up to $800, each with a one-year warranty, and listings that sometimes contradict their own capacity figures. Schwinn is another established name, priced model by model in our guide to <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a>.
           </p>`,
     },
     {

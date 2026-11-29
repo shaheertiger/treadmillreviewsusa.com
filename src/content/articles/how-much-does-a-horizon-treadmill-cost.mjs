@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-23',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Horizon Treadmill Cost?'],
   standfirst:
@@ -206,7 +206,8 @@ export default {
           <p>
             For the Sole side of that comparison, model by model, see
             ${A('/how-much-does-a-sole-treadmill-cost/', 'how much a Sole treadmill costs')}; for a lower-priced
-            brand, see our guide to <a href="/how-much-does-an-xterra-treadmill-cost/" class="text-[#0F62FE] font-medium">XTERRA treadmill prices</a>.
+            brand, see our guide to <a href="/how-much-does-an-xterra-treadmill-cost/" class="text-[#0F62FE] font-medium">XTERRA treadmill prices</a>. For a
+            heavier-duty brand sold through Amazon and dealers, see our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a>.
           </p>`,
     },
     {

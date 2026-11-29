@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.3k',
   h1: ['How Do You Turn On', 'a Treadmill?'],
   standfirst:
@@ -75,7 +75,8 @@ export default {
             panel and the motor. A power strip, a multi-way adapter or a long, thin extension cord
             adds resistance and heat. At best the machine behaves erratically; at worst the strip
             overheats or trips. Many manufacturers' manuals say plainly not to use an extension
-            cord, and some specify a dedicated circuit. Check what yours says, and whether it
+            cord, and some specify a dedicated circuit (Precor asks for a dedicated 20-amp circuit, as our
+            <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> explains). Check what yours says, and whether it
             recommends or prohibits a <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium" data-autolink>surge protector</a>, which manuals differ on. If yours allows one, our list of the <a href="/best-surge-protectors-for-treadmills/" class="text-[#0F62FE] font-medium">best surge protectors for treadmills</a> matches each pick to a kind of plug and a kind of manual.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Checks worth doing at the outlet</h3>

@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.1k',
   h1: ['How Much Does a', 'NordicTrack Treadmill Cost?'],
   standfirst: `Most NordicTrack treadmills sell for $1,599 to $2,999 this Black Friday, against list prices of $1,999 to $4,299, and the touchscreen models add an iFIT Pro membership at $39 a month or $396 a year. Here is every current model, the real three- and five-year cost, and where each is cheapest.`,
@@ -61,7 +61,7 @@ export default {
             treadmill rather than one brand, our guide to
             <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a treadmill costs</a>
             puts NordicTrack in context against walking pads, budget folders and commercial gym
-            machines.
+            machines. For a heavier-duty brand sold through Amazon and dealers, see our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a>.
           </p>`,
     },
     {

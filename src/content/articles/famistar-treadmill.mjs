@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.3k',
   h1: ['Famistar Treadmill:', 'Models, Claims and Warranty'],
   standfirst:

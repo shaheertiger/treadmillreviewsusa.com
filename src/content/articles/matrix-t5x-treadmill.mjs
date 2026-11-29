@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Matrix T5x Treadmill',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.1k',
   h1: ['Matrix T5x', 'Treadmill Review'],
   standfirst:
@@ -66,7 +66,7 @@ export default {
             and it is a sound buy at that price if it comes with a written warranty and your room
             has a dedicated 20-amp circuit.</strong> It is a club machine from Matrix, the commercial
             and premium-home brand of Johnson Health Tech, with a 5.0 HP AC drive, incline to 15% and
-            a 60-inch running length. A remanufactured club machine like this usually costs about $2,500 to $4,000, as our <a href="/how-much-does-a-commercial-treadmill-cost/" class="text-[#0F62FE] font-medium">guide to commercial treadmill prices</a> shows.
+            a 60-inch running length. A remanufactured club machine like this usually costs about $2,500 to $4,000, as our <a href="/how-much-does-a-commercial-treadmill-cost/" class="text-[#0F62FE] font-medium">guide to commercial treadmill prices</a> shows. Club Precor treadmills have the same 20-amp rule, and our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> explains why a shared circuit is the first thing to rule out.
           </p>
           <p>
             Beyond those figures, care is needed. The T5x name has covered more than one generation —

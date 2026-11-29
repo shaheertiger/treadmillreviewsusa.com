@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.8k',
   h1: ['Treadmill Speed Sensor', 'Not Working? Symptoms, Tests and Fixes'],
   standfirst:
@@ -181,7 +181,8 @@ export default {
             manual says the code relates to speed, speed sensing, "no RPM" or a similar phrase,
             the checks on this page apply. If it does not, work through the general sequence in our
             <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>
-            before assuming the sensor is the problem.
+            before assuming the sensor is the problem. On a club Precor, the error log records each fault with
+            the mileage it happened at, as our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> explains.
           </p>
           <p>
             Note the exact code, how long after start it appeared, and whether the belt moved at

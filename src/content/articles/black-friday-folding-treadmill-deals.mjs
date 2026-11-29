@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-28',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.4k',
   h1: ['Black Friday', 'Folding Treadmill Deals 2026'],
   standfirst:
@@ -242,7 +242,8 @@ export default {
             and assembly. If you live up two flights of stairs, a cheaper price with kerbside delivery
             can cost more in the end than a dearer one carried in and built. Our
             <a href="/treadmill-delivery-guide/" class="text-[#0F62FE] font-medium">treadmill delivery guide</a>
-            explains the tiers.
+            explains the tiers. If you would rather not build one at all, see our picks of
+            <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a>.
           </p>`,
     },
     {

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Cyber Monday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-27',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.2k',
   h1: ['Cyber Monday', 'Walking Pad Deals 2026'],
   standfirst:
@@ -198,7 +198,8 @@ export default {
             business days and then take about 3 to 5 business days to ship, and UREVO’s FAQ gives 5 to 7 working days once a
             tracking number is issued. A pad ordered on 30 November should arrive well before Christmas from either; check
             the delivery date on the listing to be sure. Full-size treadmills are different, as our
-            <a href="/cyber-monday-treadmill-deals/" class="${a}">Cyber Monday treadmill deals</a> page explains.
+            <a href="/cyber-monday-treadmill-deals/" class="${a}">Cyber Monday treadmill deals</a> page explains. If you want a folder that skips the build, see our picks of
+            <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a>.
           </p>`,
     },
     {

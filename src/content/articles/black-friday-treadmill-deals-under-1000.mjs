@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-28',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.1k',
   h1: ['Black Friday Treadmill Deals', 'Under $1,000'],
   standfirst:
@@ -106,7 +106,8 @@ export default {
             Black Friday banner that measures its saving from $2,100 or $1,799.99 will show a large
             percentage on a price that may not have moved at all. Our
             <a href="/nordictrack-black-friday-deals/" class="text-[#0F62FE] font-medium">NordicTrack Black Friday guide</a>
-            follows the whole NordicTrack range through the sale.
+            follows the whole NordicTrack range through the sale. Schwinn’s store showed the 815 at $934
+            against a $1,099 regular price; our guide to <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a> has the rest of the range.
           </p>
           <p>
             <strong>Then apply the band.</strong> On a machine that normally sells for $1,099, a

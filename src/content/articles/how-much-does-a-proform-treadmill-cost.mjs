@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-22',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.1k',
   h1: ['How Much Does a', 'ProForm Treadmill Cost?'],
   standfirst:
@@ -123,7 +123,8 @@ export default {
             against a subscription-free machine: Sole&rsquo;s <a href="/sole-f63-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F63</a> is $1,099.99 with no membership, as our
             <a href="/how-much-does-a-sole-treadmill-cost/" class="text-[#0F62FE] font-medium">Sole price guide</a>
             shows. XTERRA&rsquo;s XF Connect app is free with the treadmill too, as our guide to
-            <a href="/how-much-does-an-xterra-treadmill-cost/" class="text-[#0F62FE] font-medium">what XTERRA treadmills cost</a> explains.
+            <a href="/how-much-does-an-xterra-treadmill-cost/" class="text-[#0F62FE] font-medium">what XTERRA treadmills cost</a> explains. No Schwinn needs a subscription either, as our guide to
+            <a href="/how-much-does-a-schwinn-treadmill-cost/" class="text-[#0F62FE] font-medium">what Schwinn treadmills cost</a> shows.
           </p>`,
     },
     {

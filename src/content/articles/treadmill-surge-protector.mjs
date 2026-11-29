@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treadmill Surge Protector',
   kicker: 'Setup',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.9k',
   h1: ['Do You Need a Surge', 'Protector for a Treadmill?'],
   standfirst:
@@ -66,7 +66,8 @@ export default {
             That said, some instructions turn up again and again. Most manuals tell you to plug
             the treadmill directly into a properly grounded outlet of the correct type. Many
             recommend or require a dedicated circuit — one that serves the treadmill and nothing
-            else — often specifying 15 or 20 amps depending on the machine. Most warn against
+            else — often specifying 15 or 20 amps depending on the machine (Precor, for example, requires a dedicated
+            20-amp circuit, as our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> explains). Most warn against
             extension cords, and many against adapters that defeat the grounding pin. That grounding path also matters for static, since a frame that is not grounded cannot drain charge to earth; see our guide to <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>.
           </p>
           <p>

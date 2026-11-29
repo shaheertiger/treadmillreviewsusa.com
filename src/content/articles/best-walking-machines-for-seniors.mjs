@@ -18,9 +18,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-17',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   h1: ['Best Walking Machines', 'for Seniors'],
   standfirst:
     'The best walking machine for an older person depends less on the machine than on the walker: how steady they are, how high they can step and whether they need something to hold. Here are six machines across four types, from a full-rail treadmill to a seated stepper, and a simple table for choosing between them.',
@@ -442,7 +442,8 @@ export default {
             ships by freight with curbside service only, and that any assembly service you add is not
             run by Sole. For an older buyer living alone, that means the box stops at the kerb or the
             garage unless someone is there to carry it in. Arrange two people for the day it arrives, or
-            pay for an in-home delivery and assembly service and check what it includes.
+            pay for an in-home delivery and assembly service and check what it includes. To skip the build
+            altogether, our list of <a href="/best-no-assembly-treadmills/" class="text-[#0F62FE] font-medium">treadmills that arrive fully assembled</a> covers machines whose listings say no assembly is needed.
           </p>
           <p>
             <strong>Build it, then check it.</strong> Whoever builds the machine should leave it on a

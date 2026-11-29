@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Best Treadmills for Heavy People',
   kicker: "Buyer's Guide",
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '3.4k',
   h1: ['Best Treadmills for', 'Heavy People'],
   standfirst:
@@ -125,7 +125,8 @@ export default {
             <a href="/cybex-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Cybex</a> club treadmill, stands in for Life Fitness's Platinum Club Series, which is sold
             through dealers rather than on Amazon US. Our recommendations assume
             the 50 to 75 lb margin described above, and each entry says who we would and would
-            not put on the machine.
+            not put on the machine. Spirit’s XT485 and XT685 are rated to 425 lb; our guide to
+            <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> lists what each costs.
           </p>`,
     },
     {

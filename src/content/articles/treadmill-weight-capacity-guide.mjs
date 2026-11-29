@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Treadmill Weight Capacity Guide',
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '2.4k',
   h1: ['Treadmill Weight Capacity:', 'What Limit Do You Need?'],
   standfirst:
@@ -152,7 +152,8 @@ export default {
             <strong>Heavy-duty and light-commercial: typically 350 to 400 lb and above.</strong>
             Machines built around a heavier user or harder use — larger rollers, thicker decks,
             stronger motors and frames that weigh a great deal assembled. Commercial gym
-            treadmills commonly sit at the top of this band or beyond it.
+            treadmills commonly sit at the top of this band or beyond it. Spirit’s XT485 and XT685, rated to
+            425 lb, are priced in our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a>.
           </p>
           <p>
             What the tiers tell you is where to start looking. What they do not tell you is

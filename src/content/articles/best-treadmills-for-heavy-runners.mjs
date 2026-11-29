@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-24',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.2k',
   h1: ['Best Treadmills for Heavy Runners', '350 lb+ Capacity at 12 mph'],
   standfirst:
@@ -102,7 +102,7 @@ export default {
             whether the maker will still be shipping parts in eight years, matters more for this buyer
             than for any other. The sixth, ATEEDGE, is here because it is the only listing under $600 that
             states both 400 lb and 12 mph, and the card explains why that is not the same as being a
-            running treadmill. At the premium end, <a href="/true-fitness-treadmills/" class="text-[#0F62FE] font-medium">TRUE’s Performance treadmills</a> pair a 60-inch deck with a 350 lb rating.
+            running treadmill. At the premium end, <a href="/true-fitness-treadmills/" class="text-[#0F62FE] font-medium">TRUE’s Performance treadmills</a> pair a 60-inch deck with a 350 lb rating. Our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> prices the XT range at Spirit, Amazon and Abt.
           </p>`,
     },
     {

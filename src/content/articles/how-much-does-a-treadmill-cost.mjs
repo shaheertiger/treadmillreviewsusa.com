@@ -350,7 +350,8 @@ export default {
             every Sunny model on its store and Amazon, and our
             <a href="/how-much-does-a-urevo-walking-pad-cost/" class="text-[#0F62FE] font-medium">UREVO walking pad cost</a> guide does the same for UREVO’s
             pads; at the top, our <a href="/how-much-does-a-life-fitness-treadmill-cost/" class="text-[#0F62FE] font-medium">Life Fitness treadmill cost</a>
-            guide has every console of the F3, T3, Run CX and Club Series+.
+            guide has every console of the F3, T3, Run CX and Club Series+, and our guide to
+            <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> prices the XT range at Spirit, Amazon and Abt.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
