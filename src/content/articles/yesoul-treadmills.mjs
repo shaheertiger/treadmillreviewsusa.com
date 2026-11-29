@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 29, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-29',
   socialProof: '1.3k',
   h1: ['Yesoul Treadmill Review:', 'The T3S Plus and T5 Series'],
   standfirst:
@@ -336,6 +336,47 @@ export default {
             <li><strong>T5 Max ($1,599.99):</strong> adds a 21.5-inch touchscreen with native apps and streaming, and an AI camera for form cues with a physical shutter.</li>
             <li><strong>T5 Ultra ($1,799.99):</strong> adds a -3% decline, with the deck physically tilting downhill, and a built-in fan.</li>
           </ul>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">T5 Plus vs T5 Max vs T5 Ultra, spec by spec</h3>
+          <p>
+            The table below is taken from the "Compare T5 models" table on Yesoul’s own product pages, read on
+            29 November 2026. Every figure is Yesoul’s; we have not added any from other sources. Rows where all
+            three agree are grouped at the bottom, because that is most of the table.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="${TH}">Spec (Yesoul, 29 Nov 2026)</th><th class="${TH}">T5 Plus</th><th class="${TH}">T5 Max</th><th class="${TH}">T5 Ultra</th></tr>
+            </thead>
+            <tbody>
+              ${row(['Price at Yesoul (stated price)', '$1,399.99 ($1,899.99)', '$1,599.99 ($2,099.99)', '$1,799.99 ($2,299.99)'])}
+              ${row(['Display', '21.5 in. 1080p swivel screen, not touch', '21.5 in. 1080p swivel touchscreen', '21.5 in. 1080p swivel touchscreen'])}
+              ${row(['How you get content on it', 'Wired phone mirroring only (Android needs DisplayPort)', 'Built-in streaming apps (YouTube, Netflix and others) plus wireless mirroring and AirPlay', 'As T5 Max'])}
+              ${row(['Grade range', 'Up to 30% incline', 'Up to 30% incline', '-3% decline to 30% incline'])}
+              ${row(['Camera', 'None listed', '4MP camera with physical privacy shutter', '4MP camera with physical privacy shutter'])}
+              ${row(['Fan', 'None listed', 'None listed', 'Built-in high-speed fan'])}
+              ${row(['Extra Yesoul lists', 'Phone charging', 'Camera', 'Camera and adjustable fan'])}
+              ${row(['Weight (product / boxed)', '221.6 lb / 261.2 lb', '221.6 lb / 261.2 lb', '222.7 lb / 264.6 lb'])}
+              <tr><td class="${TD}">Same on all three</td><td class="${TD}" colspan="3">Motor 4.5 HP peak (2.0 HP continuous per Yesoul’s FAQ), 0.5–12.4 mph, 20 x 60 in. deck, 11.02 in. deck height, 350 lb, 8-point cushioning, 2.1-channel audio with subwoofer, Bluetooth for headphones and chest straps, removable side handrails, manual vertical fold with hydraulic soft drop, 110V</td></tr>
+              <tr><td class="${TD}">Footprint (all three)</td><td class="${TD}" colspan="3">72.05 x 33.46 x 70.71 in. open; 40.75 in. long folded</td></tr>
+              <tr><td class="${TD}">Warranty (all three)</td><td class="${TD}" colspan="3">Frame 5 years, motor 3 years, parts 12 months, labour 12 months</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">T5 Plus vs T5 Max: is the $200 worth it?</h3>
+          <p>
+            This is the comparison most T5 shoppers get stuck on, and the table makes the answer simpler than the
+            marketing does. The machine under you is the same: same motor, same deck, same 30% incline, same
+            speed range, same 350 lb rating, same weight to the pound and the same warranty. The $200 buys the
+            console. On the Plus, the screen is a display for your phone: it shows what the phone sends over a
+            cable, and Yesoul notes that some apps restrict video playback over that connection. On the Max, the
+            screen is a touchscreen tablet with its own streaming apps, wireless mirroring and AirPlay, and it adds
+            the camera.
+          </p>
+          <p>
+            Choose the Plus if you already train with a phone or tablet app you like, and you are happy to plug it
+            in each time. Choose the Max if you want to walk up, tap the screen and start Netflix or a Yesoul
+            workout without a cable, or if an app you use blocks wired mirroring. Neither is the better treadmill;
+            one has a better built-in screen. The Ultra’s extra $200 over the Max is only worth paying for the -3%
+            decline and the fan. If you live somewhere flat and train in a cool room, skip it.
+          </p>
           <p>
             <strong>A 30% incline is rare.</strong> Most home treadmills top out at 12 to 15%; only incline
             trainers such as NordicTrack’s X series go higher. Steep incline lets you raise your heart rate at a
@@ -382,8 +423,10 @@ export default {
             on parts and labour, according to Yesoul’s specification page, with the same five, three and one-year
             split in Sole’s comparison page. The home trial is 30 days from delivery, but a non-quality
             return carries a $300 return shipping fee, and paid delivery and installation fees are not refunded.
-            Keep the box and internal packaging until you are sure. If the T5’s price drops within 30 days of your
-            order, Yesoul says it will refund the difference on request.
+            Keep the box and internal packaging until you are sure. Yesoul’s T5 policy page confirmed the $300
+            change-of-mind return fee on 29 November 2026. Yesoul also runs a price-drop refund: its Black Friday
+            policy covers purchases from its own US store between 5 November 2026 and 3 January 2027, and refunds
+            the difference on request if the price falls again in that window.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Delivery and assembly</h3>
           <p>
@@ -463,6 +506,144 @@ export default {
           </p>`,
     },
     {
+      id: 'cyber-monday',
+      heading: 'Yesoul Cyber Monday Prices: What Changed by 29 November',
+      html: `          <p>
+            <strong>On 29 November 2026, the day before Cyber Monday, the T5 Plus, Max and Ultra were the same
+            $1,399.99, $1,599.99 and $1,799.99 at Yesoul that they were on 5 November, and the T3S Plus was $799.99 at
+            both Yesoul and Amazon.</strong> What changed are the extras: a $100-off code on the T3S Plus, a free
+            chest strap with any T5, and a price-drop refund that runs into January. Yesoul’s US store
+            (yesoulfitness.com), which would not load for us on 23 November, was reachable again on 29 November, and
+            its banner said the sale ends on 30 November.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead><tr><th class="${TH}">Model</th><th class="${TH}">5 Nov 2026 (Yesoul)</th><th class="${TH}">23 Nov 2026 (Amazon)</th><th class="${TH}">29 Nov 2026 (Yesoul)</th><th class="${TH}">29 Nov 2026 (Amazon)</th></tr></thead>
+            <tbody>
+              ${row(['T3S Plus', '$799.99', '$799.99', '$799.99, plus a $100-off BFCM code shown on the page', '$799.99'])}
+              ${row(['T5 Plus', '$1,399.99', 'Not on Amazon', '$1,399.99 + free chest strap', 'Not on Amazon'])}
+              ${row(['T5 Max', '$1,599.99', 'Not on Amazon', '$1,599.99 + free chest strap', 'Not on Amazon'])}
+              ${row(['T5 Ultra', '$1,799.99', 'Not on Amazon', '$1,799.99 + free chest strap', 'Not on Amazon'])}
+              ${row(['W2 walking pad', '$179.99, sold out', 'Not checked', '$299.99 ($499.99 stated), in stock', 'Not found'])}
+              ${row(['Yesoul Treadmill for Seniors (handrail pad)', 'Not recorded', '$203.99', 'Not listed on Yesoul’s US store', 'No price shown'])}
+            </tbody>
+          </table></div>
+          <p>
+            <strong>The T3S Plus is the one with a real Cyber Monday saving.</strong> Its Yesoul page showed a
+            "BFCM Offer" of $100 off with a code, ending 30 November. If the code works at checkout, that brings it
+            to $699.99, the same as the lowest price we had seen for it at Best Buy. We did not place an order, so
+            check that the discount appears in your basket before you pay. Amazon still listed it at $799.99, so on
+            29 November Yesoul’s own store was the cheaper place to buy it. Buying direct also gets you Yesoul’s
+            14-day trial.
+          </p>
+          <p>
+            <strong>On the T5, the headline price has not moved.</strong> Yesoul’s banner promised "up to $500 off",
+            but that matches the gap between each T5’s stated price and the price it has sold at since we first
+            checked on 5 November. It is not a new cut. The added value is a heart-rate chest strap, which Yesoul
+            values at $99.99 and which ZoneSync needs to adjust speed to your heart rate. If you would have bought a
+            strap anyway, count that as roughly a $60 to $100 saving. If you already own a compatible strap, the T5
+            costs what it cost all month. Our guide to
+            <a href="/chest-strap-vs-wrist-heart-rate/" class="text-[#0F62FE] font-medium">chest straps versus wrist heart rate</a>
+            explains why the strap matters for heart-rate-controlled workouts.
+          </p>
+          <p>
+            <strong>The price-drop refund removes most of the timing risk.</strong> Yesoul’s Black Friday price
+            protection policy, read on 29 November, covers new products bought on yesoulfitness.com between
+            5 November 2026 and 3 January 2027. If Yesoul’s US site lowers the price within that window, you can
+            email for the difference. Orders from Amazon, Best Buy or other retailers are not covered. Shipping,
+            assembly and other fees are not covered either. So there is no reason to wait past Cyber Monday for a
+            T5 in case the price falls in December: if you buy direct and it falls, you can claim the difference.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Are the bundles a better deal?</h3>
+          <p>
+            Yesoul’s store also listed treadmill bundles on 29 November. Checked against the single-item prices on
+            the same day, each bundle we priced saved exactly $100 on buying the two machines separately.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="${TH}">Bundle (Yesoul, 29 Nov 2026)</th><th class="${TH}">Bundle price</th><th class="${TH}">Bought separately</th><th class="${TH}">Saving</th></tr></thead>
+            <tbody>
+              ${row(['T5 Plus + G1M Plus bike', '$1,799.98', '$1,399.99 + $499.99 = $1,899.98', '$100'])}
+              ${row(['T5 Plus + T3S Plus treadmill', '$2,099.98', '$1,399.99 + $799.99 = $2,199.98', '$100'])}
+              ${row(['T5 Max + G1M Max bike', '$2,099.98', '$1,599.99 + $599.99 = $2,199.98', '$100'])}
+              ${row(['T5 Ultra + G1M Max bike', '$2,299.98', '$1,799.99 + $599.99 = $2,399.98', '$100'])}
+            </tbody>
+          </table></div>
+          <p>
+            A bundle is worth it only if you already meant to buy the second machine. The $100 saving is the same
+            as the T3S Plus code on its own. For deals from other brands this weekend, see our
+            <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium">Cyber Monday treadmill deals</a>
+            roundup.
+          </p>`,
+    },
+    {
+      id: 'reviews-consumer-reports',
+      heading: 'Yesoul Treadmill Reviews: What Consumer Reports and Reviewers Say',
+      html: `          <p>
+            <strong>Consumer Reports has a review page for the Yesoul T3S Plus, but its score is for members only.
+            On 29 November 2026 we found no Consumer Reports page for any T5 model, and no lab review of the T5 from
+            a major outlet.</strong> The most detailed hands-on account of a T5 we found came from a fitness
+            creator who was sent the machine by Yesoul. This is the full list of what we found and read on
+            29 November.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead><tr><th class="${TH}">Source</th><th class="${TH}">Model</th><th class="${TH}">What it is</th><th class="${TH}">How independent</th></tr></thead>
+            <tbody>
+              ${row(['Consumer Reports', 'T3S Plus', 'A lab-tested ratings page in its "Budget Folding Treadmills" category; overall score shown only to members', 'Independent lab testing'])}
+              ${row(['Consumer Reports', 'T5 Plus, Max, Ultra', 'No page found on 29 Nov 2026', '–'])}
+              ${row(['Live Lean TV (Brad Gouthro)', 'T5 Max', 'A written hands-on review after about two weeks of use; no publication date shown', 'Yesoul supplied the treadmill free, and the author says Yesoul did not pay for the post'])}
+              ${row(['Sole Treadmills blog', 'T3S Plus, T5 series', 'Spec and price comparison pages against Sole and other brands', 'Written by a rival brand'])}
+              ${row(['Yesoul’s own pages', 'All', 'A review count of 13,123 on the T3S Plus page', 'Collected and displayed by Yesoul'])}
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Consumer Reports and the T3S Plus</h3>
+          <p>
+            People who search for "Yesoul treadmill reviews Consumer Reports" usually want to know whether CR has
+            tested one. It has tested the T3S Plus. CR has a dedicated review page for it, filed under budget
+            folding treadmills. CR says it derives its overall scores from its own lab tests. It also says its
+            treadmill tests cover durability, ergonomics and safety. The score itself, and how the T3S Plus ranks
+            against other budget folding models, is behind CR’s membership paywall. We have not seen it and will
+            not guess at it. If you have a CR membership, that page is the most independent evidence on the T3S
+            Plus there is, and it is worth reading before you buy.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What reviewers are saying about the T5</h3>
+          <p>
+            The T5 series has been on sale in the US only since June 2026, and the coverage so far reflects that.
+            The most substantial account we read was Live Lean TV’s T5 Max review. Its author describes training on
+            the machine for about two weeks after Yesoul sent it free of charge. In paraphrase, the review praises:
+          </p>
+          <ul>
+            <li>the 30% incline</li>
+            <li>the way ZoneFinder sets a personal Zone 2 range</li>
+            <li>ZoneSync adjusting speed from the chest strap</li>
+            <li>built-in streaming with no compulsory subscription</li>
+            <li>post-workout reports of time spent in each heart-rate zone</li>
+          </ul>
+          <p>
+            On the downside, it says the speed and incline controls on the inner handrails are easy to knock by
+            accident mid-workout. It also reports that assembly took about an hour and a half, and that the handrail
+            can be fitted the wrong way round. It found the guided cardio fitness test very hard.
+          </p>
+          <p>
+            Those are useful practical points, particularly the knock-prone controls and the assembly time against
+            Yesoul’s one-hour estimate. Still, it is one reviewer with a free machine, writing after two weeks. It is
+            not a durability verdict, and it tells you nothing about how a T5 holds up after a year of daily
+            30% walking. Sole’s comparison pages are useful for checking Yesoul’s published specs and warranty.
+            They are written by a competitor, so we use them for figures that Yesoul’s own pages confirm, not for
+            judgements. YouTube also has T5 videos, but the ones we found either had little to say or were posted
+            before the creator had used the machine, so we have not relied on them.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How to read the gap</h3>
+          <p>
+            Thin coverage is normal for a line this new, and it does not mean the T5 is bad. It does mean the
+            30-day trial and the five-year frame and three-year motor warranty are doing work that independent
+            reviews would normally do. Buy direct so you get those terms. Test the steep end of the incline range
+            and the screen in the first week, and keep the packaging until day 30. If you would rather buy a
+            steep-incline machine with years of reviews behind it, compare the T5 with the
+            <a href="/nordictrack-x24-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack X24</a> and the
+            other machines in our <a href="/best-incline-trainers/" class="text-[#0F62FE] font-medium">best incline trainers</a>
+            guide.
+          </p>`,
+    },
+    {
       id: 'who-should-buy',
       heading: 'Who Should Buy a Yesoul Treadmill, and What Are the Alternatives?',
       html: `          <p>
@@ -488,8 +669,8 @@ export default {
   ],
   faqs: [
     {
-      q: 'Are Yesoul treadmills on sale for Black Friday?',
-      a: `Yesoul shows a higher regular price next to most products all year. On 23 November 2026 the T3S Plus was $799.99 on Amazon, the same price Yesoul's store charged on 5 November, so it was not cheaper than earlier in the month. Compare against the price you can find on other days, not the struck-through figure.`,
+      q: 'Are Yesoul treadmills on sale for Black Friday and Cyber Monday?',
+      a: `Only modestly. On 29 November 2026 the T5 Plus, Max and Ultra were $1,399.99, $1,599.99 and $1,799.99 at Yesoul, the same as on 5 November, but with a free heart-rate chest strap. The T3S Plus was $799.99 at Yesoul and Amazon, with a $100-off code on Yesoul's page until 30 November. Yesoul's price-drop refund covers direct orders through 3 January 2027.`,
     },
     {
       q: 'Is Yesoul a good treadmill brand?',
