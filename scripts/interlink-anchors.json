@@ -60,7 +60,6 @@
     "assaultrunner"
   ],
   "average-time-on-treadmill-stress-test-by-age": [
-    "duke treadmill score",
     "stress test time by age",
     "average time on a treadmill stress test",
     "modified bruce protocol"
@@ -3402,5 +3401,11 @@
     "zwift running",
     "zwift compatible",
     "zwift"
+  ],
+  "duke-treadmill-score": [
+    "duke treadmill score",
+    "duke score",
+    "duke treadmill score calculator",
+    "duke nomogram"
   ]
 }

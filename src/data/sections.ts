@@ -4007,6 +4007,12 @@ export const SECTIONS: Section[] = [
             url: '/average-time-on-treadmill-stress-test-by-age/',
           },
           {
+            title: 'Duke Treadmill Score Calculator',
+            description: 'Calculate the Duke score from Bruce minutes, ST change and angina, with risk groups, worked examples and lookup tables.',
+            badge: 'Calculator',
+            url: '/duke-treadmill-score/',
+          },
+          {
             title: 'Are Treadmill Calories Accurate?',
             description:
               'Why console calorie counts run high, plus realistic burns per 30 minutes at 150 and 200 lb.',
