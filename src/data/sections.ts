@@ -323,6 +323,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads-with-incline/',
           },
           {
+            title: 'Best Foldable Walking Pads',
+            description:
+              'Seven walking pads that fold in half, ranked by folded size, with folded dimensions, clearance under furniture and 30 Nov prices.',
+            badge: 'Folds in half',
+            url: '/best-foldable-walking-pads/',
+          },
+          {
             title: "Best Walking Pads With an App",
             description:
               "Six walking pads whose listings name an app (MERACH, UREVO, Kinomap, Zwift), and how each runs without it.",
