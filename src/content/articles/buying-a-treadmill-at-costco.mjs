@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.7k',
   h1: ['Buying a Treadmill', 'at Costco'],
   standfirst:

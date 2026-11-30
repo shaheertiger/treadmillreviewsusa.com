@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['Walking Pad Buying Guide:', 'What to Look For'],
   standfirst:

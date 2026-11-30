@@ -43,11 +43,11 @@ export default {
             30 November 2026.</strong>
           </p>
           <ul>
-            <li><strong>Best overall:</strong> Jogwell 18-Inch Extra-Wide Walking Pad, $443.98, 18 x 43 in., 450 lb, 12% incline, stores upright.</li>
+            <li><strong>Best overall:</strong> Jogwell 18-Inch Extra-Wide Walking Pad, $443.98, 18 x 43 in., 450 lb, <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% incline</a>, stores upright.</li>
             <li><strong>Steepest incline:</strong> Vitalwalk 18-Inch Walking Pad With 20% Auto Incline, $539.99, 18 x 43 in., 400 lb, with 3.35-inch side platforms.</li>
             <li><strong>Cheapest 18-inch pad:</strong> TARESNESS 3-in-1, $367.99, an 18.11-inch belt and a jogging mode to 7.5 mph, but a 265 lb limit.</li>
-            <li><strong>Widest under $600:</strong> Sunny Health &amp; Fitness Auto Incline Treadmill, $598.49, a 20 by 53-inch belt with a handlebar, sold as a walking pad.</li>
-            <li><strong>Best for all-day desk walking:</strong> LifeSpan TX6-GlowUp, $1,299, a 20 by 48-inch belt rated by LifeSpan for 7 hours a day and 400 lb.</li>
+            <li><strong>Widest under $600:</strong> Sunny Health &amp; Fitness <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Auto Incline Treadmill</a>, $598.49, a 20 by 53-inch belt with a handlebar, sold as a walking pad.</li>
+            <li><strong>Best for all-day desk walking:</strong> LifeSpan <a href="/lifespan-tx6-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>TX6-GlowUp</a>, $1,299, a 20 by 48-inch belt rated by LifeSpan for 7 hours a day and 400 lb.</li>
           </ul>
           <p>
             An 18-inch pad gives you about an inch more on each side than a 16-inch pad; a 20-inch belt is as
@@ -87,7 +87,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Every Amazon price was read on 30 November 2026, Cyber Monday, and the LifeSpan figures come from
+            Every Amazon price was read on 30 November 2026, <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium" data-autolink>Cyber Monday</a>, and the LifeSpan figures come from
             LifeSpan&rsquo;s own product page on the same day. &ldquo;Not stated&rdquo; means the listing does
             not give it. Prices this week move daily, so check the live price before you buy. We do not print
             star ratings, which change constantly and are often pooled across versions of a pad.

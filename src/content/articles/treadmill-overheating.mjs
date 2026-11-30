@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['Treadmill Overheating:', 'Why the Motor Runs Hot and What to Do'],
   standfirst:

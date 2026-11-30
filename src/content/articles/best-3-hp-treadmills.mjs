@@ -49,7 +49,7 @@ export default {
             <li><strong>Only stated continuous rating:</strong> PaceMaster Gold Elite 503G63, about $1,158, a non-folding 20 by 60-inch deck whose listing says &ldquo;3 HP Continuous Duty Motor&rdquo;.</li>
             <li><strong>Best mid-range folder:</strong> Sunny Health &amp; Fitness SF-T723016, about $646, 12 mph and 12% auto incline, honestly labelled &ldquo;3.0 peak HP&rdquo; by both Amazon and Sunny.</li>
             <li><strong>Best budget incline:</strong> ATEEDGE 15% Auto Incline, about $369, 10 mph on an 18 by 42.5-inch belt; its own bullet calls the motor &ldquo;3-peak HP&rdquo;.</li>
-            <li><strong>Walking and light jogging:</strong> MERACH T16 (about $380, 15% auto incline), LONTEK 10% Incline (about $140, 400 lb) and Abonow 12% Incline (about $136), all a plain &ldquo;3.0HP&rdquo;.</li>
+            <li><strong>Walking and light jogging:</strong> MERACH T16 (about $380, 15% auto incline), LONTEK 10% Incline (about $140, 400 lb) and Abonow <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% Incline</a> (about $136), all a plain &ldquo;3.0HP&rdquo;.</li>
           </ul>
           <p>
             If a listing says 3 HP and nothing else, treat it as a peak figure until the manual says otherwise.
@@ -160,7 +160,7 @@ export default {
             motor, but we would rather show you exactly what the maker says today.
           </p>
           <p>
-            Brushless does not change any of this. A brushless DC motor drops the carbon brushes that wear in a
+            Brushless does not change any of this. A brushless DC motor drops the <a href="/treadmill-motor-brushes/" class="text-[#0F62FE] font-medium" data-autolink>carbon brushes</a> that wear in a
             brushed motor, which is a real advantage for noise and maintenance, but it is a design, not a power
             rating. Our <a href="/ac-vs-dc-treadmill-motor/" class="text-[#0F62FE] font-medium">AC vs DC treadmill motor</a>
             guide puts it the same way: judge a brushless motor by its continuous horsepower like any other.
@@ -293,7 +293,7 @@ export default {
             <li><strong>Read every bullet, not just the title.</strong> The ATEEDGE pick shows why: its title says 3.0 HP, but a bullet further down says &ldquo;3-peak HP&rdquo;. Search the listing for &ldquo;peak&rdquo;, &ldquo;continuous&rdquo;, &ldquo;CHP&rdquo; and &ldquo;duty&rdquo;.</li>
             <li><strong>Find the maker&rsquo;s own page.</strong> Sunny&rsquo;s store repeats &ldquo;3.0 peak HP&rdquo;; SOLE&rsquo;s gives the F63&rsquo;s figure that Amazon leaves out. A maker page is usually more careful than a marketplace title.</li>
             <li><strong>Open the manual.</strong> Many makers post owner&rsquo;s manuals online, and the specification page often gives the motor rating in full. Where it conflicts with the listing, trust the manual and the lower figure.</li>
-            <li><strong>Check the motor warranty.</strong> A long motor warranty is a maker&rsquo;s own bet on the motor. SOLE&rsquo;s own site states a lifetime frame and motor warranty for the F50 and F89, but neither the F63&rsquo;s Amazon listing nor the SOLE product summary we read gave the term, so confirm it at checkout. None of the budget listings here states a motor warranty term.</li>
+            <li><strong>Check the motor warranty.</strong> A long motor warranty is a maker&rsquo;s own bet on the motor. SOLE&rsquo;s own site states a lifetime frame and motor warranty for the F50 and <a href="/sole-f89-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F89</a>, but neither the F63&rsquo;s Amazon listing nor the SOLE product summary we read gave the term, so confirm it at checkout. None of the budget listings here states a motor warranty term.</li>
           </ol>
           <p>
             On the treadmill itself, the motor usually carries a label under the hood with its rating, voltage
@@ -323,7 +323,7 @@ export default {
           <p>
             AC motors are a different class. They are built for commercial duty cycles, run at a constant speed
             and often need a dedicated circuit, and they are rated differently again. If several people in your
-            home will run on the treadmill every day, our
+            home will run on the <a href="/can-you-use-a-treadmill-every-day/" class="text-[#0F62FE] font-medium" data-autolink>treadmill every day</a>, our
             <a href="/best-treadmills-with-ac-motor/" class="text-[#0F62FE] font-medium">best treadmills with an AC motor</a>
             guide is the better place to start than any 3 HP DC machine.
           </p>`,

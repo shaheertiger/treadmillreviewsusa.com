@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Running',
   kicker: "Buyer's Guide",
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '4.2k',
   h1: ['Best Treadmills for', 'Running'],
   standfirst:

@@ -57,7 +57,7 @@ export default {
             <li><strong>Commercial, remanufactured:</strong> T3x $3,799, T5x $3,799 (older style) or $4,099 (newer),
             T7xe $3,799 and T7xi $4,499 at Fitness Superstore, with a one-year warranty.</li>
             <li><strong>On top:</strong> nothing for delivery from Matrix’s store, which delivers and assembles free on
-            orders over $2,499; but a 20% restocking fee if you send it back.</li>
+            orders over $2,499; but a 20% <a href="/treadmill-return-policies/" class="text-[#0F62FE] font-medium" data-autolink>restocking fee</a> if you send it back.</li>
           </ul>
           <p>
             For the brand, its history and the 2026 power-cord recall, see our
@@ -189,16 +189,16 @@ export default {
             Two conflicts on Matrix’s own pages: the T30’s “Key Features” list gives a 0–15% incline and 0.5–12 mph,
             while its specification table and its Amazon listing give 0–12% and 0.5–12.5 mph; and the T75’s feature list
             gives 0.5–12 mph against 12.5 mph in its specification table. We have used the specification tables. All
-            five have a one-inch deck and Matrix’s Ultimate Deck cushioning.
+            five have a one-inch deck and Matrix’s Ultimate <a href="/treadmill-cushioning-explained/" class="text-[#0F62FE] font-medium" data-autolink>Deck cushioning</a>.
           </p>
           <ul>
             <li><strong>T30 to T50 (+$1,200 with the XR):</strong> five more inches of belt length (60 instead of 55),
             a thicker belt, a 400 lb rating, a 15% incline, aluminium side rails, and two more years of parts cover.
-            For anyone who runs, the 60-inch belt is the reason to pay it.</li>
+            For anyone who runs, the <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch belt</a> is the reason to pay it.</li>
             <li><strong>Fixed to folding (+$200):</strong> the TF30 and TF50 fold to about 42 inches deep (71 and 76
             inches tall), per Matrix, and the TF30 gets the 3.25 HP motor and 15% incline the T30 lacks. The folding
             models weigh more, not less.</li>
-            <li><strong>T50 to T75 (+$900 with the XR):</strong> a 22-inch-wide belt instead of 20 and an AC drive
+            <li><strong>T50 to T75 (+$900 with the XR):</strong> a <a href="/best-wide-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>22-inch-wide belt</a> instead of 20 and an AC drive
             instead of DC, which Matrix describes as “commercial-grade”. The parts warranty stays at seven years.</li>
           </ul>
           <p>
@@ -340,7 +340,7 @@ export default {
       id: 'delivery',
       heading: 'Delivery, Returns and Installation Costs',
       html: `          <p>
-            A Matrix home treadmill weighs 289 to 375 lb, per Matrix, so how it reaches the room matters. These are
+            A Matrix home <a href="/how-much-does-a-treadmill-weigh/" class="text-[#0F62FE] font-medium" data-autolink>treadmill weighs</a> 289 to 375 lb, per Matrix, so how it reaches the room matters. These are
             the terms each seller published.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
@@ -360,7 +360,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Fitness Superstore’s delivery options are as published on its remanufactured treadmill pages and recorded in
+            Fitness Superstore’s delivery options are as published on its <a href="/refurbished-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>remanufactured treadmill</a> pages and recorded in
             our Precor price guide on 27 November 2026. So the landed price of a new T50 with the XER from Matrix was its
             $5,299 sale price before tax and any cart discount; a rebuilt T7xe from Fitness Superstore placed in a
             ground-floor room was $4,248 ($3,799 plus $449).
