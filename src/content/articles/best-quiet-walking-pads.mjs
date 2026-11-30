@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.2k',
   h1: ['Best Quiet Walking Pads', 'for Apartments'],
   standfirst:
@@ -559,6 +559,12 @@ export default {
       title: 'Wooden Walking Pads',
       blurb: 'Wood-look pads, solid-wood manual desk treadmills and wooden slat machines: what wood changes, US prices, warranties and care.',
       url: '/wooden-walking-pad/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'KingSmith WalkingPad',
+      blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
+      url: '/kingsmith-walkingpad/',
     },
   ],
   bottomLine: [

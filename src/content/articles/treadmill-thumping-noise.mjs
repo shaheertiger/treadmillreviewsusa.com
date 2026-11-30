@@ -1,15 +1,18 @@
+const th = 'text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4';
+const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
+
 export default {
   slug: 'treadmill-thumping-noise',
   title: 'Treadmill Thumping Noise: Time the Thump to Find It',
   description:
-    'A thump, knock or clunk is a different problem from a squeak. Time it against the belt and your stride and it points at the belt, the deck mounts, the rollers, the motor or the incline.',
+    'Time a treadmill thumping noise before fixing it: once per belt lap is the belt, once per step is the deck or frame. Causes, fixes, and parts from about $6 to $300.',
   crumbLabel: 'Treadmill Thumping Noise',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.1k',
   h1: ['Treadmill Thumping,', 'Knocking or Clunking?'],
   standfirst:
@@ -91,6 +94,66 @@ export default {
             your feet rather than with the tape, you are in structural territory. If it does both
             — a once-per-revolution thump that gets louder under your weight — the belt is still the
             cause and your weight is simply pressing it harder into the deck.
+          </p>`,
+    },
+    {
+      id: 'thump-timing-chart',
+      heading: 'The Thump Timing Chart',
+      html: `          <p>
+            The three tempos above become much easier to tell apart once you know roughly how often
+            each part of the machine comes round. The numbers below are arithmetic rather than
+            measurements of any one treadmill, so treat them as a guide to the order of magnitude.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How often each part comes round</h3>
+          <p>
+            <strong>The running belt.</strong> A belt is a loop, so its length is roughly twice the
+            deck plus the bit wrapped round each roller. On a home treadmill with a 55- to 60-inch
+            running surface that loop is commonly somewhere around 115 to 125 inches. One mile per
+            hour is 17.6 inches per second, so at 2 mph the belt moves about 35 inches a second and
+            a 120-inch loop takes about 3.4 seconds to come round. At 4 mph that halves to about 1.7
+            seconds, and at 6 mph it is just over a second. On a walking pad, whose running surface
+            is commonly 34 to 48 inches, the loop is shorter and the lap time drops to roughly 2 to 3
+            seconds at 2 mph.
+          </p>
+          <p>
+            <strong>The rollers.</strong> A roller about 2 inches across has a circumference of a
+            little over 6 inches, so at 2 mph it turns five or six times a second and at 6 mph well
+            over fifteen. That is why roller faults rarely sound like separate thumps. They sound
+            like a throb or a beat that climbs in pitch as you speed up.
+          </p>
+          <p>
+            <strong>Your feet.</strong> Most people walk at somewhere around 100 to 120 steps a
+            minute, so a footstrike thump arrives roughly every half second at a walk, and faster
+            again when running. Crucially, it does not follow the belt speed in a straight line, and
+            it stops completely when nobody is on the machine.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Match the pattern to the part</h3>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">What you hear</th>
+                <th class="${th}">With nobody on it?</th>
+                <th class="${th}">Rough interval at 2 mph</th>
+                <th class="${th}">Most likely source</th>
+                <th class="${th}">Quick confirmation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Soft thump, strictly regular</td><td class="${td}">Yes</td><td class="${td}">About 3 to 4 s (2 to 3 s on a walking pad)</td><td class="${td}">Belt seam, bulge or a lump stuck underneath</td><td class="${td}">Tape on the belt lands on the thump every lap</td></tr>
+              <tr><td class="${td}">Knock that comes and goes</td><td class="${td}">Yes</td><td class="${td}">Lap-timed, but skips laps</td><td class="${td}">Loose debris under the belt</td><td class="${td}">Lift the belt edge and look along the deck with a torch</td></tr>
+              <tr><td class="${td}">Dull thump with each step</td><td class="${td}">No, stops</td><td class="${td}">About every half second at a walk</td><td class="${td}">Deck bolts, cushions, frame, a levelling foot or the floor</td><td class="${td}">Press each corner; check the cushions from the side</td></tr>
+              <tr><td class="${td}">Knock with each step, only at a grade</td><td class="${td}">No, stops</td><td class="${td}">Every step</td><td class="${td}">Play in the incline lift mechanism</td><td class="${td}">Repeat at 0% incline; the knock should vanish</td></tr>
+              <tr><td class="${td}">Fast throb rising with speed</td><td class="${td}">Yes</td><td class="${td}">Five or more a second</td><td class="${td}">Roller bearing, bent roller or loose pulley</td><td class="${td}">Screwdriver stethoscope at each roller bracket</td></tr>
+              <tr><td class="${td}">Beat from under the motor hood</td><td class="${td}">Yes</td><td class="${td}">Faster than the belt, slower than a hum</td><td class="${td}">Drive belt, motor mounting or flywheel</td><td class="${td}">Hood off, unplugged, turn the front roller by hand</td></tr>
+              <tr><td class="${td}">One clunk as the incline moves</td><td class="${td}">Yes</td><td class="${td}">Once per incline change</td><td class="${td}">Incline motor mount or a pivot bushing</td><td class="${td}">Change incline with the belt stopped</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            A simple way to use the chart: run the belt empty at 2 mph, then at 4 mph, and count.
+            If the gap between thumps halves when the speed doubles, the thump is tied to a rotating
+            part, and the length of the gap tells you which one. If the gap barely changes, or the
+            noise only appears when you walk, it is tied to your feet, and the rest of the
+            machine's rotating parts are off the hook.
           </p>`,
     },
     {
@@ -362,6 +425,88 @@ export default {
           </p>`,
     },
     {
+      id: 'walking-pad-thump',
+      heading: 'Thumping on a Walking Pad or Folding Treadmill',
+      html: `          <p>
+            The timing method works on every machine, but walking pads and folding treadmills have
+            a few habits of their own that are worth knowing before you start.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Walking pads</h3>
+          <p>
+            A walking pad has a short belt, small rollers and very little between the deck and the
+            floor. The short belt means a seam or lump comes round more often, so a belt thump on a
+            pad can sound faster than you would expect from the chart for a full treadmill. The thin
+            deck means footstrike passes almost straight into the floor, so a pad on a suspended
+            timber floor often thumps downstairs even when nothing on it is wrong. And because many
+            pads are stored on their side or slid under furniture, a crease or a set in the belt is
+            more common than on a machine that stays put.
+          </p>
+          <p>
+            Pads are also more sensitive to belt tension and lubrication than their size suggests,
+            because the motor is small. A pad whose belt hesitates with a thump on each step is
+            usually slipping rather than knocking, and our guide to a
+            <a href="/walking-pad-belt-slipping/" class="text-[#0F62FE] font-medium">walking pad belt slipping</a>
+            covers that fault. For the other noises a pad makes, from a whine to a rattle, see our
+            guide to a <a href="/walking-pad-making-noise/" class="text-[#0F62FE] font-medium">walking pad making noise</a>.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Folding treadmills</h3>
+          <p>
+            On a folding machine the deck pivots at the front and locks down with a latch or a
+            gas-strut assembly. A latch that is not fully engaged, a worn pivot bushing or a loose
+            pivot bolt lets the deck shift slightly on each landing, and the result is a clunk timed
+            to your feet that seems to come from the front of the machine. Fold and unfold the deck
+            a couple of times with the machine unplugged, watch the latch seat, and listen for any
+            play at the pivot when you lift the rear of the deck slightly by hand.
+          </p>
+          <p>
+            Folding machines also take knocks when they are moved, and a frame that has been
+            dropped onto one corner can end up very slightly twisted. If the footstrike thump began
+            after a house move, check the levelling feet first and then the frame joints, in that
+            order. If the whole machine shakes rather than thumps, our guide to a
+            <a href="/treadmill-shaking-or-wobbling/" class="text-[#0F62FE] font-medium">treadmill shaking or wobbling</a>
+            is the better starting point.
+          </p>`,
+    },
+    {
+      id: 'fix-at-a-glance',
+      heading: 'Symptom, Cause, Fix and Cost at a Glance',
+      html: `          <p>
+            Once the timing test has narrowed it down, this is the shortest route from the noise to
+            the repair. The cost column is the usual outlay for a home owner doing the work, using
+            the part prices in the next section and in our maintenance cost guide; your model's
+            parts may cost more or less.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Symptom</th>
+                <th class="${th}">Usual cause</th>
+                <th class="${th}">Fix</th>
+                <th class="${th}">Typical DIY cost</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Lap-timed thump, ridge at the seam</td><td class="${td}">Stiff or lifting belt seam</td><td class="${td}">Check tension first; replace the belt if the seam is separating</td><td class="${td}">$0 if tension; about $90 to $300 for a belt</td></tr>
+              <tr><td class="${td}">Lap-timed thump, bubble in the surface</td><td class="${td}">Delaminating belt</td><td class="${td}">Stop using it; replace the belt</td><td class="${td}">About $90 to $300</td></tr>
+              <tr><td class="${td}">Lap-timed thump, lump on the underside</td><td class="${td}">Hardened lubricant, tape, gum or fibre</td><td class="${td}">Slacken the belt by counted turns and clean it off</td><td class="${td}">$0</td></tr>
+              <tr><td class="${td}">Irregular knock</td><td class="${td}">Coin, toy or screw under the belt</td><td class="${td}">Remove it; find where any screw came from</td><td class="${td}">$0</td></tr>
+              <tr><td class="${td}">Thump on each step, corner rocks</td><td class="${td}">Levelling foot clear of the floor</td><td class="${td}">Wind the foot down; level the frame</td><td class="${td}">$0</td></tr>
+              <tr><td class="${td}">Thump on each step, deck lifts</td><td class="${td}">Loose deck bolt</td><td class="${td}">Snug the bolts evenly; do not force them</td><td class="${td}">$0</td></tr>
+              <tr><td class="${td}">Thump on each step, one corner bottoms out</td><td class="${td}">Split, flattened or missing cushion</td><td class="${td}">Replace the cushions as a set, both sides</td><td class="${td}">From about $6 each for a spring isolator; varies by model</td></tr>
+              <tr><td class="${td}">Booming heard mostly downstairs</td><td class="${td}">Floor transmitting footfall</td><td class="${td}">Dense mat, firmer spot on the floor</td><td class="${td}">About $40 to $90 for a mat</td></tr>
+              <tr><td class="${td}">Throb rising with speed, rumble when empty</td><td class="${td}">Worn roller bearing</td><td class="${td}">Replace the roller; correct the tension</td><td class="${td}">About $80 to $130 for the rollers we priced</td></tr>
+              <tr><td class="${td}">Beat from the motor hood</td><td class="${td}">Damaged or slack drive belt</td><td class="${td}">Replace the drive belt</td><td class="${td}">About $20 to $80</td></tr>
+              <tr><td class="${td}">Heavy throb, flywheel wobbles</td><td class="${td}">Flywheel loose or damaged</td><td class="${td}">Stop; have the motor assessed</td><td class="${td}">Technician job</td></tr>
+              <tr><td class="${td}">Clunk at a grade or as incline moves</td><td class="${td}">Loose incline motor mount or worn pivot</td><td class="${td}">Tighten mounts; replace worn bushings</td><td class="${td}">$0 for bolts; parts vary by model</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Notice how many of the rows cost nothing. That is the main argument for doing the timing
+            test before anything else: on most machines the thump is a setting, a bolt or a piece of
+            debris, and only a minority of cases end in a part.
+          </p>`,
+    },
+    {
       id: 'not-a-fault',
       heading: 'Thumps That Are Not a Fault',
       html: `          <p>
@@ -391,7 +536,7 @@ export default {
     },
     {
       id: 'when-to-stop',
-      heading: 'When a Thump Means Stop, and What Repairs Cost',
+      heading: 'When a Thump Means Stop',
       html: `          <p>
             Most thumps are worth fixing within the week rather than within the hour. A few are
             not, and they deserve stating plainly.
@@ -408,15 +553,95 @@ export default {
             everything around them, but they are not emergencies.
           </p>
           <p>
-            As for cost, most of the fixes on this page are free: tightening, levelling, clearing
-            debris and correcting tension. The parts that do cost money vary widely by model, so
-            treat these as typical ranges rather than quotes: deck cushions and isolators are
-            usually inexpensive; a drive belt is commonly a modest part cost; a replacement running
-            belt typically runs from around $80 to $250; and a roller somewhere in a similar band.
-            Professional labour adds to all of them, and our
-            <a href="/treadmill-maintenance-cost/" class="text-[#0F62FE] font-medium">maintenance cost guide</a>
-            covers when a repair stops making sense against the value of the machine. If you are
-            still not sure where the noise is coming from, the wider
+            There is a middle category worth naming too: a thump that is getting louder week by
+            week. Impacts do not stay still. A loose deck bolt lets the board move, the moving board
+            wears its cushions faster, and the worn cushions let the board move more. A lifting seam
+            catches a little more each lap until it starts to tear. If the noise you timed a month
+            ago is now louder or more frequent, bring the repair forward even if it is not on the
+            stop list.
+          </p>`,
+    },
+    {
+      id: 'repair-costs',
+      heading: 'What Thump Repairs Cost: Parts Prices',
+      html: `          <p>
+            Most of the fixes on this page are free: tightening, levelling, clearing debris and
+            correcting tension. The parts that do cost money vary widely by brand and model, so the
+            table below shows what we found when we checked parts retailers on 30 November 2026,
+            alongside the typical ranges in our
+            <a href="/treadmill-maintenance-cost/" class="text-[#0F62FE] font-medium">maintenance cost guide</a>.
+            Treat every figure as a starting point, not a quote; always order by your model and
+            serial number.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Part</th>
+                <th class="${th}">Price found</th>
+                <th class="${th}">Source and date</th>
+                <th class="${th}">Thump it fixes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Deck isolator spring (Matrix T4/T5 family)</td><td class="${td}">$5.81 each</td><td class="${td}">Fitness Repair Parts, 30 Nov 2026</td><td class="${td}">Footstrike thump from a failed cushion</td></tr>
+              <tr><td class="${td}">Motor drive belt</td><td class="${td}">About $20 to $80</td><td class="${td}">Treadmill Doctor belt guide, checked 30 Nov 2026</td><td class="${td}">Beat from under the motor hood</td></tr>
+              <tr><td class="${td}">Front roller (Tempo, Merit, Triumph, Fitness Gear models)</td><td class="${td}">$82.45</td><td class="${td}">Fitness Repair Parts, 30 Nov 2026</td><td class="${td}">Bearing throb, bent roller</td></tr>
+              <tr><td class="${td}">Front roller with pulley (several NordicTrack, ProForm, Epic models)</td><td class="${td}">$130.04</td><td class="${td}">Fitness Repair Parts, 30 Nov 2026</td><td class="${td}">Bearing throb, loose pulley</td></tr>
+              <tr><td class="${td}">Running belt, residential</td><td class="${td}">About $90 to $300</td><td class="${td}">Treadmill Doctor belt guide, checked 30 Nov 2026</td><td class="${td}">Seam thump, delamination, crease</td></tr>
+              <tr><td class="${td}">Deck board</td><td class="${td}">$100 to $300</td><td class="${td}">Our maintenance cost guide</td><td class="${td}">Cracked or crushed deck</td></tr>
+              <tr><td class="${td}">Incline motor</td><td class="${td}">$100 to $300</td><td class="${td}">Our maintenance cost guide</td><td class="${td}">Incline clunk from a failing motor, not a loose mount</td></tr>
+              <tr><td class="${td}">Technician call-out</td><td class="${td}">$80 to $150, before labour</td><td class="${td}">Our maintenance cost guide</td><td class="${td}">Anything you would rather not open yourself</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two notes on reading those numbers. First, the cheapest parts on the list are the ones
+            most often behind a footstrike thump, so a structural noise is rarely an expensive
+            repair unless the deck itself is damaged. Second, the same guide that gives the drive
+            belt range recommends changing the drive belt at the same time as the running belt,
+            because the access work is the same and doing both at once avoids paying for it twice.
+          </p>
+          <p>
+            For the running belt in particular, the generic-versus-OEM choice and the labour side
+            are covered in our
+            <a href="/treadmill-belt-replacement-cost/" class="text-[#0F62FE] font-medium">belt replacement cost guide</a>,
+            and our guide to
+            <a href="/treadmill-deck-replacement/" class="text-[#0F62FE] font-medium">treadmill deck replacement</a>
+            covers the board. If the parts for your machine add up to a large share of what a
+            comparable new treadmill costs, our maintenance cost guide covers when a repair stops
+            making sense.
+          </p>`,
+    },
+    {
+      id: 'tell-a-technician',
+      heading: 'If You Call a Technician: What to Have Ready',
+      html: `          <p>
+            Some thumps end with a call to the manufacturer or an <a href="/treadmill-repair-near-me/" class="text-[#0F62FE] font-medium" data-autolink>independent technician</a>, usually
+            the motor, flywheel and incline cases, or a belt on a machine still under warranty. The
+            timing work you have already done is exactly what shortens that call.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Record the noise properly</h3>
+          <p>
+            Film a short clip on your phone with the belt running empty at a low speed, then a
+            second clip while someone walks on it. Hold the phone near the end of the machine the
+            noise comes from, and say the speed out loud at the start of each clip. A technician who
+            can hear the interval and see whether it follows the belt or the feet can often name the
+            part before visiting, and a warranty team may ask for exactly this footage.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Write down the numbers</h3>
+          <ul>
+            <li>The model and serial number, usually on a label near the front of the frame or on the motor hood.</li>
+            <li>The interval you counted at two speeds, and whether it changed with the speed.</li>
+            <li>Whether it happens with nobody on the machine, only under load, or only at a grade.</li>
+            <li>When it started, and anything that happened around then: a move, a belt adjustment, a lubrication, a new floor.</li>
+            <li>What you have already checked: tension, levelling feet, deck bolts, debris.</li>
+          </ul>
+          <p>
+            That list stops a call-out being spent rediscovering what you already know, and it
+            protects you if the fault is a warranty matter: a clear record of when a noise began is
+            useful if there is any question about whether the part failed early. Check your
+            warranty terms before opening the motor hood, because some manufacturers expect certain
+            repairs to be done by an authorised technician. If you are still not sure where the
+            noise is coming from, the wider
             <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">troubleshooting guide</a>
             sorts faults by symptom.
           </p>`,
@@ -446,6 +671,18 @@ export default {
     {
       q: 'Is it safe to keep using a treadmill that is thumping?',
       a: `Often for a short while, but not always. Stop if the belt is delaminating or tearing, the belt hesitates or jerks under your foot, the deck visibly moves when you step on it, a folding latch is not secure, or there is a heavy throb from the motor or any burning smell. Other thumps should still be fixed promptly because impacts load the surrounding parts.`,
+    },
+    {
+      q: 'How much does it cost to fix a thumping treadmill?',
+      a: `Often nothing: most thumps come from belt tension, a levelling foot, a loose deck bolt or debris under the belt. When a part is needed, prices we found on 30 November 2026 ran from $5.81 for a deck isolator spring and about $20 to $80 for a drive belt, to $82 to $130 for a front roller and about $90 to $300 for a running belt, plus labour if a technician fits it.`,
+    },
+    {
+      q: 'Why does the thump get faster when I speed up the treadmill?',
+      a: `Because it is tied to a rotating part. If the gap between thumps halves when you double the speed, something on the belt or a roller is causing it. A gap of a few seconds at 2 mph points to the running belt, which takes roughly three to four seconds to come round on a typical home treadmill; a fast throb of several beats a second points to a roller or the drive.`,
+    },
+    {
+      q: 'Why does my walking pad thump?',
+      a: `The same causes apply, in a smaller package. A walking pad's short belt brings a seam or lump round more often, its thin deck passes footstrike straight into the floor, and pads stored on their side can take a crease in the belt. A thump with each step that comes with the belt hesitating is usually slipping, which needs tension and lubrication rather than new parts.`,
     },
   ],
   mistakesHeading: 'Common Mistakes When Chasing a Thump',

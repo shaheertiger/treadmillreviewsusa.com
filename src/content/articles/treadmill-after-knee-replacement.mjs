@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Recovery',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-17',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['Treadmill After', 'Knee Replacement'],
   standfirst:
@@ -529,6 +529,12 @@ export default {
       title: 'Best Recumbent Bikes',
       blurb: 'Step-through bikes with backrests, the usual first machine after knee surgery.',
       url: '/best-recumbent-bikes/',
+    },
+    {
+      kicker: 'Calculator',
+      title: 'Duke Treadmill Score Calculator',
+      blurb: 'Work out the Duke score from Bruce minutes, ST change and angina, with risk groups and examples.',
+      url: '/duke-treadmill-score/',
     },
   ],
   bottomLine: [

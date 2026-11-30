@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.6k',
   h1: ['Best Mini Treadmills', 'for Small Homes and Desks'],
   standfirst:
@@ -458,6 +458,18 @@ export default {
       title: 'Best Treadmills for Small Spaces',
       blurb: 'Full treadmills that fold or stay compact, for running in a small room.',
       url: '/best-treadmills-for-small-spaces/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Low-Profile Treadmills',
+      blurb: 'Treadmills with the lowest step-up height, for low ceilings and tall runners.',
+      url: '/best-low-profile-treadmills/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Foldable Walking Pads',
+      blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
+      url: '/best-foldable-walking-pads/',
     },
   ],
   bottomLine: [

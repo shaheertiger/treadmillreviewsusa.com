@@ -635,6 +635,12 @@ export default {
       blurb: 'The budget entry point into the NordicTrack lineup.',
       url: '/nordictrack-c-700-treadmill/',
     },
+    {
+      kicker: 'Deals',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'NordicTrack treadmill prices checked on Cyber Monday, against earlier dated prices.',
+      url: '/nordictrack-cyber-monday-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Buy the NordicTrack Commercial 1250 if you will run as well as walk

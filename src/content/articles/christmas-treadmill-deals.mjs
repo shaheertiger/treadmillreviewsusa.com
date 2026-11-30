@@ -467,6 +467,12 @@ export default {
       blurb: 'The pad prices January sales must beat.',
       url: '/new-year-walking-pad-deals/',
     },
+    {
+      kicker: 'Deals',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'NordicTrack treadmill prices checked on Cyber Monday, against earlier dated prices.',
+      url: '/nordictrack-cyber-monday-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">These are the prices a Christmas deal has to beat.</strong> On 28 November 2026 the UREVO

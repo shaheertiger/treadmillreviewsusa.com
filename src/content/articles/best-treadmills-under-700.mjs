@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Treadmills by Budget', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-24',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.1k',
   h1: ['Best Treadmills Under $700', '12% Incline or More, and 12 mph'],
   standfirst:
@@ -563,6 +563,12 @@ export default {
       title: 'Best Treadmills With Brushless Motors',
       blurb: 'What brushless means, what it does not, and the quiet picks worth buying.',
       url: '/best-treadmills-with-brushless-motor/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'LifeSmart Treadmills',
+      blurb: 'TM4500 PowerTouch, TM6500 and the rest of the range, with prices, warranty and who each suits.',
+      url: '/lifesmart-treadmills/',
     },
   ],
   bottomLine: [

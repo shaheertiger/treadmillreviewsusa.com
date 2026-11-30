@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-20',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.3k',
   h1: ['UREVO Treadmills:', 'A Buyer’s Guide to the Range'],
   standfirst:
@@ -739,6 +739,12 @@ export default {
       title: 'YPOO Treadmill Reviews',
       blurb: 'Incline pads and a folding treadmill on Amazon.',
       url: '/ypoo-treadmills/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'Yagud Walking Pads',
+      blurb: 'Four Yagud pads from $93 to $339 checked against their listings, and the rivals that match them on paper.',
+      url: '/yagud-walking-pad/',
     },
   ],
   bottomLine: [

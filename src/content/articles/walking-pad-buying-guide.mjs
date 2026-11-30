@@ -1,3 +1,6 @@
+const th = 'text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4';
+const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
+
 export default {
   slug: 'walking-pad-buying-guide',
   title: 'Walking Pad Buying Guide (2026): What to Look For Before You Buy',
@@ -23,7 +26,10 @@ export default {
   lead: `The most important walking pad specification is belt length against your height and
           walking speed, followed by a continuous motor rating and weight capacity with real
           margin. Everything else — remote, app, handrail, incline — is a preference to weigh after
-          those three, and the warranty tells you how long the seller expects it to last.`,
+          those three, and the warranty tells you how long the seller expects it to last. If you
+          already know you want a pad that tilts, go straight to our ranked
+          <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with incline</a>;
+          the spec checklist and price tiers below apply to every pad.`,
   sections: [
     {
       id: 'short-answer',
@@ -59,6 +65,48 @@ export default {
           </p>`,
     },
     {
+      id: 'spec-checklist',
+      heading: 'The Spec Checklist by Use Case',
+      html: `          <p>
+            The same five numbers matter for every buyer, but the threshold for each one moves with
+            how you will use the pad. Find the column that describes you and treat it as the minimum
+            to look for in a listing. These are our working rules, built from the ranges pads are
+            actually sold in; they are not manufacturer requirements.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Spec</th>
+                <th class="${th}">Slow desk walking</th>
+                <th class="${th}">Brisk walks and incline</th>
+                <th class="${th}">Tall or heavier users</th>
+                <th class="${th}">Occasional light jogging</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Belt length</td><td class="${td}">Most pads are fine under about 5 ft 8 in</td><td class="${td}">Favour the long end, around 40 in or more</td><td class="${td}">The longest you can find; about 47 in at the top of the range</td><td class="${td}">The longest you can find, and a 2-in-1 frame</td></tr>
+              <tr><td class="${td}">Belt width</td><td class="${td}">About 15 to 16 in is workable</td><td class="${td}">16 in or more</td><td class="${td}">17 in or more if you can</td><td class="${td}">16 in or more</td></tr>
+              <tr><td class="${td}">Motor rating</td><td class="${td}">A stated continuous rating, any size</td><td class="${td}">A stated continuous rating; brushless preferred</td><td class="${td}">Continuous rating plus a high weight rating</td><td class="${td}">The strongest continuous rating in the shortlist</td></tr>
+              <tr><td class="${td}">Top speed</td><td class="${td}">About 4 mph is plenty</td><td class="${td}">About 4 mph</td><td class="${td}">About 4 mph</td><td class="${td}">6 mph or more with the bar or rails up</td></tr>
+              <tr><td class="${td}">Weight capacity</td><td class="${td}">At least 50 lb above the heaviest user</td><td class="${td}">At least 50 lb above the heaviest user</td><td class="${td}">300 lb or more; full treadmill if near it</td><td class="${td}">More margin than for walking</td></tr>
+              <tr><td class="${td}">Incline</td><td class="${td}">Not needed</td><td class="${td}">Fixed 5% at least; powered if you want to vary it</td><td class="${td}">Optional; check the rating at a grade</td><td class="${td}">Optional</td></tr>
+              <tr><td class="${td}">Handrail</td><td class="${td}">Not needed under a desk</td><td class="${td}">Useful away from a desk</td><td class="${td}">Worth having for balance</td><td class="${td}">Needed; it usually unlocks the faster mode</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two patterns stand out. First, desk walkers need less than the listings try to sell
+            them: a modest top speed and no incline are fine if the pad will spend its life at 1.5
+            to 2.5 mph under a keyboard. Second, the jogging column is where pads stop being a
+            bargain. A pad built to jog on needs a longer belt, a stronger motor and a handrail, and
+            once you add all three you are close to the price of a small folding treadmill. Heavier
+            walkers should also read our
+            <a href="/best-walking-pads-for-heavy-people/" class="text-[#0F62FE] font-medium">best walking pads for heavy people</a>,
+            which lists the higher-rated frames, and anyone who wants to run should check
+            <a href="/can-you-run-on-a-walking-pad/" class="text-[#0F62FE] font-medium">whether you can run on a walking pad</a>
+            before buying one for it.
+          </p>`,
+    },
+    {
       id: 'right-machine',
       heading: 'First, Check a Walking Pad Is the Right Machine',
       html: `          <p>
@@ -73,7 +121,31 @@ export default {
             walking as a workout in its own right, incline training, running, and anyone who wants
             sessions to get harder over months. We cover that choice properly in
             <a href="/walking-pad-vs-treadmill/" class="text-[#0F62FE] font-medium">walking pad vs treadmill</a>,
-            including cost per year and six typical buyers, and we will not repeat it here.
+            including cost per year and six typical buyers. The short version is this table,
+            using the typical figures from that comparison:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Factor</th>
+                <th class="${th}">Walking pad</th>
+                <th class="${th}">Full treadmill</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Belt length</td><td class="${td}">About 34 to 47 in</td><td class="${td}">About 55 to 60 in</td></tr>
+              <tr><td class="${td}">Incline</td><td class="${td}">None, fixed, or a few pads with a powered lift</td><td class="${td}">Commonly 0 to 15% adjustable</td></tr>
+              <tr><td class="${td}">Top speed</td><td class="${td}">3 to 4 mph; about 6 mph on 2-in-1s</td><td class="${td}">10 to 12 mph</td></tr>
+              <tr><td class="${td}">Cushioning</td><td class="${td}">Minimal, thin deck by design</td><td class="${td}">Elastomer or multi-zone systems</td></tr>
+              <tr><td class="${td}">Storage</td><td class="${td}">Under a sofa, bed or desk</td><td class="${td}">Folds upright, or not at all</td></tr>
+              <tr><td class="${td}">Footprint in use</td><td class="${td}">About 55 x 22 in</td><td class="${td}">About 75 x 35 in</td></tr>
+              <tr><td class="${td}">Realistic lifespan</td><td class="${td}">2 to 4 years of daily use</td><td class="${td}">8 to 12 years</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            If two or more rows on the right side are things you actually need, a pad will
+            frustrate you. If none are, a pad is probably the better buy for the space and the
+            money.
           </p>
           <p>
             If you read that comparison and the answer is a full-size machine built for walking,
@@ -325,6 +397,59 @@ export default {
           </p>`,
     },
     {
+      id: 'price-tiers',
+      heading: 'What Each Price Tier Buys',
+      html: `          <p>
+            Walking pad prices cluster into a few clear bands, and knowing them stops you paying a
+            mid-range price for a budget pad with a big compare-at figure. The ranges and example
+            listings below come from our
+            <a href="/how-much-does-a-walking-pad-cost/" class="text-[#0F62FE] font-medium">walking pad cost guide</a>,
+            which checked the makers' own stores in November 2026. Prices move often, so treat the
+            examples as a snapshot rather than a quote.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Tier</th>
+                <th class="${th}">Typical new price</th>
+                <th class="${th}">Example listings (Nov 2026)</th>
+                <th class="${th}">What the extra money buys</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Budget flat pad</td><td class="${td}">About $130 to $250</td><td class="${td}">UREVO SpaceWalk E1L $132.99; Goplus 340 lb pad $179.99</td><td class="${td}">A flat deck, a remote, about 4 mph</td></tr>
+              <tr><td class="${td}">Mid-range flat pad</td><td class="${td}">About $250 to $450</td><td class="${td}">WalkingPad Z1 $299; C2 $399; A1 Pro $449</td><td class="${td}">A longer belt, a fold-in-half frame, a higher rating at the top end</td></tr>
+              <tr><td class="${td}">Pad with incline</td><td class="${td}">About $230 to $400</td><td class="${td}">WalkingPad H1 Plus $239; UREVO SpaceWalk 3S $239.99; UREVO CyberPad $379.99</td><td class="${td}">A fixed or powered slope, usually 5% to 14%</td></tr>
+              <tr><td class="${td}">Foldable 2-in-1</td><td class="${td}">About $160 to $550</td><td class="${td}">UREVO Strol 2E $161.99; WalkingPad R2 $529</td><td class="${td}">A fold-up bar that unlocks a jogging mode</td></tr>
+              <tr><td class="${td}">Pad with handrail</td><td class="${td}">About $330 to $800</td><td class="${td}">UREVO Strol 2S Pro $329.99; WalkingPad Z1R $359; R3 Hybrid+ $759</td><td class="${td}">Something to hold, usually a higher top speed</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Where the money actually goes</h3>
+          <p>
+            The jump from budget to mid-range mostly buys belt length and frame, which are the two
+            things on the checklist above that you cannot fix later. The jump to an incline pad buys
+            a harder walk at the same speed, and it is cheaper than people expect: several incline
+            pads sit inside the mid-range band. Our ranked
+            <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with incline</a>
+            compares the ones whose incline we could confirm, from fixed 5% decks to powered pads.
+          </p>
+          <p>
+            What the extra money rarely buys is a longer warranty. In the same survey, warranties
+            were about a year at both ends of the range, with extensions sold separately, and weight
+            ratings did not track price closely either. So check those two numbers on every pad
+            rather than assuming the dearer one is better on both.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Count the running costs too</h3>
+          <p>
+            A pad's realistic life of two to four years of daily use means the purchase price is
+            only part of the cost. Our cost guide adds a mat at about $40 to $65 and lubricant at
+            about $15 to $25 a bottle, and our guide to
+            <a href="/how-long-do-walking-pads-last/" class="text-[#0F62FE] font-medium">how long walking pads last</a>
+            covers what wears out first. Spread over its life, a $300 pad that lasts four years is
+            cheaper per year than a $150 pad that lasts eighteen months.
+          </p>`,
+    },
+    {
       id: 'warranty-service',
       heading: 'Warranty, Parts and Service for Budget Brands',
       html: `          <p>
@@ -360,6 +485,91 @@ export default {
             covers the method, and the manual sets the interval and product. For a low deck with
             no rails to lift, see
             <a href="/how-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how to lubricate a walking pad</a>.
+          </p>`,
+    },
+    {
+      id: 'reading-a-listing',
+      heading: 'How to Read a Walking Pad Listing',
+      html: `          <p>
+            Most walking pads are bought from a marketplace listing, and listings are written to
+            sell. The numbers are usually real, but the way they are presented can make a modest pad
+            look like a strong one. These are the checks that catch most of it.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Horsepower without the word "continuous"</h3>
+          <p>
+            A big horsepower figure in the title is almost always a peak rating. Look in the bullets
+            and the manual for a continuous figure. If there is none, treat the motor as unknown
+            rather than as the number in the title. Our ranking of incline pads found one maker
+            quoting 1.25 HP continuous and 3.5 HP peak on its own page, while the marketplace title
+            simply said 3.5 HP; the same machine, described two ways.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Belt size that is really deck size</h3>
+          <p>
+            Some listings give the overall dimensions of the machine, or the deck, and let you
+            assume that is the walking surface. Look for the words "running area", "walking area"
+            or "belt size", and if they are missing, ask the seller. Several pads we have ranked did
+            not state a belt length at all, which is itself useful information.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A "was" price nobody paid</h3>
+          <p>
+            Many pads sit well below their compare-at price for weeks at a time. Our cost guide
+            recorded one popular 2-in-1 at $299 against a $499 compare-at in November 2026. Judge a
+            deal against what the pad has actually sold for over the last month or two, not against
+            the crossed-out figure.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Decibels, "quiet" and "no assembly"</h3>
+          <p>
+            A decibel figure is rarely measured in a stated way and never covers footfall through
+            the floor, so it cannot settle whether a pad will disturb the flat below. "No assembly"
+            is usually true of flat pads and less true of handrail models, which may need the rail
+            fitted. And "smart" or "app" in the title tells you nothing about whether the pad works
+            without the app, which is the question that matters if the app is ever withdrawn.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Download the manual before you buy</h3>
+          <p>
+            The manual is where the honest numbers live: the continuous motor rating, any maximum
+            running time before a rest, the <a href="/how-often-to-lubricate-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>lubrication interval</a>, the electrical requirements and
+            exactly what the warranty covers. If a seller cannot or will not supply a manual before
+            purchase, that is a reason to keep looking.
+          </p>`,
+    },
+    {
+      id: 'safety-checks',
+      heading: 'Safety Checks: Recalls, Certification and the Stop',
+      html: `          <p>
+            Walking pads are low, slow machines, and that can make them feel harmless. They are
+            still motorised belts that people step on and off without looking, often with children
+            and pets in the house, so a few safety checks belong in the buying decision rather than
+            after it.
+          </p>
+          <p>
+            <strong>Check for recalls and warnings.</strong> Search the brand and model on the U.S.
+            Consumer Product Safety Commission's site before you buy, and again if you are buying
+            second-hand. In April 2026 the CPSC told owners of four Sperax walking pad and treadmill
+            models to stop using them and dispose of them, citing fall, burn and fire hazards, after
+            the importer would not agree to an acceptable recall. Our page on the
+            <a href="/sperax-walking-pad-recall/" class="text-[#0F62FE] font-medium">Sperax walking pad warning</a>
+            explains exactly what was said. Cheap marketplace pads come and go quickly, so a brand
+            you have never heard of deserves this check most of all.
+          </p>
+          <p>
+            <strong>Look for a safety listing mark.</strong> Electrical products sold in the US are
+            commonly tested by a nationally recognised testing laboratory, and the mark (UL, ETL or
+            CSA are the usual ones) appears on the rating label or in the manual. A listing that
+            cannot tell you whether the pad carries one is worth questioning, particularly for a
+            machine with a motor and controller that will run for hours a day.
+          </p>
+          <p>
+            <strong>Check how it stops.</strong> A safety key, a magnetic clip or an automatic stop
+            when you step off are all workable, as long as you know which one the pad has and keep
+            it in place. A pad that can only be stopped from a remote is the weakest arrangement,
+            because a lost or flat remote leaves you with no quick way to stop the belt.
+          </p>
+          <p>
+            <strong>Plan the plug.</strong> A pad has a smaller motor than a full treadmill, but
+            treat it like any other motorised machine: follow its manual's electrical requirements,
+            which for treadmills commonly mean a grounded outlet and no extension lead. Choose the
+            spot near a suitable outlet, not the other way round.
           </p>`,
     },
     {
@@ -423,6 +633,18 @@ export default {
       q: 'Are cheap walking pads worth it?',
       a: `Some are good value, but the risk with very cheap pads is support rather than the machine itself. Check the warranty, who honours it, and whether belts, remotes and safety keys are sold as spares. A pad that cannot be repaired when a remote fails can cost more in the end than a slightly dearer one.`,
     },
+    {
+      q: 'How much should I spend on a walking pad?',
+      a: `In November 2026 budget flat pads sold for about $130 to $250, mid-range flat pads about $250 to $450, incline pads about $230 to $400 and handrail models about $330 to $800. For slow desk walking a budget pad with a long enough belt is usually enough; spend more for a longer belt, a higher weight rating or a jogging mode, not for the compare-at price.`,
+    },
+    {
+      q: 'Do I need a walking pad with incline?',
+      a: `Not for slow walking at a desk. Incline is worth having if you want walks to get harder without walking faster, because most pads top out around 4 mph. A fixed 5% deck adds a little effort all the time; a powered incline lets you vary it. Several incline pads cost about the same as mid-range flat ones.`,
+    },
+    {
+      q: 'Is a walking pad or a treadmill better?',
+      a: `A walking pad is better for easy walking at a desk in a home where the machine has to disappear afterwards. A full treadmill is better for walking as a workout, adjustable incline, running and more than one user, with a belt of about 55 to 60 inches against roughly 34 to 47 on a pad, and a realistic life of 8 to 12 years against 2 to 4.`,
+    },
   ],
   mistakesHeading: 'Common Mistakes Buying a Walking Pad',
   mistakesIntro:
@@ -482,6 +704,12 @@ export default {
       title: 'New Year Walking Pad Deals',
       blurb: 'The pad prices January sales must beat.',
       url: '/new-year-walking-pad-deals/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Foldable Walking Pads',
+      blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
+      url: '/best-foldable-walking-pads/',
     },
   ],
   bottomLine: [

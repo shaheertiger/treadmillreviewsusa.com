@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.7k',
   h1: ['Treadmill Heart Rate', 'Not Working?'],
   standfirst:
@@ -476,6 +476,12 @@ export default {
       title: 'Treadmill Bluetooth Not Connecting',
       blurb: 'App, watch and heart rate pairing fixes.',
       url: '/treadmill-bluetooth-not-connecting/',
+    },
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Static Shock',
+      blurb: 'Why a treadmill shocks you, the humidity that stops it, and grounding options with costs.',
+      url: '/treadmill-static-shock/',
     },
   ],
   bottomLine: [

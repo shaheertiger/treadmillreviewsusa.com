@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Question Answered',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['Can a Treadmill Be Fixed', 'After Water Damage?'],
   standfirst:
@@ -100,6 +100,39 @@ export default {
             One thing to resist: the urge to power it up after a day because it "looks dry". The
             outside of a treadmill dries quickly; the inside of the <a href="/how-to-vacuum-treadmill-motor-compartment/" class="text-[#0F62FE] font-medium" data-autolink>motor compartment</a>, the console
             housing and the connectors do not.
+          </p>`,
+    },
+    {
+      id: 'flooded-basement',
+      heading: 'Treadmill in a Flooded Basement: What to Do, Hour by Hour',
+      html: `          <p>
+            A basement flood is the commonest way a home treadmill ends up standing in water, and it is the case where the order of steps matters most, because the outlet, the breaker panel and the machine are often all low down in the same room. The US Centers for Disease Control and Prevention's guidance on re-entering a flooded home, checked on 30 November 2026, sets the ground rules for anything electrical: never turn power on or off, or use an electrical appliance, while standing in water; if the main switch can only be reached through standing water, call an electrician to turn it off; have an electrician check the house's electrical system before the power goes back on; and make sure all electrical equipment and appliances are completely dry before returning them to service.
+          </p>
+          <p>
+            Applied to a treadmill, that gives a timeline. The times are a practical sequence, not a tested drying schedule; an inspection is a better guide than the clock.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">When</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What to do</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What not to do</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Before you go down</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Turn off the power to the basement at the breaker panel if you can reach it from a dry spot; if you cannot, call an electrician</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wade in to unplug the treadmill while the circuit is live</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">First hour</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">With the power off, unplug the treadmill, take the safety key out, and photograph the water line on the frame, the room and the source</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Switch the treadmill on, or raise the incline to lift the deck out of the water</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Day 1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pump or bail out the water, then move the treadmill to a dry, warm room with two people; wipe the frame and rollers dry</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Leave it standing in a damp basement because the water has gone</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Days 2 to 7</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dry with fans and a dehumidifier; call your insurer and arrange a technician to clean and inspect the control board and motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Use heat guns or a space heater on the machine; plug it in to "see if it works"</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">After the inspection</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power it up only once the technician and, if the outlet was under water, an electrician say so; run it empty first</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Use a basement outlet that was submerged before it has been checked</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Weeks 2 to 8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Listen for new roller or motor noise and watch for error codes; corrosion faults often appear late</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sell or give the treadmill away without saying it was flooded</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The CDC page also warns that a flooded home that has been closed up for several days should be assumed to have mould. For the treadmill, that is a reason to check the belt and the underside of the motor hood for a musty smell and visible growth, and to dry the room as well as the machine. If the flood water came from a sewer backup, treat the belt, deck and frame as contaminated and clean them with gloves on before anyone uses the machine.
+          </p>
+          <p>
+            Industry guidance on electrical equipment points the same way. NEMA, the US electrical manufacturers' association, publishes a guide to evaluating water-damaged electrical equipment that separates items which must be replaced from those a trained professional can recondition, and its summaries stress that equipment exposed to water should never be assumed safe just because it looks dry. A treadmill's control board is exactly that kind of equipment, which is why this page keeps saying "inspect before power".
           </p>`,
     },
     {
@@ -319,6 +352,37 @@ export default {
           </p>`,
     },
     {
+      id: 'cost-by-water-level',
+      heading: 'What a Water-Damage Repair Adds Up To, by How High the Water Got',
+      html: `          <p>
+            The parts table above prices components one at a time. Owners usually want the total, and the best predictor of the total is how high the water reached, because a treadmill's parts are stacked at predictable heights: the frame feet and rear roller at floor level, the motor control board and drive motor a few inches up inside the base, the deck above them, and the console at the top. The table adds up the estimated, fitted costs from the parts table for each level. They are estimates built from our own ranges, not quotes, and a technician's inspection can move a machine up or down a row.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Water reached</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Parts usually affected</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Likely work</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Estimated total, fitted</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spill on console or deck only</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console buttons, belt surface</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dry out, clean, re-lubricate if the belt was soaked</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0 to the cost of lubricant</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Floor level, under an inch, quickly removed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frame feet, rear roller ends</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dry, wipe, check rollers; inspection if unsure</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0 to about $150 for a call-out</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Into the base, below the board</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rollers, wiring connectors, low cabling</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Inspection and cleaning visit, possibly rollers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $75 to $150 call-out plus labour and any roller quote</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Over the motor control board</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Control board, connectors, motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Inspection, cleaning, likely a new board</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $375 to $850 (call-out plus a fitted board)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Over the motor and deck</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Board, motor, deck, belt, rollers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Board, motor and deck, often a belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $1,200 to $2,700 (board, motor, deck and belt fitted)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to the console</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Everything above, plus console electronics</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Usually replace the treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Above $1,500, more than most budget and mid-range machines are worth</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things push a bill to the top of its row. Dirty flood water, because silt and contamination mean cleaning as well as drying and make a board replacement more likely; and time, because a machine that sat wet for days has had longer to corrode. Two things pull it down: water that was clean and removed quickly, and an owner who did not switch the machine on while it was wet.
+          </p>
+          <p>
+            Compare the row your treadmill falls in against what the machine would cost to replace today, not what you paid. Our <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">treadmill cost guide</a> gives current prices by type, and the repair-or-replace section below explains why water damage tilts the answer towards replacement more than a single worn part would.
+          </p>`,
+    },
+    {
       id: 'insurance-warranty',
       heading: 'Will the Warranty or Home Insurance Cover Water Damage?',
       html: `          <p>
@@ -359,6 +423,37 @@ export default {
             value is close to the deductible, a claim may not be worth making, and claims can affect
             premiums.</li>
           </ul>`,
+    },
+    {
+      id: 'flood-insurance-basement',
+      heading: 'Does Flood Insurance Cover a Treadmill in the Basement?',
+      html: `          <p>
+            <strong>Usually not, under the federal flood programme.</strong> This is the question the homeowners-insurance answer above leaves open, and the answer surprises people. FEMA's fact sheet on basement coverage under the National Flood Insurance Program, which we checked on 30 November 2026 (released 21 October 2021), defines a basement as any area of a building with a floor below ground level on all sides. In a basement, NFIP contents cover extends only to a short list of items, and only if they are connected to a power source and contents cover was bought: clothes washers and dryers, portable or window air-conditioning units, and food freezers and the food in them. The same sheet lists personal property such as couches, computers and televisions among the things not covered in a basement. A treadmill is personal property, so on that wording a treadmill in a basement is not covered by an NFIP policy, even if it was plugged in.
+          </p>
+          <p>
+            Above the basement the picture changes. FloodSmart, the NFIP's consumer site, says most homeowners and renters policies do not cover flood damage, that contents policies cover up to $100,000 of flood damage to belongings kept inside the home, and that a new policy normally takes 30 days to take effect. A treadmill on a ground floor or in a garage at ground level is therefore the kind of belonging an NFIP contents policy is written for; one in a basement is not. Private flood policies can differ, so read the basement clause of the policy you actually hold.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source of the water</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill maker’s warranty</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Standard homeowners or renters policy</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">NFIP flood contents policy</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Burst pipe or appliance leak inside the home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Typically excluded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Often covered as sudden and accidental damage; check the policy</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not a flood</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Water backing up from a sewer or drain</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Typically excluded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NAIC says this typically requires a rider (an added endorsement)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Depends on the cause and the policy wording; the basement rule still applies</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rising flood water, ground-floor room</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Typically excluded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Most do not cover flood (FloodSmart, NAIC)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Can be covered under contents cover, up to $100,000</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rising flood water, basement</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Typically excluded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Most do not cover flood</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Personal property in a basement is listed as not covered (FEMA)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Slow leak, seepage or long-term damp</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Typically excluded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Often excluded as gradual damage</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not a flood</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drink spilled on the console</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Excluded as accidental damage</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rarely worth claiming against the deductible</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not a flood</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The National Association of Insurance Commissioners' flood page, also checked on 30 November 2026, agrees that flood is not typically covered by homeowners or renters policies, that NFIP contents cover is available up to $100,000 for an additional premium, and that NFIP and some private flood policies have a 30-day waiting period. The practical lesson for anyone with a treadmill in a basement is the one in the prevention section below: the cheapest cover is a room that does not flood. If yours has flooded once, moving the treadmill upstairs costs less than any policy.
+          </p>`,
     },
     {
       id: 'repair-or-replace',
@@ -457,6 +552,18 @@ export default {
     {
       q: 'Is sweat bad for a treadmill?',
       a: `Over time, yes. Sweat is salty and slightly acidic and tends to drip onto the same spots on the console, handrails and frame, where it lifts paint, rusts fasteners and gets into buttons. It is slow damage rather than an emergency, and wiping the machine down with a towel after each session prevents most of it.`,
+    },
+    {
+      q: 'Does flood insurance cover a treadmill in the basement?',
+      a: `Usually not under the National Flood Insurance Program. FEMA's basement fact sheet limits basement contents cover to items such as washers, dryers and freezers connected to power, and lists personal property such as couches, computers and televisions as not covered in a basement. A treadmill on a ground floor can be covered under NFIP contents cover, up to $100,000. Private flood policies differ, so read yours.`,
+    },
+    {
+      q: 'How long should a treadmill dry before you turn it on?',
+      a: `There is no tested figure. Several days in a warm, dry room with fans and a dehumidifier is a common rule of thumb after the electronics got wet, and longer after a flood. The CDC's flood guidance says electrical equipment must be completely dry before it returns to service, so an inspection of the motor compartment is a better guide than the calendar.`,
+    },
+    {
+      q: 'Can a flooded treadmill grow mould?',
+      a: `Yes. A belt left damp can grow mould in its weave, and the CDC advises assuming mould in a flooded home that has been closed up for several days. Dry the room as well as the machine, check the belt and the underside of the motor hood for a musty smell or growth, and clean anything touched by sewer water with gloves on.`,
     },
   ],
   mistakesHeading: 'Common Mistakes With a Wet Treadmill',

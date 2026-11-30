@@ -7,9 +7,9 @@ export default {
   kicker: 'Ownership Cost',
   breadcrumb: { name: 'By Price', url: '/price/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '3.2k',
   h1: ['Is iFIT', 'Worth It?'],
   standfirst:
@@ -482,6 +482,12 @@ export default {
       title: "Best iFIT Treadmills",
       blurb: "Six treadmills with iFIT from NordicTrack and ProForm, checked against Amazon listings on 6 November…",
       url: '/best-ifit-treadmills/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'NordicTrack treadmill prices checked on Cyber Monday, against earlier dated prices.',
+      url: '/nordictrack-cyber-monday-deals/',
     },
   ],
   bottomLine: [

@@ -518,6 +518,12 @@ export default {
       blurb: 'The prices January sales must beat.',
       url: '/new-year-treadmill-deals/',
     },
+    {
+      kicker: 'Brand',
+      title: 'LifeSmart Treadmills',
+      blurb: 'TM4500 PowerTouch, TM6500 and the rest of the range, with prices, warranty and who each suits.',
+      url: '/lifesmart-treadmills/',
+    },
   ],
   bottomLine: [
     `Under $500 you are buying a walking machine, and a

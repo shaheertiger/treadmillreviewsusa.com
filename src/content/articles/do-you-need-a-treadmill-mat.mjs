@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Do You Need a Treadmill Mat?',
   kicker: 'Setup',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.8k',
   h1: ['Do You Need a', 'Treadmill Mat?'],
   standfirst:
@@ -75,7 +75,7 @@ export default {
           <p>
             <strong>Structure-borne noise</strong> is vibration that passes from the machine into
             the floor and travels through the building's structure — joists, subfloor, walls —
-            before radiating as sound somewhere else. This is the thudding that people in the room
+            before radiating as sound somewhere else. This is the <a href="/treadmill-thumping-noise/" class="text-[#0F62FE] font-medium" data-autolink>thudding</a> that people in the room
             below hear, and it is the noise that causes complaints in flats. A dense mat genuinely
             reduces some of it by putting a resilient layer between the frame and the floor.
           </p>

@@ -1,18 +1,18 @@
 export default {
   slug: 'vision-fitness-treadmills',
   title: 'Vision Fitness Treadmills (2026): T600, T9200 and the Recall',
-  description: "Vision Fitness now lists one treadmill, the dealer-sold T600/T600E. What happened to the T9200, T40, T80 and TF20, and the January 2026 power-cord recall.",
+  description: "Vision Fitness lists 3 commercial treadmills: T600, Summit and Vista. The T600 was $5,899 at a US dealer on 30 Nov 2026. Old models and the 2026 recall.",
   crumbLabel: 'Vision Fitness Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.3k',
   h1: ['Vision Fitness Treadmills:', 'The T600 Today, and the Home Models Before It'],
   standfirst:
-    'Vision Fitness, a Johnson Health Tech brand, used to sell a full line of home treadmills through specialty dealers — the T9200, T9800, TF20, T40 and T80 among them. Its US site now lists one treadmill, the light-commercial T600 with an LED or touchscreen console, and directs buyers to a local Vision office. Here is what the T600 is and costs, what the old home models were, which of them are in the January 2026 recall, and where to look instead.',
+    'Vision Fitness, a Johnson Health Tech brand, used to sell a full line of home treadmills through specialty dealers — the T9200, T9800, TF20, T40 and T80 among them. Its site now lists three commercial treadmills, the T600, Summit and Vista, and directs buyers to a local Vision office; its North America catalogue shows only the T600 and the touchscreen T600E. Here is what the T600 is and costs, what the old home models were, which of them are in the January 2026 recall, and where to look instead.',
   ctas: [
     { label: 'The Short Answer', href: '#short-answer' },
     { label: 'The 2026 Recall', href: '#recalls' },
@@ -29,9 +29,9 @@ export default {
   lead: `For twenty years "Vision Fitness" meant a particular kind of treadmill: sold through specialty fitness
           stores rather than big-box retailers, a step above department-store brands in build and warranty, and
           made by the same company as Horizon and Matrix. Searches still reflect that, for the T9200 in particular.
-          But the line has changed. Vision's US website now presents the brand as a supplier to facilities —
-          gyms, apartment buildings, corporate fitness centres — and its catalogue lists a single treadmill, the
-          T600. The older home treadmills are no longer listed, and four of them were recalled in January 2026 for
+          But the line has changed. Vision's website now presents the brand as a supplier to facilities —
+          gyms, apartment buildings, corporate fitness centres — and its North America catalogue lists a single
+          treadmill, the T600, with the Summit and Vista models shown on its global site. The older home treadmills are no longer listed, and four of them were recalled in January 2026 for
           a loose power cord. This guide covers the T600 as a home purchase, what the older models were, how to
           check a used one, and the Johnson Health Tech home treadmills that now fill Vision's old role.`,
   products: [
@@ -137,15 +137,16 @@ export default {
       heading: 'Does Vision Fitness Still Make Home Treadmills? The Short Answer',
       navLabel: 'The Short Answer',
       html: `          <p>
-            <strong>Not as it used to. On 5 November 2026 Vision Fitness's US site listed one treadmill, the
-            light-commercial T600 (or T600E with a touchscreen), sold through dealers with no published price. The
+            <strong>Not as it used to. On 30 November 2026 Vision Fitness's website listed three commercial
+            treadmills — the T600 (or T600E with a touchscreen), the Summit and the Vista — all sold through local
+            offices and dealers with no published price, and its North America catalogue showed only the T600. The
             older home models, including the T9200 and the T40, T80 and TF20, are no longer listed, and several are in
             a January 2026 recall.</strong>
           </p>
           <p>
             The T600 is a serious machine: a 4.2 HP AC drive, a 22 by 60-inch running surface, 15% incline and a 400 lb
-            rating, figures Vision and a US dealer agree on. It is also non-folding, weighs 408 lb and, as a T600E,
-            cost $8,799 at the one US dealer price we could confirm. That puts it in a different category from the
+            rating, figures Vision and a US dealer agree on. It is also non-folding, weighs 408 lb and cost $5,899
+            with the LED console, or $8,799 as a T600E, at a US dealer on 30 November 2026. That puts it in a different category from the
             Vision home treadmills people remember.
           </p>
           <p>
@@ -172,9 +173,9 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What Vision sells now</h3>
           <p>
-            Vision's US site now describes treadmills built to handle high-traffic environments and addresses gyms,
-            health clubs, corporate gyms and multifamily housing. Alongside the T600 it lists ellipticals, bikes, the
-            Summit cardio series and selectorized, plate-loaded and free-weight strength equipment, and asks buyers to
+            Vision's site now describes treadmills built to handle high-traffic environments and addresses gyms,
+            health clubs, corporate gyms and multifamily housing. Alongside its three treadmills it lists
+            ellipticals, bikes, the rest of the Summit cardio series and selectorized, plate-loaded and free-weight strength equipment, and asks buyers to
             contact a local Vision office rather than buy online. It does not mention home use. Johnson Health Tech's
             premium home treadmills now carry the
             <a href="/matrix-fitness/" class="text-[#0F62FE] font-medium">Matrix</a> name, and its mid-range home
@@ -220,9 +221,9 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Price and warranty</h3>
           <p>
-            Vision publishes no prices. Fitness Supply listed the T600E at $8,799 on 5 November 2026. A US T600ENT listing
-            seen in search results showed the same figure; earlier listings put the LED T600 at about $5,400 in the US and
-            $4,699 in Canada, but we could not confirm those on the day. Warranty depends on the dealer and on how the
+            Vision publishes no prices. Fitness Supply listed the T600E at $8,799 on 5 November 2026 and again on 30
+            November 2026, when it also listed the LED T600 at $5,899, both shown as available. Earlier listings put the
+            LED T600 at about $5,400 in the US and $4,699 in Canada; the $5,899 figure is the one we could confirm. Warranty depends on the dealer and on how the
             treadmill is used: Fitness Supply's commercial-use terms were 7 years on the frame, 5 on the motor and parts,
             2 on labour and 90 days on wear items, and another retailer page in search results showed a lifetime frame,
             5-year motor and 2-year labour term, which may be the residential version. Ask the dealer for the warranty in
@@ -235,6 +236,43 @@ export default {
             size and weight: 85 inches long, 65 inches high and 408 lb, with no fold. Our guide to putting a
             <a href="/gym-treadmill-for-home/" class="text-[#0F62FE] font-medium">gym treadmill in a home</a>
             covers floors, stairs and access routes.
+          </p>`,
+    },
+    {
+      id: 'current-lineup',
+      heading: 'Every Vision Treadmill Listed Now: T600, Summit and Vista',
+      navLabel: 'T600, Summit and Vista',
+      html: `          <p>
+            We read Vision's product pages on 30 November 2026. The site, now one global site with a region selector rather than a separate US site, lists three treadmills, each with a choice of console, and each page carries the same line: product availability may vary by region, contact your local office. Vision's North America product catalogue, linked from the same pages, shows only the T600 and T600E, so for a US buyer the T600 is the model a dealer is most likely to quote. The figures below are Vision's own.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Figure</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">T600 / T600E</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Summit</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Vista</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console options</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LED, or 22-in. touchscreen (T600E)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">DLED or ENT touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">DLED or entertainment, both 16 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drive</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.2 HP AC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.2 HP AC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">BLDC (brushless) drive; no HP figure given</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running area</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">60 x 22 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">60 x 22 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">60 x 22 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed on 100-120 V</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5-12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5-12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5-12 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0-15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0-15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0-15%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Machine weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">408 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">382 lb (DLED), 395 lb (ENT)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">324 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Length x width x height</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">85 x 36 x 65 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">85 x 36 x 61 in. (DLED), 64 in. (ENT)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">84.6 x 35.8 x 60.6 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">US plug</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NEMA 5-15 (100-120 V)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NEMA 5-20 (100-120 V)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NEMA 5-15R 120 V</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth FTMS to apps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In the North America catalogue</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three things stand out for anyone thinking of one at home. All three share the T600's 60 by 22-inch deck, 15% incline and 400 lb rating, so the differences are drive, weight and console rather than size. The Vista is the lightest at 324 lb and is the one Vision pitches at value-conscious facilities, with a brushless drive in place of the 4.2 HP AC motor. And the Summit's North American power specification is a NEMA 5-20 plug, the kind with one sideways blade that needs a 20-amp outlet and circuit, where the T600 and Vista list the ordinary 15-amp plug shape. Our guide to a <a href="/treadmill-trips-breaker/" class="text-[#0F62FE] font-medium">treadmill that trips the breaker</a> explains the circuit side of that difference. None of the three folds.
+          </p>
+          <p>
+            Because the Summit and Vista are not in the North America catalogue, a US dealer may not be able to supply them; ask before you plan around one. We have not tested any of these machines.
           </p>`,
     },
     {
@@ -300,6 +338,37 @@ export default {
           </p>`,
     },
     {
+      id: 'recall-serials',
+      heading: 'Is My Vision Treadmill Recalled? Serial Number Ranges',
+      navLabel: 'Recall Serial Numbers',
+      html: `          <p>
+            The CPSC notice for recall 26-203, which we re-read through the CPSC's recall database on 30 November 2026, lists the recalled Vision units by model code and frame serial number. The serial starts with TM and the model code, then the build date as year and month (YYMM). The ranges below are copied from the notice; the build dates are our reading of the YYMM digits.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model (code)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Recalled serial numbers</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Build dates covered</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TF20 (TM432)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM4321108BD00255 to TM4321610CA00033</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">August 2011 to October 2016</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TF20 (TM432C)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM432C1210CA00002 to TM432C1606CA00200</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">October 2012 to June 2016</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T40 (TM433)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM4331201BD00466 to TM4331510BD00004</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">January 2012 to October 2015</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T40 (TM433C)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM433C1408CJ00001 to TM433C1602CA00631</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">August 2014 to February 2016</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T80 (TM445)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM4451210BC00001 to TM4451505BC00150, and TM4451212BD00002 to TM4451406BD00125</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">October 2012 to May 2015</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T9800 (TM87)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Five individual serials only: TM87D070600070, TM87D080600128, TM87D0940059, TM87D120100125 and TM87D1206000127</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Listed units only</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The notice also describes how to recognise a recalled unit without the serial: a 60 by 20-inch running platform, a 33-inch-wide console, "Vision" printed on the treadmill and belt, and a straight power cord with no power cord bracket. If your machine has a bracket or the new cord with an automatic locking plug, it has been dealt with. If it has neither, the CPSC says to push the cord fully into the socket before every use until the free replacement cord arrives; Johnson Health Tech North America's recall line is 800-211-4590, 8 a.m. to 5 p.m. Central, Monday to Friday, and Vision's recall site, recalls.visionfitness.com, has the claim form and fitting instructions.
+          </p>
+          <p>
+            The same recall covers Matrix Retail T30, TF30, T50, TF50 and T75 treadmills, which share the platform; our <a href="/matrix-fitness/" class="text-[#0F62FE] font-medium">Matrix Fitness guide</a> covers those. The serial check matters most when buying used, which is where most Vision home treadmills now change hands.
+          </p>`,
+    },
+    {
       id: 'alternatives',
       heading: 'What to Buy Instead of a Vision Home Treadmill',
       html: `          <p>
@@ -333,11 +402,45 @@ export default {
             who will deliver, install and honour the warranty.
           </p>`,
     },
+    {
+      id: 'price-check',
+      heading: 'Vision T600 vs Home Alternatives: Prices on 30 November 2026',
+      navLabel: 'Prices, 30 Nov 2026',
+      html: `          <p>
+            Cyber Monday 2026 fell on 30 November, so we checked the T600's dealer price against the home treadmills on this page the same day, on each seller's own store. Specifications are the makers' figures as given on this page and in our reviews.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price on 30 Nov 2026</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Deck</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Drive</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Vision T600 (LED)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$5,899</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fitness Supply (US dealer)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.2 HP AC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0-15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Vision T600E (touchscreen)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$8,799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fitness Supply</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.2 HP AC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0-15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Life Fitness Run CX</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3,919 (list $4,899)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Life Fitness store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP continuous DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0-15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.8 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,999 (list $2,699)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not published</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0-15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">375 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.4 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,799 (list $2,399)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not published</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0-15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            On those prices the LED T600 costs about three times a Horizon 7.8 AT from the same parent company and about $2,000 more than a Life Fitness Run CX with the same 400 lb rating. What the extra money buys is an AC drive and a frame rated for facility use, plus no fold and 408 lb to get through the door. For one or two people at home that is rarely worth it. For a home gym shared by a large, heavy-use household, a building's fitness room or a buyer who wants club-grade parts, it can be. Our <a href="/horizon-7-8-at-treadmill/" class="text-[#0F62FE] font-medium">Horizon 7.8 AT review</a> and <a href="/life-fitness-run-cx-treadmill/" class="text-[#0F62FE] font-medium">Life Fitness Run CX review</a> cover the two home alternatives in detail.
+          </p>
+          <p>
+            Dealer prices can include or exclude delivery, installation and old-machine removal, and a light-commercial treadmill sold for home use may carry different warranty terms from the commercial ones a dealer quotes by default. Compare like with like before treating the gap as fixed.
+          </p>`,
+    },
   ],
   faqs: [
     {
       q: 'Does Vision Fitness still make treadmills?',
-      a: 'Yes, but only one on its US site on 5 November 2026: the light-commercial T600, with an LED console or as the T600E with a 22-inch touchscreen, sold through dealers. The home models such as the TF20, T40, T80 and T9200 are no longer listed; the recall notice says the recalled home models were sold until May 2025.',
+      a: 'Yes, but only commercial ones. On 30 November 2026 its site listed the T600 (LED console, or T600E with a 22-inch touchscreen), the Summit and the Vista, sold through local offices and dealers; its North America catalogue shows only the T600. The home models such as the TF20, T40, T80 and T9200 are no longer listed; the recall notice says the recalled home models were sold until May 2025.',
     },
     {
       q: 'Who owns Vision Fitness?',
@@ -345,7 +448,7 @@ export default {
     },
     {
       q: 'How much is a Vision T600 treadmill?',
-      a: 'Vision publishes no price. On 5 November 2026 Fitness Supply, a US dealer, listed the touchscreen T600E at $8,799. Earlier US listings put the LED T600 at about $5,400, which we could not confirm on the day. Prices vary by dealer and region.',
+      a: 'Vision publishes no price. On 30 November 2026 Fitness Supply, a US dealer, listed the LED T600 at $5,899 and the touchscreen T600E at $8,799. Prices vary by dealer and region, and delivery, installation and the warranty terms for home use are worth confirming in writing.',
     },
     {
       q: 'What are the Vision T600 specs?',
@@ -362,6 +465,14 @@ export default {
     {
       q: 'What replaced Vision home treadmills?',
       a: 'Johnson Health Tech’s other home brands. The Horizon 7.8 AT, $1,999 on 5 November 2026, has a 22 by 60-inch deck, 15% incline and 375 lb rating; Matrix covers the premium dealer market Vision’s top home models sold into.',
+    },
+    {
+      q: 'What are the Vision Summit and Vista treadmills?',
+      a: `They are the two commercial treadmills Vision lists alongside the T600. On 30 November 2026 Vision gave both a 60 by 22-inch running area, 0.5 to 12 mph on 120 V, 0 to 15% incline and a 400 lb user limit. The Summit has a 4.2 HP AC drive and weighs 382 to 395 lb; the Vista has a brushless drive and weighs 324 lb. Neither is in Vision's North America catalogue, so ask a dealer about US availability.`,
+    },
+    {
+      q: 'Is a Vision T600 better than a Horizon 7.8 AT for home use?',
+      a: `It is more machine, not necessarily a better home buy. The T600 has a 4.2 HP AC drive and a 400 lb rating, weighs 408 lb and does not fold; it was $5,899 at a US dealer on 30 November 2026. The Horizon 7.8 AT, from the same parent company, has the same 22 by 60-inch deck and 15% incline, a 375 lb rating and a fold, and was $1,999 on Horizon's store that day.`,
     },
   ],
   mistakesHeading: 'Common Mistakes Buying a Vision Treadmill',
@@ -413,8 +524,9 @@ export default {
     },
   ],
   bottomLine: [
-    `<strong class="text-white">Vision Fitness now lists one treadmill in the US: the light-commercial T600, or the
-          T600E with a touchscreen at $8,799 from the one dealer price we confirmed.</strong> Its figures are strong —
+    `<strong class="text-white">Vision Fitness now sells commercial treadmills only, and in North America that
+          means the T600: $5,899 with the LED console or $8,799 as the touchscreen T600E at a US dealer on 30
+          November 2026.</strong> Its figures are strong —
           4.2 HP AC, 22 by 60 inches, 15% incline, 400 lb — but it is a facility machine. The old home models are no
           longer listed, and the TF20, T40, T80 and T9800 are in a January 2026 power-cord recall with a free fix.`,
     `For a home, Vision's parent company sells the

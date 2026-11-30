@@ -2,15 +2,15 @@ export default {
   slug: 'horizon-7-0-at-treadmill',
   title: 'Horizon 7.0 AT Treadmill Review (2026): Specs and Warranty',
   description:
-    'The Horizon Fitness 7.0 AT treadmill checked against Horizon’s listing and three independent reviews: 20 x 60 in. deck, 12 mph, 15% incline, 325 lb, no subscription. Plus how its sale pricing works around Black Friday.',
+    'Horizon 7.0 AT treadmill: 20 x 60 in. deck, 12 mph, 15% incline, 325 lb limit, no subscription, checked against Horizon and three independent reviews.',
   crumbLabel: 'Horizon 7.0 AT Treadmill',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.8k',
-  h1: ['Horizon Fitness 7.0 AT', 'Treadmill Review'],
+  h1: ['Horizon 7.0 AT', 'Treadmill Review'],
   standfirst:
     'The 7.0 AT is the cheapest Horizon with a full 60-inch running deck and the model most Horizon buyers should start from. This review sets out what Horizon and independent reviewers agree on, the one figure Horizon does not publish, what reviewers consistently report, and how to judge its price around Black Friday.',
   ctas: [

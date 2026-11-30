@@ -483,6 +483,12 @@ export default {
       blurb: 'What a fold costs in stability, deck and motor, and when it is worth paying for.',
       url: '/folding-vs-non-folding-treadmill/',
     },
+    {
+      kicker: 'Roundup',
+      title: 'Best Foldable Walking Pads',
+      blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
+      url: '/best-foldable-walking-pads/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A walking pad stores flat and suits walking while you do

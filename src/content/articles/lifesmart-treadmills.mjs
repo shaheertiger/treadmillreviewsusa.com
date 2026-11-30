@@ -837,6 +837,12 @@ export default {
       blurb: 'Every model, Amazon and Costco.',
       url: '/how-much-does-a-lifesmart-treadmill-cost/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Yesoul Treadmills',
+      blurb: 'T3S Plus and the 30%-incline T5 line: prices, trials, warranty and no required subscription.',
+      url: '/yesoul-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">LifeSmart's appeal is PowerTouch, a fold that does the lifting for you, plus decline

@@ -212,8 +212,8 @@ ${productNodes}${itemListNode(spec)}  ],
 };`;
 }
 
-function contentsNav(spec) {
-  const entries = [...spec.sections.map((s) => ({ id: s.id, label: s.navLabel ?? s.heading })), { id: 'faq', label: 'Frequently asked questions' }];
+function contentsNav(spec, sections = spec.sections) {
+  const entries = [...sections.map((s) => ({ id: s.id, label: s.navLabel ?? s.heading })), { id: 'faq', label: 'Frequently asked questions' }];
   return entries.map((e) => `            <li><a href="#${e.id}">${e.label}</a></li>`).join('\n');
 }
 
@@ -402,6 +402,33 @@ const TRUST_BOX = `
         </section>
 `;
 
+/**
+ * Optional interactive tool (a calculator) declared by a spec as
+ * `tool: { id, heading, navLabel?, after?, intro?, html, script }`. It renders as its own
+ * section, placed after the section whose id is `after` (default: the first section), and is
+ * listed in the contents like any other. `html` is the form markup and must avoid `{` and `}`
+ * (Astro reads them as expressions); `script` is plain browser JS, emitted inside
+ * `<script is:inline>` so Astro passes it through untouched. The page must still read in full
+ * with scripts off, so a spec with a tool should also carry the equivalent lookup table.
+ */
+function withTool(spec) {
+  const t = spec.tool;
+  if (!t) return spec.sections;
+  if (/[{}]/.test(t.html)) throw new Error(`${spec.slug}: tool.html must not contain { or }`);
+  if (/<\/script/i.test(t.script)) throw new Error(`${spec.slug}: tool.script must not contain </script>`);
+  const at = t.after ? spec.sections.findIndex((s) => s.id === t.after) : 0;
+  if (at === -1) throw new Error(`${spec.slug}: tool.after "${t.after}" is not a section id`);
+  const html = `${t.intro ? t.intro.trim() + '\n' : ''}          <div class="ed-tool not-prose" data-tool="${t.id}">
+${t.html.trim()}
+          </div>
+          <script is:inline>
+${t.script.trim()}
+          </script>`;
+  const list = [...spec.sections];
+  list.splice(at + 1, 0, { id: t.id, heading: t.heading, navLabel: t.navLabel, html });
+  return list;
+}
+
 // Astro's HTML compression drops a line break between a word and an inline tag, so
 // "explained in\n<a ...>" rendered as "explained in<a>". Turn those breaks into real spaces.
 // ---------------------------------------------------------------------------
@@ -481,7 +508,7 @@ function render(spec) {
 }
 
 function renderPage(spec) {
-  const sections = spec.sections;
+  const sections = withTool(spec);
   const first = sections.findIndex((s) => s.products);
   const up = '../'.repeat((spec.slug.match(/\//g) ?? []).length);
   const crumb = spec.breadcrumb ?? { name: 'Best Lists', url: '/best-of/' };
@@ -576,7 +603,7 @@ ${topPicksBox(spec)}
         <nav class="ed-toc not-prose" aria-label="${TOC_LABEL[pageType(spec)]}">
           <h2>${TOC_LABEL[pageType(spec)]}</h2>
           <ol>
-${contentsNav(spec)}
+${contentsNav(spec, sections)}
           </ol>
         </nav>
 

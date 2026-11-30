@@ -10,8 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Explainer',
   updated: 'November 2026',
-  updatedLong: 'November 21, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-21',
+  modified: '2026-11-30',
   h1: ['Average Time on a Treadmill', 'Stress Test by Age'],
   standfirst:
     'There is no single official "normal time" table, but the published data are clear on the shape: exercise capacity falls with age and is lower in women, and the ACC/AHA guideline aims for 6 to 12 minutes of exercise. In one large study of adults over 75 on the Bruce protocol, median time was 7 minutes 22 seconds for men aged 76 to 80 and 6 minutes for women.',
@@ -285,7 +286,7 @@ export default {
             Time also matters inside the test, not just at the end. The ACC/AHA 2002 guideline
             notes that ischemic changes appearing early, after fewer than 6 minutes of the Bruce
             protocol, carry a much higher relative risk than the same changes appearing late. That
-            is the logic the Duke Treadmill Score builds on, below.
+            is the logic the <a href="/duke-treadmill-score/" class="text-[#0F62FE] font-medium" data-autolink>Duke Treadmill Score</a> builds on, below.
           </p>
           <p>
             What a "good time" is <em>not</em> is a diagnosis. A long time with worrying ECG

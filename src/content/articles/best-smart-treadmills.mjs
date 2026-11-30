@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.7k',
   h1: ['Best Smart Treadmills', 'Screens, Apps and the Ongoing Cost'],
   standfirst:
@@ -235,7 +235,7 @@ export default {
             deck for its price, but it is no longer clearly listed on ProForm's own site and retail
             listings describe versions with different screens and specifications; our
             <a href="/proform-pro-5000-treadmill/" class="text-[#0F62FE] font-medium">Pro 5000 review</a>
-            still covers it if you find one. The NordicTrack T 6.5 S has also dropped off
+            still covers it if you find one. The <a href="/nordictrack-t-6-5-s-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack T 6.5 S</a> has also dropped off
             NordicTrack's site, and its five-inch display was never much of a smart screen.
           </p>`,
     },
@@ -552,6 +552,12 @@ export default {
       title: "Best iFIT Treadmills",
       blurb: "Six treadmills with iFIT from NordicTrack and ProForm, checked against Amazon listings on 6 November…",
       url: '/best-ifit-treadmills/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'Yesoul Treadmills',
+      blurb: 'T3S Plus and the 30%-incline T5 line: prices, trials, warranty and no required subscription.',
+      url: '/yesoul-treadmills/',
     },
   ],
   bottomLine: [

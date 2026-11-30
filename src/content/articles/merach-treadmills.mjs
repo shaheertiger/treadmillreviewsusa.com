@@ -1,6 +1,6 @@
 export default {
   slug: 'merach-treadmills',
-  title: 'Merach Treadmills (2026): Are They Any Good? Models Compared',
+  title: 'Merach Treadmills and Walking Pads (2026): Any Good? Compared',
   description:
     'Merach sells 2 walking pads and 4 T12 treadmills from $299.99 to $599.99, with a 1-year warranty that becomes 2 years if you register. Every model compared.',
   crumbLabel: 'Merach Treadmills',
@@ -674,6 +674,12 @@ export default {
       title: 'How Much Does a MERACH Treadmill Cost?',
       blurb: 'Every MERACH pad and treadmill, priced.',
       url: '/how-much-does-a-merach-treadmill-cost/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'Yesoul Treadmills',
+      blurb: 'T3S Plus and the 30%-incline T5 line: prices, trials, warranty and no required subscription.',
+      url: '/yesoul-treadmills/',
     },
   ],
   bottomLine: [

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.1k',
   h1: ['Where to Put a Treadmill', 'in Your House'],
   standfirst:
@@ -542,6 +542,12 @@ export default {
       title: 'Kids Treadmill Guide',
       blurb: 'Age limits by brand, CDC and AAP activity advice, child injury data, toy treadmills and a home checklist.',
       url: '/kids-treadmill/',
+    },
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Water Damage',
+      blurb: 'Flooded basement, spills or a wet console: what to check before powering on, and what repair costs.',
+      url: '/treadmill-water-damage/',
     },
   ],
   bottomLine: [

@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Sole F89 Treadmill',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 15, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-15',
+  modified: '2026-11-30',
   socialProof: '1.7k',
   h1: ['Sole F89', 'Treadmill Review'],
   standfirst:
@@ -104,7 +104,7 @@ export default {
           </p>
           <p>
             It was not a retailer exclusive or a regional variant. Sole sold it directly in the US,
-            Dick's carried it, a UK retailer listed it as the "F89 ENT", and a New Zealand
+            <a href="/dicks-sporting-goods-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Dick's</a> carried it, a UK retailer listed it as the "F89 ENT", and a New Zealand
             retailer carried it through its online range; the New Zealand listing we found no longer
             loads. The F89 is simply a model Sole sold widely and has now taken off its own stores.
           </p>

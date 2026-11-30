@@ -1,15 +1,15 @@
 export default {
   slug: 'livestrong-treadmill',
-  title: 'LIVESTRONG LS10.0T Treadmill (2026): Specs, Parts and Used Value',
+  title: 'LIVESTRONG Treadmill LS10.0T (2026): Specs, Parts, Used Value',
   description:
-    'The LIVESTRONG LS10.0T is discontinued: 20 x 55 in. deck, 12 mph, 12% incline, 325 lb. Parts from a $125 belt to a $534 motor, used value and replacements.',
+    'LIVESTRONG treadmill LS10.0T: discontinued; 20 x 55 in. deck, 12 mph, 12% incline, 325 lb. Manual, parts from a $125 belt to a $534 motor, used value.',
   crumbLabel: 'LIVESTRONG Treadmill',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.6k',
   h1: ['LIVESTRONG Treadmill:', 'The LS10.0T, Parts and Used Value'],
   standfirst:

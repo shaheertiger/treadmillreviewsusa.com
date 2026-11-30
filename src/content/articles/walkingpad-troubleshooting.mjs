@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-27',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.0k',
   h1: ['WalkingPad', 'Troubleshooting'],
   standfirst:
@@ -372,6 +372,12 @@ export default {
       title: 'Cyber Monday Walking Pad Deals',
       blurb: 'WalkingPad and rival prices this week.',
       url: '/cyber-monday-walking-pad-deals/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'KingSmith WalkingPad',
+      blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
+      url: '/kingsmith-walkingpad/',
     },
   ],
   bottomLine: [

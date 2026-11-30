@@ -533,6 +533,12 @@ ${row('Star Trac', 'Core Health &amp; Fitness', 'No home range', 'Check the mode
       blurb: 'Power, error log and belt, from Precor manuals.',
       url: '/precor-treadmill-troubleshooting/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Vision Fitness Treadmills',
+      blurb: 'The T600 and newer Summit and Vista, current prices, and how to check the recall serial ranges.',
+      url: '/vision-fitness-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A Precor treadmill is a club machine, and in 2026 a home buyer

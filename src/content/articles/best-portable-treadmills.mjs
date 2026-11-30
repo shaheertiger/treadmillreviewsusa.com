@@ -6,7 +6,7 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-18',
   socialProof: '2.2k',
   h1: ['Best Portable Treadmills', 'Sorted by How They Move'],
@@ -738,6 +738,12 @@ export default {
       blurb: 'The CPSC warning on four Sperax models, explained.',
       url: '/sperax-walking-pad-recall/',
     },
+    {
+      kicker: 'Roundup',
+      title: 'Best Foldable Walking Pads',
+      blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
+      url: '/best-foldable-walking-pads/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For most people, the best portable treadmill is the WalkingPad Z1</strong>:
@@ -749,5 +755,5 @@ export default {
             will travel, not by the word on the listing. Before the first move, read our guide to
             <a href="/how-to-move-a-treadmill/" class="text-[#5AA9FF] font-bold no-underline">moving a treadmill</a>.`,
   ],
-  modified: '2026-11-29',
+  modified: '2026-11-30',
 };

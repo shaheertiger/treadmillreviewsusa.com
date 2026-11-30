@@ -396,6 +396,12 @@ export default {
       blurb: 'Gym-built machines for home, and what they ask of your space.',
       url: '/commercial-treadmills/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Vision Fitness Treadmills',
+      blurb: 'The T600 and newer Summit and Vista, current prices, and how to check the recall serial ranges.',
+      url: '/vision-fitness-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A Star Trac treadmill is a gym machine, and for most home buyers

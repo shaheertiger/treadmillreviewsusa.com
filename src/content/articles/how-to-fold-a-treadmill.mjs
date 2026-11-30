@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Ownership',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['How to Fold', 'a Treadmill'],
   standfirst:
@@ -466,6 +466,12 @@ export default {
       title: 'Best Folding Treadmills',
       blurb: 'The folding machines worth shortlisting if space is the constraint.',
       url: '/best-folding-treadmills/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Foldable Walking Pads',
+      blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
+      url: '/best-foldable-walking-pads/',
     },
   ],
   bottomLine: [

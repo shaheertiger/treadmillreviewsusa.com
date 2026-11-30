@@ -1,6 +1,6 @@
 export default {
   slug: 'best-walking-pads',
-  title: 'Best Walking Pad (2026): 6 Picks and Which One to Buy',
+  title: 'Best Walking Pads for Home (2026): 6 Picks and Which to Buy',
   description:
     'What is the best walking pad? Our pick for most people, plus budget, compact-folding, heavy-duty, incline and jogging picks, with the sources behind every figure.',
   crumbLabel: 'Best Walking Pads',
@@ -625,6 +625,24 @@ export default {
       title: 'New Year Walking Pad Deals',
       blurb: 'The pad prices January sales must beat.',
       url: '/new-year-walking-pad-deals/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'Yagud Walking Pads',
+      blurb: 'Four Yagud pads from $93 to $339 checked against their listings, and the rivals that match them on paper.',
+      url: '/yagud-walking-pad/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Foldable Walking Pads',
+      blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
+      url: '/best-foldable-walking-pads/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'KingSmith WalkingPad',
+      blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
+      url: '/kingsmith-walkingpad/',
     },
   ],
   bottomLine: [

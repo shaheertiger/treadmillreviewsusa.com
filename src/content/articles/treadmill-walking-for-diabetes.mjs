@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-19',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['Treadmill Walking', 'for Diabetes'],
   standfirst:
@@ -429,6 +429,12 @@ export default {
       title: 'How Long Should I Walk on a Treadmill?',
       blurb: 'Session length by goal and fitness, from five minutes to an hour.',
       url: '/how-long-should-i-walk-on-a-treadmill/',
+    },
+    {
+      kicker: 'Calculator',
+      title: 'Duke Treadmill Score Calculator',
+      blurb: 'Work out the Duke score from Bruce minutes, ST change and angina, with risk groups and examples.',
+      url: '/duke-treadmill-score/',
     },
   ],
   bottomLine: [

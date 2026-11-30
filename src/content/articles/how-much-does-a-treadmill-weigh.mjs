@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['How Much Does', 'a Treadmill Weigh?'],
   standfirst:
@@ -219,7 +219,7 @@ export default {
           <p>
             Placing the machine near a load-bearing wall, where the floor is typically stiffest,
             can reduce bounce. A dense rubber mat helps with floor protection and some
-            higher-frequency vibration, though it will not cancel the thud of footstrikes. Walking
+            higher-frequency vibration, though it will not cancel the <a href="/treadmill-thumping-noise/" class="text-[#0F62FE] font-medium" data-autolink>thud</a> of footstrikes. Walking
             transmits far less than running, which is one reason walking pads and walking-focused
             machines are popular in apartments.
           </p>

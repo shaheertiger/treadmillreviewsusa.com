@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.1k',
   h1: ['Home Exercise Equipment:', 'Which Cardio Machine?'],
   standfirst:
@@ -194,7 +194,7 @@ export default {
             figure on a listing describes. It matters in an open-plan living space.
           </p>
           <p>
-            <strong>Structure-borne noise</strong> — the thud of footfalls transmitted through the
+            <strong>Structure-borne noise</strong> — the <a href="/treadmill-thumping-noise/" class="text-[#0F62FE] font-medium" data-autolink>thud</a> of footfalls transmitted through the
             floor into the room below — is what neighbours complain about, and it is much harder to
             fix. A mat helps; it rarely solves it entirely.
           </p>

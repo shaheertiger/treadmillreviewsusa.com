@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.2k',
   h1: ['Treadmill', 'Burning Smell?'],
   standfirst:
@@ -406,6 +406,12 @@ export default {
       title: 'Treadmill Making a Squeaking Noise',
       blurb: 'Three questions that locate any treadmill noise before you treat it.',
       url: '/treadmill-squeaking-noise/',
+    },
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Water Damage',
+      blurb: 'Flooded basement, spills or a wet console: what to check before powering on, and what repair costs.',
+      url: '/treadmill-water-damage/',
     },
   ],
   bottomLine: [

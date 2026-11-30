@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-17',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['What Speed Should a Senior', 'Walk on a Treadmill?'],
   standfirst:
@@ -509,6 +509,12 @@ export default {
       title: 'Should You Hold the Handrails?',
       blurb: 'When a light touch helps and when gripping is a sign to slow down.',
       url: '/should-you-hold-the-handrails-on-a-treadmill/',
+    },
+    {
+      kicker: 'Calculator',
+      title: 'Duke Treadmill Score Calculator',
+      blurb: 'Work out the Duke score from Bruce minutes, ST change and angina, with risk groups and examples.',
+      url: '/duke-treadmill-score/',
     },
   ],
   bottomLine: [

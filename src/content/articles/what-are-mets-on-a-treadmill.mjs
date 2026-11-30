@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['What Are METs', 'on a Treadmill?'],
   standfirst:
@@ -500,6 +500,12 @@ export default {
       title: 'Treadmill Heart Rate Zones',
       blurb: 'How to set zones, what they are worth, and why grip sensors mislead.',
       url: '/treadmill-heart-rate-zones/',
+    },
+    {
+      kicker: 'Calculator',
+      title: 'Duke Treadmill Score Calculator',
+      blurb: 'Work out the Duke score from Bruce minutes, ST change and angina, with risk groups and examples.',
+      url: '/duke-treadmill-score/',
     },
   ],
   bottomLine: [

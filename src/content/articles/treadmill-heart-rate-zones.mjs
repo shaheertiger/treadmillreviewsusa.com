@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treadmill Heart Rate Zones',
   kicker: 'Training Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '3.8k',
   h1: ['Treadmill', 'Heart Rate Zones'],
   standfirst:
@@ -377,6 +377,12 @@ export default {
       title: 'Treadmill Pace & Speed Chart',
       blurb: 'Using incline rather than speed to reach a zone.',
       url: '/treadmill-pace-and-speed-chart/',
+    },
+    {
+      kicker: 'Calculator',
+      title: 'Duke Treadmill Score Calculator',
+      blurb: 'Work out the Duke score from Bruce minutes, ST change and angina, with risk groups and examples.',
+      url: '/duke-treadmill-score/',
     },
   ],
   bottomLine: [

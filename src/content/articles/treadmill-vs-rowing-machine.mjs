@@ -6,9 +6,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.5k',
   h1: ['Treadmill vs', 'Rowing Machine'],
   standfirst:
@@ -222,7 +222,7 @@ export default {
           </p>
           <p>
             What a rower lacks is footfall impact. Treadmill noise that reaches a downstairs neighbour is
-            mostly the thud of steps transmitted through the floor, and it is hard to eliminate fully. A
+            mostly the <a href="/treadmill-thumping-noise/" class="text-[#0F62FE] font-medium" data-autolink>thud</a> of steps transmitted through the floor, and it is hard to eliminate fully. A
             rower transmits much less of that, though the seat's travel and the end of each stroke can
             still produce a rhythmic sound through a lightweight floor. If you live above someone, a
             magnetic or water rower is usually the easier neighbour. Our

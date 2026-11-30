@@ -462,6 +462,12 @@ export default {
       blurb: 'Single-outlet protectors rated for the load, why a power strip is the wrong tool, and what the manual says.',
       url: '/best-surge-protectors-for-treadmills/',
     },
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Water Damage',
+      blurb: 'Flooded basement, spills or a wet console: what to check before powering on, and what repair costs.',
+      url: '/treadmill-water-damage/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Your manual decides.</strong> Some manufacturers recommend a

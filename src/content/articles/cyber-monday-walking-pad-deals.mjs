@@ -487,6 +487,18 @@ export default {
       blurb: 'The pad prices January sales must beat.',
       url: '/new-year-walking-pad-deals/',
     },
+    {
+      kicker: 'Budget brand',
+      title: 'Yagud Walking Pads',
+      blurb: 'Four Yagud pads from $93 to $339 checked against their listings, and the rivals that match them on paper.',
+      url: '/yagud-walking-pad/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'KingSmith WalkingPad',
+      blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
+      url: '/kingsmith-walkingpad/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Three of six pads were already at a real-deal price on Black Friday.</strong> On 27 November

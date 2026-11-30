@@ -173,7 +173,7 @@ export default {
           </p>
           <h3 class="${h3}">A proper reset</h3>
           <p>
-            The Schwinn 810 / 510T troubleshooting table lists &ldquo;Fan will not turn on or will not turn off&rdquo; and
+            The <a href="/schwinn-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Schwinn 810</a> / 510T troubleshooting table lists &ldquo;Fan will not turn on or will not turn off&rdquo; and
             gives one fix: unplug the unit from the electrical outlet for 5 minutes, then reconnect it. ICON&rsquo;s
             Commercial 2450 manual uses the same wait for a treadmill that will not run: if the power cord is plugged in,
             unplug it, wait five minutes and plug it back in. Switching off at the treadmill&rsquo;s own switch for a few

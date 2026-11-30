@@ -323,6 +323,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads-with-incline/',
           },
           {
+            title: 'Best Foldable Walking Pads',
+            description:
+              'Seven walking pads that fold in half, ranked by folded size, with folded dimensions, clearance under furniture and 30 Nov prices.',
+            badge: 'Folds in half',
+            url: '/best-foldable-walking-pads/',
+          },
+          {
             title: "Best Walking Pads With an App",
             description:
               "Six walking pads whose listings name an app (MERACH, UREVO, Kinomap, Zwift), and how each runs without it.",
@@ -1662,6 +1669,20 @@ export const SECTIONS: Section[] = [
               'T3S Plus screen treadmill and the 30%-incline T5 Plus, Max and Ultra: day-of prices, 14/30-day trials, warranty, no required subscription.',
             badge: 'Yesoul',
             url: '/yesoul-treadmills/',
+          },
+          {
+            title: 'KingSmith WalkingPad',
+            description:
+              'Every WalkingPad model with 30 Nov Amazon and store prices: Z1, C2, A1 Pro, R3, G1 and X21, which suits a desk and which carries 300 lb or more.',
+            badge: 'WalkingPad',
+            url: '/kingsmith-walkingpad/',
+          },
+          {
+            title: 'Yagud Walking Pads',
+            description:
+              'Four Yagud pads from $93 to $339 checked against their listings, the gaps in their specs and the rivals that match them on paper.',
+            badge: 'Yagud',
+            url: '/yagud-walking-pad/',
           },
           {
             title: 'AJOOSOS 2-in-1 Treadmill',
@@ -4005,6 +4026,12 @@ export const SECTIONS: Section[] = [
               'Average Bruce protocol times and METs by age and sex, and how the Duke Treadmill Score is calculated.',
             badge: 'Norms',
             url: '/average-time-on-treadmill-stress-test-by-age/',
+          },
+          {
+            title: 'Duke Treadmill Score Calculator',
+            description: 'Calculate the Duke score from Bruce minutes, ST change and angina, with risk groups, worked examples and lookup tables.',
+            badge: 'Calculator',
+            url: '/duke-treadmill-score/',
           },
           {
             title: 'Are Treadmill Calories Accurate?',

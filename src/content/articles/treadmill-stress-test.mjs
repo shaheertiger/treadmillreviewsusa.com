@@ -7,9 +7,9 @@ export default {
   kicker: 'Explainer',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['What Does a Treadmill', 'Stress Test Show?'],
   standfirst:
@@ -426,6 +426,12 @@ export default {
       title: 'Best Treadmills for Seniors',
       blurb: 'Long rails, low step-up heights and gentle start speeds.',
       url: '/best-treadmills-for-seniors/',
+    },
+    {
+      kicker: 'Calculator',
+      title: 'Duke Treadmill Score Calculator',
+      blurb: 'Work out the Duke score from Bruce minutes, ST change and angina, with risk groups and examples.',
+      url: '/duke-treadmill-score/',
     },
   ],
   bottomLine: [

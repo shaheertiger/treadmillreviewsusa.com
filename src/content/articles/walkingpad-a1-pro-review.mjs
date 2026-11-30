@@ -18,9 +18,9 @@ export default {
   crumbLabel: 'WalkingPad A1 Pro Review',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['WalkingPad A1 Pro', 'Under-Desk Treadmill Review'],
   standfirst:
@@ -157,7 +157,7 @@ export default {
           </p>
           <p>
             Elsewhere the picture is thinner. Best Buy’s listing says the A1 Pro is no longer available
-            new. An independent tracker reported in August 2026 that KingSmith’s other storefront showed it
+            new. An independent tracker reported in August 2026 that <a href="/kingsmith-walkingpad/" class="text-[#0F62FE] font-medium" data-autolink>KingSmith</a>’s other storefront showed it
             out of stock and that two of its Amazon listings had stopped working, which it put down to
             Amazon consolidating listings rather than the product ending. Amazon reviews for WalkingPad
             pads are also pooled across several models on one listing, so a star rating you see next to
@@ -441,6 +441,12 @@ export default {
       title: 'Best Walking Pads for Heavy People',
       blurb: 'Pads rated to 350 and 400 lb, with the figures that matter for durability.',
       url: '/best-walking-pads-for-heavy-people/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Foldable Walking Pads',
+      blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
+      url: '/best-foldable-walking-pads/',
     },
   ],
   bottomLine: [

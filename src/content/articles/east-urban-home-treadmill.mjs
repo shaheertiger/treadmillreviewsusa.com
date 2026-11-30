@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'East Urban Home Treadmill',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['East Urban Home Compact Foldable', 'Electric Treadmill, Checked'],
   standfirst:
@@ -210,6 +210,73 @@ export default {
           </p>`,
     },
     {
+      id: 'spec-comparison',
+      heading: 'East Urban Home vs Budget Folding Treadmills You Can Identify',
+      navLabel: 'Specs vs Budget Treadmills',
+      html: `          <p>
+            The fairest way to judge an unidentified listing is to set it beside machines in the same price band whose makers publish their figures. The table does that. The three XTERRA models were checked on XTERRA's own store on 30 November 2026, Cyber Monday; the other three are the figures and dated prices on our existing budget roundups. The East Urban Home column is empty because, as the sections above explain, there is nothing we could confirm to put in it.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price (date, seller)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Running area</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Machine weight</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Warranty</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">East Urban Home "Compact Foldable Electric Treadmill"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No listing found</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not confirmed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not confirmed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not confirmed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not confirmed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not confirmed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not confirmed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">XTERRA TRX1000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$449.99 (30 Nov 2026, XTERRA; list $599.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 50 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5-10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 manual levels</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">250 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">103.6 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame, 1 yr motor, 90 days deck, parts and in-home labour</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">XTERRA TRX1200</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499.99 (30 Nov 2026, XTERRA; list $699.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 50 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5-10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10 power levels</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">250 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">111 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame, 1 yr motor, 90 days deck, parts and in-home labour</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">XTERRA TRX1400</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$549.99 (30 Nov 2026, XTERRA; list $799.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18 x 50 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5-10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0-10 power levels</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">123.5 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame, 90 days parts and labour</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UREVO Strol 2E</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$161.99 (27 Nov 2026, UREVO)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40.2 x 15 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6-6.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not on our card</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">See seller</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Goplus 3.75HP Folding Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $430 (6 Nov 2026, Amazon)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">52 x 17 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not on our card</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1-15% automatic</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not on our card</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">See seller</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT Heavy Duty Auto Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $400 (6 Nov 2026, Amazon)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">43 x 18 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6-8.8 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0-15% automatic</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb (maker claim)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not on our card</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">See seller</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            What the identifiable machines have in common is the point. Each has a named maker, a running area you can compare with your stride, a speed and incline range, a user-weight rating that is several times a coffee table's, and, for the XTERRA models, a published machine weight and a warranty broken down by component. A buyer can check every one of those figures against the maker. A listing that cannot supply them has not described a machine, whatever its title.
+          </p>
+          <p>
+            The table also shows what the money buys in this band. Under about $200 you are usually buying a walking-speed machine with a short belt and no incline; around $400 to $550 you get a 50-inch or longer deck, a 10 mph top speed and powered incline. Our <a href="/xterra-treadmills/" class="text-[#0F62FE] font-medium">XTERRA treadmill guide</a> covers that range, and our <a href="/best-treadmills-under-300/" class="text-[#0F62FE] font-medium">treadmills under $300</a> and <a href="/best-treadmills-under-500/" class="text-[#0F62FE] font-medium">under $500</a> roundups have the current cards.
+          </p>`,
+    },
+    {
+      id: 'plausibility-check',
+      heading: 'Do the Listing’s Numbers Add Up? A Plausibility Check',
+      navLabel: 'Plausibility Check',
+      html: `          <p>
+            If you meet a "Compact Foldable Electric Treadmill" listing under East Urban Home or any other house label, you can test it against real machines in a minute. The left column is what the title-matched Wayfair listings showed on 14 October 2026; the middle column is the range across the identifiable budget treadmills in the table above.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Figure</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the title-matched listings showed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Identifiable budget folding treadmills</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it tells you</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Product type in the specification block</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Coffee table, dining table, glass side table, chaise cushion, chaise lounge set</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A mismatch here ends the evaluation</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Item weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 4.4 lb to 74 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">103.6 lb to 123.5 lb for the three XTERRA models</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A motorised folding treadmill with a 50-inch deck weighs about 100 lb or more</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Weight capacity</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">60 lb on one listing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">250 lb to 400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A capacity under the weight of an adult is not a treadmill figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running area</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not given</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40.2 x 15 in. to 52 x 17 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No running area means no way to check your stride fits</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed and incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not given in the specifications</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5-10 mph; up to 15% incline on some</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill copy without treadmill numbers is marketing text</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 or 90 days, "Limited", no component breakdown</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame and 1 year motor on two XTERRA models</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No component breakdown means no clear motor cover</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Customer reviews</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None on any listing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Varies; XTERRA showed 12 reviews on the TRX1000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No reviews on a powered machine makes you the test</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            A listing that passes every row is worth the checks in the next sections. One that fails even the first two should not get your money, however low the price. Our <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium">guide to reading treadmill reviews</a> covers the last row in more detail.
+          </p>`,
+    },
+    {
       id: 'warranty-returns',
       heading: 'Warranty and Returns When You Buy Through Wayfair',
       html: `          <p>
@@ -300,10 +367,11 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">6. Check for recalls and warnings</h3>
           <p>
-            Search cpsc.gov for the manufacturer and model once you know them. On 14 October 2026 we
-            found no CPSC recall under the East Urban Home name, but a house label is not what a
-            recall notice would name; it would name the maker. That is one more reason the
-            manufacturer’s name matters.
+            Search cpsc.gov for the manufacturer and model once you know them. On 14 October 2026, and
+            again on 30 November 2026, we found no CPSC recall under the East Urban Home name. A recall
+            notice can name a Wayfair house label, as the section below shows, but it always names the
+            manufacturer or importer too, and a search by maker and model is the one that will find it.
+            That is one more reason the manufacturer’s name matters.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">7. If the listing fails, report it and buy elsewhere</h3>
           <p>
@@ -357,6 +425,20 @@ export default {
             the
             <a href="/streamdale-folding-treadmill/" class="text-[#0F62FE] font-medium">Streamdale folding treadmill</a>
             works through a seller whose catalogue raises similar questions.
+          </p>`,
+    },
+    {
+      id: 'house-brand-recalls',
+      heading: 'Can a Wayfair House-Brand Product Be Recalled?',
+      navLabel: 'House-Brand Recalls',
+      html: `          <p>
+            Yes, and the way those recalls are written is useful to anyone weighing a house-label treadmill. On 30 November 2026 we searched the CPSC's recall database. A product-name search for East Urban Home returned nothing, and a search for treadmill recalls since 1 January 2026 returned one: Johnson Health Tech’s January expansion covering Matrix Retail and Vision treadmills, unrelated to Wayfair. A title search for Wayfair returned seven recalls dating from 2017 to 2025, covering dressers, a baby lounger, window blinds, a guest bed and a gas grill. None was a treadmill.
+          </p>
+          <p>
+            One of them shows how a house label appears. In March 2025 the CPSC announced the recall of George Oliver-branded dressers, sold exclusively on Wayfair.com from September 2024 to March 2025 for about $275, for tip-over and entrapment hazards. George Oliver is a name Wayfair uses in the same way as East Urban Home. The notice named the house label in its title, but it also named the manufacturer, a company in China, and the importer that sold the dressers on Wayfair. The recall reached owners through all three names.
+          </p>
+          <p>
+            For a treadmill the lesson is practical. If you buy a house-label machine, write down the manufacturer and model number from the box or the frame sticker when it arrives, and keep the order confirmation, because a future recall may lead with the maker's name rather than the label you searched for. If the box and the machine carry no maker's name, that is worth knowing before the return window closes. Our <a href="/treadmill-safety-tips/" class="text-[#0F62FE] font-medium">treadmill safety guide</a> lists what to watch for on any machine in the meantime.
           </p>`,
     },
     {
@@ -420,6 +502,18 @@ export default {
     {
       q: 'What should I buy instead?',
       a: `A treadmill or walking pad whose maker and model you can name and whose figures agree across two sources. For walking, a budget walking pad from a known brand is usually the better buy; for jogging, a folding treadmill with a longer belt. Our roundups of treadmills under $300 and under $500 list machines we could cross-check.`,
+    },
+    {
+      q: 'Is there a recall on East Urban Home treadmills?',
+      a: `We found none. A search of the CPSC recall database on 30 November 2026 returned no recall under the East Urban Home name, and no Wayfair-linked recall of a treadmill. Wayfair house labels can appear in recalls, as George Oliver dressers did in March 2025, but notices also name the manufacturer, so search by maker and model once you know them.`,
+    },
+    {
+      q: 'How much does a compact folding electric treadmill cost?',
+      a: `On 30 November 2026 XTERRA's folding TRX1000, TRX1200 and TRX1400 were $449.99, $499.99 and $549.99 on its own store, each with a 50-inch deck and a 10 mph top speed. Walking-speed models with shorter belts and no incline, such as the UREVO Strol 2E at $161.99 on 27 November, cost much less. Prices change often, so check the date.`,
+    },
+    {
+      q: 'How heavy is a real compact folding treadmill?',
+      a: `Heavier than most listings imply. XTERRA lists 103.6 lb, 111 lb and 123.5 lb for its three folding TRX models, each with a 50-inch deck. A listing for a folding electric treadmill that gives an item weight of a few pounds, or a weight capacity of 60 lb, is describing something else, as the title-matched Wayfair listings we checked did.`,
     },
   ],
   mistakesHeading: 'Common Mistakes With House-Brand Treadmill Listings',

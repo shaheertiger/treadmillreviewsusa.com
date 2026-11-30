@@ -662,6 +662,18 @@ export default {
       blurb: "Five treadmills under $200 on Amazon, all walking pads, 2-in-1s or manual machines, plus what $100 and…",
       url: '/best-treadmills-under-200/',
     },
+    {
+      kicker: 'Budget brand',
+      title: 'East Urban Home Treadmill',
+      blurb: 'The Wayfair compact folding treadmill checked against budget rivals whose makers you can identify.',
+      url: '/east-urban-home-treadmill/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'LifeSmart Treadmills',
+      blurb: 'TM4500 PowerTouch, TM6500 and the rest of the range, with prices, warranty and who each suits.',
+      url: '/lifesmart-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For walking, the MERACH NovaWalk W50 TrekPad is the best budget

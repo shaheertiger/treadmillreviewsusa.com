@@ -762,6 +762,12 @@ export default {
       blurb: 'The pad prices January sales must beat.',
       url: '/new-year-walking-pad-deals/',
     },
+    {
+      kicker: 'Budget brand',
+      title: 'Yagud Walking Pads',
+      blurb: 'Four Yagud pads from $93 to $339 checked against their listings, and the rivals that match them on paper.',
+      url: '/yagud-walking-pad/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For most people the best walking pad on Amazon is the WalkingPad Z1</strong>:

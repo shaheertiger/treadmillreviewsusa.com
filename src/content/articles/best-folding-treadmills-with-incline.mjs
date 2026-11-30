@@ -533,6 +533,18 @@ export default {
       blurb: '12% to 45% grades at Cyber Monday prices.',
       url: '/incline-treadmill-deals/',
     },
+    {
+      kicker: 'Brand',
+      title: 'LifeSmart Treadmills',
+      blurb: 'TM4500 PowerTouch, TM6500 and the rest of the range, with prices, warranty and who each suits.',
+      url: '/lifesmart-treadmills/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'Yesoul Treadmills',
+      blurb: 'T3S Plus and the 30%-incline T5 line: prices, trials, warranty and no required subscription.',
+      url: '/yesoul-treadmills/',
+    },
   ],
   bottomLine: [
     `For most people who want a treadmill that climbs and then folds away, the
