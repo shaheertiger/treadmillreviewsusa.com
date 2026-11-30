@@ -1,0 +1,846 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "How Much Does a Matrix Treadmill Cost? (2026): $3,299 to $7,399";
+const description =
+  "New Matrix home treadmills cost $3,299 to $7,399 on Matrix’s store on 30 Nov 2026 (median about $5,350); rebuilt T3x to T7xi club units ran $3,799 to $4,499.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "By Price", item: "https://www.treadmillreviewsusa.com/price/" },
+        { "@type": "ListItem", position: 3, name: "How Much Does a Matrix Treadmill Cost?", item: "https://www.treadmillreviewsusa.com/how-much-does-a-matrix-treadmill-cost/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "How much is a Matrix treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On Matrix’s US home store on 30 November 2026, new Matrix home treadmills cost $3,299 (T30 with the XR console) to $7,399 (T75 with the 22-inch XUR), with a median configuration of about $5,350. Amazon listed the same prices. Remanufactured Matrix club treadmills were $3,799 to $4,499 at Fitness Superstore.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the Matrix T7xe treadmill price?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "We found no published new price; Matrix sells its club treadmills through quotes. A remanufactured T7xe was $3,799 at Fitness Superstore on 30 November 2026, and an Amazon listing titled “Matrix T7xe Treadmill” was $3,299 with no condition or warranty stated.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much is a Matrix T5x treadmill V2?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Fitness Superstore sells the T5x as an “older style” and a “newer style”. On 30 November 2026 the newer-style T5x was $4,099 and the older-style $3,799, both remanufactured with a one-year warranty. No new T5x price was published.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does a Matrix treadmill require a subscription?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. Every Matrix home treadmill includes a 30-day iFIT Pro membership for new members, but the treadmill runs without one. The XR console has built-in workouts and Bluetooth FTMS for apps such as Zwift and Kinomap; app subscriptions are extra.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a Matrix Cyber Monday sale?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes, though Matrix still called it Black Friday on 30 November 2026. Treadmills were $300 to $600 below the “was” price, with an extra $75 to $300 off in the cart by order size and free delivery and assembly over $2,499. Amazon matched the sale prices without a further discount.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is the Matrix treadmill warranty transferable?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. Matrix’s terms say its home warranty applies only to the original owner and is not transferable. It is also void in commercial settings and in rooms that are not climate-controlled, such as garages. A used or rebuilt Matrix relies on the seller’s warranty.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is a Matrix treadmill worth the money?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It can be, if you use what you pay for. Against a Spirit XT685 at $2,899, a Matrix T50 or T75 costs $1,600 to $2,500 more and buys two years of labour, white-glove delivery and touchscreen options. If you need only a basic console, cheaper brands match its belt size and weight rating.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-11-30",
+      dateModified: "2026-11-30",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/how-much-does-a-matrix-treadmill-cost/";
+const HUB = SECTIONS.find((s) => s.slug === "price");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-11-30",
+    modifiedTime: "2026-11-30",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "how much does a matrix treadmill cost",
+      "matrix treadmill price",
+      "matrix t7xe treadmill price",
+      "matrix t50 price",
+      "matrix t75 price",
+      "used matrix treadmill price",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See Matrix Prices by Console", link: "#price-table" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/price/">By Price</a>
+        <span aria-hidden="true">›</span>
+        <span>Price Guide</span>
+      </nav>
+      <h1 class="ed-title">How Much Does a Matrix Treadmill Cost?</h1>
+      <p class="ed-dek">
+        A new Matrix home treadmill cost $3,299 to $7,399 on Matrix’s own US store on 30 November 2026, Cyber Monday, from a T30 with the basic XR console to a T75 with the 22-inch XUR touchscreen; the middle of the 18 configurations was about $5,350. Amazon showed the same prices. Matrix’s commercial T3x, T5x and T7xe carry no published new price, but remanufactured ones cost $3,799 to $4,499 at a US rebuilder the same day. Here is every model and console priced, what delivery, returns and warranty add, and when a Matrix is cheapest.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated November 30, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on retailer and maker listings, with prices checked on the dates shown.</span>
+        </div>
+        <a href="#price-table" class="btn-ghost">Prices by Console</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          Matrix Fitness is the commercial brand of Johnson Health Tech, the group that also owns Horizon. It
+          sells a home range, the T30, TF30, T50, TF50 and T75, through its own US store, dealers and Amazon, and a
+          separate club range (T3x, T5x, T7xe, T7xi and newer lines) to gyms through quotes. Every home price on this
+          page was read on 30 November 2026 from Matrix’s US home store (matrixhomefitness.com, where
+          matrixfitness.com’s home treadmill page now redirects) and from Amazon’s product data. Rebuilt club prices
+          come from Fitness Superstore’s published catalogue the same morning. Earlier prices come from our own pages,
+          with the dates they were seen. We have not tested these treadmills; specifications are Matrix’s own.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#price-table">Matrix Home Treadmill Prices by Model and Console</a></li>
+            <li><a href="#consoles">What Each Console Costs and Buys</a></li>
+            <li><a href="#step-up">What Each Step Up the Range Buys</a></li>
+            <li><a href="#commercial">Commercial Matrix Treadmills: T3x, T5x, T7xe and T7xi</a></li>
+            <li><a href="#rebuilt-vs-new">Rebuilt Club Matrix vs New Home Matrix at the Same Money</a></li>
+            <li><a href="#cyber-monday">Matrix Black Friday and Cyber Monday Prices</a></li>
+            <li><a href="#delivery">Delivery, Returns and Installation Costs</a></li>
+            <li><a href="#warranty">Warranty: What Matrix States and What a Rebuilder Covers</a></li>
+            <li><a href="#parts">Parts and Running Costs</a></li>
+            <li><a href="#vs-rivals">Matrix vs Precor, Spirit, Landice and Sole at the Same Money</a></li>
+            <li><a href="#cheapest">When a Matrix Treadmill Is Cheapest</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>A new Matrix home treadmill costs $3,299 to $7,399, with a median configuration of about $5,350,
+            on Matrix’s own store on 30 November 2026; a remanufactured Matrix club treadmill costs about $3,800 to
+            $4,500.</strong> The console you choose moves the price as much as the treadmill does.
+          </p>
+          <ul>
+            <li><strong>T30 and TF30 (20 x 55 in., 350 lb):</strong> $3,299 to $4,699 (T30) and $3,499 to $4,899
+            (folding TF30), by console.</li>
+            <li><strong>T50 and TF50 (20 x 60 in., 400 lb):</strong> $4,499 to $6,499 (T50) and $4,699 to $6,699
+            (folding TF50).</li>
+            <li><strong>T75 (22 x 60 in., AC motor, 400 lb):</strong> $5,399 to $7,399, the top of the home range.</li>
+            <li><strong>Commercial, remanufactured:</strong> T3x $3,799, T5x $3,799 (older style) or $4,099 (newer),
+            T7xe $3,799 and T7xi $4,499 at Fitness Superstore, with a one-year warranty.</li>
+            <li><strong>On top:</strong> nothing for delivery from Matrix’s store, which delivers and assembles free on
+            orders over $2,499; but a 20% restocking fee if you send it back.</li>
+          </ul>
+          <p>
+            For the brand, its history and the 2026 power-cord recall, see our <a href="/matrix-fitness/" class="text-[#0F62FE] font-medium">Matrix Fitness guide</a>; for every gym brand’s prices, see <a href="/how-much-does-a-commercial-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a commercial treadmill costs</a>.
+          </p>
+        </div>
+
+        <div id="price-table" class="scroll-mt-24">
+          <h2>Matrix Home Treadmill Prices by Model and Console</h2>
+<p>
+            Matrix sells each home treadmill frame with a choice of consoles: the XR (an 8.5-inch LCD), the XER (a
+            10-inch touchscreen), the XIR (16-inch) and, on the 50-series and T75 only, the XUR (22-inch). On Cyber
+            Monday every treadmill on Matrix’s store carried a “SALE!” label, a sale price and a higher “was” price.
+            These are both, for every configuration listed.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">XR (8.5 in. LCD)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">XER (10 in. touch)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">XIR (16 in. touch)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">XUR (22 in. touch)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T30 (fixed)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3,299 (was $3,599)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,099 (was $4,399)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,699 (was $4,999)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not offered</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TF30 (folding)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3,499 (was $3,799)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,299 (was $4,599)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,899 (was $5,199)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not offered</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T50 (fixed)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,499 (was $4,899)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$5,299 (was $5,699)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$5,899 (was $6,299)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$6,499 (was $6,899)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TF50 (folding)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,699 (was $4,999)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$5,499 (was $5,799)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$6,099 (was $6,399)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$6,699 (was $6,999)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T75 (fixed, AC motor)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$5,399 (was $5,999)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$6,199 (was $6,799)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$6,799 (was $7,399)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$7,399 (was $7,999)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Source: Matrix’s US home store, product pages and product feed, 30 November 2026. All 18 configurations
+            were shown in stock, with “Ships in 3-5 business days” on each page. The sale took $300 off every 30-series
+            and TF50 configuration, $400 off every T50 and $600 off every T75.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The same prices on Amazon</h3>
+          <p>
+            Amazon’s product data on 30 November 2026 listed Matrix-branded home treadmills at exactly Matrix’s sale
+            prices wherever we found the same configuration: the T30 with XR at $3,299, XER at $4,099 and XIR at $4,699;
+            the TF30 with XR at $3,499 and XIR at $4,899; the T50 with XER at $5,299, XIR at $5,899 and XUR at $6,499;
+            the TF50 with XER at $5,499; and the T75 with XR at $5,399, XER at $6,199, XIR at $6,799 and XUR at $7,399.
+            There was no Amazon discount below Matrix’s own price. The difference lies in what the price includes:
+            Matrix’s store adds free room-of-choice delivery and assembly, which an Amazon order may not, so check the
+            delivery terms on the listing before you choose Amazon for the same money.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How the range has moved since October</h3>
+          <p>
+            Our <a href="/matrix-t5x-treadmill/" class="text-[#0F62FE] font-medium">Matrix T5x review</a> recorded Matrix’s home store listing the T30,
+            TF30, T50, TF50 and T75 from $4,699 to $7,399 on 14 October 2026. On 30 November the top-console prices
+            were the same figures: $4,699 for a T30 with the XIR and $7,399 for a T75 with the XUR. What a headline
+            “from” price hides is the cheaper consoles. With the XR, the entry point is $3,299, about $1,400 lower,
+            and each frame costs $800 to $1,200 less with the XR than with the XIR.
+          </p>
+        </div>
+
+        <div id="consoles" class="scroll-mt-24">
+          <h2>What Each Console Costs and Buys</h2>
+<p>
+            Choosing a console is the biggest single price decision on a Matrix. On the same frame, the steps are
+            almost identical across the range: the XER adds $800 over the XR, the XIR another $600, and the XUR another
+            $600. These are Matrix’s own console specifications from its product pages on 30 November 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Console</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Display</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Workouts, WiFi, Bluetooth</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Extra cost on the same frame</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Sold alone</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">XR</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.5 in. extra-wide blue LCD</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 workouts; no WiFi; Bluetooth</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Base price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599 (was $799)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">XER</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10 in. HD touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 workouts; WiFi; Bluetooth</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">+$800</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,399 (was $1,599)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">XIR</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 in. HD touchscreen, HDMI</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13 workouts; WiFi; Bluetooth</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">+$1,400</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,999 (was $2,199)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">XUR</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 in. HD touchscreen, HDMI</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13 workouts; WiFi; Bluetooth</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">+$2,000 (T50, TF50, T75 only)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,199 (was $2,399)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Matrix also sells each console on its own, listed above, and describes the XR, XER and XIR as “Compatible
+            with all Matrix frames except ICR50” and the XUR as “Not compatible with Matrix 30 series”. So a 30-series
+            buyer cannot get the 22-inch screen at all.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Do you need a touchscreen?</h3>
+          <p>
+            Only if you will use what it runs. Matrix says its touchscreen consoles come with Netflix, YouTube, Spotify
+            and other apps (subscriptions not included), and the XIR and XUR add an HDMI input for mirroring your own
+            device. Every Matrix home treadmill includes a 30-day iFIT Pro membership for new members, and Matrix also
+            lists one month of free access to Treo Wellness workouts. The XR console has no WiFi, but Matrix says its
+            equipment supports Bluetooth FTMS for apps such as Kinomap, Peloton and Zwift, and that XR owners can follow
+            Treo workouts on a tablet or phone. If you plan to run with a tablet on the device rack, the $599 XR saves
+            $800 to $2,000 over the touchscreens on the same frame, and that money buys a bigger frame instead: a T50
+            with the XR ($4,499) costs $200 less than a T30 with the XIR ($4,699). Our <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">guide to whether iFIT is worth it</a> covers the subscription question.
+          </p>
+        </div>
+
+        <div id="step-up" class="scroll-mt-24">
+          <h2>What Each Step Up the Range Buys</h2>
+<p>
+            With the console held constant, the frames step up in clear stages. These are Matrix’s specifications from
+            its product pages and comparison chart on 30 November 2026, with the XR price for comparison.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model (XR price)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Running surface</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Motor (Matrix rating)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline, speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user, machine weight</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Home warranty</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T30 ($3,299)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in.; 1.6 mm 2-ply belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP continuous-duty DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–12%; 0.5–12.5 mph (spec table)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb; 289 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame, motor, cushioning; 5 yr parts; 2 yr labour</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TF30 ($3,499)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in.; 1.6 mm belt; folds</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.25 HP DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15%; 0.5–12.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb; 333 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">As T30</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T50 ($4,499)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.; 2.2 mm belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.25 HP DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15%; 0.5–12.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb; 315 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame, motor, cushioning; 7 yr parts; 2 yr labour</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TF50 ($4,699)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.; 2.2 mm belt; folds</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.25 HP DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15%; 0.5–12.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb; 346 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">As T50</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T75 ($5,399)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in.; 2.2 mm belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP continuous-duty AC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15%; 0.5–12.5 mph (spec table)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb; 375 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">As T50</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two conflicts on Matrix’s own pages: the T30’s “Key Features” list gives a 0–15% incline and 0.5–12 mph,
+            while its specification table and its Amazon listing give 0–12% and 0.5–12.5 mph; and the T75’s feature list
+            gives 0.5–12 mph against 12.5 mph in its specification table. We have used the specification tables. All
+            five have a one-inch deck and Matrix’s Ultimate Deck cushioning.
+          </p>
+          <ul>
+            <li><strong>T30 to T50 (+$1,200 with the XR):</strong> five more inches of belt length (60 instead of 55),
+            a thicker belt, a 400 lb rating, a 15% incline, aluminium side rails, and two more years of parts cover.
+            For anyone who runs, the 60-inch belt is the reason to pay it.</li>
+            <li><strong>Fixed to folding (+$200):</strong> the TF30 and TF50 fold to about 42 inches deep (71 and 76
+            inches tall), per Matrix, and the TF30 gets the 3.25 HP motor and 15% incline the T30 lacks. The folding
+            models weigh more, not less.</li>
+            <li><strong>T50 to T75 (+$900 with the XR):</strong> a 22-inch-wide belt instead of 20 and an AC drive
+            instead of DC, which Matrix describes as “commercial-grade”. The parts warranty stays at seven years.</li>
+          </ul>
+          <p>
+            Matrix adds a note that its horsepower figures are “a rating based on measurement in a test setting” and do
+            not reflect operational horsepower, so compare belt size, weight rating and warranty first.
+          </p>
+        </div>
+
+        <div id="commercial" class="scroll-mt-24">
+          <h2>Commercial Matrix Treadmills: T3x, T5x, T7xe and T7xi</h2>
+<p>
+            The Matrix name most people see in gyms belongs to a different range. Matrix sells its commercial
+            treadmills to facilities through sales quotes, and we found no published new price for a T3x, T5x, T7xe
+            or T7xi on 30 November 2026; our <a href="/how-much-does-a-commercial-treadmill-cost/" class="text-[#0F62FE] font-medium">commercial treadmill cost guide</a> found US dealers listing Matrix club models as “call for pricing” in November. What a home buyer can
+            actually price is a remanufactured ex-gym unit.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fitness Superstore price (30 Nov)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Stock</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the listing says</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T3x</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3,799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP club-rated drive, reversible deck, LED display</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5x (older style)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3,799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 HP club-rated AC drive, reversible polymer deck</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5x (newer style)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,099</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LED console, 22 in. belt, 3-speed fan</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T7xe</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3,799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No specifications in the listing text</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T7xi</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,499</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Club model; the listing text gives no specifications</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T1x</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3,899</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Out of stock</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15% incline, 0.5–12 mph, 3 HP</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MX-T5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3,899</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Out of stock</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Older club model</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Source: Fitness Superstore’s public product catalogue, read on the morning of 30 November 2026. All are
+            listed as remanufactured, and none showed a compare-at price. Earlier this month our <a href="/how-much-does-a-precor-treadmill-cost/" class="text-[#0F62FE] font-medium">Precor price guide</a> recorded the same store’s Matrix
+            prices on 27 November (T3x $3,799, T5x $3,799 to $4,099, T7xi $4,499), so they did not change over the
+            Black Friday weekend. Our T5x review recorded a US remanufacturer listing the older and newer T5x at
+            $3,999 and $4,399 on 14 October.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What does a Matrix T7xe cost?</h3>
+          <p>
+            This is the Matrix model people search for by name. New, we found no published price. Remanufactured, it
+            was $3,799 at Fitness Superstore on 30 November 2026, the same as a rebuilt T3x. Amazon also showed a
+            listing titled “Matrix T7xe Treadmill” at $3,299.00 that day; its bullets describe an integrated TV screen
+            and do not say whether the unit is new, used or refurbished, or what warranty comes with it. Ask before
+            treating it as $500 cheaper. Our older <a href="/matrix-fitness-t7xe-treadmill/" class="text-[#0F62FE] font-medium">Matrix T7xe review</a> describes the machine; it predates the dated price checks on this page.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Home range or club range?</h3>
+          <p>
+            The T5x’s owner’s manual, as recorded in our T5x review, calls for a 20-amp circuit with a NEMA 5-20
+            receptacle on 120 volts, and our T5x review found its specifications conflicting between sources. A rebuilt
+            club treadmill comes with the seller’s warranty only, and Matrix’s commercial warranties were written for
+            the original facility. A new home Matrix comes with a lifetime frame and motor warranty in your name. That is
+            the real trade at $3,800 to $4,500.
+          </p>
+        </div>
+
+        <div id="rebuilt-vs-new" class="scroll-mt-24">
+          <h2>Rebuilt Club Matrix vs New Home Matrix at the Same Money</h2>
+<p>
+            Because Matrix publishes no new club price, the useful comparison is not rebuilt against new of the same
+            model but rebuilt club against new home at the same money. Every pair below uses prices published on
+            30 November 2026: rebuilt from Fitness Superstore, new from Matrix’s store.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Rebuilt club unit</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">New home Matrix at similar money</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Difference</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What separates them</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T3x, $3,799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TF30 with XR, $3,499</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">New is $300 less</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">New: lifetime frame and motor, 5 yr parts, 2 yr labour, folds; rebuilt: club frame, 1 yr seller warranty</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T7xe, $3,799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T30 with XER, $4,099</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rebuilt is $300 less</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">New: 10 in. touchscreen, 20 x 55 in. belt, 350 lb, home warranty; rebuilt: club frame, console generation not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5x newer style, $4,099</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T50 with XR, $4,499</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rebuilt is $400 less</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">New: 20 x 60 in., 400 lb, 7 yr parts; rebuilt: 22 in. belt (per the listing), 20-amp circuit</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T7xi, $4,499</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T50 with XR, $4,499</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">New: home warranty and free white-glove delivery; rebuilt: club frame and console, 1 yr seller warranty</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T7xi, $4,499</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T75 with XR, $5,399</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">New is $900 more</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">New: 22 x 60 in., AC drive, lifetime frame and motor in your name</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>The pattern:</strong> at Matrix the gap between rebuilt club and new home is small, $0 to $900,
+            because the home range is priced close to the rebuilt market. That is unlike Precor, where the cheapest new
+            treadmill was $5,885 and a rebuilt TRM 835 cost $2,495 to $3,999 on 27 November. For a home buyer, a new
+            T50 or T75 often makes more sense than a rebuilt T5x or T7xi, because for the same or slightly more money it
+            brings Matrix’s home warranty in your name and delivery to the room, and any question about power or parts
+            goes to Matrix rather than to a rebuilder. The rebuilt club unit wins if you want a gym-duty frame for very heavy
+            use, a 22-inch belt below $5,399, or the 5 HP AC drive the older T5x listing names.
+          </p>
+          <p>
+            Our <a href="/how-much-does-a-used-treadmill-cost/" class="text-[#0F62FE] font-medium">used treadmill cost guide</a> shows how remanufactured,
+            refurbished and as-is prices compare across brands and sellers.
+          </p>
+        </div>
+
+        <div id="cyber-monday" class="scroll-mt-24">
+          <h2>Matrix Black Friday and Cyber Monday Prices</h2>
+<p>
+            Matrix ran a single holiday promotion, still labelled Black Friday on Cyber Monday. This is what each seller
+            said on 30 November 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Seller</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Sale wording</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Effect on a Matrix treadmill</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matrix home store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Black Friday is Now. Up to $1,125 off + Free Delivery &amp; Assembly”; treadmills “Save up to $900”; no Cyber Monday wording</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sale prices $300 to $600 below the “was” price, as in the table above</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matrix home store, cart</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Extra $75 off orders over $1,000 … $150 over $2,000 … $225 over $3,000 … $300 over $4,000”; product pages: “Save an extra $300. Auto-applied in cart.”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A $5,299 T50 with XER would fall to $4,999 if the $300 applies as stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No discount shown</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same prices as Matrix’s sale prices</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fitness Superstore (rebuilt)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">On 27 Nov: “Black Friday / Cyber Monday Nov. 20–Nov. 30 … 5% Off Remanufactured Use code BF5”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T3x or T7xe $3,799 → $3,609.05; T7xi $4,499 → $4,274.05, if the code still applied</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            We did not complete a checkout, so treat the cart discount as Matrix’s stated offer rather than a confirmed
+            final price. On the home page’s tiers, the $3,299 T30 with XR sits in the $3,000 band, which would make the
+            extra $225, not $300; every other Matrix treadmill is over $3,000 and the dearer ones over $4,000. Matrix’s
+            terms say promotional offers “cannot be combined with other offers”, are “valid once to a customer” and
+            “may change at any time”. Fitness Superstore’s sale wording is as recorded on our Precor price guide on
+            27 November; its site would not load for us later on 30 November, so confirm the BF5 code before relying on it.
+          </p>
+          <p>
+            Is it a real saving? The sale took $300 to $600 off the “was” price, and the top-console sale prices were
+            the same figures we saw in October, so the cart extra is the clearer holiday gain. Our <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium">Cyber Monday treadmill deals</a> page covers brands with bigger cuts.
+          </p>
+        </div>
+
+        <div id="delivery" class="scroll-mt-24">
+          <h2>Delivery, Returns and Installation Costs</h2>
+<p>
+            A Matrix home treadmill weighs 289 to 375 lb, per Matrix, so how it reaches the room matters. These are
+            the terms each seller published.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Item</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Matrix home store (30 Nov)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fitness Superstore, rebuilt (27 Nov)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free White Glove Delivery on orders over $2,499, so on every treadmill: room of choice including one flight of stairs, unpacking, debris removal, assembly at your choice</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0 kerbside; $100 garage, left in crate; $349 garage install; $449 room of choice (0–3 steps); $599 stair carry (4+ steps)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lead time</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Ships in 3-5 business days” on product pages; terms allow up to 15 days to leave the warehouse in peak season plus 10–20 days to the local delivery warehouse</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ships from warehouse in 3–5 weeks plus transit</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Where it delivers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Contiguous US only; Alaska and Hawaii via local dealers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Priced at checkout by ZIP</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Returns</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 days from receipt with an authorisation number; 20% restocking fee; original shipping not refunded; you pay return freight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not recorded</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Floor mat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 x 90 in. treadmill mat $99 (was $109)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Fitness Superstore’s delivery options are as published on its remanufactured treadmill pages and recorded in
+            our Precor price guide on 27 November 2026. So the landed price of a new T50 with the XER from Matrix was its
+            $5,299 sale price before tax and any cart discount; a rebuilt T7xe from Fitness Superstore placed in a
+            ground-floor room was $4,248 ($3,799 plus $449).
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The return fee is the hidden cost</h3>
+          <p>
+            Matrix’s 30-day satisfaction guarantee comes with a 20% restocking fee and return freight at your expense.
+            On a $5,299 T50 that fee alone is $1,059.80. Matrix also says its packaging is “designed to fit through 30"
+            doors” and that it is not responsible if the product does not fit through a doorway; returning a treadmill
+            because it does not fit still costs freight both ways and possibly the restocking fee. Measure the route and
+            the room first: Matrix gives the T30 as 77 x 35 x 62 inches assembled, the T50 and TF50 as 81 x 35 x 62 and
+            the T75 as 79 x 36 x 61.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Power, and where you can put it</h3>
+          <p>
+            We found no electrical requirement for the home models on the product pages we read, so check the owner’s
+            manual for the exact model before delivery. Matrix’s warranty terms are explicit about location: the
+            equipment must be used “only indoors, in a climate-controlled room”, and use in garages, porches, pool rooms
+            or outdoors voids the warranty. If your treadmill is going in an unheated garage, that rules out Matrix’s
+            home warranty; see our <a href="/treadmill-in-garage/" class="text-[#0F62FE] font-medium">guide to keeping a treadmill in a garage</a>. A rebuilt
+            club unit such as the T5x needs a 20-amp circuit, per its manual, and our <a href="/gym-treadmill-for-home/" class="text-[#0F62FE] font-medium">guide to putting a gym treadmill in a home</a> covers access and power.
+          </p>
+        </div>
+
+        <div id="warranty" class="scroll-mt-24">
+          <h2>Warranty: What Matrix States and What a Rebuilder Covers</h2>
+<p>
+            Matrix publishes its home warranty on each product page, and it differs by series. A rebuilt club treadmill
+            has none of it.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cover</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">T30, TF30</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">T50, TF50, T75</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Rebuilt club unit (Fitness Superstore)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frame, motor, cushioning</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Seller’s term only</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Parts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 years</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7 years</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Labour</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 years</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 years</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year, on-site</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Longer cover</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not offered on the pages we read</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not offered on the pages we read</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">From $299 (2 yr residential) to $1,749 (5 yr commercial) on the T3x</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Home terms are from Matrix’s product pages and terms and conditions, 30 November 2026. The rebuilt column is
+            the one-year parts and on-site labour warranty Fitness Superstore states on its remanufactured treadmills,
+            and the extended options recorded for its Matrix T3x in our commercial treadmill cost guide in November 2026.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The conditions that change the value</h3>
+          <ul>
+            <li><strong>Original owner only.</strong> Matrix’s terms say the warranty “applies only to the original
+            owner and is not transferable”. A used home Matrix has no Matrix cover.</li>
+            <li><strong>Home use only.</strong> The warranty is “void if equipment is used in a commercial setting”,
+            including schools, businesses, rental or institutional settings.</li>
+            <li><strong>Climate-controlled rooms only.</strong> Garages, porches, pool rooms, bathrooms, car ports and
+            outdoors void the warranty.</li>
+            <li><strong>Distance to a technician.</strong> If you are more than 150 miles from an authorised service
+            provider, Matrix pays mileage up to 150 miles and the rest is yours.</li>
+            <li><strong>Wear and tear.</strong> Normal wear, improper assembly or maintenance, and incompatible parts are
+            excluded, and Matrix may use parts “reconditioned to ‘as new condition’” for warranty repairs.</li>
+          </ul>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Check the recall before buying used</h3>
+          <p>
+            Our Matrix Fitness guide records that in January 2026 the CPSC announced an expanded recall of Matrix home
+            treadmills, the T30, TF30, T50, TF50 and T75 made from June 2007 to January 2024, because the power cord can
+            come loose and overheat; Johnson Health Tech North America supplies a free replacement cord. Matrix’s home
+            store still linked a “Matrix Fitness Power Cord Recall/Upgrade” page with a recall form on 30 November 2026.
+            Any used home Matrix should come with proof that the remedy has been fitted. Our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> explains how to read these terms.
+          </p>
+        </div>
+
+        <div id="parts" class="scroll-mt-24">
+          <h2>Parts and Running Costs</h2>
+<p>
+            Matrix club treadmills are common enough in gyms that third-party parts are easy to find. These listings were
+            on Amazon on 30 November 2026; most are sold as compatible with named Matrix models rather than as Matrix
+            parts, so match the part number to your machine.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Part</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Listing says it fits</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price (30 Nov)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running belt, 22 x 131 in. (OEM 0000094489)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5, T5x, T7x, T7xe</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$143.99 (Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AC drive motor set (0000088970)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T7xe, T5x, T7xi, T7x</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$159.59 (Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor control board (0000094477)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T7xe, T5x, T7xi, T7x</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$298.89 (Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Magnetic safety key (1000352464)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5x, T7x, T7xe, T7xi</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$88.99 (Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill lubricant</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matrix treadmills</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$29.99 (Matrix home store)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Labour is usually the bigger number. Our <a href="/treadmill-motor-replacement-cost/" class="text-[#0F62FE] font-medium">motor replacement cost guide</a> recorded a certified-technician first visit at $269.99 and one regional repairer’s $185 diagnosis and labour
+            charge in November 2026. On a new home Matrix, two years of labour are covered; on a rebuilt club unit, one. A
+            control board replaced in year two on a rebuilt T7xe would come to roughly $485 to $570 on these figures
+            ($298.89 for the part plus $185 to $269.99 for the visit), which is why the $299 two-year extension is worth
+            pricing.
+          </p>
+        </div>
+
+        <div id="vs-rivals" class="scroll-mt-24">
+          <h2>Matrix vs Precor, Spirit, Landice and Sole at the Same Money</h2>
+<p>
+            At $3,300 to $7,400, a Matrix competes with the top of the mainstream home brands and the bottom of the
+            club brands. These are prices recorded on this site, each read on the seller’s site or Amazon on the date
+            shown.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price and date</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Key figures (maker)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Warranty (maker)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matrix T50, XR</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,499 (Matrix, 30 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in., 3.25 HP DC, 400 lb, fixed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame, motor, cushioning; 7 yr parts; 2 yr labour</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matrix T75, XR</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$5,399 (Matrix, 30 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in., 3.0 HP AC, 400 lb, fixed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">As T50</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit XT685</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,899 (Amazon, 29 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in., 4.0 HP, 425 lb, fixed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame, motor, deck; 10 yr parts; 1 yr labour</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit CT800 (commercial)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3,999.99 (Abt, 29 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit’s commercial CT line; no price on Spirit’s site</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not recorded on our Spirit page</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole TT8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,899.99, out of stock (Sole, 22 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole’s commercial-style model</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not recorded on our Sole page</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Landice L7 Pro Sports</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,829 in cart plus $399 delivery (Landice, 27 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 58 in., 400 lb, fixed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame and parts; 5 yr console; 1 yr labour</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Landice L8 Pro Sports</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$5,729 in cart plus $399 delivery (Landice, 27 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 63 in., 500 lb, fixed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">As L7</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Precor TRM 531 (new)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$5,885 (Top Fitness, 27 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–12 mph, 0–15%, 350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame, 10 yr parts, 3 yr console, 1 yr labour (sold into a home)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Precor TRM 885 (rebuilt)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3,799–$4,799 (Fitness Superstore, 27 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Club treadmill, older P80/P82 consoles</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Seller: 1 yr parts and on-site labour</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Against Spirit and Sole:</strong> a Spirit XT685 gives a 22 by 60-inch belt and a 425 lb rating for
+            $2,899, $2,500 less than a T75 with the XR, and ten years on parts against Matrix’s seven. Matrix’s answer is
+            two years of labour instead of one, white-glove delivery included, an AC drive on the T75 and a family of
+            touchscreen consoles. If a basic console is fine, the Spirit is the value pick; see our <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit price guide</a> and <a href="/how-much-does-a-sole-treadmill-cost/" class="text-[#0F62FE] font-medium">Sole price guide</a>.
+          </p>
+          <p>
+            <strong>Against Landice:</strong> the closest match. An L7 cost $5,228 delivered on 27 November against
+            $4,499 for a T50 with the XR delivered free; the L8 at $6,128 delivered gives a 22 by 63-inch belt and a
+            500 lb rating against the T75’s 22 by 60 and 400 lb at $5,399. Landice offers lifetime parts; Matrix offers
+            two years of labour. Our <a href="/how-much-does-a-landice-treadmill-cost/" class="text-[#0F62FE] font-medium">Landice price guide</a> prices every
+            console.
+          </p>
+          <p>
+            <strong>Against Precor:</strong> Precor sells no home treadmill, so the cheapest new Precor, the TRM 531 at
+            $5,885, costs more than every Matrix home model with the XR or XER console. Rebuilt, the two brands cost the
+            same at Fitness Superstore, $3,799 for a T3x, T7xe or TRM 885 V1. Choose a rebuilt unit on its generation,
+            console and seller warranty, not the badge.
+          </p>
+        </div>
+
+        <div id="cheapest" class="scroll-mt-24">
+          <h2>When a Matrix Treadmill Is Cheapest</h2>
+<p>
+            On the evidence of 30 November 2026, the price of a new home Matrix is the same at Matrix and on Amazon,
+            so the cheapest route depends on what is included and which console you pick.
+          </p>
+          <ul>
+            <li><strong>Pick the XR console</strong> if you will use a tablet or phone. It saves $800 to $2,000 on the
+            same frame, and the console can be bought separately later ($1,399 to $2,199 on Matrix’s store on
+            30 November), though at a higher price than the factory upgrade.</li>
+            <li><strong>Buy from Matrix’s store</strong> if you want delivery to the room and assembly included; at
+            Amazon’s identical price, Matrix’s free white-glove service is worth more than nothing. Matrix also says it
+            accepts HSA and FSA payment on eligible orders through Truemed; our <a href="/are-treadmills-hsa-fsa-eligible/" class="text-[#0F62FE] font-medium">HSA and FSA treadmill guide</a> explains when that applies.</li>
+            <li><strong>Buy during the sale</strong> if the cart extra applies: $300 off a $4,000-plus order on top of a
+            sale price $300 to $600 below the “was” price.</li>
+            <li><strong>Buy rebuilt</strong> only for a club frame and only from a seller that gives at least a year of
+            parts and on-site labour in writing; at $3,799 to $4,499, it is not much cheaper than a new home Matrix.</li>
+          </ul>
+          <p>
+            The cheapest new Matrix on 30 November was the T30 with the XR at $3,299, before any cart discount. The
+            cheapest with a 60-inch belt was the T50 with the XR at $4,499, and the cheapest with a 22-inch belt was the
+            T75 with the XR at $5,399. For most runners, the T50 with the XR is the price point where a Matrix starts
+            to make sense against cheaper brands. Our <a href="/commercial-treadmills/" class="text-[#0F62FE] font-medium">commercial-grade treadmills</a> roundup lists other heavy home treadmills worth comparing.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Where People Go Wrong When Pricing a Matrix Treadmill</h2>
+          <p>Matrix’s prices are clear on its own store; these are the mistakes that still cost buyers money.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Paying for a touchscreen you will not use</h3>
+              <p>The XER, XIR and XUR consoles add $800, $1,400 and $2,000 on the same frame. If you will watch a tablet, buy the XR and put the money into a bigger frame: a T50 with the XR costs less than a T30 with the XIR.</p>
+            </li>
+            <li>
+              <h3>Treating the 30-day guarantee as free</h3>
+              <p>Matrix charges a 20% restocking fee, keeps the original shipping charge and makes you pay return freight. On a $5,299 treadmill that is over $1,000 before freight. Measure the doorway route and room before ordering.</p>
+            </li>
+            <li>
+              <h3>Putting a home Matrix in the garage</h3>
+              <p>Matrix’s terms void the warranty if the treadmill is used in a garage, porch, pool room or anywhere not climate-controlled. If the garage is the only space, price a treadmill whose warranty allows it, or plan to heat and cool the room.</p>
+            </li>
+            <li>
+              <h3>Buying a used home Matrix without checking the recall and warranty</h3>
+              <p>The T30, TF30, T50, TF50 and T75 made from June 2007 to January 2024 are in a power-cord recall, and Matrix’s warranty does not pass to a second owner. Ask for the model and serial number and proof the replacement cord is fitted.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The bottom line</h2>
+          <p>
+            <strong class="text-white">A new Matrix treadmill costs $3,299 to $7,399, and a rebuilt Matrix club treadmill about $3,800 to $4,500.</strong> On 30 November 2026 Matrix’s own store and Amazon priced the T30 from $3,299 and the T75 up to $7,399, with the
+            console making up to $2,000 of the difference on the same frame. Fitness Superstore sold remanufactured T3x,
+            T5x, T7xe and T7xi club units from $3,799 to $4,499 with a one-year warranty.
+          </p>
+          <p>
+            <strong class="text-white">For most home runners, a T50 with the XR console is the sensible Matrix.</strong> At
+            $4,499 it brings a 60-inch belt, a 400 lb rating, seven years on parts and free white-glove delivery, for about
+            what a rebuilt club unit costs. Check the restocking fee, keep it out of the garage, and compare a Spirit or
+            Landice before you buy. Our <a href="/matrix-fitness/" class="text-[#5AA9FF] font-bold no-underline">Matrix Fitness guide</a> covers the brand and its recall in full.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/matrix-fitness/">Matrix Fitness</a></li>
+            <li><a href="/matrix-t5x-treadmill/">Matrix T5x Treadmill</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>How much is a Matrix treadmill?</h3></summary>
+            <p class="faq-a">
+              On Matrix’s US home store on 30 November 2026, new Matrix home treadmills cost $3,299 (T30 with the XR console) to $7,399 (T75 with the 22-inch XUR), with a median configuration of about $5,350. Amazon listed the same prices. Remanufactured Matrix club treadmills were $3,799 to $4,499 at Fitness Superstore.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the Matrix T7xe treadmill price?</h3></summary>
+            <p class="faq-a">
+              We found no published new price; Matrix sells its club treadmills through quotes. A remanufactured T7xe was $3,799 at Fitness Superstore on 30 November 2026, and an Amazon listing titled “Matrix T7xe Treadmill” was $3,299 with no condition or warranty stated.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much is a Matrix T5x treadmill V2?</h3></summary>
+            <p class="faq-a">
+              Fitness Superstore sells the T5x as an “older style” and a “newer style”. On 30 November 2026 the newer-style T5x was $4,099 and the older-style $3,799, both remanufactured with a one-year warranty. No new T5x price was published.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does a Matrix treadmill require a subscription?</h3></summary>
+            <p class="faq-a">
+              No. Every Matrix home treadmill includes a 30-day iFIT Pro membership for new members, but the treadmill runs without one. The XR console has built-in workouts and Bluetooth FTMS for apps such as Zwift and Kinomap; app subscriptions are extra.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is there a Matrix Cyber Monday sale?</h3></summary>
+            <p class="faq-a">
+              Yes, though Matrix still called it Black Friday on 30 November 2026. Treadmills were $300 to $600 below the “was” price, with an extra $75 to $300 off in the cart by order size and free delivery and assembly over $2,499. Amazon matched the sale prices without a further discount.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is the Matrix treadmill warranty transferable?</h3></summary>
+            <p class="faq-a">
+              No. Matrix’s terms say its home warranty applies only to the original owner and is not transferable. It is also void in commercial settings and in rooms that are not climate-controlled, such as garages. A used or rebuilt Matrix relies on the seller’s warranty.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is a Matrix treadmill worth the money?</h3></summary>
+            <p class="faq-a">
+              It can be, if you use what you pay for. Against a Spirit XT685 at $2,899, a Matrix T50 or T75 costs $1,600 to $2,500 more and buys two years of labour, white-glove delivery and touchscreen options. If you need only a basic console, cheaper brands match its belt size and weight rating.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in By Price">
+          <h2 class="section-title">More in By Price</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/price/" class="btn-ghost">See all By Price</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Matrix and Treadmill Price Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/matrix-fitness/" class="card">
+            <div class="c-kicker">Brand</div>
+            <div class="c-title">Matrix Fitness</div>
+            <p class="c-blurb">Who makes Matrix, the home and club ranges, and the 2026 recall.</p>
+          </a>
+          <a href="/matrix-t5x-treadmill/" class="card">
+            <div class="c-kicker">Review</div>
+            <div class="c-title">Matrix T5x Treadmill</div>
+            <p class="c-blurb">The club treadmill most often sold remanufactured, and its conflicting specs.</p>
+          </a>
+          <a href="/how-much-does-a-precor-treadmill-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a Precor Treadmill Cost?</div>
+            <p class="c-blurb">New TRM and rebuilt Precor prices by model and seller.</p>
+          </a>
+          <a href="/how-much-does-a-commercial-treadmill-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a Commercial Treadmill Cost?</div>
+            <p class="c-blurb">New and rebuilt club treadmill prices from every major gym brand.</p>
+          </a>
+          <a href="/how-much-does-a-landice-treadmill-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a Landice Treadmill Cost?</div>
+            <p class="c-blurb">L7 and L8 prices by console, with delivery and Black Friday cart prices.</p>
+          </a>
+          <a href="/how-much-does-a-used-treadmill-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a Used Treadmill Cost?</div>
+            <p class="c-blurb">Used, refurbished and remanufactured prices by seller and brand.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
