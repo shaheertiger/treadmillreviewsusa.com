@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['Star Trac Treadmill:', 'Club Machines, Used Value and Home Use'],
   standfirst:
@@ -325,7 +325,7 @@ export default {
             <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium">Landice</a> and
             <a href="/spirit-treadmills/" class="text-[#0F62FE] font-medium">Spirit</a> brand guides
             and our <a href="/matrix-t5x-treadmill/" class="text-[#0F62FE] font-medium">Matrix T5x review</a>,
-            another club treadmill most buyers meet second-hand, are the places to compare.
+            another club treadmill most buyers meet second-hand, are the places to compare. For a club maker with a published home price list, see <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a>.
           </p>`,
     },
   ],

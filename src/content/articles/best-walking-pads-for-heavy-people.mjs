@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.3k',
   h1: ['Best Walking Pads', 'for Heavy People'],
   standfirst:
@@ -527,6 +527,12 @@ export default {
       title: 'Walking Pad Buying Guide',
       blurb: 'Belt size, motor, height, controls and warranty — everything to check on any pad.',
       url: '/walking-pad-buying-guide/',
+    },
+    {
+      kicker: 'Walking pads',
+      title: 'Best Wide Walking Pads',
+      blurb: '18 to 20-inch belts, widths stated.',
+      url: '/best-wide-walking-pads/',
     },
   ],
   bottomLine: [

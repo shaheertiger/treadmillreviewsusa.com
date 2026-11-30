@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '710',
   h1: ['RHYTHM FUN Treadmill:', 'What We Could Confirm'],
   standfirst:
@@ -203,7 +203,7 @@ export default {
             confirmed by a second source; on the other cards, “maker’s figures” means exactly that.
             Where sources disagree, the figure is left off the card and the description says so. RHYTHM
             FUN sells these models on its own store; on Amazon US we could match only its side-handlebar
-            incline pad, listed there with a 16% rather than 13% incline, so the 3.0 HP treadmill and the
+            incline pad, listed there with a 16% rather than 13% incline, so the <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>3.0 HP treadmill</a> and the
             cheapest handle-bar pad are shown by the closest machines Amazon does sell, and the text
             below still describes the RHYTHM FUN models.
           </p>

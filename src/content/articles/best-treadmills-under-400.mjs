@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-26',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'Under $400'],
   standfirst:
@@ -321,7 +321,7 @@ export default {
             that it is twice as strong as a 2.25 HP machine at $370. Compare belt size, speed range,
             weight rating and warranty instead; our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
-            explains the difference between peak and continuous ratings.
+            explains the difference between peak and continuous ratings, and the ATEEDGE reappears as the budget incline pick in our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a>.
           </p>`,
     },
     {

@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Tall Runners',
   kicker: "Buyer's Guide",
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-09-08',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '2.9k',
   h1: ['Best Treadmills for', 'Tall Runners'],
   standfirst:
@@ -245,7 +245,7 @@ export default {
             <strong>Matrix T7xe</strong> are the machines that stop feeling like compromises —
             full width, commercial decks, and frames built not to move. They cost what
             commercial hardware costs, and for this specific buyer that is easier to justify than
-            for most. For comparison, our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> shows what Spirit’s 4.0 HP XT485 and
+            for most. For comparison, our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> shows what Spirit’s 4.0 HP <a href="/spirit-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>XT485</a> and
             XT685 cost.
           </p>`,
     },

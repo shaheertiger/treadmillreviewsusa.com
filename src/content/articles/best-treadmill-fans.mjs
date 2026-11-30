@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.6k',
   h1: ['Best Fans', 'for Treadmill Running'],
   standfirst:
@@ -554,6 +554,12 @@ export default {
       title: 'Best Treadmills With a Built-In Fan',
       blurb: 'Picks whose listings name a console fan.',
       url: '/best-treadmills-with-fan/',
+    },
+    {
+      kicker: 'Fixes',
+      title: 'Treadmill Fan Not Working',
+      blurb: 'Console fan checks from makers’ manuals.',
+      url: '/treadmill-fan-not-working/',
     },
   ],
   bottomLine: [

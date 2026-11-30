@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'How Long Do Treadmill Motors Last?',
   kicker: 'Ownership',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '3.0k',
   h1: ['How Long Do', 'Treadmill Motors Last?'],
   standfirst:
@@ -211,7 +211,7 @@ export default {
           <p>
             <strong>Walking versus running.</strong> A motor moving a walker at 3 mph is loafing. The
             same motor at 8 mph under a heavier runner is working near its continuous rating, and
-            heat scales accordingly.
+            heat scales accordingly. That is why the continuous figure matters more than the peak one, as our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> explains.
           </p>
           <p>
             <strong>User weight.</strong> More load means more current for the same speed, directly.

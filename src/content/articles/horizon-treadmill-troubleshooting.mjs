@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-21',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['Horizon Treadmill Troubleshooting:', 'Won’t Start, Belt and Console Problems'],
   standfirst: `Most Horizon faults come down to the safety key, a power supply Horizon does not allow (a GFCI outlet, a power strip or a shared circuit), a running belt that needs a quarter-turn of tension or centring, or a LUBE message that stops the belt until it is cleared. Here is the order to check them in, using Horizon’s own help-centre procedures, and what to have ready when you call Horizon support.`,
@@ -198,7 +198,7 @@ export default {
             wait two to three minutes before any maintenance, to let power drain from the electronics, and
             its wiring checks use a 60-second wait for the lower board to discharge. The same habit makes a
             better reset than a quick flick of the switch: key out, switch off, unplug at the wall, wait a
-            few minutes, then plug in, switch on and fit the key.
+            few minutes, then plug in, switch on and fit the key. The same reset is one of the steps for a console fan that will not run; see <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A software update</h3>
           <p>

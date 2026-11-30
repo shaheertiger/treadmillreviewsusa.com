@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-27',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Life Fitness Treadmill Cost?'],
   standfirst:
@@ -142,7 +142,7 @@ export default {
             frames, and on the Club Series+ it saves $2,720 in the sale.</li>
             <li><strong>SE4.</strong> A built-in touchscreen, 16 inches on the Atmos and 24 inches on the Club Series+.
             Life Fitness tags the Club Series+ as <a href="/best-treadmills-for-apple-watch/" class="text-[#0F62FE] font-medium" data-autolink>Apple Watch</a> compatible. If you want the screen on the machine rather
-            than a tablet on a holder, this is the console; it is also where most of the Club Series+’s price sits.</li>
+            than a tablet on a holder, this is the console; it is also where most of the Club Series+’s price sits. The console moves the price on a Matrix too, as our guide to <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a> shows.</li>
           </ul>
           <p>
             The Run CX has a single console with a dual-zone readout and a built-in device holder, and Life Fitness

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['Best Treadmills for', 'Marathon Training'],
   standfirst:
@@ -144,7 +144,7 @@ export default {
             will last under normal use. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
             and our comparison of <a href="/ac-vs-dc-treadmill-motor/" class="text-[#0F62FE] font-medium">AC and DC treadmill motors</a>
-            explain the ratings in more depth.
+            explain the ratings in more depth, and our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> shows how rarely a listing says which rating it quotes.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Keep the friction down</h3>
           <p>

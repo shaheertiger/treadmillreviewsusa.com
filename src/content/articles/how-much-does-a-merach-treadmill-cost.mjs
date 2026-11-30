@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-28',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'MERACH Treadmill Cost?'],
   standfirst:
@@ -380,7 +380,7 @@ export default {
             350 to 400 lb ratings where UREVO’s cheapest pads are flat or manual. In the $340 to $450 band, a T12 or T16
             gives handrails, 15% powered incline and a folding frame for less than UREVO’s 14% CyberPad, which is still a
             pad. Our ${A('/how-much-does-a-urevo-walking-pad-cost/', 'UREVO price guide')} and
-            ${A('/how-much-does-a-sunny-treadmill-cost/', 'Sunny price guide')} give those brands’ full ranges.
+            ${A('/how-much-does-a-sunny-treadmill-cost/', 'Sunny price guide')} give those brands’ full ranges, and our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> covers LifeSmart from its $599 AT1 Pro up.
           </p>
           <p>
             Where MERACH loses is the top row. For about $700 Horizon’s T101 gives a 20 by 55-inch deck, 10 mph, 10%

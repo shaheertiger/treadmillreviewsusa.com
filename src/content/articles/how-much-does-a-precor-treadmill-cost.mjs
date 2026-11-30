@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-27',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Precor Treadmill Cost?'],
   standfirst:
@@ -632,6 +632,12 @@ export default {
       title: 'Precor Treadmill Troubleshooting',
       blurb: 'Power, error log and belt, from Precor manuals.',
       url: '/precor-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Matrix Treadmill Cost?',
+      blurb: 'Home models by console, rebuilt club units.',
+      url: '/how-much-does-a-matrix-treadmill-cost/',
     },
   ],
   bottomLine: [

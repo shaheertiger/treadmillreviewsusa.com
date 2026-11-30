@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.3k',
   h1: ['Sunny Health & Fitness Treadmills:', 'A Buyer’s Guide to the Range'],
   standfirst:
@@ -237,7 +237,7 @@ export default {
             guides cover. Second, the walking pads cost more at Sunny than comparable pads from walking-pad
             specialists such as UREVO, whose range our <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium">UREVO guide</a>
             sets out. Third, the deck widths cluster at 16 inches up to about $600, and 20 inches only from the
-            OneClick-Fold and SF-T723016 upward. If you want to run, that is where the Sunny range starts.
+            OneClick-Fold and SF-T723016 upward. If you want to run, that is where the Sunny range starts. The SF-T723016 is also the mid-range pick in our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a>, where Sunny labels its motor 3.0 peak HP.
           </p>`,
     },
     {
@@ -549,6 +549,12 @@ export default {
       title: "OMA Treadmills",
       blurb: "The folding brand sold on Amazon behind the 7200EB: what its figures say, where they conflict, and.",
       url: '/oma-treadmills/',
+    },
+    {
+      kicker: 'Fixes',
+      title: 'Sunny Treadmill Troubleshooting',
+      blurb: 'Error codes, belt and OIL reminder.',
+      url: '/sunny-treadmill-troubleshooting/',
     },
   ],
   bottomLine: [

@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'NordicTrack Commercial 1250',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['NordicTrack Commercial 1250', 'Treadmill Review'],
   standfirst:
@@ -181,7 +181,7 @@ export default {
             with the workout, two 2-inch speakers, a USB-C charging port, Bluetooth for <a href="/best-headphones-for-treadmill-running/" class="text-[#0F62FE] font-medium" data-autolink>headphones</a> and
             heart-rate monitors, and the iFIT features it calls SmartAdjust and ActivePulse. Those are
             features rather than measurements, and how useful they are depends on whether you keep an
-            iFIT membership.
+            iFIT membership. If the fan seems weak, check whether it is in auto mode, as our guide to a <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a> explains.
           </p>`,
     },
     {

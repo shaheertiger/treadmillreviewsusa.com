@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-13',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '2.1k',
   h1: ['Walking Pad vs', 'Folding Treadmill'],
   standfirst:
@@ -181,7 +181,7 @@ export default {
           </p>
           <p>
             Width follows the same pattern. Pads are commonly around 15 to 17 inches wide; folding
-            treadmills more often 18 to 20 inches or more. A wider belt matters most when you are
+            treadmills more often 18 to 20 inches or more, though a few <a href="/best-wide-walking-pads/" class="text-[#0F62FE] font-medium">wide walking pads</a> now have 18 to 20-inch belts. A wider belt matters most when you are
             looking at a screen or typing, because attention drifts and so do your feet.
           </p>`,
     },

@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['Best Fast Treadmills', '12 mph and Up for Sprinters'],
   standfirst:
@@ -183,9 +183,9 @@ export default {
           </p>
           <ul>
             <li><strong>12 mph</strong> is a 5:00 mile and is enough for tempo runs, fast intervals and strides for nearly everyone.</li>
-            <li><strong>14 to 15.6 mph</strong> (4:17 to 3:51 a mile) is for sprinters and very fast runners. The <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Lifesmart</a> TM4000C reaches 14 mph for about $1,199; the STEPR and GYMOST pass 15 mph.</li>
+            <li><strong>14 to 15.6 mph</strong> (4:17 to 3:51 a mile) is for sprinters and very fast runners. The <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Lifesmart</a> TM4000C reaches 14 mph for about $1,199 (see <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a>); the STEPR and GYMOST pass 15 mph.</li>
             <li><strong>Belt length</strong>: look for 60 inches or more for fast running. At 12 mph the belt moves about 211 inches a second, so small lapses move you a long way.</li>
-            <li><strong>Motor</strong>: a continuous rating of 3 HP or more is the usual guide for regular running; a peak figure tells you less.</li>
+            <li><strong>Motor</strong>: a continuous rating of 3 HP or more is the usual guide for regular running; a peak figure tells you less, which is why our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> checks which listings say continuous.</li>
             <li><strong>Speed changes</strong> matter as much as top speed for short reps. Only the 3G Cardio listing gives a figure: 0 to 12 mph in 18 seconds.</li>
           </ul>
           <p>

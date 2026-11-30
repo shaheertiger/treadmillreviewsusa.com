@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.1k',
   h1: ['LifeSmart Treadmills:', 'The PowerTouch Range Explained'],
   standfirst:
@@ -830,6 +830,12 @@ export default {
       title: 'Merach Treadmills',
       blurb: 'Incline walking pads and four T12 folding treadmills under $600, compared.',
       url: '/merach-treadmills/',
+    },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a LifeSmart Treadmill Cost?',
+      blurb: 'Every model, Amazon and Costco.',
+      url: '/how-much-does-a-lifesmart-treadmill-cost/',
     },
   ],
   bottomLine: [

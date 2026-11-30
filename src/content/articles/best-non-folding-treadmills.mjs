@@ -114,7 +114,8 @@ export default {
             recall of Matrix Retail T30, TF30, T50, TF50 and T75 treadmills, among others,
             manufactured from June 2007 to January 2024 without a power cord bracket, because the
             cord could work loose and pose a fire hazard; we did not verify the current Matrix range
-            for this page.
+            for this page. Our guide to <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a>
+            lists the current home models and prices.
           </p>
           <p>
             <strong>Peloton Tread and Tread+:</strong> both are non-folding, and both were the subject

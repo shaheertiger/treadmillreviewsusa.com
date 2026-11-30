@@ -89,9 +89,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-18',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.6k',
   h1: ['What Treadmill', 'Should I Buy?'],
   standfirst:
@@ -120,7 +120,7 @@ export default {
             non-folding treadmill with a 60-inch deck for regular running, and a heavier
             non-folding machine with a wide deck if a heavy user or several people will share
             it.</strong> Then insist on the minimum deck size, continuous motor rating, weight-capacity
-            margin and warranty for that use.
+            margin and warranty for that use. Our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> shows how few listings state a continuous rating at all.
           </p>
           <p>
             "Most demanding regular use" is doing a lot of work in that sentence. It means what you

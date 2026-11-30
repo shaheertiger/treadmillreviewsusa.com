@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '2.4k',
   h1: ['Treadmill Shuts Off', 'by Itself?'],
   standfirst:
@@ -126,7 +126,7 @@ export default {
             or a window air conditioner — common company in basements and garages — try a
             different circuit, or run the treadmill when the other appliance is off. Our guide to
             <a href="/treadmill-electricity-usage/" class="text-[#0F62FE] font-medium">treadmill electricity use</a>
-            covers the circuit side in more detail. Some makers rule a shared circuit out entirely; Horizon is one, as our <a href="/horizon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Horizon treadmill troubleshooting</a> guide notes.
+            covers the circuit side in more detail. Some makers rule a shared circuit out entirely; Horizon is one, as our <a href="/horizon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Horizon treadmill troubleshooting</a> guide notes. On a Sunny, an E02 code means the incoming voltage is too low, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> explains.
           </p>
           <p>
             Check the outlet itself, too. An outlet that grips a plug loosely, feels warm after a

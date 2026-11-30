@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-18',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '2.4k',
   h1: ['What Is the Best', 'Walking Pad?'],
   standfirst:
@@ -613,6 +613,12 @@ export default {
       title: 'Best No-Assembly Treadmills',
       blurb: 'Picks that arrive fully assembled.',
       url: '/best-no-assembly-treadmills/',
+    },
+    {
+      kicker: 'Walking pads',
+      title: 'Best Wide Walking Pads',
+      blurb: '18 to 20-inch belts, widths stated.',
+      url: '/best-wide-walking-pads/',
     },
   ],
   bottomLine: [

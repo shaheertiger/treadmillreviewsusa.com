@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-27',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Landice Treadmill Cost?'],
   standfirst:
@@ -262,7 +262,7 @@ export default {
             exact console, warranty and installation before comparing. For how these prices sit against Life
             Fitness, Precor and Matrix, see our
             ${A('/how-much-does-a-commercial-treadmill-cost/', 'commercial treadmill cost guide')} and our
-            ${A('/commercial-treadmills/', 'commercial treadmills')} overview.
+            ${A('/commercial-treadmills/', 'commercial treadmills')} overview. For Matrix’s own home range, priced by console, see <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a>.
           </p>`,
     },
     {

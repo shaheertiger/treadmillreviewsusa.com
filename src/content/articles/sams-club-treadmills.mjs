@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['Treadmills at Sam’s Club:', 'What It Sells and How to Buy'],
   standfirst:
@@ -147,7 +147,7 @@ export default {
             If you are not a member, add the $60 or $120 membership fee to the price before comparing, and
             remember Sam’s offers a fee refund under its membership guarantee. Our
             <a href="/treadmills-for-sale/" class="text-[#0F62FE] font-medium">treadmills for sale guide</a>
-            sets out what each kind of retailer usually includes, which is how the comparison should be made. We found no LifeSmart treadmill there; Costco and Dick’s are where <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart’s self-folding PowerTouch treadmills</a> sell.
+            sets out what each kind of retailer usually includes, which is how the comparison should be made. We found no LifeSmart treadmill there; Costco and Dick’s are where <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart’s self-folding PowerTouch treadmills</a> sell; our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> covers the Costco-only models.
           </p>`,
     },
     {

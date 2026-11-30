@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['Best Wide Treadmills:', 'Six 22-Inch Belts'],
   standfirst:
@@ -584,6 +584,12 @@ export default {
       title: 'Best Treadmills for Tall Runners',
       blurb: 'Why length matters more than width for tall runners, and the decks that suit them.',
       url: '/best-treadmills-for-tall-runners/',
+    },
+    {
+      kicker: 'Walking pads',
+      title: 'Best Wide Walking Pads',
+      blurb: '18 to 20-inch belts, widths stated.',
+      url: '/best-wide-walking-pads/',
     },
   ],
   bottomLine: [

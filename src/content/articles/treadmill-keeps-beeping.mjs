@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-26',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.1k',
   h1: ['Why Does My Treadmill', 'Keep Beeping?'],
   standfirst:
@@ -149,7 +149,7 @@ export default {
       html: `          <p>
             Many consoles count hours or miles and show a lubrication reminder when the deck is due. The reminder is
             often what people hear as &ldquo;my treadmill keeps beeping after I switch it on.&rdquo; The manuals we read
-            agree on the idea and differ on the details:
+            agree on the idea and differ on the details (on a Sunny the message reads OIL, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> explains):
           </p>
           <ul>
             <li><strong>Sole F50 (2026 manual):</strong> the console shows LUBE as a reminder to check lubrication under the

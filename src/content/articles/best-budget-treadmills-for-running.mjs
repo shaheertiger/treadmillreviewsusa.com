@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-21',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   h1: ['Best Budget Treadmills', 'for Running'],
   standfirst:
     'The best low-cost treadmill for running is the Horizon T101 Connect: a 20 by 55-inch running area, 10 mph and a lifetime motor warranty for about $777 on Amazon. Under $800 there are only a handful of machines you can genuinely run on; here are six, and why most cheap treadmills are walking machines.',
@@ -579,6 +579,12 @@ export default {
       title: 'Treadmill Horsepower Guide',
       blurb: 'CHP, peak HP and continuous duty explained, with the rating to buy at your weight.',
       url: '/treadmill-horsepower-guide/',
+    },
+    {
+      kicker: 'Motors',
+      title: 'Best 3 HP Treadmills',
+      blurb: 'Continuous vs peak, labelled pick by pick.',
+      url: '/best-3-hp-treadmills/',
     },
   ],
   bottomLine: [

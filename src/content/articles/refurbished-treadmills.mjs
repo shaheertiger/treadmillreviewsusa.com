@@ -6,9 +6,9 @@ export default {
   kicker: 'Price Guide',
   breadcrumb: { name: 'By Price', url: '/price/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.6k',
   h1: ['Refurbished Treadmills:', 'Are They Worth It?'],
   standfirst:
@@ -201,7 +201,7 @@ export default {
             repaired rather than replaced. A well-refurbished commercial machine can outlast a new
             home machine at the same price. Our
             <a href="/commercial-treadmills/" class="text-[#0F62FE] font-medium">commercial treadmills guide</a>
-            explains what the label actually guarantees. Commercial names you will meet here include <a href="/star-trac-treadmills/" class="text-[#0F62FE] font-medium">Star Trac</a> and the <a href="/matrix-t5x-treadmill/" class="text-[#0F62FE] font-medium">Matrix T5x</a>.
+            explains what the label actually guarantees. Commercial names you will meet here include <a href="/star-trac-treadmills/" class="text-[#0F62FE] font-medium">Star Trac</a> and the <a href="/matrix-t5x-treadmill/" class="text-[#0F62FE] font-medium">Matrix T5x</a>; our guide to <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a> lists remanufactured Matrix club prices.
           </p>
           <p>
             Four things to check before buying one for a home.

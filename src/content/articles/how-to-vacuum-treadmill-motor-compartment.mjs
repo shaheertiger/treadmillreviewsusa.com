@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'How to Vacuum a Treadmill Motor Compartment',
   kicker: 'Maintenance',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '3.1k',
   h1: ['How to Vacuum a', 'Treadmill Motor Compartment'],
   standfirst:
@@ -29,7 +29,7 @@ export default {
       html: `          <p>
             Treadmill motors are air-cooled. A fan draws room air through vents in the hood, across
             the motor housing and the controller board, and out again. That airflow is the entire
-            thermal management system, and it depends on the path staying clear.
+            thermal management system, and it depends on the path staying clear. The console fan that cools you is a separate part; if that one stops, see <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a>.
           </p>
           <p>
             Dust does two things to it. It settles as an insulating layer on the motor housing and

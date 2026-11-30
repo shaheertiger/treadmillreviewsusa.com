@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['Treadmill Tripping', 'the Breaker?'],
   standfirst:
@@ -82,7 +82,7 @@ export default {
             it should — usually because of deck friction.</li>
             <li><strong>Trips only on a GFCI outlet, never on a plain one</strong>: current leaking
             to ground. Sometimes small and normal for the electronics, sometimes moisture,
-            sometimes failing insulation.</li>
+            sometimes failing insulation. Some makers say not to use a GFCI outlet at all; Sunny is one, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> notes.</li>
             <li><strong>Trips at random, or when the cord is moved</strong>: a damaged cord, a loose
             inlet or a poor connection at the outlet. Stop and inspect before using it again.</li>
           </ul>

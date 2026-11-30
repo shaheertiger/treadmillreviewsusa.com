@@ -17,8 +17,8 @@ const PRODUCTS = [
     amazonLabel: "Check Price on Amazon",
     image: {"url":"https://m.media-amazon.com/images/I/313FL2pZ45L._SL500_.jpg","width":500,"height":333},
     reviewUrl: null,
-    priceRange: "Around $2,100–$2,200",
-    priceBounds: {"low":2100,"high":2200},
+    priceRange: "$1,999.99 (Sole and Amazon, 30 Nov 2026; regular $2,199.99)",
+    priceBounds: {"low":1999.99,"high":2199.99},
     specs: "22 x 60 in. deck · 3.5 HP brushless · 0.5-12 mph · 0-15% incline · 350 lb capacity · 15.6 in. touchscreen · folding",
     pros: [
       "A 22 by 60-inch running surface, two inches wider than the 2026 F80’s",
@@ -29,11 +29,11 @@ const PRODUCTS = [
     cons: [
       "No decline on the 2026 version, which earlier F85s offered",
       "A 350 lb user rating, the same as the cheaper F80 rather than the 375 lb many reviews quote",
-      "Large and heavy: 78 by 38 inches set up and 243 lb on Sole’s listing",
+      "Large and heavy: 78 by 38 inches set up and 250 lb on Sole’s listing (243 lb in October)",
       "Top speed is 12 mph, the same as the rest of Sole’s folding range",
     ],
-    bottomLine: "The folding Sole to buy if you want the 22-inch deck and the biggest screen in the range; not the 4.0 HP, decline-equipped F85 older reviews describe.",
-    description: "The 2026 F85 has a 22 by 60-inch running surface driven by a 3.5 HP brushless motor, with 0.5 to 12 mph and incline from 0 to 15% and no decline. Sole, Garage Gym Reviews and the Flex Marks the Spot listing all give a 350 lb maximum user weight and a machine weight of 243 lb, and Sole and Garage Gym Reviews give the set-up size as 78 by 38 by 60 inches. Sole and FMTS give the folded size as 48 by 38 by 66 inches. The console is a 15.6-inch touchscreen that tilts and swivels, with a secondary white LED window, Wi-Fi, Bluetooth speakers, screen mirroring and USB-C charging, and Sole's SOLE+ app is free. The warranty on Sole's listing is lifetime on the frame and motor, three years on the deck, electronics and wear parts, one year of labour and 90 days on cosmetic items. On 14 October 2026 Sole listed it at $2,099.99, down from $2,199.99.",
+    bottomLine: "The folding Sole to buy if you want the 22-inch deck and a 15.6-inch screen without paying for the F89; not the 4.0 HP, decline-equipped F85 older reviews describe.",
+    description: "The 2026 F85 has a 22 by 60-inch running surface driven by a 3.5 HP brushless motor, with 0.5 to 12 mph and incline from 0 to 15% and no decline. Sole, Garage Gym Reviews and the Flex Marks the Spot listing all give a 350 lb maximum user weight and a machine weight of 243 lb, and Sole and Garage Gym Reviews give the set-up size as 78 by 38 by 60 inches. Sole and FMTS give the folded size as 48 by 38 by 66 inches. The console is a 15.6-inch touchscreen that tilts and swivels, with a secondary white LED window, Wi-Fi, Bluetooth speakers, screen mirroring and USB-C charging, and Sole's SOLE+ app is free. The warranty on Sole's listing is lifetime on the frame and motor, three years on the deck, electronics and wear parts, one year of labour and 90 days on cosmetic items. On 14 October 2026 Sole listed it at $2,099.99, down from $2,199.99; on Cyber Monday, 30 November 2026, it was $1,999.99 on Sole’s store and on Amazon, against a $2,199.99 regular price. Sole’s page now gives the machine weight as 250 lb.",
   },
 ];
 
@@ -56,7 +56,7 @@ const schema = {
           name: "Is the Sole F85 worth it over the F80?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "On the 2026 versions, mainly if you want the wider deck. The F85 has a 22 by 60-inch belt, a 3.5 HP motor and a 15.6-inch screen; the F80 has 20 by 60 inches, 3.25 HP and 10.1 inches. Both are rated at 350 lb, reach 12 mph and 15% incline, and carry the same warranty. On 14 October 2026 the F85 cost $600 more on Sole’s store.",
+            text: "On the 2026 versions, mainly if you want the wider deck. The F85 has a 22 by 60-inch belt, a 3.5 HP motor and a 15.6-inch screen; the F80 has 20 by 60 inches, 3.25 HP and 10.1 inches. Both are rated at 350 lb, reach 12 mph and 15% incline, and carry the same warranty. On 14 October 2026 the F85 cost $600 more on Sole’s store; on 30 November it was $500 more, at $1,999.99 against $1,499.99.",
           },
         },
         {
@@ -115,7 +115,7 @@ const schema = {
       description: description,
       author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
       datePublished: "2026-10-14",
-      dateModified: "2026-11-28",
+      dateModified: "2026-11-30",
       publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
     },
     ...PRODUCTS.map((product) => ({
@@ -167,7 +167,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
   ogType="article"
   article={{
     publishedTime: "2026-10-14",
-    modifiedTime: "2026-11-28",
+    modifiedTime: "2026-11-30",
     author: "Shaheer Ali Khan",
     section: "Fitness Equipment",
     tags: [
@@ -190,7 +190,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       </nav>
       <h1 class="ed-title">Sole Treadmill F85 Review for 2026</h1>
       <p class="ed-dek">
-        The F85 is still the top of Sole’s folding range, but the 2026 version is a different machine from the one most reviews describe: a 3.5 HP brushless motor instead of 4.0 HP, a 350 lb rating instead of 375 lb, and no decline. Here are the figures Sole and independent sources agree on, the ones that conflict, and who the new F85 suits.
+        The F85 sits near the top of Sole’s folding range, below the new 2026 F89, but the 2026 version is a different machine from the one most reviews describe: a 3.5 HP brushless motor instead of 4.0 HP, a 350 lb rating instead of 375 lb, and no decline. Here are the figures Sole and independent sources agree on, the ones that conflict, and who the new F85 suits.
       </p>
 
       <!-- Byline -->
@@ -198,7 +198,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
         <div class="ed-byline-text">
           By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
-          Updated November 28, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          Updated November 30, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
           <span class="ed-method">Based on the maker’s specification sheet and manual, retailer listings and owner reports. Not tested hands-on.</span>
         </div>
         <a href="#sole-f85" class="btn-ghost">View products</a>
@@ -237,7 +237,9 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><a href="#warranty">The Warranty, Read by Component</a></li>
             <li><a href="#space-and-delivery">Size, Folding, Delivery and Assembly</a></li>
             <li><a href="#f85-vs-alternatives">Sole F80 vs F85, and the Alternatives</a></li>
-            <li><a href="#price">Price, Sales and Black Friday</a></li>
+            <li><a href="#price">Cyber Monday price</a></li>
+            <li><a href="#spec-sheet-30-nov">Sole’s full spec sheet</a></li>
+            <li><a href="#f85-vs-f80-vs-f89">F85 vs F80 vs F89</a></li>
             <li><a href="#who-should-buy">Who Should Buy the Sole F85, and Our Verdict</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ol>
@@ -249,7 +251,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             The 2026 Sole F85 is a well-built folding treadmill whose case rests on two things: a 22
             by 60-inch deck and a 15.6-inch touchscreen that needs no subscription. Both are confirmed
             by Sole and by independent coverage of the current model, as are the 350 lb user rating,
-            incline to 15%, a 12 mph top speed and Sole's lifetime frame and motor warranty. On Sole’s store it cost $1,999.99 on 22 November 2026, as our <a href="/how-much-does-a-sole-treadmill-cost/" class="text-[#0F62FE] font-medium">Sole price guide</a> records.
+            incline to 15%, a 12 mph top speed and Sole's lifetime frame and motor warranty. On Cyber Monday, 30 November 2026, it was $1,999.99 on Sole’s store and on Amazon, $200 below its $2,199.99 regular price and unchanged since our <a href="/how-much-does-a-sole-treadmill-cost/" class="text-[#0F62FE] font-medium">Sole price guide</a> recorded it on 22 November.
           </p>
           <p>
             What it is not, any more, is the F85 that most roundups describe. Sole's 2026 listing gives
@@ -257,11 +259,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             or 400 lb, and no decline where they went to -6%. It is also much lighter, at 243 lb. The
             result is a machine much closer to the <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium">2026 Sole F80</a> than
             the old F85 was to the old F80: the same user rating, speed, incline and warranty, with a
-            wider deck, a slightly larger motor and a bigger screen for about $600 more.
+            wider deck, a slightly larger motor and a bigger screen for $500 more on Cyber Monday.
           </p>
           <p>
-            So the decision is simpler than it used to be. If you want the 22-inch deck, or the largest
-            screen on a folding Sole, the F85 is the one to buy. If you were choosing it for decline or
+            So the decision is simpler than it used to be. If you want the 22-inch deck and a large
+            screen on a folding Sole, the F85 is the one to buy; only the $2,699.99 F89 has a bigger screen. If you were choosing it for decline or
             for extra user capacity, the 2026 version no longer offers either, and you should look at
             the alternatives further down this page.
           </p>
@@ -422,9 +424,9 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <div id="deck-motor-capacity" class="scroll-mt-24">
           <h2>The 22-Inch Deck, the Brushless Motor and the 350 lb Rating</h2>
 <p>
-            <strong>The deck is the reason to buy it.</strong> Sole lists two touchscreen folding
-            models with a 22-inch belt in its current US range, the F85 and the new F83, and the F85 is
-            the only one of the two with independent coverage of its 2026 version. Two extra inches over the
+            <strong>The deck is the reason to buy it.</strong> Sole lists three touchscreen folding
+            models with a 22-inch belt in its current US range, the F83, the F85 and the F89 added in
+            November, and the F85 is the only one of the three with independent coverage of its 2026 version. Two extra inches over the
             20-inch decks on the F63, <a href="/sole-f65-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F65</a> and 2026 F80 give your stride room to wander at speed, more
             space for a wide gait or a long arm swing, and more margin for a moment of fatigue late in a
             session. Taller and heavier runners and anyone doing fast intervals notice it most. Our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">belt size guide</a> works out what length and width your height and pace call for.
@@ -470,20 +472,22 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <p>
             If you need it, there are three routes. Sole's non-folding TT8 lists decline, but it was shown as
             sold out on Sole's store when we checked. A used or older-stock F85 may have
-            decline, but confirm it on the actual unit. Or look outside Sole: our <a href="/best-treadmills-with-decline/" class="text-[#0F62FE] font-medium">decline treadmill roundup</a> covers machines you can buy now. The <a href="/sole-f89-treadmill/" class="text-[#0F62FE] font-medium">Sole F89</a>, which had
-            decline, is no longer on Sole's US store.
+            decline, but confirm it on the actual unit. Or look outside Sole: our <a href="/best-treadmills-with-decline/" class="text-[#0F62FE] font-medium">decline treadmill roundup</a> covers machines you can buy now. The earlier <a href="/sole-f89-treadmill/" class="text-[#0F62FE] font-medium">Sole F89</a> had decline,
+            but the 2026 F89 Sole added to its US store in November lists 0 to 15 levels of incline and no
+            decline.
           </p>
         </div>
 
         <div id="console" class="scroll-mt-24">
           <h2>The 15.6-Inch Screen and the No-Subscription Position</h2>
 <p>
-            The F85 has what Sole calls the largest display in its current lineup: a 15.6-inch touchscreen that
+            When we first checked in October, Sole called the F85’s screen the largest display in its lineup;
+            since November the 2026 F89’s 24-inch screen is larger. The F85 has a 15.6-inch touchscreen that
             tilts and swivels so you can turn it towards a floor mat, with a secondary white LED window
             that keeps speed, time and distance visible while the screen shows something else. Sole
             lists Wi-Fi, Bluetooth, screen mirroring, two Bluetooth speakers, built-in cooling fans and a
             USB-C charging port, with roller-style speed and incline controls and quick keys for set
-            speeds and inclines.
+            speeds and inclines. If those fans stop, our guide to a <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a> sets out the checks in order.
           </p>
           <p>
             Nothing on the F85 needs a membership. Sole describes its SOLE+ app as free with no monthly
@@ -564,8 +568,10 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <strong>F85 vs F80.</strong> On Sole's 2026 listings the two share the same 350 lb rating,
             0.5 to 12 mph, incline to 15% with no decline, and the same component warranty. The F85
             adds a 22-inch belt instead of 20 inches, a 3.5 HP motor instead of 3.25 HP and a 15.6-inch
-            screen instead of 10.1 inches, on a frame Sole lists at 243 lb against the F80's 218 lb. On
-            14 October 2026 the F85 cost $2,099.99 on Sole's store and the F80 $1,499.99, a $600 gap.
+            screen instead of 10.1 inches, on a frame Sole listed at 243 lb against the F80's 218 lb in
+            October (250 lb and 223 lb on 30 November). On 14 October 2026 the F85 cost $2,099.99 on Sole's
+            store and the F80 $1,499.99, a $600 gap; on Cyber Monday it was $1,999.99 against $1,499.99, a
+            $500 gap.
             Buy the F85 for the deck first and the screen second; if neither matters, the <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium">F80</a> does the same
             job for less.
           </p>
@@ -589,19 +595,162 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         </div>
 
         <div id="price" class="scroll-mt-24">
-          <h2>Price, Sales and Black Friday</h2>
+          <h2>Sole F85 Price on Cyber Monday (30 Nov 2026)</h2>
 <p>
-            On 14 October 2026 Sole's store listed the 2026 F85 at $2,099.99, down from $2,199.99; the
-            FMTS listing showed the same two prices, and Garage Gym Reviews gives $2,199.99 as the list
-            price. Delivery upgrades and protection plans are extra. Sole's 2024 comparison article
-            quoted a higher price for the earlier F85, which is one more sign of how much has changed
-            under the name.
+            <strong>On Cyber Monday, 30 November 2026, Sole’s US store listed the F85 at $1,999.99, marked
+            “Cyber Monday price”, against a regular price of $2,199.99: $200 off.</strong> The banner across
+            Sole’s store said its Cyber Monday pricing ends on 6 December. Amazon had the same $1,999.99 on
+            the same day, on an F85 listing sold by SOLE FITNESS with a $2,199.99 list price, and Amazon’s
+            product data carried no deal label for it. So the Cyber Monday price is the Black Friday price,
+            to the cent: it has not moved since our <a href="/how-much-does-a-sole-treadmill-cost/" class="text-[#0F62FE] font-medium">Sole price guide</a> recorded it on 22 November.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Date (2026)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">F85 price</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the seller showed</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">14 Oct</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Sole store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">$2,099.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Sale price, down from $2,199.99 (this review)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">5 Nov</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Sole store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">$2,199.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Regular price (our Sole Black Friday page)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">22 Nov</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Sole store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">$1,999.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Recorded in our Sole price guide</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">23 Nov</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Sole store and Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">$1,999.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Labelled Black Friday on Sole’s store; Amazon matched</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">30 Nov</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Sole store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">$1,999.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">“Cyber Monday price”, regular $2,199.99, ends 6 Dec</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">30 Nov</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Amazon (sold by SOLE FITNESS)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">$1,999.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">List price $2,199.99; no deal label</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Is it a real deal?</strong> Against what the 2026 F85 has actually sold for, yes. It is
+            the lowest price we have recorded for this version, $100 below Sole’s mid-October sale price and
+            $200 below the $2,199.99 it cost in early November. What Cyber Monday did not bring is a further
+            cut. If you bought on Black Friday you paid the same, and if you waited for Monday you gained
+            nothing. Because Sole says the pricing runs to 6 December, there is no reason to rush an order
+            today; we cannot say what the F85 will cost after that, and we do not guess. Our <a href="/sole-treadmill-black-friday-deals/" class="text-[#0F62FE] font-medium">Sole Black Friday deals</a> page has the 23 November price of every Sole model, and the <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium">Cyber Monday treadmill deals</a> guide sets it against the other brands.
           </p>
           <p>
-            We cannot say what the F85 will cost on Black Friday or in any other sale, and we do not
-            promise future prices. What we can say is how to judge a deal when you see one: check that
-            the listing is the 2026 version or knowingly an earlier one, compare the delivered price
-            including any assembly, and check the price history rather than the claimed saving. Our <a href="/treadmill-black-friday-deals/" class="text-[#0F62FE] font-medium">Black Friday guide</a> explains how, and <a href="/best-time-of-year-to-buy-a-treadmill/" class="text-[#0F62FE] font-medium">the timing guide</a> covers when treadmill discounts tend to be real.
+            <strong>The delivered price.</strong> The sticker is not what you pay. On 30 November Sole’s F85
+            page listed curbside freight delivery at $99.99 (10 to 14 business days), with Room of Choice at
+            “+$200” and Room of Choice with assembly at “+$350”. Read as additions to the curbside charge,
+            that puts the F85 at $2,099.98 delivered to your curb and up to $2,449.98 brought in and
+            assembled; check the total in the basket before paying. Sole also offered its SOLE CARE+
+            protection plan at $139.99 for one year, $189.99 for two and $234.99 for three. The Amazon
+            listing says the treadmill ships by freight with curbside service only, and that any assembly
+            service you add there is not affiliated with Sole.
+          </p>
+          <p>
+            <strong>Sole or Amazon?</strong> At the same price, the difference is in the details around it.
+            Sole’s store shows the delivery tiers, the protection plans and the 30-day satisfaction guarantee
+            on the product page, and it is the source for the 2026 specification. The Amazon listing’s
+            feature bullets describe a “375 lb-capacity frame” and its title mentions both a 22 by 60-inch
+            deck and a “20x60in cushioned deck”, which do not match Sole’s own 350 lb and 22 by 60 inches. If
+            you buy on Amazon, keep Sole’s specification with your order, and check the return terms for a
+            freight item on the listing. Our <a href="/treadmill-black-friday-deals/" class="text-[#0F62FE] font-medium">Black Friday guide</a> explains how to judge a claimed saving, and <a href="/best-time-of-year-to-buy-a-treadmill/" class="text-[#0F62FE] font-medium">the timing guide</a> covers when treadmill discounts tend to be real.
+          </p>
+        </div>
+
+        <div id="spec-sheet-30-nov" class="scroll-mt-24">
+          <h2>Sole F85 2026 Specs: Sole’s Full Sheet on 30 November</h2>
+<p>
+            The specification table near the top of this review lists the figures Sole and independent
+            sources agree on. Sole’s current F85 page now publishes a fuller sheet, and this is it, read on
+            30 November 2026. Every figure here is Sole’s own; the deck, belt and roller figures in particular
+            are ones we have not seen confirmed by an independent source.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Item</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Sole’s F85 page, 30 Nov 2026</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">3.5 HP (brushless, per Sole’s feature cards)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">0.5 to 12 mph; quick keys at 3, 6, 9 and 12 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">“0-15 levels” in the table; quick keys at 0, 5, 10 and 15; 0-15% on the feature card</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Running surface</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">22 x 60 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Deck</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">18 mm (0.7 in.)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">2-ply, 1.6 mm</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Rollers, front / rear</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">2.36 in. / 2.36 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Side rails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Plastic</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Release lever (hydraulic cylinder, per Sole’s description)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Display</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">15.6 in. touchscreen plus white LED window; swivels and tilts</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Connectivity and audio</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Wi-Fi, Bluetooth, mirror function, two Bluetooth speakers, USB-C (5V/1.5A)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Heart rate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">No pulse grips; works with a chest strap or armband</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Fan and lighting</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Crossflow cooling fan; LED lighting on the handlebars</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">20+ built-in, including HIIT, 5K, 10K, heart rate control and fitness tests</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Maximum user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">350 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Set-up size</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">78 x 38 x 60 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Folded size</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">48 x 38 x 66 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Box size</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">83 x 35 x 15 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Machine weight / shipping weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">250 lb / 273 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Lifetime frame and motor; 3 years deck, electronics and wear items/parts; 1 year labour; 90 days cosmetic</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>One figure changed since October.</strong> When we checked Sole’s page on 14 October it
+            gave the F85’s machine weight as 243 lb, as do Garage Gym Reviews and the FMTS listing. On 30
+            November both the specification table and the product description on Sole’s page say 250 lb, with
+            a shipping weight of 273 lb. Nothing else on the sheet suggests a different machine: the motor,
+            deck, capacity, screen, dimensions and warranty are unchanged. Plan delivery and stairs for 250 lb,
+            and for a box 83 inches long.
+          </p>
+          <p>
+            <strong>What the fuller sheet adds.</strong> Two figures help when comparing the F85 with its
+            siblings. Its rollers are 2.36 inches front and rear, where Sole lists the F80’s rear roller at 1.8
+            inches; larger rollers bend the belt less sharply, which generally means less wear, though Sole
+            makes no claim about it. And there are no pulse grips, so heart-rate programs need a chest strap
+            or armband. The deck and belt figures (18 mm and a 2-ply, 1.6 mm belt) are the same as Sole lists
+            for the F80 and F89, so the F85’s deck is wider, not thicker. Our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">belt size guide</a> and <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">space guide</a> put the width and the 78-inch length in context.
+          </p>
+        </div>
+
+        <div id="f85-vs-f80-vs-f89" class="scroll-mt-24">
+          <h2>Sole F85 vs F80 vs F89: Sole’s Specs and Cyber Monday Prices</h2>
+<p>
+            Sole added a new 2026 F89 to its US store on 11 November, so the F85 is no longer the top of
+            Sole’s folding range: there is now a $2,699.99 model above it. Everything in this table is from
+            Sole’s own product pages on 30 November 2026, with that day’s prices; where Sole does not state a
+            figure, we say so.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4"></th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">F80 (2026)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">F85 (2026)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">F89 (2026)</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Sole price, 30 Nov</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">$1,499.99 (regular $1,599.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">$1,999.99 (regular $2,199.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">$2,699.99 (regular $2,899.99)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">3.25 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">3.5 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">3.75 HP</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Running surface</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">20 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">22 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">22 x 60 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">10.1 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">15.6 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">24 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Maximum user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">375 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Speed / incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">0.5-12 mph / 0-15 levels</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">0.5-12 mph / 0-15 levels</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">0.5-12 mph / 0-15 levels</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Decline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Not listed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Not listed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Not listed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Rollers, front / rear</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">2.36 / 1.8 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">2.36 / 2.36 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">2.75 / 2.36 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Deck and belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">18 mm; 2-ply, 1.6 mm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">18 mm; 2-ply, 1.6 mm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">18 mm; 2-ply, 1.6 mm</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Fold</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Kick release</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Release lever</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Release lever</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Set-up size</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">77 x 36 x 59 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">78 x 38 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">78 x 38 x 65 in. (feature card)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Machine weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">223 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">250 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Lifetime frame and motor; 3 yr deck, electronics, parts; 1 yr labour</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Same</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 align-top">Same</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>F80 to F85: $500 on Cyber Monday.</strong> The step buys two inches of belt width, a 0.25
+            HP larger motor, a 15.6-inch screen instead of 10.1 inches, a larger rear roller and a lever fold
+            instead of a kick release. It does not buy capacity, speed, incline or warranty, which are the
+            same on Sole’s listings. The gap was $600 on 14 October and is $500 now, because Sole took $200
+            off the F85 and $100 off the F80, and the F80 also came with free shipping and a mat on 30
+            November. Our <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium">Sole F80 review</a> covers it in full.
+          </p>
+          <p>
+            <strong>F85 to F89: $700 on Cyber Monday.</strong> The same 22 by 60-inch deck, deck thickness,
+            belt, speed, incline and warranty, with a 24-inch touchscreen, a 3.75 HP motor, a 2.75-inch front
+            roller and a 375 lb rating against 350 lb. Sole’s description adds Zwift alongside SOLE+ and
+            preloaded streaming apps, 17 standard programs plus 12 user-defined and two heart-rate programs,
+            and a 7-inch step-up height. The 25 lb of extra rating matters if you are close to 350 lb and want
+            a folding Sole; otherwise you are paying mainly for the screen. Sole does not list decline on the
+            2026 F89 either.
+          </p>
+          <p>
+            <strong>Do not confuse the 2026 F89 with the old one.</strong> Our <a href="/sole-f89-treadmill/" class="text-[#0F62FE] font-medium">Sole F89 page</a> describes the
+            earlier F89, with a 4.0 HP motor, a 21.5-inch screen and decline, which had left Sole’s US store
+            by mid-October. Amazon’s F89 listing still describes that “2023” machine, with a 4.0 HP motor and
+            a 21.5-inch touchscreen, and it showed no price on 30 November. If you want the 2026 F89, Sole’s
+            store was the place we found it priced.
+          </p>
+          <p>
+            <strong>And the F83.</strong> Sole’s comparison widget on the F85 page lists the 2026 F83 at
+            $1,699.99 on 30 November with the F85’s 3.5 HP motor and 22 by 60-inch deck but the F80’s 10.1-inch
+            screen. On those figures it is the F85 without the big screen for $300 less, though, as noted
+            above, we have found no independent coverage of the 2026 F83. For every model’s price side by side,
+            see <a href="/how-much-does-a-sole-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Sole treadmill costs</a>.
           </p>
         </div>
 
@@ -621,8 +770,8 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
           <p>
             <strong>Our verdict.</strong> The 2026 Sole treadmill F85 is a sound buy for the right
-            person: the widest deck and largest screen in Sole's folding range, a free app, and lifetime
-            frame and motor cover, at about $2,100. It is a narrower step up from the F80 than it used to
+            person: the widest deck in Sole's folding range and its second-largest screen, a free app, and lifetime
+            frame and motor cover, at $1,999.99 on Cyber Monday. It is a narrower step up from the F80 than it used to
             be, because the 2026 versions share the same user rating, speed, incline and warranty, and
             the F85 has lost its decline. Buy it for the deck and the screen, not for the capacity or
             the decline that older reviews describe.
@@ -659,7 +808,8 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <p>
             The 2026 <strong class="text-white">Sole F85</strong> is the folding Sole with the 22 by
             60-inch deck and the 15.6-inch screen, with a 3.5 HP brushless motor, a 350 lb rating, no
-            subscription and lifetime frame and motor cover, at about $2,100.
+            subscription and lifetime frame and motor cover, at $1,999.99 on Sole’s store and Amazon on
+            Cyber Monday, 30 November 2026.
           </p>
           <p>
             It has no decline and the same user rating as the cheaper F80, so buy it for the deck and the
@@ -681,7 +831,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <details open>
             <summary><h3>Is the Sole F85 worth it over the F80?</h3></summary>
             <p class="faq-a">
-              On the 2026 versions, mainly if you want the wider deck. The F85 has a 22 by 60-inch belt, a 3.5 HP motor and a 15.6-inch screen; the F80 has 20 by 60 inches, 3.25 HP and 10.1 inches. Both are rated at 350 lb, reach 12 mph and 15% incline, and carry the same warranty. On 14 October 2026 the F85 cost $600 more on Sole’s store.
+              On the 2026 versions, mainly if you want the wider deck. The F85 has a 22 by 60-inch belt, a 3.5 HP motor and a 15.6-inch screen; the F80 has 20 by 60 inches, 3.25 HP and 10.1 inches. Both are rated at 350 lb, reach 12 mph and 15% incline, and carry the same warranty. On 14 October 2026 the F85 cost $600 more on Sole’s store; on 30 November it was $500 more, at $1,999.99 against $1,499.99.
             </p>
           </details>
           <details>

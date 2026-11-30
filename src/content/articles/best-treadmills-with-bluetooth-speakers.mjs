@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.8k',
   h1: ['Best Treadmills With', 'Bluetooth Speakers'],
   standfirst:
@@ -40,7 +40,7 @@ export default {
           <p>
             Between those two, the Goplus 3HP is the machine behind the long "3HP folding electric
             treadmill with Bluetooth speaker" searches, and the Goplus 3.75HP adds a 15% powered incline
-            and four speakers. At the top, the <a href="/sole-f63-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F63</a> has the longest deck and highest stated weight
+            and four speakers. A bare 3HP figure like that is best read as peak, as our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> explains. At the top, the <a href="/sole-f63-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F63</a> has the longest deck and highest stated weight
             limit here.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">

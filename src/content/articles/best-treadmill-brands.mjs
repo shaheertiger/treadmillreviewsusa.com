@@ -229,7 +229,9 @@ export default {
       html: `          <p>
             Horizon Fitness is part of Johnson Health Tech, the same group that owns Matrix. It sells
             home treadmills aimed mainly at the mid-range, and is frequently compared with Sole and
-            ProForm by shoppers at those prices.
+            ProForm by shoppers at those prices. For the Matrix home and club range itself, our guide to
+            <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a>
+            prices each model by console.
           </p>
           <p>
             We are deliberately cautious about brand-wide claims here. The current models, checked

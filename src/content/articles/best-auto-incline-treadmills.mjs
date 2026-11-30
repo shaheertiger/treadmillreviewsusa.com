@@ -179,7 +179,9 @@ export default {
             The Sunny Health &amp; Fitness Auto Incline Treadmill sits between the two: Sunny calls it a
             walking pad, but it has a raised handlebar, a 53-inch running surface and a 10 mph top speed,
             and it arrives assembled. It suits a household that wants something more than a pad but
-            cannot give a full treadmill a permanent space.
+            cannot give a full treadmill a permanent space. If a Sunny machine misbehaves later, our
+            <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a>
+            covers the checks Sunny&rsquo;s own help centre recommends.
           </p>
           <p>
             For under-desk use specifically, check the deck height at full incline against the range of

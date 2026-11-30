@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Small Spaces',
   kicker: "Buyer's Guide",
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-09-08',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '4.4k',
   h1: ['Best Treadmills for', 'Small Spaces'],
   standfirst:
@@ -44,7 +44,7 @@ export default {
             unfolded footprint, because that is the footprint you will live with. A machine with an
             assisted fold can honestly be judged on its folded one. That single distinction
             reorders the whole category, and it is why fold mechanism counts for more than folded
-            size in the ranking below. <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart’s PowerTouch treadmills</a>, which fold themselves, are one answer, though their warranty is only one year.
+            size in the ranking below. <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart’s PowerTouch treadmills</a>, which fold themselves, are one answer, though their warranty is only one year; our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> lists each model.
           </p>`,
     },
     {

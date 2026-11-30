@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-15',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '2.2k',
   h1: ['Best Affordable Treadmills:', 'Budget Picks Under $300, $500 and $1,000'],
   standfirst:
@@ -100,7 +100,7 @@ export default {
             retailer listings, warranty terms and independent coverage, first checked on 15 October
             2026. The MERACH price was re-checked on MERACH's own store on 5 November 2026, and the
             Goplus and NordicTrack machines were checked on their Amazon listings on 6 November 2026.
-            Our guide to <a href="/how-much-does-a-merach-treadmill-cost/" class="text-[#0F62FE] font-medium">MERACH treadmill prices</a> has MERACH's prices as of 28 November.
+            Our guide to <a href="/how-much-does-a-merach-treadmill-cost/" class="text-[#0F62FE] font-medium">MERACH treadmill prices</a> has MERACH's prices as of 28 November, and our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> does the same for LifeSmart.
             Two of the machines have their own pages on this site — our reviews of the
             Horizon 7.0 AT and the SOLE F63 — and those are readings of the specifications and owner
             reports, not hands-on tests either.

@@ -549,6 +549,20 @@ export const SECTIONS: Section[] = [
             url: '/best-no-assembly-treadmills/',
           },
           {
+            title: 'Best Wide Walking Pads',
+            description:
+              'Five pads with 18 to 20-inch belts whose width the listing or maker states.',
+            badge: 'Wide',
+            url: '/best-wide-walking-pads/',
+          },
+          {
+            title: 'Best 3 HP Treadmills',
+            description:
+              'Seven picks, each labelled continuous, peak or unstated for its 3 HP rating.',
+            badge: '3 HP',
+            url: '/best-3-hp-treadmills/',
+          },
+          {
             title: 'Best Treadmills for the Peloton App',
             description:
               'Six treadmills for Peloton classes without a Tread, from a $627 12 mph machine to the 15% incline Sole F65.',
@@ -906,6 +920,20 @@ export const SECTIONS: Section[] = [
               'XT185 to XT685ENT at Spirit, Abt and Amazon, warranty and free curbside freight.',
             badge: 'Spirit',
             url: '/how-much-does-a-spirit-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a Matrix Treadmill Cost?',
+            description:
+              'Matrix home treadmills $3,299 to $7,399 by console, rebuilt club units from $3,799, warranty terms.',
+            badge: 'Matrix',
+            url: '/how-much-does-a-matrix-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a LifeSmart Treadmill Cost?',
+            description:
+              'Every LifeSmart from the $599 AT1 Pro to the $1,699 TM5000, Costco models and delivery.',
+            badge: 'LifeSmart',
+            url: '/how-much-does-a-lifesmart-treadmill-cost/',
           },
           {
             title: 'How Much Does an XTERRA Treadmill Cost?',
@@ -3111,6 +3139,20 @@ export const SECTIONS: Section[] = [
               'App permissions, in-app pairing, one device at a time, firmware, Zwift, Apple Watch and HR straps.',
             badge: 'Bluetooth',
             url: '/treadmill-bluetooth-not-connecting/',
+          },
+          {
+            title: 'Treadmill Fan Not Working',
+            description:
+              "Fan off or on auto, sleeping console, loose cable, blocked grille or a failed fan, from makers' manuals.",
+            badge: 'Fan',
+            url: '/treadmill-fan-not-working/',
+          },
+          {
+            title: 'Sunny Treadmill Troubleshooting',
+            description:
+              "Non-GFCI outlet, safety key, E01-E10 codes by model, belt and the OIL reminder, from Sunny's help centre.",
+            badge: 'Sunny',
+            url: '/sunny-treadmill-troubleshooting/',
           },
           {
             title: 'NordicTrack Treadmill Troubleshooting',

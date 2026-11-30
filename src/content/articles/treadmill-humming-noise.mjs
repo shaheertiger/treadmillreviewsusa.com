@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 26, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-23',
-  modified: '2026-11-26',
+  modified: '2026-11-30',
   socialProof: '1.1k',
   h1: ['Treadmill Humming Noise:', 'Normal Hum or a Failing Motor?'],
   standfirst:
@@ -81,7 +81,7 @@ export default {
             changes pitch with speed and can be more noticeable at low speeds, when the rest of the machine is quiet.</li>
             <li><strong>The cooling fan.</strong> Many treadmills have a fan on the motor and some have one in the console.
             A fan makes a soft, airy hum. Some console fans are switched on and off from the console, so their hum comes and
-            goes.</li>
+            goes; if yours has gone quiet for good, see <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a>.</li>
             <li><strong>Transformers and power supplies.</strong> Power electronics often give off a low, steady hum at the
             mains frequency (60 Hz in the US) or a multiple of it. It is usually quiet and does not change with speed.</li>
             <li><strong>The belt on the deck.</strong> The running belt sliding over the deck makes a soft whoosh that

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-16',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.6k',
   h1: ['Commercial Gym Equipment', 'Worth Buying'],
   standfirst:
@@ -122,7 +122,7 @@ export default {
             free replacement locking power cord; until it is fitted, the CPSC notice says to make sure
             the cord is fully inserted before each use. Our
             <a href="/matrix-fitness/" class="text-[#0F62FE] font-medium">Matrix Fitness</a>
-            page covers the brand.</li>
+            page covers the brand, and our guide to <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a> covers new home and remanufactured club prices.</li>
             <li><strong>Matrix training cycles.</strong> In January 2025 certain Matrix-brand
             indoor cycles sold mainly to facilities were recalled because the seat can drop during
             use; the notice tells users to stop using them until a repair kit is fitted.</li>

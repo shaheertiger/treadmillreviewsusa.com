@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Matrix T5x Treadmill',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.1k',
   h1: ['Matrix T5x', 'Treadmill Review'],
   standfirst:
@@ -392,6 +392,12 @@ export default {
       title: 'Star Trac Treadmills',
       blurb: 'Another club brand most home buyers meet second-hand.',
       url: '/star-trac-treadmills/',
+    },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Matrix Treadmill Cost?',
+      blurb: 'Home models by console, rebuilt club units.',
+      url: '/how-much-does-a-matrix-treadmill-cost/',
     },
   ],
   bottomLine: [

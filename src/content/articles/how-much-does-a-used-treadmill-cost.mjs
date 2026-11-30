@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-25',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   h1: ['How Much Does a', 'Used Treadmill Cost?'],
   standfirst:
     'It depends far more on who is selling than on the brand. On 25 November 2026 maker scratch-and-dent units were selling at about 87% of the new price, remanufactured gym treadmills cost $3,799 to $10,599 at one specialist dealer, and one resale marketplace put a typical used Peloton Tread sale at about $1,800. With Black Friday cutting new prices this week, a used home treadmill is only a bargain once moving, wear parts and the missing warranty are counted. Here are the dated pairs, the hidden costs and the sums.',
@@ -147,7 +147,7 @@ export default {
             at $1,999 on Amazon on the same day: a rebuilt club treadmill is a different class of machine, heavier and
             built for far more hours, but it is not the cheap option. Our
             <a href="/how-much-does-a-commercial-treadmill-cost/" class="text-[#0F62FE] font-medium">commercial treadmill cost guide</a>
-            covers new club prices. Our <a href="/matrix-t5x-treadmill/" class="text-[#0F62FE] font-medium">Matrix T5x review</a> looks at one of the club machines most home buyers now find remanufactured.
+            covers new club prices. Our <a href="/matrix-t5x-treadmill/" class="text-[#0F62FE] font-medium">Matrix T5x review</a> looks at one of the club machines most home buyers now find remanufactured, and our guide to <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a> sets rebuilt Matrix club prices beside new Matrix home ones.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Peloton Repowered and resale marketplaces</h3>
           <p>

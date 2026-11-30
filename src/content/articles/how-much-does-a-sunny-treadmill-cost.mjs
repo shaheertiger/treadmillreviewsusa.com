@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-27',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Sunny Treadmill Cost?'],
   standfirst:
@@ -357,6 +357,18 @@ export default {
       title: 'Black Friday Treadmill Deals Under $500',
       blurb: 'What $500 really buys in this year’s sales.',
       url: '/black-friday-treadmill-deals-under-500/',
+    },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a LifeSmart Treadmill Cost?',
+      blurb: 'Every model, Amazon and Costco.',
+      url: '/how-much-does-a-lifesmart-treadmill-cost/',
+    },
+    {
+      kicker: 'Fixes',
+      title: 'Sunny Treadmill Troubleshooting',
+      blurb: 'Error codes, belt and OIL reminder.',
+      url: '/sunny-treadmill-troubleshooting/',
     },
   ],
   bottomLine: [

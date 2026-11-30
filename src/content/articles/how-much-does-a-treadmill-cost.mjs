@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '2.1k',
   h1: ['How Much Does', 'a Treadmill Cost?'],
   standfirst: `Anywhere from about $200 to well over $10,000, which is not a useful answer until you know what the money buys at each step. Here are the tiers, what changes between them, and the costs that arrive after checkout.`,
@@ -297,7 +297,7 @@ export default {
             sense here, which we cover below. Our
             <a href="/commercial-treadmills/" class="text-[#0F62FE] font-medium">commercial treadmills guide</a>
             explains what the commercial label actually guarantees, and for dated prices by brand, from remanufactured gym units to new club machines, see
-            <a href="/how-much-does-a-commercial-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a commercial treadmill costs</a>.
+            <a href="/how-much-does-a-commercial-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a commercial treadmill costs</a>; for one commercial maker’s home range, see <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a>.
           </p>
           <p>
             <strong>Curved non-motorized treadmills</strong> have no motor at all: you push a slatted,
@@ -869,6 +869,12 @@ export default {
       title: 'How Much Does a Schwinn Treadmill Cost?',
       blurb: 'Every Schwinn treadmill, delivery and JRNY.',
       url: '/how-much-does-a-schwinn-treadmill-cost/',
+    },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a LifeSmart Treadmill Cost?',
+      blurb: 'Every model, Amazon and Costco.',
+      url: '/how-much-does-a-lifesmart-treadmill-cost/',
     },
   ],
   bottomLine: [

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-22',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['Treadmill Clicking Noise:', 'Find It by When It Clicks'],
   standfirst:
@@ -136,7 +136,7 @@ export default {
             arms. Check nothing is under the deck, then run the <a href="/treadmill-calibration/" class="text-[#0F62FE] font-medium" data-autolink>incline calibration</a> your manual describes; see
             <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">treadmill incline not working</a>.</li>
             <li><strong>Console:</strong> a single click when you start, stop or change speed is often an electrical relay
-            and normal. Fans and speakers can tick too.</li>
+            and normal. Fans and speakers can tick too; a console fan that rattles is covered in <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a>.</li>
             <li><strong>Folding latch:</strong> on <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>folding treadmills</a>, a latch or hinge that is not fully seated can tick with
             each step. Re-seat it with the deck down.</li>
           </ul>`,

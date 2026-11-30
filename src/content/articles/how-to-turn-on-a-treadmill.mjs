@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-09',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.3k',
   h1: ['How Do You Turn On', 'a Treadmill?'],
   standfirst:
@@ -85,7 +85,7 @@ export default {
             switch catch people out, especially in basements and spare rooms.</li>
             <li><strong>Is it a GFCI outlet that has tripped?</strong> Bathrooms, garages,
             basements and outdoor outlets often have GFCI protection, sometimes on a different
-            outlet upstream. Press the reset button.</li>
+            outlet upstream. Press the reset button. Some makers rule GFCI outlets out altogether; Sunny is one, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> notes.</li>
             <li><strong>Is the plug fully seated?</strong> Treadmill cords are heavy and can work
             loose, particularly if the cord runs under tension.</li>
             <li><strong>Is the cord routed safely?</strong> Not under the deck, not across a
