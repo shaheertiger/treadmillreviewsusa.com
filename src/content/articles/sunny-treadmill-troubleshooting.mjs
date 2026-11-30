@@ -476,7 +476,8 @@ export default {
           </ol>
           <p>
             On the SF-T722076 Pacer TreadPad, E04 is an incline failure, and Sunny has a separate article on
-            resetting its incline motor by pressing a button on the control board for 5 seconds with the cover off;
+            resetting its incline motor: with the bottom motor cover removed and set aside, the safety key in and the
+            power on, press the black button for 5 seconds;
             the incline rises and lowers as it resets, so keep clear. The SF-T7515SMART manual also says the incline
             should be at zero before folding. Our guide to a
             <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">treadmill incline not working</a>
