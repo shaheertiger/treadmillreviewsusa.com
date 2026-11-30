@@ -6,17 +6,19 @@ export default {
   slug: 'nordictrack-cyber-monday-deals',
   title: 'NordicTrack Cyber Monday Deals (2026): Treadmill Prices Checked',
   description:
-    'On 28 Nov 2026 Amazon had the NordicTrack T Series 10 at $941.50, T Series 16 at $1,039.20 and Commercial 1250 at $1,439.10. Which are real deals, and the bar.',
+    'On Cyber Monday (30 Nov 2026) Amazon held the NordicTrack T Series 10 at $941.50 and T Series 16 at $1,039.20; only the Commercial LE fell, to $999.99.',
   crumbLabel: 'NordicTrack Cyber Monday Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Cyber Monday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-28',
+  modified: '2026-11-30',
   h1: ['NordicTrack', 'Cyber Monday Deals 2026'],
   standfirst:
-    'Amazon is already running its Cyber Monday deal event, and on Saturday 28 November six NordicTrack treadmills carried its “Cyber Monday Deal” label. We checked every NordicTrack treadmill Amazon sells that day: the T Series 10 was $941.50, the T Series 16 $1,039.20, the T Series 5 $445.75 and the Commercial 1250 $1,439.10. Here is what each price is worth against what we recorded before, and the price a Monday deal would have to beat.',
+    'We checked every NordicTrack treadmill Amazon sells on Saturday 28 November and again on Cyber Monday, 30 November. Monday brought one cut: the Commercial LE fell $299.01 to $999.99. The T Series 10 ($941.50), T Series 16 ($1,039.20), T Series 5 ($445.75) and Commercial 1250 ($1,439.10) held Saturday’s prices. Here is what each is worth against what we recorded before.',
   ctas: [
+    { label: 'Cyber Monday Prices', href: '#cyber-monday-prices' },
     { label: 'Prices on 28 November', href: '#price-table' },
     { label: 'The Bar for Monday', href: '#monday-bar' },
   ],
@@ -32,12 +34,11 @@ export default {
   lead: `Cyber Monday 2026 is Monday 30 November, but for NordicTrack treadmills on Amazon it has, in
           effect, already started. Amazon’s product data on Saturday 28 November labelled six NordicTrack
           treadmills “Cyber Monday Deal”, with a deal window that opened on 19 November for five of them and
-          runs to the end of 30 November, Pacific time. So the useful question this weekend is not what
-          NordicTrack will do on Monday, which nobody outside NordicTrack and Amazon knows, but whether the
-          price on the page today is a good one. We read every NordicTrack treadmill listing on Amazon on
+          runs to the end of 30 November, Pacific time. We read every NordicTrack treadmill listing on Amazon on
           28 November 2026, set each price against the prices we recorded on 28 October and 6, 21 and 25
-          November, and give the price a Monday offer would need to beat. We have not seen Monday’s prices
-          and do not guess them. Our ${A('/nordictrack-black-friday-deals/', 'NordicTrack Black Friday deals')}
+          November, and set Saturday’s prices as the bar a Monday offer had to beat. On Cyber Monday, 30
+          November, we read them all again: one treadmill beat the bar, and the rest held Saturday’s
+          prices to the cent. Our ${A('/nordictrack-black-friday-deals/', 'NordicTrack Black Friday deals')}
           page carries the October prices from NordicTrack’s own store and the targets this page measures
           against.`,
   sections: [
@@ -45,24 +46,27 @@ export default {
       id: 'short-answer',
       heading: 'The Short Answer',
       html: `          <p>
-            <strong>On Amazon on 28 November 2026, during its Cyber Monday deal event, the NordicTrack T Series
-            10 was $941.50, the T Series 16 $1,039.20, the T Series 5 $445.75 and the Commercial 1250
-            $1,439.10, all labelled “Cyber Monday Deal”; the Commercial 1750 was $1,960.69 and the 2450
-            $2,299.00, with no deal label.</strong> The two T Series touchscreen machines and the T Series 5
-            are at or below the prices we said would make them worth buying; the Commercial machines are not
-            yet.
+            <strong>On Cyber Monday, 30 November 2026, Amazon had the NordicTrack T Series 10 at $941.50, the
+            T Series 16 at $1,039.20, the T Series 5 at $445.75 and the Commercial 1250 at $1,439.10, all in
+            its deal event and all exactly the prices of Saturday 28 November. The one treadmill that beat
+            Saturday’s bar was the Commercial LE, cut $299.01 to $999.99 with no deal label.</strong> The
+            Commercial 1750 ($1,960.69) and 2450 ($2,299.00) did not move. The two T Series touchscreen
+            machines and the T Series 5 are at or below the prices we said would make them worth buying; of
+            the Commercial machines, only the LE is now a clear deal.
           </p>
           <ul>
-            <li><strong>Real deals today:</strong> the T Series 16 at $1,039.20 ($259.80 below its 21 November
+            <li><strong>New on Monday:</strong> the Commercial LE at $999.99, $299.01 below Saturday and the
+            cheapest NordicTrack with decline on Amazon, $439.11 less than the Commercial 1250.</li>
+            <li><strong>Real deals, unchanged since Saturday:</strong> the T Series 16 at $1,039.20 ($259.80 below its 21 November
             Amazon price) and the T Series 10 at $941.50 (the lowest Amazon price we have recorded for it).
             Both are well under the $1,299 and $1,199 targets on our Black Friday page.</li>
             <li><strong>A fair price, not a record:</strong> the T Series 5 at $445.75, unchanged since
             25 November and still $26.76 above the $418.99 low a price tracker recorded earlier in 2026.</li>
             <li><strong>Close, but not there:</strong> the <a href="/nordictrack-commercial-1250-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 1250</a> at $1,439.10, $159.90 below its
-            28 October Amazon price but $40.10 above our $1,399 target.</li>
+            28 October Amazon price but still $40.10 above our $1,399 target on Monday.</li>
             <li><strong>Not a Cyber Monday price:</strong> the Commercial 1750 ($1,960.69) and 2450
-            ($2,299.00) are within $40 of what they cost all month, and the T Series 7 rose $44.95 on the
-            day its deal label appeared.</li>
+            ($2,299.00) are within $40 of what they cost all month, and the T Series 7 is still $44.95
+            above its 25 November price. Amazon’s deal labels end at 11:59 pm Pacific on 30 November.</li>
             <li><strong>Add iFIT if you will use it:</strong> iFIT Pro is $39 a month or $396 a year, so a
             $941.50 T Series 10 costs $1,337.50 with a year of classes.</li>
           </ul>
@@ -71,6 +75,71 @@ export default {
             ${A('/cyber-monday-treadmill-deals/', 'Cyber Monday treadmill deals')} guide; what each NordicTrack
             costs outside sale weeks is in
             ${A('/how-much-does-a-nordictrack-treadmill-cost/', 'how much a NordicTrack treadmill costs')}.
+          </p>`,
+    },
+    {
+      id: 'cyber-monday-prices',
+      heading: 'Cyber Monday Prices, 30 Nov: Which Models Beat the Bar',
+      navLabel: 'Cyber Monday prices, 30 Nov',
+      html: `          <p>
+            We published this page on Saturday with the 28 November prices as the bar a Cyber Monday price
+            had to beat. On Monday 30 November 2026 we read every listing again from Amazon’s product data.
+            <strong>Only one NordicTrack treadmill beat the bar: the Commercial LE, down $299.01 to $999.99,
+            with no deal label.</strong> The other eight were exactly where they were on Saturday, to the
+            cent, and the six deal labels were unchanged. Every listing was sold by Amazon.com and in stock
+            on both days.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Model</th>
+                <th class="${th}">Amazon, 28 Nov (the bar)</th>
+                <th class="${th}">Amazon, 30 Nov (Cyber Monday)</th>
+                <th class="${th}">Deal label, 30 Nov</th>
+                <th class="${th}">Beat the bar?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">T Series 5</td><td class="${td}">$445.75</td><td class="${td}">$445.75</td><td class="${td}">Yes, 19 Nov to 1 Dec</td><td class="${td}">No: unchanged</td></tr>
+              <tr><td class="${td}">T Series 7</td><td class="${td}">$584.35</td><td class="${td}">$584.35</td><td class="${td}">Yes, 28 Nov to 1 Dec</td><td class="${td}">No: unchanged, still $44.95 above 25 Nov</td></tr>
+              <tr><td class="${td}">T 6.5 S</td><td class="${td}">$616.00</td><td class="${td}">$616.00</td><td class="${td}">Yes, 19 Nov to 1 Dec</td><td class="${td}">No: unchanged</td></tr>
+              <tr><td class="${td}">T Series 10</td><td class="${td}">$941.50</td><td class="${td}">$941.50</td><td class="${td}">Yes, 19 Nov to 1 Dec</td><td class="${td}">Matched, not beaten</td></tr>
+              <tr><td class="${td}">T Series 16</td><td class="${td}">$1,039.20</td><td class="${td}">$1,039.20</td><td class="${td}">Yes, 19 Nov to 1 Dec</td><td class="${td}">Matched, not beaten</td></tr>
+              <tr><td class="${td}">Commercial LE</td><td class="${td}">$1,299.00</td><td class="${td}">$999.99</td><td class="${td}">None</td><td class="${td}"><strong>Yes: $299.01 lower</strong></td></tr>
+              <tr><td class="${td}">Commercial 1250</td><td class="${td}">$1,439.10</td><td class="${td}">$1,439.10</td><td class="${td}">Yes, 19 Nov to 1 Dec</td><td class="${td}">No: still $40.10 above our $1,399</td></tr>
+              <tr><td class="${td}">Commercial 1750</td><td class="${td}">$1,960.69</td><td class="${td}">$1,960.69</td><td class="${td}">None</td><td class="${td}">No: $261.69 above our $1,699</td></tr>
+              <tr><td class="${td}">Commercial 2450</td><td class="${td}">$2,299.00</td><td class="${td}">$2,299.00</td><td class="${td}">None</td><td class="${td}">No: $300 above our $1,999</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>What the labels said on Monday.</strong> The six labelled listings kept the same deal
+            windows we recorded on Saturday: five started at 08:00 UTC on 19 November and the T Series 7 at
+            08:00 UTC on 28 November, and all six end at 07:59 UTC on 1 December, which is 11:59 pm on Monday
+            30 November, Pacific time. On Monday the badge text in Amazon’s data had changed from “Cyber
+            Monday Deal” to a countdown, “Ends in”. The Commercial LE, 1750 and 2450 still had no deal
+            label, so the one real Monday price cut came on a listing outside Amazon’s event. The list prices
+            Amazon measures its percentages from were also unchanged, from $599 for the T Series 5 to $2,999
+            for the 2450, with $1,599 for the LE.
+          </p>
+          <p>
+            <strong>The Commercial LE at $999.99.</strong> This changes the order of the range more than any
+            other Cyber Monday move. Its listing gives the same 0 to 12 mph, 12% incline to -3% decline,
+            RunFlex cushioning and folding frame with assisted lowering as the Commercial 1250, with a 7-inch
+            LCD and a device shelf instead of a touchscreen, and it is now $439.11 cheaper than the 1250 and
+            only $58.49 more than the T Series 10. It is the cheapest NordicTrack with decline on Amazon by a
+            wide margin. With iFIT Train at $144 a year it comes to $1,143.99 for the first year and
+            $1,431.99 over three, against $2,627.10 for the 1250 with three years of iFIT Pro. We have no
+            earlier price below $1,299 on record for it, so we cannot call $999.99 a record low, only the
+            lowest we have seen. Its listing still gives no belt size, motor rating or user weight.
+          </p>
+          <p>
+            <strong>The bundles.</strong> The Amazon versions that include a month of iFIT were the same
+            price as the plain listings on Monday: $445.75 for the T Series 5, $584.35 for the T Series 7,
+            $616.00 for the T 6.5 S, $941.50 for the T Series 10, $1,039.20 for the T Series 16, $1,439.10 for
+            the 1250, $1,960.69 for the 1750 and $2,299.00 for the 2450, each sold by Amazon.com with no deal
+            label of its own. The older “Commercial Series 1750” with a 14-inch screen was still $2,999.00
+            from a third-party seller. We tried nordictrack.com once more on Monday and it again refused the
+            request (HTTP 429), so we still have no NordicTrack.com prices for the sale.
           </p>`,
     },
     {
@@ -167,7 +236,7 @@ export default {
               <tr><td class="${td}">T Series 10</td><td class="${td}">$941.50</td><td class="${td}">$949.05 (25 Nov)</td><td class="${td}">$1,199 or less</td><td class="${td}">Real deal: a new low by $7.55</td></tr>
               <tr><td class="${td}">T Series 5</td><td class="${td}">$445.75</td><td class="${td}">$418.99 (earlier in 2026, price tracker)</td><td class="${td}">About $450 or less</td><td class="${td}">Good price, not a record</td></tr>
               <tr><td class="${td}">Commercial 1250</td><td class="${td}">$1,439.10</td><td class="${td}">$1,478.10 (25 Nov)</td><td class="${td}">$1,399 or less</td><td class="${td}">Lowest we have seen, $40.10 short of our figure</td></tr>
-              <tr><td class="${td}">Commercial LE</td><td class="${td}">$1,299.00</td><td class="${td}">$1,299 (21 Nov)</td><td class="${td}">No figure set</td><td class="${td}">Same as last week; no deal label</td></tr>
+              <tr><td class="${td}">Commercial LE</td><td class="${td}">$1,299.00</td><td class="${td}">$1,299 (21 Nov)</td><td class="${td}">No figure set</td><td class="${td}">Same as last week on Saturday; cut to $999.99 on 30 Nov</td></tr>
               <tr><td class="${td}">Commercial 1750</td><td class="${td}">$1,960.69</td><td class="${td}">$1,999.00 (25 Nov)</td><td class="${td}">$1,699 or less</td><td class="${td}">Not a deal: $261.69 above our figure</td></tr>
               <tr><td class="${td}">Commercial 2450</td><td class="${td}">$2,299.00</td><td class="${td}">$2,299 (25 Nov)</td><td class="${td}">$1,999 or less</td><td class="${td}">Not a deal: its usual price</td></tr>
             </tbody>
@@ -205,8 +274,9 @@ export default {
       heading: 'The Bar a Monday Price Has to Beat',
       navLabel: 'The bar for Monday',
       html: `          <p>
-            We wrote this on Saturday 28 November and have not seen Cyber Monday prices. What we can give you
-            is the bar. Amazon’s deal label on these listings ran from 19 November (28 November for the T
+            We wrote this section on Saturday 28 November, before Cyber Monday; the Monday result is in the
+            <a href="#cyber-monday-prices" class="text-[#0F62FE] font-medium">Cyber Monday prices</a> section
+            above, and only the Commercial LE beat it. We have left the bar as set. Amazon’s deal label on these listings ran from 19 November (28 November for the T
             Series 7) to 07:59 UTC on 1 December, which is the end of Monday 30 November on the US West
             Coast. Nothing in the data says the price will change before then; it also does not promise it
             will not. Use this table on Monday: the first column is the price a Monday offer must be below to
@@ -256,13 +326,13 @@ export default {
             Train membership instead, used from your own phone or tablet. Our
             ${A('/how-much-does-a-nordictrack-treadmill-cost/', 'NordicTrack cost guide')} records iFIT Pro
             at $39 a month or $396 a year, and iFIT Train at $15 a month or $144 a year (checked November
-            2026). The table adds those yearly prices to each Saturday price.
+            2026). The table adds those yearly prices to each Cyber Monday price, which matched Saturday’s for every model but the LE.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
             <thead>
               <tr>
                 <th class="${th}">Model</th>
-                <th class="${th}">Amazon, 28 Nov</th>
+                <th class="${th}">Amazon, 30 Nov</th>
                 <th class="${th}">Plan on the listing</th>
                 <th class="${th}">With 1 year</th>
                 <th class="${th}">With 3 years</th>
@@ -272,7 +342,7 @@ export default {
               <tr><td class="${td}">T Series 5</td><td class="${td}">$445.75</td><td class="${td}">Train, $144/yr</td><td class="${td}">$589.75</td><td class="${td}">$877.75</td></tr>
               <tr><td class="${td}">T Series 10</td><td class="${td}">$941.50</td><td class="${td}">Pro, $396/yr</td><td class="${td}">$1,337.50</td><td class="${td}">$2,129.50</td></tr>
               <tr><td class="${td}">T Series 16</td><td class="${td}">$1,039.20</td><td class="${td}">Pro, $396/yr</td><td class="${td}">$1,435.20</td><td class="${td}">$2,227.20</td></tr>
-              <tr><td class="${td}">Commercial LE</td><td class="${td}">$1,299.00</td><td class="${td}">Train, $144/yr</td><td class="${td}">$1,443.00</td><td class="${td}">$1,731.00</td></tr>
+              <tr><td class="${td}">Commercial LE</td><td class="${td}">$999.99</td><td class="${td}">Train, $144/yr</td><td class="${td}">$1,143.99</td><td class="${td}">$1,431.99</td></tr>
               <tr><td class="${td}">Commercial 1250</td><td class="${td}">$1,439.10</td><td class="${td}">Pro, $396/yr</td><td class="${td}">$1,835.10</td><td class="${td}">$2,627.10</td></tr>
               <tr><td class="${td}">Commercial 1750</td><td class="${td}">$1,960.69</td><td class="${td}">Pro, $396/yr</td><td class="${td}">$2,356.69</td><td class="${td}">$3,148.69</td></tr>
               <tr><td class="${td}">Commercial 2450</td><td class="${td}">$2,299.00</td><td class="${td}">Pro, $396/yr</td><td class="${td}">$2,695.00</td><td class="${td}">$3,487.00</td></tr>
@@ -364,11 +434,11 @@ export default {
             Only for runners who will use speeds above 12 mph.</li>
           </ul>
           <p>
-            The <a href="/sams-club-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Commercial LE</a> sits beside the 1250 rather than below it. At $1,299 it is $140.10 cheaper and
-            has the same 0 to 12 mph, 12% incline to -3% decline and RunFlex cushioning on its listing, with a
+            The <a href="/sams-club-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Commercial LE</a> sits beside the 1250 rather than below it. At $1,299 on Saturday it was $140.10 cheaper;
+            at $999.99 on Cyber Monday it is $439.11 cheaper. It has the same 0 to 12 mph, 12% incline to -3% decline and RunFlex cushioning on its listing, with a
             7-inch LCD and a device shelf instead of a touchscreen, and it uses iFIT Train rather than Pro.
             For a runner who would follow classes on a tablet anyway, that is the cheapest way into a
-            NordicTrack with decline this weekend, and the cheapest to run over three years in the iFIT table
+            NordicTrack with decline on Cyber Monday, and the cheapest to run over three years in the iFIT table
             above. Its listing does not give a belt size or user weight, so ask the seller before ordering if
             either matters.
           </p>
@@ -419,21 +489,25 @@ export default {
       id: 'buy-or-wait',
       heading: 'Buy This Weekend or Wait for Monday?',
       html: `          <p>
-            For most NordicTrack buyers, the weekend and Monday are the same sale. The deal labels run through
-            Monday night, and the biggest NordicTrack price drops we have recorded this season happened before
-            Black Friday. Our reading, model by model:
+            For most NordicTrack buyers, the weekend and Monday turned out to be the same sale: eight of nine
+            treadmills were the same price on Monday as on Saturday. The deal labels end at 11:59 pm Pacific on
+            30 November, and the biggest NordicTrack price drops we have recorded this season happened before
+            Black Friday. Our reading on Cyber Monday, model by model:
           </p>
           <ul>
             <li><strong>T Series 10 and 16:</strong> buy when you are ready. Both are at the lowest prices we
-            have recorded and well under our targets; waiting risks a price rise for a saving that, on the
-            last three days of data, has been $7.55 at most.</li>
-            <li><strong>T Series 5:</strong> fine to buy at $445.75. If it drops to $418.99 on Monday, that
-            would match the lowest we know of.</li>
-            <li><strong>Commercial 1250:</strong> buy now if you want delivery sooner; wait until Monday if
-            the $40 to our $1,399 figure matters to you.</li>
-            <li><strong>Commercial 1750 and 2450:</strong> wait. Neither has a Cyber Monday deal label and
-            neither is near the price NordicTrack charged in its own Labor Day 2025 sale. If Monday does not
-            bring them down, a later sale probably will; our cost guide tracks the prices.</li>
+            have recorded and well under our targets, and Monday brought no further cut; after the labels end
+            tonight, nothing says the price will stay.</li>
+            <li><strong>Commercial LE:</strong> the Monday deal. At $999.99 it is $299.01 below Saturday and the
+            cheapest NordicTrack with decline, if you are happy to use your own tablet.</li>
+            <li><strong>T Series 5:</strong> fine to buy at $445.75. It did not reach the $418.99 tracked low
+            on Monday.</li>
+            <li><strong>Commercial 1250:</strong> Monday did not close the $40.10 gap to our $1,399 figure.
+            It is still the lowest we have seen; buy if you want it, or wait for a later sale if you are
+            price-led.</li>
+            <li><strong>Commercial 1750 and 2450:</strong> wait. Neither had a deal label on Cyber Monday and
+            neither moved from Saturday’s price, which is far from what NordicTrack charged in its own Labor
+            Day 2025 sale. Our cost guide tracks the prices for the next sale.</li>
           </ul>
           <p>
             If you are still choosing between brands, our
@@ -451,7 +525,7 @@ export default {
       category: 'The strongest NordicTrack deal this weekend',
       badge: 'Best Deal',
       reviewUrl: '/nordictrack-t-series-treadmill/',
-      priceRange: '$1,039.20 (Amazon, 28 Nov 2026), labelled Cyber Monday Deal',
+      priceRange: '$1,039.20 (Amazon, 28 and 30 Nov 2026), in Amazon’s Cyber Monday deal',
       specs: '16 in. tilting touchscreen · 0-12 mph · 0-12% incline · SelectFlex cushioning, soft to firm · folding with assisted lowering (Amazon listing)',
       pros: [
         '$259.80 below its Amazon price on 21 November and $660.79 below NordicTrack’s October price',
@@ -464,7 +538,7 @@ export default {
         'Classes and auto-adjust need iFIT Pro at $39 a month',
       ],
       bottomLine:
-        'The best NordicTrack deal on Amazon this weekend for walkers and moderate runners: well under our $1,299 target, and Monday has to beat $1,039.20.',
+        'The best NordicTrack deal on Amazon this weekend for walkers and moderate runners: well under our $1,299 target, and Monday held it at $1,039.20.',
       description:
         'On 28 November 2026 Amazon listed the T Series 16 at $1,039.20, sold by Amazon.com and labelled “Cyber Monday Deal”, against an Amazon list price of $1,499. It was the same price on 25 November and $1,299 on 21 November; NordicTrack’s own store had it at $1,699.99 in October, and P.C. Richard at $1,299 on 14 October. The Amazon listing gives a 16-inch tilting touchscreen, 0 to 12 mph, 0 to 12% incline, SelectFlex cushioning that adjusts from soft to firm and a folding frame with assisted lowering. NordicTrack’s figures, recorded on our T Series review, add a 20 by 60-inch belt, a 3.6 CHP motor rating and a 325 lb maximum user weight. At $97.70 more than the T Series 10 this weekend, it is the T Series to buy unless the smaller screen is all you want. The listing describes iFIT Pro as $39 a month.',
     },
@@ -474,7 +548,7 @@ export default {
       category: 'The cheapest NordicTrack with a touchscreen',
       badge: 'Best Value',
       reviewUrl: '/nordictrack-t-series-treadmill/',
-      priceRange: '$941.50 (Amazon, 28 Nov 2026), labelled Cyber Monday Deal',
+      priceRange: '$941.50 (Amazon, 28 and 30 Nov 2026), in Amazon’s Cyber Monday deal',
       specs: '10 in. tilting touchscreen · 0-12 mph · 0-12% incline · SelectFlex cushioning, soft to firm · folding with assisted lowering (Amazon listing)',
       pros: [
         'The lowest price we have recorded for it, $7.55 below 25 November',
@@ -487,7 +561,7 @@ export default {
         'Three years of iFIT Pro on the yearly plan costs more than the treadmill',
       ],
       bottomLine:
-        'A real Cyber Monday price and the cheapest way into a touchscreen NordicTrack. Monday has to beat $941.50.',
+        'A real Cyber Monday price and the cheapest way into a touchscreen NordicTrack, unchanged at $941.50 on Monday.',
       description:
         'Amazon listed the T Series 10 at $941.50 on 28 November 2026, sold by Amazon.com with the “Cyber Monday Deal” label and an Amazon list price of $1,299. We recorded it at $999 on Amazon on 6 November and $949.05 on 25 November, and NordicTrack listed it at $1,599.99 on 14 and 28 October, when P.C. Richard had it at $1,299. Our Black Friday page set $1,199 as the price at which it became a good buy, so this is $257.50 under that. The Amazon listing gives a 10-inch tilting touchscreen, 0 to 12 mph, 0 to 12% incline, SelectFlex cushioning from soft to firm and a folding frame with assisted lowering; NordicTrack’s figures add a 20 by 60-inch belt and a 325 lb rating. It works without a membership in manual mode; the classes and automatic speed and incline control need iFIT Pro, which the listing gives as $39 a month.',
     },
@@ -497,7 +571,7 @@ export default {
       category: 'A walking treadmill with incline under $450',
       badge: 'Best Budget',
       reviewUrl: '/nordictrack-t-series-treadmill/',
-      priceRange: '$445.75 (Amazon, 28 Nov 2026), labelled Cyber Monday Deal',
+      priceRange: '$445.75 (Amazon, 28 and 30 Nov 2026), in Amazon’s Cyber Monday deal',
       specs: 'LCD display with device use · 0-10 mph · 0-10% incline · KeyFlex cushioning · iFIT Train from your own device (Amazon listing)',
       pros: [
         '$154.24 below its 6 November Amazon price',
@@ -520,7 +594,7 @@ export default {
       category: 'The Commercial deck at its lowest price yet',
       badge: 'Best for Running',
       reviewUrl: '/nordictrack-commercial-1250-treadmill/',
-      priceRange: '$1,439.10 (Amazon, 28 Nov 2026), labelled Cyber Monday Deal',
+      priceRange: '$1,439.10 (Amazon, 28 and 30 Nov 2026), in Amazon’s Cyber Monday deal',
       specs: '10 in. tilting touchscreen · 0-12 mph · 12% incline to -3% decline · RunFlex cushioning · folding with assisted lowering (Amazon listing)',
       pros: [
         'The lowest price we have recorded, $159.90 below Amazon on 28 October',
@@ -533,31 +607,31 @@ export default {
         'A smaller screen than the T Series 16 for $399.90 more',
       ],
       bottomLine:
-        'The NordicTrack to buy this weekend if you run regularly. Close to our target; Monday has to beat $1,439.10.',
+        'The NordicTrack with a touchscreen and decline to buy if you run regularly. Monday held it at $1,439.10, still $40.10 above our target.',
       description:
         'Amazon listed the Commercial 1250 at $1,439.10 on 28 November 2026, sold by Amazon.com with the “Cyber Monday Deal” label and an Amazon list price of $1,799. We recorded $1,599.00 on Amazon on 28 October and $1,478.10 on 25 November, and NordicTrack listed it at $1,599.99 in October. The Amazon listing gives a 10-inch tilting touchscreen, 0 to 12 mph, 12% incline to -3% decline, RunFlex cushioning and a folding frame with assisted lowering. NordicTrack’s figures for the current model, NTL14125, add a 22 by 60-inch belt, a 3.6 CHP motor rating, a 400 lb maximum user weight and two years on the motor. With the 1750 $521.59 dearer this weekend, the 1250 is the better buy for most walkers and moderate runners. iFIT Pro is $39 a month per the listing.',
     },
     {
       id: 'nordictrack-commercial-le',
       name: 'NordicTrack Commercial LE',
-      category: 'Decline and a device shelf instead of a screen',
-      badge: 'Best Without a Screen',
-      priceRange: '$1,299.00 (Amazon, 28 Nov 2026), no deal label',
+      category: 'The one NordicTrack that got cheaper on Cyber Monday',
+      badge: 'Cyber Monday Drop',
+      priceRange: '$999.99 (Amazon, 30 Nov 2026; $1,299.00 on 28 Nov), no deal label',
       specs: '7 in. LCD and device shelf · 0-12 mph · 12% incline to -3% decline · RunFlex cushioning · folding with assisted lowering (Amazon listing)',
       pros: [
-        'The same speed, incline, decline and cushioning as the 1250 on the listings, for $140.10 less',
+        '$299.01 cheaper on Cyber Monday than on Saturday, at $999.99',
+        'The same speed, incline, decline and cushioning as the 1250 on the listings, for $439.11 less',
         'Uses iFIT Train ($144 a year) rather than Pro ($396 a year)',
-        'The cheapest NordicTrack with decline on Amazon this weekend',
       ],
       cons: [
         'No touchscreen: classes run on your own phone or tablet',
-        'Not reduced: the same $1,299 we recorded on 21 November, with no deal label',
+        'No deal label, and no earlier price below $1,299 on record to confirm a low',
         'The listing gives no belt size, motor rating or user weight',
       ],
       bottomLine:
-        'For runners who would follow classes on a tablet anyway. Not on sale, but the cheapest Commercial deck to own over three years.',
+        'The best NordicTrack move of Cyber Monday: decline and a Commercial deck for $999.99, if you will follow classes on your own tablet.',
       description:
-        'The Commercial LE was $1,299.00 on Amazon on 28 November 2026, sold by Amazon.com, against an Amazon list price of $1,599. It carried no Cyber Monday Deal label and was the same price we recorded on 21 November, so it is not a weekend deal. What makes it worth a look is the comparison with the 1250: its listing gives the same 0 to 12 mph, 12% incline to -3% decline, RunFlex cushioning and folding frame with assisted lowering, with a 7-inch LCD and a device shelf in place of the touchscreen. Its iFIT features run on a Train membership, at $144 a year against $396 for Pro, so over three years it costs $896.10 less than the 1250 with Pro. The listing gives no belt dimensions, motor rating or maximum user weight, and we have not confirmed them from NordicTrack, so ask the seller if they matter.',
+        'The Commercial LE was $999.99 on Amazon on Cyber Monday, 30 November 2026, sold by Amazon.com against an Amazon list price of $1,599, with no deal label. On 28 November and 21 November it was $1,299.00, so Monday’s price is $299.01 lower and the only NordicTrack treadmill that beat Saturday’s price. What makes it worth a look is the comparison with the 1250, now $439.11 dearer: its listing gives the same 0 to 12 mph, 12% incline to -3% decline, RunFlex cushioning and folding frame with assisted lowering, with a 7-inch LCD and a device shelf in place of the touchscreen. Its iFIT features run on a Train membership, at $144 a year against $396 for Pro, so over three years it costs $1,195.11 less than the 1250 with Pro at Monday’s prices. The listing gives no belt dimensions, motor rating or maximum user weight, and we have not confirmed them from NordicTrack, so ask the seller if they matter.',
     },
     {
       id: 'nordictrack-commercial-1750',
@@ -565,7 +639,7 @@ export default {
       category: 'The one most people want, not yet at a deal price',
       badge: 'Wait for a Lower Price',
       reviewUrl: '/nordictrack-commercial-1750-treadmill/',
-      priceRange: '$1,960.69 (Amazon, 28 Nov 2026), no deal label',
+      priceRange: '$1,960.69 (Amazon, 28 and 30 Nov 2026), no deal label',
       specs: '16 in. pivoting touchscreen · 0-12 mph · 12% incline to -3% decline · RunFlex cushioning · folding with assisted lowering (Amazon listing)',
       pros: [
         'A 16 in. screen that pivots for off-treadmill classes',
@@ -573,12 +647,12 @@ export default {
         'Also sold as an Amazon-exclusive bundle with a month of iFIT Pro at the same price',
       ],
       cons: [
-        'Only $38.31 below 25 November, with no Cyber Monday Deal label',
+        'Unchanged on Cyber Monday, $38.31 below 25 November, with no deal label',
         '$261.69 above the $1,699 NordicTrack charged in its Labor Day 2025 sale',
         '$521.59 more than the Commercial 1250 this weekend',
       ],
       bottomLine:
-        'The NordicTrack to own if you run often, but not a Cyber Monday deal at $1,960.69. A Monday price of $1,699 or less would be.',
+        'The NordicTrack to own if you run often, but not a Cyber Monday deal: still $1,960.69 on Monday. Wait for $1,699 or less.',
       description:
         'Amazon listed the Commercial 1750 at $1,960.69 on 28 November 2026, sold by Amazon.com, “15% off” an Amazon list price of $2,299. It carried no deal label, and it was $1,999.00 on Amazon on 25 November and $1,999.99 on NordicTrack’s store on 14 and 28 October, so the weekend price is a 1.9% trim on its usual one. The Amazon listing gives a 16-inch pivoting touchscreen, 0 to 12 mph, 12% incline to -3% decline, RunFlex cushioning and a folding frame. NordicTrack’s figures for the current model, NTL17125, add a 22 by 60-inch belt, a 4.25 CHP motor rating, a 400 lb rating and a lifetime motor warranty. An Amazon-exclusive listing with one month of iFIT Pro was the same price. Beware an older “Commercial Series 1750” listing with a 14-inch screen sold by a third party at $2,999.',
     },
@@ -588,7 +662,7 @@ export default {
       category: 'For runners who need 14 mph',
       badge: 'Fastest',
       reviewUrl: '/nordictrack-commercial-2450-treadmill/',
-      priceRange: '$2,299.00 (Amazon, 28 Nov 2026), no deal label',
+      priceRange: '$2,299.00 (Amazon, 28 and 30 Nov 2026), no deal label',
       specs: '24 in. tilting and pivoting touchscreen · 0-14 mph · 12% incline to -3% decline · RunFlex cushioning · folding with assisted lowering (Amazon listing)',
       pros: [
         'The only NordicTrack on Amazon with a 14 mph top speed',
@@ -596,7 +670,7 @@ export default {
         'Lifetime motor warranty on NordicTrack’s terms',
       ],
       cons: [
-        'Unchanged from 25 November, with no deal label',
+        'Unchanged from 25 November through Cyber Monday, with no deal label',
         '$300 above the $1,999 NordicTrack charged in its Labor Day 2025 sale',
         'The same 12% incline ceiling as the 1250 and 1750',
       ],
@@ -609,19 +683,19 @@ export default {
   faqs: [
     {
       q: 'Does NordicTrack have Cyber Monday deals in 2026?',
-      a: 'On Amazon, yes. On 28 November 2026 six NordicTrack treadmills carried Amazon’s “Cyber Monday Deal” label, including the T Series 10 at $941.50, the T Series 16 at $1,039.20, the T Series 5 at $445.75 and the Commercial 1250 at $1,439.10. The label runs to the end of 30 November, Pacific time. We could not read NordicTrack’s own store that day.',
+      a: 'On Amazon, yes. On Cyber Monday, 30 November 2026, six NordicTrack treadmills were in Amazon’s deal event, including the T Series 10 at $941.50, the T Series 16 at $1,039.20, the T Series 5 at $445.75 and the Commercial 1250 at $1,439.10, and the Commercial LE was cut to $999.99 without a label. The deals end at 11:59 pm Pacific on 30 November. We could not read NordicTrack’s own store.',
     },
     {
-      q: 'Will NordicTrack treadmills be cheaper on Cyber Monday than now?',
-      a: 'We do not know; we checked on Saturday 28 November and have not seen Monday’s prices. A Monday price has to beat Saturday’s to be an improvement: $941.50 for the T Series 10, $1,039.20 for the T Series 16, $1,439.10 for the Commercial 1250 and $1,960.69 for the 1750.',
+      q: 'Were NordicTrack treadmills cheaper on Cyber Monday than at the weekend?',
+      a: 'Only one. On 30 November the Commercial LE was $999.99, $299.01 below Saturday 28 November. The other eight NordicTrack treadmills on Amazon were exactly Saturday’s prices: $941.50 for the T Series 10, $1,039.20 for the T Series 16, $1,439.10 for the Commercial 1250 and $1,960.69 for the 1750.',
     },
     {
       q: 'Is the NordicTrack Commercial 1750 on sale for Cyber Monday?',
-      a: 'Not much. It was $1,960.69 on Amazon on 28 November, $38.31 below 25 November, with no Cyber Monday Deal label. NordicTrack’s own Labor Day 2025 sale priced it at $1,699, so that is the figure at which we would call it a real deal.',
+      a: 'Not much. It was $1,960.69 on Amazon on 28 November and again on Cyber Monday, 30 November, $38.31 below 25 November, with no deal label. NordicTrack’s own Labor Day 2025 sale priced it at $1,699, so that is the figure at which we would call it a real deal.',
     },
     {
       q: 'What is the best NordicTrack Cyber Monday deal?',
-      a: 'The T Series 16 at $1,039.20 on Amazon, $259.80 below 21 November and $660.79 below NordicTrack’s October price, with the T Series 10 at $941.50 close behind. Both are well under the prices we said in October would make them good buys.',
+      a: 'The T Series 16 at $1,039.20 on Amazon, $259.80 below 21 November and $660.79 below NordicTrack’s October price, with the T Series 10 at $941.50 close behind; both held those prices on 30 November. The one new Monday deal was the Commercial LE at $999.99, the cheapest NordicTrack with decline.',
     },
     {
       q: 'Do I have to pay for iFIT with a NordicTrack Cyber Monday deal?',
@@ -646,7 +720,7 @@ export default {
     },
     {
       title: 'Waiting for Monday on a price that is already good',
-      body: 'The T Series 10 and 16 are already far below every non-Amazon price we have recorded. Waiting risks a rise for a saving that, over the last three days, was $7.55 at most.',
+      body: 'The T Series 10 and 16 were already far below every non-Amazon price we have recorded on Saturday, and Cyber Monday brought them no further cut. Waiting for a sale day risks a rise for a saving that may not come.',
     },
     {
       title: 'Forgetting iFIT in the total',
@@ -693,14 +767,14 @@ export default {
     },
   ],
   bottomLine: [
-    `The NordicTrack Cyber Monday deals worth having are on the T Series. On Amazon on 28 November
-            the <strong class="text-white">T Series 16 was $1,039.20</strong> and the
+    `The NordicTrack Cyber Monday deals worth having are on the T Series and the Commercial LE. On Amazon
+            on 28 and 30 November the <strong class="text-white">T Series 16 was $1,039.20</strong> and the
             <strong class="text-white">T Series 10 $941.50</strong>, both far below NordicTrack’s own October
             prices and the targets we set before the sale. The <strong class="text-white">Commercial 1250</strong>
             at $1,439.10 is the lowest we have seen and close to our figure; the
-            <strong class="text-white">Commercial 1750</strong> at $1,960.69 is not a deal until it nears $1,699.`,
-    `We have not seen Monday’s prices, so use Saturday’s as the bar: a Monday price above them is no
-            better, whatever the label says. Price iFIT separately, check the screen size and seller on any
+            <strong class="text-white">Commercial 1750</strong> at $1,960.69 is not a deal until it nears $1,699. The one Monday cut was the <strong class="text-white">Commercial LE, down $299.01 to $999.99</strong>.`,
+    `Monday matched Saturday’s prices everywhere else, so if you bought at the weekend you missed
+            nothing but the LE cut, and Amazon’s deal labels end at 11:59 pm Pacific on 30 November. Price iFIT separately, check the screen size and seller on any
             Commercial listing, and read our
             <a href="/cyber-monday-treadmill-deals/" class="text-[#5AA9FF] font-bold no-underline">Cyber Monday treadmill deals</a>
             guide for other brands or the
