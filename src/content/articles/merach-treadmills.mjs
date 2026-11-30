@@ -1,6 +1,6 @@
 export default {
   slug: 'merach-treadmills',
-  title: 'Merach Treadmills (2026): Are They Any Good? Models Compared',
+  title: 'Merach Treadmills and Walking Pads (2026): Any Good? Compared',
   description:
     'Merach sells 2 walking pads and 4 T12 treadmills from $299.99 to $599.99, with a 1-year warranty that becomes 2 years if you register. Every model compared.',
   crumbLabel: 'Merach Treadmills',

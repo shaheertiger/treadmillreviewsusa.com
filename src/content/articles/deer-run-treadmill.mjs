@@ -1,17 +1,17 @@
 export default {
   slug: 'deer-run-treadmill',
-  title: 'Deer Run Treadmill Reviews (2026): Is DeerRun Legit?',
+  title: 'Deer Run Walking Pad and Treadmill Reviews (2026): Legit?',
   description:
-    'DeerRun is a real seller, not a scam, but its pads carry a 1-year warranty, a 60-day trial limited to unused machines and motor claims a teardown disputes.',
+    'Deer Run walking pads are real, not a scam, but carry a 1-year warranty, a 60-day trial for unused machines only and motor claims a teardown disputes.',
   crumbLabel: 'Deer Run Treadmill',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-20',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.2k',
-  h1: ['Deer Run Treadmill Reviews:', 'Is DeerRun Legit?'],
+  h1: ['Deer Run Walking Pad and Treadmill', 'Reviews: Is DeerRun Legit?'],
   standfirst:
     'DeerRun is a direct-to-consumer brand of cheap walking pads and folding treadmills tied to the PitPat app. Some of its machines can be sensible buys for walking, provided you read every figure as the seller’s claim, know what the “risk-free trial” really allows, and compare it with better-documented pads first.',
   ctas: [

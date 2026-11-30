@@ -1,6 +1,6 @@
 export default {
   slug: 'best-walking-pads',
-  title: 'Best Walking Pad (2026): 6 Picks and Which One to Buy',
+  title: 'Best Walking Pads for Home (2026): 6 Picks and Which to Buy',
   description:
     'What is the best walking pad? Our pick for most people, plus budget, compact-folding, heavy-duty, incline and jogging picks, with the sources behind every figure.',
   crumbLabel: 'Best Walking Pads',

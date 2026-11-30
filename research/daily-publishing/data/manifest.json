@@ -881,6 +881,17 @@
       "ingested": "2026-11-30"
     },
     {
+      "file": "bing-keywords/2026-11-30_bing-api_91afc4.csv",
+      "kind": "bing-keywords",
+      "start": "2026-11-02",
+      "end": "2026-11-30",
+      "days": 28,
+      "source": "bing",
+      "sha1": "91afc45223f00ba43656ca9fa293d25cfbbf6300",
+      "original": "Bing Webmaster API",
+      "ingested": "2026-11-30"
+    },
+    {
       "file": "bing-overview/2026-11-30_bing-api_857567.csv",
       "kind": "bing-overview",
       "start": null,
@@ -900,6 +911,28 @@
       "source": "bing",
       "sha1": "008e7e2f7f95c3c18c6c830560c61a3e4bea73b6",
       "original": "Bing Webmaster API",
+      "ingested": "2026-11-30"
+    },
+    {
+      "file": "bing-pages/2026-11-30_bing-api_588ed2.csv",
+      "kind": "bing-pages",
+      "start": "2026-11-02",
+      "end": "2026-11-30",
+      "days": 28,
+      "source": "bing",
+      "sha1": "588ed2ad7f016c0255a6f7fd77198fc1cbffe8d1",
+      "original": "Bing Webmaster API",
+      "ingested": "2026-11-30"
+    },
+    {
+      "file": "vercel-top-pages/2026-11-30_1d_unknown_c1b955.csv",
+      "kind": "vercel-top-pages",
+      "start": "2026-11-29",
+      "end": "2026-11-30",
+      "days": 1,
+      "source": "unknown",
+      "sha1": "c1b955e68fc638ba53e71488462ea40e926ee603",
+      "original": "73b0e946-Top_Pages_-_Nov_29_4pm_-_Nov_30_3_59pm.csv",
       "ingested": "2026-11-30"
     }
   ],

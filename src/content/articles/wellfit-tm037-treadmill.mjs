@@ -1,14 +1,14 @@
 export default {
   slug: 'wellfit-tm037-treadmill',
-  title: 'Wellfit Treadmill Reviews (2026): Is the TM037 Legit?',
+  title: 'Wellfit Treadmill and Walking Pad Reviews (2026): TM037 Legit?',
   description:
     'The Wellfit TM037 is a real $140-$260 walking pad, not a scam, but its 3.0 HP brushless motor claim is disputed and motor cover is one year. Who it suits.',
   crumbLabel: 'Wellfit TM037',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['Wellfit Treadmill Reviews:', 'The TM037 Walking Pad'],
   standfirst:

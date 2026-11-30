@@ -1365,7 +1365,8 @@
     "human treadmill"
   ],
   "east-urban-home-treadmill": [
-    "east urban home"
+    "east urban home",
+    "east urban home treadmill"
   ],
   "echelon-treadmill-troubleshooting": [
     "echelon treadmill troubleshooting",
@@ -2945,7 +2946,9 @@
     "treadmill thumping",
     "thumping noise",
     "knocking noise",
-    "clunking noise"
+    "clunking noise",
+    "thudding",
+    "thud"
   ],
   "treadmill-trips-breaker": [
     "tripping the breaker",
@@ -3026,7 +3029,11 @@
     "treadmill water damage",
     "water damage",
     "flooded treadmill",
-    "treadmill got wet"
+    "treadmill got wet",
+    "spilled water",
+    "water spill",
+    "gets wet",
+    "moisture damage"
   ],
   "treadmill-weight-capacity-guide": [
     "treadmill weight capacity",
@@ -3158,7 +3165,9 @@
     "vision fitness",
     "vision t600",
     "vision t9200",
-    "vision treadmills"
+    "vision treadmills",
+    "vision fitness treadmill",
+    "vision fitness treadmills"
   ],
   "wahoo-kickr-run-treadmill": [
     "wahoo kickr run",
@@ -3371,7 +3380,8 @@
   "yesoul-treadmills": [
     "yesoul treadmill",
     "yesoul t3s plus",
-    "yesoul t5"
+    "yesoul t5",
+    "yesoul treadmills"
   ],
   "ypoo-treadmills": [
     "ypoo treadmill",
