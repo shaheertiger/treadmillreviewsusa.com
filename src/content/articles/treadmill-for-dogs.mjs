@@ -2,14 +2,14 @@ export default {
   slug: 'treadmill-for-dogs',
   title: 'Treadmill for Dogs: Can a Dog Use a Human Treadmill Safely?',
   description:
-    'Can a dog use a human treadmill? The equipment-side answer: how dog treadmills differ, the non-negotiable safety rules, which dogs it is wrong for, and wear.',
+    'Some healthy adult dogs can walk slowly on a human treadmill. The safety rules, dog vs human treadmill specs, belt length by dog size (1.5-2x body) and costs.',
   crumbLabel: 'Treadmill for Dogs',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.6k',
   h1: ['Can a Dog Use a Human Treadmill?', 'An Honest Answer From the Equipment Side'],
   standfirst:
@@ -38,7 +38,7 @@ export default {
             front that a nose can hit, a gap at the rear roller where a paw or tail can be drawn
             in, a minimum speed that may be too fast for a small dog, and no side panels to keep
             the dog centred. It also has a safety key designed to be pulled by a falling human,
-            which a dog cannot use. Our <a href="/best-dog-treadmills-for-small-dogs/" class="text-[#0F62FE] font-medium">dog treadmills for small dogs</a> favour slower, finer speed control, led by the GoPet PetRun PR700 at 0.6 to 8 mph.
+            which a dog cannot use. Our <a href="/best-dog-treadmills-for-small-dogs/" class="text-[#0F62FE] font-medium">dog treadmills for small dogs</a> favour slower, finer speed control, led by the GoPet PetRun PR700, a 28-inch toy-breed machine for dogs up to 44 lb.
           </p>
           <p>
             None of that makes it impossible. Medium and larger dogs that are healthy, adult,
@@ -105,6 +105,43 @@ export default {
           </p>`,
     },
     {
+      id: 'dog-vs-human-figures',
+      heading: 'Dog Treadmill vs Human Treadmill: The Figures Side by Side',
+      navLabel: 'Dog vs Human: Figures',
+      html: `          <p>
+            The differences described above show up plainly in the makers' own numbers. The table sets GoPet's range of motorised dog treadmills, a long-established US maker whose specification page we read on 30 November 2026, against two human treadmills whose makers' stores we checked the same day: a budget folding XTERRA TRX1200 and a mid-range Horizon 7.8 AT with a full-size deck. The figures and prices are the makers' own; we have not tested any of these machines.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Built for</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Running area</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed range</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Side enclosure</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price, 30 Nov 2026</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GoPet PR700</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Toy breeds, dogs up to 44 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">28 x 16 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6-7.5 mph on GoPet’s spec table; 1-8 mph on its product page</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$590 (GoPet)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GoPet PR720F</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Small and medium dogs up to 132 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">52 x 16 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6-7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No; folds upright</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$795 (GoPet)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GoPet PR720E</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Small and medium dogs up to 132 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">52 x 16 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1-8 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, plus incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed in GoPet’s store</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GoPet PR725E</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Large dogs up to 176 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">71 x 16 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6-9.9 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, plus incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,550 (GoPet)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">XTERRA TRX1200</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">People up to 250 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">50 x 16 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5-10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499.99 (XTERRA)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.8 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">People up to 375 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">60 x 22 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5-12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,999 (Horizon)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read across the rows and the pattern is clear. The dog machines are narrow, at 16 inches, because a dog walks in a line rather than with its feet apart, and their larger versions add an enclosure, which no human treadmill has. Their decks are sized by dog: GoPet goes from 28 inches for toy breeds to 71 inches for large dogs, which is longer than the 60-inch decks on full-size home treadmills. Their speed ranges start in the same place as a human treadmill's, at about half a mile an hour to one mile an hour, so for a medium or large dog the bottom speed is not what separates them. Every GoPet model also lists a gradual start and a remote control, which matter when the person stopping the belt is standing beside it.
+          </p>
+          <p>
+            Where the two kinds overlap is price. A budget folding human treadmill costs less than a toy-breed dog treadmill, and a mid-range human treadmill costs about what a large-dog machine does. What the human treadmill does not offer at any price is the enclosure, the narrow track and the dog-length deck. Our <a href="/dog-treadmill-vs-human-treadmill/" class="text-[#0F62FE] font-medium">dog treadmill vs human treadmill comparison</a> goes through each feature in more depth.
+          </p>
+          <p>
+            GoPet's own pages disagree about the PR700's speed range, giving 0.6 to 7.5 mph on the specification table and 1 to 8 mph on the product page. Ask the dealer which applies to the unit you are buying, because for a toy breed the bottom figure is the one that matters.
+          </p>`,
+    },
+    {
       id: 'why-human-treadmill-compromise',
       heading: 'Why a Human Treadmill Is a Compromise for a Dog',
       html: `          <p>
@@ -167,6 +204,42 @@ export default {
             <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium">treadmill safety key</a>
             explains how the interlock works; for a dog session, the key should be in and the
             owner's hand should be on it.
+          </p>`,
+    },
+    {
+      id: 'size-and-speed-by-dog',
+      heading: 'What Size Treadmill Does a Dog Need? Belt Length and Speed by Dog Size',
+      navLabel: 'Size and Speed by Dog',
+      html: `          <p>
+            Cornell University's College of Veterinary Medicine, in its guidance on treadmill training for dogs (Riney Canine Health Center, read on 30 November 2026), gives the clearest sizing rule we have found: the treadmill should be about 1.5 to 2 times the dog's body length, and human treadmills are often too short for many dogs. Measure the dog from the tip of the nose to the base of the tail, then multiply. The table applies that rule to five body lengths and sets the result against a 50-inch budget human deck, a 60-inch full-size human deck and GoPet's three deck lengths.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Dog, nose to base of tail</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt length by Cornell’s 1.5-2x</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">50 in. human deck</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">60 in. human deck</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">GoPet deck in that range</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 in. (many toy breeds)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18-24 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long enough</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long enough</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PR700, 28 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">27-36 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long enough</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long enough</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PR720F or PR720E, 52 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">24 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36-48 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long enough</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long enough</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PR720F or PR720E, 52 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">45-60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Meets 1.5x only</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Meets 2x</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PR725E, 71 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 in. (large breeds)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">54-72 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Too short</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Meets 1.5x only</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PR725E, 71 in.</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The table shows why length is not the whole story. For small dogs, almost any human deck is long enough; the problems are the ones covered above — the minimum speed relative to a short stride, the rear roller gap, the motor hood and the lack of side guidance. For large dogs, length becomes the limit: a 36-inch dog needs at least 54 inches by the 1.5x end of the rule, which a 50-inch budget deck does not provide and a 60-inch deck only just clears. GoPet sizes its machines by weight rather than length (44 lb, 132 lb and 176 lb maximums), so check both figures against your dog. Our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a> explains how deck lengths are quoted, since some listings give the belt and others the usable running area.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How fast should a dog walk on a treadmill?</h3>
+          <p>
+            There is no published speed-by-size chart from a veterinary body that we could find, and we are not going to invent one. Cornell's guidance says exercise should be controlled at a walk or trot, with the belt moving slowly enough for the individual dog, early sessions slow with many stops, and a veterinarian or sports medicine specialist involved from the start. The useful number is therefore not a target speed but the bottom of the machine's range: GoPet's machines start at 0.6 or 1 mph, the two human treadmills in the table above at 0.5 mph. Begin there, watch the dog's gait rather than the console, and raise the speed only in the smallest step the machine allows. A dog that breaks from a walk into a trot at the speed you have set is telling you the speed, not asking for more.
+          </p>
+          <p>
+            Cornell also recommends an appropriately fitted harness and one or two people comfortable giving support. A harness for guiding and reassuring the dog is different from a tether: nothing on the dog should ever be attached to the treadmill, and the rules below still apply.
           </p>`,
     },
     {
@@ -451,6 +524,34 @@ export default {
           </p>`,
     },
     {
+      id: 'what-each-option-costs',
+      heading: 'What Each Option Costs: Human Treadmill, Dog Treadmill or Slatmill',
+      navLabel: 'What Each Option Costs',
+      html: `          <p>
+            Cost is often what decides between sharing the human treadmill and buying a dog one. These are the prices we could confirm, each dated; none includes the vet visit that should come first.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Option</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price we found</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Date and source</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Best suited to</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The human treadmill you already own</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0 up front; faster belt, deck and motor wear</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not applicable</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Occasional slow walks for a suitable medium or large dog</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget motorised dog treadmill (GYMAX, Lifepro)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $180 to $331</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, 9 Nov 2026 (our dog treadmill roundup)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Small and medium dogs, light home use; check deck length first</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Typical home dog treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$400 to $600</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cornell’s treadmill training guidance</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">General home use after a rehab specialist has introduced the dog</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GoPet motorised dog treadmills</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$590 (toy), $795 (small and medium), $1,550 (large)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GoPet store, 30 Nov 2026</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Regular use, sized by dog weight</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Non-motorised slatmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$519.99 to $719.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, 9 Nov 2026 (our large-dog roundup)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fit, motivated dogs that drive the belt themselves</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things make the human treadmill less free than it looks. A dog sheds into the motor compartment and scores the belt, so the maintenance in the next sections is a running cost; and a belt or deck worn early is a $250 to $600 job on the estimates in our repair guides. If the dog will use a treadmill several times a week, a machine built for it is often the cheaper choice over a few years as well as the safer one. Our <a href="/best-dog-treadmills/" class="text-[#0F62FE] font-medium">best dog treadmills</a> roundup has the current cards, and the <a href="/best-dog-treadmills-for-large-dogs/" class="text-[#0F62FE] font-medium">large-dog roundup</a> covers slatmills in detail.
+          </p>`,
+    },
+    {
       id: 'checklist',
       heading: 'A Pre-Session Checklist for a Human Treadmill',
       html: `          <p>
@@ -509,6 +610,18 @@ export default {
     {
       q: 'Can a treadmill replace walking my dog?',
       a: `No. A treadmill provides movement at a fixed pace in a fixed place. A walk provides sniffing, choice, changes of direction, meeting other dogs and people, toileting and time with you, which tire a dog mentally as well as physically. A treadmill can supplement walks in bad weather or under a vet-led plan, but a dog exercised only on one is usually still restless.`,
+    },
+    {
+      q: 'What size treadmill does my dog need?',
+      a: `Cornell University's veterinary college recommends a treadmill about 1.5 to 2 times the dog's body length, measured from the nose to the base of the tail. A dog 24 inches long needs about 36 to 48 inches; a 36-inch dog needs 54 to 72 inches, longer than a 50-inch budget human deck. GoPet sizes its dog treadmills by weight: 44 lb, 132 lb and 176 lb maximums on 28, 52 and 71-inch decks.`,
+    },
+    {
+      q: 'How fast should a dog walk on a treadmill?',
+      a: `There is no standard speed by dog size. Cornell's guidance says treadmill exercise should be controlled at a walk or trot, slow enough for the individual dog, with a vet or sports medicine specialist involved. Start at the machine's lowest speed, which is about 0.5 to 1 mph on most dog and human treadmills, watch the dog's gait, and raise it only in the smallest steps.`,
+    },
+    {
+      q: 'How much does a dog treadmill cost?',
+      a: `From about $180 for a budget motorised model on Amazon to $1,550 for GoPet's large-breed PR725E on 30 November 2026. Cornell's guidance puts a typical home dog treadmill at $400 to $600, and non-motorised slatmills were $519.99 to $719.99 on Amazon on 9 November 2026. Using a human treadmill costs nothing up front but wears the belt, deck and motor faster.`,
     },
   ],
   mistakesHeading: 'Common Mistakes With a Dog on a Treadmill',
