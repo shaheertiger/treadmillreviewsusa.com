@@ -1,0 +1,1196 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "KingSmith WalkingPad (2026): Models, Prices and Which to Buy";
+const description =
+  "KingSmith WalkingPads cost $265 to $1,234 on Amazon on 30 Nov 2026. The $265 Z1 suits most desks; the A1 Pro and R3 carry 300 and 330 lb.";
+
+const PRODUCTS = [
+  {
+    id: "walkingpad-z1",
+    name: "WalkingPad Z1",
+    brand: "WalkingPad",
+    category: "The Fold-in-Half Under-Desk Pad Most People Should Buy",
+    badge: "Best WalkingPad for Most People",
+    amazonUrl: "https://www.amazon.com/dp/B0H2YYZTL8?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/31oMu9TYTUL._SL500_.jpg","width":448,"height":500},
+    reviewUrl: "/walkingpad-z1-review/",
+    priceRange: "About $265 (Amazon, 30 Nov 2026)",
+    priceBounds: {"low":265,"high":265},
+    specs: "Folds in half · 1–4 mph · 242 lb max user · 47.6 in. belt length · 4.1 in. high · about 50 lb · brushless motor (per the Amazon listing)",
+    pros: [
+      "The cheapest WalkingPad on Amazon on 30 November 2026, at $265.04, against $299 on WalkingPad’s own store",
+      "A 47.6-inch belt, longer than the C2 and the A1 Pro, on WalkingPad’s slimmest deck",
+      "Folds in half to slide under a bed or sofa; about 50 lb to move",
+      "The same $265.04 we recorded on Black Friday, so this is a steady price, not a one-day spike",
+    ],
+    cons: [
+      "A 242 lb limit, lower than the A1 Pro (300 lb) or the R3 (330 lb)",
+      "Walking only: 4 mph top speed and no handle",
+      "No motor rating on the listing; WalkingPad’s own page claims “120% more horsepower” without a figure",
+      "One-year warranty",
+    ],
+    bottomLine: "The WalkingPad to buy for slow, daily desk walking if you are well under 242 lb and want the pad to disappear under furniture afterwards.",
+    description: "The Z1 is the entry point to the fold-in-half WalkingPad range and the model our full WalkingPad Z1 review covers in detail. Its Amazon listing (checked 30 November 2026) gives a 180-degree fold that halves the footprint, a 4.1-inch high deck, a weight of about 50 lb, a 242 lb maximum user, a 47.6-inch belt length, 1 to 4 mph and a brushless motor. WalkingPad’s store adds an LED display, a remote and a noise claim of under 65 dB. Two Amazon listings with identical titles were both at $265.04 on Cyber Monday; WalkingPad’s store had the grey Z1 at $299 and the white one at $279. The listing gives no motor rating, which is why our review treats its motor and noise figures as unconfirmed.",
+  },
+  {
+    id: "walkingpad-a1-pro",
+    name: "WalkingPad A1 Pro",
+    brand: "WalkingPad",
+    category: "The 300 lb Fold-in-Half Pad",
+    badge: "Best for Heavier Walkers",
+    amazonUrl: "https://www.amazon.com/dp/B0H6WJ2ZVN?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/31dc8v9-J3L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: "/walkingpad-a1-pro-review/",
+    priceRange: "About $403 (Amazon, 30 Nov 2026)",
+    priceBounds: {"low":403,"high":403},
+    specs: "Folds in half · 0.5–3.75 mph · 300 lb max user · 47 in. belt length · brushless motor · FootSense, remote and app (per the Amazon listing and WalkingPad)",
+    pros: [
+      "A 300 lb rating, the highest of the fold-in-half WalkingPads",
+      "Three ways to set speed: FootSense, the remote and the KS Fit app",
+      "$402.94 on Amazon against $449 on WalkingPad’s store on 30 November 2026",
+    ],
+    cons: [
+      "A 3.75 mph top speed, slower than the Z1",
+      "Costs about $138 more than the Z1 for capacity rather than features",
+      "An older design: WalkingPad’s store page for it dates from 2020",
+    ],
+    bottomLine: "The fold-in-half WalkingPad for walkers between about 240 and 300 lb, at a fair Cyber Monday price.",
+    description: "The A1 Pro is the WalkingPad that answers the Z1’s main weakness: capacity. Its Amazon listing (checked 30 November 2026) gives a 300 lb maximum user, a 47-inch belt length, 0.5 to 3.75 mph, a brushless motor, a built-in display and the same fold-in-half design. WalkingPad’s store calls it the first foldable treadmill with a 300 lb limit and lists FootSense automatic speed, a remote and app control, and a 47.2-inch belt. It was $402.94 on Amazon and $449 (from a $699 compare-at price) on WalkingPad’s store the same day. Our A1 Pro review covers the older 230 lb version and the three-way disagreement over its motor rating.",
+  },
+  {
+    id: "walkingpad-c2",
+    name: "WalkingPad C2",
+    brand: "WalkingPad",
+    category: "The Smallest WalkingPad to Store",
+    badge: "Most Compact",
+    amazonUrl: "https://www.amazon.com/dp/B0F48MZV54?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/31WUvcjXp-L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $363 (Amazon, 30 Nov 2026)",
+    priceBounds: {"low":363,"high":363},
+    specs: "Folds in half · 5.4 in. folded height · 1–4 mph · 220 lb max user · 2.0 HP · 55 lb · remote and app · no assembly (per the Amazon listing)",
+    pros: [
+      "Folds to 5.4 inches high, per the listing, and weighs 55 lb with two wheels",
+      "One of only two WalkingPads whose listing gives a motor figure (2.0 HP)",
+      "Five colours, and no assembly",
+    ],
+    cons: [
+      "A 220 lb rating, the lowest of the pads here",
+      "About $98 more than the Z1, which has a longer belt and a higher limit",
+      "The listing gives no belt size",
+    ],
+    bottomLine: "Choose it over the Z1 only if you want a colour other than grey or white, or you are a light walker who values the brand’s best-known design.",
+    description: "The C2 is the WalkingPad most people picture: the rounded, colourful pad that folds in half. Its Amazon listing (checked 30 November 2026) gives a 180-degree fold to a 5.4-inch folded height, a 2.0 HP motor, a 220 lb maximum user, a 55 lb machine weight with two wheels, 1 to 4 mph by remote or app, an LED display and no assembly. WalkingPad’s own page says 5.3 inches folded and adds FootSense automatic speed. It was $362.57 on Amazon and $379 on WalkingPad’s store on 30 November 2026, where it was $429 when we checked on 28 October. The store also sells a “C2 Mini” at $399 with almost identical wording; we could not find what separates the two.",
+  },
+  {
+    id: "walkingpad-r3",
+    name: "WalkingPad R3",
+    brand: "WalkingPad",
+    category: "The 330 lb Under-Desk Pad With a Wide Belt",
+    badge: "Highest Capacity",
+    amazonUrl: "https://www.amazon.com/dp/B0HCYKG8N1?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/313pGxeJWcL._SL500_.jpg","width":492,"height":500},
+    reviewUrl: null,
+    priceRange: "About $559 (Amazon, 30 Nov 2026)",
+    priceBounds: {"low":559,"high":559},
+    specs: "Folds in half · up to 4 mph · 330 lb max user · 47.2 x 17.3 in. belt · stainless steel frame · FootSense and remote · fully assembled (per the Amazon listing)",
+    pros: [
+      "A 330 lb rating, the highest of any WalkingPad under-desk pad",
+      "A 17.3-inch-wide belt, about 1.6 inches wider than the Z1’s",
+      "Arrives assembled, with FootSense or remote control",
+    ],
+    cons: [
+      "About $294 more than the Z1 on 30 November 2026",
+      "Still walking only, at up to 4 mph",
+      "Two versions exist (265 lb and 330 lb); check which listing you are on",
+    ],
+    bottomLine: "The WalkingPad for heavier walkers who want a wider deck under a desk, if the price gap over cheaper 300 lb pads does not put you off.",
+    description: "The R3 is WalkingPad’s heavier-duty under-desk pad. The Amazon listing for the 330 lb version (checked 30 November 2026) gives a stainless steel frame, a 330 lb maximum user, a 47.2 by 17.3-inch walking surface, a fold-in-half deck, up to 4 mph set by remote or FootSense, an LED display with a status light bar, and full assembly out of the box. It was $559.10 on Amazon. WalkingPad’s store listed the 330 lb version at $599 and the 265 lb version at $549 (sold out) the same day. It is not the R3 Hybrid+, which has handrails and a lower 265 lb rating.",
+  },
+  {
+    id: "walkingpad-g1",
+    name: "WalkingPad G1",
+    brand: "WalkingPad",
+    category: "A Fold-in-Half Treadmill With a Handlebar and 7.5 mph",
+    badge: "Best for Walking and Jogging",
+    amazonUrl: "https://www.amazon.com/dp/B0H36GW9C3?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/31LFRpZiRPL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $369 (Amazon, 30 Nov 2026)",
+    priceBounds: {"low":369,"high":369},
+    specs: "Folds in half · up to 7.5 mph · 47 x 17 in. belt · handlebar · rotary speed dial · app · brushless motor (per the Amazon listing)",
+    pros: [
+      "Up to 7.5 mph, nearly twice the Z1’s top speed, for about $104 more",
+      "A 47 by 17-inch belt, wider than the Z1’s",
+      "A handlebar and a rotary dial: no remote to lose",
+    ],
+    cons: [
+      "The listing gives no maximum user weight",
+      "Not on WalkingPad’s own store under that name, so there is no maker page to check",
+      "A handlebar means it does not slide under a standing desk as neatly as a flat pad",
+    ],
+    bottomLine: "The cheapest WalkingPad that jogs; ask the seller for its weight limit before you order.",
+    description: "The G1 is the newest budget WalkingPad on Amazon. Its listing (checked 30 November 2026) gives a fold-in-half deck with a handlebar that lowers for storage, up to 7.5 mph, a 47 by 17-inch belt (17.3 inches in the title), a large LED display, a rotary speed dial, app connectivity, a brushless motor and an aluminium frame. It does not give a maximum user weight. It was $369.05; a “G1 Plus” listing with the same bullets was $379. WalkingPad’s store has no product called G1, though its Denise Austin treadmill sits at a web address ending “g1-foldable-treadmill-for-home”, so the two may be related; we could not confirm it.",
+  },
+  {
+    id: "walkingpad-x21",
+    name: "WalkingPad X21",
+    brand: "WalkingPad",
+    category: "The Entry Vertical-Fold Treadmill for Running",
+    badge: "Best WalkingPad for Running",
+    amazonUrl: "https://www.amazon.com/dp/B0DB4VZVLJ?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/31bnOYacR-L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $664 (Amazon, 30 Nov 2026)",
+    priceBounds: {"low":664,"high":664},
+    specs: "Tri-fold, stores upright · up to 7.5 mph · 18.1 x 47.6 in. belt · 3.78 in. deck height · rotary dial · no assembly (per the Amazon listing)",
+    pros: [
+      "Folds twice and stands upright, so it takes less floor space than a half-fold pad",
+      "The widest belt in this list at 18.1 inches, with a low 3.78-inch deck",
+      "$664.05 on Amazon against $699 on WalkingPad’s store",
+    ],
+    cons: [
+      "The listing gives no maximum user weight or motor rating",
+      "Top speed is 7.5 mph, the same as the $369 G1",
+      "For 10 mph and a stated 300 lb you need the X25 at $799",
+    ],
+    bottomLine: "For jogging at home where floor space is tight; serious runners should step up to the X25.",
+    description: "The X21 is the first of WalkingPad’s X series, treadmills that fold in two steps and stand upright against a wall. Its Amazon listing (checked 30 November 2026) gives an 18.1 by 47.6-inch belt, a 3.78-inch deck height, up to 7.5 mph, a rotary speed dial, a noise-reducing system and no assembly, and calls it the “smart entry choice” for people who do not need to run fast. It gives no maximum user weight or motor rating. It was $664.05 on Amazon and $699 on WalkingPad’s store, where WalkingPad’s return policy puts pre-paid return shipping at $100 or more for this model.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Brands", item: "https://www.treadmillreviewsusa.com/brands/" },
+        { "@type": "ListItem", position: 3, name: "KingSmith WalkingPad", item: "https://www.treadmillreviewsusa.com/kingsmith-walkingpad/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is KingSmith the same as WalkingPad?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. KingSmith is the company and WalkingPad is its brand of walking pads and folding treadmills. WalkingPad’s own site calls it “KingSmith WalkingPad”, and its app is called KS Fit. On Amazon the brand field reads WALKINGPAD.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Which KingSmith WalkingPad is best?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For most people the WalkingPad Z1, at $265.04 on Amazon on 30 November 2026: it folds in half, has a 47.6-inch belt and walks at 1 to 4 mph. Choose the A1 Pro (300 lb) or R3 (330 lb) if you are heavier, the G1 to jog, and the X25 to run.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much does a KingSmith WalkingPad cost?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On 30 November 2026 WalkingPads on Amazon ran from $265.04 (Z1) to $1,234 (X218). WalkingPad’s own store was dearer on every model we matched, from $279 for the white Z1 to $1,599 for the G5i incline treadmill.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the weight limit on a WalkingPad?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It depends on the model: 220 lb for the C2, 242 lb for the Z1 and Z1R, 265 lb for the R3 Hybrid+, 300 lb for the A1 Pro and X25, and 330 lb for the R3 and MX8, per their listings. Several models, including the G1 and X21, state no limit, so ask before you buy.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the WalkingPad have an incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No WalkingPad sold on Amazon has an incline. WalkingPad’s own store sells two: the Massage Step with a fixed 5% incline at $229 and the G5i treadmill with up to 18% powered incline at $1,599, as of 30 November 2026.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What warranty does WalkingPad give?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A one-year limited warranty on products bought from WalkingPad.com, with free returns and repairs in the first 30 days. After that you pay to ship the pad to WalkingPad’s maintenance centre and it repairs and returns it free within the year.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it cheaper to buy a WalkingPad on Amazon or from WalkingPad.com?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On 30 November 2026 Amazon was cheaper on every model we could match, by $14 to $220. Amazon orders also return under Amazon’s terms, while WalkingPad.com charges $80 or more for a pre-paid return label on most pads.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-11-30",
+      dateModified: "2026-11-30",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 6,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/kingsmith-walkingpad/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/kingsmith-walkingpad/";
+const HUB = SECTIONS.find((s) => s.slug === "brands");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-11-30",
+    modifiedTime: "2026-11-30",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "kingsmith walkingpad",
+      "kingsmith",
+      "king smith walking pad",
+      "kingsmith walking pad",
+      "kingsmith treadmill",
+      "walkingpad models",
+      "walkingpad z1",
+      "walkingpad a1 pro",
+      "walkingpad c2",
+      "walkingpad r3",
+      "walkingpad x21",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Best WalkingPad for Most People: WalkingPad Z1", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/brands/">Brands</a>
+        <span aria-hidden="true">›</span>
+        <span>Brand Guide</span>
+      </nav>
+      <h1 class="ed-title">KingSmith WalkingPad: Every Model, Price and Which to Buy</h1>
+      <p class="ed-dek">
+        KingSmith is the company behind WalkingPad, the fold-in-half walking pad. On Cyber Monday, 30 November 2026, its pads and folding treadmills ran from $265 (Z1) to $1,234 (X218) on Amazon, and Amazon undercut WalkingPad’s own store on every model we could match. For most under-desk walkers the Z1 is the one to buy; heavier walkers should look at the 300 lb A1 Pro or the 330 lb R3. Every WalkingPad carries a one-year warranty.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated November 30, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on the brand’s published specifications and warranty terms, retailer listings and owner reports.</span>
+        </div>
+        <a href="#top-picks" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Some links on this page are affiliate links: we may earn a commission at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#walkingpad-z1"><img src="https://m.media-amazon.com/images/I/31oMu9TYTUL._SL500_.jpg" alt="WalkingPad Z1" width="448" height="500" decoding="async" /></a>
+          <a href="#walkingpad-a1-pro"><img src="https://m.media-amazon.com/images/I/31dc8v9-J3L._SL500_.jpg" alt="WalkingPad A1 Pro" width="500" height="500" decoding="async" /></a>
+          <a href="#walkingpad-c2"><img src="https://m.media-amazon.com/images/I/31WUvcjXp-L._SL500_.jpg" alt="WalkingPad C2" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>WalkingPad Z1 · WalkingPad A1 Pro · WalkingPad C2</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          KingSmith sells its walking pads under one name, WalkingPad, and that is the name on the box, the Amazon brand
+          field and the remote. The range has grown from a single fold-in-half pad into more than twenty machines: flat
+          under-desk pads (Z1, C2, P1, A1 Pro, Z3, R3), "Hybrid" pads with a handle that unlock jogging speeds (Z1R, Z3
+          Hybrid+, R2, R3 Hybrid+, G1), vertical-fold running treadmills (the X series), and a handful of newer machines
+          sold only on WalkingPad’s own store, including the brand’s only incline models. This guide is the hub for all of
+          them: what each model is, what it cost on Amazon and on WalkingPad.com on 30 November 2026, how the figures
+          compare, which ones are worth buying, and where our detailed <a href="/walkingpad-z1-review/" class="text-[#0F62FE] font-medium">WalkingPad Z1 review</a>, <a href="/walkingpad-a1-pro-review/" class="text-[#0F62FE] font-medium">A1 Pro review</a> and <a href="/walkingpad-troubleshooting/" class="text-[#0F62FE] font-medium">WalkingPad troubleshooting guide</a> go deeper. We compared
+          listings, spec sheets and WalkingPad’s store and policy pages; we have not tested a WalkingPad hands-on.
+        </p>
+
+        <section id="top-picks" class="ed-toppicks not-prose">
+          <h2>Our top picks:</h2>
+          <ul>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best WalkingPad for Most People:</span> <a href="#walkingpad-z1">WalkingPad Z1</a></span>
+              <a href={PRODUCTS[0].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best for Heavier Walkers:</span> <a href="#walkingpad-a1-pro">WalkingPad A1 Pro</a></span>
+              <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Most Compact:</span> <a href="#walkingpad-c2">WalkingPad C2</a></span>
+              <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Highest Capacity:</span> <a href="#walkingpad-r3">WalkingPad R3</a></span>
+              <a href={PRODUCTS[3].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best for Walking and Jogging:</span> <a href="#walkingpad-g1">WalkingPad G1</a></span>
+              <a href={PRODUCTS[4].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best WalkingPad for Running:</span> <a href="#walkingpad-x21">WalkingPad X21</a></span>
+              <a href={PRODUCTS[5].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+          </ul>
+        </section>
+
+        <nav class="ed-toc not-prose" aria-label="In this brand guide">
+          <h2>In this brand guide</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#who-is-kingsmith">Who Is KingSmith?</a></li>
+            <li><a href="#lineup">The Lineup</a></li>
+            <li><a href="#picks">The 6 to Buy</a></li>
+            <li><a href="#left-out">Left Out</a></li>
+            <li><a href="#prices">Cyber Monday Prices</a></li>
+            <li><a href="#compare">Specs Compared</a></li>
+            <li><a href="#under-desk">Z1 vs C2 vs A1 Pro</a></li>
+            <li><a href="#incline">Incline</a></li>
+            <li><a href="#hybrids">With a Handle</a></li>
+            <li><a href="#x-series">The X Series</a></li>
+            <li><a href="#controls">FootSense and App</a></li>
+            <li><a href="#warranty">Warranty and Returns</a></li>
+            <li><a href="#problems">Common Problems</a></li>
+            <li><a href="#who-suits">Who It Suits</a></li>
+            <li><a href="#alternatives">Alternatives</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>KingSmith WalkingPad: The Short Answer</h2>
+<p>
+            <strong>KingSmith makes WalkingPad, and for most people the WalkingPad to buy is the Z1, at $265.04 on Amazon
+            on 30 November 2026. Buy the A1 Pro ($402.94) or the R3 ($559.10) if you weigh more than about 240 lb, the G1
+            ($369.05) if you want to jog, and look elsewhere if you want incline: no WalkingPad on Amazon has one.</strong>
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">If you want…</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Buy</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon, 30 Nov 2026</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A pad that folds away under a desk or bed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><a href="/walkingpad-z1-review/" class="text-[#0F62FE] font-medium">WalkingPad Z1</a></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$265.04</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47.6 in. belt, 242 lb, folds in half, the lowest price</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A fold-in-half pad for up to 300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><a href="/walkingpad-a1-pro-review/" class="text-[#0F62FE] font-medium">WalkingPad A1 Pro</a></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$402.94</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb rating; FootSense, remote and app</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The highest capacity under a desk</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad R3 (330 lb)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$559.10</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">330 lb, 17.3 in. wide belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking and light jogging</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad G1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$369.05</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 7.5 mph with a handlebar</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running in a small room</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad X21 or X25</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$664.05 / $799.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold twice and stand upright; X25 does 10 mph and 300 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not a WalkingPad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">See our <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with incline</a></td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three things hold for every model. The warranty is one year. Amazon was cheaper than WalkingPad.com on all
+            fourteen models we could match on Cyber Monday, by between $14 and $220. And WalkingPad’s motor figures are
+            patchy: only a few listings give one, and none says whether it is a continuous or peak rating. If you are
+            choosing between the Z1 and anything else, read our <a href="/walkingpad-z1-review/" class="text-[#0F62FE] font-medium">WalkingPad Z1 review</a> first; it is the model this whole range
+            is measured against.
+          </p>
+        </div>
+
+        <div id="who-is-kingsmith" class="scroll-mt-24">
+          <h2>Who Is KingSmith, and Is It the Same as WalkingPad?</h2>
+<p>
+            <strong>Yes. KingSmith is the maker and WalkingPad is its product brand.</strong> WalkingPad’s own About page
+            opens with “KingSmith WalkingPad” and describes the company as the leader in “patented folding treadmill
+            innovation”, calling WalkingPad “the original” and the “creator of the walking pad category”. Those are the
+            company’s own words, not something we can verify, but the fold-in-half pad is clearly the design the rest of
+            the market copied.
+          </p>
+          <p>
+            You will see the name written several ways in searches: KingSmith, Kingsmith, King Smith. They all mean the
+            same company. On Amazon the brand field reads “WALKINGPAD”, not KingSmith, which is why a search for
+            “KingSmith treadmill” on Amazon returns WalkingPad listings. The KingSmith name survives mostly on WalkingPad’s
+            own store, where one of its rowing machines is still titled “KingSmith WR3L”, and in the KS Fit app (KS for
+            KingSmith) that most WalkingPads pair with.
+          </p>
+          <p>
+            KingSmith now sells more than treadmills. On 30 November 2026 WalkingPad.com also listed TriFold rowing
+            machines, water rowers, exercise bikes, weight benches, a stair stepper, a vibration plate, standing desks and
+            desk-and-pad bundles. Walking pads and folding treadmills are still the core of the range, and they are what
+            this guide covers.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Where WalkingPads are sold in the US</h3>
+          <ul>
+            <li><strong>Amazon US</strong>: most of the range, and on 30 November 2026 the cheaper place to buy every model
+            we could match.</li>
+            <li><strong>WalkingPad.com</strong>: the full range, including several models not on Amazon. It ships free over
+            $100 to the contiguous US only, in a stated 3 to 5 days after up to 48 business hours of processing.</li>
+            <li><strong>DICK’S Sporting Goods</strong>: WalkingPad’s FAQ points US buyers to participating DICK’S stores
+            where “selected models may be available to try or purchase”. It is the only way we found to stand on one
+            before buying.</li>
+          </ul>
+          <p>
+            WalkingPad’s FAQ is careful to say that “prices, product configurations, and warranty terms may vary by sales
+            channel”. In practice that means checking which version of a model a listing describes: the A1 Pro and R3 both
+            come in two weight ratings, and the Z1 and C2 are each sold under more than one Amazon listing.
+          </p>
+        </div>
+
+        <div id="lineup" class="scroll-mt-24">
+          <h2>The KingSmith WalkingPad Lineup in November 2026</h2>
+<p>
+            WalkingPad’s naming looks random until you sort it by what the machine does. The table groups every walking
+            pad and treadmill we found on WalkingPad.com or Amazon US on 30 November 2026 into five families. Prices are
+            the lower of the two where both sold it; the price table further down gives both.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Family</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Models</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What they are</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">From (30 Nov 2026)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Flat under-desk pads</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1, C2, C2 Mini, P1, A1 Pro, Z3, R3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold in half, walking only, 3.75–4 mph, no handle</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$265.04 (Z1, Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hybrid pads</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1R, Z3 Hybrid, Z3 Hybrid+, R2, R3 Hybrid, R3 Hybrid+, H1, MX3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A handle or rails that fold down for desk use and raise for jogging, 5–7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299 (H1, WalkingPad.com)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Compact treadmills</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">G1, G1 Plus, Denise Austin, Denise Austin 2.0, MX8, MX10, WalkingCase</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold-in-half or vertical-fold machines with a handlebar, or (WalkingCase) wheels and a suitcase handle</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$369.05 (G1, Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X series running treadmills</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X21, X214, X25, X25+, X218, Elite Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold twice and stand upright; 7.5–11.5 mph; wider belts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$664.05 (X21, Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Massage Step (5% fixed), G5i (18% powered)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad.com only</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$229 (Massage Step)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things stand out. First, the cheap end of the range is crowded: the Z1, P1, C2, A1 Pro and Z3 are all
+            flat, fold-in-half walking pads within about $140 of each other on Amazon, and the differences between them
+            come down to belt size, weight limit and speed control. Second, the newest models (WalkingCase, Elite Pro,
+            G5i, Massage Step, H1, MX10) are sold only on WalkingPad’s own store, so there is no Amazon listing, no Amazon
+            return window and little independent information on them yet.
+          </p>
+          <p>
+            Older names you may still see on secondhand listings or in old reviews, such as the R1 Pro and the C1, were not
+            on sale as new machines in either place on 30 November 2026, though WalkingPad still sells remotes for them.
+            The MX8, a 330 lb vertical-fold treadmill with handles, was still listed on Amazon but returned no price that
+            day and was not on WalkingPad’s store.
+          </p>
+        </div>
+
+        <div id="picks" class="scroll-mt-24">
+          <h2>The 6 WalkingPads Worth Buying</h2>
+<p>
+            From the full range, these six cover nearly every reason to buy a WalkingPad: a cheap pad that folds away, a
+            higher weight limit, the smallest storage size, the most capacity, jogging speed, and running. Every one was in
+            stock on Amazon on 30 November 2026, and every card’s figures come from its Amazon listing or WalkingPad’s
+            own product page. Models we left out, and why, follow the cards.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="left-out" class="scroll-mt-24">
+          <h2>WalkingPads We Left Out, and Why</h2>
+<p>
+            Several WalkingPads are reasonable machines that simply lose to a sibling on price or figures. None of these
+            is a bad buy, but each has a cheaper or better-specified alternative in the same range.
+          </p>
+          <ul>
+            <li><strong>WalkingPad P1</strong> ($312.55 on Amazon, $349 at WalkingPad): a 16.5-inch-wide belt is its
+            selling point, but its listing gives no weight limit and a 3.75 mph top speed, and it costs about $48 more than
+            the Z1. WalkingPad calls it its “classic” model; its store page dates from 2021.</li>
+            <li><strong>WalkingPad Z3</strong> ($379 on Amazon): a 47.2 by 15.7-inch belt, 1 to 4 mph, eight-layer
+            cushioning and a display tilted 15 degrees so you can read it from a standing desk. WalkingPad’s store sells a
+            “Z3 Just Walk” with the same figures and a 1 HP brushless motor at $599, $220 more than Amazon. The tilted
+            display is nice, but the Z1 does the same job for $114 less.</li>
+            <li><strong>WalkingPad Z1R</strong> ($329 on Amazon, $359 at WalkingPad): a Z1 with a removable handle and a 5
+            mph top speed, at the same 242 lb limit. Worth it only if you want something to hold.</li>
+            <li><strong>WalkingPad R2</strong> ($509 on Amazon, $529 at WalkingPad): folds in half and stands upright, 3.7
+            mph in walking mode and 7.5 mph with the handrail raised. The G1 reaches the same top speed for $140 less.</li>
+            <li><strong>WalkingPad R3 Hybrid+</strong> ($721.65 on Amazon, $759 at WalkingPad): dual side handrails and 7.5
+            mph, but only 265 lb. Good for a walker who wants rails on both sides; expensive for what it is.</li>
+            <li><strong>WalkingPad Z3 Hybrid+</strong> ($594.15 on Amazon, $699 at WalkingPad): 6.5 mph with a fold-down
+            upright handle; its listing gives no weight limit.</li>
+            <li><strong>WalkingPad X214, X25 and X218</strong> ($764, $799 and $1,234 on Amazon): the faster X series
+            models. The X25 is the one to look at if you run: 10 mph, a stated 300 lb and a 19.7-inch belt. The X218 adds
+            11.5 mph and a 55.1 by 20-inch belt with side rails.</li>
+          </ul>
+          <p>
+            One store-only oddity deserves a mention. WalkingPad.com listed the <strong>Elite Pro</strong> at $899 (from
+            $1,499) on Cyber Monday with the same 11.5 mph top speed, the same 55.1 by 20-inch running area and the same
+            300 lb rating as the X218, which cost $1,299 on the same store and $1,234 on Amazon. It adds a 1.75 HP
+            brushless motor rating, NFC phone pairing and a vertical fold to 42.5 by 33 by 11.6 inches. On paper it is the
+            better buy of the two by several hundred dollars; it is new (listed 20 October 2026), so there is no owner
+            record yet.
+          </p>
+        </div>
+
+        <div id="prices" class="scroll-mt-24">
+          <h2>KingSmith WalkingPad Prices on Cyber Monday (30 November 2026)</h2>
+<p>
+            <strong>On Cyber Monday, 30 November 2026, Amazon was cheaper than WalkingPad.com on every WalkingPad we could
+            match, by between $14 (the white Z1) and $220 (the Z3).</strong> The table lists each model with both
+            prices, WalkingPad’s own “compare at” price (the struck-through figure on its store), and the earliest dated
+            price this site holds for the same model. Amazon prices are from Amazon’s product API that day; WalkingPad
+            prices from its store catalogue the same day.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon, 30 Nov 2026</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">WalkingPad.com, 30 Nov 2026</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Store “compare at”</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Earlier dated price</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Verdict</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$265.04 (two listings)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299 grey; $279 white</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$329</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299 at WalkingPad, 28 Oct; $265.04 on Amazon, 27 Nov</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Good price, unchanged since Black Friday</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">P1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$312.55</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$349</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None recorded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cannot tell</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1R</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$329.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$359</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None recorded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cannot tell</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">C2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$362.57</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$379 (C2 Mini $399)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$429 at WalkingPad, 28 Oct; $362.57 on Amazon, 27 Nov</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$66 under October; unchanged since Black Friday</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">G1 / G1 Plus</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$369.05 / $379.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None recorded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cannot tell</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z3 (Just Walk)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$379.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$699</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None recorded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon $220 cheaper</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A1 Pro (300 lb)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$402.94</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$449</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$699</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$449 at WalkingPad, 27 Nov</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon $46 under the store</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$509.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$529</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None recorded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cannot tell</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R3 (330 lb)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$559.10</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599 (265 lb: $549, sold out)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$849</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None recorded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cannot tell</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z3 Hybrid+</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$594.15</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$699</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None recorded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon $105 cheaper</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X21</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$664.05</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$699</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$999</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None recorded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cannot tell</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R3 Hybrid+</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$721.65</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$759</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$999</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799 at WalkingPad, 28 Oct; $721.65 on Amazon, 27 Nov</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$77 under October; unchanged since Black Friday</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X214</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$764.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None recorded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cannot tell</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X25</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,399</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None recorded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon $100 cheaper</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X218</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,234.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,299</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None recorded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cannot tell</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MX8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No price returned</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399 at WalkingPad, 27 Nov</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not buyable at a stated price</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read the “compare at” column with care. WalkingPad’s store shows every treadmill against a higher struck-through
+            price, so the C2 looks $220 off and the A1 Pro $250 off. Our own records are the better test: the C2 was $429
+            on WalkingPad’s store on 28 October and the R3 Hybrid+ $799, so their Cyber Monday prices are real cuts of $50
+            to $77 there, and Amazon goes a little lower. The Z1, C2 and R3 Hybrid+ were at exactly the same Amazon price
+            on 27 and 30 November, which suggests these are event prices that held through the long weekend rather than
+            one-day flashes.
+          </p>
+          <p>
+            Store-only models on 30 November 2026: the Massage Step with a 5% incline at $229 (from $399), the H1 2-in-1 at
+            $299 (from $499), the Denise Austin at $399 and Denise Austin 2.0 at $429, the WalkingCase at $479 (from $799),
+            the MX3 at $599 (from $999), the MX10 at $899, the Elite Pro at $899 (from $1,499), the X25+ at $1,299 and the
+            G5i incline treadmill at $1,599 (from $1,899). For how these compare with other brands’ pads after the sales,
+            see our <a href="/new-year-walking-pad-deals/" class="text-[#0F62FE] font-medium">New Year walking pad deals</a> targets and the <a href="/cyber-monday-walking-pad-deals/" class="text-[#0F62FE] font-medium">Cyber Monday walking pad deals</a> page.
+          </p>
+        </div>
+
+        <div id="compare" class="scroll-mt-24">
+          <h2>WalkingPad Models Compared: Speed, Capacity, Belt and Fold</h2>
+<p>
+            The table sets the main WalkingPads side by side on the figures that decide most purchases. Every figure is as
+            the Amazon listing or WalkingPad’s product page states it on 30 November 2026; “not stated” means neither
+            source gives it, not that the figure is low.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[700px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt / running area</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fold</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Handle</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Motor (as stated)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">242 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47.6 in. long</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Half, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brushless; no figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">C2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">220 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Half, flat (5.4 in.)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.0 HP</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">P1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–3.75 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.5 in. wide</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Half, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A1 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–3.75 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47 in. long</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Half, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brushless; no figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47.2 x 15.7 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Half, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 HP (WalkingPad, Z3 Just Walk)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R3 (330 lb)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">330 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47.2 x 17.3 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Half, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1R</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">242 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Half, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Removable bar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brushless; no figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">G1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47 x 17 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Half, bar lowers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handlebar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brushless; no figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R3 Hybrid+</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 mph desk / 7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47.2 x 17.3 in. (WalkingPad, MX3)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Half, stands upright</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Side rails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X21</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18.1 x 47.6 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Twice, stands upright</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X25</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19.7 in. wide</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Twice, stands upright</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X218</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 11.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">55.1 x 20 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Twice, stands upright</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Side rails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brushless; no figure</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The pattern is clear enough to guide a choice. Under a desk, every WalkingPad tops out at 3.75 to 4 mph, so the
+            choice between flat pads is about belt, weight limit and storage. Above 4 mph you need a handle (Z1R, G1, the
+            Hybrids) or an X series treadmill. Weight limits are only stated on about half the range; where a listing is
+            silent, ask the seller in writing before buying, because the limit is the single figure most likely to decide
+            how long a pad lasts. Our <a href="/best-walking-pads-for-heavy-people/" class="text-[#0F62FE] font-medium">best walking pads for
+            heavy people</a> list covers pads rated for more than 300 lb.
+          </p>
+          <p>
+            Motor ratings are WalkingPad’s weak spot. The C2 says 2.0 HP; the Z3 Just Walk 1 HP; the X25+ 1.5 HP; the Elite
+            Pro 1.75 HP; the MX10 3 HP; the G5i 4.5 HP. None says whether the figure is continuous or peak, and most models
+            give no figure at all. Our <a href="/walkingpad-z1-review/" class="text-[#0F62FE] font-medium">Z1 review</a> sets out how far the
+            published figures for that one model disagree; the safe reading is that a WalkingPad motor is sized for walking
+            at a desk, not for long runs at the top of its speed range.
+          </p>
+        </div>
+
+        <div id="under-desk" class="scroll-mt-24">
+          <h2>Z1, C2, P1 or A1 Pro: Which Under-Desk WalkingPad?</h2>
+<p>
+            <strong>Buy the Z1 unless you weigh more than about 240 lb (then the A1 Pro) or want a colour (then the
+            C2).</strong> These four are the pads most “KingSmith walking pad” searches are really about, and they are
+            more alike than their prices suggest: all fold in half, all walk at up to about 4 mph, all slide under a bed,
+            and all carry one year of warranty.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4"></th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Z1</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">C2</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">P1</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">A1 Pro</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, 30 Nov 2026</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$265.04</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$362.57</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$312.55</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$402.94</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Top speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.75 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.75 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">242 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">220 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47.6 in. long</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.5 in. wide</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47 in. long</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Height / weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.1 in. deck; about 50 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.4 in. folded; 55 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed control</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Remote (WalkingPad)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Remote, app, FootSense</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Remote, FootSense, app</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Remote, app, FootSense</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pre-paid return shipping (WalkingPad.com)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$80 or more</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$80 or more</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$80 or more</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>The Z1</strong> wins on price and belt length. At 47.6 inches it has the longest belt of the four on the
+            listings, which matters more than it sounds: a short belt is what makes tall walkers shorten their stride at a
+            desk. It is also the lightest and slimmest. Its limits are the 242 lb rating and the lack of a published motor
+            figure. Our <a href="/walkingpad-z1-review/" class="text-[#0F62FE] font-medium">full WalkingPad Z1 review</a> goes through its
+            confirmed, conflicting and claimed specifications one by one, with the folding, remote and app details, and
+            is the page to read before you buy one.
+          </p>
+          <p>
+            <strong>The A1 Pro</strong> is the Z1 for heavier walkers. Its 300 lb rating is the reason to pay about $138
+            more; its slower 3.75 mph top speed rarely matters at a desk. It has been on sale since 2020, so it has the
+            longest owner record in the range. The <a href="/walkingpad-a1-pro-review/" class="text-[#0F62FE] font-medium">A1 Pro review</a> explains the 230 lb and 300 lb versions, which share a name, and how to tell which one a listing is.
+          </p>
+          <p>
+            <strong>The C2</strong> is the WalkingPad with a personality: five colours, rounded edges, and FootSense, which
+            speeds the belt up when you walk towards the front and slows it when you drift back. It costs more than the Z1
+            and carries less, so buy it for the design or the colour, not the figures.
+          </p>
+          <p>
+            <strong>The P1</strong> is the oldest of the four and the only one whose listing gives a belt width, 16.5
+            inches. If drifting sideways off a narrow belt is your worry, it is worth a look, but it costs more than the Z1
+            and its listing gives no weight limit. For a wider deck with a stated limit, the R3 (17.3 inches, 330 lb) is
+            the better WalkingPad, and our <a href="/best-wide-walking-pads/" class="text-[#0F62FE] font-medium">best wide walking pads</a> compares other brands.
+          </p>
+        </div>
+
+        <div id="incline" class="scroll-mt-24">
+          <h2>Does KingSmith Make a WalkingPad With Incline?</h2>
+<p>
+            <strong>Only two, and neither is on Amazon: the Massage Step with a fixed 5% incline ($229) and the G5i
+            treadmill with 18% powered incline ($1,599), both sold only on WalkingPad.com on 30 November 2026.</strong> Every WalkingPad on Amazon is flat. If incline is why you are shopping, start with our <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with incline</a>, which ranks the
+            pads that have it by how steep they really go; that is where most incline shoppers end up, and for good reason.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The WalkingPad Massage Step (5% fixed)</h3>
+          <p>
+            WalkingPad describes it as a two-sided machine: one side is an under-desk walking pad with a built-in 5% manual
+            incline, 0.6 to 4 mph by remote and a 265 lb rating; flip it over and the other side is a shiatsu-style foot
+            massager. It arrives assembled, with transport wheels. It was $229 (from $399) on WalkingPad’s store on Cyber
+            Monday. A fixed 5% is a gentle slope, roughly the grade of a modest hill, and you cannot walk it flat. The store
+            page gives no belt size or motor figure.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The WalkingPad G5i (18% powered)</h3>
+          <p>
+            The G5i is a full folding incline treadmill, not a pad: 25 incline levels up to 18%, 1 to 10 mph, a 4.5 HP
+            brushless motor, a 300 lb rating and a 51.2 by 19.7-inch running area, per WalkingPad. It folds flat or stores
+            upright on wheels. At $1,599 (from $1,899) it competes with established folding incline treadmills rather than
+            walking pads, and it was listed only in June 2026, so independent evidence is thin.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Incline pads on Amazon instead</h3>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pad</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon, 30 Nov 2026</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MERACH NovaWalk W50</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$256.49</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 4 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UREVO Strol 2E Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$161.49</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–4 mph (6.2 mph handle up)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UREVO CyberPad for Office</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$349.25</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in bullets</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cybergoing T10</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$141.77</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7% fixed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–4 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad Z1 (for scale)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$265.04</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">242 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–4 mph</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The comparison is stark. For about the price of a flat Z1, the MERACH W50 adds a powered 12% incline and a 400
+            lb rating, and the UREVO Strol 2E Pro does 12% for $104 less. What WalkingPad offers in exchange is the
+            fold-in-half design and a longer record. If you want both a slope and the ability to tuck the pad away, read
+            the <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">incline roundup</a> for how each of these folds or
+            stores, and our <a href="/merach-treadmills/" class="text-[#0F62FE] font-medium">MERACH</a> and <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium">UREVO</a> brand guides for their warranties.
+          </p>
+        </div>
+
+        <div id="hybrids" class="scroll-mt-24">
+          <h2>WalkingPads With a Handle: Z1R, G1, R2 and the Hybrids</h2>
+<p>
+            WalkingPad’s answer to “can I jog on it?” is a handle. On every flat pad the top speed is capped at about 4
+            mph; on the Hybrid models raising the handle or rails unlocks a higher speed, and lowering it caps the pad back
+            to desk speed. WalkingPad presents this as a safety feature, and it is a sensible one: jogging on a pad with
+            nothing to hold is how people fall off.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon, 30 Nov 2026</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Handle</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Desk speed / top speed</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Storage</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1R</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$329.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Removable bar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">242 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folds in half</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">G1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$369.05</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handlebar, lowers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folds in half</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$509.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handrail, raises</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.7 / 7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folds in half, stands upright</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z3 Hybrid+</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$594.15</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Upright handle, folds</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 6.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folds, slides under furniture</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R3 Hybrid+</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$721.65</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dual side rails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 / 7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Double fold, stands upright</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">H1 (WalkingPad.com)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299 at WalkingPad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold-down handrail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">243 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handrail folds</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The G1 is the value pick: it reaches the same 7.5 mph as the R2 and R3 Hybrid+ for $140 to $350 less. What it
+            lacks is a stated weight limit and a page on WalkingPad’s own store. The R3 Hybrid+ is the one for walkers who
+            want support on both sides, such as older users; WalkingPad’s listing mentions seniors and rehab users
+            specifically. Our <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium">best walking pads with handrail</a> compares these against other brands, and <a href="/can-you-run-on-a-walking-pad/" class="text-[#0F62FE] font-medium">can you run on a walking pad</a> explains where a pad stops
+            being safe for running.
+          </p>
+          <p>
+            The H1 is worth knowing about because it is the cheapest WalkingPad with a handle at $299 (from $499), but it is
+            on WalkingPad’s store only, with a 15.4 by 39.4-inch walking area that is shorter than any of the Amazon pads.
+            The MX3, described by WalkingPad as an upgraded R3 Hybrid+ with a 47.2 by 17.3-inch running area and 7.5 mph,
+            was $599 there, about $123 less than the R3 Hybrid+ on Amazon.
+          </p>
+        </div>
+
+        <div id="x-series" class="scroll-mt-24">
+          <h2>The X Series: WalkingPad Treadmills for Running</h2>
+<p>
+            The X series is where WalkingPad stops being a walking pad. These are treadmills with a running deck that folds
+            in two steps and then stands on end, so the stored footprint is a few square feet against a wall. WalkingPad
+            calls the fold “tri-fold technology”. All four on Amazon use a rotary dial for speed rather than a remote.
+          </p>
+          <ul>
+            <li><strong>X21</strong> ($664.05 on Amazon): 7.5 mph, an 18.1 by 47.6-inch belt and a 3.78-inch deck. The
+            entry model, for jogging rather than running.</li>
+            <li><strong>X214</strong> ($764): 8.5 mph and foldable side handrails.</li>
+            <li><strong>X25</strong> ($799): 10 mph, a stated 300 lb and a 19.7-inch belt. The X series model we would look
+            at first for running. WalkingPad’s store sells it at $899 and a related X25+ (1.5 HP, 300 lb, folds to 9.6 by
+            30.4 by 41.5 inches) at $1,299.</li>
+            <li><strong>X218</strong> ($1,234): 11.5 mph, 300 lb, a 55.1 by 20-inch running surface and dual side handrails.
+            The flagship on Amazon.</li>
+          </ul>
+          <p>
+            The X series sells on space rather than specification. A 47.6-inch belt on the X21 is short for running; most
+            running treadmills have 55 to 60 inches, which only the X218 and the store-only Elite Pro reach. The stated
+            motor ratings that exist (1.5 HP on the X25+, 1.75 HP on the Elite Pro) are modest for running. For a buyer who
+            mainly runs, a conventional folding treadmill from our <a href="/best-folding-treadmills/" class="text-[#0F62FE] font-medium">best folding treadmills</a> list will usually give a longer
+            deck and a longer motor warranty for the money; the X series makes sense when the treadmill must disappear
+            against a wall every day. Our <a href="/walking-pad-vs-folding-treadmill/" class="text-[#0F62FE] font-medium">walking pad vs folding
+            treadmill</a> guide sets out that trade-off.
+          </p>
+        </div>
+
+        <div id="controls" class="scroll-mt-24">
+          <h2>FootSense, the Remote and the KS Fit App</h2>
+<p>
+            WalkingPad’s distinctive feature after the fold is <strong>FootSense</strong>. WalkingPad describes it as
+            sensors that detect where you are on the belt: step forward to speed up, stay in the middle to hold the pace,
+            drift back to slow down. It is a setting called Automatic Mode; Manual Mode uses the remote. WalkingPad’s own
+            note on the C2 says it “works best on hard surfaces”, so a pad on thick carpet may behave less predictably.
+          </p>
+          <p>
+            Which control a model has varies, and the listings are the place to check:
+          </p>
+          <ul>
+            <li><strong>Remote</strong>: the flat pads and most Hybrids. WalkingPad sells replacement remotes for $20 in
+            three versions (C2/A1 Pro/R1 Pro, P1/C1, Z1/R2), so a remote from one model will not necessarily pair with
+            another.</li>
+            <li><strong>FootSense</strong>: the A1 Pro, C2, P1, R3 and WalkingCase, per WalkingPad and the listings.</li>
+            <li><strong>Rotary dial</strong>: the G1 and the X series, which WalkingPad calls SpeedDial.</li>
+            <li><strong>KS Fit app</strong>: most models, for recording time, speed, distance and calories, and on the X25+
+            and Elite Pro for training programmes.</li>
+          </ul>
+          <p>
+            None of this needs a subscription. If you want a pad that connects to other apps, our <a href="/best-walking-pads-with-app/" class="text-[#0F62FE] font-medium">best walking pads with app</a> compares the options, and the <a href="/walkingpad-troubleshooting/" class="text-[#0F62FE] font-medium">WalkingPad troubleshooting guide</a> covers remote pairing
+            and app connection problems step by step.
+          </p>
+        </div>
+
+        <div id="warranty" class="scroll-mt-24">
+          <h2>KingSmith WalkingPad Warranty and Returns</h2>
+<p>
+            <strong>Every WalkingPad bought from WalkingPad.com has a one-year limited warranty, and WalkingPad accepts
+            returns within 30 days of delivery, but you pay return shipping on a change-of-mind return: $80 or more for the
+            C2, P1 and A1 Pro, and $100 or more for the X21 and R2.</strong> These are the terms on WalkingPad’s refund
+            policy and FAQ on 30 November 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Term</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">WalkingPad.com (30 Nov 2026)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it means for you</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One-year limited warranty on products bought directly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Short; most rival pads also give one year</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">First 30 days</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Complimentary returns and repairs” within 30 days of delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A fault in the first month costs you nothing to fix</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">After 30 days, within a year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">You ship it to the maintenance centre; WalkingPad repairs and returns it free</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">You pay one-way shipping on a 50–60 lb box</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Change-of-mind return</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Within 30 days, original packaging; shipping charges not refunded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Keep the box until you are sure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pre-paid return label</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$80+ (C1, P1, C2, A1 Pro); $100+ (X21, R1 Pro, R2)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A return can wipe out most of a Cyber Monday saving</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bought elsewhere</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Return to the retailer you bought from</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon’s own return terms apply to Amazon orders</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two practical points follow. First, because Amazon was cheaper on every model on 30 November 2026, and an
+            Amazon order is returned under Amazon’s terms rather than WalkingPad’s, buying on Amazon is the lower-risk way
+            to buy most WalkingPads. Second, WalkingPad’s FAQ says warranty terms “may vary by sales channel”, so if you buy
+            on Amazon, check the listing’s warranty wording too. The Z1 listing and WalkingPad agree on one year, as our <a href="/walkingpad-z1-review/" class="text-[#0F62FE] font-medium">Z1 review</a> records.
+          </p>
+          <p>
+            WalkingPad also sells an optional extended warranty through a third party, SureBright, at $124.99 to $174.99
+            depending on the product, and a separate “Worry-Free Purchase” shipping protection at checkout. The FAQ is
+            explicit that the shipping protection covers loss, damage or delay in transit and is not a product warranty.
+            For how one year compares across brands, see our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a>.
+          </p>
+        </div>
+
+        <div id="problems" class="scroll-mt-24">
+          <h2>Common WalkingPad Problems and Where to Fix Them</h2>
+<p>
+            Most WalkingPad problems fall into a few groups, and each has its own guide on this site. Before contacting
+            WalkingPad, work through the one that matches what you see; a reset or a belt adjustment fixes a large share of
+            them.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What you see</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Likely cause</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where to start</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E01 to E11 on the display</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A fault code; many clear after 10 minutes unplugged</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><a href="/walkingpad-troubleshooting/" class="text-[#0F62FE] font-medium">WalkingPad troubleshooting</a></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SAFE, Press or Rest</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Safety key out, start prompt, or the pad wants to cool down</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><a href="/walkingpad-troubleshooting/" class="text-[#0F62FE] font-medium">WalkingPad troubleshooting</a></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Remote does nothing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Battery, or the remote has unpaired</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><a href="/walkingpad-troubleshooting/" class="text-[#0F62FE] font-medium">WalkingPad troubleshooting</a></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt drifts or slips</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt tension or tracking</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><a href="/walking-pad-belt-slipping/" class="text-[#0F62FE] font-medium">walking pad belt slipping</a></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Squeaks, clicks or hums</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lubrication, belt or rollers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><a href="/walking-pad-making-noise/" class="text-[#0F62FE] font-medium">walking pad making noise</a></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stops after a long session</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Run-time limit or overheating</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><a href="/walking-pad-overheating/" class="text-[#0F62FE] font-medium">walking pad overheating</a></td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Regular lubrication is the maintenance step that matters most on any pad; our guide on <a href="/how-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how to lubricate a walking pad</a> covers how often and
+            with what. For parts, WalkingPad’s FAQ says to contact customer service; its store sells remotes ($20), a power
+            cord ($25), a safety key ($15, out of stock on 30 November 2026) and a detachable handrail ($129).
+          </p>
+        </div>
+
+        <div id="who-suits" class="scroll-mt-24">
+          <h2>Who Should Buy a KingSmith WalkingPad, and Who Should Not</h2>
+<p>
+            <strong>A WalkingPad suits someone who walks slowly at a desk most days, weighs comfortably under the model’s
+            limit, and needs the machine out of sight afterwards.</strong> That is the job it was designed for, and the
+            fold-in-half Z1, C2 and A1 Pro still do it as compactly as anything on the market.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Good fit</h3>
+          <ul>
+            <li>Remote workers who want 5,000 to 10,000 extra steps a day under a standing desk: the Z1, or the A1 Pro if
+            you are heavier. Our <a href="/standing-desk-height-for-walking-pad/" class="text-[#0F62FE] font-medium">standing desk height guide</a> covers setting the desk.</li>
+            <li>Small flats where the pad must slide under a bed or sofa: any fold-in-half model; the C2 is the smallest
+            folded.</li>
+            <li>People who want to walk and occasionally jog: the G1, or the R3 Hybrid+ if you want rails on both sides.</li>
+            <li>Runners with no room for a treadmill: the X25, which stands upright against a wall.</li>
+          </ul>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Poor fit</h3>
+          <ul>
+            <li>Anyone who wants incline: no WalkingPad on Amazon has it. Go to our <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with incline</a>.</li>
+            <li>Walkers over 300 lb: only the R3 and the MX8 are rated to 330 lb. Other brands go to 400 lb.</li>
+            <li>Buyers who want a long warranty: one year is the norm for pads, but it is still one year.</li>
+            <li>Price-first shoppers: a flat Z1 at $265 costs about $100 more than a 12% incline UREVO Strol 2E Pro on the
+            same day. You pay for the fold and the name.</li>
+          </ul>
+          <p>
+            If you are unsure whether a pad is right at all, our <a href="/walking-pad-buying-guide/" class="text-[#0F62FE] font-medium">walking pad buying guide</a> and <a href="/how-much-does-a-walking-pad-cost/" class="text-[#0F62FE] font-medium">how much a walking pad costs</a> set out the trade-offs
+            across every price band.
+          </p>
+        </div>
+
+        <div id="alternatives" class="scroll-mt-24">
+          <h2>KingSmith WalkingPad vs UREVO, MERACH and Cybergoing</h2>
+<p>
+            WalkingPad’s rivals on Amazon are mostly cheaper, often heavier-rated and frequently inclined. What they do not
+            usually do is fold in half. The table compares the Z1 with the pads it is most often cross-shopped against, at
+            Amazon prices on 30 November 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pad</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon, 30 Nov 2026</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Folds in half?</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Warranty</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad Z1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$265.04</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">242 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad A1 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$402.94</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MERACH NovaWalk W50</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$256.49</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">See our MERACH guide</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UREVO Strol 2E Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$161.49</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handle folds; deck does not fold in half</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">See our UREVO guide</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cybergoing T10</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$141.77</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7% fixed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 months (listing)</td></tr>
+            </tbody>
+          </table></div>
+          <ul>
+            <li><strong>Against UREVO</strong>, WalkingPad wins on the fold and loses on price and incline. Our <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium">UREVO guide</a> covers its range and its inconsistent warranty
+            wording.</li>
+            <li><strong>Against MERACH</strong>, the W50 is the stronger machine on paper for the same money as a Z1: 12%
+            powered incline and 400 lb. See <a href="/merach-treadmills/" class="text-[#0F62FE] font-medium">MERACH treadmills</a>.</li>
+            <li><strong>Against Cybergoing</strong>, the T10 is about $123 cheaper with a 7% slope and 300 lb, from a very
+            new brand. See our <a href="/cybergoing-walking-pad/" class="text-[#0F62FE] font-medium">Cybergoing walking pad review</a>.</li>
+          </ul>
+          <p>
+            If you are not set on WalkingPad, our <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium">best walking pads</a> roundup
+            ranks the whole field, and <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with
+            incline</a> covers the sloped pads WalkingPad does not sell on Amazon. If you are set on WalkingPad, start with
+            the <a href="/walkingpad-z1-review/" class="text-[#0F62FE] font-medium">WalkingPad Z1 review</a>.
+          </p>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>4 Mistakes People Make Buying a KingSmith WalkingPad</h2>
+          <p>WalkingPad’s range is large and its names are similar, so most buying mistakes come from mixing models up or trusting the wrong number.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Buying the wrong version of the same name</h3>
+              <p>The A1 Pro and the R3 each come in two weight ratings, and the R3 and R3 Hybrid+ are different machines. Check the capacity in the listing title or bullets, not just the model name.</p>
+            </li>
+            <li>
+              <h3>Reading the “compare at” price as the saving</h3>
+              <p>WalkingPad’s store shows every model against a higher struck-through price. Compare with a dated earlier price instead: the C2 was $429 there on 28 October and $379 on 30 November, a $50 cut, not the $220 the store implies.</p>
+            </li>
+            <li>
+              <h3>Expecting incline or running speed from a flat pad</h3>
+              <p>Flat WalkingPads stop at 3.75 to 4 mph and none on Amazon inclines. If you want either, buy a Hybrid or X series model, or an incline pad from another brand.</p>
+            </li>
+            <li>
+              <h3>Buying direct without pricing the return</h3>
+              <p>WalkingPad.com charges $80 or more for a pre-paid return label on the C2, P1 and A1 Pro, and $100 or more on the X21 and R2. If you are unsure, buy on Amazon, which was also cheaper on Cyber Monday.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Our verdict on the brand</h2>
+          <p>
+            <strong class="text-white">KingSmith’s WalkingPad is still the walking pad to buy if folding it away matters most,
+          and the Z1 at $265.04 on Amazon is the one to buy.</strong> Heavier walkers should pay for the A1 Pro (300 lb) or R3
+          (330 lb); joggers should look at the G1; runners short of space at the X25. Every model carries one year of
+          warranty, and on Cyber Monday 2026 Amazon was cheaper than WalkingPad’s own store on every model we matched.
+          </p>
+          <p>
+            If you want incline, a WalkingPad is the wrong place to start: see our <a href="/best-walking-pads-with-incline/" class="text-[#5AA9FF] font-bold no-underline">best walking pads with incline</a>.
+          If you have settled on a WalkingPad, read the <a href="/walkingpad-z1-review/" class="text-[#5AA9FF] font-bold no-underline">WalkingPad Z1 review</a> before you order.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/walkingpad-z1-review/">WalkingPad Z1 Review</a></li>
+            <li><a href="/best-walking-pads-with-incline/">Best Walking Pads With Incline</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Is KingSmith the same as WalkingPad?</h3></summary>
+            <p class="faq-a">
+              Yes. KingSmith is the company and WalkingPad is its brand of walking pads and folding treadmills. WalkingPad’s own site calls it “KingSmith WalkingPad”, and its app is called KS Fit. On Amazon the brand field reads WALKINGPAD.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Which KingSmith WalkingPad is best?</h3></summary>
+            <p class="faq-a">
+              For most people the WalkingPad Z1, at $265.04 on Amazon on 30 November 2026: it folds in half, has a 47.6-inch belt and walks at 1 to 4 mph. Choose the A1 Pro (300 lb) or R3 (330 lb) if you are heavier, the G1 to jog, and the X25 to run.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much does a KingSmith WalkingPad cost?</h3></summary>
+            <p class="faq-a">
+              On 30 November 2026 WalkingPads on Amazon ran from $265.04 (Z1) to $1,234 (X218). WalkingPad’s own store was dearer on every model we matched, from $279 for the white Z1 to $1,599 for the G5i incline treadmill.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the weight limit on a WalkingPad?</h3></summary>
+            <p class="faq-a">
+              It depends on the model: 220 lb for the C2, 242 lb for the Z1 and Z1R, 265 lb for the R3 Hybrid+, 300 lb for the A1 Pro and X25, and 330 lb for the R3 and MX8, per their listings. Several models, including the G1 and X21, state no limit, so ask before you buy.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the WalkingPad have an incline?</h3></summary>
+            <p class="faq-a">
+              No WalkingPad sold on Amazon has an incline. WalkingPad’s own store sells two: the Massage Step with a fixed 5% incline at $229 and the G5i treadmill with up to 18% powered incline at $1,599, as of 30 November 2026.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What warranty does WalkingPad give?</h3></summary>
+            <p class="faq-a">
+              A one-year limited warranty on products bought from WalkingPad.com, with free returns and repairs in the first 30 days. After that you pay to ship the pad to WalkingPad’s maintenance centre and it repairs and returns it free within the year.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is it cheaper to buy a WalkingPad on Amazon or from WalkingPad.com?</h3></summary>
+            <p class="faq-a">
+              On 30 November 2026 Amazon was cheaper on every model we could match, by $14 to $220. Amazon orders also return under Amazon’s terms, while WalkingPad.com charges $80 or more for a pre-paid return label on most pads.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Brands">
+          <h2 class="section-title">More in Brands</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/brands/" class="btn-ghost">See all Brands</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related WalkingPad and Walking Pad Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/walkingpad-z1-review/" class="card">
+            <div class="c-kicker">Review</div>
+            <div class="c-title">WalkingPad Z1 Review</div>
+            <p class="c-blurb">The WalkingPad most people should buy, specification by specification.</p>
+          </a>
+          <a href="/best-walking-pads-with-incline/" class="card">
+            <div class="c-kicker">Roundup</div>
+            <div class="c-title">Best Walking Pads With Incline</div>
+            <p class="c-blurb">The sloped pads WalkingPad does not sell on Amazon, ranked by grade.</p>
+          </a>
+          <a href="/walkingpad-a1-pro-review/" class="card">
+            <div class="c-kicker">Review</div>
+            <div class="c-title">WalkingPad A1 Pro Review</div>
+            <p class="c-blurb">The 300 lb fold-in-half pad and its two versions.</p>
+          </a>
+          <a href="/walkingpad-troubleshooting/" class="card">
+            <div class="c-kicker">Fix</div>
+            <div class="c-title">WalkingPad Troubleshooting</div>
+            <p class="c-blurb">Error codes E01 to E11, SAFE, Rest and remote pairing.</p>
+          </a>
+          <a href="/urevo-treadmills/" class="card">
+            <div class="c-kicker">Brand Guide</div>
+            <div class="c-title">UREVO Treadmills</div>
+            <p class="c-blurb">WalkingPad’s biggest rival on Amazon, read the same way.</p>
+          </a>
+          <a href="/best-walking-pads/" class="card">
+            <div class="c-kicker">Roundup</div>
+            <div class="c-title">Best Walking Pads</div>
+            <p class="c-blurb">Where WalkingPad sits against the whole field.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

@@ -1664,6 +1664,20 @@ export const SECTIONS: Section[] = [
             url: '/yesoul-treadmills/',
           },
           {
+            title: 'KingSmith WalkingPad',
+            description:
+              'Every WalkingPad model with 30 Nov Amazon and store prices: Z1, C2, A1 Pro, R3, G1 and X21, which suits a desk and which carries 300 lb or more.',
+            badge: 'WalkingPad',
+            url: '/kingsmith-walkingpad/',
+          },
+          {
+            title: 'Yagud Walking Pads',
+            description:
+              'Four Yagud pads from $93 to $339 checked against their listings, the gaps in their specs and the rivals that match them on paper.',
+            badge: 'Yagud',
+            url: '/yagud-walking-pad/',
+          },
+          {
             title: 'AJOOSOS 2-in-1 Treadmill',
             description:
               'A scooter brand\'s Amazon walking pad we could not verify: what the listing says, how to check it, and checked 2-in-1 alternatives.',
