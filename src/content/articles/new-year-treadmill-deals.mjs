@@ -410,6 +410,12 @@ export default {
       blurb: 'More budget machines if your target is under $500.',
       url: '/best-treadmills-under-500/',
     },
+    {
+      kicker: 'Deals',
+      title: 'New Year Walking Pad Deals',
+      blurb: 'The pad prices January sales must beat.',
+      url: '/new-year-walking-pad-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">These are the prices a New Year deal has to beat.</strong> On or before 30 November 2026

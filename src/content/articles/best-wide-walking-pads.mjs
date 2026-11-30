@@ -612,6 +612,12 @@ export default {
       blurb: 'Six pads with dated prices against their price history.',
       url: '/cyber-monday-walking-pad-deals/',
     },
+    {
+      kicker: 'Deals',
+      title: 'New Year Walking Pad Deals',
+      blurb: 'The pad prices January sales must beat.',
+      url: '/new-year-walking-pad-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">The Jogwell 18-inch pad is the best wide walking pad for most

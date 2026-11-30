@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   h1: ['How Much Does', 'a Walking Pad Cost?'],
   standfirst: `Most walking pads cost between about $130 and $450, and pads with incline, a handrail or a fold-up running mode stretch the range to roughly $800. Here is what each type costs today, what the extra money buys, and what you will spend after checkout.`,
   ctas: [
@@ -482,6 +482,12 @@ export default {
       title: 'How Much Does a Treadmill Desk Cost?',
       blurb: 'Pad plus desk, or an integrated treadmill desk.',
       url: '/how-much-does-a-treadmill-desk-cost/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'New Year Walking Pad Deals',
+      blurb: 'The pad prices January sales must beat.',
+      url: '/new-year-walking-pad-deals/',
     },
   ],
   bottomLine: [

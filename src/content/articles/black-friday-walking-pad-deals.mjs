@@ -567,6 +567,12 @@ export default {
       blurb: 'The prices January sales must beat.',
       url: '/new-year-treadmill-deals/',
     },
+    {
+      kicker: 'Deals',
+      title: 'New Year Walking Pad Deals',
+      blurb: 'The pad prices January sales must beat.',
+      url: '/new-year-walking-pad-deals/',
+    },
   ],
   bottomLine: [
     `Walking pads are discounted so often that a Black Friday badge tells you very little. The

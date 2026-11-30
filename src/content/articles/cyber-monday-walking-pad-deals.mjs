@@ -481,6 +481,12 @@ export default {
       blurb: 'The prices January sales must beat.',
       url: '/new-year-treadmill-deals/',
     },
+    {
+      kicker: 'Deals',
+      title: 'New Year Walking Pad Deals',
+      blurb: 'The pad prices January sales must beat.',
+      url: '/new-year-walking-pad-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Three of six pads were already at a real-deal price on Black Friday.</strong> On 27 November

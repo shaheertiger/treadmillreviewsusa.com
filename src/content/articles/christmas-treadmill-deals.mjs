@@ -461,6 +461,12 @@ export default {
       blurb: 'The prices January sales must beat.',
       url: '/new-year-treadmill-deals/',
     },
+    {
+      kicker: 'Deals',
+      title: 'New Year Walking Pad Deals',
+      blurb: 'The pad prices January sales must beat.',
+      url: '/new-year-walking-pad-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">These are the prices a Christmas deal has to beat.</strong> On 28 November 2026 the UREVO
