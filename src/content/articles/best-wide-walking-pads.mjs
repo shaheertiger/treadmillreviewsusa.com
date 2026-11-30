@@ -191,9 +191,9 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Our picks are in bold. Three things stand out. First, the jump from 16 to 18 inches costs about
-            $150 to $200 at the same capacity: a 16-inch, 350 lb pad was about $130 to $250, and the cheapest
-            18-inch pads with a 350 lb or higher rating were $444 to $464. Second, the 18-inch pads under $400
+            Our picks are in bold. Three things stand out. First, the jump from 16 to 18 inches is not cheap: a 16-inch pad
+            rated for 350 lb was $130 to $250, while the cheapest 18-inch pads rated for 350 lb or more were
+            $444 to $464, roughly $200 to $300 more. Second, the 18-inch pads under $400
             give something up, usually capacity: the TARESNESS is rated for 265 lb and the 19-inch LADECNERHT
             for 220 lb. Third, 20 inches on a true under-desk pad is LifeSpan territory, at $1,199 and up; the
             Sunny reaches 20 inches for less by being a folding treadmill with a handlebar that its listing
@@ -324,8 +324,9 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Leaving a pad off this page does not make it a bad pad. The MERACH W60 and WalkingPad R3 are on
-            other guides of ours for other reasons. They are simply not wide by the 18-inch line this page draws.
+            Leaving a pad off this page does not make it a bad pad. The MERACH W60 and WalkingPad R3, for
+            example, may suit you for capacity or belt length. They are simply not wide by the 18-inch line this
+            page draws.
           </p>`,
     },
     {
@@ -340,7 +341,7 @@ export default {
             as 3.35 inches each.
           </p>
           <ul>
-            <li><strong>Desk legs and crossbars.</strong> Many standing desks have a frame about 45 to 55 inches between the legs, but check yours; a crossbar at shin height also limits how far the pad can slide in.</li>
+            <li><strong>Desk legs and crossbars.</strong> Measure the clear gap between your desk legs at floor level; a crossbar at shin height also limits how far the pad can slide in.</li>
             <li><strong>Desk height.</strong> A pad lifts you by its step-up height, 5.8 inches on the TX6 per LifeSpan. Raise the desk to match; our <a href="/standing-desk-height-for-walking-pad/" class="text-[#0F62FE] font-medium">standing desk height for a walking pad</a> guide has the method.</li>
             <li><strong>Handlebars.</strong> The Sunny and TARESNESS have upright handlebars, which get in the way of a desk. They suit a pad used on its own, or one you fold the handlebar down on for desk use.</li>
             <li><strong>Power.</strong> LifeSpan says the TX6 needs a 115V NEMA 5-15 outlet on a circuit without a GFI, because a GFI may trip. Plan the cord run so it does not cross where you step.</li>
