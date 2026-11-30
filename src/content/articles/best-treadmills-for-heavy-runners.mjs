@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-24',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['Best Treadmills for Heavy Runners', '350 lb+ Capacity at 12 mph'],
   standfirst:
@@ -212,7 +212,7 @@ export default {
             The usual guidance for regular running is a continuous-duty rating of 3.0 CHP or more, and for
             heavier runners 3.5 CHP or more, because the motor has to restore belt speed after every
             footstrike and a heavier footstrike slows the belt more. The trouble is that few listings say
-            which kind of horsepower they mean.
+            which kind of horsepower they mean: of the seven <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> we checked, only one listing states a continuous rating.
           </p>
           <p>
             Of the six, Spirit (4.0 HP), 3G Cardio (4.0 HP), BowFlex (3.5 HP) and ATEEDGE (3.5 HP) state a

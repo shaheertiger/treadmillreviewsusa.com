@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-29',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.1k',
   h1: ['Treadmill Bluetooth', 'Not Connecting?'],
   standfirst:
@@ -273,7 +273,7 @@ export default {
       html: `          <p>
             Each maker pairs a little differently, and we have already set out what each one&rsquo;s own manuals and
             support pages say in our brand guides. Rather than repeat them, here is the detail that most often trips
-            people up on each brand, and where to find the full steps.
+            people up on each brand, and where to find the full steps. Sunny’s SunnyFit app, which connects in the app rather than in phone settings, is covered in our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Brand and app</th><th class="${th}">The detail people miss (per the maker)</th><th class="${th}">Full steps</th></tr></thead>

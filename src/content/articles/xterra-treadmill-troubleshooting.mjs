@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-24',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['XTERRA Treadmill Troubleshooting:', 'Power, Belt, Error Codes and Console'],
   standfirst:
@@ -414,7 +414,7 @@ export default {
             whether the console is registering it. The same menu holds a child lock, which locks the keypad
             until the lock buttons are held for 3 seconds, so a keypad that ignores you may simply be
             locked. Other models may not have this menu; check your manual. The manuals also ask for light
-            finger pressure on the keys, which are &ldquo;precision set.&rdquo;
+            finger pressure on the keys, which are &ldquo;precision set.&rdquo; On a touchscreen model such as the TRX5500 the fan icon sits on the workout screen; our guide to a <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a> covers that and the other fan checks.
           </p>`,
     },
     {

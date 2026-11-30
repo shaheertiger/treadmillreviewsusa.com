@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-20',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.8k',
   h1: ['NordicTrack Treadmill Troubleshooting:', 'Reset, Belt, Incline and iFIT Problems'],
   standfirst:
@@ -290,7 +290,7 @@ export default {
             flat spot on a roller. See
             <a href="/treadmill-thumping-noise/" class="text-[#0F62FE] font-medium">treadmill thumping noise</a>.</li>
             <li><strong>Grinding or a rising whine with speed:</strong> roller bearings or the motor. Stop and
-            have it checked.</li>
+            have it checked. A rattling console fan has its own checks in our guide to a <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a>.</li>
             <li><strong>Static shocks from the console or rails:</strong> very common in dry winter air on
             carpet. A grounded outlet, an anti-static mat and humidity help; see
             <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>.</li>

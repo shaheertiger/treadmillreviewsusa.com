@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills Under $500',
   kicker: "Buyer's Guide",
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-09-08',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '6.2k',
   h1: ['Best Treadmills', 'Under $500'],
   standfirst:
@@ -44,7 +44,7 @@ export default {
             the peak-horsepower figures on the box — often 4.0 or higher — describe a burst the
             motor cannot hold for more than a few seconds. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
-            explains the distinction.
+            explains the distinction, and our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> shows how few listings state a continuous rating.
           </p>
           <p>
             <strong>A frame that does not move.</strong> Assembled weights are 60 to 130 lbs

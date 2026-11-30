@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-25',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.1k',
   h1: ['Schwinn Treadmill Troubleshooting:', 'Power, Error Codes, Belt and Console'],
   standfirst:
@@ -394,7 +394,7 @@ export default {
             no effect at that point. And the preset speed and incline buttons only work if you press the
             matching ENTER button straight after choosing a preset, with the belt already running. Only after
             those checks does the guide move to the console cables in the right upright and, finally, the
-            console itself.
+            console itself. If it is the 3-speed fan that will not respond, see our guide to a <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a>.
           </p>
           <h3 class="${h3}">Resetting the console</h3>
           <p>

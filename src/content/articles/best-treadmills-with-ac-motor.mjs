@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-24',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.1k',
   h1: ['Best Treadmills With an AC Motor', 'Commercial-Grade Picks'],
   standfirst:
@@ -162,7 +162,7 @@ export default {
             delivery and placement need planning. Most expect a 20-amp circuit. They do not fold. And they are
             two to four times the price of a good home DC treadmill. If one or two people walk and jog at home,
             a home treadmill with a strong continuous-duty DC motor will do the same job, and the
-            continuous (CHP) rating is the figure to compare when you judge one.
+            continuous (CHP) rating is the figure to compare when you judge one. Our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> found that few home listings state it.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

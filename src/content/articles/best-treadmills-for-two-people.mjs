@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-24',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.1k',
   h1: ['Best Treadmills for Two People', 'Couples, Different Heights and Paces'],
   standfirst:
@@ -274,7 +274,7 @@ export default {
             the clearest motor figure on this page. BowFlex lists 3.5 HP for the T16 and Sole 3.25 HP for the F65
             without saying continuous; Horizon’s T202, NordicTrack’s <a href="/nordictrack-t-series-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>T Series 10</a> and the Schwinn 810 listings give no
             figure. For two walkers, any of these is enough; for a heavy runner sharing with another runner, put the
-            continuous rating first.
+            continuous rating first; our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> checks which listings state one.
           </p>
           <p>
             <strong>Warranty.</strong> The BowFlex T16 listing gives a lifetime frame and motor warranty, and our T16

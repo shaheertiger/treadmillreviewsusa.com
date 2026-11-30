@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-29',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Spirit Treadmill Cost?'],
   standfirst:
@@ -226,7 +226,7 @@ export default {
             found new full-commercial club treadmills listing at about $9,000 to $14,000 in November 2026. Spirit’s CT
             range sits well below that at the prices Abt shows, which is why it is common in hotel, apartment and
             office gyms. If you are thinking of putting one in a home, our guide to
-            ${A('/gym-treadmill-for-home/', 'gym treadmills at home')} covers the power, weight and access questions.
+            ${A('/gym-treadmill-for-home/', 'gym treadmills at home')} covers the power, weight and access questions. For another commercial maker’s home prices, see <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a>.
           </p>`,
     },
     {

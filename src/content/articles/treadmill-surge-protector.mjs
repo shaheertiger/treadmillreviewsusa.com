@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treadmill Surge Protector',
   kicker: 'Setup',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['Do You Need a Surge', 'Protector for a Treadmill?'],
   standfirst:
@@ -60,7 +60,7 @@ export default {
             There is no single industry position, and it is worth being honest about that rather
             than pretending there is. Manuals differ, sometimes between models from the same
             company, and the only guidance that applies to your machine is in your machine's
-            manual. <a href="/bowflex/" class="text-[#0F62FE] font-medium" data-autolink>Bowflex</a>’s manuals, for example, rule out surge protectors altogether, along with GFCI outlets, power strips and extension cords, as our <a href="/bowflex-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Bowflex treadmill troubleshooting</a> guide notes. Echelon&rsquo;s manuals likewise warn against surge protectors and extension cords, as our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> explains.
+            manual. <a href="/bowflex/" class="text-[#0F62FE] font-medium" data-autolink>Bowflex</a>’s manuals, for example, rule out surge protectors altogether, along with GFCI outlets, power strips and extension cords, as our <a href="/bowflex-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Bowflex treadmill troubleshooting</a> guide notes. Echelon&rsquo;s manuals likewise warn against surge protectors and extension cords, as our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> explains. Sunny’s first check is a grounded, non-GFCI wall outlet with no power strip, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> notes.
           </p>
           <p>
             That said, some instructions turn up again and again. Most manuals tell you to plug

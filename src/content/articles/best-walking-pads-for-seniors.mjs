@@ -18,9 +18,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-17',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   h1: ['Best Walking Pads', 'for Seniors'],
   standfirst:
     'A walking pad sits only a few inches off the floor, which makes it easier to step onto than any full-size treadmill. For an older walker that is a real advantage, but only on a pad with something to hold. Here are five pads with a handrail, what to check before you buy, and when a pad is the wrong machine.',
@@ -130,7 +130,7 @@ export default {
             treadmill does both. The Sunny Low Deck Treadmill with Extended Safety Handrails in our
             ${A('/best-treadmills-with-handrails/', 'treadmills with handrails')} guide has a 4-inch
             floor-to-deck height, rails along the deck and an 18.9-inch-wide belt, though its weight
-            limit is a lower 245 lb.
+            limit is a lower 245 lb. If you would rather stay with a pad, our guide to <a href="/best-wide-walking-pads/" class="text-[#0F62FE] font-medium">wide walking pads</a> covers 18 to 20-inch belts.
           </p>`,
     },
     {

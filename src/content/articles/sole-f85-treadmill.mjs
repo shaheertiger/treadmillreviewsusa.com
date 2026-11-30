@@ -270,7 +270,7 @@ export default {
             that keeps speed, time and distance visible while the screen shows something else. Sole
             lists Wi-Fi, Bluetooth, screen mirroring, two Bluetooth speakers, built-in cooling fans and a
             USB-C charging port, with roller-style speed and incline controls and quick keys for set
-            speeds and inclines.
+            speeds and inclines. If those fans stop, our guide to a <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a> sets out the checks in order.
           </p>
           <p>
             Nothing on the F85 needs a membership. Sole describes its SOLE+ app as free with no monthly

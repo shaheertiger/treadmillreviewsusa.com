@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   h1: ['Sole Treadmill Troubleshooting:', 'Console, Belt, Speed and Error Codes'],
   standfirst: `Most Sole faults come down to five things: a safety key that is not in, a tripped breaker on the front of the frame, a deck that is due its 90-hour lube, a belt that needs a quarter-turn of tension or tracking, or a circuit shared with something else. Here is the order to check them in, what Sole's own manuals say to do, and what to have ready before you call Sole on 866-780-7653.`,
   ctas: [
@@ -164,7 +164,7 @@ export default {
             to return to the start-up screen. Holding Stop down for more than three seconds resets
             the console. A paused workout also resets itself after five minutes and returns to the
             start-up screen, which is why a treadmill left paused while you answer the door comes
-            back with its numbers cleared.
+            back with its numbers cleared. If the console works but its fan does not, start with the FAN key, as our guide to a <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a> explains.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A full power cycle</h3>
           <p>

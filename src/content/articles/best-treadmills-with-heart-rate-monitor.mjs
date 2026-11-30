@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 22, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-22',
-  modified: '2026-11-22',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['Best Treadmills With', 'Heart Rate Monitors'],
   standfirst:
@@ -118,7 +118,7 @@ export default {
             zone, and the program adjusts the workout to keep you there. No subscription is needed, and the program
             runs on the console. Horizon lists Heart Rate and Custom HR on the 7.4 AT and Target HRT on the 7.0 AT; Sole
             lists two heart-rate programs on the F63; LifeSmart lists three heart-rate-controlled programs on the
-            AT1 Pro.</li>
+            AT1 Pro, its walking machine in our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a>.</li>
             <li><strong>ActivePulse</strong> (NordicTrack, ProForm). iFIT&rsquo;s feature changes speed and incline
             automatically to keep you in a heart-rate zone during iFIT workouts, using a compatible Bluetooth strap
             sold separately. The listings say it needs an iFIT membership: Pro on the <a href="/nordictrack-commercial-1750-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 1750</a>, Train on the

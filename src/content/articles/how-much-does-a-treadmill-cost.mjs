@@ -297,7 +297,7 @@ export default {
             sense here, which we cover below. Our
             <a href="/commercial-treadmills/" class="text-[#0F62FE] font-medium">commercial treadmills guide</a>
             explains what the commercial label actually guarantees, and for dated prices by brand, from remanufactured gym units to new club machines, see
-            <a href="/how-much-does-a-commercial-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a commercial treadmill costs</a>.
+            <a href="/how-much-does-a-commercial-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a commercial treadmill costs</a>; for one commercial maker’s home range, see <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a>.
           </p>
           <p>
             <strong>Curved non-motorized treadmills</strong> have no motor at all: you push a slatted,

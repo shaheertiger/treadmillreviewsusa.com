@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-18',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.3k',
   h1: ['What Treadmills', 'Do Gyms Use?'],
   standfirst:
@@ -120,7 +120,7 @@ ${row('Landice', 'Family-run, New Jersey', 'L-Series club and rehabilitation mod
             a fire hazard; the remedy is a power cord bracket. In January 2026 the recall was extended
             to some Matrix retail and Vision home treadmills. Our
             <a href="/matrix-fitness/" class="text-[#0F62FE] font-medium">Matrix Fitness guide</a>
-            covers the brand's home models.
+            covers the brand's home models, and our guide to <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a> prices them.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Technogym</h3>
           <p>

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-28',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '2.1k',
   h1: ['Cyber Monday', 'Treadmill Deals 2026'],
   standfirst:
@@ -287,7 +287,7 @@ export default {
             through the following days, and some brands' own stores keep a sale running into early
             December. On Amazon, some deals carry on after Monday while others end at the stated
             time. XTERRA&rsquo;s own store, for example, ran a combined Black Friday and Cyber Monday promotion,
-            as our guide to <a href="/how-much-does-an-xterra-treadmill-cost/" class="text-[#0F62FE] font-medium">XTERRA treadmill prices</a> records. Three things are worth knowing.
+            as our guide to <a href="/how-much-does-an-xterra-treadmill-cost/" class="text-[#0F62FE] font-medium">XTERRA treadmill prices</a> records. Not every brand cut again: no LifeSmart listing on Amazon carried a new Cyber Monday discount, as our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> shows. Three things are worth knowing.
           </p>
           <p>
             <strong>An extended deal is not automatically a worse deal.</strong> If the price is

@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmill Desks',
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['Best Treadmill Desks', 'Sets and Desks for a Pad'],
   standfirst:
@@ -127,7 +127,7 @@ export default {
             goes wrong. The cost is choice: the treadmill is whatever the maker pairs with the desk,
             and at the budget end that is usually a compact walking pad with a short belt and a
             modest user weight limit. At the premium end it is a purpose-built office treadmill —
-            wider, quieter and rated for long days — at several times the price.
+            wider, quieter and rated for long days — at several times the price. If width is the worry and you want to keep a pad, see our guide to <a href="/best-wide-walking-pads/" class="text-[#0F62FE] font-medium">wide walking pads</a>.
           </p>
           <p>
             <strong>A standing desk with a separate pad</strong> lets you choose each half on its

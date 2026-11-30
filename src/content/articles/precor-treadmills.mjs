@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer\'s Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-20',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.3k',
   h1: ['Precor Treadmill:', 'A Buyer’s Guide for Home Use'],
   standfirst:
@@ -408,7 +408,7 @@ ${row('Star Trac', 'Core Health &amp; Fitness', 'No home range', 'Check the mode
             If you would rather buy new with a residential warranty, Life Fitness and Matrix both
             still sell home treadmills with published prices: on the day we checked (20 Oct 2026)
             Matrix's US home store listed five, from the T30 to the T75, and Life Fitness sells the
-            <a href="/life-fitness-run-cx-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Run CX</a> through its consumer store. Star Trac, like Precor, is a club brand that most home
+            <a href="/life-fitness-run-cx-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Run CX</a> through its consumer store; our guide to <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a> prices that Matrix home range by console. Star Trac, like Precor, is a club brand that most home
             buyers meet second-hand, and it is the closest like-for-like alternative to a used Precor.
           </p>`,
     },

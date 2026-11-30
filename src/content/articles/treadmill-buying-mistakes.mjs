@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['Treadmill Buying Mistakes', 'to Avoid'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             "4.0 HP peak" may only sustain around 2.0 to 2.5. That is a walking motor. The buyer
             who compares a 4.0 peak machine with a 3.0 CHP machine and picks the bigger number has
             usually bought the weaker motor. If a listing does not say "continuous" anywhere, assume
-            it is quoting peak and treat the figure with suspicion.
+            it is quoting peak and treat the figure with suspicion. When we checked seven <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a>, only one listing stated a continuous rating.
           </p>
           <p>
             As a broad guide, walking needs around 2.0 to 2.5 CHP, regular jogging around 2.75 to

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-21',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   h1: ['Merach Treadmills:', 'Are They Any Good?'],
   standfirst:
     'Merach treadmills are decent value for walking, not for serious running. Its US store sells two incline walking pads at $299.99 and four compact T12 treadmills from $369.99 to $599.99, all topping out at 7.5 mph or below, with a one-year warranty that becomes two years if you register. This guide sets out every current model, which published figures disagree, and which Merach, if any, to buy.',
@@ -221,7 +221,7 @@ export default {
             flags every conflict. If you came here from our guide to
             <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmills</a>, the difference
             in one line: LifeSmart's best-known machines are full-size self-folding treadmills at about $1,000 and up,
-            while Merach sells compact walking machines under $600. Nothing on this page was tested hands-on; it is built from Merach's store, retailer
+            while Merach sells compact walking machines under $600; our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> has the full LifeSmart range. Nothing on this page was tested hands-on; it is built from Merach's store, retailer
             listings and independent coverage.
           </p>`,
     },

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['Marathon Training', 'on a Treadmill'],
   standfirst:
@@ -298,7 +298,7 @@ export default {
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
             suggests roughly 3.5 to 4.0 CHP for daily running, with more headroom for <a href="/best-treadmills-for-heavy-runners/" class="text-[#0F62FE] font-medium" data-autolink>heavier
             runners</a>. A machine that is adequate for three 30-minute jogs a week can be working at
-            the edge of its rating for two hours straight.
+            the edge of its rating for two hours straight. Our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> shows how few listings say which rating they quote.
           </p>
           <p>
             <strong>Heat builds with duration.</strong> Most home motors shed heat comfortably for

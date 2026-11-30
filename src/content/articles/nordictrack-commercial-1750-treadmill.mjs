@@ -5,7 +5,7 @@ export default {
   crumbLabel: 'NordicTrack Commercial 1750',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
   socialProof: '1.9k',
   h1: ['NordicTrack Commercial 1750', 'Treadmill Review'],
@@ -227,7 +227,7 @@ export default {
             NordicTrack also lists RunFlex cushioning, an AutoBreeze fan that changes speed with the
             workout, two 2-inch speakers, Bluetooth for <a href="/best-headphones-for-treadmill-running/" class="text-[#0F62FE] font-medium" data-autolink>headphones</a> and heart-rate monitors, and the
             iFIT features it calls SmartAdjust and ActivePulse. Those are features rather than
-            measurements, and how useful they are depends on whether you keep an iFIT membership.
+            measurements, and how useful they are depends on whether you keep an iFIT membership. A fan in auto mode that feels weak at a slow pace may just be following the belt, as our guide to a <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a> explains.
           </p>`,
     },
     {
@@ -733,5 +733,5 @@ export default {
             does the same work on the belt for less. Whichever you choose, buy by model number, not by
             name — the figures that circulate for the 1750 describe more than one machine.`,
   ],
-  modified: '2026-11-28',
+  modified: '2026-11-30',
 };

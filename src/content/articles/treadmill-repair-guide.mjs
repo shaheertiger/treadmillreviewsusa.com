@@ -6,7 +6,7 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-08',
   socialProof: '2.2k',
   h1: ['Treadmill Repair Guide:', 'What to Fix Yourself, What to Pay For'],
@@ -130,7 +130,7 @@ export default {
             specific extension before fitting.</li>
             <li><strong>The console board.</strong> The electronics behind the display. Often as
             expensive as the controller, sometimes more on touchscreen consoles, and frequently
-            blamed for faults that are actually the cable or the controller below.</li>
+            blamed for faults that are actually the cable or the controller below. A dead console fan, for one, is more often switched off, asleep or loose at its cable, as our guide to a <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a> explains.</li>
             <li><strong>Wiring in the uprights.</strong> The cable from the base to the console
             runs inside an upright and flexes every time a folding machine is folded. Finding and
             replacing a broken conductor means partially dismantling the frame.</li>
@@ -190,7 +190,7 @@ export default {
             works through each symptom in more detail, and the brand-specific guides on the site
             cover console behaviour that differs by manufacturer. Our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a>,
             for example, sets out what each Stride error code from E00 to E09 means, and our
-            <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> covers the reset switch, status light and error log on Precor machines.
+            <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> covers the reset switch, status light and error log on Precor machines. Our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> does the same for Sunny’s E01 to E10 codes.
           </p>`,
     },
     {
@@ -602,5 +602,5 @@ export default {
             <a href="/treadmill-warranty-guide/" class="text-[#5AA9FF] font-bold no-underline">warranty guide</a>
             explains what is usually covered.`,
   ],
-  modified: '2026-11-29',
+  modified: '2026-11-30',
 };

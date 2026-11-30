@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Life Fitness Integrity Series Treadmill',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.6k',
   h1: ['Life Fitness Integrity Series', 'Treadmill Review'],
   standfirst:
@@ -428,7 +428,7 @@ export default {
             is aimed at the same buyer; check each against its maker's current listing, since those
             older reviews predate this one. Our
             <a href="/commercial-treadmills/" class="text-[#0F62FE] font-medium">commercial treadmills guide</a>
-            covers the wider field.
+            covers the wider field, and our guide to <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a> lists Matrix home and remanufactured club prices.
           </p>`,
     },
     {

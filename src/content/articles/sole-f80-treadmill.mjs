@@ -15,9 +15,9 @@ export default {
   crumbLabel: 'Sole F80 Treadmill',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.9k',
   h1: ['Sole F80 Treadmill', 'Review for 2026'],
   standfirst:
@@ -243,7 +243,7 @@ export default {
             basic workout numbers visible while the screen shows something else. Sole lists Wi-Fi,
             Bluetooth, screen mirroring, two Bluetooth speakers, a crossflow cooling fan, a USB-C
             charging port and roller-dial speed and incline controls, with quick keys for set speeds
-            and inclines.
+            and inclines. The fan runs from a FAN key on the console, and our guide to a <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a> covers what to check if it stops.
           </p>
           <p>
             Sole's position on subscriptions is the main reason the F80 is shopped against NordicTrack

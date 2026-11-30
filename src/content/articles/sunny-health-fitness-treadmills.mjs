@@ -237,7 +237,7 @@ export default {
             guides cover. Second, the walking pads cost more at Sunny than comparable pads from walking-pad
             specialists such as UREVO, whose range our <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium">UREVO guide</a>
             sets out. Third, the deck widths cluster at 16 inches up to about $600, and 20 inches only from the
-            OneClick-Fold and SF-T723016 upward. If you want to run, that is where the Sunny range starts.
+            OneClick-Fold and SF-T723016 upward. If you want to run, that is where the Sunny range starts. The SF-T723016 is also the mid-range pick in our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a>, where Sunny labels its motor 3.0 peak HP.
           </p>`,
     },
     {

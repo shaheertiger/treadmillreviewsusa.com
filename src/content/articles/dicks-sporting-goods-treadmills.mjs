@@ -212,7 +212,7 @@ export default {
             TM4000 a 20 by 60-inch belt and 14 mph. The trade-off is LifeSmart's one-year warranty,
             short for a motorised treadmill, which makes the return window at the store matter more.
             See <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmills</a> for the conflicting
-            published figures.
+            published figures, and <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> for what each model costs on Amazon.
           </p>
           <p>
             <strong>For walkers: Horizon T101 Connect.</strong> Horizon's product page and independent

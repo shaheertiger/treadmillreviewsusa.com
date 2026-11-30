@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['A Gym Treadmill', 'for Your Home'],
   standfirst:
@@ -275,7 +275,7 @@ export default {
             <a href="/treadmills-over-2500/" class="text-[#0F62FE] font-medium">treadmills over $2,500</a>
             covers premium machines more broadly. Check the electrical, warranty and delivery terms
             for any specific machine, as the requirements in this category vary. Spirit is another such
-            maker, with CT commercial models alongside its XT home range; our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> covers both.
+            maker, with CT commercial models alongside its XT home range; our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> covers both, and our guide to <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a> does the same for Matrix’s home range and remanufactured club units.
           </p>`,
     },
     {
