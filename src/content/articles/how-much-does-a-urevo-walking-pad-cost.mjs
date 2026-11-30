@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-27',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'UREVO Walking Pad Cost?'],
   standfirst:
@@ -347,6 +347,12 @@ export default {
       title: 'Best Walking Pads With Incline',
       blurb: 'UREVO’s incline pads against MERACH and WalkingPad.',
       url: '/best-walking-pads-with-incline/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'New Year Walking Pad Deals',
+      blurb: 'The pad prices January sales must beat.',
+      url: '/new-year-walking-pad-deals/',
     },
   ],
   bottomLine: [

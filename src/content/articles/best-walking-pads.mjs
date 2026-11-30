@@ -620,6 +620,12 @@ export default {
       blurb: '18 to 20-inch belts, widths stated.',
       url: '/best-wide-walking-pads/',
     },
+    {
+      kicker: 'Deals',
+      title: 'New Year Walking Pad Deals',
+      blurb: 'The pad prices January sales must beat.',
+      url: '/new-year-walking-pad-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For most people the best walking pad is the WalkingPad Z1</strong>:

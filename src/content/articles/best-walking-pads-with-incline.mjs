@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.7k',
   h1: ['Best Walking Pads', 'With Incline'],
   standfirst:
@@ -867,6 +867,12 @@ export default {
       title: 'How Much Does a MERACH Treadmill Cost?',
       blurb: 'Every MERACH pad and treadmill, priced.',
       url: '/how-much-does-a-merach-treadmill-cost/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'New Year Walking Pad Deals',
+      blurb: 'The pad prices January sales must beat.',
+      url: '/new-year-walking-pad-deals/',
     },
   ],
   bottomLine: [

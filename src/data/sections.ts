@@ -1258,6 +1258,13 @@ export const SECTIONS: Section[] = [
             url: '/new-year-treadmill-deals/',
           },
           {
+            title: 'New Year Walking Pad Deals',
+            description:
+              'Eight walking pads with the price January sales must beat, each pad\'s lowest recorded price and its date.',
+            badge: 'New Year',
+            url: '/new-year-walking-pad-deals/',
+          },
+          {
             title: 'Black Friday Walking Pad Deals 2026',
             description:
               'Walking pads are discounted all year, so price history matters most here. The pads worth watching and what to pay.',
