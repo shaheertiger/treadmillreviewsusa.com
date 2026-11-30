@@ -68,6 +68,30 @@ const schema = {
             text: "No. A film on the running surface can make it slippery, and chemicals can work through to the deck. Some manuals suggest anti-static spray on the carpet around the machine instead; check yours first, unplug the treadmill, keep the spray well away from the console and motor compartment, and let everything dry before using it.",
           },
         },
+        {
+          "@type": "Question",
+          name: "What humidity stops treadmill static?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "There is no exact cut-off, but the US EPA advises keeping indoor humidity ideally between 30% and 50%, and SOLE gives the same band for treadmill rooms, saying static becomes more aggressive below about 30%. Aiming for 40% to 50% in winter usually makes shocks rare. Measure with a hygrometer rather than guessing, and stay below 60% to avoid damp.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does an anti-static mat work under a treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "An ordinary rubber or vinyl equipment mat helps by separating the machine from carpet, which Johnson Health Tech recommends for carpet-borne static. Grounded anti-static mats, made for electronics workstations, drain charge through a cord fastened to a grounded outlet; they work best where you step on and off rather than under the running machine. Neither replaces a properly grounded outlet.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Why does my treadmill only shock me in winter?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Because heating dries indoor air. Moisture in the air lets charge leak away from you gradually; when heating pushes humidity below about 30%, the charge from the belt and your shoes has nowhere to go until your hand meets metal. A humidifier that brings the room back into the 30% to 50% range is usually the single most effective fix.",
+          },
+        },
       ],
     },
     {
@@ -76,7 +100,7 @@ const schema = {
       description: description,
       author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
       datePublished: "2026-10-06",
-      dateModified: "2026-11-28",
+      dateModified: "2026-11-30",
       publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
     },
   ],
@@ -99,7 +123,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
   ogType="article"
   article={{
     publishedTime: "2026-10-06",
-    modifiedTime: "2026-11-28",
+    modifiedTime: "2026-11-30",
     author: "Shaheer Ali Khan",
     section: "Fitness Equipment",
     tags: [
@@ -130,7 +154,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
         <div class="ed-byline-text">
           By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
-          Updated November 28, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          Updated November 30, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
           <span class="ed-method">Based on manufacturer manuals and service guidance, and the faults owners report most.</span>
         </div>
         <a href="#how-to-stop-it" class="btn-ghost">How to Stop It</a>
@@ -152,14 +176,18 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <h2>Jump to</h2>
           <ol>
             <li><a href="#short-answer">Why Does My Treadmill Shock Me? The Short Answer</a></li>
+            <li><a href="#causes-and-fixes">Causes and Fixes at a Glance</a></li>
             <li><a href="#how-static-builds">How a Treadmill Builds Static Charge</a></li>
             <li><a href="#dry-air">Dry Air: The Biggest Single Factor</a></li>
             <li><a href="#carpet">Carpet, Mats and the Floor</a></li>
             <li><a href="#shoes-and-clothing">Shoes, Socks and Clothing</a></li>
             <li><a href="#grounding">Grounding: Why the Outlet Matters</a></li>
+            <li><a href="#grounding-options">Grounding and Static Options Compared, With Costs</a></li>
+            <li><a href="#manufacturer-advice">What Treadmill Makers Recommend</a></li>
             <li><a href="#how-to-stop-it">How to Stop Treadmill Static Shock: The Fix List</a></li>
             <li><a href="#anti-static-spray">Anti-Static Sprays: Check the Manual First</a></li>
             <li><a href="#console-resets">Can Static Reset or Damage the Console?</a></li>
+            <li><a href="#walking-pad-desk">Static on a Walking Pad or Treadmill Desk</a></li>
             <li><a href="#not-static">When the Shock Is Not Static: Stop and Get It Checked</a></li>
             <li><a href="#buying-and-placement">Placement Habits That Reduce Static for Good</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
@@ -190,6 +218,41 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             over time, damage the electronics. And a shock that does not behave like static is a
             different problem entirely, which is covered further down and is the one section of
             this page worth reading even if you skip the rest.
+          </p>
+        </div>
+
+        <div id="causes-and-fixes" class="scroll-mt-24">
+          <h2>Causes and Fixes at a Glance</h2>
+<p>
+            Each cause of treadmill static leaves a recognisable sign, and each has a fix that
+            costs anything from nothing to a visit from an electrician. The costs here come from
+            the retailer and cost-guide pages listed in the grounding comparison further down,
+            checked on 30 November 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cause</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">The sign</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fix</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Typical cost</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dry indoor air</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shocks start when the heating comes on and stop in spring</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Humidifier; keep the room in the 30% to 50% band</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $17 for a hygrometer, plus a humidifier</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Synthetic carpet under the machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Worse on carpet than on a hard floor; zaps stepping off too</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Equipment mat under the treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $40 to $90</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ungrounded outlet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Plug-in tester shows an open ground; older home or two-slot outlet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Electrician grounds the outlet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $100 to $300 per outlet</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Three-to-two adapter in use</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The adapter itself</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Remove it; use a grounded outlet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0, or the outlet fix above</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shoes and clothing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One pair of trainers or one top always comes with shocks</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Try other shoes; cotton instead of synthetics</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0 to try</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dry, high-friction belt and deck</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt feels rough or drags; lubrication overdue</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lubricate to the manual's schedule</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $10 to $18 a bottle</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console takes the discharge</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console resets or freezes when touched in dry weather</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fix humidity and grounding; discharge on the frame first</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0 beyond the fixes above</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not static at all</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Continuous tingle, shock without walking, burning smell</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unplug and have it checked</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Technician or electrician</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The first three rows solve most cases, and they are worth doing in that order: measure
+            the air, protect the floor, then confirm the outlet. The last row is the exception to
+            everything else on this page, and it has its own section below.
           </p>
         </div>
 
@@ -241,12 +304,37 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             came on and stop in spring, humidity is your main cause.
           </p>
           <p>
-            <strong>On the figures here:</strong> the ranges below are general indoor-comfort
-            guidance rather than treadmill-specific measurements. Static complaints tend to rise
-            noticeably when indoor relative humidity drops below roughly 30 to 40%, and an indoor
-            target of roughly 40 to 50% is commonly suggested as a balance between comfort, static
-            and the risk of condensation and mould. A cheap hygrometer will tell you where your room
-            actually sits, which is better than guessing.
+            <strong>On the figures here:</strong> there is no treadmill-specific humidity standard,
+            so the useful numbers come from two places. The US Environmental Protection Agency's
+            guide to mould and moisture says to keep indoor humidity below 60%, "ideally between
+            30 and 50 percent" (checked 30 November 2026). SOLE, the treadmill maker, gives the same
+            30% to 50% band in its own article on treadmill shocks, and says static becomes more
+            aggressive when indoor humidity drops below about 30% (also checked 30 November 2026).
+            A cheap hygrometer will tell you where your room actually sits, which is better than
+            guessing.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Humidity and shocks: what to expect</h3>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Indoor relative humidity</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What to expect from static</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What to do</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Below about 30%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The most likely range for regular shocks; SOLE says static becomes more aggressive here</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Run a humidifier; this is a winter-heating reading</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30% to 40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Inside the EPA's ideal band; shocks become less frequent, though carpet and poor grounding can still cause them</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Keep the humidifier going; fix the floor and outlet if shocks continue</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40% to 50%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Upper end of the ideal band; static is usually a rare nuisance</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A good winter target for a treadmill room</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">50% to 60%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Static is uncommon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No need to humidify; watch for condensation on cold windows</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Above 60%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Static is rarely the problem</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The EPA advises keeping indoor humidity below 60%; damp is worse for the electronics than static</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The middle column is a general pattern rather than a measurement: two rooms at the same
+            humidity can behave differently because of the carpet, the shoes and the outlet. Use
+            the hygrometer reading to rule humidity in or out. If you are above 40% and still being
+            zapped regularly, the floor and the grounding are the next places to look.
           </p>
           <p>
             A humidifier in the room is the most effective single fix for most people. Keep it a
@@ -347,6 +435,95 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
         </div>
 
+        <div id="grounding-options" class="scroll-mt-24">
+          <h2>Grounding and Static Options Compared, With Costs</h2>
+<p>
+            "Grounding" gets used loosely in advice about treadmill static, and the options do very
+            different jobs. Some protect you from an electrical fault, some drain static, and one
+            popular shortcut does neither. Prices below were checked on 30 November 2026 at the
+            sources named; they are examples, not quotes.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Option</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it does for static</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cost found</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Plug-in receptacle tester</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing directly; tells you whether the outlet has a working ground</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$11.79 (Klein RT110)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Elliott Electric, 30 Nov 2026</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ground an ungrounded outlet (electrician)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Gives the frame a real path to earth, which also drains static</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $100 to $300 per outlet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetti and Inch Calculator cost guides, checked 30 Nov 2026</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GFCI outlet on an ungrounded circuit</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Little: it protects people from ground faults but adds no ground path</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $90 to $200 installed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetti cost guide, checked 30 Nov 2026</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Anti-static mat with grounding cord, 2 x 3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drains charge from you as you step on and off</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$50</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Uline, 30 Nov 2026</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Anti-static mat with grounding cord, 3 x 10 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The same, over an area long enough to sit beside a treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$199</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Uline, 30 Nov 2026</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rubber or vinyl equipment mat under the machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Separates the machine from carpet; reduces carpet-borne static</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $40 to $90</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Our maintenance cost guide</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Digital hygrometer</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing directly; tells you whether humidity is the cause</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">From $17.08</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Govee US store, 30 Nov 2026</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Three-to-two adapter or cut ground pin</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Makes static worse and removes fault protection</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Never use one</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Why a GFCI is not a ground</h3>
+          <p>
+            Replacing an old two-slot outlet with a GFCI outlet is a common, legitimate way to get
+            shock protection on a circuit with no ground wire, and an electrician may suggest it
+            for safety reasons. But a GFCI works by watching for current leaking away where it
+            should not; it does not create a path to earth. A treadmill frame plugged into an
+            ungrounded GFCI outlet is still not grounded, so it will not drain static any better
+            than before. If static is the goal, the outlet needs a real ground conductor.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What the anti-static mats are for</h3>
+          <p>
+            The grounded mats in the table are made for electronics workstations. Uline's listing
+            says the cord ships unattached, snaps on and off, and must be fastened to a grounded wall
+            outlet. Used beside a treadmill, the idea is that you step onto it when you step off the
+            belt and the charge drains away through the cord rather than through your fingertip.
+            They are not designed to sit under a running treadmill, so if you try one, put it where
+            you mount and dismount, follow the mat maker's grounding instructions exactly, and keep
+            the cord away from the belt and the frame's moving parts.
+          </p>
+          <p>
+            For most homes the cheaper route works: a tester to confirm the outlet, a hygrometer to
+            confirm the air, and an ordinary equipment mat under the machine. Our pick of the <a href="/best-treadmill-mats/" class="text-[#0F62FE] font-medium">best treadmill mats</a> covers sizes and thicknesses. Spend on the electrician only if the tester shows a
+            problem, and then for safety as much as for static.
+          </p>
+        </div>
+
+        <div id="manufacturer-advice" class="scroll-mt-24">
+          <h2>What Treadmill Makers Recommend</h2>
+<p>
+            Treadmill makers field static complaints every winter, and their published advice is
+            remarkably consistent with everything above. Two examples, both read on 30 November
+            2026:
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Johnson Health Tech</h3>
+          <p>
+            Johnson Health Tech, the group behind Matrix and Horizon, has a support article for its
+            Australian customers on why a treadmill shocks you. It groups the advice by cause. For
+            added static: wear cotton clothing, use an anti-static spray if needed, try a different
+            pair of shoes, and use a humidifier to raise the humidity. For grounding: check the
+            power cord is plugged into the correct outlet without an adapter. For carpet: place a
+            rubber mat underneath the treadmill to reduce the static carried from the carpet.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">SOLE</h3>
+          <p>
+            SOLE's article on treadmill shocks recommends a properly grounded three-prong outlet, a
+            mat under the machine kept in place permanently, a humidifier with humidity held between
+            30% and 50%, cotton or merino workout clothes, and an anti-static spray applied to
+            clothing before workouts in dry winter months. It also suggests checking the outlet
+            once a year with an outlet tester and tracking humidity seasonally with a basic digital
+            hygrometer. Like this page, it says a burning smell or scorch marks mean unplug, stop
+            using the machine and call a technician.
+          </p>
+          <p>
+            Two details are worth drawing out. Neither maker suggests spraying anything on the
+            belt; where spray is mentioned, it is on clothing or around the unit. And both put the
+            outlet on the list, because grounding is a safety requirement before it is a static
+            fix. Your own manual takes precedence over any general advice, so check what it says
+            about sprays, mats and electrical requirements before you change anything.
+          </p>
+        </div>
+
         <div id="how-to-stop-it" class="scroll-mt-24">
           <h2>How to Stop Treadmill Static Shock: The Fix List</h2>
 <p>
@@ -427,6 +604,34 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <p>
             If your console resets or the machine stops mid-session and it does not correlate with
             touching anything, static is probably not the cause. Our guide to a <a href="/treadmill-shuts-off-by-itself/" class="text-[#0F62FE] font-medium">treadmill that shuts off by itself</a> works through the other causes, from the safety key to thermal protection, and the <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">troubleshooting guide</a> sorts symptoms more broadly.
+          </p>
+        </div>
+
+        <div id="walking-pad-desk" class="scroll-mt-24">
+          <h2>Static on a Walking Pad or Treadmill Desk</h2>
+<p>
+            Walking pads generate static exactly as full treadmills do: a synthetic belt, rubber
+            soles and, very often, a carpeted home office in winter. What changes is where the
+            charge goes. Most pads have no metal handrail or console, so the first metal you touch
+            is usually the desk frame, a monitor arm, a laptop with a metal case or the metal
+            casing of a docking station.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Why desk walkers notice it more</h3>
+          <p>
+            At a desk you touch things constantly, so the charge is released in lots of small zaps
+            rather than one at the end of a run. Hours of slow walking also add up to a lot of belt
+            contact, even at 2 mph. And the electronics on the desk are exactly the kind of thing a
+            discharge can upset: a keyboard or mouse that drops its connection for a moment, or a
+            screen that flickers, is a more common complaint than a painful shock.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What helps at a desk</h3>
+          <p>
+            The fixes are the same as for a treadmill, in the same order: check the room's
+            humidity, put a mat under the pad if it sits on carpet, and plug the pad into a
+            properly grounded outlet rather than a cheap extension block chained across the floor.
+            A habit that helps while those fixes take effect is to rest a hand on the bare metal of
+            the desk frame before reaching for the keyboard, so any discharge goes to the frame
+            rather than through the electronics. Our <a href="/treadmill-desk-guide/" class="text-[#0F62FE] font-medium">treadmill desk guide</a> covers the rest of the set-up, and if the pad itself starts misbehaving, our guide to a <a href="/walking-pad-not-working/" class="text-[#0F62FE] font-medium">walking pad that is not working</a> sorts the other causes.
           </p>
         </div>
 
@@ -580,6 +785,24 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <summary><h3>Can I spray anti-static spray on my treadmill belt?</h3></summary>
             <p class="faq-a">
               No. A film on the running surface can make it slippery, and chemicals can work through to the deck. Some manuals suggest anti-static spray on the carpet around the machine instead; check yours first, unplug the treadmill, keep the spray well away from the console and motor compartment, and let everything dry before using it.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What humidity stops treadmill static?</h3></summary>
+            <p class="faq-a">
+              There is no exact cut-off, but the US EPA advises keeping indoor humidity ideally between 30% and 50%, and SOLE gives the same band for treadmill rooms, saying static becomes more aggressive below about 30%. Aiming for 40% to 50% in winter usually makes shocks rare. Measure with a hygrometer rather than guessing, and stay below 60% to avoid damp.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does an anti-static mat work under a treadmill?</h3></summary>
+            <p class="faq-a">
+              An ordinary rubber or vinyl equipment mat helps by separating the machine from carpet, which Johnson Health Tech recommends for carpet-borne static. Grounded anti-static mats, made for electronics workstations, drain charge through a cord fastened to a grounded outlet; they work best where you step on and off rather than under the running machine. Neither replaces a properly grounded outlet.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Why does my treadmill only shock me in winter?</h3></summary>
+            <p class="faq-a">
+              Because heating dries indoor air. Moisture in the air lets charge leak away from you gradually; when heating pushes humidity below about 30%, the charge from the belt and your shoes has nowhere to go until your hand meets metal. A humidifier that brings the room back into the 30% to 50% range is usually the single most effective fix.
             </p>
           </details>
         </section>
