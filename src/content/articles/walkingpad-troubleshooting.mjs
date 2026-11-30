@@ -282,12 +282,12 @@ export default {
             <tbody>
               <tr><td class="${td}">Warranty</td><td class="${td}">One-year limited warranty on direct purchases</td></tr>
               <tr><td class="${td}">Returns</td><td class="${td}">Within 30 days of delivery, with original accessories and gifts</td></tr>
-              <tr><td class="${td}">Return shipping</td><td class="${td}">Deducted from the refund; estimated from $100 for the C1, P1, C2 and A1 Pro, $120 for the X21, R1 Pro and R2, $500 for the G5i</td></tr>
+              <tr><td class="${td}">Return shipping</td><td class="${td}">Deducted from the refund: a pre-paid label costs $80 or more for the C1, P1, C2 and A1 Pro and $100 or more for the X21, R1 Pro and R2, depending on location (WalkingPad refund policy, 30 November 2026)</td></tr>
               <tr><td class="${td}">Bought elsewhere</td><td class="${td}">Contact the original seller for returns</td></tr>
             </tbody>
           </table></div>
           <p>
-            That return shipping charge is the reason to troubleshoot first: on a $299 pad, a $100 return fee is a third of
+            That return shipping charge is the reason to troubleshoot first: on a $299 pad, an $80 return fee is over a quarter of
             the price. A fault covered by the warranty is a different matter from a change-of-mind return, so describe it
             as a fault with a video. Our <a href="/treadmill-warranty-guide/" class="${a}">treadmill warranty guide</a>
             explains what to keep for a claim, and our <a href="/walkingpad-z1-review/" class="${a}">WalkingPad Z1 review</a>
@@ -338,7 +338,7 @@ export default {
     },
     {
       title: 'Returning a pad that only needed a reset',
-      body: `Return shipping starts at about $100 for the C2 or A1 Pro. Try the reset, key, remote and belt checks first, and describe a real fault as a warranty claim.`,
+      body: `A pre-paid return label costs $80 or more for the C2 or A1 Pro. Try the reset, key, remote and belt checks first, and describe a real fault as a warranty claim.`,
     },
   ],
   relatedHeading: 'Related WalkingPad and Walking Pad Fix Guides',
