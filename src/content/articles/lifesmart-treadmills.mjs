@@ -831,6 +831,12 @@ export default {
       blurb: 'Incline walking pads and four T12 folding treadmills under $600, compared.',
       url: '/merach-treadmills/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a LifeSmart Treadmill Cost?',
+      blurb: 'Every model, Amazon and Costco.',
+      url: '/how-much-does-a-lifesmart-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">LifeSmart's appeal is PowerTouch, a fold that does the lifting for you, plus decline

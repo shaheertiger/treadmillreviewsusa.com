@@ -633,6 +633,12 @@ export default {
       blurb: 'Power, error log and belt, from Precor manuals.',
       url: '/precor-treadmill-troubleshooting/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Matrix Treadmill Cost?',
+      blurb: 'Home models by console, rebuilt club units.',
+      url: '/how-much-does-a-matrix-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A Precor treadmill costs $5,885 to $16,230 new and about $2,500 to $4,800 rebuilt.</strong>

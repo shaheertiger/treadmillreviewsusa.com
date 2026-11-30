@@ -474,6 +474,12 @@ export default {
       blurb: 'Motor prices by brand, labour, and when to replace.',
       url: '/treadmill-motor-replacement-cost/',
     },
+    {
+      kicker: 'Motors',
+      title: 'Best 3 HP Treadmills',
+      blurb: 'Continuous vs peak, labelled pick by pick.',
+      url: '/best-3-hp-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Buy DC for home use.</strong> It runs from a normal outlet, is

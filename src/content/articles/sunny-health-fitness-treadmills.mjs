@@ -550,6 +550,12 @@ export default {
       blurb: "The folding brand sold on Amazon behind the 7200EB: what its figures say, where they conflict, and.",
       url: '/oma-treadmills/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Sunny Treadmill Troubleshooting',
+      blurb: 'Error codes, belt and OIL reminder.',
+      url: '/sunny-treadmill-troubleshooting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Sunny Health &amp; Fitness is a sound budget brand for walking and light

@@ -605,6 +605,12 @@ export default {
       blurb: 'Every current SOLE treadmill compared, from the F50 to the F89.',
       url: '/best-sole-treadmills/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Treadmill Fan Not Working',
+      blurb: 'Console fan checks from makers’ manuals.',
+      url: '/treadmill-fan-not-working/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">The SOLE F65 is the best treadmill with a built-in fan for most

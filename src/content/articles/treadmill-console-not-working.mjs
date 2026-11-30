@@ -459,6 +459,12 @@ export default {
       blurb: 'App, watch and heart rate pairing fixes.',
       url: '/treadmill-bluetooth-not-connecting/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Treadmill Fan Not Working',
+      blurb: 'Console fan checks from makers’ manuals.',
+      url: '/treadmill-fan-not-working/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Split it first:</strong> no power anywhere is a supply problem;

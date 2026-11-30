@@ -500,6 +500,12 @@ export default {
       blurb: 'The formula and chart for how high your desk needs to go on a pad.',
       url: '/standing-desk-height-for-walking-pad/',
     },
+    {
+      kicker: 'Walking pads',
+      title: 'Best Wide Walking Pads',
+      blurb: '18 to 20-inch belts, widths stated.',
+      url: '/best-wide-walking-pads/',
+    },
   ],
   bottomLine: [
     `The best walking pad for tall people is one with at least 47 inches of belt, and the

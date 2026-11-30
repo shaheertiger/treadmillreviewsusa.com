@@ -510,6 +510,12 @@ export default {
       blurb: 'New, rebuilt and used Precor prices.',
       url: '/how-much-does-a-precor-treadmill-cost/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Matrix Treadmill Cost?',
+      blurb: 'Home models by console, rebuilt club units.',
+      url: '/how-much-does-a-matrix-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">New full-commercial treadmills</strong> were listed at roughly $9,000

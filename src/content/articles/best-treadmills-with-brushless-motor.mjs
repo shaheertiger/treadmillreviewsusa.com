@@ -564,6 +564,12 @@ export default {
       blurb: '12 mph and 12% or steeper incline picks, including two with brushless motors.',
       url: '/best-treadmills-under-700/',
     },
+    {
+      kicker: 'Motors',
+      title: 'Best 3 HP Treadmills',
+      blurb: 'Continuous vs peak, labelled pick by pick.',
+      url: '/best-3-hp-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For most homes the best treadmill with a brushless motor is the Sunny Health &amp; Fitness Auto Incline Treadmill</strong>:

@@ -614,6 +614,12 @@ export default {
       blurb: 'Picks that arrive fully assembled.',
       url: '/best-no-assembly-treadmills/',
     },
+    {
+      kicker: 'Walking pads',
+      title: 'Best Wide Walking Pads',
+      blurb: '18 to 20-inch belts, widths stated.',
+      url: '/best-wide-walking-pads/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For most people the best walking pad is the WalkingPad Z1</strong>:

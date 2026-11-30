@@ -471,6 +471,12 @@ export default {
       blurb: 'Wood-look pads, solid-wood manual desk treadmills and wooden slat machines: what wood changes, US prices, warranties and care.',
       url: '/wooden-walking-pad/',
     },
+    {
+      kicker: 'Walking pads',
+      title: 'Best Wide Walking Pads',
+      blurb: '18 to 20-inch belts, widths stated.',
+      url: '/best-wide-walking-pads/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Check belt length, continuous motor rating and weight capacity

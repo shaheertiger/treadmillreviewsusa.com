@@ -580,6 +580,12 @@ export default {
       blurb: 'CHP, peak HP and continuous duty explained, with the rating to buy at your weight.',
       url: '/treadmill-horsepower-guide/',
     },
+    {
+      kicker: 'Motors',
+      title: 'Best 3 HP Treadmills',
+      blurb: 'Continuous vs peak, labelled pick by pick.',
+      url: '/best-3-hp-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">The best budget treadmill for running is the Horizon T101 Connect</strong>:

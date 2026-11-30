@@ -528,6 +528,12 @@ export default {
       blurb: 'Belt size, motor, height, controls and warranty — everything to check on any pad.',
       url: '/walking-pad-buying-guide/',
     },
+    {
+      kicker: 'Walking pads',
+      title: 'Best Wide Walking Pads',
+      blurb: '18 to 20-inch belts, widths stated.',
+      url: '/best-wide-walking-pads/',
+    },
   ],
   bottomLine: [
     `For most heavier walkers the <strong class="text-white">MERACH NovaWalk W50 TrekPad</strong>

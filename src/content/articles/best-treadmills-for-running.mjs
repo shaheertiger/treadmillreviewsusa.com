@@ -435,6 +435,12 @@ export default {
       blurb: 'Fast speed and incline changes, motors for hard efforts, and the curved-treadmill option.',
       url: '/best-treadmills-for-hiit/',
     },
+    {
+      kicker: 'Motors',
+      title: 'Best 3 HP Treadmills',
+      blurb: 'Continuous vs peak, labelled pick by pick.',
+      url: '/best-3-hp-treadmills/',
+    },
   ],
   bottomLine: [
     `Buy the deck first. A 60-inch belt on a heavy frame is what makes a treadmill feel like

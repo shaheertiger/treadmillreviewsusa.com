@@ -349,6 +349,12 @@ export default {
       blurb: 'Why it stops and how to cool it.',
       url: '/walking-pad-overheating/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Sunny Treadmill Troubleshooting',
+      blurb: 'Error codes, belt and OIL reminder.',
+      url: '/sunny-treadmill-troubleshooting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Check the outlet, the power switch, the safety key and the remote, then restart the pad

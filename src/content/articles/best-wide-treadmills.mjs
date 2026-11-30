@@ -585,6 +585,12 @@ export default {
       blurb: 'Why length matters more than width for tall runners, and the decks that suit them.',
       url: '/best-treadmills-for-tall-runners/',
     },
+    {
+      kicker: 'Walking pads',
+      title: 'Best Wide Walking Pads',
+      blurb: '18 to 20-inch belts, widths stated.',
+      url: '/best-wide-walking-pads/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For most runners who want a wider belt, buy the Horizon 7.4 AT</strong>:

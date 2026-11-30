@@ -441,6 +441,12 @@ export default {
       blurb: "The self-folding PowerTouch range: TM4500 discontinued, TM4000C, TM6500 at Costco, and a 1-year warranty.",
       url: '/lifesmart-treadmills/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a LifeSmart Treadmill Cost?',
+      blurb: 'Every model, Amazon and Costco.',
+      url: '/how-much-does-a-lifesmart-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Costco is worth checking, not worth starting with.</strong> Its

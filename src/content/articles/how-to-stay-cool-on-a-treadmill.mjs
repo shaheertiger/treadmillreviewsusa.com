@@ -521,6 +521,12 @@ export default {
       blurb: 'Picks whose listings name a console fan.',
       url: '/best-treadmills-with-fan/',
     },
+    {
+      kicker: 'Fixes',
+      title: 'Treadmill Fan Not Working',
+      blurb: 'Console fan checks from makers’ manuals.',
+      url: '/treadmill-fan-not-working/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Staying cool on a treadmill is mostly about air: move it, cool it

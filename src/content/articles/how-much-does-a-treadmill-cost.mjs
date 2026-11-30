@@ -870,6 +870,12 @@ export default {
       blurb: 'Every Schwinn treadmill, delivery and JRNY.',
       url: '/how-much-does-a-schwinn-treadmill-cost/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a LifeSmart Treadmill Cost?',
+      blurb: 'Every model, Amazon and Costco.',
+      url: '/how-much-does-a-lifesmart-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Typical US ranges:</strong> walking pads about $200-$600, budget

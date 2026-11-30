@@ -393,6 +393,12 @@ export default {
       blurb: 'Another club brand most home buyers meet second-hand.',
       url: '/star-trac-treadmills/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a Matrix Treadmill Cost?',
+      blurb: 'Home models by console, rebuilt club units.',
+      url: '/how-much-does-a-matrix-treadmill-cost/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">The Matrix T5x is a club treadmill that home buyers now meet

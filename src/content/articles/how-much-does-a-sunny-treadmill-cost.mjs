@@ -358,6 +358,18 @@ export default {
       blurb: 'What $500 really buys in this year’s sales.',
       url: '/black-friday-treadmill-deals-under-500/',
     },
+    {
+      kicker: 'Price',
+      title: 'How Much Does a LifeSmart Treadmill Cost?',
+      blurb: 'Every model, Amazon and Costco.',
+      url: '/how-much-does-a-lifesmart-treadmill-cost/',
+    },
+    {
+      kicker: 'Fixes',
+      title: 'Sunny Treadmill Troubleshooting',
+      blurb: 'Error codes, belt and OIL reminder.',
+      url: '/sunny-treadmill-troubleshooting/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A Sunny treadmill costs $199.99 to $2,999.99 on its store, and most buyers will pay $250 to $650.</strong>
