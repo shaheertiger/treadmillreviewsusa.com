@@ -216,8 +216,10 @@ export default {
           <p>
             Horizon&rsquo;s own product summary for the <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>7.4 AT</a>, which we read on horizonfitness.com&rsquo;s
             product data the same day, lists the deck, motor, display and 350 lb capacity but does not mention
-            the fan, so for that one the Amazon bullet is the only written source. It is a Horizon-branded
-            listing, but if the fan matters to you, confirm it with Horizon or the seller before ordering.
+            the fan. Horizon&rsquo;s help centre page for the 7.4 AT (updated 18 November 2026, read 30 November)
+            does list a fan under Extras, and the 7.4 AT owner&rsquo;s manual describes a fan key, so the fan is
+            confirmed by Horizon as well as the Amazon listing. If yours will not run, see our
+            <a href="/treadmill-fan-not-working/" class="text-[#0F62FE] font-medium">treadmill fan not working</a> guide.
           </p>`,
     },
     {
@@ -463,14 +465,14 @@ export default {
         'About $300 below Horizon’s own store price on the day',
       ],
       cons: [
-        'The fan is named only in the Amazon bullet, not in Horizon’s own summary',
+        'Horizon’s product summary omits the fan, though its help centre and manual list it',
         'The most expensive pick here',
         'No warranty term on the Amazon listing',
       ],
       bottomLine:
         'The treadmill with a fan to buy if you want room to move and a motor built for intervals.',
       description:
-        'The Horizon 7.4 AT is the pick for anyone who wants extra width, because its 22 by 60-inch deck is two inches wider than any other treadmill here. The Amazon listing names a fan in its final bullet, alongside integrated Bluetooth speakers, an audio jack, a water bottle holder and an energy saver mode. It gives a RapidSync 3.5 CHP continuous-duty motor and a 500 lb thrust incline motor, speeds from 0.5 to 12 mph, a 0–15% incline, 3-Zone Variable Response Cushioning and a 350 lb maximum user weight, with QuickDial controls and programs including 5K, Fat Burn and Hill Climb. It folds with Horizon’s FeatherLight hydraulic system. Horizon’s own product summary lists the deck, motor, LED and 8.25-inch LCD display but not the fan, so confirm it if the fan is essential. Amazon showed it at $1,499.99 on 28 November 2026, against $1,799 on Horizon’s store.',
+        'The Horizon 7.4 AT is the pick for anyone who wants extra width, because its 22 by 60-inch deck is two inches wider than any other treadmill here. The Amazon listing names a fan in its final bullet, alongside integrated Bluetooth speakers, an audio jack, a water bottle holder and an energy saver mode. It gives a RapidSync 3.5 CHP continuous-duty motor and a 500 lb thrust incline motor, speeds from 0.5 to 12 mph, a 0–15% incline, 3-Zone Variable Response Cushioning and a 350 lb maximum user weight, with QuickDial controls and programs including 5K, Fat Burn and Hill Climb. It folds with Horizon’s FeatherLight hydraulic system. Horizon’s product summary lists the deck, motor, LED and 8.25-inch LCD display but not the fan; its help centre page (updated 18 Nov 2026) and the owner’s manual do list one. Amazon showed it at $1,499.99 on 28 November 2026, against $1,799 on Horizon’s store.',
     },
     {
       id: 'ancheer-heavy-duty-auto-incline',

@@ -266,7 +266,7 @@ export default {
             price, and it carries the Cyber Monday Deal label. It is $40.10 above the $1,399 we set in
             October, a figure that was our judgement rather than a price we had seen. If you want a 1250 and
             have been waiting, this is close enough that the $40 is unlikely to matter more than the delivery
-            date; if you are price-led, Monday’s bar is $1,439.10.
+            date; if you are price-led, note that Cyber Monday left it at $1,439.10.
           </p>`,
     },
     {
