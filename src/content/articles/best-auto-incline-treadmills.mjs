@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['The Best', 'Auto Incline Treadmills'],
   standfirst:
@@ -495,6 +495,12 @@ export default {
       title: 'What Incline Should I Walk On?',
       blurb: 'Grades for fitness, weight loss and hiking, and how to build up.',
       url: '/what-incline-should-i-walk-on-a-treadmill/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'Incline Treadmill Deals',
+      blurb: '12% to 45% grades at Cyber Monday prices.',
+      url: '/incline-treadmill-deals/',
     },
   ],
   bottomLine: [

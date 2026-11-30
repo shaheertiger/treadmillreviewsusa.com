@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '2.6k',
   h1: ['The Best Treadmill Brands', 'and How to Judge Them'],
   standfirst:

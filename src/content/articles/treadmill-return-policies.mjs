@@ -6,9 +6,9 @@ export default {
   kicker: 'Where to Buy',
   breadcrumb: { name: 'By Price', url: '/price/' },
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['Treadmill Return Policies', 'and Restocking Fees'],
   standfirst:
@@ -440,6 +440,12 @@ export default {
       title: 'Treadmill Warranty Explained',
       blurb: 'What is covered, what voids it, and how to claim.',
       url: '/treadmill-warranty-guide/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'New Year Treadmill Deals',
+      blurb: 'The prices January sales must beat.',
+      url: '/new-year-treadmill-deals/',
     },
   ],
   bottomLine: [

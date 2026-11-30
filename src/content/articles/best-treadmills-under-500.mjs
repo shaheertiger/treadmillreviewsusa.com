@@ -512,6 +512,12 @@ export default {
       blurb: 'Every XTERRA model, sale vs regular.',
       url: '/how-much-does-an-xterra-treadmill-cost/',
     },
+    {
+      kicker: 'Deals',
+      title: 'New Year Treadmill Deals',
+      blurb: 'The prices January sales must beat.',
+      url: '/new-year-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `Under $500 you are buying a walking machine, and a

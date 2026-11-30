@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Time of Year to Buy a Treadmill',
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '3.3k',
   h1: ['Best Time of Year to', 'Buy a Treadmill'],
   standfirst:
@@ -392,6 +392,12 @@ export default {
       title: 'Christmas Treadmill Deals',
       blurb: 'Gift picks and the prices December must beat.',
       url: '/christmas-treadmill-deals/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'New Year Treadmill Deals',
+      blurb: 'The prices January sales must beat.',
+      url: '/new-year-treadmill-deals/',
     },
   ],
   bottomLine: [

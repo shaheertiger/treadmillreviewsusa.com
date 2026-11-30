@@ -765,6 +765,18 @@ export default {
       blurb: 'How to tell a real treadmill discount from an inflated list price.',
       url: '/treadmill-black-friday-deals/',
     },
+    {
+      kicker: 'Deals',
+      title: 'Incline Treadmill Deals',
+      blurb: '12% to 45% grades at Cyber Monday prices.',
+      url: '/incline-treadmill-deals/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'New Year Treadmill Deals',
+      blurb: 'The prices January sales must beat.',
+      url: '/new-year-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `The NordicTrack Cyber Monday deals worth having are on the T Series and the Commercial LE. On Amazon

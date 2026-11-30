@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.1k',
   h1: ['What Is 12 Incline', 'on a Treadmill?'],
   standfirst:
@@ -522,6 +522,12 @@ export default {
       title: 'Treadmills With the Highest Incline',
       blurb: 'Ranked by maximum grade, from 15% folders to 40% trainers.',
       url: '/treadmills-with-the-highest-incline/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'Incline Treadmill Deals',
+      blurb: '12% to 45% grades at Cyber Monday prices.',
+      url: '/incline-treadmill-deals/',
     },
   ],
   bottomLine: [

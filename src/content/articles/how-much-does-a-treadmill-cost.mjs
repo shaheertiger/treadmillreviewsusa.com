@@ -876,6 +876,12 @@ export default {
       blurb: 'Every model, Amazon and Costco.',
       url: '/how-much-does-a-lifesmart-treadmill-cost/',
     },
+    {
+      kicker: 'Deals',
+      title: 'New Year Treadmill Deals',
+      blurb: 'The prices January sales must beat.',
+      url: '/new-year-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Typical US ranges:</strong> walking pads about $200-$600, budget

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Cyber Monday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-27',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['Cyber Monday', 'Walking Pad Deals 2026'],
   standfirst:
@@ -474,6 +474,12 @@ export default {
       title: 'Christmas Treadmill Deals',
       blurb: 'Gift picks and the prices December must beat.',
       url: '/christmas-treadmill-deals/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'New Year Treadmill Deals',
+      blurb: 'The prices January sales must beat.',
+      url: '/new-year-treadmill-deals/',
     },
   ],
   bottomLine: [

@@ -638,6 +638,18 @@ export default {
       blurb: 'Gift picks and the prices December must beat.',
       url: '/christmas-treadmill-deals/',
     },
+    {
+      kicker: 'Deals',
+      title: 'Incline Treadmill Deals',
+      blurb: '12% to 45% grades at Cyber Monday prices.',
+      url: '/incline-treadmill-deals/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'New Year Treadmill Deals',
+      blurb: 'The prices January sales must beat.',
+      url: '/new-year-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `Cyber Monday 2026 is on 30 November, and it suits
