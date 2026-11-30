@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'November 2026',
-  updatedLong: 'November 15, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-13',
-  modified: '2026-11-15',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['How Thick Should a', 'Treadmill Mat Be?'],
   standfirst:
@@ -45,7 +45,7 @@ export default {
             scuffs and sweat is mostly about coverage; a thin mat that is big enough does it.
             Keeping carpet fibre away from the motor and spreading the machine's weight on a soft
             floor is about firmness and grip. Damping the vibration that travels into the building
-            and is heard as a thud downstairs is the only job where extra thickness of the right
+            and is heard as a <a href="/treadmill-thumping-noise/" class="text-[#0F62FE] font-medium" data-autolink>thud</a> downstairs is the only job where extra thickness of the right
             material pays off, and even then it takes the edge off rather than removing the
             problem.
           </p>

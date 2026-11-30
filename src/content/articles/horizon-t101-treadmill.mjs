@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Horizon T101 Treadmill',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-09-15',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.7k',
   h1: ['Horizon T101', 'Treadmill Review'],
   standfirst:
@@ -141,7 +141,7 @@ export default {
             reference price of $999, with no restock date; Horizon’s own help-centre article on the
             model also described it as sold out. A comparison table further down the same product page
             showed a $599 sale price, which did not match the price at the top of the page, so treat
-            any price as provisional until it is in your basket. Dick’s Sporting Goods carries a T101
+            any price as provisional until it is in your basket. <a href="/dicks-sporting-goods-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Dick’s Sporting Goods</a> carries a T101
             Connect listing, and the machine has been sold on Amazon; we could not confirm stock or
             price at either on the day we checked.
           </p>`,

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['MaxKare Treadmill:', 'Models, Claims and Warranty'],
   standfirst:
@@ -518,6 +518,12 @@ export default {
       title: "Zofdim Treadmills",
       blurb: "How to check a marketplace brand you cannot trace, and alternatives.",
       url: '/zofdim-treadmills/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'East Urban Home Treadmill',
+      blurb: 'The Wayfair compact folding treadmill checked against budget rivals whose makers you can identify.',
+      url: '/east-urban-home-treadmill/',
     },
   ],
   bottomLine: [

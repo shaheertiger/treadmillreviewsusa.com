@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.3k',
   h1: ['Famistar Treadmill:', 'Models, Claims and Warranty'],
   standfirst:
@@ -454,6 +454,12 @@ export default {
       title: "ANCHEER Treadmills",
       blurb: "An Amazon-only walking-pad brand: conflicting listing figures, manuals and warranty via the seller.",
       url: '/ancheer-treadmills/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'East Urban Home Treadmill',
+      blurb: 'The Wayfair compact folding treadmill checked against budget rivals whose makers you can identify.',
+      url: '/east-urban-home-treadmill/',
     },
   ],
   bottomLine: [

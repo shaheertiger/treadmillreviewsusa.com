@@ -573,6 +573,12 @@ export default {
       blurb: 'The pad prices January sales must beat.',
       url: '/new-year-walking-pad-deals/',
     },
+    {
+      kicker: 'Brand',
+      title: 'KingSmith WalkingPad',
+      blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
+      url: '/kingsmith-walkingpad/',
+    },
   ],
   bottomLine: [
     `Walking pads are discounted so often that a Black Friday badge tells you very little. The

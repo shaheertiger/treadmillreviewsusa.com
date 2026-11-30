@@ -224,8 +224,8 @@ export default {
       html: `          <p>
             <strong>Yagud is a real Amazon seller brand with a range of home-fitness products, but it publishes very little
             about itself.</strong> On 30 November 2026 a search of Amazon US for “Yagud” returned, besides its walking pads,
-            Yagud under-desk elliptical leg exercisers at $50.99, a Yagud adjustable dumbbell set at $216.59, an adjustable
-            kettlebell and a two-in-one hip abductor machine. That pattern, a wide catalogue of compact home equipment sold
+            Yagud under-desk elliptical leg exercisers at $50.99, a Yagud adjustable dumbbell set at $216.59, an <a href="/best-adjustable-kettlebells/" class="text-[#0F62FE] font-medium" data-autolink>adjustable
+            kettlebell</a> and a two-in-one hip abductor machine. That pattern, a wide catalogue of compact home equipment sold
             mainly through Amazon, is typical of the brands that now fill Amazon’s walking pad results.
           </p>
           <p>
@@ -352,7 +352,7 @@ export default {
       heading: 'The $339 Yagud vs Near-Identical 12% Pads',
       navLabel: 'Look-Alike Listings',
       html: `          <p>
-            The Yagud 12% Auto Incline Walking Pad’s feature list is unusually specific: nine incline levels to 12%, a
+            The Yagud 12% Auto Incline Walking Pad’s feature list is unusually specific: nine <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline levels</a> to 12%, a
             450 lb steel frame, a Bluetooth speaker, an RGB display, the FitYo app with no subscription, a three-year warranty
             and 24/7 support. Searching Amazon for those features on 30 November 2026 turned up several other brands’ pads
             with the same list.

@@ -517,6 +517,12 @@ export default {
       blurb: 'Error codes, stopping, belt and app.',
       url: '/echelon-treadmill-troubleshooting/',
     },
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Static Shock',
+      blurb: 'Why a treadmill shocks you, the humidity that stops it, and grounding options with costs.',
+      url: '/treadmill-static-shock/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Diagnose by timing.</strong> Stops within seconds point at the

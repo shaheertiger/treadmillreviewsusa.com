@@ -631,6 +631,12 @@ export default {
       blurb: 'What frame, motor, parts and labour terms really cover, and what to ask.',
       url: '/treadmill-warranty-guide/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Vision Fitness Treadmills',
+      blurb: 'The T600 and newer Summit and Vista, current prices, and how to check the recall serial ranges.',
+      url: '/vision-fitness-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A TRUE treadmill is a heavy, dealer-installed machine from a

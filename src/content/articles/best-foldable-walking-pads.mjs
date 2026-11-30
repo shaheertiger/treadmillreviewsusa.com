@@ -148,7 +148,7 @@ export default {
             more flattering number.
           </p>
           <p>
-            Four of the seven are WalkingPad models. That is not a preference for the brand: KingSmith, the
+            Four of the seven are <a href="/kingsmith-walkingpad/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad models</a>. That is not a preference for the brand: KingSmith, the
             company behind WalkingPad, says on its own store that it invented the folding treadmill it calls a
             WalkingPad, and its pads made up more of the fold-in-half results in our Amazon searches than any
             other brand's. The three non-WalkingPad picks are the only other pads we found
@@ -359,7 +359,7 @@ export default {
           </p>
           <p>
             <strong>Motor figures disagree, as they usually do.</strong> WalkingPad's specification table
-            gives the C2 a 3 HP brushless motor while the Amazon listing says 2.0 HP; FlexiSpot gives no
+            gives the C2 a 3 HP <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a> while the Amazon listing says 2.0 HP; FlexiSpot gives no
             horsepower at all; JAGJOG gives 550 watts. None of this is a reason to choose one pad over another
             at walking speed. For what motor ratings on pads actually mean, see the
             <a href="/walking-pad-buying-guide/" class="text-[#0F62FE] font-medium">walking pad buying guide</a>.

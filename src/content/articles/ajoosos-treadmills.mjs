@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '6.6k',
   h1: ['AJOOSOS 2-in-1 Under Desk Treadmill:', 'What We Could Confirm'],
   standfirst:
@@ -159,7 +159,7 @@ export default {
             go-karts and motorcycles, and scooter parts. There was no treadmill, walking pad or
             fitness product of any kind.</li>
             <li><strong>Amazon.</strong> Search engines index an Amazon listing, ASIN B0GLNJTVH4,
-            titled “AJOOSOS Foldable Walking Pad Treadmill for Home with Incline &amp; Handle Bar, 2 in 1
+            titled “AJOOSOS <a href="/best-foldable-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>Foldable Walking Pad</a> Treadmill for Home with Incline &amp; Handle Bar, 2 in 1
             Portable Under Desk, 2.0 HP Low Noise Treadmill with Remote Control”. Amazon returned a
             server error each time we tried to read it, so we could not see the price, the seller, the
             specification table or the reviews.</li>

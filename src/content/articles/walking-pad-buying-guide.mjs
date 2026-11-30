@@ -528,7 +528,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Download the manual before you buy</h3>
           <p>
             The manual is where the honest numbers live: the continuous motor rating, any maximum
-            running time before a rest, the lubrication interval, the electrical requirements and
+            running time before a rest, the <a href="/how-often-to-lubricate-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>lubrication interval</a>, the electrical requirements and
             exactly what the warranty covers. If a seller cannot or will not supply a manual before
             purchase, that is a reason to keep looking.
           </p>`,
@@ -704,6 +704,12 @@ export default {
       title: 'New Year Walking Pad Deals',
       blurb: 'The pad prices January sales must beat.',
       url: '/new-year-walking-pad-deals/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Foldable Walking Pads',
+      blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
+      url: '/best-foldable-walking-pads/',
     },
   ],
   bottomLine: [

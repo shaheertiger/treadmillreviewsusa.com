@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-17',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['Is a Treadmill Good', 'for Seniors?'],
   standfirst:
@@ -534,6 +534,12 @@ export default {
       title: 'Walking Pad vs Treadmill for Seniors',
       blurb: 'Rails, step height and starting speed compared for older walkers.',
       url: '/walking-pad-vs-treadmill-for-seniors/',
+    },
+    {
+      kicker: 'Calculator',
+      title: 'Duke Treadmill Score Calculator',
+      blurb: 'Work out the Duke score from Bruce minutes, ST change and angina, with risk groups and examples.',
+      url: '/duke-treadmill-score/',
     },
   ],
   bottomLine: [

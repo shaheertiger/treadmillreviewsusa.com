@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.8k',
   h1: ['Treadmill Cushioning', 'Explained'],
   standfirst:
@@ -262,7 +262,7 @@ export default {
           </p>
           <p>
             The change is gradual enough that most owners do not notice it happening. Signs
-            include a deck that feels harder than it used to, a new thud or knock on footstrike,
+            include a deck that feels harder than it used to, a new <a href="/treadmill-thumping-noise/" class="text-[#0F62FE] font-medium" data-autolink>thud</a> or knock on footstrike,
             uneven feel from one side to the other, or isolators that look flattened or split if
             you lift the deck and inspect them. On many machines isolators are inexpensive,
             replaceable parts, and replacing a worn set can restore much of the original feel.

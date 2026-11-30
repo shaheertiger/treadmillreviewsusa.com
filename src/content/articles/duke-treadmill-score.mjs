@@ -300,7 +300,7 @@ export default {
           <p>
             The treadmill angina index records chest pain during the test on a three-point scale.
             It is 0 if you had no angina, 1 if you had angina but it did not stop the test, and 2 if
-            angina was the reason the test stopped. Breathlessness, tired legs or knee pain are not
+            angina was the reason the test stopped. Breathlessness, tired legs or <a href="/are-treadmills-bad-for-your-knees/" class="text-[#0F62FE] font-medium" data-autolink>knee pain</a> are not
             angina for this purpose, which is why the staff ask you exactly what you feel and where.
             A test that ends because you are exhausted, with no chest pain, scores 0 however hard it
             felt.

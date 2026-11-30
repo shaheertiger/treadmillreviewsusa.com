@@ -621,6 +621,12 @@ export default {
       blurb: 'A discontinued Johnson Health Tech line: the LS10.0T, buying used, parts and what replaced it.',
       url: '/livestrong-treadmill/',
     },
+    {
+      kicker: 'Budget brand',
+      title: 'Yagud Walking Pads',
+      blurb: 'Four Yagud pads from $93 to $339 checked against their listings, and the rivals that match them on paper.',
+      url: '/yagud-walking-pad/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A Deer Run treadmill is a budget walking pad or folding treadmill

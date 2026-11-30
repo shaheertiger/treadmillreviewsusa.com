@@ -874,6 +874,24 @@ export default {
       blurb: 'The pad prices January sales must beat.',
       url: '/new-year-walking-pad-deals/',
     },
+    {
+      kicker: 'Budget brand',
+      title: 'Yagud Walking Pads',
+      blurb: 'Four Yagud pads from $93 to $339 checked against their listings, and the rivals that match them on paper.',
+      url: '/yagud-walking-pad/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Foldable Walking Pads',
+      blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
+      url: '/best-foldable-walking-pads/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'KingSmith WalkingPad',
+      blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
+      url: '/kingsmith-walkingpad/',
+    },
   ],
   bottomLine: [
     `For most people the <strong class="text-white">MERACH NovaWalk W50 TrekPad</strong> is the incline

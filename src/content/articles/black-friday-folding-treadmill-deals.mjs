@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-28',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '2.4k',
   h1: ['Black Friday', 'Folding Treadmill Deals 2026'],
   standfirst:
@@ -259,7 +259,7 @@ export default {
           <ul>
             <li><strong>Horizon T101.</strong> Amazon search shows the current T101 Connect alongside an older T101 marked as the "old model", a T101-3 and a T101-04. The current model is the T101 Connect, SKU HTM1483-01. Older T101-05 units were recalled in October 2022 over unexpected speed changes; that recall does not cover the Connect, but it is a reason to check the model on any unusually cheap listing.</li>
             <li><strong>Horizon 7.0 AT.</strong> The current version is SKU HTM1457-01. Older 7.0 AT figures — 253 lb, different dimensions — still turn up in search results and describe an earlier machine. Apple Watch and GymKit pairing is a quick check that you are looking at the current one.</li>
-            <li><strong>NordicTrack T Series.</strong> The current T Series 10 is model NTL15425. The T Series 5 and T Series 8 are cheaper retail-only machines under the same series name, and older T 6.5 S and similar names still circulate. The T Series 5 is the one whose fold we could not confirm.</li>
+            <li><strong>NordicTrack T Series.</strong> The current T Series 10 is model NTL15425. The T Series 5 and T Series 8 are cheaper retail-only machines under the same series name, and older <a href="/nordictrack-t-6-5-s-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>T 6.5 S</a> and similar names still circulate. The T Series 5 is the one whose fold we could not confirm.</li>
             <li><strong>ProForm Carbon TLS.</strong> The model number is PFTL79925. Carbon T7, Carbon T10 and Carbon TL are different, older machines.</li>
             <li><strong>Sole F65.</strong> Sole's 2026 F65 lists a 20 by 60-inch deck and a 350 lb user limit. Earlier F65s were described with a <a href="/best-wide-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>22-inch deck</a> and a 325 lb limit. A discounted F65 may be either, so get the model year in writing.</li>
             <li><strong>UREVO Strol 2E.</strong> At least one Amazon listing titled "Strol 2E" describes a 12% incline and a 300 lb limit, which belong to the Strol 2E Pro. The Strol 2E is flat and lists 265 lb.</li>

@@ -675,6 +675,12 @@ export default {
       blurb: 'Every MERACH pad and treadmill, priced.',
       url: '/how-much-does-a-merach-treadmill-cost/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Yesoul Treadmills',
+      blurb: 'T3S Plus and the 30%-incline T5 line: prices, trials, warranty and no required subscription.',
+      url: '/yesoul-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Merach makes good-value walking machines, not running treadmills.</strong> The

@@ -476,6 +476,12 @@ export default {
       blurb: 'Picks that arrive fully assembled.',
       url: '/best-no-assembly-treadmills/',
     },
+    {
+      kicker: 'Budget brand',
+      title: 'East Urban Home Treadmill',
+      blurb: 'The Wayfair compact folding treadmill checked against budget rivals whose makers you can identify.',
+      url: '/east-urban-home-treadmill/',
+    },
   ],
   bottomLine: [
     `Judge the fold, not the folded dimensions. The

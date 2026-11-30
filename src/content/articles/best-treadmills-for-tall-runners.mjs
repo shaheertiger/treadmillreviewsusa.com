@@ -469,6 +469,12 @@ export default {
       blurb: 'Treadmills with a verified 22-inch running surface, and listed width versus usable width.',
       url: '/best-wide-treadmills/',
     },
+    {
+      kicker: 'Roundup',
+      title: 'Best Low-Profile Treadmills',
+      blurb: 'Treadmills with the lowest step-up height, for low ceilings and tall runners.',
+      url: '/best-low-profile-treadmills/',
+    },
   ],
   bottomLine: [
     `Sixty inches of belt is the floor, usable length is the number that matters, and above

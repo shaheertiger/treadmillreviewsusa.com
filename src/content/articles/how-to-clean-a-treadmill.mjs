@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.4k',
   h1: ['How to Clean', 'a Treadmill'],
   standfirst:
@@ -478,6 +478,12 @@ export default {
       title: 'Best Treadmill Cleaning Products',
       blurb: 'Console-safe cleaners, cloths and tools for under the belt, and the products to keep away from a deck.',
       url: '/best-treadmill-cleaning-products/',
+    },
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Water Damage',
+      blurb: 'Flooded basement, spills or a wet console: what to check before powering on, and what repair costs.',
+      url: '/treadmill-water-damage/',
     },
   ],
   bottomLine: [

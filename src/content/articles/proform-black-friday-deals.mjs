@@ -11,8 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 23, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-23',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['ProForm Treadmill', 'Black Friday Deals 2026'],
   standfirst:
@@ -601,6 +602,12 @@ export default {
       title: 'Cyber Monday Treadmill Deals 2026',
       blurb: 'What changes between Friday and Monday, and Christmas delivery.',
       url: '/cyber-monday-treadmill-deals/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'NordicTrack treadmill prices checked on Cyber Monday, against earlier dated prices.',
+      url: '/nordictrack-cyber-monday-deals/',
     },
   ],
   bottomLine: [

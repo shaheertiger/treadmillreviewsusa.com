@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.8k',
   h1: ['Best Horizon Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -524,6 +524,12 @@ export default {
       title: "Horizon T202 Review",
       blurb: "The cheapest 60-inch Horizon: checked specs, the unrated motor, one-year parts cover, and T101 vs 7.0 AT.",
       url: '/horizon-t202-treadmill/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'Vision Fitness Treadmills',
+      blurb: 'The T600 and newer Summit and Vista, current prices, and how to check the recall serial ranges.',
+      url: '/vision-fitness-treadmills/',
     },
   ],
   bottomLine: [

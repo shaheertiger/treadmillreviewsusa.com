@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'NordicTrack X24 Treadmill',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['NordicTrack X24', 'Treadmill Review'],
   standfirst:
@@ -497,6 +497,12 @@ export default {
       title: 'How Much Does an Incline Trainer Cost?',
       blurb: 'X16, X24 and cheaper high-incline options.',
       url: '/how-much-does-an-incline-trainer-cost/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'NordicTrack Cyber Monday Deals',
+      blurb: 'NordicTrack treadmill prices checked on Cyber Monday, against earlier dated prices.',
+      url: '/nordictrack-cyber-monday-deals/',
     },
   ],
   bottomLine: [

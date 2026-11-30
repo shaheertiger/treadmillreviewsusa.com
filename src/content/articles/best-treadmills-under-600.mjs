@@ -563,6 +563,12 @@ export default {
       blurb: 'Typical US prices from walking pads to gym machines, and the costs after checkout.',
       url: '/how-much-does-a-treadmill-cost/',
     },
+    {
+      kicker: 'Brand',
+      title: 'LifeSmart Treadmills',
+      blurb: 'TM4500 PowerTouch, TM6500 and the rest of the range, with prices, warranty and who each suits.',
+      url: '/lifesmart-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For most homes the best treadmill under $600 is the ProForm Carbon TLS</strong>:

@@ -589,6 +589,12 @@ export default {
       blurb: 'Motor prices by brand, labour, and when to replace.',
       url: '/treadmill-motor-replacement-cost/',
     },
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Water Damage',
+      blurb: 'Flooded basement, spills or a wet console: what to check before powering on, and what repair costs.',
+      url: '/treadmill-water-damage/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Diagnose the component before anyone is paid.</strong> Lubricate

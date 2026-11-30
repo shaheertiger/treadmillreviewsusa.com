@@ -450,6 +450,12 @@ ${row('Machine weight', '425–434 lb', 'Not confirmed')}
       blurb: "iFIT's commercial brand: the t8.9b, Reflex models and incline trainers.",
       url: '/freemotion-treadmills/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Vision Fitness Treadmills',
+      blurb: 'The T600 and newer Summit and Vista, current prices, and how to check the recall serial ranges.',
+      url: '/vision-fitness-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Most US gyms use commercial treadmills from Life Fitness, Precor,

@@ -615,7 +615,7 @@ export default {
       id: 'tell-a-technician',
       heading: 'If You Call a Technician: What to Have Ready',
       html: `          <p>
-            Some thumps end with a call to the manufacturer or an independent technician, usually
+            Some thumps end with a call to the manufacturer or an <a href="/treadmill-repair-near-me/" class="text-[#0F62FE] font-medium" data-autolink>independent technician</a>, usually
             the motor, flywheel and incline cases, or a belt on a machine still under warranty. The
             timing work you have already done is exactly what shortens that call.
           </p>

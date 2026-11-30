@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-16',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['Best Boxing Equipment', 'for Home'],
   standfirst:
@@ -213,7 +213,7 @@ export default {
             sessions around your neighbours helps more than any product.
           </p>
           <p>
-            <strong>Structure-borne noise</strong> is the thud that travels through the floor or the
+            <strong>Structure-borne noise</strong> is the <a href="/treadmill-thumping-noise/" class="text-[#0F62FE] font-medium" data-autolink>thud</a> that travels through the floor or the
             ceiling fixing into the next home. This is the bigger problem in flats. A free-standing
             bag rocks on its base and thumps the floor on hard hits; a ceiling-hung bag passes
             vibration straight into the structure; footwork and skipping add their own thuds. A thick

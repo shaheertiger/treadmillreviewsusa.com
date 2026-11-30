@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Goplus 2-in-1 Treadmill',
   kicker: 'Model Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.1k',
   h1: ['Goplus 2-in-1 Treadmill', 'Review: The SuperFit'],
   standfirst:
@@ -452,6 +452,12 @@ export default {
       title: 'Redliro Under Desk Treadmill',
       blurb: 'What Redliro listings claim, where they disagree, and the return terms to read first.',
       url: '/redliro-under-desk-treadmill/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'East Urban Home Treadmill',
+      blurb: 'The Wayfair compact folding treadmill checked against budget rivals whose makers you can identify.',
+      url: '/east-urban-home-treadmill/',
     },
   ],
   bottomLine: [

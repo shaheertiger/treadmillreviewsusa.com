@@ -9,9 +9,9 @@ export default {
   crumbLabel: 'WalkingPad Z1',
   kicker: 'Product Review',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-20',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.9k',
   h1: ['WalkingPad Z1', 'Review: Folds in Half, Walks Only'],
   standfirst:
@@ -211,7 +211,7 @@ export default {
       heading: 'Speed, Remote and the KS Fit App',
       html: `          <p>
             The Z1 has no console you touch while walking. You control it with a small remote, which
-            comes with a wristband, or with KingSmith’s KS Fit app. A display at the front of the deck
+            comes with a wristband, or with <a href="/kingsmith-walkingpad/" class="text-[#0F62FE] font-medium" data-autolink>KingSmith</a>’s KS Fit app. A display at the front of the deck
             cycles through speed, distance, time and calories. WalkingPad’s table lists app and remote
             control for the Z1; it does not list the FootSense mode it lists for the A1 Pro, in which
             the pad speeds up or slows down as you move forward or back on the belt.
@@ -602,6 +602,12 @@ export default {
       title: "WalkingPad A1 Pro Review",
       blurb: "KingSmith's fold-in-half pad, still sold at $499: the 230 vs 300 lb versions, a three-way motor conflict.",
       url: '/walkingpad-a1-pro-review/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Foldable Walking Pads',
+      blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
+      url: '/best-foldable-walking-pads/',
     },
   ],
   bottomLine: [

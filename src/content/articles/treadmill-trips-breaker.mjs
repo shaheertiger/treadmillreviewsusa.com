@@ -490,6 +490,18 @@ export default {
       blurb: 'Power, error log and belt, from Precor manuals.',
       url: '/precor-treadmill-troubleshooting/',
     },
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Water Damage',
+      blurb: 'Flooded basement, spills or a wet console: what to check before powering on, and what repair costs.',
+      url: '/treadmill-water-damage/',
+    },
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Static Shock',
+      blurb: 'Why a treadmill shocks you, the humidity that stops it, and grounding options with costs.',
+      url: '/treadmill-static-shock/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Follow the fault.</strong> Plug directly into a healthy circuit

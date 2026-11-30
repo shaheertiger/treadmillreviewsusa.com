@@ -595,6 +595,18 @@ export default {
       blurb: 'Peak versus continuous ratings, and why the difference matters.',
       url: '/treadmill-horsepower-guide/',
     },
+    {
+      kicker: 'Budget brand',
+      title: 'East Urban Home Treadmill',
+      blurb: 'The Wayfair compact folding treadmill checked against budget rivals whose makers you can identify.',
+      url: '/east-urban-home-treadmill/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'Yagud Walking Pads',
+      blurb: 'Four Yagud pads from $93 to $339 checked against their listings, and the rivals that match them on paper.',
+      url: '/yagud-walking-pad/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">Buy the Wellfit TM037 for light daily walking, on a budget, with

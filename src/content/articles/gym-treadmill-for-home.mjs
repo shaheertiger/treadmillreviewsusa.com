@@ -410,6 +410,12 @@ export default {
       blurb: "The discontinued Elevation Series 95T and older 95Ti bought remanufactured: consoles, prices and the.",
       url: '/life-fitness-95t-treadmill/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Vision Fitness Treadmills',
+      blurb: 'The T600 and newer Summit and Vista, current prices, and how to check the recall serial ranges.',
+      url: '/vision-fitness-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">A gym treadmill can be a superb home machine</strong> for heavy,

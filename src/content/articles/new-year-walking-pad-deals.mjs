@@ -454,6 +454,12 @@ export default {
       blurb: 'Which pad to choose before you worry about the price.',
       url: '/best-walking-pads/',
     },
+    {
+      kicker: 'Brand',
+      title: 'KingSmith WalkingPad',
+      blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
+      url: '/kingsmith-walkingpad/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">These are the prices a New Year walking pad deal has to beat.</strong> On or before

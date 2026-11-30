@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Best Treadmills for Apartments',
   kicker: "Buyer's Guide",
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-09-08',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '3.6k',
   h1: ['Best Treadmills for', 'Apartments'],
   standfirst:
@@ -455,6 +455,12 @@ export default {
       title: 'Dimensions & Space Requirements',
       blurb: 'Footprint, clearance behind the deck, ceiling height and the delivery route.',
       url: '/treadmill-dimensions-space-requirements/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Low-Profile Treadmills',
+      blurb: 'Treadmills with the lowest step-up height, for low ceilings and tall runners.',
+      url: '/best-low-profile-treadmills/',
     },
   ],
   bottomLine: [

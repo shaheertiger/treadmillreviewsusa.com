@@ -467,7 +467,7 @@ export default {
       id: 'walking-pad-desk',
       heading: 'Static on a Walking Pad or Treadmill Desk',
       html: `          <p>
-            Walking pads generate static exactly as full treadmills do: a synthetic belt, rubber
+            <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>Walking pads</a> generate static exactly as full treadmills do: a synthetic belt, rubber
             soles and, very often, a carpeted home office in winter. What changes is where the
             charge goes. Most pads have no metal handrail or console, so the first metal you touch
             is usually the desk frame, a monitor arm, a laptop with a metal case or the metal

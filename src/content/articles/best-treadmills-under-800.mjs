@@ -507,6 +507,12 @@ export default {
       blurb: 'The annual discount cycle, and the three weeks to avoid entirely.',
       url: '/best-time-of-year-to-buy-a-treadmill/',
     },
+    {
+      kicker: 'Brand',
+      title: 'LifeSmart Treadmills',
+      blurb: 'TM4500 PowerTouch, TM6500 and the rest of the range, with prices, warranty and who each suits.',
+      url: '/lifesmart-treadmills/',
+    },
   ],
   bottomLine: [
     `This is the most valuable $300 in the treadmill market — deck, motor, frame and warranty

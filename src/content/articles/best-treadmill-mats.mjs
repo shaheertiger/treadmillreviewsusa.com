@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmill Mats',
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '2.1k',
   h1: ['Best Treadmill Mats', 'for Every Floor'],
   standfirst:
@@ -223,7 +223,7 @@ export default {
           </p>
           <p>
             A useful test before spending on a heavy rubber mat: ask someone to stand in the room
-            below while you walk and then jog. If the complaint is a dull, rhythmic thud, a dense
+            below while you walk and then jog. If the complaint is a dull, rhythmic <a href="/treadmill-thumping-noise/" class="text-[#0F62FE] font-medium" data-autolink>thud</a>, a dense
             mat will help. If it is a hum or a whine, the source is the motor and the mat will not.
           </p>`,
     },
@@ -517,6 +517,12 @@ export default {
       title: "Best Treadmill Mats for Carpet",
       blurb: "Five treadmill mats for carpet checked against their Amazon listings: dense rubber and solid vinyl that…",
       url: '/best-treadmill-mats-for-carpet/',
+    },
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Static Shock',
+      blurb: 'Why a treadmill shocks you, the humidity that stops it, and grounding options with costs.',
+      url: '/treadmill-static-shock/',
     },
   ],
   bottomLine: [

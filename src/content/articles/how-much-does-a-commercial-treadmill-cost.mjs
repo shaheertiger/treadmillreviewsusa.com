@@ -516,6 +516,12 @@ export default {
       blurb: 'Home models by console, rebuilt club units.',
       url: '/how-much-does-a-matrix-treadmill-cost/',
     },
+    {
+      kicker: 'Brand',
+      title: 'Vision Fitness Treadmills',
+      blurb: 'The T600 and newer Summit and Vista, current prices, and how to check the recall serial ranges.',
+      url: '/vision-fitness-treadmills/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">New full-commercial treadmills</strong> were listed at roughly $9,000
