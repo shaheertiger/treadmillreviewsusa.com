@@ -1,14 +1,14 @@
 export default {
   slug: 'best-dog-treadmills-for-small-dogs',
   title: 'Best Dog Treadmills for Small Dogs (2026): Toy & Small Breeds',
-  description: "The GoPet PetRun PR700 is the best small-dog treadmill: 28 x 16 in. belt, 0.6–8 mph, dogs up to 44 lb, about $590. The budget GYMAX pick is about $180.",
+  description: "The GoPet PetRun PR700 is the best small-dog treadmill: 28 x 16 in. belt, dogs up to 44 lb, about $590. The budget GYMAX pick is about $180.",
   crumbLabel: 'Dog Treadmills for Small Dogs',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.5k',
   h1: ['Best Dog Treadmills for Small Dogs', 'Sized for Toy and Small Breeds'],
   standfirst:
@@ -351,7 +351,7 @@ export default {
       badge: 'Best Overall',
       amazonUrl: 'https://www.amazon.com/dp/B006GR9FYS?tag=sktiger-20',
       priceRange: '$590 at two US dealers (5 Nov 2026); $851.92 on Amazon (9 Nov 2026)',
-      specs: '28 x 16 in. running surface · 0.6–8 mph · for dogs up to 44 lb · 1-year warranty',
+      specs: '28 x 16 in. running surface · 0.6–7.5 mph on GoPet’s spec table (1–8 mph on its product page) · for dogs up to 44 lb · 1-year warranty',
       pros: [
         'Built as a dog treadmill for toy breeds, with side panels and a low starting speed',
         'Two US dealers agree on its size, speed range and price, and listed it in stock',
@@ -366,7 +366,7 @@ export default {
       bottomLine:
         'The treadmill to buy for a toy breed, if your dog measures up to about 14 inches from nose to base of tail and you accept the no-returns terms.',
       description:
-        'The PR700 is GoPet’s toy-breed treadmill, and on 5 November 2026 it was the only dog treadmill at Canine Athletes, the main US specialist dealer, marked for toy breeds. Canine Athletes and FactoryPure agree on a 28 by 16-inch running surface, speeds from 0.6 to 8 mph, a one-year warranty and a $590 price; both list a maximum dog weight of 44 lb, though FactoryPure’s overview says 45 lb. Canine Athletes adds an overall size of 46 by 23 by 11 inches, a unit weight of 63 lb and an adjustable “Air Step” incline without a stated range. Canine Athletes marked it very low in stock and FactoryPure in stock, shipping direct from GoPet in five to seven business days by freight. Walmart’s listing showed it higher, at $724.24 plus shipping. GoPet treadmills are not returnable once shipped at Canine Athletes, which charges a $300 cancellation fee, so measure your dog before ordering: 28 inches is right for a Chihuahua, Yorkie or toy poodle, and short for a Dachshund. Amazon also lists the PR700, for dogs up to 44 lb by its title, at $851.92 on 9 November 2026; that is about $260 more than the dealers charged, so check who the seller is and what its returns terms are before choosing Amazon for the convenience.',
+        'The PR700 is GoPet’s toy-breed treadmill, and on 5 November 2026 it was the only dog treadmill at Canine Athletes, the main US specialist dealer, marked for toy breeds. Canine Athletes and FactoryPure agree on a 28 by 16-inch running surface, speeds from 0.6 to 8 mph (GoPet’s own pages say 0.6 to 7.5 mph on its specification table and 1 to 8 mph on its product page, so ask which applies to your unit), a one-year warranty and a $590 price; both list a maximum dog weight of 44 lb, though FactoryPure’s overview says 45 lb. Canine Athletes adds an overall size of 46 by 23 by 11 inches, a unit weight of 63 lb and an adjustable “Air Step” incline without a stated range. Canine Athletes marked it very low in stock and FactoryPure in stock, shipping direct from GoPet in five to seven business days by freight. Walmart’s listing showed it higher, at $724.24 plus shipping. GoPet treadmills are not returnable once shipped at Canine Athletes, which charges a $300 cancellation fee, so measure your dog before ordering: 28 inches is right for a Chihuahua, Yorkie or toy poodle, and short for a Dachshund. Amazon also lists the PR700, for dogs up to 44 lb by its title, at $851.92 on 9 November 2026; that is about $260 more than the dealers charged, so check who the seller is and what its returns terms are before choosing Amazon for the convenience.',
     },
     {
       id: 'gymax-dog-treadmill-2hp',

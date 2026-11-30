@@ -118,7 +118,7 @@ export default {
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Store</th><th class="${th}">Returns</th><th class="${th}">Warranty</th><th class="${th}">Other</th></tr></thead>
             <tbody>
-              <tr><td class="${td}">WalkingPad.com</td><td class="${td}">30 days from delivery; return shipping deducted, estimated from $100 for the C2 and $120 for the R2 and X21</td><td class="${td}">One-year limited warranty</td><td class="${td}">Price matching on request; codes cannot be combined</td></tr>
+              <tr><td class="${td}">WalkingPad.com</td><td class="${td}">30 days from delivery; return shipping deducted: a pre-paid label costs $80 or more for the C2 and $100 or more for the R2 and X21 (WalkingPad refund policy, 30 November 2026)</td><td class="${td}">One-year limited warranty</td><td class="${td}">Price matching on request; codes cannot be combined</td></tr>
               <tr><td class="${td}">UREVO.com</td><td class="${td}">14 days from receipt, unused; buyer pays return shipping for a change of mind</td><td class="${td}">1 year + 180 days with app registration (FAQ also says 2 years on UREVO.com)</td><td class="${td}">30-day price match advertised</td></tr>
               <tr><td class="${td}">Amazon</td><td class="${td}">Amazon’s window and the seller’s terms</td><td class="${td}">The maker’s terms for its sales channel</td><td class="${td}">Check the seller line on the listing</td></tr>
             </tbody>
@@ -290,11 +290,11 @@ export default {
       cons: [
         'A 220 lb limit, the lowest here',
         'A narrow belt that some walkers find constricting',
-        'WalkingPad’s return shipping is estimated from $100 for this model',
+        'A WalkingPad pre-paid return label costs $80 or more for this model',
       ],
       bottomLine:
         'A real Black Friday price for the most compact pad here. Buy on Cyber Monday at $379 or less if you are well under 220 lb.',
-      description: `The C2 is WalkingPad’s compact folding pad, and for most of October it sat at $429 against a $599 “compare at” price on WalkingPad’s own store, which is why our Black Friday page said $379 or less would be a deal. On 27 November WalkingPad listed it at exactly $379 and Amazon at $362.57, so the target is met on both. The Amazon listing gives a 1 to 4 mph speed range, a 220 lb maximum user weight, a 55 lb machine weight, a 2.0 HP motor and a 180-degree folding design that is 5.4 inches high when folded; it arrives assembled and runs from the remote or app. WalkingPad also sells a C2 Mini at $399 and C2 desk bundles from $528, which are different products, so check what is in your basket. Because WalkingPad deducts return shipping estimated from $100 for this model if you buy direct and change your mind, the Amazon price with Amazon’s return terms may be the better buy for a first pad.`,
+      description: `The C2 is WalkingPad’s compact folding pad, and for most of October it sat at $429 against a $599 “compare at” price on WalkingPad’s own store, which is why our Black Friday page said $379 or less would be a deal. On 27 November WalkingPad listed it at exactly $379 and Amazon at $362.57, so the target is met on both. The Amazon listing gives a 1 to 4 mph speed range, a 220 lb maximum user weight, a 55 lb machine weight, a 2.0 HP motor and a 180-degree folding design that is 5.4 inches high when folded; it arrives assembled and runs from the remote or app. WalkingPad also sells a C2 Mini at $399 and C2 desk bundles from $528, which are different products, so check what is in your basket. Because WalkingPad charges $80 or more for a pre-paid return label on this model if you buy direct and change your mind, the Amazon price with Amazon’s return terms may be the better buy for a first pad.`,
     },
     {
       id: 'urevo-cyberpad',
@@ -382,7 +382,7 @@ export default {
       cons: [
         '$22.65 above the $699 we set as a real deal',
         'No incline at this price',
-        'WalkingPad deducts return shipping on direct returns (from $120 for the R1 Pro and R2)',
+        'WalkingPad charges $100 or more for a pre-paid return label on the R1 Pro and R2',
       ],
       bottomLine:
         'Watch it on Cyber Monday. At $699 or less it is the pad to buy if you want to jog as well as walk.',
@@ -408,7 +408,7 @@ export default {
     },
     {
       q: 'Is Amazon or the maker’s store cheaper for walking pads?',
-      a: `On 27 November 2026 Amazon was a little cheaper for four of five pads we compared. The makers’ stores have their own terms: WalkingPad deducts return shipping from about $100, and UREVO allows 14 days for unused returns. Both advertised price matching.`,
+      a: `On 27 November 2026 Amazon was a little cheaper for four of five pads we compared. The makers’ stores have their own terms: WalkingPad charges $80 or more for a pre-paid return label ($100 or more on larger models), and UREVO allows 14 days for unused returns. Both advertised price matching.`,
     },
   ],
   mistakesHeading: 'Common Mistakes With Cyber Monday Walking Pad Deals',
@@ -424,7 +424,7 @@ export default {
     },
     {
       title: 'Ignoring the return cost',
-      body: `WalkingPad’s direct returns deduct shipping estimated from $100. On a $300 pad that can wipe out the saving, so be sure before you buy direct.`,
+      body: `A WalkingPad pre-paid return label costs $80 or more, and $100 or more on larger models. On a $300 pad that can wipe out the saving, so be sure before you buy direct.`,
     },
     {
       title: 'Choosing a pad too small for you because it is cheap',
