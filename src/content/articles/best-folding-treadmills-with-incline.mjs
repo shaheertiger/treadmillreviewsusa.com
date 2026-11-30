@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-21',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.2k',
   h1: ['Best Folding Treadmills With Incline', 'Real Treadmills That Climb, Then Fold Away'],
   standfirst:
@@ -526,6 +526,12 @@ export default {
       title: 'Best Treadmills Under $400',
       blurb: 'Folding treadmills with incline, $340 to $380.',
       url: '/best-treadmills-under-400/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'Incline Treadmill Deals',
+      blurb: '12% to 45% grades at Cyber Monday prices.',
+      url: '/incline-treadmill-deals/',
     },
   ],
   bottomLine: [

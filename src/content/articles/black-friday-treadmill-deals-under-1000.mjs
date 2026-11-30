@@ -601,6 +601,12 @@ export default {
       blurb: 'Gift picks and the prices December must beat.',
       url: '/christmas-treadmill-deals/',
     },
+    {
+      kicker: 'Deals',
+      title: 'Incline Treadmill Deals',
+      blurb: '12% to 45% grades at Cyber Monday prices.',
+      url: '/incline-treadmill-deals/',
+    },
   ],
   bottomLine: [
     `For a running treadmill under $1,000 this Black Friday, <strong class="text-white">the Horizon

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Christmas 2026',
   updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-28',
-  modified: '2026-11-29',
+  modified: '2026-11-30',
   socialProof: '1.1k',
   h1: ['Christmas', 'Treadmill Deals 2026'],
   standfirst:
@@ -454,6 +454,12 @@ export default {
       title: 'Best Walking Pads',
       blurb: 'The full walking pad picks if a pad is the gift.',
       url: '/best-walking-pads/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'New Year Treadmill Deals',
+      blurb: 'The prices January sales must beat.',
+      url: '/new-year-treadmill-deals/',
     },
   ],
   bottomLine: [

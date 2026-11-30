@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updatedLong: 'November 30, 2026',
   published: '2026-11-23',
-  modified: '2026-11-28',
+  modified: '2026-11-30',
   socialProof: '1.4k',
   h1: ['Sole Treadmill', 'Black Friday Deals 2026'],
   standfirst:
@@ -458,6 +458,12 @@ export default {
       title: 'Christmas Treadmill Deals',
       blurb: 'Gift picks and the prices December must beat.',
       url: '/christmas-treadmill-deals/',
+    },
+    {
+      kicker: 'Deals',
+      title: 'Incline Treadmill Deals',
+      blurb: '12% to 45% grades at Cyber Monday prices.',
+      url: '/incline-treadmill-deals/',
     },
   ],
   bottomLine: [

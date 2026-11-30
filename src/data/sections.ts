@@ -1244,6 +1244,20 @@ export const SECTIONS: Section[] = [
             url: '/christmas-treadmill-deals/',
           },
           {
+            title: 'Incline Treadmill Deals',
+            description:
+              'Eight incline treadmills from 12% to 45% at Cyber Monday prices, each checked against earlier dated prices.',
+            badge: 'Incline',
+            url: '/incline-treadmill-deals/',
+          },
+          {
+            title: 'New Year Treadmill Deals',
+            description:
+              'The prices January sales must beat, model by model, with each lowest recorded price and its date.',
+            badge: 'New Year',
+            url: '/new-year-treadmill-deals/',
+          },
+          {
             title: 'Black Friday Walking Pad Deals 2026',
             description:
               'Walking pads are discounted all year, so price history matters most here. The pads worth watching and what to pay.',
