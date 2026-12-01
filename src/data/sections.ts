@@ -1027,6 +1027,13 @@ export const SECTIONS: Section[] = [
             url: '/buying-a-treadmill-at-costco/',
           },
           {
+            title: 'Costco Walking Pad',
+            description:
+              'What Costco sells (KingSmith Walk & Work), dated prices vs Amazon, membership cost and Costco\'s return guarantee.',
+            badge: 'Where to buy',
+            url: '/costco-walking-pad/',
+          },
+          {
             title: 'Treadmill Black Friday Deals 2026',
             description:
               'Seven treadmills worth watching with our target prices, and how to spot inflated list prices and bundles.',
