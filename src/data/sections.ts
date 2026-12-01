@@ -1685,6 +1685,13 @@ export const SECTIONS: Section[] = [
             url: '/yagud-walking-pad/',
           },
           {
+            title: 'Toputure Walking Pads',
+            description:
+              'Five Toputure pads from $165 to $400 on Amazon, their incline and motor claims checked, and the look-alike listings.',
+            badge: 'Toputure',
+            url: '/toputure-walking-pad/',
+          },
+          {
             title: 'AJOOSOS 2-in-1 Treadmill',
             description:
               'A scooter brand\'s Amazon walking pad we could not verify: what the listing says, how to check it, and checked 2-in-1 alternatives.',
@@ -2095,6 +2102,13 @@ export const SECTIONS: Section[] = [
               'KingSmith’s fold-in-half pad: what WalkingPad, Amazon and an independent review agree on, the disputed motor and noise figures, and the 242 lb limit.',
             badge: 'Walking pad',
             url: '/walkingpad-z1-review/',
+          },
+          {
+            title: 'WalkingPad C2 Review',
+            description:
+              'KingSmith\'s narrowest fold-in-half pad: confirmed size and 220 lb limit, the 3 HP vs 2.0 HP motor conflict, and dated prices.',
+            badge: 'Walking pad',
+            url: '/walkingpad-c2-review/',
           },
           {
             title: 'Streamdale Folding Treadmill',

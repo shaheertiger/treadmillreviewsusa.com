@@ -14,6 +14,7 @@ const table = (min, cols, rows) => `<div class="not-prose overflow-x-auto my-8">
 
 export default {
   slug: 'yagud-walking-pad',
+  method: 'Based on Yagud’s Amazon listings and rival listings, checked 30 November 2026. Not tested hands-on.',
   title: 'Yagud Walking Pad Review (2026): 4 Models Checked, From $93',
   description:
     'Yagud walking pads cost $93 to $339 on Amazon on 30 Nov 2026. The $136 folding model carries 300 lb; the $339 12% pad matches a $162 rival on paper.',

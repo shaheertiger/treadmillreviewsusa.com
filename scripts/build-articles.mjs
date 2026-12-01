@@ -448,6 +448,7 @@ function pageType(spec) {
   return 'guide';
 }
 
+// A spec may set `method` when the type's default line would overstate its sources.
 const METHOD = {
   roundup: 'How we chose: makers’ published specifications and manuals, independent reviews and owner reports, cross-checked. Not tested hands-on.',
   review: 'Based on the maker’s specification sheet and manual, retailer listings and owner reports. Not tested hands-on.',
@@ -587,7 +588,7 @@ ${shortAnswer(spec)}
         <div class="ed-byline-text">
           By <a href="${AUTHOR_PAGE}" rel="author">${AUTHOR}, PhD</a><br />
           Updated ${spec.updatedLong} · ${AUTHOR_ROLE}<br />
-          <span class="ed-method">${METHOD[pageType(spec)]}</span>
+          <span class="ed-method">${spec.method ?? METHOD[pageType(spec)]}</span>
         </div>
         <a href="${viewHref}" class="btn-ghost">${viewLabel}</a>
       </div>
