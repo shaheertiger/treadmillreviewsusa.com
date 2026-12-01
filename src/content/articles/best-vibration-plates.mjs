@@ -611,6 +611,12 @@ export default {
   relatedHeading: 'Related Home Gym Guides',
   related: [
     {
+      kicker: 'Walking pads',
+      title: 'Best Walking Pads With Vibration',
+      blurb: 'Six pad and vibration plate combos from $99.99.',
+      url: '/best-walking-pads-with-vibration/',
+    },
+    {
       kicker: 'Review',
       title: 'LifePro Waver Vibration Plate Review',
       blurb: 'Our top pick in depth: verified specs, the claims, and who should ask a doctor first.',

@@ -50,8 +50,8 @@ export default {
           <ul>
             <li><strong>Budget, $300 to $700:</strong> 10% to 20% incline on lighter frames, such as the NordicTrack T5 (0&ndash;10%) at $485.74, the MERACH 15%/18% treadmill at $499.99 and the Sunny 12% Wi-Fi treadmill at $599.99.</li>
             <li><strong>Mid-range, $700 to $1,500:</strong> full 20 x 60-inch decks and stated lifetime frame and motor warranties, such as the Sole F50 at $899.99, the Horizon 7.0 AT at $1,099 and the Sole F65 (0&ndash;15%) at $1,199.99.</li>
-            <li><strong>Premium, $1,500 to $3,500:</strong> 22-inch decks, bigger motors, touchscreens and decline, such as the Sole F83 at $1,699.99, the NordicTrack Commercial 1750 (&minus;3% to 12%) at $1,952.19 and the Sole F89 (&minus;3% to 15%) at $2,699.99.</li>
-            <li><strong>High-incline:</strong> UMAY and LONTEK manual 32% to 40% walkers at $189.99 to $299.99; Sunny&rsquo;s 45% and 50% Versatile walkers at $1,847.97 and $2,999.99; NordicTrack X16 and X24 (&minus;6% to 40%) at $3,699 and $4,299 list.</li>
+            <li><strong>Premium, $1,500 to $3,500:</strong> 22-inch decks, bigger motors, touchscreens and decline, such as the Sole F83 at $1,699.99, the NordicTrack Commercial 1750 (&minus;3% to 12%) at $1,952.19 and the <a href="/sole-f89-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F89</a> (&minus;3% to 15%) at $2,699.99.</li>
+            <li><strong>High-incline:</strong> <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a> and LONTEK manual 32% to 40% walkers at $189.99 to $299.99; Sunny&rsquo;s 45% and 50% Versatile walkers at $1,847.97 and $2,999.99; NordicTrack X16 and X24 (&minus;6% to 40%) at $3,699 and $4,299 list.</li>
             <li><strong>Running cost:</strong> about $1 to $5 a month in electricity, plus $15 or $39 a month if you add an iFIT membership to a NordicTrack or ProForm.</li>
           </ul>
           <p>
@@ -273,7 +273,7 @@ export default {
             Sole shows the same pattern: the F65 with an LED console was $1,199.99 and the F80 with a 10.1-inch touchscreen
             $1,499.99, both 0&ndash;15% on a 20 x 60-inch deck (the F80 also has a brushless motor, per Sole). The NordicTrack
             listings say an iFIT Pro membership at $39 a month unlocks the touchscreen workouts, and the screenless T5, T6.5 S,
-            Commercial LE and ProForm Carbon TLX use iFIT Train through your phone or tablet. On iFIT&rsquo;s site on 1
+            <a href="/sams-club-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Commercial LE</a> and ProForm Carbon TLX use iFIT Train through your phone or tablet. On iFIT&rsquo;s site on 1
             December 2026, iFIT Train was $15 a month or $144 a year and iFIT Pro $39 a month or $396 a year. Horizon&rsquo;s
             7.4 AT listing says &ldquo;No subscription required&rdquo;: it connects to apps you choose over Bluetooth. See
             <a href="/can-you-use-nordictrack-without-ifit/" class="text-[#0F62FE] font-medium">can you use a NordicTrack without iFIT</a>
@@ -295,7 +295,7 @@ export default {
           <p>
             Belts of about 15 to 18 inches wide are the norm below $600. From about $750 you get 20 inches (Horizon T101 at 20
             x 55, T202 and 7.0 AT at 20 x 60), and from about $1,500 the 22 x 60-inch &ldquo;XL&rdquo; decks of the Horizon
-            7.4 AT, Sole F83 and BowFlex T16. User limits rise with them, from 300 lb on the Sole F50 and ProForm Pro 2000 to
+            7.4 AT, Sole F83 and BowFlex T16. User limits rise with them, from 300 lb on the Sole F50 and <a href="/proform-pro-2000-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>ProForm Pro 2000</a> to
             350 lb on the F80 and F83 and 375 lb on the Sole F89, Horizon 7.8 AT and BowFlex T16. Several budget machines
             claim high limits too (350 to 500 lb), so compare frame and warranty as well as the number.
           </p>

@@ -41,11 +41,11 @@ export default {
             $799.99 on Amazon on 1 December 2026.</strong>
           </p>
           <ul>
-            <li><strong>Best overall:</strong> Horizon T202, $799.99, with the longest deck here and Horizon's lifetime frame and motor cover.</li>
+            <li><strong>Best overall:</strong> <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon T202</a>, $799.99, with the longest deck here and Horizon's lifetime frame and motor cover.</li>
             <li><strong>Best value:</strong> Horizon T101 Connect, $739.99, with 10% incline, a 20 by 55-inch deck and the same lifetime frame and motor warranty.</li>
             <li><strong>Steepest incline:</strong> THERUN 20% Auto Incline Treadmill, $799.99, up to 20% with a 55 by 20-inch belt and 12 mph.</li>
             <li><strong>Incline and decline:</strong> Sunny Health &amp; Fitness Auto Incline/Decline Treadmill, $999.99, from -5% to 12%.</li>
-            <li><strong>Heaviest users:</strong> WELLFIT 15% Auto Incline Treadmill, $849.99, with a 500 lb rating per its listing.</li>
+            <li><strong>Heaviest users:</strong> <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> 15% Auto Incline Treadmill, $849.99, with a 500 lb rating per its listing.</li>
           </ul>
           <p>
             If you want an incline above 15% or a heavier frame, our main guide to the
@@ -285,7 +285,7 @@ export default {
             explains peak and continuous ratings in detail.
           </p>
           <p>
-            Brushless motors, named on the SOLE F50 and the WELLFIT, have fewer wearing parts than the older
+            <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>Brushless motors</a>, named on the SOLE F50 and the WELLFIT, have fewer wearing parts than the older
             brushed type and tend to run quieter. The incline itself is driven by a separate, smaller lift motor
             on every treadmill; none of these listings says anything about it beyond the incline range, and when a
             powered incline does fail, it is usually that motor or its calibration. Our guide to a
@@ -360,7 +360,7 @@ export default {
             around one, though. The NordicTrack T Series 10 listing says an iFIT Pro Membership ($39 a month)
             unlocks 10,000-plus guided workouts and the auto-adjusting speed and incline; without it you get a
             treadmill with manual controls. The Horizon T101 Connect works with JRNY, Peloton and Zwift, each a
-            separate subscription; the THERUN works with Zwift, FitShow and Kinomap; the Sunny and the SOLE pair
+            separate subscription; the THERUN works with Zwift, FitShow and <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium" data-autolink>Kinomap</a>; the Sunny and the SOLE pair
             with their makers' free apps (SunnyFit and SOLE+). Over three years, a $39 monthly membership adds
             about $1,400 to the price of the NordicTrack, which is worth counting before you compare it with a
             $799.99 Horizon.

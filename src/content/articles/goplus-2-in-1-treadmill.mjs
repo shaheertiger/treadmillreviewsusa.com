@@ -430,6 +430,12 @@ export default {
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Goplus Treadmill Troubleshooting',
+      blurb: 'E01 to E07 codes, remote pairing, belt and fuse fixes.',
+      url: '/goplus-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Roundup',
       title: 'Best Walking Pads With Handrail',
       blurb: '2-in-1 pads compared, including faster walking modes.',

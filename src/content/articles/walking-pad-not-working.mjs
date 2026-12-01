@@ -302,6 +302,18 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Yesoul Treadmill Troubleshooting',
+      blurb: '27 error codes from three Yesoul manuals, plus fixes.',
+      url: '/yesoul-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Fix',
+      title: 'Goplus Treadmill Troubleshooting',
+      blurb: 'E01 to E07 codes, remote pairing, belt and fuse fixes.',
+      url: '/goplus-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Maintenance',
       title: 'How to Lubricate a Walking Pad',
       blurb: 'Steps, timing and what to use.',

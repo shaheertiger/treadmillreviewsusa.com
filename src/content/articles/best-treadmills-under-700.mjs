@@ -535,6 +535,12 @@ export default {
   relatedHeading: 'Related Budget and Incline Treadmill Guides',
   related: [
     {
+      kicker: 'Budget',
+      title: 'Best Incline Treadmills Under $1,000',
+      blurb: 'Seven picks with 10% to 20% powered incline.',
+      url: '/best-incline-treadmills-under-1000/',
+    },
+    {
       kicker: 'Under $600',
       title: 'Best Treadmills Under $600',
       blurb: 'The tier below: real folding treadmills with 18 to 20-inch belts and powered incline.',

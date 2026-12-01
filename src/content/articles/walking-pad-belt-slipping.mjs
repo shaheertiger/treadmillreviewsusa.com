@@ -426,6 +426,12 @@ export default {
   relatedHeading: 'Related Walking Pad and Belt Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Goplus Treadmill Troubleshooting',
+      blurb: 'E01 to E07 codes, remote pairing, belt and fuse fixes.',
+      url: '/goplus-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Walking pads',
       title: 'Walking Pad Not Working?',
       blurb: 'Power, remote, belt and stopping faults, in order.',

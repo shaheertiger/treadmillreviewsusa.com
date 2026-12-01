@@ -44,9 +44,9 @@ export default {
           </p>
           <ul>
             <li><strong>Best overall:</strong> LONTEK, $99.99, 3 vibration levels, 300 lb, 0.6&ndash;5.0 mph, 36 x 16 in. belt.</li>
-            <li><strong>Highest capacity, with a handlebar:</strong> ANCHEER 12% Incline, $189.99, 350 lb, 0.6&ndash;4.0 mph, folds to 4.2 in. high.</li>
+            <li><strong>Highest capacity, with a handlebar:</strong> <a href="/ancheer-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>ANCHEER</a> 12% Incline, $189.99, 350 lb, 0.6&ndash;4.0 mph, folds to 4.2 in. high.</li>
             <li><strong>Clearest vibration rules:</strong> LIFErank 4-Mode Vibration, $109.99, 4 modes and 5 intensity levels, 24.25 lb, 265 lb.</li>
-            <li><strong>Steepest incline:</strong> CURSOR FITNESS, $120.99, incline stated as 14%/15%/18% in the title, run mode to 6.2 mph.</li>
+            <li><strong>Steepest incline:</strong> <a href="/cursor-fitness-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>CURSOR FITNESS</a>, $120.99, incline stated as 14%/15%/18% in the title, run mode to 6.2 mph.</li>
             <li><strong>Most vibration levels:</strong> ANCHEER Pink, $169.99, 8 levels (P1&ndash;P8), 5% incline, 29 lb.</li>
             <li><strong>Fastest, with an app:</strong> Mahrole, $159.99, 4 vibration levels, up to 7.5 mph, 40.9 x 15 in. belt.</li>
           </ul>
@@ -94,7 +94,7 @@ export default {
             &ldquo;Not stated&rdquo; means the listing does not give the figure, not that the feature is
             missing. Prices on new listings like these move often, sometimes daily, so check the live price
             before you buy. For more on the brand behind our top pick, see our
-            <a href="/lontek-walking-pad/" class="text-[#0F62FE] font-medium">LONTEK walking pad</a> guide. We do not print star ratings: most of these listings are only weeks old, and a
+            <a href="/lontek-walking-pad/" class="text-[#0F62FE] font-medium">LONTEK walking pad</a> guide. We do not print <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium" data-autolink>star ratings</a>: most of these listings are only weeks old, and a
             handful of early ratings tells you little about how a vibration motor holds up.
           </p>`,
     },
@@ -287,7 +287,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Belt size</h3>
           <p>
             The belts we could confirm run from 35 by 16 inches (CURSOR FITNESS) to 40.9 by 15 inches (Mahrole).
-            Two listings do not give a belt length, and the ANCHEER handlebar model gives a 14-inch width, which
+            Two listings do not give a <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium" data-autolink>belt length</a>, and the ANCHEER handlebar model gives a 14-inch width, which
             is narrow. A 35 or 36-inch belt is fine for slow desk walking but short for a brisk stride. If belt
             room matters to you, our
             <a href="/best-wide-walking-pads/" class="text-[#0F62FE] font-medium">best wide walking pads</a>

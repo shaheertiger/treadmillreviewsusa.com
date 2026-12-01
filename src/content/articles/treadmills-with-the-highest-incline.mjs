@@ -529,6 +529,12 @@ export default {
   relatedHeading: 'Related Incline Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does an Incline Treadmill Cost?',
+      blurb: 'About $500 to $3,000, typical near $1,100 (Dec 2026).',
+      url: '/how-much-does-an-incline-treadmill-cost/',
+    },
+    {
       kicker: 'Conversion',
       title: 'Treadmill Incline: Percent vs Degrees',
       blurb: 'The full conversion chart and why treadmills quote per cent.',

@@ -577,6 +577,12 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Walking pads',
+      title: 'Best Walking Pads With Vibration',
+      blurb: 'Six pad and vibration plate combos from $99.99.',
+      url: '/best-walking-pads-with-vibration/',
+    },
+    {
       kicker: 'Width',
       title: 'Best Wide Treadmills',
       blurb: 'Full treadmills with 22-inch belts, for runners and wide strides.',

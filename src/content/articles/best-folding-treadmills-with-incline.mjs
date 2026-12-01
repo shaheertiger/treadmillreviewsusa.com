@@ -492,6 +492,18 @@ export default {
   relatedHeading: 'Related Folding and Incline Guides',
   related: [
     {
+      kicker: 'Budget',
+      title: 'Best Incline Treadmills Under $1,000',
+      blurb: 'Seven picks with 10% to 20% powered incline.',
+      url: '/best-incline-treadmills-under-1000/',
+    },
+    {
+      kicker: 'Cost',
+      title: 'How Much Does an Incline Treadmill Cost?',
+      blurb: 'About $500 to $3,000, typical near $1,100 (Dec 2026).',
+      url: '/how-much-does-an-incline-treadmill-cost/',
+    },
+    {
       kicker: 'Uphill',
       title: 'Best Incline Treadmills',
       blurb: 'The machines that climb highest, folding or not.',

@@ -197,7 +197,7 @@ export default {
             remote control or an app, and the display is a strip of LEDs on the deck. For an older walker
             that is the weakest part of the design. A display at your feet is hard to read while walking
             upright — the reviewer of the Goplus found exactly that — and a small remote with similar
-            buttons is easy to press wrongly or drop. The Goplus remote is infrared, so it has to point at
+            buttons is easy to press wrongly or drop. The <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium" data-autolink>Goplus remote</a> is infrared, so it has to point at
             the pad. Before buying, look at a photo of the remote: large, separate buttons for start,
             stop, faster and slower are what you want. Keep it on a cord or in a pocket, never on the
             deck.

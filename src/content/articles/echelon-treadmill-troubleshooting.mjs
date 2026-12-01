@@ -598,6 +598,12 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Yesoul Treadmill Troubleshooting',
+      blurb: '27 error codes from three Yesoul manuals, plus fixes.',
+      url: '/yesoul-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'All brands',
       title: 'Treadmill Troubleshooting by Symptom',
       blurb: 'Every common treadmill fault, diagnosed in the order worth checking.',

@@ -488,6 +488,12 @@ export default {
   relatedHeading: 'Related NordicTrack Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does an Incline Treadmill Cost?',
+      blurb: 'About $500 to $3,000, typical near $1,100 (Dec 2026).',
+      url: '/how-much-does-an-incline-treadmill-cost/',
+    },
+    {
       kicker: 'Black Friday',
       title: 'NordicTrack Black Friday Deals 2026',
       blurb: 'Target prices for each model and how to value a bundled iFIT membership.',

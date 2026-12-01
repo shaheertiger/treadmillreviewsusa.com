@@ -50,7 +50,7 @@ export default {
             $1,100.
           </p>
           <ul>
-            <li><strong>Fold-flat pads and 2-in-1s:</strong> $127.49 (UMAY, folds to 4 in. tall) to $299 (WalkingPad Z1, folds in half) and $599 (WalkingPad R2 with handlebar).</li>
+            <li><strong>Fold-flat pads and 2-in-1s:</strong> $127.49 (<a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a>, folds to 4 in. tall) to $299 (WalkingPad Z1, folds in half) and $599 (WalkingPad R2 with handlebar).</li>
             <li><strong>Budget full-size folders:</strong> $237.89 (SereneLife) to about $600; the XTERRA TRX1000 with a 16 x 50 in. deck was $370.99.</li>
             <li><strong>Mid-range with power incline:</strong> $616 (NordicTrack T Series 6.5 S) to $1,099.99 (Sole F63); Horizon&rsquo;s T202 was $799.99 on Amazon.</li>
             <li><strong>Premium:</strong> $1,199.99 (Sole F65) to $2,699.99 (Sole F89), with the Sole F80 at $1,499.99 and Horizon&rsquo;s 7.4 AT at $1,499.99 on Amazon.</li>
@@ -430,7 +430,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">4. Weight rating</h3>
           <p>
             Pads range from 245 lb (Sunny Treadpad) to 350 lb (UMAY). Mid-range folders sit at 300 to 325 lb, and premium
-            ones at 350 to 375 lb (Horizon 7.8 AT). The THERUN 16% at $499.99 is an outlier, listed at 400 lb.
+            ones at 350 to 375 lb (<a href="/horizon-7-8-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.8 AT</a>). The THERUN 16% at $499.99 is an outlier, listed at 400 lb.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">5. Warranty you can read</h3>
           <p>

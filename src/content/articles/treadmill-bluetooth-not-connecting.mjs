@@ -545,6 +545,12 @@ export default {
   relatedHeading: 'Related Fault and Connection Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Yesoul Treadmill Troubleshooting',
+      blurb: '27 error codes from three Yesoul manuals, plus fixes.',
+      url: '/yesoul-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Heart rate',
       title: 'Treadmill Heart Rate Not Working',
       blurb: 'Straps, grip sensors and readings that jump.',

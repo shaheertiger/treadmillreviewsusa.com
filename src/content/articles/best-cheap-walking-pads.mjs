@@ -42,7 +42,7 @@ export default {
             <strong>For most people the UREVO Smart Walking Pad at $132.99 is the cheap pad to buy</strong>:
             it has the longest belt we could confirm under $150 (15 by 39.8 inches) from a brand with its own US
             store. If $133 is too much, the AKLUER 2.5HP Walking Pad at $69.99 states a 330 lb limit and a
-            36-inch running area for about half the money. If you want a hill, the Cybergoing T10 ($141.77)
+            36-inch running area for about half the money. If you want a hill, the <a href="/cybergoing-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>Cybergoing T10</a> ($141.77)
             sits at a fixed 7%, the UREVO Strol 2E Pro ($161.49) sets to 12% by hand, and the MERACH W50 Lite
             ($199.99) tilts to 10% on a motor. The table lists all seven from the cheapest up, with only the
             figures each listing states.
@@ -791,6 +791,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad and Budget Guides',
   related: [
+    {
+      kicker: 'Walking pads',
+      title: 'Best Walking Pads With Vibration',
+      blurb: 'Six pad and vibration plate combos from $99.99.',
+      url: '/best-walking-pads-with-vibration/',
+    },
     {
       kicker: 'Roundup',
       title: 'Best Walking Pads With Incline',

@@ -476,6 +476,12 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Goplus Treadmill Troubleshooting',
+      blurb: 'E01 to E07 codes, remote pairing, belt and fuse fixes.',
+      url: '/goplus-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Walking pads',
       title: 'Walking Pad Belt Slipping or Off-Center?',
       blurb: 'Lubricate, tension and track, in that order.',

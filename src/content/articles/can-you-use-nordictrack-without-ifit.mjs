@@ -205,7 +205,7 @@ export default {
             section — the 2021 screen change and the 2023 end of support for older Wi-Fi-module
             machines — which some owners read as iFIT shutting down. It did not. iFIT's membership
             page, checked on 1 December 2026, lists two plans, carries a 2026 copyright from iFIT
-            Inc., and its equipment page names NordicTrack, ProForm and Freemotion as compatible
+            Inc., and its equipment page names NordicTrack, ProForm and <a href="/freemotion-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Freemotion</a> as compatible
             brands and claims "over 6.4+ million members". What ended in 2023 was support for one
             generation of hardware, not the service.
           </p>

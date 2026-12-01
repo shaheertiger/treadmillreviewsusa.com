@@ -478,6 +478,12 @@ export default {
   relatedHeading: 'Related Home Gym Guides',
   related: [
     {
+      kicker: 'Walking pads',
+      title: 'Best Walking Pads With Vibration',
+      blurb: 'Six pad and vibration plate combos from $99.99.',
+      url: '/best-walking-pads-with-vibration/',
+    },
+    {
       kicker: 'Reviews',
       title: 'Home Workout Equipment Reviews',
       blurb: 'Where a vibration plate fits among other home equipment.',

@@ -662,6 +662,12 @@ export default {
   relatedHeading: 'Related Incline and Deal Guides',
   related: [
     {
+      kicker: 'Budget',
+      title: 'Best Incline Treadmills Under $1,000',
+      blurb: 'Seven picks with 10% to 20% powered incline.',
+      url: '/best-incline-treadmills-under-1000/',
+    },
+    {
       kicker: 'Best',
       title: 'Best Incline Treadmills',
       blurb: 'Our full incline picks, with a 28 November price check.',

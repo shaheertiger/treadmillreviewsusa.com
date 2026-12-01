@@ -466,6 +466,12 @@ export default {
   relatedHeading: 'Related Comparisons and Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a Folding Treadmill Cost?',
+      blurb: '$127 to $2,700 by tier; median about $875 (Dec 2026).',
+      url: '/how-much-does-a-folding-treadmill-cost/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Walking Pads With Handrail',
       blurb: '2-in-1 pads with a fold-up rail or side handles, and what the rail really does to the speed.',

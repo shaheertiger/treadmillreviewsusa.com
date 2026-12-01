@@ -529,6 +529,12 @@ export default {
   relatedHeading: 'Related Buying Guides',
   related: [
     {
+      kicker: 'Walking pads',
+      title: 'Best Walking Pads With Vibration',
+      blurb: 'Six pad and vibration plate combos from $99.99.',
+      url: '/best-walking-pads-with-vibration/',
+    },
+    {
       kicker: 'Mats',
       title: 'Best Treadmill Mats',
       blurb: 'Floor-protection and noise mats sized for real machines, from vinyl to thick rubber.',
