@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Superun Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-21',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   h1: ['Superun Treadmill Reviews:', 'Walking Pads, Specs, Warranty'],
   standfirst:
     'Superun is a real, low-cost walking pad brand, not a scam, and its 6% incline pad at about $94 on Amazon is a fair buy for slow desk walking. Expect a 12-month warranty, listings that contradict each other on incline and capacity, and a brand that is cheap rather than well documented.',
@@ -210,7 +210,7 @@ export default {
             the pad was to use and store, one said delivery was late but support kept them informed, and one reported a
             long delay, a different product from the one ordered and a slow refund. Three reviews prove nothing either
             way. Owner comments gathered by review aggregators praise the quiet motor and the portability, and some
-            mention the belt catching at the rear. That is a normal profile for a budget walking pad, not a red flag
+            mention the belt catching at the rear. That is a normal profile for a <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>budget walking pad</a>, not a red flag
             peculiar to Superun.
           </p>
           <p>

@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Quiet Walking Pads',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-15',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '2.2k',
   h1: ['Best Quiet Walking Pads', 'for Apartments'],
   standfirst:
@@ -565,6 +565,18 @@ export default {
       title: 'KingSmith WalkingPad',
       blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
       url: '/kingsmith-walkingpad/',
+    },
+    {
+      kicker: 'Review',
+      title: 'WalkingPad C2 Review',
+      blurb: 'KingSmith’s narrowest fold-in-half pad: size, 220 lb limit, the motor conflict and dated prices.',
+      url: '/walkingpad-c2-review/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'FlexiSpot Walking Pads',
+      blurb: 'FoldX and the MotionX pads, store vs Amazon prices, and the desk height each needs.',
+      url: '/flexispot-walking-pad/',
     },
   ],
   bottomLine: [

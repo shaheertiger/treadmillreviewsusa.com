@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'What Are METs on a Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-09',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.4k',
   h1: ['What Are METs', 'on a Treadmill?'],
   standfirst:
@@ -506,6 +506,12 @@ export default {
       title: 'Duke Treadmill Score Calculator',
       blurb: 'Work out the Duke score from Bruce minutes, ST change and angina, with risk groups and examples.',
       url: '/duke-treadmill-score/',
+    },
+    {
+      kicker: 'Explainer',
+      title: 'Buffalo Concussion Treadmill Test',
+      blurb: 'The BCTT protocol minute by minute, the heart rate threshold and 80-90% exercise targets.',
+      url: '/buffalo-concussion-treadmill-test/',
     },
   ],
   bottomLine: [

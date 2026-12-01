@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Cybergoing Walking Pad',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-25',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   h1: ['Cybergoing Walking Pad Review:', 'The Bosch-Motor T10'],
   standfirst:
     'Cybergoing is a real but very new walking pad brand, and its T10, at about $142 on Amazon, is a fair buy for slow under-desk walking if you are well under 300 lb and want a built-in incline. The Bosch motor is a listing claim with no power figure behind it, and the warranty is 12 months.',
@@ -704,6 +704,12 @@ export default {
       title: 'New Year Walking Pad Deals',
       blurb: 'The pad prices January sales must beat.',
       url: '/new-year-walking-pad-deals/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Cheap Walking Pads',
+      blurb: 'Seven pads from $70 to $200, cheapest first, and what you give up under $200.',
+      url: '/best-cheap-walking-pads/',
     },
   ],
   bottomLine: [

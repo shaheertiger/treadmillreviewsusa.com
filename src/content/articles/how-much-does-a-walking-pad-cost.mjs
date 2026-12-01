@@ -8,10 +8,10 @@ export default {
   crumbLabel: 'How Much Does a Walking Pad Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-21',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   h1: ['How Much Does', 'a Walking Pad Cost?'],
   standfirst: `Most walking pads cost between about $130 and $450, and pads with incline, a handrail or a fold-up running mode stretch the range to roughly $800. Here is what each type costs today, what the extra money buys, and what you will spend after checkout.`,
   ctas: [
@@ -500,6 +500,24 @@ export default {
       title: 'KingSmith WalkingPad',
       blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
       url: '/kingsmith-walkingpad/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'Toputure Walking Pads',
+      blurb: 'Five Toputure pads from $165 to $400 on Amazon, their incline and motor claims checked.',
+      url: '/toputure-walking-pad/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Cheap Walking Pads',
+      blurb: 'Seven pads from $70 to $200, cheapest first, and what you give up under $200.',
+      url: '/best-cheap-walking-pads/',
+    },
+    {
+      kicker: 'Where to buy',
+      title: 'Costco Walking Pad',
+      blurb: 'What Costco sells, dated prices against Amazon, membership cost and the return guarantee.',
+      url: '/costco-walking-pad/',
     },
   ],
   bottomLine: [

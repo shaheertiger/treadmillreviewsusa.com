@@ -17,10 +17,10 @@ export default {
   description: "The WalkingPad A1 Pro is still sold at $499 and folds to 32.5 in. long. Check whether it is the 230 or 300 lb version, and compare the $299 Z1 and $399 C2.",
   crumbLabel: 'WalkingPad A1 Pro Review',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-05',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.2k',
   h1: ['WalkingPad A1 Pro', 'Under-Desk Treadmill Review'],
   standfirst:
@@ -447,6 +447,12 @@ export default {
       title: 'Best Foldable Walking Pads',
       blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
       url: '/best-foldable-walking-pads/',
+    },
+    {
+      kicker: 'Review',
+      title: 'WalkingPad C2 Review',
+      blurb: 'KingSmith’s narrowest fold-in-half pad: size, 220 lb limit, the motor conflict and dated prices.',
+      url: '/walkingpad-c2-review/',
     },
   ],
   bottomLine: [

@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Walmart Treadmills',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-18',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.2k',
   h1: ['Does Walmart Sell Treadmills?', 'What to Check First'],
   standfirst:
@@ -497,6 +497,12 @@ export default {
       title: "Sam's Club Treadmills",
       blurb: "Members-only NordicTrack and ProForm prices, the return policy, and Costco compared.",
       url: '/sams-club-treadmills/',
+    },
+    {
+      kicker: 'Where to buy',
+      title: 'Costco Walking Pad',
+      blurb: 'What Costco sells, dated prices against Amazon, membership cost and the return guarantee.',
+      url: '/costco-walking-pad/',
     },
   ],
   bottomLine: [

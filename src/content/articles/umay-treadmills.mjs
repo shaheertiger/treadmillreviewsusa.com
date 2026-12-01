@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'UMAY Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-05',
-  modified: '2026-11-29',
+  modified: '2026-12-01',
   socialProof: '1.5k',
   h1: ['UMAY Treadmills:', 'What the Figures Really Say'],
   standfirst:
@@ -316,7 +316,7 @@ export default {
       id: 'who-should-buy',
       heading: 'Who Should Buy a UMAY Treadmill',
       html: `          <p>
-            <strong>A UMAY is a reasonable buy</strong> if you want a budget walking pad or folding
+            <strong>A UMAY is a reasonable buy</strong> if you want a <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>budget walking pad</a> or folding
             treadmill with an incline, you weigh well under the lowest stated limit, you will mostly walk,
             and you buy at the sale price from UMAY’s store or a listing Amazon fulfils. The SF20 is the
             pick if you want handrails; the U20F if you want something that slides under a desk.

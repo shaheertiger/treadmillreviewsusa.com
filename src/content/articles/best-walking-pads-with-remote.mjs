@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Walking Pads With a Remote',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-24',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.2k',
   h1: ['Best Walking Pads With a Remote', 'and What to Do If It Goes Missing'],
   standfirst:
@@ -49,7 +49,7 @@ export default {
             <li><strong>Remote:</strong> all six listings say a remote is included; none states the remote type or battery.</li>
             <li><strong>Backup control:</strong> four of the six listings name an app; only <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> names buttons on the machine.</li>
             <li><strong>Speed:</strong> 0.6 to 4 mph on most; FOUSAE reaches 6.2 mph and WELLFIT 7.6 mph.</li>
-            <li><strong>Weight limit:</strong> 220 lb (WalkingPad C2) to 375 lb (WELLFIT), where the listing gives one.</li>
+            <li><strong>Weight limit:</strong> 220 lb (<a href="/walkingpad-c2-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad C2</a>) to 375 lb (WELLFIT), where the listing gives one.</li>
           </ul>
           <p>
             The table gives the figures each listing states. Prices move almost daily, so check the live price

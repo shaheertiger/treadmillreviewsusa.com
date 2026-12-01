@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Walking Pad Buying Guide',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.9k',
   h1: ['Walking Pad Buying Guide:', 'What to Look For'],
   standfirst:
@@ -710,6 +710,12 @@ export default {
       title: 'Best Foldable Walking Pads',
       blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
       url: '/best-foldable-walking-pads/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Cheap Walking Pads',
+      blurb: 'Seven pads from $70 to $200, cheapest first, and what you give up under $200.',
+      url: '/best-cheap-walking-pads/',
     },
   ],
   bottomLine: [

@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'New Year Walking Pad Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'New Year 2027',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['New Year', 'Walking Pad Deals 2027'],
   standfirst:
@@ -459,6 +459,12 @@ export default {
       title: 'KingSmith WalkingPad',
       blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
       url: '/kingsmith-walkingpad/',
+    },
+    {
+      kicker: 'Review',
+      title: 'WalkingPad C2 Review',
+      blurb: 'KingSmith’s narrowest fold-in-half pad: size, 220 lb limit, the motor conflict and dated prices.',
+      url: '/walkingpad-c2-review/',
     },
   ],
   bottomLine: [

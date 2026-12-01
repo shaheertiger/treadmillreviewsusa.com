@@ -14,16 +14,17 @@ const table = (min, cols, rows) => `<div class="not-prose overflow-x-auto my-8">
 
 export default {
   slug: 'yagud-walking-pad',
+  method: 'Based on Yagud’s Amazon listings and rival listings, checked 30 November 2026. Not tested hands-on.',
   title: 'Yagud Walking Pad Review (2026): 4 Models Checked, From $93',
   description:
     'Yagud walking pads cost $93 to $339 on Amazon on 30 Nov 2026. The $136 folding model carries 300 lb; the $339 12% pad matches a $162 rival on paper.',
   crumbLabel: 'Yagud Walking Pad',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   h1: ['Yagud Walking Pad Review:', 'Four Models, Checked'],
   standfirst:
     'Yagud is an Amazon home-fitness brand that sells four walking pads, from $93.49 to $339 on Cyber Monday, 30 November 2026. The $135.99 folding model with handrails is the one to consider: it is the only cheap Yagud that states its belt size, 300 lb capacity and top speed. The $339 auto-incline pad lists the same 12%, 450 lb and app features as rival listings costing $162 to $265.',
@@ -323,7 +324,7 @@ export default {
       html: `          <p>
             <strong>Only the $339 Yagud states a figure: 12%, set automatically in nine levels. The handle-bar pad and the
             folding model say they incline but give no angle, and the Under Desk pad mentions incline only in its
-            title.</strong> That matters, because “incline” on a cheap walking pad covers anything from a deck that sits a
+            title.</strong> That matters, because “incline” on a <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>cheap walking pad</a> covers anything from a deck that sits a
             couple of degrees nose-up to a powered lift.
           </p>
           ${table(560, ['Yagud pad', 'What the listing says', 'What it means'], [
@@ -608,6 +609,12 @@ export default {
       title: 'Walking Pad Not Working',
       blurb: 'Safety key, power, remote and belt checks for any pad.',
       url: '/walking-pad-not-working/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'Toputure Walking Pads',
+      blurb: 'Five Toputure pads from $165 to $400 on Amazon, their incline and motor claims checked.',
+      url: '/toputure-walking-pad/',
     },
   ],
   bottomLine: [

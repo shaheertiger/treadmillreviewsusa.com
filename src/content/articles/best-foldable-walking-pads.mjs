@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Foldable Walking Pads',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['Best Foldable', 'Walking Pads'],
   standfirst:
@@ -50,7 +50,7 @@ export default {
             <li><strong>Best overall:</strong> WalkingPad Z1, $265.04, folds to 31.8 x 22 x 5.4 in., 242 lb, 1&ndash;4 mph.</li>
             <li><strong>Smallest folded size:</strong> JAGJOG Foldable Walking Pad, $239.99, folds to 28.3 x 19.5 x 6 in., 300 lb by its listing.</li>
             <li><strong>Best budget fold-in-half:</strong> FLEXISPOT Foldable Walking Pad, $247.99, folds to 21.6 x 28 x 5.7 in., 264 lb, speed in 0.1 mph steps.</li>
-            <li><strong>Narrowest WalkingPad:</strong> WalkingPad C2, $362.57, folds to 32.5 x 20.4 x 5.4 in., 220 lb, five colours.</li>
+            <li><strong>Narrowest WalkingPad:</strong> <a href="/walkingpad-c2-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad C2</a>, $362.57, folds to 32.5 x 20.4 x 5.4 in., 220 lb, five colours.</li>
             <li><strong>Best for heavier walkers:</strong> WalkingPad A1 Pro, $402.94, folds to 32.5 x 21.5 x 5 in., 300 lb on the Amazon listing.</li>
             <li><strong>Best 2-in-1 that folds in half:</strong> WalkingPad R2, $509.00, folds to 39 x 28 x 6 in. with its rail down, up to 7.5 mph.</li>
             <li><strong>Cheapest fold-down handle:</strong> UREVO Strol 2E Pro, $161.49, a handle that drops flat over a 12% manual incline; the deck itself does not fold.</li>
@@ -850,6 +850,12 @@ export default {
       title: 'WalkingPad A1 Pro Review',
       blurb: 'The 300 lb fold-in-half WalkingPad, and which version to buy.',
       url: '/walkingpad-a1-pro-review/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'FlexiSpot Walking Pads',
+      blurb: 'FoldX and the MotionX pads, store vs Amazon prices, and the desk height each needs.',
+      url: '/flexispot-walking-pad/',
     },
   ],
   bottomLine: [

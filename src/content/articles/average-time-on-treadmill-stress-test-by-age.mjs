@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Stress Test Time by Age',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Explainer',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-21',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   h1: ['Average Time on a Treadmill', 'Stress Test by Age'],
   standfirst:
     'There is no single official "normal time" table, but the published data are clear on the shape: exercise capacity falls with age and is lower in women, and the ACC/AHA guideline aims for 6 to 12 minutes of exercise. In one large study of adults over 75 on the Bruce protocol, median time was 7 minutes 22 seconds for men aged 76 to 80 and 6 minutes for women.',
@@ -588,6 +588,12 @@ export default {
       title: 'Best Treadmills for Seniors',
       blurb: 'Long rails, low step-up heights and gentle start speeds for rehab walking.',
       url: '/best-treadmills-for-seniors/',
+    },
+    {
+      kicker: 'Explainer',
+      title: 'Buffalo Concussion Treadmill Test',
+      blurb: 'The BCTT protocol minute by minute, the heart rate threshold and 80-90% exercise targets.',
+      url: '/buffalo-concussion-treadmill-test/',
     },
   ],
   bottomLine: [

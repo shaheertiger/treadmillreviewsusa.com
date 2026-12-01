@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Standing Desk Height for a Walking Pad',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.4k',
   h1: ['Standing Desk Height', 'for a Walking Pad'],
   standfirst:
@@ -520,6 +520,12 @@ export default {
       title: 'Under-Desk Treadmills',
       blurb: 'Choosing the pad half of the set-up: belt length, quietness, deck height and capacity.',
       url: '/under-desk-treadmills/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'FlexiSpot Walking Pads',
+      blurb: 'FoldX and the MotionX pads, store vs Amazon prices, and the desk height each needs.',
+      url: '/flexispot-walking-pad/',
     },
   ],
   bottomLine: [

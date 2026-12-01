@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'THERUN Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   h1: ['THERUN Treadmill Reviews:', 'Is THERUN Legit?'],
   standfirst:
     'THERUN is a real Amazon brand, not a scam: on 21 November 2026 its treadmills and walking pads ran from about $80 to $800, most were sold and shipped by Amazon.com itself, and every listing we checked gave a one-year warranty. The catch is the listings, which sometimes contradict themselves on capacity, belt size and motor power. This guide sets out every current model and which figures to trust.',
@@ -224,7 +224,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Why some buyers end up suspicious</h3>
           <ul>
             <li><strong>Listings that disagree with themselves.</strong> One TR06 listing says 400 lb in its title and
-            300 lb in its bullets. The cheapest walking pad says 300 lb and a 40-inch belt in its title, then 265 lb and
+            300 lb in its bullets. The <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>cheapest walking pad</a> says 300 lb and a 40-inch belt in its title, then 265 lb and
             a 35.5 by 15-inch belt in its bullets. The details are in the comparison below.</li>
             <li><strong>The same model with different numbers.</strong> Two listings carry the TR04 model code and the
             same 145 lb machine weight, yet one claims 400 lb, 4.0 HP and 16% incline and the other 300 lb, 3.5 HP and

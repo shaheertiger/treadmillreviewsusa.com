@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Sam’s Club Treadmills',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-05',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.4k',
   h1: ['Treadmills at Sam’s Club:', 'What It Sells and How to Buy'],
   standfirst:
@@ -440,6 +440,12 @@ export default {
       title: 'Treadmill Return Policies',
       blurb: 'The main retailers’ return terms for a treadmill, compared.',
       url: '/treadmill-return-policies/',
+    },
+    {
+      kicker: 'Where to buy',
+      title: 'Costco Walking Pad',
+      blurb: 'What Costco sells, dated prices against Amazon, membership cost and the return guarantee.',
+      url: '/costco-walking-pad/',
     },
   ],
   bottomLine: [

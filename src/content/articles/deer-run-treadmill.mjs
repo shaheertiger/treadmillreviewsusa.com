@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Deer Run Treadmill',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-20',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.2k',
   h1: ['Deer Run Walking Pad and Treadmill', 'Reviews: Is DeerRun Legit?'],
   standfirst:
@@ -626,6 +626,12 @@ export default {
       title: 'Yagud Walking Pads',
       blurb: 'Four Yagud pads from $93 to $339 checked against their listings, and the rivals that match them on paper.',
       url: '/yagud-walking-pad/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'Toputure Walking Pads',
+      blurb: 'Five Toputure pads from $165 to $400 on Amazon, their incline and motor claims checked.',
+      url: '/toputure-walking-pad/',
     },
   ],
   bottomLine: [

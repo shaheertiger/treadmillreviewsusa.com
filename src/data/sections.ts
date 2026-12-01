@@ -323,6 +323,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads-with-incline/',
           },
           {
+            title: 'Best Cheap Walking Pads',
+            description:
+              'Seven walking pads from $70 to $200, cheapest first, and what you give up under $200: belt, motor and warranty.',
+            badge: 'Under $200',
+            url: '/best-cheap-walking-pads/',
+          },
+          {
             title: 'Best Foldable Walking Pads',
             description:
               'Seven walking pads that fold in half, ranked by folded size, with folded dimensions, clearance under furniture and 30 Nov prices.',
@@ -1020,6 +1027,13 @@ export const SECTIONS: Section[] = [
             url: '/buying-a-treadmill-at-costco/',
           },
           {
+            title: 'Costco Walking Pad',
+            description:
+              'What Costco sells (KingSmith Walk & Work), dated prices vs Amazon, membership cost and Costco\'s return guarantee.',
+            badge: 'Where to buy',
+            url: '/costco-walking-pad/',
+          },
+          {
             title: 'Treadmill Black Friday Deals 2026',
             description:
               'Seven treadmills worth watching with our target prices, and how to spot inflated list prices and bundles.',
@@ -1685,6 +1699,20 @@ export const SECTIONS: Section[] = [
             url: '/yagud-walking-pad/',
           },
           {
+            title: 'Toputure Walking Pads',
+            description:
+              'Five Toputure pads from $165 to $400 on Amazon, their incline and motor claims checked, and the look-alike listings.',
+            badge: 'Toputure',
+            url: '/toputure-walking-pad/',
+          },
+          {
+            title: 'FlexiSpot Walking Pads',
+            description:
+              'FoldX and three MotionX pads from $180 to $320 on FlexiSpot\'s store, the FoldX on Amazon, and which desk height each needs.',
+            badge: 'FlexiSpot',
+            url: '/flexispot-walking-pad/',
+          },
+          {
             title: 'AJOOSOS 2-in-1 Treadmill',
             description:
               'A scooter brand\'s Amazon walking pad we could not verify: what the listing says, how to check it, and checked 2-in-1 alternatives.',
@@ -2095,6 +2123,13 @@ export const SECTIONS: Section[] = [
               'KingSmith’s fold-in-half pad: what WalkingPad, Amazon and an independent review agree on, the disputed motor and noise figures, and the 242 lb limit.',
             badge: 'Walking pad',
             url: '/walkingpad-z1-review/',
+          },
+          {
+            title: 'WalkingPad C2 Review',
+            description:
+              'KingSmith\'s narrowest fold-in-half pad: confirmed size and 220 lb limit, the 3 HP vs 2.0 HP motor conflict, and dated prices.',
+            badge: 'Walking pad',
+            url: '/walkingpad-c2-review/',
           },
           {
             title: 'Streamdale Folding Treadmill',
@@ -4032,6 +4067,13 @@ export const SECTIONS: Section[] = [
             description: 'Calculate the Duke score from Bruce minutes, ST change and angina, with risk groups, worked examples and lookup tables.',
             badge: 'Calculator',
             url: '/duke-treadmill-score/',
+          },
+          {
+            title: 'Buffalo Concussion Treadmill Test',
+            description:
+              'The BCTT protocol minute by minute, the heart rate threshold, 80-90% exercise targets, the bike test, and why home treadmills can\'t run it.',
+            badge: 'Concussion',
+            url: '/buffalo-concussion-treadmill-test/',
           },
           {
             title: 'Are Treadmill Calories Accurate?',

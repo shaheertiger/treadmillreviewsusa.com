@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'AKLUER Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-21',
-  modified: '2026-11-29',
+  modified: '2026-12-01',
   h1: ['AKLUER Treadmill Reviews:', 'Models and What to Check'],
   standfirst:
     'AKLUER is a real brand selling budget walking pads on Amazon, not a scam, and its pads are a reasonable buy for slow desk walking. Every current model is rated for 330 lb, most stop at 4 mph, the motor is given only as "2.5 HP", and the one-year warranty has to be activated on AKLUER’s own site. This guide lists each model on Amazon, who sells it, and what to check before you order.',
@@ -622,6 +622,12 @@ export default {
       title: 'SereneLife Treadmill Reviews',
       blurb: 'Budget folding treadmills and pads on Amazon.',
       url: '/serenelife-treadmills/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Cheap Walking Pads',
+      blurb: 'Seven pads from $70 to $200, cheapest first, and what you give up under $200.',
+      url: '/best-cheap-walking-pads/',
     },
   ],
   bottomLine: [

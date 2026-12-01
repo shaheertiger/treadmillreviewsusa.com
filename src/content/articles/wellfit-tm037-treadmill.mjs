@@ -5,10 +5,10 @@ export default {
     'The Wellfit TM037 is a real $140-$260 walking pad, not a scam, but its 3.0 HP brushless motor claim is disputed and motor cover is one year. Who it suits.',
   crumbLabel: 'Wellfit TM037',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-08',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.9k',
   h1: ['Wellfit Treadmill Reviews:', 'The TM037 Walking Pad'],
   standfirst:
@@ -60,7 +60,7 @@ export default {
       products: true,
       heading: 'Is the Wellfit Treadmill Any Good? The Short Answer',
       html: `          <p>
-            The Wellfit TM037 is a budget walking pad, and judged as one it is a plausible purchase.
+            The Wellfit TM037 is a <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>budget walking pad</a>, and judged as one it is a plausible purchase.
             It is cheap, light, folds flat and is listed with a handrail that lets you use it either
             under a desk or as a small standalone walker. For someone who wants to walk slowly for an
             hour or two a day while working, in a small flat, on a budget of a couple of hundred
@@ -606,6 +606,12 @@ export default {
       title: 'Yagud Walking Pads',
       blurb: 'Four Yagud pads from $93 to $339 checked against their listings, and the rivals that match them on paper.',
       url: '/yagud-walking-pad/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'Toputure Walking Pads',
+      blurb: 'Five Toputure pads from $165 to $400 on Amazon, their incline and motor claims checked.',
+      url: '/toputure-walking-pad/',
     },
   ],
   bottomLine: [

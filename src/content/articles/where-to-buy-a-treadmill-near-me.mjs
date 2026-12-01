@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Near Me',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '2.9k',
   h1: ['Treadmills Near Me:', 'Where to Go and What to Test'],
   standfirst:
@@ -412,6 +412,12 @@ export default {
       title: 'Treadmill Buying Guide 2026',
       blurb: 'The decisions to make before you visit a store.',
       url: '/treadmill-buying-guide-2026/',
+    },
+    {
+      kicker: 'Where to buy',
+      title: 'Costco Walking Pad',
+      blurb: 'What Costco sells, dated prices against Amazon, membership cost and the return guarantee.',
+      url: '/costco-walking-pad/',
     },
   ],
   bottomLine: [
