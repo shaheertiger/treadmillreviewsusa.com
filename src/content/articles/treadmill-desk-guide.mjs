@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How to Use a Treadmill Desk',
   kicker: 'Training',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.9k',
   h1: ['How to Use a', 'Treadmill Desk'],
   standfirst:
@@ -424,6 +424,12 @@ export default {
       title: 'How Much Does a Treadmill Desk Cost?',
       blurb: 'Pad plus desk, or an integrated treadmill desk.',
       url: '/how-much-does-a-treadmill-desk-cost/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'FlexiSpot Walking Pads',
+      blurb: 'FoldX and the MotionX pads, store vs Amazon prices, and the desk height each needs.',
+      url: '/flexispot-walking-pad/',
     },
   ],
   bottomLine: [

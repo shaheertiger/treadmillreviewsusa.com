@@ -4,10 +4,10 @@ export default {
   description: "Redliro under desk treadmills are $150–$200 walking pads: 4 mph, a 265 lb claim and a 1-year warranty, sold via Walmart, Best Buy and Target. What to check.",
   crumbLabel: 'Redliro Under Desk Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.7k',
   h1: ['Redliro Under Desk Treadmill', 'Review: Read the Listing'],
   standfirst:
@@ -303,7 +303,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Safety record</h3>
           <p>
             We searched cpsc.gov for Redliro and found no recall or warning on 14 October 2026. That is
-            worth checking again on the day you buy any budget walking pad: in April 2026 the CPSC told
+            worth checking again on the day you buy any <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>budget walking pad</a>: in April 2026 the CPSC told
             owners of Sperax walking pads to stop using them after reports of uncontrolled speed, falls
             and fires, and the importer refused a recall. Sperax pads are not recommended anywhere on
             this site.

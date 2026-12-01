@@ -8,10 +8,10 @@ export default {
   description: "The WalkingPad Z1 is a $299 fold-in-half under desk pad: 47.6 in. walking area, 1–4 mph, 242 lb limit, folds to 5.4 in. tall. Who it suits, disputed figures.",
   crumbLabel: 'WalkingPad Z1',
   kicker: 'Product Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-20',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.9k',
   h1: ['WalkingPad Z1', 'Review: Folds in Half, Walks Only'],
   standfirst:
@@ -608,6 +608,18 @@ export default {
       title: 'Best Foldable Walking Pads',
       blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
       url: '/best-foldable-walking-pads/',
+    },
+    {
+      kicker: 'Review',
+      title: 'WalkingPad C2 Review',
+      blurb: 'KingSmith’s narrowest fold-in-half pad: size, 220 lb limit, the motor conflict and dated prices.',
+      url: '/walkingpad-c2-review/',
+    },
+    {
+      kicker: 'Where to buy',
+      title: 'Costco Walking Pad',
+      blurb: 'What Costco sells, dated prices against Amazon, membership cost and the return guarantee.',
+      url: '/costco-walking-pad/',
     },
   ],
   bottomLine: [

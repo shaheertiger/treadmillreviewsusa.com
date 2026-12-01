@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Buying a Treadmill at Costco',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.7k',
   h1: ['Buying a Treadmill', 'at Costco'],
   standfirst:
@@ -446,6 +446,12 @@ export default {
       title: 'How Much Does a LifeSmart Treadmill Cost?',
       blurb: 'Every model, Amazon and Costco.',
       url: '/how-much-does-a-lifesmart-treadmill-cost/',
+    },
+    {
+      kicker: 'Where to buy',
+      title: 'Costco Walking Pad',
+      blurb: 'What Costco sells, dated prices against Amazon, membership cost and the return guarantee.',
+      url: '/costco-walking-pad/',
     },
   ],
   bottomLine: [

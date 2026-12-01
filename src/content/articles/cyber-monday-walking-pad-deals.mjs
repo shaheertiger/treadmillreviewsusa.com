@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Cyber Monday Walking Pad Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Cyber Monday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-27',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.2k',
   h1: ['Cyber Monday', 'Walking Pad Deals 2026'],
   standfirst:
@@ -498,6 +498,18 @@ export default {
       title: 'KingSmith WalkingPad',
       blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
       url: '/kingsmith-walkingpad/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'Toputure Walking Pads',
+      blurb: 'Five Toputure pads from $165 to $400 on Amazon, their incline and motor claims checked.',
+      url: '/toputure-walking-pad/',
+    },
+    {
+      kicker: 'Review',
+      title: 'WalkingPad C2 Review',
+      blurb: 'KingSmith’s narrowest fold-in-half pad: size, 220 lb limit, the motor conflict and dated prices.',
+      url: '/walkingpad-c2-review/',
     },
   ],
   bottomLine: [

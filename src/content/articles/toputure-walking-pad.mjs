@@ -260,7 +260,7 @@ export default {
           <p>
             Two details of the listings are worth knowing. Three of them spell the brand “TOPOUTURE” in their warranty
             bullet, a small sign of copy assembled in a hurry. And some of the wording is shared with other brands: the
-            paragraph about handlebars that are “too low or too far forward”, and the phone holder with a “wider clip,
+            paragraph about handlebars that are “too low or too far forward”, and the <a href="/best-treadmill-phone-holders/" class="text-[#0F62FE] font-medium" data-autolink>phone holder</a> with a “wider clip,
             stronger spring, and rubber pads”, appear almost word for word on Rayspace’s 12% handlebar pads, while the
             exact warranty paragraph (“We promise to provide a one-year warranty… click Contact Seller”) also appears on a
             HomeTro pad. Shared listing copy is common on Amazon and does not prove shared hardware, but it is a reason to
@@ -337,7 +337,7 @@ export default {
           ])}
           <p>
             The cheapest Toputure is fairly priced: $23 more than the Cybergoing T10 buys a higher 10% incline, a quicker
-            6.2 mph top speed and a brushless motor, though the T10 has a Bosch motor and a 12-month warranty of its own.
+            6.2 mph top speed and a <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a>, though the T10 has a Bosch motor and a 12-month warranty of its own.
             The others carry a premium over pads whose listings claim similar features. The sharpest gap is the handlebar
             pad: Rayspace’s 4-in-1, with the same 0-6-12% steps and an adjustable handle (35 to 47 inches) and a 350 lb
             rating, was $80 cheaper. Its listing also tops out at 6 mph rather than 7.5, and Rayspace states no belt size,
@@ -688,6 +688,12 @@ export default {
       title: 'How Much Does a Walking Pad Cost?',
       blurb: 'What each price band of walking pad buys.',
       url: '/how-much-does-a-walking-pad-cost/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Cheap Walking Pads',
+      blurb: 'Seven pads from $70 to $200, cheapest first, and what you give up under $200.',
+      url: '/best-cheap-walking-pads/',
     },
   ],
   bottomLine: [

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Buy Treadmills',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['Buying a Treadmill', 'at Best Buy'],
   standfirst:
@@ -426,6 +426,12 @@ export default {
       title: 'Treadmills for Sale',
       blurb: 'Where to buy, what to pay and what each channel includes.',
       url: '/treadmills-for-sale/',
+    },
+    {
+      kicker: 'Where to buy',
+      title: 'Costco Walking Pad',
+      blurb: 'What Costco sells, dated prices against Amazon, membership cost and the return guarantee.',
+      url: '/costco-walking-pad/',
     },
   ],
   bottomLine: [

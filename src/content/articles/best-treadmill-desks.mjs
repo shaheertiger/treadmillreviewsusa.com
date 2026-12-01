@@ -5,10 +5,10 @@ export default {
     'Five treadmill desks: two desk-and-treadmill sets and three standing desks that suit a walking pad, chosen on height range, stability at walking height and warranty.',
   crumbLabel: 'Best Treadmill Desks',
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-13',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.9k',
   h1: ['Best Treadmill Desks', 'Sets and Desks for a Pad'],
   standfirst:
@@ -555,6 +555,12 @@ export default {
       title: 'LifeSpan Treadmill Troubleshooting',
       blurb: 'Desk treadmill stops and error codes.',
       url: '/lifespan-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'FlexiSpot Walking Pads',
+      blurb: 'FoldX and the MotionX pads, store vs Amazon prices, and the desk height each needs.',
+      url: '/flexispot-walking-pad/',
     },
   ],
   bottomLine: [

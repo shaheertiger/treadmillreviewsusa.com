@@ -5,8 +5,8 @@ export default {
   crumbLabel: 'Best Portable Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-18',
   socialProof: '2.2k',
   h1: ['Best Portable Treadmills', 'Sorted by How They Move'],
@@ -744,6 +744,12 @@ export default {
       blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
       url: '/best-foldable-walking-pads/',
     },
+    {
+      kicker: 'Review',
+      title: 'WalkingPad C2 Review',
+      blurb: 'KingSmith’s narrowest fold-in-half pad: size, 220 lb limit, the motor conflict and dated prices.',
+      url: '/walkingpad-c2-review/',
+    },
   ],
   bottomLine: [
     `<strong class="text-white">For most people, the best portable treadmill is the WalkingPad Z1</strong>:
@@ -755,5 +761,5 @@ export default {
             will travel, not by the word on the listing. Before the first move, read our guide to
             <a href="/how-to-move-a-treadmill/" class="text-[#5AA9FF] font-bold no-underline">moving a treadmill</a>.`,
   ],
-  modified: '2026-11-30',
+  modified: '2026-12-01',
 };

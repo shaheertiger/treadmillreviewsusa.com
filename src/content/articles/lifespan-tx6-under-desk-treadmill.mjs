@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'LifeSpan TX6-GlowUp Under Desk Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.4k',
   h1: ['LifeSpan TX6-GlowUp', 'Under Desk Treadmill Review'],
   standfirst:
@@ -566,6 +566,12 @@ export default {
       title: 'LifeSpan Treadmill Troubleshooting',
       blurb: 'Desk treadmill stops and error codes.',
       url: '/lifespan-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'FlexiSpot Walking Pads',
+      blurb: 'FoldX and the MotionX pads, store vs Amazon prices, and the desk height each needs.',
+      url: '/flexispot-walking-pad/',
     },
   ],
   bottomLine: [

@@ -455,7 +455,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Returns: 30 days, and an $80-plus label</h3>
           <p>
             WalkingPad’s refund policy, read on 1 December 2026, accepts returns within 30 days of delivery, in the
-            original packaging and condition. On a return that is the customer’s choice — an accidental order, a
+            <a href="/how-to-pack-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>original packaging</a> and condition. On a return that is the customer’s choice — an accidental order, a
             better price found, no reason given — you pay return shipping and the original shipping is not
             refunded. If WalkingPad supplies a pre-paid label, the policy lists the cost as <strong>$80 or more</strong>
             for the C1, P1, C2 and A1 Pro, depending on location. Damaged or wrong goods are WalkingPad’s cost. The
@@ -478,7 +478,7 @@ export default {
           <p>
             A search of the CPSC recalls listing for “walkingpad” on 1 December 2026 returned no results, and our Z1
             review found no recalls or warnings for KingSmith or WalkingPad in October. That is worth rechecking for
-            any pad: in April 2026 the CPSC told owners of Sperax walking pads to stop using them after reports of
+            any pad: in April 2026 the CPSC told owners of <a href="/sperax-walking-pad-recall/" class="text-[#0F62FE] font-medium" data-autolink>Sperax walking pads</a> to stop using them after reports of
             uncontrolled speed, falls and fires. Register your C2 so the company can reach you.
           </p>`,
     },

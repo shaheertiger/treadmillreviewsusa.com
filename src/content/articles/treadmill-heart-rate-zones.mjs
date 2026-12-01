@@ -5,10 +5,10 @@ export default {
     'How the five zones work, why 220-minus-age is a poor guide for an individual, why treadmill grip sensors mislead, and when the talk test beats a monitor entirely.',
   crumbLabel: 'Treadmill Heart Rate Zones',
   kicker: 'Training Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-09-08',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '3.8k',
   h1: ['Treadmill', 'Heart Rate Zones'],
   standfirst:
@@ -383,6 +383,12 @@ export default {
       title: 'Duke Treadmill Score Calculator',
       blurb: 'Work out the Duke score from Bruce minutes, ST change and angina, with risk groups and examples.',
       url: '/duke-treadmill-score/',
+    },
+    {
+      kicker: 'Explainer',
+      title: 'Buffalo Concussion Treadmill Test',
+      blurb: 'The BCTT protocol minute by minute, the heart rate threshold and 80-90% exercise targets.',
+      url: '/buffalo-concussion-treadmill-test/',
     },
   ],
   bottomLine: [

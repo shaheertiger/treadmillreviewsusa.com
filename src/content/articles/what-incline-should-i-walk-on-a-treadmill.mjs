@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'What Incline Should I Walk On?',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '2.4k',
   h1: ['What Incline Should I Walk', 'On a Treadmill?'],
   standfirst:
@@ -451,6 +451,12 @@ export default {
       title: 'Best Incline Treadmills',
       blurb: 'Machines built for steep walking, from 15% decks to incline trainers.',
       url: '/best-incline-treadmills/',
+    },
+    {
+      kicker: 'Explainer',
+      title: 'Buffalo Concussion Treadmill Test',
+      blurb: 'The BCTT protocol minute by minute, the heart rate threshold and 80-90% exercise targets.',
+      url: '/buffalo-concussion-treadmill-test/',
     },
   ],
   bottomLine: [

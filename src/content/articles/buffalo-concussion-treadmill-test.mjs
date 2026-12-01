@@ -326,7 +326,7 @@ export default {
           <ul>
             <li>The clinician screens for the American Heart Association contraindications to exercise
             testing and for balance, neck or leg problems that would make walking on a belt unsafe.</li>
-            <li>A heart rate monitor goes on; the manual recommends a chest strap or an optical arm
+            <li>A <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>heart rate monitor</a> goes on; the manual recommends a chest strap or an optical arm
             band.</li>
             <li>The patient learns two scales: a 0 to 10 visual analogue scale for "how bad your
             concussion symptoms are", and the Borg 6 to 20 scale for "how hard you feel you are
@@ -340,7 +340,7 @@ ${stageTable}
           <p>
             The speed column is the manual's default: 3.2 mph for patients up to 5 ft 10 in and 3.6
             mph for those 5 ft 10 in and taller. The manual allows the examiner to adjust it for
-            athletic status or comfort, as long as the patient is moving at a brisk walking pace, so
+            athletic status or comfort, as long as the patient is moving at a <a href="/what-speed-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>brisk walking pace</a>, so
             a given clinic's sheet may show a slightly different number. Speeds after minute 15 in
             the table assume the default start. The percent column is not part of the protocol; it is
             the same angle expressed as a treadmill grade, added here because almost every treadmill
@@ -483,7 +483,7 @@ ${hrTable}
             Sport-Related Concussion: A Randomized Clinical Trial" (Leddy, Haider, Ellis and
             colleagues, <em>JAMA Pediatrics</em> 2019;173(4):319-325) also set the target at 80% of
             the heart rate at symptom exacerbation on the first-visit BCTT, about 20 minutes a day,
-            on a stationary bike or treadmill at home or in a gym, with a new target set from a
+            on a <a href="/best-exercise-bikes/" class="text-[#0F62FE] font-medium" data-autolink>stationary bike</a> or treadmill at home or in a gym, with a new target set from a
             weekly clinic test. Sessions ended if symptoms rose 2 or more points or at 20 minutes.
             Adolescents assigned to aerobic exercise recovered in a median of 13 days against 17 for
             a stretching group.
@@ -642,7 +642,7 @@ ${homeTable}
             picture, rails and an easy safety key matter more than motor size.</li>
           </ul>
           <p>
-            Many walking pads have no incline and no rails, which is fine for a flat walk at a target
+            Many <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pads</a> have no incline and no rails, which is fine for a flat walk at a target
             heart rate but leaves no margin for a wobble. If balance is a concern, your clinician may
             prefer a stationary bike, which is what the bike test exists for.
           </p>`,

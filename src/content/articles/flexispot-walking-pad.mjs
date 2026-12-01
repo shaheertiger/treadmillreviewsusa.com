@@ -476,7 +476,7 @@ export default {
             46.2 by 20.5 by 4.3 inches, 39.7 lb and a one-year warranty. It is the lightest and cheapest FlexiSpot pad, and
             the weakest on paper: the shortest walking area, the lowest capacity, the smallest motor and half the warranty
             of its siblings. Its page also carries panels for “Foldable Handrails” and a “5-Layer Running Belt” that belong
-            to other machines; the WPM02 spec tab lists neither. UREVO’s Smart Walking Pad was $132.99 on Amazon the same day
+            to other machines; the WPM02 spec tab lists neither. UREVO’s <a href="/best-walking-pads-with-app/" class="text-[#0F62FE] font-medium" data-autolink>Smart Walking Pad</a> was $132.99 on Amazon the same day
             with a 265 lb rating and a 39.8-inch belt.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">MotionX Pro (WPS02)</h3>

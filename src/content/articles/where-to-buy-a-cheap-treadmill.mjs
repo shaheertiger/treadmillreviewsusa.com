@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Where to Buy a Cheap Treadmill',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-18',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.4k',
   h1: ['Where to Buy Treadmills Cheap:', 'Ranked by What You Really Pay'],
   standfirst:
@@ -503,6 +503,12 @@ ${row('8. Gym closeouts and surplus auctions (GovDeals, liquidators)', 'Can be v
       title: 'Sperax Walking Pad Recall?',
       blurb: 'The CPSC warning on four Sperax models, explained.',
       url: '/sperax-walking-pad-recall/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Cheap Walking Pads',
+      blurb: 'Seven pads from $70 to $200, cheapest first, and what you give up under $200.',
+      url: '/best-cheap-walking-pads/',
     },
   ],
   bottomLine: [

@@ -5,10 +5,10 @@ export default {
     'A $500 and a $4,000 treadmill do the same job. We break down component by component what the extra $3,500 buys, and which parts of it you will genuinely notice.',
   crumbLabel: 'Cheap vs. Premium Treadmill',
   kicker: 'Comparison',
-  updated: 'November 2026',
-  updatedLong: 'November 22, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-09-08',
-  modified: '2026-11-22',
+  modified: '2026-12-01',
   socialProof: '4.1k',
   h1: ['Cheap vs. Premium', 'Treadmill'],
   standfirst:
@@ -398,6 +398,12 @@ export default {
       title: 'How Long Do Treadmills Last?',
       blurb: 'Lifespans by tier, what fails first, and repair-or-replace.',
       url: '/how-long-do-treadmills-last/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Cheap Walking Pads',
+      blurb: 'Seven pads from $70 to $200, cheapest first, and what you give up under $200.',
+      url: '/best-cheap-walking-pads/',
     },
   ],
   bottomLine: [

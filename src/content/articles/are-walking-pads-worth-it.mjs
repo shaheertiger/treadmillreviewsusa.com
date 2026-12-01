@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Are Walking Pads Worth It?',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '2.1k',
   h1: ['Are Walking Pads', 'Worth It?'],
   standfirst:
@@ -235,7 +235,7 @@ export default {
       id: 'how-long-they-last',
       heading: 'How Long Do Budget Walking Pads Last?',
       html: `          <p>
-            Under heavy daily desk use, a realistic expectation for a budget walking pad is a few
+            Under heavy daily desk use, a realistic expectation for a <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>budget walking pad</a> is a few
             years rather than a decade — commonly something like two to four. Light use stretches
             that; long daily sessions by a heavier user at the top of the weight limit shorten it.
             These are typical expectations, not guarantees, and individual machines fail earlier

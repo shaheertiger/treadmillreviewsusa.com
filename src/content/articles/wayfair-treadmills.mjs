@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Wayfair Treadmills',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.3k',
   h1: ['Buying a Wayfair Treadmill:', 'What You Are Actually Buying'],
   standfirst:
@@ -395,7 +395,7 @@ export default {
             sets out what we found there.
           </p>
           <p>
-            <strong>Where Wayfair makes sense</strong> is for a budget walking pad or folding treadmill
+            <strong>Where Wayfair makes sense</strong> is for a <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>budget walking pad</a> or folding treadmill
             from a supplier brand you can identify, when the Wayfair price, delivery or rewards are
             better than elsewhere — or when you are spending store credit or a gift card. Our
             <a href="/treadmills-for-sale/" class="text-[#0F62FE] font-medium">treadmills for sale guide</a>

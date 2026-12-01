@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Mini Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-05',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.6k',
   h1: ['Best Mini Treadmills', 'for Small Homes and Desks'],
   standfirst:
@@ -470,6 +470,12 @@ export default {
       title: 'Best Foldable Walking Pads',
       blurb: 'Seven walking pads that fold in half, ranked by folded size, with clearance under furniture.',
       url: '/best-foldable-walking-pads/',
+    },
+    {
+      kicker: 'Review',
+      title: 'WalkingPad C2 Review',
+      blurb: 'KingSmith’s narrowest fold-in-half pad: size, 220 lb limit, the motor conflict and dated prices.',
+      url: '/walkingpad-c2-review/',
     },
   ],
   bottomLine: [

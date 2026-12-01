@@ -5,10 +5,10 @@ export default {
     'The iMovR Unsit treadmill desk bundle: the Unsit office treadmill (30 x 40 in. belt, 2 mph) with a Lander standing desk, what the set costs, the conflicting specs, delivery and returns.',
   crumbLabel: 'iMovR Unsit Treadmill Desk',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.4k',
   h1: ['Unsit Treadmill Desk', 'Bundle Review'],
   standfirst:
@@ -534,6 +534,12 @@ export default {
       title: 'Under-Desk Treadmills',
       blurb: 'Walking pads that do the same job for far less, with narrower belts.',
       url: '/under-desk-treadmills/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'FlexiSpot Walking Pads',
+      blurb: 'FoldX and the MotionX pads, store vs Amazon prices, and the desk height each needs.',
+      url: '/flexispot-walking-pad/',
     },
   ],
   bottomLine: [

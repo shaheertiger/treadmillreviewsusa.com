@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Return Policies',
   kicker: 'Where to Buy',
   breadcrumb: { name: 'By Price', url: '/price/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.4k',
   h1: ['Treadmill Return Policies', 'and Restocking Fees'],
   standfirst:
@@ -446,6 +446,12 @@ export default {
       title: 'New Year Treadmill Deals',
       blurb: 'The prices January sales must beat.',
       url: '/new-year-treadmill-deals/',
+    },
+    {
+      kicker: 'Where to buy',
+      title: 'Costco Walking Pad',
+      blurb: 'What Costco sells, dated prices against Amazon, membership cost and the return guarantee.',
+      url: '/costco-walking-pad/',
     },
   ],
   bottomLine: [

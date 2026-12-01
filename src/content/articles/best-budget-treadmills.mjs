@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Budget Treadmills',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-15',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '2.2k',
   h1: ['Best Affordable Treadmills:', 'Budget Picks Under $300, $500 and $1,000'],
   standfirst:
@@ -673,6 +673,12 @@ export default {
       title: 'LifeSmart Treadmills',
       blurb: 'TM4500 PowerTouch, TM6500 and the rest of the range, with prices, warranty and who each suits.',
       url: '/lifesmart-treadmills/',
+    },
+    {
+      kicker: 'Roundup',
+      title: 'Best Cheap Walking Pads',
+      blurb: 'Seven pads from $70 to $200, cheapest first, and what you give up under $200.',
+      url: '/best-cheap-walking-pads/',
     },
   ],
   bottomLine: [

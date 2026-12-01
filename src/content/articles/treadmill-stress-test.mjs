@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Stress Test',
   kicker: 'Explainer',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.9k',
   h1: ['What Does a Treadmill', 'Stress Test Show?'],
   standfirst:
@@ -432,6 +432,12 @@ export default {
       title: 'Duke Treadmill Score Calculator',
       blurb: 'Work out the Duke score from Bruce minutes, ST change and angina, with risk groups and examples.',
       url: '/duke-treadmill-score/',
+    },
+    {
+      kicker: 'Explainer',
+      title: 'Buffalo Concussion Treadmill Test',
+      blurb: 'The BCTT protocol minute by minute, the heart rate threshold and 80-90% exercise targets.',
+      url: '/buffalo-concussion-treadmill-test/',
     },
   ],
   bottomLine: [

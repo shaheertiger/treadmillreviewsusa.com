@@ -131,8 +131,8 @@ export default {
           <ul>
             <li><strong>Belt:</strong> 16 by 48 inches, longer than most budget pads and about the same as KingSmith’s Z1 (47.6 in.) and Z3 (47.2 in.) on Amazon.</li>
             <li><strong>Speed:</strong> 0 to 4 mph, a walking-only range. There is no running mode.</li>
-            <li><strong>Capacity:</strong> 250 lb, above the Z1’s 242 lb and the C2’s 220 lb, below the A1 Pro’s 300 lb.</li>
-            <li><strong>Build:</strong> a brushless motor, four-layer EVA cushioning, an HDF running board and a high-contrast LED display.</li>
+            <li><strong>Capacity:</strong> 250 lb, above the Z1’s 242 lb and the C2’s 220 lb, below the <a href="/walkingpad-a1-pro-review/" class="text-[#0F62FE] font-medium" data-autolink>A1 Pro</a>’s 300 lb.</li>
+            <li><strong>Build:</strong> a <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a>, four-layer EVA cushioning, an HDF running board and a high-contrast LED display.</li>
             <li><strong>Setup and storage:</strong> fully assembled out of the box, and it folds for storage; the August listing described “patented double-fold-and-stow technology”.</li>
           </ul>
           <p>
@@ -600,6 +600,12 @@ export default {
       title: 'Walking Pad Buying Guide',
       blurb: 'Belt length, capacity, desk height and the rest, in order.',
       url: '/walking-pad-buying-guide/',
+    },
+    {
+      kicker: 'Review',
+      title: 'WalkingPad C2 Review',
+      blurb: 'KingSmith’s narrowest fold-in-half pad: size, 220 lb limit, the motor conflict and dated prices.',
+      url: '/walkingpad-c2-review/',
     },
   ],
   bottomLine: [

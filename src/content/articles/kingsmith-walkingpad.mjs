@@ -20,10 +20,10 @@ export default {
   crumbLabel: 'KingSmith WalkingPad',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   h1: ['KingSmith WalkingPad:', 'Every Model, Price and Which to Buy'],
   standfirst:
     'KingSmith is the company behind WalkingPad, the fold-in-half walking pad. On Cyber Monday, 30 November 2026, its pads and folding treadmills ran from $265 (Z1) to $1,234 (X218) on Amazon, and Amazon undercut WalkingPad’s own store on every model we could match. For most under-desk walkers the Z1 is the one to buy; heavier walkers should look at the 300 lb A1 Pro or the 330 lb R3. Every WalkingPad carries a one-year warranty.',
@@ -820,6 +820,18 @@ export default {
       title: 'Best Walking Pads',
       blurb: 'Where WalkingPad sits against the whole field.',
       url: '/best-walking-pads/',
+    },
+    {
+      kicker: 'Review',
+      title: 'WalkingPad C2 Review',
+      blurb: 'KingSmith’s narrowest fold-in-half pad: size, 220 lb limit, the motor conflict and dated prices.',
+      url: '/walkingpad-c2-review/',
+    },
+    {
+      kicker: 'Where to buy',
+      title: 'Costco Walking Pad',
+      blurb: 'What Costco sells, dated prices against Amazon, membership cost and the return guarantee.',
+      url: '/costco-walking-pad/',
     },
   ],
   bottomLine: [

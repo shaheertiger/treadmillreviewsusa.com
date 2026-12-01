@@ -194,9 +194,10 @@ export default {
   crumbLabel: 'Duke Treadmill Score',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Calculator',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-30',
+  modified: '2026-12-01',
   h1: ['Duke Treadmill Score Calculator:', 'Formula and Risk Groups'],
   standfirst:
     'The Duke Treadmill Score is exercise minutes on the Bruce protocol, minus 5 times the largest ST-segment change in millimetres, minus 4 times the angina index. A score of +5 or more is low risk, −10 to +4 is moderate, and −11 or lower is high risk. Enter your numbers below, or use the lookup tables.',
@@ -763,6 +764,12 @@ ${needTable}
       title: 'Treadmill Heart Rate Zones',
       blurb: 'What the zones mean, and why 220-minus-age misses so many people.',
       url: '/treadmill-heart-rate-zones/',
+    },
+    {
+      kicker: 'Explainer',
+      title: 'Buffalo Concussion Treadmill Test',
+      blurb: 'The BCTT protocol minute by minute, the heart rate threshold and 80-90% exercise targets.',
+      url: '/buffalo-concussion-treadmill-test/',
     },
   ],
   bottomLine: [

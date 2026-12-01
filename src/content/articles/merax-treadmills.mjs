@@ -9,9 +9,10 @@ export default {
   crumbLabel: 'Merax Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-29',
+  modified: '2026-12-01',
   h1: ['Merax Treadmills:', 'Models, Prices and What to Check'],
   standfirst:
     'Merax is a Los Angeles-area home-goods brand whose Amazon treadmills are budget folding machines and walking pads with handle bars, 3.0 or 3.5 HP motors, 300 or 350 lb ratings and a manual incline. On 29 November 2026 the ten Merax-branded listings we found cost $99.99 to $249.99, every one sold by the same storefront, Lepus, and two carried a Cyber Monday Deal label. Several listings sell what looks like the same machine at different prices, and the warranty wording ranges from three months to five years, so this guide sets out what each listing states and what to check before you order.',
@@ -294,7 +295,7 @@ export default {
             with a 3.5 HP motor and a 41.73-inch belt, and two with a 3.0 HP motor and a 43.31-inch belt.
           </p>
           <p>
-            The cards below cover four Merax models that between them span the range, from the cheapest walking pad to the
+            The cards below cover four Merax models that between them span the range, from the <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>cheapest walking pad</a> to the
             larger 350 lb treadmill, plus two alternatives sold by Amazon itself. The remaining listings are summarised in
             the next two sections.
           </p>`,

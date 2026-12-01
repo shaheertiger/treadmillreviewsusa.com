@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Walking Pads With Incline',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-13',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '2.7k',
   h1: ['Best Walking Pads', 'With Incline'],
   standfirst:
@@ -892,6 +892,18 @@ export default {
       title: 'KingSmith WalkingPad',
       blurb: 'Every WalkingPad model with Cyber Monday prices: which suits a desk and which carries 300 lb or more.',
       url: '/kingsmith-walkingpad/',
+    },
+    {
+      kicker: 'Budget brand',
+      title: 'Toputure Walking Pads',
+      blurb: 'Five Toputure pads from $165 to $400 on Amazon, their incline and motor claims checked.',
+      url: '/toputure-walking-pad/',
+    },
+    {
+      kicker: 'Brand',
+      title: 'FlexiSpot Walking Pads',
+      blurb: 'FoldX and the MotionX pads, store vs Amazon prices, and the desk height each needs.',
+      url: '/flexispot-walking-pad/',
     },
   ],
   bottomLine: [
