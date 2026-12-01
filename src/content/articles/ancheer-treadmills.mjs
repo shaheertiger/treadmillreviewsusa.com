@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'ANCHEER Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-05',
-  modified: '2026-11-29',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['ANCHEER Treadmills:', 'What You Are Buying, and From Whom'],
   standfirst:
@@ -141,7 +141,7 @@ export default {
             <strong>What ANCHEER sells now is mostly walking pads.</strong> The full-size ANCHEER folding
             treadmills that older reviews describe appear far less often in 2026 records than its under-desk pads
             with handlebars, manual incline and, on the newest model, a <a href="/best-vibration-plates/" class="text-[#0F62FE] font-medium" data-autolink>vibration plate</a>. If you are looking for
-            an ANCHEER folding running treadmill, you are probably looking at old stock or a used machine.
+            an ANCHEER folding running treadmill, you are probably looking at old stock or a used machine. For other walking pads with a built-in vibration plate, our <a href="/best-walking-pads-with-vibration/" class="text-[#0F62FE] font-medium">best walking pads with vibration</a> page compares six combos from $99.99.
           </p>`,
     },
     {

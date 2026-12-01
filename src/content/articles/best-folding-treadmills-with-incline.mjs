@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Folding Treadmills With Incline',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-21',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.2k',
   h1: ['Best Folding Treadmills With Incline', 'Real Treadmills That Climb, Then Fold Away'],
   standfirst:
@@ -199,7 +199,7 @@ export default {
       html: `          <p>
             Six machines, four price bands, and three different incline mechanisms: motorized,
             motorized with decline, and manual. The table gives each in one line; the cards carry
-            the figures from each listing and the caveats.
+            the figures from each listing and the caveats. For how those prices compare with the wider market, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> puts folding treadmills at $127 to $2,700, with a median of about $875.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr>
@@ -491,6 +491,18 @@ export default {
   ],
   relatedHeading: 'Related Folding and Incline Guides',
   related: [
+    {
+      kicker: 'Budget',
+      title: 'Best Incline Treadmills Under $1,000',
+      blurb: 'Seven picks with 10% to 20% powered incline.',
+      url: '/best-incline-treadmills-under-1000/',
+    },
+    {
+      kicker: 'Cost',
+      title: 'How Much Does an Incline Treadmill Cost?',
+      blurb: 'About $500 to $3,000, typical near $1,100 (Dec 2026).',
+      url: '/how-much-does-an-incline-treadmill-cost/',
+    },
     {
       kicker: 'Uphill',
       title: 'Best Incline Treadmills',

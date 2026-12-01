@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'How Much Does a Bowflex Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-24',
-  modified: '2026-11-29',
+  modified: '2026-12-01',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Bowflex Treadmill Cost?'],
   standfirst:
@@ -59,7 +59,7 @@ export default {
           </ul>
           <p>
             For the brand and the rest of its range, see our ${A('/bowflex/', 'Bowflex guide')}; for prices
-            across every brand, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}.
+            across every brand, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}. Since all three are folding machines, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> shows where they sit in that market ($127 to $2,700, with a median of about $875), and our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> does the same for incline treadmills, which run from about $500 to $3,000.
           </p>`,
     },
     {

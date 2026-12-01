@@ -4,10 +4,10 @@ export default {
   description: "Streamdale Furniture is a seller, not a treadmill maker: its unbranded folding treadmills cost $360 to over $1,100 with no independent review. What to check.",
   crumbLabel: 'Streamdale Folding Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.2k',
   h1: ['Streamdale Folding Treadmill:', 'Who Sells It and What to Check'],
   standfirst:
@@ -160,7 +160,7 @@ export default {
             on a listing like this as a reference point, not a measure of value, and compare the
             sale price with what identifiable machines cost. Our
             <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">treadmill cost guide</a>
-            gives typical bands by tier. For comparison, the named-brand folding machines in our <a href="/best-treadmills-under-400/" class="text-[#0F62FE] font-medium">best treadmills under $400</a> sold for $340 to $380 on Amazon on 26 November 2026.
+            gives typical bands by tier. For comparison, the named-brand folding machines in our <a href="/best-treadmills-under-400/" class="text-[#0F62FE] font-medium">best treadmills under $400</a> sold for $340 to $380 on Amazon on 26 November 2026. Our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> sets those figures against the whole market: $127 to $2,700, with a median of about $875.
           </p>`,
     },
     {

@@ -10,9 +10,10 @@ export default {
   crumbLabel: 'How Much Does a Schwinn Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-29',
+  modified: '2026-12-01',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Schwinn Treadmill Cost?'],
   standfirst:
@@ -65,7 +66,7 @@ export default {
           <p>
             On the day, the SFT4.3 at $799 was the best value in the range: the 815’s deck, speed and incline
             for $100 less than the 810. For how Schwinn compares with its sister brand, see
-            ${A('/how-much-does-a-bowflex-treadmill-cost/', 'how much a Bowflex treadmill costs')}.
+            ${A('/how-much-does-a-bowflex-treadmill-cost/', 'how much a Bowflex treadmill costs')}. For the wider market, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> puts folding treadmills at $127 to $2,700 (median about $875), and our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> puts incline treadmills at about $500 to $3,000.
           </p>`,
     },
     {

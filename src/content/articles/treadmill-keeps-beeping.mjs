@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Treadmill Keeps Beeping',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-26',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['Why Does My Treadmill', 'Keep Beeping?'],
   standfirst:
@@ -226,8 +226,10 @@ export default {
             <a href="/schwinn-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Schwinn</a>,
             <a href="/xterra-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">XTERRA</a>,
             <a href="/sole-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sole</a>,
-            <a href="/horizon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Horizon</a> and
-            <a href="/bowflex-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Bowflex</a>.</li>
+            <a href="/horizon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Horizon</a>,
+            <a href="/bowflex-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Bowflex</a>,
+            <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul</a> and
+            <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus</a>.</li>
             <li><strong>Do the owner-level checks only:</strong> outlet, breaker, key, lubrication, belt tension. Codes
             that point at the motor, controller or wiring are usually a support call, especially under warranty.</li>
           </ol>

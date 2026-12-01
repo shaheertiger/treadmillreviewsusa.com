@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Walking Pad Overheating',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-27',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['Walking Pad Overheating?', 'Why It Stops and How to Cool It'],
   standfirst:
@@ -128,7 +128,7 @@ export default {
             If your WalkingPad is a walking-only model, the safer reading is the FAQ&rsquo;s 1 hour. That is exactly why the manual
             for your specific model matters more than any rule of thumb, and why we do not quote a single &ldquo;safe&rdquo;
             number for all pads. Where a model has a limit built in, the pad will usually enforce it for you by stopping and,
-            on some models, showing a rest message. On a WalkingPad that message is Rest, and our <a href="/walkingpad-troubleshooting/" class="text-[#0F62FE] font-medium">WalkingPad troubleshooting</a> guide says to let the pad cool for about 30 minutes.
+            on some models, showing a rest message. On a WalkingPad that message is Rest, and our <a href="/walkingpad-troubleshooting/" class="text-[#0F62FE] font-medium">WalkingPad troubleshooting</a> guide says to let the pad cool for about 30 minutes. Yesoul&rsquo;s T3S Plus treadmill has a code for the same thing: Er14 means the controller is too hot and needs over an hour&rsquo;s rest, as our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul troubleshooting guide</a> explains.
           </p>
           <p>
             Some listings go the other way and advertise very long continuous use. Treat those as claims about that model only,

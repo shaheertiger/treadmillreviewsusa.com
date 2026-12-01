@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'How Much Does a Sole Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-22',
-  modified: '2026-11-29',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['How Much Does a', 'Sole Treadmill Cost?'],
   standfirst:
@@ -48,7 +48,7 @@ export default {
           <p>
             For the brand as a whole, see our <a href="/sole-fitness/" class="text-[#0F62FE] font-medium">Sole treadmills guide</a>;
             for prices across every brand, <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a treadmill costs</a>;
-            and for Spirit’s XT range, <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a>.
+            and for Spirit’s XT range, <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a>. For Sole&rsquo;s folding models, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> shows where they sit in a market that runs from $127 to $2,700.
           </p>`,
     },
     {
@@ -375,6 +375,12 @@ export default {
   ],
   relatedHeading: 'Related Price Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'How Much Does an Incline Treadmill Cost?',
+      blurb: 'About $500 to $3,000, typical near $1,100 (Dec 2026).',
+      url: '/how-much-does-an-incline-treadmill-cost/',
+    },
     {
       kicker: 'Cost',
       title: 'How Much Does a Treadmill Cost?',

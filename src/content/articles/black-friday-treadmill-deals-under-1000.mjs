@@ -8,10 +8,10 @@ export default {
   crumbLabel: 'Black Friday Treadmill Deals Under $1,000',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-28',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '2.1k',
   h1: ['Black Friday Treadmill Deals', 'Under $1,000'],
   standfirst:
@@ -358,7 +358,7 @@ export default {
             page and the older under-$1,000 roundup include motor figures and products that predate
             the checks used here, such as a 2.5 CHP figure for the T101 that Horizon no longer
             publishes. Where those pages and this one differ, the figures on this page are the more
-            recent check.
+            recent check. If incline is your priority, our newer <a href="/best-incline-treadmills-under-1000/" class="text-[#0F62FE] font-medium">best incline treadmills under $1,000</a> page, checked on 1 December 2026, lists seven machines with 10% to 20% powered incline.
           </p>`,
     },
   ],

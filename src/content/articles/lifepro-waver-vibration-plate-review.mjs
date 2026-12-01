@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'LifePro Waver Review',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Product Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-16',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '2.2k',
   h1: ['LifePro Waver Review:', 'The Vibration Plate, Read Carefully'],
   standfirst:
@@ -477,6 +477,12 @@ export default {
   ],
   relatedHeading: 'Related Home Gym Guides',
   related: [
+    {
+      kicker: 'Walking pads',
+      title: 'Best Walking Pads With Vibration',
+      blurb: 'Six pad and vibration plate combos from $99.99.',
+      url: '/best-walking-pads-with-vibration/',
+    },
     {
       kicker: 'Reviews',
       title: 'Home Workout Equipment Reviews',

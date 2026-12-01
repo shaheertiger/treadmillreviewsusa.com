@@ -8,10 +8,10 @@ export default {
   crumbLabel: 'Horizon Treadmill Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-21',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.2k',
   h1: ['Horizon Treadmill Troubleshooting:', 'Won’t Start, Belt and Console Problems'],
   standfirst: `Most Horizon faults come down to the safety key, a power supply Horizon does not allow (a GFCI outlet, a power strip or a shared circuit), a running belt that needs a quarter-turn of tension or centring, or a LUBE message that stops the belt until it is cleared. Here is the order to check them in, using Horizon’s own help-centre procedures, and what to have ready when you call Horizon support.`,
@@ -88,7 +88,7 @@ export default {
             <a href="/nordictrack-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">NordicTrack treadmill troubleshooting</a>
             guides, but note that Horizon’s rules differ on one important point: ProForm and NordicTrack
             ask for a surge suppressor, while Horizon says not to use one. Echelon Stride owners have
-            their own <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a>, with the error codes from Echelon&rsquo;s manuals. Owners of a gym-style Precor can turn to our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a>, which starts with Precor&rsquo;s dedicated 20-amp circuit.
+            their own <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a>, with the error codes from Echelon&rsquo;s manuals. Owners of a gym-style Precor can turn to our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a>, which starts with Precor&rsquo;s dedicated 20-amp circuit. For a folding Yesoul or a Goplus walking pad, our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> and <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guides cover those brands&rsquo; own error codes, remotes and belt checks.
           </p>`,
     },
     {

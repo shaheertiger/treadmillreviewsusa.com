@@ -8,10 +8,10 @@ export default {
   crumbLabel: 'Sole Treadmill Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-21',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   h1: ['Sole Treadmill Troubleshooting:', 'Console, Belt, Speed and Error Codes'],
   standfirst: `Most Sole faults come down to five things: a safety key that is not in, a tripped breaker on the front of the frame, a deck that is due its 90-hour lube, a belt that needs a quarter-turn of tension or tracking, or a circuit shared with something else. Here is the order to check them in, what Sole's own manuals say to do, and what to have ready before you call Sole on 866-780-7653.`,
   ctas: [
@@ -89,7 +89,7 @@ export default {
             manuals make regular lubrication part of the warranty, and our
             <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon treadmill troubleshooting</a> guide notes that the original Echelon Stride&rsquo;s manual
             does not call for lubrication. Do not carry advice from one
-            brand to the other without checking your own manual.
+            brand to the other without checking your own manual. The same goes for budget brands: our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide works from three Yesoul manuals, and our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide from Costway&rsquo;s SuperFit manual.
           </p>`,
     },
     {

@@ -357,7 +357,7 @@ export default {
             <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium">best incline treadmills</a>
             roundup covers machines built for this, and the
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
-            explains what motor ratings mean in practice.
+            explains what motor ratings mean in practice. For what such a machine costs, our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> puts incline treadmills at about $500 to $3,000, with a typical model near $1,100.
           </p>
           <p>
             Steep, slow walking is also gentle on the machine compared with fast running, but the

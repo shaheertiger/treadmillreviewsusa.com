@@ -8,10 +8,10 @@ export default {
   crumbLabel: 'Bowflex Treadmill Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-21',
-  modified: '2026-11-29',
+  modified: '2026-12-01',
   socialProof: '1.4k',
   h1: ['Bowflex Treadmill Troubleshooting:', 'Power, Belt, Lube and JRNY Problems'],
   standfirst: `Most Bowflex treadmill faults come down to a safety key that is not seated, an outlet the manual does not allow (GFCI, power strip or extension cord), a belt that needs a quarter-turn of tension or a centring tweak, a deck that is due for silicone, or a phone that has lost its JRNY connection. Here is the order to check them in, using Bowflex&rsquo;s own manuals and support guides.`,
@@ -87,7 +87,7 @@ export default {
             guide follows the same symptom-first order, and our
             <a href="/nordictrack-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">NordicTrack treadmill troubleshooting</a>
             guide covers the sister brand, and our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon treadmill troubleshooting</a> guide covers the
-            app-first Stride. The procedures below are Bowflex&rsquo;s own, and they do
+            app-first Stride. Budget folding and walking-pad owners have their own guides too: our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide explains the error codes in three Yesoul manuals, and our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide covers the E01 to E07 codes from Costway&rsquo;s manual. The procedures below are Bowflex&rsquo;s own, and they do
             not carry across: the bolt you turn to centre a T6 belt is not the one a NordicTrack
             manual names. For the range itself and how the current models compare, see our
             <a href="/bowflex/" class="text-[#0F62FE] font-medium">Bowflex treadmill guide</a>.

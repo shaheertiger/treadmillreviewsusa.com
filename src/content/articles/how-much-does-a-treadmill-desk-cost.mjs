@@ -481,6 +481,12 @@ export default {
   relatedHeading: 'Related Treadmill Desk and Price Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a Folding Treadmill Cost?',
+      blurb: '$127 to $2,700 by tier; median about $875 (Dec 2026).',
+      url: '/how-much-does-a-folding-treadmill-cost/',
+    },
+    {
       kicker: 'Desks',
       title: 'Best Treadmill Desks',
       blurb: 'Integrated sets and standing desks tall enough for a walking pad.',

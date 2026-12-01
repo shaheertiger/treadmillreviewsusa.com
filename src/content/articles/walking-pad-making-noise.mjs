@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Walking Pad Making Noise',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-27',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['Walking Pad Making Noise?', 'Squeak, Click and Hum Fixes'],
   standfirst:
@@ -475,6 +475,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Goplus Treadmill Troubleshooting',
+      blurb: 'E01 to E07 codes, remote pairing, belt and fuse fixes.',
+      url: '/goplus-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Walking pads',
       title: 'Walking Pad Belt Slipping or Off-Center?',

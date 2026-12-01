@@ -570,6 +570,13 @@ export const SECTIONS: Section[] = [
             url: '/best-wide-walking-pads/',
           },
           {
+            title: 'Best Walking Pads With Vibration',
+            description:
+              'Six walking pad and vibration plate combos from $99.99, plus the pad-and-separate-plate option.',
+            badge: 'Vibration',
+            url: '/best-walking-pads-with-vibration/',
+          },
+          {
             title: 'Best 3 HP Treadmills',
             description:
               'Seven picks, each labelled continuous, peak or unstated for its 3 HP rating.',
@@ -766,6 +773,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-under-400/',
           },
           {
+            title: 'Best Incline Treadmills Under $1,000',
+            description:
+              'Seven treadmills with 10% to 20% powered incline from $739.99 to $999.99 (1 Dec 2026).',
+            badge: 'Incline',
+            url: '/best-incline-treadmills-under-1000/',
+          },
+          {
             title: "Best Treadmills Under $200",
             description: "Walking pads, 2-in-1s and a manual treadmill under $200, and why nothing at this price is for running.",
             badge: "Under $200",
@@ -871,6 +885,20 @@ export const SECTIONS: Section[] = [
               'Walking pad plus standing desk from about $215, or an integrated treadmill desk from $2,048.',
             badge: 'Treadmill desks',
             url: '/how-much-does-a-treadmill-desk-cost/',
+          },
+          {
+            title: 'How Much Does an Incline Treadmill Cost?',
+            description:
+              'About $500 to $3,000 in Dec 2026, typical model near $1,100; incline trainers reach $4,299.',
+            badge: 'Incline',
+            url: '/how-much-does-an-incline-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a Folding Treadmill Cost?',
+            description:
+              'Fold-flat pads $127 to $600, full-size folders $238 to $1,100, premium $1,199 to $2,700 (1 Dec 2026).',
+            badge: 'Folding',
+            url: '/how-much-does-a-folding-treadmill-cost/',
           },
           {
             title: 'How Much Does a Bowflex Treadmill Cost?',
@@ -3195,6 +3223,20 @@ export const SECTIONS: Section[] = [
               'E00-E09 codes, keeps-stopping checklist, belt and app pairing, from Echelon manuals and support.',
             badge: 'Echelon',
             url: '/echelon-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Goplus Treadmill Troubleshooting',
+            description:
+              'Error codes E01 to E07 from the Costway manual, remote pairing, belt and fuse fixes.',
+            badge: 'Goplus',
+            url: '/goplus-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Yesoul Treadmill Troubleshooting',
+            description:
+              '27 error codes from three Yesoul manuals, plus safety key, remote, belt and warranty fixes.',
+            badge: 'Yesoul',
+            url: '/yesoul-treadmill-troubleshooting/',
           },
           {
             title: 'LifeSpan Treadmill Troubleshooting',

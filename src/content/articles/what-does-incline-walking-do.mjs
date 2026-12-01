@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'What Does Incline Walking Do',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '2.4k',
   h1: ['What Does Incline', 'Walking Do?'],
   standfirst:
@@ -353,7 +353,7 @@ export default {
             <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>budget treadmills</a> top out at a few percent, and others offer only manual incline that
             has to be set before you start. A machine that reaches 10 to 15% under motor control,
             with a stable deck at full grade, makes incline walking much easier to progress. Check
-            the specification and the weight limit before buying with incline in mind.
+            the specification and the weight limit before buying with incline in mind. Our <a href="/best-incline-treadmills-under-1000/" class="text-[#0F62FE] font-medium">best incline treadmills under $1,000</a> page lists seven machines with 10% to 20% powered incline, from $739.99 to $999.99.
           </p>`,
     },
     {

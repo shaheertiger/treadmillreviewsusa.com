@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Black Friday Folding Treadmill Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-28',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '2.4k',
   h1: ['Black Friday', 'Folding Treadmill Deals 2026'],
   standfirst:
@@ -41,7 +41,7 @@ export default {
       id: 'quick-picks',
       heading: 'Our Picks at a Glance',
       html: `          <p>
-            Five full folding treadmills and one 2-in-1 pad, from about $170 to about $1,600. The
+            Five full folding treadmills and one 2-in-1 pad, from about $170 to about $1,600. For what folding treadmills cost outside a sale, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> puts the range at $127 to $2,700, with a median of about $875. The
             short version: watch the <strong>Horizon T101 Connect</strong> if you walk and jog and want
             the smallest proper treadmill with a hydraulic fold, the <strong>Horizon 7.0 AT</strong> if
             you run, and the <strong>ProForm Carbon TLS</strong> if floor space is the hardest limit.

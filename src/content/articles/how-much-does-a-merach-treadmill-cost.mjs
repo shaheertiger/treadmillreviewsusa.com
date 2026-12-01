@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'How Much Does a MERACH Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-28',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'MERACH Treadmill Cost?'],
   standfirst:
@@ -62,7 +62,7 @@ export default {
           </ul>
           <p>
             For the brand itself, see our ${A('/merach-treadmills/', 'MERACH treadmill guide')}; for every brand’s
-            prices, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}. MERACH is not Merax, a
+            prices, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}. Against the wider market, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> puts folding treadmills at $127 to $2,700 (median about $875), and our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> puts most incline treadmills at about $500 to $3,000, which shows how low MERACH&rsquo;s powered-incline folders sit. MERACH is not Merax, a
             different brand that Amazon also returns for similar searches; our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> covers it.
           </p>`,
     },

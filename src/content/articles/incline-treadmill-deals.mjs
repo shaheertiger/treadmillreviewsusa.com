@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Incline Treadmill Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Cyber Monday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   h1: ['Incline Treadmill Deals', 'Cyber Monday 2026'],
   standfirst:
     'We read the price of every incline treadmill on this page on Cyber Monday, 30 November 2026, from Amazon and from Sole’s and Horizon’s own stores, and set each one against the prices we recorded earlier this autumn. Two are clearly better than before: the NordicTrack Commercial LE (12% incline, -3% decline) at $999.99 and the 45% Sunny Health & Fitness Versatile at $1,898. Most of the rest are fair sale prices that match Black Friday rather than beat it. We will check them again in early December.',
@@ -71,7 +71,7 @@ export default {
             What these machines cost outside a sale is set out in
             ${A('/how-much-does-an-incline-trainer-cost/', 'how much an incline trainer costs')}, and the
             steepest machines on sale are compared in
-            ${A('/treadmills-with-the-highest-incline/', 'treadmills with the highest incline')}.
+            ${A('/treadmills-with-the-highest-incline/', 'treadmills with the highest incline')}. For ordinary incline treadmills, which run from about $500 to $3,000 outside a sale, see our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a>.
           </p>`,
     },
     {
@@ -661,6 +661,12 @@ export default {
   ],
   relatedHeading: 'Related Incline and Deal Guides',
   related: [
+    {
+      kicker: 'Budget',
+      title: 'Best Incline Treadmills Under $1,000',
+      blurb: 'Seven picks with 10% to 20% powered incline.',
+      url: '/best-incline-treadmills-under-1000/',
+    },
     {
       kicker: 'Best',
       title: 'Best Incline Treadmills',

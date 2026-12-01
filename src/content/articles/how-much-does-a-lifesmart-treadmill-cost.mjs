@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'How Much Does a LifeSmart Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'LifeSmart Treadmill Cost?'],
   standfirst:
@@ -59,7 +59,7 @@ export default {
             Friday. Every LifeSmart carries the warranty LifeSmart’s page states as one year on all products, which is the
             biggest cost question after the price. For the range itself see our
             ${A('/lifesmart-treadmills/', 'LifeSmart treadmill guide')}; for every brand, see
-            ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}.
+            ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}. For the wider markets LifeSmart competes in, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> and <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> put folding machines at $127 to $2,700 and incline treadmills at about $500 to $3,000.
           </p>`,
     },
     {

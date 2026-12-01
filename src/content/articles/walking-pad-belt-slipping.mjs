@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Walking Pad Belt Slipping',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-23',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['Walking Pad Belt Slipping or Off-Center?', 'How to Fix It'],
   standfirst:
@@ -147,7 +147,7 @@ export default {
             each end cap, there is a bolt on the left and one on the right. Turning both by the same amount moves the rear
             roller backwards or forwards, which tightens or loosens the belt. Turning one only steers it, which is the
             tracking adjustment covered next. Most pads come with a hex key that fits these bolts; if yours did not, the
-            manual will give the size. <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a>'s own instructions work in turns of 1/4 to 1/2, which our <a href="/urevo-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">UREVO troubleshooting guide</a> sets out model by model. Sunny’s guidance is likewise a quarter turn at a time, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> shows.
+            manual will give the size. <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a>'s own instructions work in turns of 1/4 to 1/2, which our <a href="/urevo-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">UREVO troubleshooting guide</a> sets out model by model. Sunny’s guidance is likewise a quarter turn at a time, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> shows. Yesoul&rsquo;s manuals work in half turns on the rear bolts instead, as our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul troubleshooting guide</a> notes.
           </p>
           <ol>
             <li><strong>Unplug the pad</strong> and remove the safety key or magnet if it has one.</li>
@@ -425,6 +425,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad and Belt Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Goplus Treadmill Troubleshooting',
+      blurb: 'E01 to E07 codes, remote pairing, belt and fuse fixes.',
+      url: '/goplus-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Walking pads',
       title: 'Walking Pad Not Working?',

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Wide Walking Pads',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['Best Wide', 'Walking Pads'],
   standfirst:
@@ -576,6 +576,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad Guides',
   related: [
+    {
+      kicker: 'Walking pads',
+      title: 'Best Walking Pads With Vibration',
+      blurb: 'Six pad and vibration plate combos from $99.99.',
+      url: '/best-walking-pads-with-vibration/',
+    },
     {
       kicker: 'Width',
       title: 'Best Wide Treadmills',

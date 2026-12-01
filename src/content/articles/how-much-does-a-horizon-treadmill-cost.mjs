@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'How Much Does a Horizon Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-23',
-  modified: '2026-11-29',
+  modified: '2026-12-01',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Horizon Treadmill Cost?'],
   standfirst:
@@ -59,7 +59,7 @@ export default {
           </ul>
           <p>
             For the brand as a whole, see our ${A('/best-horizon-treadmills/', 'Horizon Fitness guide')}; for prices
-            across every brand, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}.
+            across every brand, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}. For the categories Horizon competes in, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> puts folding treadmills at $127 to $2,700 (median about $875), and our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> puts incline treadmills at about $500 to $3,000.
           </p>`,
     },
     {

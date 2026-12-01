@@ -357,7 +357,7 @@ export default {
           </p>
           <p>
             Noise is given as under 45 dB on most models and about 40 dB on the vibration models. Neither figure says
-            how it was measured, and on any walking pad footfall into the floor is often louder than the motor.
+            how it was measured, and on any walking pad footfall into the floor is often louder than the motor. Our <a href="/best-walking-pads-with-vibration/" class="text-[#0F62FE] font-medium">best walking pads with vibration</a> page compares LONTEK&rsquo;s vibration pad with other walking pad and vibration plate combos, from $99.99.
           </p>`,
     },
     {

@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Sunny Treadmill Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.0k',
   h1: ['Sunny Treadmill Troubleshooting:', 'Power, Belt, Console and Remote'],
   standfirst:
@@ -81,7 +81,7 @@ export default {
           <p>
             For faults that are the same on every brand, our
             <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>
-            goes symptom by symptom.
+            goes symptom by symptom. Owners of other budget walking pads can turn to our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide, built on three Yesoul manuals, or our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide, which covers Costway&rsquo;s E01 to E07 codes and remote pairing.
           </p>`,
     },
     {

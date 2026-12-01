@@ -211,7 +211,7 @@ export default {
             <strong>Warranties are one year, sometimes stretched.</strong> UREVO lists one year plus
             a 180-day extension, which independent coverage reports depends on registering the pad in
             its app. <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>DeerRun</a> lists one year. For the Sunny and Yesoul machines, check the warranty
-            on the listing you buy from; we did not confirm their terms for this page. A two-year warranty is unusual at this price. When a brand is only willing to
+            on the listing you buy from; we did not confirm their terms for this page. One thing to know for the Yesoul: as our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul troubleshooting guide</a> explains, Yesoul&rsquo;s Limited Warranty covers only machines bought directly from yesoulfitness.com, so a marketplace purchase relies on the seller&rsquo;s terms. A two-year warranty is unusual at this price. When a brand is only willing to
             cover the motor for a year, plan your purchase around a machine that may need a part,
             or replacing, within a few years of daily use.
           </p>
