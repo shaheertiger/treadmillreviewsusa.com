@@ -5,7 +5,7 @@ export default {
   slug: 'can-you-use-nordictrack-without-ifit',
   title: 'Can You Use a NordicTrack Without iFIT? (2026): What Still Works',
   description:
-    'Yes — every NordicTrack runs in manual mode with no membership. What works without iFIT, what stops, the screen-lock worries, older machines, and what it means at resale.',
+    'Yes: every NordicTrack runs in manual mode with no membership. iFIT Pro costs $39 a month or $396 a year; here is what works without it and what stops.',
   crumbLabel: 'Can You Use a NordicTrack Without iFIT?',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
