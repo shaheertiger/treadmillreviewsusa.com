@@ -323,6 +323,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads-with-incline/',
           },
           {
+            title: 'Best Cheap Walking Pads',
+            description:
+              'Seven walking pads from $70 to $200, cheapest first, and what you give up under $200: belt, motor and warranty.',
+            badge: 'Under $200',
+            url: '/best-cheap-walking-pads/',
+          },
+          {
             title: 'Best Foldable Walking Pads',
             description:
               'Seven walking pads that fold in half, ranked by folded size, with folded dimensions, clearance under furniture and 30 Nov prices.',
