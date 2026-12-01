@@ -1706,6 +1706,13 @@ export const SECTIONS: Section[] = [
             url: '/toputure-walking-pad/',
           },
           {
+            title: 'FlexiSpot Walking Pads',
+            description:
+              'FoldX and three MotionX pads from $180 to $320 on FlexiSpot\'s store, the FoldX on Amazon, and which desk height each needs.',
+            badge: 'FlexiSpot',
+            url: '/flexispot-walking-pad/',
+          },
+          {
             title: 'AJOOSOS 2-in-1 Treadmill',
             description:
               'A scooter brand\'s Amazon walking pad we could not verify: what the listing says, how to check it, and checked 2-in-1 alternatives.',
