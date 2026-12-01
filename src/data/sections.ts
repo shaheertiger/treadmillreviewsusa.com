@@ -894,6 +894,13 @@ export const SECTIONS: Section[] = [
             url: '/how-much-does-an-incline-treadmill-cost/',
           },
           {
+            title: 'How Much Does a Folding Treadmill Cost?',
+            description:
+              'Fold-flat pads $127 to $600, full-size folders $238 to $1,100, premium $1,199 to $2,700 (1 Dec 2026).',
+            badge: 'Folding',
+            url: '/how-much-does-a-folding-treadmill-cost/',
+          },
+          {
             title: 'How Much Does a Bowflex Treadmill Cost?',
             description:
               'T6, T9 and T16 prices, delivery tiers, JRNY on top, and five-year cost.',
