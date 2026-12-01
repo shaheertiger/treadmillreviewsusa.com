@@ -5,7 +5,7 @@ export default {
   slug: 'how-much-does-an-incline-treadmill-cost',
   title: 'How Much Does an Incline Treadmill Cost? (2026): $500 to $3,000',
   description:
-    'An incline treadmill costs about $500 to $3,000 (typical model about $1,200, Dec 2026); 32-40% walkers start at $190 and incline trainers reach $4,299.',
+    'An incline treadmill costs about $500 to $3,000 (typical model about $1,100, Dec 2026); 32-40% walkers start at $190 and incline trainers reach $4,299.',
   crumbLabel: 'How Much Does an Incline Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
@@ -15,7 +15,7 @@ export default {
   modified: '2026-12-01',
   h1: ['How Much Does an', 'Incline Treadmill Cost?'],
   standfirst:
-    'An incline treadmill costs about $500 to $3,000 in December 2026, and the middle of the 27 branded full-size models we priced sits at about $1,200. Manual 32% to 40% walking treadmills start at about $190, and NordicTrack&rsquo;s 40% incline trainers list at $3,699 to $4,299. Every price below is from Amazon or the maker&rsquo;s own store on 1 December 2026 unless another date is given, with what each extra dollar buys and what an incline treadmill costs to run.',
+    'An incline treadmill costs about $500 to $3,000 in December 2026, and the middle of the 29 branded full-size models we priced sits at about $1,100. Manual 32% to 40% walking treadmills start at about $190, and NordicTrack&rsquo;s 40% incline trainers list at $3,699 to $4,299. Every price below is from Amazon or the maker&rsquo;s own store on 1 December 2026 unless another date is given, with what each extra dollar buys and what an incline treadmill costs to run.',
   ctas: [
     { label: 'Prices by Tier', href: '#price-table' },
     { label: 'Prices by Incline Range', href: '#by-incline' },
@@ -43,7 +43,7 @@ export default {
       heading: 'The Short Answer',
       html: `          <p>
             <strong>An incline treadmill costs about $500 to $3,000 in December 2026, and a typical full-size model costs
-            about $1,200 (the median of 27 branded 10% to 15% and decline models on Amazon and makers&rsquo; stores, 1
+            about $1,100 (the median of 29 branded 10% to 15% and decline models on Amazon and makers&rsquo; stores, 1
             December 2026).</strong> High-incline machines sit at both ends: manual 32% to 40% walkers cost $190 to $300,
             and powered 40% to 50% machines cost $1,848 to $4,299.
           </p>
@@ -120,9 +120,9 @@ export default {
           <p>
             Prices exclude tax and delivery. Sole and Horizon prices are the figure on each store on 1 December 2026, which
             was a sale price against a higher &ldquo;compare at&rdquo; figure on every model listed (the Horizon 7.0 AT, for
-            example, showed $1,099 against $2,100). The middle of the 27 branded models in the table, counting the cheaper
-            price where two are given, is the Sole F65 at $1,199.99, which is where the &ldquo;about $1,200&rdquo; typical
-            figure comes from. Below about $500 most incline treadmills on Amazon are unbranded or lightly branded folding
+            example, showed $1,099 against $2,100). The middle of the 29 branded models in the table, counting the cheaper
+            price where two are given, is the Sole F63 at $1,099.99 (the Horizon 7.0 AT at $1,099 sits just below it), which
+            is where the &ldquo;about $1,100&rdquo; typical figure comes from. Below about $500 most incline treadmills on Amazon are unbranded or lightly branded folding
             machines; we left those out unless the listing gave a clear incline range, motor and weight limit.
           </p>
           <p>
@@ -138,7 +138,7 @@ export default {
       heading: 'Incline Treadmill Prices by Incline Range',
       html: `          <p>
             Maximum incline is the figure most shoppers look at first, but it moves the price less than you might expect.
-            A 15% climb is available from about $400, and several $2,000-plus machines stop at 12%. The jumps in price
+            A 15% climb is available from about $400, while NordicTrack&rsquo;s $2,299 Commercial 2450 stops at 12%. The jumps in price
             come at the two ends: steep machines that go beyond 15%, and machines that also tilt downhill.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
@@ -238,8 +238,8 @@ export default {
             </tbody>
           </table></div>
           <p>
-            The cheapest full-size treadmill with decline we found was $999.99, about double the cheapest 10% to 15%
-            treadmill. Between Sole&rsquo;s own models the step is clearer: the F85 (0&ndash;15%, 15.6-inch screen) was $1,999.99
+            The cheapest full-size treadmill with decline we found was $999.99, about double the $485.74 NordicTrack T5 and
+            two and a half times the $399.99 MERACH T12. Between Sole&rsquo;s own models the step is clearer: the F85 (0&ndash;15%, 15.6-inch screen) was $1,999.99
             and the F89 (&minus;3% to 15%, 24-inch screen, 3.75 HP) $2,699.99 on Sole&rsquo;s store, though that $700 also
             buys the bigger screen and motor. The two walking pads with &minus;4% are manual and slow (up to 4 or 5 mph), so
             they are a cheap way to try downhill walking, not a substitute for a running machine with decline. Our
@@ -303,7 +303,7 @@ export default {
           <p>
             Power incline is standard from about $300, and manual incline mostly survives on walking pads and the steep
             $190 to $300 walkers. Going from 10% to 15% costs little: the MERACH T12 reaches 15% at $399.99. Going beyond 15%
-            with power costs a lot, $1,848 or more. Decline adds roughly $500 at the entry point, as the previous section shows.
+            with power costs a lot, $1,848 or more. Decline adds roughly $500 to $600 at the entry point, as the previous section shows.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">5. Warranty</h3>
           <p>
@@ -339,8 +339,8 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Membership is the real running cost</h3>
           <p>
-            On a NordicTrack or ProForm touchscreen machine, iFIT Pro at $396 a year costs more than the electricity by a
-            factor of ten or more. Over five years that is $1,980, which can be more than the treadmill itself. iFIT also
+            On a NordicTrack or ProForm touchscreen machine, iFIT Pro at $396 a year costs several times the electricity
+            bill. Over five years that is $1,980, which can be more than the treadmill itself. iFIT also
             listed multi-year Pro plans at $699 for two years and $899 for three as regular prices on 1 December. The
             membership is optional for basic use on most of these machines, but the screen does far less without it. If you
             want to avoid a subscription entirely, our
@@ -360,7 +360,7 @@ export default {
           <p>
             Here are the sums for five typical purchases, with about $170 of electricity over five years for a full-size
             treadmill (45 minutes a day at 750 W, the example in our electricity guide) and about $40 for a walking
-            treadmill (45 minutes a day at about 180 W). Membership is shown at the annual iFIT price where the machine is
+            treadmill (45 minutes a day at about 180 W, the walking pad figure in the same guide). Membership is shown at the annual iFIT price where the machine is
             built around it.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
@@ -368,7 +368,7 @@ export default {
             <tbody>
               <tr><td class="${td}">UMAY 40% walker</td><td class="${td}">$299.99</td><td class="${td}">None stated</td><td class="${td}">About $40</td><td class="${td}">About $340</td></tr>
               <tr><td class="${td}">NordicTrack T Series 5 with iFIT Train</td><td class="${td}">$485.74</td><td class="${td}">$720</td><td class="${td}">About $170</td><td class="${td}">About $1,376</td></tr>
-              <tr><td class="${td}">Sole F65</td><td class="${td}">$1,199.99</td><td class="${td}">None required in the listing</td><td class="${td}">About $170</td><td class="${td}">About $1,370</td></tr>
+              <tr><td class="${td}">Sole F65</td><td class="${td}">$1,199.99</td><td class="${td}">None stated in the listing</td><td class="${td}">About $170</td><td class="${td}">About $1,370</td></tr>
               <tr><td class="${td}">Horizon 7.4 AT (Amazon)</td><td class="${td}">$1,499.99</td><td class="${td}">None (&ldquo;No subscription required&rdquo;)</td><td class="${td}">About $170</td><td class="${td}">About $1,670</td></tr>
               <tr><td class="${td}">NordicTrack Commercial 1750 with iFIT Pro</td><td class="${td}">$1,952.19</td><td class="${td}">$1,980</td><td class="${td}">About $170</td><td class="${td}">About $4,102</td></tr>
               <tr><td class="${td}">NordicTrack X16 with iFIT Pro (list)</td><td class="${td}">$3,699</td><td class="${td}">$1,980</td><td class="${td}">About $170</td><td class="${td}">About $5,849</td></tr>
@@ -376,7 +376,7 @@ export default {
           </table></div>
           <p>
             The point of the table is the membership column. A $486 NordicTrack with iFIT Train ends up costing about the
-            same over five years as a $1,200 Sole that needs nothing, and a 1750 with iFIT Pro costs more than twice a
+            same over five years as a $1,200 Sole F65 whose listing names no membership, and a 1750 with iFIT Pro costs more than twice a
             Horizon 7.4 AT. If you will use the classes every week, that may be money well spent; if not, buy a machine whose
             price is the whole price.
           </p>`,
@@ -405,7 +405,7 @@ export default {
             A pad like this is enough if most of these are true:
           </p>
           <ul>
-            <li><strong>You will walk, not run.</strong> Most of these top out at 4 to 8 mph and have belts 35 to 44 inches long, short for a running stride.</li>
+            <li><strong>You will walk, not run.</strong> Most of these top out at 4 to 8 mph, and the listed belts run 35 to 44 inches long (53 on the Sunny), short for a running stride.</li>
             <li><strong>12% to 15% is steep enough.</strong> For most walkers a 12% grade at 3 mph is already a hard workout. Our <a href="/incline-walking-vs-running/" class="text-[#0F62FE] font-medium">incline walking vs running</a> guide explains why.</li>
             <li><strong>You can live with manual incline,</strong> or you pay about $280 or more for a pad with auto incline.</li>
             <li><strong>Space and noise matter.</strong> These fold flat or slide under a bed; a full-size treadmill needs a permanent spot.</li>
@@ -471,7 +471,7 @@ export default {
   faqs: [
     {
       q: 'How much does an incline treadmill cost?',
-      a: `About $500 to $3,000 for a full-size incline treadmill in December 2026, with a typical model at about $1,200 (the median of 27 branded models on Amazon and makers' stores, 1 December 2026). Manual 32% to 40% walkers start at about $190, and NordicTrack's 40% incline trainers list at $3,699 to $4,299.`,
+      a: `About $500 to $3,000 for a full-size incline treadmill in December 2026, with a typical model at about $1,100 (the median of 29 branded models on Amazon and makers' stores, 1 December 2026). Manual 32% to 40% walkers start at about $190, and NordicTrack's 40% incline trainers list at $3,699 to $4,299.`,
     },
     {
       q: 'Can I get a treadmill under $700 with 12% or higher incline?',
@@ -483,7 +483,7 @@ export default {
     },
     {
       q: 'What are the best treadmills without subscriptions that also incline more than 15%?',
-      a: `The manual 32% to 40% walkers from UMAY and LONTEK ($190 to $300) and Sunny's 45% and 50% Versatile walking treadmills ($1,847.97 and $2,999.99) list no required membership and connect to the free SunnyFit app on Sunny models. NordicTrack's 40% X16 and X24 are built around iFIT Pro at $39 a month.`,
+      a: `The manual 32% to 40% walkers from UMAY and LONTEK ($190 to $300) and Sunny's 45% and 50% Versatile walking treadmills ($1,847.97 and $2,999.99) mention no membership in their Amazon listings. NordicTrack's 40% X16 and X24 are built around iFIT Pro at $39 a month.`,
     },
     {
       q: 'Does a NordicTrack treadmill incline?',
@@ -491,7 +491,7 @@ export default {
     },
     {
       q: 'How much more does a treadmill with decline cost?',
-      a: `The cheapest full-size treadmill with decline we found was the NordicTrack Commercial LE at $999.99, about double the cheapest 10% to 15% treadmills. Manual walking pads with -4% decline cost $170 to $200, but they are slow walking machines.`,
+      a: `The cheapest full-size treadmill with decline we found was the NordicTrack Commercial LE at $999.99, more than double the cheapest 15% treadmill we found, the $399.99 MERACH T12. Manual walking pads with -4% decline cost $170 to $200, but they are slow walking machines.`,
     },
     {
       q: 'How much does an incline treadmill cost to run?',
@@ -559,7 +559,7 @@ export default {
   ],
   bottomLine: [
     `<strong class="text-white">An incline treadmill costs about $500 to $3,000 in December 2026, and a typical full-size
-            model about $1,200.</strong> Manual 32% to 40% walkers start at about $190, decline begins at about $1,000, and
+            model about $1,100.</strong> Manual 32% to 40% walkers start at about $190, decline begins at about $1,000, and
             powered steep machines run from $1,848 to NordicTrack&rsquo;s $4,299 X24 list price. Electricity is $1 to $5 a
             month; an iFIT Pro membership, where the machine needs one, is $39.`,
     `Spend on the deck, motor and warranty before the incline number: 15% is enough for most people and costs little
