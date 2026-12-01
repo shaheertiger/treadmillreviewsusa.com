@@ -1,3 +1,6 @@
+const th = 'text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4';
+const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
+
 export default {
   slug: 'can-you-use-nordictrack-without-ifit',
   title: 'Can You Use a NordicTrack Without iFIT? (2026): What Still Works',
@@ -6,10 +9,10 @@ export default {
   crumbLabel: 'Can You Use a NordicTrack Without iFIT?',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '2.1k',
   h1: ['Can You Use a NordicTrack', 'Without iFIT?'],
   standfirst:
@@ -18,7 +21,7 @@ export default {
     { label: 'What Works Without It', href: '#what-works' },
     { label: 'What Stops Working', href: '#what-stops' },
   ],
-  tags: ['can you use nordictrack without ifit', 'nordictrack without subscription', 'nordictrack manual mode', 'ifit membership required', 'nordictrack cancel ifit'],
+  tags: ['can you use nordictrack without ifit', 'can you use a nordictrack treadmill without ifit', 'nordictrack t series 8 without ifit', 'does nordictrack ifit still exist', 'nordictrack without subscription', 'nordictrack manual mode', 'ifit membership required', 'nordictrack cancel ifit'],
   stickyCta: { text: 'See What Still Works', link: '#what-works' },
   lead: `A NordicTrack without iFIT is still a treadmill. Press start and the belt moves; press
           the speed and incline buttons and they respond. That much is not in dispute, and
@@ -157,13 +160,26 @@ export default {
             not say a card is needed to run the belt in manual mode. If you do want iFIT, our <a href="/best-ifit-treadmills/" class="text-[#0F62FE] font-medium">best iFIT treadmills</a> rank six NordicTrack and ProForm machines, from a $600 tablet-based model to a 24-inch flagship.
           </p>
           <p>
+            <strong>What iFIT's own fine print says.</strong> The footnote on iFIT's membership
+            page (ifit.com/membership, checked 1 December 2026) reads: "Paid iFIT membership
+            required with equipment purchase and to access content and features. Membership
+            auto-renews unless cancelled in advance. Free iFIT account, agreement to terms, and
+            wi-fi required to operate equipment." Read next to NordicTrack's FAQ, the two
+            statements fit together: a paid plan is part of the purchase and unlocks the content,
+            a free account and Wi-Fi are what the console asks for to get going, and manual mode is
+            what remains when the paid plan ends. The fine print does not say what a console does
+            if the Wi-Fi drops later, so do not assume either way; keep the machine within reach of
+            your router during setup.
+          </p>
+          <p>
             <strong>What the sister brand says.</strong> ProForm's current product pages state
             that a free iFIT account and agreement to terms are required to activate the equipment,
             and an independent review of one ProForm model reports that it has to be unlocked
             through the app before first use even if you never subscribe. Our
             <a href="/best-proform-treadmills/" class="text-[#0F62FE] font-medium">ProForm roundup</a>
-            covers that in detail. We could not confirm from NordicTrack's own pages whether every
-            current NordicTrack has the same activation step, so ask before you buy.
+            covers that in detail. iFIT's footnote above now applies the same free-account requirement to
+            equipment across its brands, so plan on that step for a NordicTrack too, and ask the
+            retailer how it works on the exact model before you buy.
           </p>
           <p>
             <strong>What owners report.</strong> First-start screens on connected NordicTrack
@@ -178,6 +194,154 @@ export default {
             offered a trial, and decide on the trial separately. A free account and a paid
             membership are different things, and setting up the first does not commit you to the
             second.
+          </p>`,
+    },
+    {
+      id: 'ifit-still-exists',
+      heading: 'Does NordicTrack iFIT Still Exist? Yes, With Two Plans',
+      html: `          <p>
+            <strong>Yes. iFIT is still running and still sold with every NordicTrack, as of 1
+            December 2026.</strong> The question comes up because of the stories in the next
+            section — the 2021 screen change and the 2023 end of support for older Wi-Fi-module
+            machines — which some owners read as iFIT shutting down. It did not. iFIT's membership
+            page, checked on 1 December 2026, lists two plans, carries a 2026 copyright from iFIT
+            Inc., and its equipment page names NordicTrack, ProForm and Freemotion as compatible
+            brands and claims "over 6.4+ million members". What ended in 2023 was support for one
+            generation of hardware, not the service.
+          </p>
+          <p>
+            The two plans are split by the kind of machine, not by how much you train. Here is what
+            iFIT's page listed on that date, in US dollars before tax:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Plan</th>
+                <th class="${th}">Monthly</th>
+                <th class="${th}">Yearly</th>
+                <th class="${th}">Made for</th>
+                <th class="${th}">Users</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}"><strong>iFIT Train</strong></td><td class="${td}">$15</td><td class="${td}">$144</td><td class="${td}">Phone or tablet, paired by Bluetooth to iFIT-ready equipment without a built-in screen</td><td class="${td}">1</td></tr>
+              <tr><td class="${td}"><strong>iFIT Pro</strong></td><td class="${td}">$39</td><td class="${td}">$396 (2-year $699, 3-year $899)</td><td class="${td}">NordicTrack, ProForm and Freemotion machines with built-in touchscreens</td><td class="${td}">5</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Both plans list the 10,000-plus workout library, heart-rate training, SmartAdjust and
+            Follow Trainer, where the machine follows the trainer's speed and incline. Only Pro
+            lists streaming apps on the embedded screen and the Workout Creator. The same page's
+            terms say a one-year plan renews at the yearly price, two- and three-year and monthly
+            plans renew into a monthly plan, payments are not refundable, and you cancel at
+            iFIT.com/cancel. Prices are marked as subject to change, so check the page on the day
+            you decide.
+          </p>
+          <p>
+            For a touchscreen NordicTrack the relevant number is the Pro plan, and over five years
+            of yearly renewals that is $1,980 at today's price on top of the treadmill. That is the
+            figure to weigh against the manual-mode machine you would have without it. Our
+            <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">is iFIT worth it</a>
+            guide does that arithmetic against the alternatives, and our
+            <a href="/ifit-vs-peloton/" class="text-[#0F62FE] font-medium">iFIT vs Peloton</a>
+            comparison sets it beside the main rival platform.
+          </p>`,
+    },
+    {
+      id: 't-series-8',
+      heading: 'NordicTrack T Series 8 With iFIT: Can You Use It Without iFIT?',
+      html: `          <p>
+            <strong>Yes, and the T Series 8 is the NordicTrack where cancelling costs you least,
+            because it has no built-in touchscreen to go quiet.</strong> It is easy to confuse with
+            the touchscreen T Series 10 and 16, so it is worth being precise about what it is.
+          </p>
+          <p>
+            NordicTrack's product sheet for the T Series 8 (model NTL10425, as syndicated to
+            retailers and checked on 1 December 2026) gives a 7-inch display, a 20 by 60-inch
+            belt, a 0–12 mph speed range and a 0–12% incline, a 10-year frame warranty and two
+            years on the motor and parts with one year of labour. It comes with a one-month iFIT
+            <em>Train</em> membership, the plan that runs on your own phone or tablet, and its
+            footnote says a paid iFIT Train membership is required with the purchase and to access
+            content and features, renewing unless cancelled. Retailer listings describe the
+            console as an LCD with a device shelf for your tablet. Retailers have listed it at
+            about $999.
+          </p>
+          <p>
+            What that means in practice:
+          </p>
+          <ul>
+            <li><strong>With iFIT Train.</strong> You open the iFIT app on your tablet, it connects
+            to the treadmill over Bluetooth, and the app can drive the speed and incline in
+            trainer-led workouts. The workout video plays on your device, not on the console.</li>
+            <li><strong>Without it.</strong> The treadmill still runs from its own console: you
+            set speed and incline with the buttons and read your numbers on the 7-inch display.
+            NordicTrack's FAQ wording that you can always use your treadmill in manual mode is not
+            limited to touchscreen models. What goes is the app's library and its automatic
+            control.</li>
+            <li><strong>Your tablet still works.</strong> Because the screen you watch is your own
+            device, it keeps every app you have installed. You can prop a streaming app or a
+            different running app on the shelf and adjust the treadmill by hand. You lose the
+            automatic control, not the screen.</li>
+          </ul>
+          <p>
+            The one thing to confirm before you buy is the first-start process on the unit in
+            front of you. The product sheet does not describe manual mode or any activation step,
+            and iFIT's general footnote mentions a free account and Wi-Fi. A retailer that has the
+            machine on the floor can show you in two minutes. For the touchscreen T Series models,
+            see our <a href="/nordictrack-t-series-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack T Series review</a>,
+            and for the full price range our
+            <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">NordicTrack price guide</a>.
+          </p>`,
+    },
+    {
+      id: 'screen-and-apps',
+      heading: 'If You Cancel iFIT, Do the Basic Screen and Apps Still Work?',
+      html: `          <p>
+            <strong>The basic screen does; the streaming apps do not.</strong> This is the
+            narrower version of the question owners ask when the renewal email arrives, and the
+            answer splits cleanly between what the console does on its own and what iFIT Pro
+            supplies. The table sets out what NordicTrack and iFIT describe on a touchscreen
+            model, checked 1 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Feature</th>
+                <th class="${th}">With iFIT Pro</th>
+                <th class="${th}">After you cancel</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Belt, speed and incline buttons</td><td class="${td}">Yes</td><td class="${td}">Yes, in manual mode</td></tr>
+              <tr><td class="${td}">Time, distance, speed, incline on screen</td><td class="${td}">Yes</td><td class="${td}">Yes, manual-mode display</td></tr>
+              <tr><td class="${td}">Workouts</td><td class="${td}">10,000+ library</td><td class="${td}">A limited number (NordicTrack FAQ)</td></tr>
+              <tr><td class="${td}">Follow Trainer, SmartAdjust, heart-rate control</td><td class="${td}">Yes</td><td class="${td}">No; you change speed and incline</td></tr>
+              <tr><td class="${td}">Streaming apps on the screen</td><td class="${td}">Yes, listed as a Pro feature</td><td class="${td}">No</td></tr>
+              <tr><td class="${td}">Workout Creator</td><td class="${td}">Yes, listed as a Pro feature</td><td class="${td}">No</td></tr>
+              <tr><td class="${td}">Workout history and plans</td><td class="${td}">In your iFIT account</td><td class="${td}">Note what you want before cancelling</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            So "basic screen" survives: the console still powers on, shows the manual workout
+            display and responds to the buttons. "Apps" is the part that does not. iFIT's
+            membership page lists access to popular streaming apps on the embedded screen as an
+            iFIT Pro feature and not an iFIT Train one, and adds that individual streaming services
+            may need their own subscriptions. Cancel Pro and those apps go with it. Which apps
+            are on the list, and how they behave, is covered in our guide to
+            <a href="/can-you-watch-netflix-on-nordictrack/" class="text-[#0F62FE] font-medium">watching Netflix on a NordicTrack</a>.
+          </p>
+          <p>
+            If you want to watch something on a cancelled machine, the practical route is the one
+            T Series 8 owners use by design: a tablet on a holder or the console shelf, running
+            whatever apps you like, with the treadmill in manual mode underneath. It costs nothing
+            extra if you already own the tablet, and it cannot be switched off by a software
+            update to the treadmill.
+          </p>
+          <p>
+            One option sits between the two: iFIT Train at $15 a month is the plan for phones and
+            tablets. iFIT's page describes it as made for equipment without a built-in screen, so
+            check with iFIT whether it is offered for your touchscreen machine before assuming it
+            is a cheaper way to keep the classes.
           </p>`,
     },
     {
@@ -382,16 +546,20 @@ export default {
       a: 'NordicTrack says that if you do not renew, you keep access to a limited number of iFIT workouts and can always use the treadmill in manual mode. You lose the full class library, automatic control and streaming. Your workout history lives in the iFIT account, so note anything you want to keep before cancelling. The warranty is separate from the membership.',
     },
     {
+      q: 'Does NordicTrack iFIT still exist?',
+      a: 'Yes. On 1 December 2026 iFIT’s membership page listed two plans: iFIT Train at $15 a month or $144 a year, and iFIT Pro, made for touchscreen NordicTrack, ProForm and Freemotion machines, at $39 a month or $396 a year. What ended was support for older machines with an external iFIT Wi-Fi module, from 30 April 2023; those still run in manual mode.',
+    },
+    {
+      q: 'Can you use a NordicTrack T Series 8 treadmill without iFIT?',
+      a: 'Yes. The T Series 8 has a 7-inch display rather than a touchscreen and comes with a one-month iFIT Train membership that runs on your own phone or tablet. Without the membership you set speed and incline from the console yourself, and your tablet keeps all its own apps; you lose the iFIT library and automatic control.',
+    },
+    {
       q: 'Is an iFIT membership required to buy a NordicTrack?',
-      a: 'No. NordicTrack’s iFIT FAQ says the subscription is not mandatory to purchase, though it is required for the coach-controlled interactive training experience the machines are advertised with. Most machines are sold with a trial or bundled membership period that renews automatically unless you cancel, so note the renewal date when the machine arrives.',
+      a: 'NordicTrack’s iFIT FAQ says the subscription is not mandatory to purchase, while iFIT’s own fine print says a paid membership is required with the equipment purchase and that a free account, agreement to terms and Wi-Fi are required to operate the equipment. In practice a paid trial or plan comes with the machine and renews unless cancelled, and manual mode remains when it ends.',
     },
     {
-      q: 'Does a NordicTrack have built-in workouts without iFIT?',
-      a: 'Only a few on the current touchscreen models. NordicTrack says a non-renewed account keeps a limited number of iFIT workouts, and independent reviews describe a handful of template workouts and a featured class. Older button-console machines often had a bank of onboard programmes, which is why older advice can be misleading for current models.',
-    },
-    {
-      q: 'Can I install other apps on the NordicTrack screen?',
-      a: 'Not officially. In late 2021 a software update blocked the hidden privileged mode that some owners had used to open other apps, and the company said the block was for security and safety. Unofficial workarounds circulate online, but they are undocumented and can be undone by updates. Separately, iFIT Pro now runs a short list of streaming apps, including Netflix and Prime Video, inside iFIT on touchscreen machines; our guide to watching Netflix on a NordicTrack covers which ones. For anything else, use a tablet.',
+      q: 'Can I still use my NordicTrack’s basic screen and apps if I cancel iFIT?',
+      a: 'The basic screen, yes: the console runs in manual mode and shows time, distance, speed and incline. The streaming apps, no: iFIT lists them as an iFIT Pro feature, so they go when Pro does. Installing other apps has not been officially supported since a late-2021 update blocked the hidden privileged mode; for anything else, use a tablet in manual mode. Our guide to watching Netflix on a NordicTrack covers which apps Pro includes.',
     },
     {
       q: 'Is a used NordicTrack worth buying if I do not want iFIT?',
