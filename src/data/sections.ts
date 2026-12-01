@@ -4048,6 +4048,13 @@ export const SECTIONS: Section[] = [
             url: '/duke-treadmill-score/',
           },
           {
+            title: 'Buffalo Concussion Treadmill Test',
+            description:
+              'The BCTT protocol minute by minute, the heart rate threshold, 80-90% exercise targets, the bike test, and why home treadmills can\'t run it.',
+            badge: 'Concussion',
+            url: '/buffalo-concussion-treadmill-test/',
+          },
+          {
             title: 'Are Treadmill Calories Accurate?',
             description:
               'Why console calorie counts run high, plus realistic burns per 30 minutes at 150 and 200 lb.',

@@ -1,0 +1,992 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Buffalo Concussion Treadmill Test: Protocol and HR Targets";
+const description =
+  "The BCTT is a brisk walk at 3.2 or 3.6 mph, incline up 1 degree a minute, until symptoms rise 3 points. Exercise is then set at 80-90% of that heart rate.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Workouts & Training", item: "https://www.treadmillreviewsusa.com/training/" },
+        { "@type": "ListItem", position: 3, name: "Buffalo Concussion Treadmill Test", item: "https://www.treadmillreviewsusa.com/buffalo-concussion-treadmill-test/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is the Buffalo Concussion Treadmill Test?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It is a graded walking test developed at the University at Buffalo by John Leddy and Barry Willer to measure exercise tolerance after a concussion. You walk at 3.2 or 3.6 mph while the incline rises 1 degree a minute, rating symptoms and effort each minute, until symptoms rise by 3 points or you reach exhaustion. The heart rate at that point is used to set a safe exercise level.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What speed and incline does the Buffalo treadmill test use?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The manual starts at 3.2 mph for patients under 5 ft 10 in and 3.6 mph for taller patients, at 0 degrees. The incline rises 1 degree every minute to 15 degrees, which is about a 26.8% grade, and then the speed rises 0.4 mph a minute. The examiner can adjust the speed so it stays a brisk walk.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What heart rate should I exercise at after the BCTT?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The Buffalo papers describe aerobic exercise at 80% to 90% of the heart rate at which your symptoms rose, for about 20 minutes a day, stopping at the first sign of symptoms. With a threshold of 150 bpm that is 120 to 135 bpm. Your clinician sets the actual target, and raises it by 5 to 10 bpm every week or two if you are improving.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How long does the Buffalo Concussion Treadmill Test take?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The exercise part lasts at most 20 minutes, plus a 2-minute cool-down at 2.0 mph and rest afterwards. Concussed patients usually stop much sooner: adolescents tested within 10 days of injury averaged about 8 to 9 minutes in a 2021 study, while healthy people tend to go much longer.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How soon after a concussion can you do the BCTT?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The manual says it is not recommended within 24 hours of the injury or if resting symptoms are 7 out of 10 or more. In the Buffalo trials adolescents were tested within 10 days, often within the first week, and a 2018 randomised trial found testing 1 to 9 days after injury did not slow recovery.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the difference between the Buffalo treadmill and bike tests?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The bike test is for patients who cannot walk safely on a treadmill, usually because of balance problems. It uses 2-minute stages at 60 rpm with weight-based resistance rather than 1-minute incline stages. A 2019 Sports Health study found the heart rate at symptom exacerbation was equivalent on both, at about 137 and 135 bpm.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I do the Buffalo Concussion Treadmill Test at home?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. It is designed to provoke symptoms and needs trained staff, a heart rate monitor, a second person behind the belt and cardiac and balance screening. Most home treadmills also cannot reach the 15-degree incline it specifies. The exercise plan that follows the test can often be done at home, once a clinician has set your target.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-01",
+      dateModified: "2026-12-01",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/buffalo-concussion-treadmill-test/";
+const HUB = SECTIONS.find((s) => s.slug === "training");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-01",
+    modifiedTime: "2026-12-01",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "buffalo concussion treadmill test",
+      "buffalo treadmill test",
+      "bctt",
+      "concussion exercise",
+      "heart rate threshold",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See the BCTT Protocol", link: "#protocol" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/training/">Workouts & Training</a>
+        <span aria-hidden="true">›</span>
+        <span>Explainer</span>
+      </nav>
+      <h1 class="ed-title">Buffalo Concussion Treadmill Test: Protocol and Heart Rate Targets</h1>
+      <p class="ed-dek">
+        The Buffalo Concussion Treadmill Test is a supervised walk at 3.2 or 3.6 mph with the incline raised 1 degree every minute until concussion symptoms rise by 3 points or you reach exhaustion. The heart rate at that point sets a sub-symptom exercise target of 80% to 90% of it, for about 20 minutes a day.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 1, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on published exercise guidance. General information, not medical advice.</span>
+        </div>
+        <a href="#protocol" class="btn-ghost">See the Protocol</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          The Buffalo Concussion Treadmill Test, usually shortened to BCTT, is how many concussion
+          clinics find out how much exercise a recovering brain will tolerate. Instead of telling
+          patients to rest in a dark room until they feel better, the clinician walks them on a
+          treadmill, makes it steadily harder and notes the exact heart rate at which headache,
+          dizziness or fogginess start to climb. That number becomes the ceiling for a daily dose of
+          light aerobic exercise. This page sets out the published protocol minute by minute, how
+          the result is turned into a heart-rate target, who the test is and is not for, the bike
+          version, and what all of it means if you are being asked to do the exercise part on a
+          treadmill at home. It draws on the University at Buffalo team's own instruction manual
+          and papers, cited by name throughout.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#bctt-calculator">Heart Rate Target Calculator</a></li>
+            <li><a href="#what-it-is">What the BCTT Is</a></li>
+            <li><a href="#protocol">The Protocol, Minute by Minute</a></li>
+            <li><a href="#heart-rate-threshold">Reading the Result</a></li>
+            <li><a href="#exercise-prescription">From Result to Exercise Prescription</a></li>
+            <li><a href="#who-its-for">Who It Is For and Not For</a></li>
+            <li><a href="#bike-test">The Buffalo Concussion Bike Test</a></li>
+            <li><a href="#home-treadmill">Home Treadmill Considerations</a></li>
+            <li><a href="#sources">Sources</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>The Buffalo Concussion Treadmill Test is a graded walking test developed by John
+            Leddy and Barry Willer at the University at Buffalo: you walk at 3.2 mph (under 5 ft 10
+            in) or 3.6 mph (5 ft 10 in and over) on a flat belt, the incline rises 1 degree every
+            minute, and you rate your symptoms and effort each minute until your symptoms rise by 3
+            or more points or you reach exhaustion.</strong> The heart rate at that moment is your
+            heart rate threshold.
+          </p>
+          <ul>
+            <li><strong>Incline is in degrees, not percent.</strong> The manual raises the belt 1
+            degree a minute to 15 degrees, which is about a 26.8% grade. After minute 15 the speed
+            rises 0.4 mph a minute instead.</li>
+            <li><strong>Stop rules:</strong> a 3-point rise on the 0 to 10 symptom scale, a Borg
+            exertion rating above 17, reaching 90% of age-predicted maximum with no symptoms, the
+            examiner judging it unsafe, or the patient asking to stop.</li>
+            <li><strong>The prescription:</strong> aerobic exercise at 80% to 90% of the threshold
+            heart rate, about 20 minutes a day, with the target raised as tolerance improves and the
+            test repeated every 2 to 3 weeks.</li>
+            <li><strong>Who it is not for:</strong> anyone within 24 hours of the injury, anyone
+            scoring 7 out of 10 or more on symptoms at rest, people whose balance, neck or leg
+            injuries make treadmill walking unsafe, and people with cardiac contraindications to
+            exercise testing.</li>
+            <li><strong>The Buffalo Concussion Bike Test</strong> is the stationary-bike version for
+            patients who cannot walk safely on a belt.</li>
+          </ul>
+          <div class="not-prose my-6 bg-amber-50 border border-amber-200 rounded-2xl p-5 text-sm text-gray-700 leading-relaxed">
+            <strong class="text-gray-900">Not medical advice. Only under clinician supervision after
+            a concussion.</strong> TreadmillReviewsUSA reviews exercise equipment. The BCTT is a
+            clinical test run by trained staff with a heart rate monitor and a second person behind
+            the treadmill, and its own manual says it must never be used alone to diagnose a
+            concussion or to clear anyone to return to play. Do not run it on yourself or your child
+            at home. If you or someone else has a head injury with worsening headache, repeated
+            vomiting, confusion, unusual drowsiness, weakness or a seizure, seek emergency care now.
+          </div>
+          <p>
+            If you were sent here because a doctor mentioned a stress test for your heart rather than
+            your head, that is a different test with different rules; read our explainer on <a href="/treadmill-stress-test/" class="text-[#0F62FE] font-medium">what a treadmill stress test shows</a>.
+          </p>
+        </div>
+
+        <div id="bctt-calculator" class="scroll-mt-24">
+          <h2>BCTT Heart Rate Target Calculator</h2>
+<p>
+            <strong>Enter the threshold heart rate from your test and the calculator shows the 80% to
+            90% range the Buffalo papers describe.</strong> Use it to understand a number your
+            clinician has already given you, not to set one yourself. If your clinician gave you a
+            different target, follow theirs.
+          </p>
+          <div class="ed-tool not-prose" data-tool="bctt-calculator">
+<form class="t-form" novalidate>
+              <div class="t-grid">
+                <div>
+                  <label for="bctt-hrt">Threshold heart rate from your test (bpm)</label>
+                  <input id="bctt-hrt" name="hrt" type="number" inputmode="numeric" min="60" max="220" step="1" placeholder="e.g. 150" />
+                  <span class="t-hint">The heart rate your clinician recorded when your symptoms rose by 3 or more points. If you reached exhaustion without symptoms, enter the highest heart rate you reached.</span>
+                </div>
+                <div>
+                  <label for="bctt-age">Age (optional)</label>
+                  <input id="bctt-age" name="age" type="number" inputmode="numeric" min="10" max="90" step="1" placeholder="e.g. 16" />
+                  <span class="t-hint">Used only to show the threshold as a share of the 220-minus-age estimate the test manual uses.</span>
+                </div>
+              </div>
+              <fieldset style="margin-top: 16px;">
+                <legend>How did your test end?</legend>
+                <label class="t-radio"><input type="radio" name="end" value="symptoms" checked /> <span>Symptoms rose by 3 or more points (symptom-limited)</span></label>
+                <label class="t-radio"><input type="radio" name="end" value="exhaustion" /> <span>Exhaustion or the heart-rate ceiling, with no rise in symptoms</span></label>
+              </fieldset>
+            </form>
+            <div class="t-out" aria-live="polite">
+              <div class="t-score" data-out="score">Enter your threshold</div>
+              <div class="t-band" data-out="band"></div>
+              <div class="t-work" data-out="work"></div>
+              <div class="t-work" data-out="age"></div>
+              <div class="t-err" data-out="err"></div>
+            </div>
+            <p class="t-note">
+              Runs in your browser; nothing you type is sent anywhere. This does the arithmetic from the
+              published Buffalo protocol (80% to 90% of the threshold heart rate). It is not a
+              prescription. Only the clinician who supervised your test can set your target, and you
+              should not exercise after a concussion without that clearance.
+            </p>
+            <noscript><p class="t-note">The calculator needs JavaScript. The heart-rate table further down this page gives the same targets.</p></noscript>
+          </div>
+          <script is:inline>
+(function () {
+  var box = document.querySelector('[data-tool="bctt-calculator"]');
+  if (!box) return;
+  var form = box.querySelector('form');
+  var out = function (k) { return box.querySelector('[data-out="' + k + '"]'); };
+  var num = function (id) {
+    var v = box.querySelector('#' + id).value.trim();
+    return v === '' ? null : Number(v);
+  };
+  function clear(msg) {
+    out('score').textContent = msg;
+    out('band').textContent = out('work').textContent = out('age').textContent = '';
+  }
+  function update() {
+    var hrt = num('bctt-hrt'), age = num('bctt-age');
+    var end = form.querySelector('input[name="end"]:checked').value;
+    out('err').textContent = '';
+    if (hrt === null) return clear('Enter your threshold');
+    if (!isFinite(hrt) || hrt < 60 || hrt > 220) {
+      clear('No target yet');
+      out('err').textContent = 'Check the heart rate: enter beats per minute from 60 to 220.';
+      return;
+    }
+    if (age !== null && (!isFinite(age) || age < 10 || age > 90)) {
+      clear('No target yet');
+      out('err').textContent = 'Check the age: enter 10 to 90, or leave it blank.';
+      return;
+    }
+    var lo = Math.round(hrt * 0.8), hi = Math.round(hrt * 0.9);
+    var apm = age === null ? null : 220 - age;
+    if (end === 'symptoms') {
+      out('score').textContent = lo + '\u2013' + hi + ' bpm';
+      out('band').textContent = 'The published Buffalo range: 80% to 90% of a ' + Math.round(hrt) + ' bpm threshold, for about 20 minutes a day.';
+      out('work').textContent = 'Working: ' + Math.round(hrt) + ' \u00d7 0.8 = ' + lo + ' bpm; ' + Math.round(hrt) + ' \u00d7 0.9 = ' + hi + ' bpm. Stop at the first rise in symptoms or after 20 minutes at target, whichever comes first.';
+    } else {
+      var cap = apm === null ? null : Math.round(apm * 0.85);
+      out('score').textContent = 'Up to ' + Math.round(hrt) + ' bpm';
+      out('band').textContent = 'No symptom threshold. The manual allows aerobic exercise up to the highest heart rate reached' + (cap === null ? ' or 85% of age-predicted maximum.' : ', or 85% of age-predicted maximum (' + cap + ' bpm).');
+      out('work').textContent = 'Symptoms at rest with no exercise threshold usually point the clinician toward the neck, the vestibular system or the jaw rather than the physiological effects of concussion.';
+    }
+    if (apm !== null) {
+      var share = Math.round((hrt / apm) * 100);
+      out('age').textContent = 'Your figure is ' + share + '% of the 220 \u2212 ' + age + ' = ' + apm + ' bpm estimate. Leddy and colleagues (2018) report that concussed patients are typically limited at 50% to 70% of age-predicted maximum.';
+    } else {
+      out('age').textContent = '';
+    }
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+  form.addEventListener('submit', function (e) { e.preventDefault(); update(); });
+})();
+          </script>
+        </div>
+
+        <div id="what-it-is" class="scroll-mt-24">
+          <h2>What Is the Buffalo Concussion Treadmill Test?</h2>
+<p>
+            <strong>The BCTT is a symptom-limited exercise test: its purpose is to find the heart rate
+            at which concussion symptoms get worse, not to measure fitness.</strong> It grew out of
+            work at the University at Buffalo's concussion clinic by sports medicine physician John
+            Leddy and psychologist Barry Willer, later joined by Mohammad Haider, who co-wrote the
+            current instruction manual.
+          </p>
+          <p>
+            The team's starting point was that concussion is a physiological injury and not only a
+            cognitive one. In their 2018 review "Exercise is Medicine for Concussion" (Leddy, Haider,
+            Ellis and Willer, <em>Current Sports Medicine Reports</em> 17(8):262-270) they describe
+            exercise intolerance after concussion as a sign of disturbed autonomic control of heart
+            rate and blood flow to the brain. Breathing does not rise quite enough for the effort,
+            carbon dioxide in the blood climbs, brain blood flow rises out of proportion, and
+            symptoms follow. A graded treadmill test makes that intolerance visible and puts a number
+            on it.
+          </p>
+          <h3>Where the protocol came from</h3>
+          <p>
+            The test is an adaptation of the Balke treadmill protocol used in cardiac exercise
+            testing, which keeps the speed constant and makes the walk harder by raising the incline.
+            The Buffalo group first used it in a 12-patient study of people with persistent
+            post-concussion symptoms, "A preliminary study of subsymptom threshold exercise training
+            for refractory post-concussion syndrome" (Leddy, Kozlowski, Donnelly, Pendergast, Epstein
+            and Willer, <em>Clinical Journal of Sport Medicine</em> 2010;20(1):21-27). Before
+            treatment, symptoms flared at an average heart rate of 147 bpm. After exercising 5 to 6
+            days a week at 80% of that threshold, the same patients walked for about 18.7 minutes
+            instead of 9.75 and reached a peak of 179 bpm without symptoms, and no adverse events
+            were reported.
+          </p>
+          <p>
+            A year later, "Reliability of a graded exercise test for assessing recovery from
+            concussion" (Leddy, Baker, Kozlowski, Bisson and Willer, <em>Clinical Journal of Sport
+            Medicine</em> 2011;21(2):89-94) reported that the heart rate at symptom exacerbation was
+            consistent between raters (intraclass correlation 0.90) and that maximum heart rate was
+            repeatable across tests (0.79). Blood pressure and perceived exertion were not. That is
+            one reason the heart rate, rather than the minute you stopped or how hard it felt, is
+            the number the whole method is built on.
+          </p>
+          <h3>What it is used for</h3>
+          <p>
+            The current manual lists five purposes: to measure how well the patient tolerates
+            exercise; to identify the heart rate threshold; to set a safe level of exercise for
+            treatment; to help tell concussion apart from other causes of similar symptoms, such as
+            a neck injury; and to track physiological recovery. Leddy and Willer's 2013 review "Use
+            of graded exercise testing in concussion and return-to-activity management"
+            (<em>Current Sports Medicine Reports</em> 12(6):370-376) frames it the same way: a safe,
+            reliable way to diagnose physiological dysfunction, separate it from other diagnoses,
+            and build an aerobic treatment programme.
+          </p>
+        </div>
+
+        <div id="protocol" class="scroll-mt-24">
+          <h2>Buffalo Concussion Treadmill Test Protocol, Minute by Minute</h2>
+<p>
+            <strong>The protocol is short and precise: a fixed brisk-walking speed, the incline
+            raised 1 degree every minute from 0 to 15 degrees, then the speed raised 0.4 mph a minute
+            to a maximum of 20 minutes, with heart rate, exertion and symptoms recorded at every
+            stage.</strong> The figures below are taken from the Buffalo Concussion Treadmill Test
+            Instruction Manual by Leddy, Haider and Willer, published as supplementary material to
+            "Practical Management: Prescribing Subsymptom Threshold Aerobic Exercise for Sport-Related
+            Concussion in the Outpatient Setting" (Bezherano, Haider, Willer and Leddy, <em>Clinical
+            Journal of Sport Medicine</em> 2021;31(5):465-468).
+          </p>
+          <h3>Before the walk</h3>
+          <ul>
+            <li>The clinician screens for the American Heart Association contraindications to exercise
+            testing and for balance, neck or leg problems that would make walking on a belt unsafe.</li>
+            <li>A heart rate monitor goes on; the manual recommends a chest strap or an optical arm
+            band.</li>
+            <li>The patient learns two scales: a 0 to 10 visual analogue scale for "how bad your
+            concussion symptoms are", and the Borg 6 to 20 scale for "how hard you feel you are
+            working". Ordinary tiredness from walking belongs on the Borg scale, not the symptom
+            scale.</li>
+            <li>Resting heart rate is taken after 2 minutes seated, and resting symptom and exertion
+            scores are recorded.</li>
+          </ul>
+          <h3>The stages</h3>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Minute</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline (degrees)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Same incline as % grade</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed, under 5'10"</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed, 5'10" and over</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>0</strong> (start)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>1</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.7%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>2</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>3</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.2%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>4</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>5</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.7%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>6</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>7</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>8</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>9</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>10</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>11</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19.4%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>12</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>13</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">23.1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>14</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">24.9%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>15</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">26.8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>16</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">26.8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>17</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">26.8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.4 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>18</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">26.8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.8 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>19</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">26.8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.8 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.2 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>20</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">26.8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Cool-down</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.0 mph for 2 min</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.0 mph for 2 min</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The speed column is the manual's default: 3.2 mph for patients up to 5 ft 10 in and 3.6
+            mph for those 5 ft 10 in and taller. The manual allows the examiner to adjust it for
+            athletic status or comfort, as long as the patient is moving at a brisk walking pace, so
+            a given clinic's sheet may show a slightly different number. Speeds after minute 15 in
+            the table assume the default start. The percent column is not part of the protocol; it is
+            the same angle expressed as a treadmill grade, added here because almost every treadmill
+            sold for home use displays percent.
+          </p>
+          <h3>What happens each minute</h3>
+          <p>
+            The patient first stands on the side rails while the belt starts, then steps on. The
+            heart rate at minute 0 is the standing reading on the treadmill, not the seated resting
+            one. At the start of every minute the examiner records heart rate, asks for the exertion
+            and symptom ratings, notes anything observed, and raises the incline by 1 degree.
+            Examiners are told to keep up casual conversation, watching for difficulty speaking,
+            sudden pallor or withdrawal, or a patient who seems to be hiding discomfort, and to
+            notice posture changes such as slouching or a forward head, which can hint at a neck
+            component.
+          </p>
+          <p>
+            Symptom changes are scored carefully. If the rating moves, the examiner asks whether that
+            is a new symptom or a worse existing one, and the manual gives 1 point for each. Its own
+            example: a patient at 2 out of 10 who reports a slightly worse headache and new light
+            sensitivity has risen 2 points, to 4.
+          </p>
+          <h3>Stop criteria</h3>
+          <ol>
+            <li><strong>Symptom exacerbation:</strong> a rise of 3 or more points on the symptom scale
+            from the resting score.</li>
+            <li><strong>Voluntary exhaustion:</strong> a Borg rating above 17 without a significant
+            rise in symptoms. If the patient has not reached 80% of age-predicted maximum heart rate
+            (220 minus age), the examiner encourages them to continue but does not push someone who
+            is spent.</li>
+            <li><strong>Rapid progression of complaints</strong>, such as head pressure turning into a
+            severe focal headache, or a patient who looks faint, stops communicating or is otherwise
+            at risk.</li>
+            <li><strong>Reaching 90% or more of age-predicted maximum</strong> with no rise in
+            symptoms and a low exertion rating, after the examiner checks the patient understands
+            the Borg scale.</li>
+            <li><strong>The patient asks to stop</strong> for any reason, which is recorded.</li>
+          </ol>
+          <p>
+            After stopping, the belt drops to 2.0 mph at 0 degrees for a 2-minute cool-down if the
+            patient can manage it, the measurements are repeated, and the patient rests on a chair in
+            a quiet room until symptoms return to their starting level. The manual advises two staff
+            for every test, one of them standing behind the treadmill throughout.
+          </p>
+        </div>
+
+        <div id="heart-rate-threshold" class="scroll-mt-24">
+          <h2>What Does the Heart Rate Threshold Mean?</h2>
+<p>
+            <strong>The heart rate threshold, written HRt, is the highest heart rate reached at the
+            point of symptom exacerbation. The lower it is, the less exercise the brain is currently
+            tolerating.</strong> The manual's interpretation is brief: a safe level of exercise is
+            considered to be below 90% of HRt.
+          </p>
+          <p>
+            For a sense of scale, Leddy and colleagues' 2018 review notes that healthy people stop a
+            graded test because of exhaustion, while concussed patients are typically limited by
+            symptoms early, at around 50% to 70% of age-predicted maximum heart rate. In a large
+            adolescent sample, "Sex differences in the Buffalo Concussion Treadmill Test in
+            adolescents with acute sport-related concussion" (Chizuk, Willer, Horn, Haider and Leddy, <em>Journal of Science and Medicine in Sport</em> 2021;24(9):876-880), 190 athletes tested
+            within 10 days of injury reached symptom exacerbation at an average of 134.7 bpm in boys
+            and 141.5 bpm in girls, after about 9.3 and 8.4 minutes on the treadmill. Both sexes
+            gained a similar 64 to 66 bpm above their resting rate before symptoms rose, and more than
+            90% of each group had a change in symptoms during the test.
+          </p>
+          <h3>The three broad outcomes</h3>
+          <p>
+            <strong>Symptom-limited.</strong> Symptoms rise 3 points before exhaustion. This is
+            exercise intolerance, the pattern the treatment is built around, and the HRt becomes the
+            basis of the exercise prescription.
+          </p>
+          <p>
+            <strong>Exhaustion or heart-rate ceiling with no symptom rise, but symptoms at rest.</strong> The manual says such patients may exercise at any heart rate up to the maximum they
+            reached, or at 85% of age-predicted maximum, and that symptoms at rest without a
+            physiological threshold should prompt a look at the cervical spine, the vestibular
+            system or the jaw. Leddy's 2018 review notes that people with cervicogenic headache or
+            dizziness can usually exercise close to exhaustion despite their symptoms.
+          </p>
+          <p>
+            <strong>Exhaustion with no symptoms and nothing at rest.</strong> The 2018 review defines
+            physiological recovery as exercising to voluntary exhaustion at 80% or more of
+            age-predicted maximum heart rate without symptom exacerbation, and then exercising for
+            20 minutes several days in a row without symptoms. At that point the clinician decides
+            on the graduated return to sport, school or work.
+          </p>
+          <h3>Why the threshold also predicts recovery</h3>
+          <p>
+            In "Safety and Prognostic Utility of Provocative Exercise Testing in Acutely Concussed
+            Adolescents: A Randomized Trial" (Leddy, Hinds, Miecznikowski and colleagues, <em>Clinical Journal of Sport Medicine</em> 2018;28(1):13-20), 54 adolescents tested 1 to 9
+            days after a sport concussion showed two things. Taking the test did not make recovery
+            slower or symptoms worse the next day, and a lower HRt on the first visit was strongly
+            associated with a longer recovery. A low number is useful information for planning
+            school and sport, not a verdict.
+          </p>
+        </div>
+
+        <div id="exercise-prescription" class="scroll-mt-24">
+          <h2>How Is the BCTT Result Turned Into an Exercise Prescription?</h2>
+<p>
+            <strong>The Buffalo prescription is aerobic exercise at 80% to 90% of the heart rate
+            threshold, for about 20 minutes once a day, stopped at the first sign of symptoms, with
+            the target raised every week or two as tolerance improves.</strong> In "Exercise is
+            Medicine for Concussion" the authors describe the dose as 80% to 90% of the threshold
+            heart rate, 20 minutes a day, 6 to 7 days a week, using a heart rate monitor, with the
+            session ending at the first sign of symptom exacerbation or after 20 minutes at target,
+            whichever comes first.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Test result</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the Buffalo papers describe next</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Symptom-limited</strong> (3-point rise before exhaustion)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Aerobic exercise at 80%–90% of HRt, about 20 min a day, heart rate monitor on, stop at first symptom rise</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Leddy et al., Curr Sports Med Rep 2018; BCTT manual</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Responding well after 1–2 weeks</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Raise the target by 5–10 bpm every 1–2 weeks (athletes often 10 bpm, non-athletes 5 bpm every 2 weeks)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Leddy et al., Curr Sports Med Rep 2018</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Re-test</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Repeat the BCTT or bike test every 2–3 weeks to set a new threshold</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Leddy et al., Curr Sports Med Rep 2018</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>No symptom threshold, but symptoms at rest</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Exercise up to the maximum HR reached or 85% of age-predicted maximum; assess the neck, vestibular system and jaw</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">BCTT manual</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Exhaustion at 80%+ of age-predicted max, no symptoms</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Physiological recovery; clinician manages the graduated return to sport, school or work</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Leddy et al., Curr Sports Med Rep 2018</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Cannot walk safely on a treadmill</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Use the Buffalo Concussion Bike Test instead</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">BCBT manual; Haider et al., Sports Health 2019</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Within 24 h of injury, or resting symptoms 7/10 or more</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not tested</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">BCTT manual</td></tr>
+            </tbody>
+          </table></div>
+          <h3>Heart-rate targets by threshold</h3>
+          <p>
+            The arithmetic is simple, and the table below does it for common thresholds. It is the
+            same calculation as the calculator above.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Threshold heart rate on the test</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">80% of threshold</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">90% of threshold</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Typical first-week target range</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>100 bpm</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">80 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">90 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">80–90 bpm, 20 min a day</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>110 bpm</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">88 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">99 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">88–99 bpm, 20 min a day</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>120 bpm</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">96 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">108 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">96–108 bpm, 20 min a day</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>130 bpm</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">104 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">117 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">104–117 bpm, 20 min a day</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>140 bpm</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">112 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">126 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">112–126 bpm, 20 min a day</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>150 bpm</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">120 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">135 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">120–135 bpm, 20 min a day</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>160 bpm</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">128 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">144 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">128–144 bpm, 20 min a day</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>170 bpm</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">136 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">153 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">136–153 bpm, 20 min a day</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>180 bpm</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">144 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">162 bpm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">144–162 bpm, 20 min a day</td></tr>
+            </tbody>
+          </table></div>
+          <h3>What the trials used</h3>
+          <p>
+            The 2010 pilot used 80% of the threshold. "Early Subthreshold Aerobic Exercise for
+            Sport-Related Concussion: A Randomized Clinical Trial" (Leddy, Haider, Ellis and
+            colleagues, <em>JAMA Pediatrics</em> 2019;173(4):319-325) also set the target at 80% of
+            the heart rate at symptom exacerbation on the first-visit BCTT, about 20 minutes a day,
+            on a stationary bike or treadmill at home or in a gym, with a new target set from a
+            weekly clinic test. Sessions ended if symptoms rose 2 or more points or at 20 minutes.
+            Adolescents assigned to aerobic exercise recovered in a median of 13 days against 17 for
+            a stretching group.
+          </p>
+          <p>
+            The replication, "Early targeted heart rate aerobic exercise versus placebo stretching for
+            sport-related concussion in adolescents" (Leddy, Master, Mannix and colleagues, <em>Lancet Child &amp; Adolescent Health</em> 2021;5(11):792-799), registered its
+            prescription on ClinicalTrials.gov (NCT02959216) as exercise once a day up to 90% of the
+            threshold for at least 20 minutes. Among 118 adolescents aged 13 to 18, starting within 10
+            days of injury, aerobic exercise cut the risk of symptoms lasting beyond 28 days by 48%,
+            with no adverse events reported. That is where the commonly quoted "80% to 90%" range
+            comes from: the first trials used 80%, the later one allowed up to 90%.
+          </p>
+          <p>
+            Both trials were in adolescent athletes with sport-related concussion seen by concussion
+            specialists. Adults, people injured outside sport and people with other medical problems
+            are covered less directly, which is one more reason the target has to come from your own
+            clinician.
+          </p>
+        </div>
+
+        <div id="who-its-for" class="scroll-mt-24">
+          <h2>Who Should Take the Buffalo Concussion Treadmill Test?</h2>
+<p>
+            <strong>The BCTT is for people with a diagnosed concussion who are at least a day past the
+            injury, not severely symptomatic at rest, able to walk safely on a treadmill and at low
+            cardiac risk.</strong> It was developed in athletes and validated mostly in adolescents
+            and young adults, but it is also used in adults; a 2024 study in <em>PM&amp;R</em>, "Use of
+            the Buffalo Concussion Treadmill Test in Community Adults with Mild Traumatic Brain
+            Injury" (DeGroot, Huber, Leddy and colleagues), applied a modified version in community
+            adults, starting at 3.2 mph and 0 degrees and capping the test at 15 minutes.
+          </p>
+          <h3>Who the manual excludes</h3>
+          <ul>
+            <li><strong>Timing and severity:</strong> not recommended within 24 hours of the injury, or
+            if resting symptoms are 7 out of 10 or more.</li>
+            <li><strong>Balance and dizziness:</strong> vestibular or balance problems that make
+            walking on a moving belt unsafe. The bike test exists for these patients.</li>
+            <li><strong>Neck problems:</strong> cervical dysfunction bad enough that the motion of
+            walking could cause considerable pain or harm.</li>
+            <li><strong>Leg or spine injuries:</strong> an orthopaedic injury that compromises safe
+            walking.</li>
+            <li><strong>Cardiac contraindications:</strong> the AHA list for exercise testing, from a
+            recent heart attack or unstable angina to uncontrolled arrhythmias, severe aortic
+            stenosis, acute myocarditis or severe hypertension (above 200 mmHg systolic or 110 mmHg
+            diastolic).</li>
+          </ul>
+          <p>
+            Leddy's 2018 review sums it up as exercise testing only for patients without orthopaedic
+            or vestibular problems and at low risk of cardiac disease. Heart-rate-based testing and
+            prescription also depend on a heart rate that responds normally to effort, so medicines
+            that blunt it, such as beta-blockers, matter; tell the clinician about anything you take.
+          </p>
+          <h3>What it does not do</h3>
+          <p>
+            The test does not diagnose concussion. The manual's first caution is that the BCTT alone
+            should never be used to diagnose a concussion or to clear a patient to begin the
+            return-to-play protocol; it supplements a full history and examination. A test that ends
+            in exhaustion with no symptoms is one piece of evidence of recovery, alongside a normal
+            examination and symptoms back to baseline, not a pass mark on its own.
+          </p>
+        </div>
+
+        <div id="bike-test" class="scroll-mt-24">
+          <h2>What Is the Buffalo Concussion Bike Test?</h2>
+<p>
+            <strong>The Buffalo Concussion Bike Test, or BCBT, is the same idea on a stationary bike:
+            pedal at 60 rpm while the resistance rises every 2 minutes, by an amount set from body
+            weight, until symptoms rise 3 points or exhaustion.</strong> It is meant for patients
+            whose vestibular or balance problems stop them walking safely on a treadmill, and for
+            research where the participant needs to move less.
+          </p>
+          <p>
+            Its manual, also by Leddy, Haider and Willer and published alongside the treadmill
+            manual, uses a recumbent or upright bike that holds a set power output in watts. The
+            patient pedals at 60 ± 5 rpm without standing, and each 2-minute stage's wattage comes
+            from a weight-based conversion table; for a 70 kg patient, stage 0 is 35 W, stage 1 is 45
+            W and stage 5 is 85 W. The 2018 review explains that the resistances were chosen to match
+            the oxygen cost of each treadmill stage. Stop rules, the 3-point symptom rise, the
+            exertion and heart-rate ceilings, and the "below 90% of HRt" interpretation are the same
+            as for the treadmill. Cool-down is 2 minutes at the starting resistance at about 30 rpm.
+          </p>
+          <p>
+            Does the bike give the same answer? "The Buffalo Concussion Bike Test for Concussion
+            Assessment in Adolescents" (Haider, Johnson, Mannix and colleagues, <em>Sports Health</em> 2019;11(6):492-497) tested 20 concussed adolescents and 20 matched controls on both. The
+            heart rate at symptom exacerbation was statistically equivalent: 137 bpm on the treadmill
+            and 135 bpm on the bike. It took longer to get there on the bike (14.6 minutes against
+            8.1), because 2-minute stages climb more slowly, so the bike's minute count is not
+            comparable with the treadmill's. Healthy controls reached 175 bpm on both.
+          </p>
+          <p>
+            For home exercise afterwards, the 2019 JAMA Pediatrics trial let patients use a
+            stationary bike or treadmill, or walk or jog outdoors, as long as they wore the heart rate
+            monitor. The machine matters less than holding the prescribed heart rate.
+          </p>
+        </div>
+
+        <div id="home-treadmill" class="scroll-mt-24">
+          <h2>Can You Do the BCTT or Its Exercise Plan on a Home Treadmill?</h2>
+<p>
+            <strong>The test belongs in a clinic, but the exercise prescription that follows it is
+            often done at home, and a treadmill is one of the easiest ways to hold a steady heart rate
+            indoors.</strong> Two different questions get mixed up here, so take them separately.
+          </p>
+          <h3>Running the test itself</h3>
+          <p>
+            Please do not. The test is designed to provoke symptoms in an injured brain, and its
+            manual relies on trained staff, two people, one standing behind the belt, a monitor,
+            screening for cardiac and balance contraindications, and a clinician to interpret the
+            result. Every one of those safeguards is missing at home, and a number generated without
+            them is not one any clinician can safely prescribe from.
+          </p>
+          <p>
+            There is also a simple equipment problem. The manual specifies a treadmill that reaches 15
+            degrees, about a 26.8% grade, and our guide to <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">incline percent versus degrees</a> explains why the two units are so easy to confuse: 15% is only 8.5 degrees. A home machine
+            that displays percent runs out of incline partway through the protocol, as the table
+            shows. A Canadian workers' compensation training module on graded exercise and the BCTT,
+            provided with permission from the Buffalo clinic, notes that the protocol is adaptable for
+            a 12-degree treadmill, but that is a clinical adaptation, not a home one.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Machine</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Maximum incline in degrees</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Last BCTT minute it can match</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Can it run the full protocol?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad with no incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Minute 0 only</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No, runs out of incline</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill topping out at 10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.7°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Minute 5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No, runs out of incline</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill topping out at 12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.8°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Minute 6</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No, runs out of incline</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill topping out at 15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.5°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Minute 8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No, runs out of incline</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline trainer at 30%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.7°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Minute 15</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, incline phase complete</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline trainer at 40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.8°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Minute 15</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, incline phase complete</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Only an incline trainer reaching about 27% or more could match the full incline phase, and
+            the highest home incline we have confirmed is 40%, covered in our list of <a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium">treadmills with the highest incline</a>.
+            Raising a percent display by 1% a minute instead is a much gentler climb than the
+            published protocol, so its numbers do not line up with a clinic's.
+          </p>
+          <h3>Doing the prescribed exercise at home</h3>
+          <p>
+            Here a treadmill earns its place. The prescription is a heart rate, not a speed, so what
+            you need is a machine that lets you make small, smooth changes and a reliable way to read
+            your pulse:
+          </p>
+          <ul>
+            <li><strong>A low, fine-grained starting speed.</strong> Targets after a concussion are
+            often modest, and small speed steps make it easier to sit inside a 10 to 15 bpm window.
+            Our guide to <a href="/what-incline-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline to walk on</a> explains how a few percent of grade raises heart rate at a calm walking speed, which can
+            be gentler on a sore head than speeding up.</li>
+            <li><strong>A chest strap, not handlebar grips.</strong> The Buffalo manuals recommend a
+            chest strap or an arm band, and the trials had patients wear a monitor. Grip sensors read
+            only while you hold them. Our <a href="/treadmill-heart-rate-zones/" class="text-[#0F62FE] font-medium">treadmill heart rate zones</a> explainer covers why a strap reads more reliably.</li>
+            <li><strong>A quiet, uncluttered spot.</strong> Light and noise sensitivity are common after
+            concussion. Screens, loud fans and bright displays can be turned down or off.</li>
+            <li><strong>Handrails and a stop key within reach.</strong> If dizziness is part of the
+            picture, rails and an easy safety key matter more than motor size.</li>
+          </ul>
+          <p>
+            Many walking pads have no incline and no rails, which is fine for a flat walk at a target
+            heart rate but leaves no margin for a wobble. If balance is a concern, your clinician may
+            prefer a stationary bike, which is what the bike test exists for.
+          </p>
+        </div>
+
+        <div id="sources" class="scroll-mt-24">
+          <h2>Sources for This Guide</h2>
+<p>
+            <strong>Every protocol figure on this page comes from the University at Buffalo group's
+            own manuals and peer-reviewed papers.</strong> We did not test anyone; this is a summary
+            of published work, checked against the sources below on 1 December 2026.
+          </p>
+          <ul>
+            <li>Leddy JJ, Haider MN, Willer BS. <em>Buffalo Concussion Treadmill Test (BCTT) – Instruction
+            Manual</em> and <em>Buffalo Concussion Bike Test (BCBT) – Instruction Manual</em>, supplementary
+            digital content to Bezherano I, Haider MN, Willer BS, Leddy JJ. Practical Management:
+            Prescribing Subsymptom Threshold Aerobic Exercise for Sport-Related Concussion in the
+            Outpatient Setting. <em>Clin J Sport Med</em> 2021;31(5):465-468. Manuals fetched 1 December
+            2026 from the journal's supplementary content server.</li>
+            <li>Leddy JJ, Haider MN, Ellis M, Willer BS. Exercise is Medicine for Concussion. <em>Curr
+            Sports Med Rep</em> 2018;17(8):262-270 (PMC6089233, read 1 December 2026).</li>
+            <li>Leddy JJ, Willer B. Use of graded exercise testing in concussion and return-to-activity
+            management. <em>Curr Sports Med Rep</em> 2013;12(6):370-376.</li>
+            <li>Leddy JJ, Kozlowski K, Donnelly JP, et al. A preliminary study of subsymptom threshold
+            exercise training for refractory post-concussion syndrome. <em>Clin J Sport Med</em> 2010;20(1):21-27.</li>
+            <li>Leddy JJ, Baker JG, Kozlowski K, Bisson L, Willer B. Reliability of a graded exercise test
+            for assessing recovery from concussion. <em>Clin J Sport Med</em> 2011;21(2):89-94.</li>
+            <li>Leddy JJ, Hinds AL, Miecznikowski J, et al. Safety and Prognostic Utility of Provocative
+            Exercise Testing in Acutely Concussed Adolescents: A Randomized Trial. <em>Clin J Sport
+            Med</em> 2018;28(1):13-20.</li>
+            <li>Leddy JJ, Haider MN, Ellis MJ, et al. Early Subthreshold Aerobic Exercise for
+            Sport-Related Concussion: A Randomized Clinical Trial. <em>JAMA Pediatr</em> 2019;173(4):319-325 (PMC6450274, read 1 December 2026).</li>
+            <li>Leddy JJ, Master CL, Mannix R, et al. Early targeted heart rate aerobic exercise versus
+            placebo stretching for sport-related concussion in adolescents: a randomised controlled
+            trial. <em>Lancet Child Adolesc Health</em> 2021;5(11):792-799; ClinicalTrials.gov record
+            NCT02959216 (read 1 December 2026); University at Buffalo news release, 30 September 2021
+            (read 1 December 2026).</li>
+            <li>Haider MN, Johnson SL, Mannix R, et al. The Buffalo Concussion Bike Test for Concussion
+            Assessment in Adolescents. <em>Sports Health</em> 2019;11(6):492-497.</li>
+            <li>Chizuk HM, Willer BS, Horn EC, Haider MN, Leddy JJ. Sex differences in the Buffalo
+            Concussion Treadmill Test in adolescents with acute sport-related concussion. <em>J Sci Med
+            Sport</em> 2021;24(9):876-880.</li>
+            <li>DeGroot A, Huber DL, Leddy J, et al. Use of the Buffalo Concussion Treadmill Test in
+            Community Adults with Mild Traumatic Brain Injury. <em>PM&amp;R</em> 2024;16(8):826-835
+            (PMC11323219, read 1 December 2026).</li>
+            <li>Workplace Safety and Insurance Board (Ontario). Graded Exercise Therapy and Use of the
+            Buffalo Concussion Treadmill Test, training module provided with permission by Barry
+            Willer and John Leddy (read 1 December 2026).</li>
+          </ul>
+          <p>
+            Abstracts for the papers without a PMC link were read on PubMed on 1 December 2026.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>What Goes Wrong With the Buffalo Concussion Treadmill Test</h2>
+          <p>Most of the confusion around the BCTT comes from treating a clinical test as a workout. These are the errors that matter most.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Reading the incline as percent</h3>
+              <p>The manual raises the belt 1 degree a minute to 15 degrees, which is about 26.8% on a treadmill display. Raising a percent display 1% a minute is a far gentler climb, so the minute you reach and the heart rate there will not match a clinic test. Ask the clinic for the number they measured rather than recreating it.</p>
+            </li>
+            <li>
+              <h3>Pushing through symptoms to score better</h3>
+              <p>The point of the test is to find where symptoms start, so the manual tells examiners to stress honest reporting rather than "pushing through". Hiding a rising headache inflates the threshold and leads to a home target set too high. Report every change, even small ones.</p>
+            </li>
+            <li>
+              <h3>Training above the target heart rate</h3>
+              <p>The prescription is sub-symptom threshold: 80% to 90% of the heart rate where symptoms rose, stopped at the first sign of symptoms. Going harder on good days risks a flare. Wear a chest strap and keep to the range until your clinician raises it.</p>
+            </li>
+            <li>
+              <h3>Treating a symptom-free test as clearance</h3>
+              <p>The manual says the BCTT alone must never be used to clear a return to play. Reaching exhaustion without symptoms is one part of recovery, alongside symptoms back to baseline and a normal examination. Your clinician then runs the graduated return to sport.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The takeaway</h2>
+          <p>
+            <strong class="text-white">The Buffalo Concussion Treadmill Test is a supervised walk at 3.2
+            or 3.6 mph with the incline raised 1 degree a minute until concussion symptoms rise by 3
+            points or you reach exhaustion.</strong> The heart rate at that point, the threshold, sets
+            a daily dose of about 20 minutes of aerobic exercise at 80% to 90% of it, raised every
+            week or two and re-tested every 2 to 3 weeks. Randomised trials in adolescents found that
+            approach sped recovery compared with stretching.
+          </p>
+          <p>
+            It is a clinical test with clinical safeguards, not a home workout, and most home treadmills
+            cannot reach its 15-degree incline anyway. Where a treadmill helps is the exercise plan
+            afterwards: pick a machine with small speed and incline steps, wear a chest strap and keep
+            inside the range your clinician gives you. For more on reading heart rate during that
+            walking, see our guide to <a href="/treadmill-heart-rate-zones/" class="text-[#5AA9FF] font-bold no-underline">treadmill heart rate zones</a>.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/treadmill-heart-rate-zones/">Treadmill Heart Rate Zones</a></li>
+            <li><a href="/treadmill-incline-percent-vs-degrees/">Incline Percent vs Degrees</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>What is the Buffalo Concussion Treadmill Test?</h3></summary>
+            <p class="faq-a">
+              It is a graded walking test developed at the University at Buffalo by John Leddy and Barry Willer to measure exercise tolerance after a concussion. You walk at 3.2 or 3.6 mph while the incline rises 1 degree a minute, rating symptoms and effort each minute, until symptoms rise by 3 points or you reach exhaustion. The heart rate at that point is used to set a safe exercise level.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What speed and incline does the Buffalo treadmill test use?</h3></summary>
+            <p class="faq-a">
+              The manual starts at 3.2 mph for patients under 5 ft 10 in and 3.6 mph for taller patients, at 0 degrees. The incline rises 1 degree every minute to 15 degrees, which is about a 26.8% grade, and then the speed rises 0.4 mph a minute. The examiner can adjust the speed so it stays a brisk walk.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What heart rate should I exercise at after the BCTT?</h3></summary>
+            <p class="faq-a">
+              The Buffalo papers describe aerobic exercise at 80% to 90% of the heart rate at which your symptoms rose, for about 20 minutes a day, stopping at the first sign of symptoms. With a threshold of 150 bpm that is 120 to 135 bpm. Your clinician sets the actual target, and raises it by 5 to 10 bpm every week or two if you are improving.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How long does the Buffalo Concussion Treadmill Test take?</h3></summary>
+            <p class="faq-a">
+              The exercise part lasts at most 20 minutes, plus a 2-minute cool-down at 2.0 mph and rest afterwards. Concussed patients usually stop much sooner: adolescents tested within 10 days of injury averaged about 8 to 9 minutes in a 2021 study, while healthy people tend to go much longer.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How soon after a concussion can you do the BCTT?</h3></summary>
+            <p class="faq-a">
+              The manual says it is not recommended within 24 hours of the injury or if resting symptoms are 7 out of 10 or more. In the Buffalo trials adolescents were tested within 10 days, often within the first week, and a 2018 randomised trial found testing 1 to 9 days after injury did not slow recovery.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the difference between the Buffalo treadmill and bike tests?</h3></summary>
+            <p class="faq-a">
+              The bike test is for patients who cannot walk safely on a treadmill, usually because of balance problems. It uses 2-minute stages at 60 rpm with weight-based resistance rather than 1-minute incline stages. A 2019 Sports Health study found the heart rate at symptom exacerbation was equivalent on both, at about 137 and 135 bpm.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can I do the Buffalo Concussion Treadmill Test at home?</h3></summary>
+            <p class="faq-a">
+              No. It is designed to provoke symptoms and needs trained staff, a heart rate monitor, a second person behind the belt and cardiac and balance screening. Most home treadmills also cannot reach the 15-degree incline it specifies. The exercise plan that follows the test can often be done at home, once a clinician has set your target.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Workouts & Training">
+          <h2 class="section-title">More in Workouts & Training</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/training/" class="btn-ghost">See all Workouts & Training</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Treadmill Test and Heart Rate Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/treadmill-heart-rate-zones/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">Treadmill Heart Rate Zones</div>
+            <p class="c-blurb">What the zones mean, how to read heart rate reliably and why 220-minus-age misleads.</p>
+          </a>
+          <a href="/treadmill-incline-percent-vs-degrees/" class="card">
+            <div class="c-kicker">Reference</div>
+            <div class="c-title">Incline Percent vs Degrees</div>
+            <p class="c-blurb">Why 15 degrees is a 26.8% grade and 15% is only 8.5 degrees.</p>
+          </a>
+          <a href="/what-incline-should-i-walk-on-a-treadmill/" class="card">
+            <div class="c-kicker">Walking</div>
+            <div class="c-title">What Incline Should I Walk On?</div>
+            <p class="c-blurb">Starting grades for easy, moderate and hard walking on a treadmill.</p>
+          </a>
+          <a href="/treadmill-stress-test/" class="card">
+            <div class="c-kicker">Explainer</div>
+            <div class="c-title">What Does a Treadmill Stress Test Show?</div>
+            <p class="c-blurb">The cardiac exercise test, how it runs and how it differs from the BCTT.</p>
+          </a>
+          <a href="/duke-treadmill-score/" class="card">
+            <div class="c-kicker">Calculator</div>
+            <div class="c-title">Duke Treadmill Score Calculator</div>
+            <p class="c-blurb">The cardiac stress-test score: Bruce minutes, ST change and angina.</p>
+          </a>
+          <a href="/chest-strap-vs-wrist-heart-rate/" class="card">
+            <div class="c-kicker">Gear</div>
+            <div class="c-title">Chest Strap vs Wrist Heart Rate</div>
+            <p class="c-blurb">Which monitor to trust when a target heart rate is the whole prescription.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
