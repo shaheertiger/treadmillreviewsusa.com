@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'How Much Does a Sole Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-22',
-  modified: '2026-11-29',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['How Much Does a', 'Sole Treadmill Cost?'],
   standfirst:

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Peloton Tread Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-24',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.2k',
   h1: ['Peloton Tread Troubleshooting:', 'Power, Safety Key, Screen, Knobs and Belt'],
   standfirst:

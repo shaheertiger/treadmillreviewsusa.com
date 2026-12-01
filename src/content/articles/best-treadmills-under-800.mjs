@@ -5,10 +5,10 @@ export default {
     'Under $800 is where treadmills stop being appliances and start being equipment — 55-inch decks, 2.5 CHP motors and warranties in years. We compared six at this price on their published specifications.',
   crumbLabel: 'Best Treadmills Under $800',
   kicker: "Buyer's Guide",
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-09-08',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '5.4k',
   h1: ['Best Treadmills', 'Under $800'],
   standfirst:

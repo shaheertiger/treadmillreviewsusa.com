@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Walking Pad Belt Slipping',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-23',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['Walking Pad Belt Slipping or Off-Center?', 'How to Fix It'],
   standfirst:

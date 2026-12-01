@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Treadmill Anti-Vibration Pads',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.7k',
   h1: ['Best Treadmill Anti-Vibration Pads', 'and What They Can Really Do'],
   standfirst:

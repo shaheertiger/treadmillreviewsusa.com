@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'ANCHEER Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-05',
-  modified: '2026-11-29',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['ANCHEER Treadmills:', 'What You Are Buying, and From Whom'],
   standfirst:

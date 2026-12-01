@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'UREVO Walking Pad Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-27',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.0k',
   h1: ['UREVO Walking Pad', 'Troubleshooting'],
   standfirst:

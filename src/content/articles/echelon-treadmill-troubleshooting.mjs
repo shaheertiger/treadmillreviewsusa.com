@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'Echelon Treadmill Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-28',
-  modified: '2026-11-29',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['Echelon Treadmill Troubleshooting:', 'Power, Error Codes, Belt, Heart Rate and App'],
   standfirst:

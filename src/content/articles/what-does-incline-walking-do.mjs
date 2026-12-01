@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'What Does Incline Walking Do',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '2.4k',
   h1: ['What Does Incline', 'Walking Do?'],
   standfirst:

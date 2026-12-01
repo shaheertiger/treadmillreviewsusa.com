@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Incline Treadmill Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Cyber Monday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   h1: ['Incline Treadmill Deals', 'Cyber Monday 2026'],
   standfirst:
     'We read the price of every incline treadmill on this page on Cyber Monday, 30 November 2026, from Amazon and from Sole’s and Horizon’s own stores, and set each one against the prices we recorded earlier this autumn. Two are clearly better than before: the NordicTrack Commercial LE (12% incline, -3% decline) at $999.99 and the 45% Sunny Health & Fitness Versatile at $1,898. Most of the rest are fair sale prices that match Black Friday rather than beat it. We will check them again in early December.',

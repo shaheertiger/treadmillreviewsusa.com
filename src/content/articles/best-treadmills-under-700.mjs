@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills Under $700',
   breadcrumb: { name: 'Treadmills by Budget', url: '/price/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-11-24',
-  modified: '2026-11-30',
+  modified: '2026-12-01',
   socialProof: '1.1k',
   h1: ['Best Treadmills Under $700', '12% Incline or More, and 12 mph'],
   standfirst:

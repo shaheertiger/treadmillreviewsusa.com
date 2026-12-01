@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Vibration Plates',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 1, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-01',
   socialProof: '1.4k',
   h1: ['Best Vibration Plates', 'Read as Hardware, Not Promises'],
   standfirst:
