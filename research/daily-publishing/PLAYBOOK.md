@@ -3,6 +3,28 @@
 Written 2026-11-19 from the Bing Webmaster Tools "Search Performance" export (19 Aug – 17 Nov 2026)
 and the git history. The scheduled daily run reads this file first and follows it exactly.
 
+## 0-FROZEN. Top 20 pages are frozen; new pages come first (owner, 1 Dec 2026). This rule wins over every other section.
+
+**The 20 pages in `research/daily-publishing/frozen-pages.json` must not be changed in any way**: no content,
+title, description, FAQ, related-card, link-sentence, date or price edits, and no CTR "fixes" or "expand rising
+page" work on them, even when PERFORMANCE.md lists one as rising or as a CTR candidate (skip it and take the next).
+`scripts/interlink.mjs` already skips them as link sources. Adding links **to** them from other pages is fine and
+encouraged. Only the owner changes this list.
+
+Every other page may be improved. The focus of each run is **new pages** (six a day), chosen from what brings clicks.
+
+**What to learn from (thehonestreviewers.com study, owner note 1 Dec 2026, adapted; this playbook wins on conflict):**
+1. Topic demand and age decide, not volume. Pick new topics with real Bing demand (a query in the keyword CSVs or a
+   sibling that lands search visitors), next to this site's own winners (the frozen list shows the winning clusters).
+2. Winners are complete answers: aim for ~4,000+ words that answer every follow-up question Bing shows. No padding.
+3. Inbound links track wins: give every new page 21+ in-paragraph links from related, non-frozen pages, with the
+   page's exact query as the anchor where it reads naturally (§0b L1-L4).
+4. Only the top 3 positions earn clicks. Prefer long-tail phrasings this site can rank #1-2 for. Non-frozen pages at
+   positions 4-10 may get snippet rewrites and links (§0a/§0b) alongside the six new pages.
+5. Title: exact query in the first 5 words + a number + the year where §2 allows + a colon hook, 44-65 chars.
+   Description and first sentences: the answer with a number.
+6. Never copy "we tested" claims; use a true method line.
+
 ## 0. Data step: every run starts here (added 21 Nov 2026)
 
 **Volume (from 22 Nov 2026): six articles a day, three for Bing and three for DuckDuckGo.** The owner asked for

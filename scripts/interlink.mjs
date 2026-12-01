@@ -228,8 +228,17 @@ function blocksIn(source, start, end) {
 // ---------------------------------------------------------------------------
 // Plan
 
+// Owner rule (1 Dec 2026): frozen pages (research/daily-publishing/frozen-pages.json) are never
+// edited by this script. They can still receive links from other pages.
+const FROZEN = new Set(
+  existsSync(join(ROOT, 'research', 'daily-publishing', 'frozen-pages.json'))
+    ? JSON.parse(readFileSync(join(ROOT, 'research', 'daily-publishing', 'frozen-pages.json'), 'utf-8')).frozen
+    : [],
+);
+
 const plans = [];
 for (const page of pages) {
+  if (FROZEN.has(page.slug)) continue;
   const source = readFileSync(page.srcPath, 'utf-8');
   const rendered = readFileSync(join(PAGES_DIR, page.file), 'utf-8');
   const alreadyLinked = hrefsIn(rendered);
