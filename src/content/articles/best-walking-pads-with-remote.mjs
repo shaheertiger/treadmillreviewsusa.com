@@ -166,7 +166,7 @@ export default {
             receiver. Pairing on its own does not prove a remote is radio, though. The Goplus infrared remote
             above also has a pairing step, and the Cybergoing T10 listing describes one too: switch the pad on at
             its side <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> and, within five seconds, hold the remote’s power button until you hear rapid
-            beeps. If the type matters to you, ask the seller before buying; the answer is rarely in the bullets.
+            beeps. If the type matters to you, ask the seller before buying; the answer is rarely in the bullets. If a Goplus remote stops responding after you buy, our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide walks through a fresh CR2032 battery and re-pairing it with the pad.
           </p>
           <p>
             Bluetooth on these pads is almost always the app connection rather than the remote. That is still

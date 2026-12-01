@@ -385,7 +385,7 @@ export default {
             <strong>If you were considering a vibration plate</strong> for low-effort sessions, a
             rebounder is more clearly exercise; our
             <a href="/best-vibration-plates/" class="text-[#0F62FE] font-medium">vibration plate guide</a>
-            explains what plates do and do not do.
+            explains what plates do and do not do. If you want walking and vibration in one machine, our <a href="/best-walking-pads-with-vibration/" class="text-[#0F62FE] font-medium">best walking pads with vibration</a> page compares six walking pad and vibration plate combos from $99.99.
           </p>
           <p>
             <strong>If you have a very low ceiling or are tall</strong>, run the arithmetic above

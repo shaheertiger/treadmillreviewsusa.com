@@ -61,7 +61,7 @@ export default {
             treadmill rather than one brand, our guide to
             <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a treadmill costs</a>
             puts NordicTrack in context against walking pads, budget folders and commercial gym
-            machines. For a heavier-duty brand sold through Amazon and dealers, see our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a>.
+            machines. For a heavier-duty brand sold through Amazon and dealers, see our guide to <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a>. Because the T Series and the Commercial 1250 and 1750 fold, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> is another useful yardstick: folding machines run from $127 to $2,700, with a median of about $875.
           </p>`,
     },
     {

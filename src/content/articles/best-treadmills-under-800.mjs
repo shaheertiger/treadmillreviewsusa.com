@@ -157,7 +157,7 @@ export default {
       html: `          <p>
             This band moves more than any other, because it is where the volume is and where
             retailers compete hardest. A machine listing at $899 will sell at $649 several times a
-            year, and buying at the wrong moment costs more than choosing the wrong model. If $700 is the ceiling, our <a href="/best-treadmills-under-700/" class="text-[#0F62FE] font-medium">picks under $700</a> start with a Sunny model offering 12 mph and 12% incline for about $646.
+            year, and buying at the wrong moment costs more than choosing the wrong model. If $700 is the ceiling, our <a href="/best-treadmills-under-700/" class="text-[#0F62FE] font-medium">picks under $700</a> start with a Sunny model offering 12 mph and 12% incline for about $646. If incline matters most and you can stretch a little further, our <a href="/best-incline-treadmills-under-1000/" class="text-[#0F62FE] font-medium">best incline treadmills under $1,000</a> page lists seven machines with 10% to 20% powered incline from $739.99 to $999.99.
           </p>
           <p>
             The reliable windows are January, when new-year demand meets aggressive competition;

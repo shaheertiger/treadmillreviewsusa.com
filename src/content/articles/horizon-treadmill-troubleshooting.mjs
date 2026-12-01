@@ -88,7 +88,7 @@ export default {
             <a href="/nordictrack-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">NordicTrack treadmill troubleshooting</a>
             guides, but note that Horizon’s rules differ on one important point: ProForm and NordicTrack
             ask for a surge suppressor, while Horizon says not to use one. Echelon Stride owners have
-            their own <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a>, with the error codes from Echelon&rsquo;s manuals. Owners of a gym-style Precor can turn to our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a>, which starts with Precor&rsquo;s dedicated 20-amp circuit.
+            their own <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a>, with the error codes from Echelon&rsquo;s manuals. Owners of a gym-style Precor can turn to our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a>, which starts with Precor&rsquo;s dedicated 20-amp circuit. For a folding Yesoul or a Goplus walking pad, our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> and <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guides cover those brands&rsquo; own error codes, remotes and belt checks.
           </p>`,
     },
     {

@@ -81,7 +81,7 @@ export default {
           <p>
             For faults that are the same on every brand, our
             <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>
-            goes symptom by symptom.
+            goes symptom by symptom. Owners of other budget walking pads can turn to our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide, built on three Yesoul manuals, or our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide, which covers Costway&rsquo;s E01 to E07 codes and remote pairing.
           </p>`,
     },
     {

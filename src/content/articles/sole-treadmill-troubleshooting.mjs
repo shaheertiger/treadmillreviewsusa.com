@@ -89,7 +89,7 @@ export default {
             manuals make regular lubrication part of the warranty, and our
             <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon treadmill troubleshooting</a> guide notes that the original Echelon Stride&rsquo;s manual
             does not call for lubrication. Do not carry advice from one
-            brand to the other without checking your own manual.
+            brand to the other without checking your own manual. The same goes for budget brands: our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide works from three Yesoul manuals, and our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide from Costway&rsquo;s SuperFit manual.
           </p>`,
     },
     {

@@ -84,7 +84,7 @@ export default {
             If you smell burning from the motor area, the <a href="/treadmill-turns-on-but-belt-wont-move/" class="text-[#0F62FE] font-medium" data-autolink>belt will not move</a> at all, or the belt keeps moving when the key
             is out, stop using the treadmill, switch it off and unplug it, and contact LifeSpan. For the same checks on any
             brand, see our
-            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>.
+            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>. If your under-desk machine is a Goplus or a Yesoul walking pad instead, our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> and <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guides cover their own error codes, remotes and belt checks.
           </p>`,
     },
     {

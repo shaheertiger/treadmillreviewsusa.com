@@ -75,7 +75,7 @@ export default {
             <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm treadmill troubleshooting</a>
             covers many of the same consoles. If you own an Echelon Stride instead, our
             <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> covers its app, belt and power faults.
-            Precor owners have a separate <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a>, because club consoles use a reset switch and an error log.
+            Precor owners have a separate <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a>, because club consoles use a reset switch and an error log. Yesoul and Goplus owners can use our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> and <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guides, which work from each brand&rsquo;s own manuals.
           </p>`,
     },
     {

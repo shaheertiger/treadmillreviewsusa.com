@@ -47,7 +47,7 @@ export default {
           </ul>
           <p>
             For every brand&rsquo;s prices, see <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a treadmill costs</a>;
-            for the brand, our <a href="/proform-treadmill/" class="text-[#0F62FE] font-medium">ProForm treadmills guide</a>. Whether the brand is worth the money at all, given its short motor warranties, is covered in <a href="/is-proform-a-good-brand/" class="text-[#0F62FE] font-medium">is ProForm a good brand</a>.
+            for the brand, our <a href="/proform-treadmill/" class="text-[#0F62FE] font-medium">ProForm treadmills guide</a>. For the two categories ProForm sells most in, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> puts folding treadmills at $127 to $2,700, and our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> puts incline treadmills at about $500 to $3,000, with a typical model near $1,100. Whether the brand is worth the money at all, given its short motor warranties, is covered in <a href="/is-proform-a-good-brand/" class="text-[#0F62FE] font-medium">is ProForm a good brand</a>.
           </p>`,
     },
     {

@@ -83,7 +83,7 @@ export default {
             If you see smoke, the belt speeds up on its own, the belt moves with the safety key out, or the
             frame gives a continuous shock rather than a single static snap, stop using the treadmill, unplug
             it and call Schwinn. For the same checks on any brand, see our
-            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>.
+            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>. For other folding brands, our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide explains the error codes in three Yesoul manuals, and our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide covers Costway&rsquo;s E01 to E07 codes.
           </p>`,
     },
     {

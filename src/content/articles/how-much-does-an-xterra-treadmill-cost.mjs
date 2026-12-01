@@ -62,7 +62,7 @@ export default {
           </ul>
           <p>
             For the range itself, see our ${A('/xterra-treadmills/', 'XTERRA treadmill guide')}; for every
-            brand’s prices, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}.
+            brand’s prices, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}. For the categories XTERRA sells in, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> puts folding treadmills at $127 to $2,700 (median about $875), and our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> puts incline treadmills at about $500 to $3,000.
           </p>`,
     },
     {

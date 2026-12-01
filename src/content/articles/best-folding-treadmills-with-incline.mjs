@@ -199,7 +199,7 @@ export default {
       html: `          <p>
             Six machines, four price bands, and three different incline mechanisms: motorized,
             motorized with decline, and manual. The table gives each in one line; the cards carry
-            the figures from each listing and the caveats.
+            the figures from each listing and the caveats. For how those prices compare with the wider market, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> puts folding treadmills at $127 to $2,700, with a median of about $875.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr>

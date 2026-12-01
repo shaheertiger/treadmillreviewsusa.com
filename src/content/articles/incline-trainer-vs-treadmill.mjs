@@ -183,7 +183,7 @@ export default {
             Incline trainers sit in the upper part of the market. The heavier lift system, the
             stronger frame needed to support the deck at full grade and the additional motor for the
             incline all cost money, and dedicated trainers usually sell for considerably more than a
-            standard treadmill with similar belt motor, deck and screen.
+            standard treadmill with similar belt motor, deck and screen. For the standard side of that comparison, our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> puts incline treadmills at about $500 to $3,000, with a typical model near $1,100.
           </p>
           <p>
             That premium is worth paying only if you will use the steep end of the range regularly. The

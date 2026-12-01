@@ -59,7 +59,7 @@ export default {
           <p>
             For a full-size treadmill, our <a href="/proform-treadmill-troubleshooting/" class="${a}">ProForm treadmill
             troubleshooting</a> guide follows the same order of checks, and for an office desk treadmill our
-            <a href="/lifespan-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LifeSpan desk treadmill fixes</a> guide covers Intelli-Guard and console cable faults.
+            <a href="/lifespan-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LifeSpan desk treadmill fixes</a> guide covers Intelli-Guard and console cable faults. Other walking pads have their own codes: our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide covers the Yesoul W2 manual and its remote, and our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide covers Costway&rsquo;s E01 to E07 codes, remote pairing and the fuse.
           </p>`,
     },
     {

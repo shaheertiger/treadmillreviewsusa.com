@@ -87,7 +87,7 @@ export default {
             covers every common symptom for any make, and our
             <a href="/peloton-tread/" class="text-[#0F62FE] font-medium">Peloton Tread review</a>
             explains how the current models differ. If you are weighing the closest connected rival, our
-            <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> covers the Stride&rsquo;s common faults.
+            <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> covers the Stride&rsquo;s common faults. If your other machine is a Yesoul or a Goplus walking pad, our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> and <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guides cover their error codes, remote pairing and belt fixes.
           </p>`,
     },
     {

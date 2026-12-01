@@ -58,7 +58,7 @@ export default {
           </ul>
           <p>
             For the range itself, see our ${A('/sunny-health-fitness-treadmills/', 'Sunny treadmill guide')}; for prices
-            across every brand, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}.
+            across every brand, ${A('/how-much-does-a-treadmill-cost/', 'how much a treadmill costs')}. Most Sunny models fold, so our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> is the closest comparison: folding treadmills run from $127 to $2,700, with a median of about $875. For Sunny&rsquo;s auto-incline machines, our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> puts incline treadmills at about $500 to $3,000.
           </p>`,
     },
     {

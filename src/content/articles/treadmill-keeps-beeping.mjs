@@ -226,8 +226,10 @@ export default {
             <a href="/schwinn-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Schwinn</a>,
             <a href="/xterra-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">XTERRA</a>,
             <a href="/sole-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sole</a>,
-            <a href="/horizon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Horizon</a> and
-            <a href="/bowflex-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Bowflex</a>.</li>
+            <a href="/horizon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Horizon</a>,
+            <a href="/bowflex-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Bowflex</a>,
+            <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul</a> and
+            <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus</a>.</li>
             <li><strong>Do the owner-level checks only:</strong> outlet, breaker, key, lubrication, belt tension. Codes
             that point at the motor, controller or wiring are usually a support call, especially under warranty.</li>
           </ol>

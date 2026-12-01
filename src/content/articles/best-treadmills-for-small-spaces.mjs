@@ -30,7 +30,7 @@ export default {
       html: `          <p>
             This is the point that matters most on this page, and it is not a dimension. It is how
             much effort the fold takes with one person, because that decides whether the machine
-            is still being folded a few weeks in. Our <a href="/black-friday-folding-treadmill-deals/" class="text-[#0F62FE] font-medium">folding treadmill Black Friday page</a> pairs the sale prices of six models with their folded footprints.
+            is still being folded a few weeks in. Our <a href="/black-friday-folding-treadmill-deals/" class="text-[#0F62FE] font-medium">folding treadmill Black Friday page</a> pairs the sale prices of six models with their folded footprints. What a folding machine costs away from the sales, from $127 for a fold-flat pad to $2,700 for a premium model, is set out in our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a>.
           </p>
           <p>
             A hydraulic or gas-strut assist — where you lift the deck a few inches and the

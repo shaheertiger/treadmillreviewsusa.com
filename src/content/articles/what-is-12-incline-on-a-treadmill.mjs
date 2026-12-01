@@ -430,7 +430,7 @@ export default {
             slow walking puts a lot of body weight on a tilted deck for long periods. Our
             <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium">best incline treadmills</a>
             roundup compares machines built for this kind of use, from 15% folders to full <a href="/incline-trainer-vs-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline
-            trainers</a>.
+            trainers</a>. If budget is the limit, our <a href="/best-incline-treadmills-under-1000/" class="text-[#0F62FE] font-medium">best incline treadmills under $1,000</a> page lists seven machines with 10% to 20% powered incline, and our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> shows that a typical incline treadmill costs about $1,100.
           </p>
           <p>
             Check your ceiling too. A raised deck lifts you with it: at 12%, the front of a 60-inch

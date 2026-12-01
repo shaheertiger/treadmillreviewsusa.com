@@ -59,7 +59,7 @@ export default {
           <p>
             Every XT treadmill has the same US residential warranty on Spirit’s pages: lifetime frame, motor and deck, ten
             years on parts and one year of labour. Spirit’s store delivers free to the kerb, not indoors. For the range
-            itself, see our ${A('/spirit-treadmills/', 'Spirit treadmill guide')}.
+            itself, see our ${A('/spirit-treadmills/', 'Spirit treadmill guide')}. To see where the folding XT models sit in the wider market, our <a href="/how-much-does-a-folding-treadmill-cost/" class="text-[#0F62FE] font-medium">folding treadmill cost guide</a> puts premium folding treadmills at $1,199 to $2,700.
           </p>`,
     },
     {

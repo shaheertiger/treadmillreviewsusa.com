@@ -71,7 +71,7 @@ export default {
             What these machines cost outside a sale is set out in
             ${A('/how-much-does-an-incline-trainer-cost/', 'how much an incline trainer costs')}, and the
             steepest machines on sale are compared in
-            ${A('/treadmills-with-the-highest-incline/', 'treadmills with the highest incline')}.
+            ${A('/treadmills-with-the-highest-incline/', 'treadmills with the highest incline')}. For ordinary incline treadmills, which run from about $500 to $3,000 outside a sale, see our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a>.
           </p>`,
     },
     {
