@@ -672,6 +672,18 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Treadmill Won\'t Speed Up',
+      blurb: 'Eight causes, from speed caps to the motor board.',
+      url: '/treadmill-wont-speed-up/',
+    },
+    {
+      kicker: 'Fix',
+      title: 'Life Fitness Treadmill Troubleshooting',
+      blurb: 'Nine manual-backed fixes for home and club models.',
+      url: '/life-fitness-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Maintenance',
       title: 'How Often to Lubricate a Treadmill',
       blurb: 'Hours, months and the signs a deck has run dry.',

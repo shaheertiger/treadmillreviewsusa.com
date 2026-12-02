@@ -543,6 +543,12 @@ export default {
   relatedHeading: 'Related Manual &amp; Curved Treadmill Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a Manual Treadmill Cost?',
+      blurb: '$50 flat walkers to $10,195 curved (Dec 2026).',
+      url: '/how-much-does-a-manual-treadmill-cost/',
+    },
+    {
       kicker: 'Comparison',
       title: 'Manual vs Motorized Treadmill',
       blurb: 'Cost, effort, gait, joints and safety compared, and who should buy which.',

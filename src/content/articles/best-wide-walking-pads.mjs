@@ -578,6 +578,12 @@ export default {
   related: [
     {
       kicker: 'Walking pads',
+      title: 'Best Pink Walking Pads',
+      blurb: 'Eight pink pads from $59.90, specs compared.',
+      url: '/best-pink-walking-pads/',
+    },
+    {
+      kicker: 'Walking pads',
       title: 'Best Walking Pads With Vibration',
       blurb: 'Six pad and vibration plate combos from $99.99.',
       url: '/best-walking-pads-with-vibration/',

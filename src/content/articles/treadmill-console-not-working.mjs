@@ -424,6 +424,18 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Life Fitness Treadmill Troubleshooting',
+      blurb: 'Nine manual-backed fixes for home and club models.',
+      url: '/life-fitness-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Cost',
+      title: 'Treadmill Console Replacement Cost',
+      blurb: 'Consoles $300 to $900, median $585 (Dec 2026).',
+      url: '/treadmill-console-replacement-cost/',
+    },
+    {
       kicker: 'Diagnosis',
       title: "Treadmill Won't Turn On",
       blurb: 'When the whole machine is dead, not just the console.',

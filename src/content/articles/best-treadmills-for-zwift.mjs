@@ -470,6 +470,12 @@ export default {
   relatedHeading: 'Related Zwift and Running Guides',
   related: [
     {
+      kicker: 'Apps',
+      title: 'Best Treadmills That Sync With Strava',
+      blurb: 'Seven treadmills whose apps send runs to Strava.',
+      url: '/best-treadmills-that-sync-with-strava/',
+    },
+    {
       kicker: 'Set-Up',
       title: 'Zwift Treadmill Guide',
       blurb: 'How Zwift Run works with any treadmill, pairing step by step, and fixing connection problems.',

@@ -551,6 +551,12 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Treadmill Won\'t Speed Up',
+      blurb: 'Eight causes, from speed caps to the motor board.',
+      url: '/treadmill-wont-speed-up/',
+    },
+    {
       kicker: 'Diagnosis',
       title: "Treadmill Turns On but Belt Won't Move",
       blurb: 'The checks when the console is lit and nothing happens.',

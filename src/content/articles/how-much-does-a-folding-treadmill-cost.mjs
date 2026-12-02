@@ -546,6 +546,12 @@ export default {
   relatedHeading: 'Related Folding Treadmill and Price Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a Manual Treadmill Cost?',
+      blurb: '$50 flat walkers to $10,195 curved (Dec 2026).',
+      url: '/how-much-does-a-manual-treadmill-cost/',
+    },
+    {
       kicker: 'Roundup',
       title: 'Best Folding Treadmills',
       blurb: 'The folding treadmills worth buying, from budget to 60-inch running decks.',

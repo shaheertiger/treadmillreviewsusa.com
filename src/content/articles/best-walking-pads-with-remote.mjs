@@ -542,6 +542,12 @@ export default {
   related: [
     {
       kicker: 'Walking pads',
+      title: 'Best Pink Walking Pads',
+      blurb: 'Eight pink pads from $59.90, specs compared.',
+      url: '/best-pink-walking-pads/',
+    },
+    {
+      kicker: 'Walking pads',
       title: 'Best Walking Pads',
       blurb: 'The wider field of walking pads, ranked on belt, weight limit and value.',
       url: '/best-walking-pads/',

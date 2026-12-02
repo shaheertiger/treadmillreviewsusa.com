@@ -460,6 +460,12 @@ export default {
   relatedHeading: 'Related Ownership Cost Guides',
   related: [
     {
+      kicker: 'Apps',
+      title: 'Best Treadmills That Sync With Strava',
+      blurb: 'Seven treadmills whose apps send runs to Strava.',
+      url: '/best-treadmills-that-sync-with-strava/',
+    },
+    {
       kicker: 'Buyer\'s Guide',
       title: 'Best Treadmills Without Subscriptions',
       blurb: 'What you own vs. what you rent, and the five-year cost.',

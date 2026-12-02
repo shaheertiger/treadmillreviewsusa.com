@@ -427,6 +427,12 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Life Fitness Treadmill Troubleshooting',
+      blurb: 'Nine manual-backed fixes for home and club models.',
+      url: '/life-fitness-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Fixes',
       title: 'Sole Treadmill Troubleshooting',
       blurb: 'Safety key and front breaker, the 90-hour lube, belt tracking and error codes.',

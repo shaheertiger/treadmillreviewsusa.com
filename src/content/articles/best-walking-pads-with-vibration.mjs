@@ -595,6 +595,12 @@ export default {
   relatedHeading: 'Related Walking Pad and Vibration Guides',
   related: [
     {
+      kicker: 'Walking pads',
+      title: 'Best Pink Walking Pads',
+      blurb: 'Eight pink pads from $59.90, specs compared.',
+      url: '/best-pink-walking-pads/',
+    },
+    {
       kicker: 'Vibration',
       title: 'Best Vibration Plates',
       blurb: 'Stand-alone plates with stated speeds, programs and amplitude.',

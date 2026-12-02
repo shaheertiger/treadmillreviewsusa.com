@@ -420,6 +420,12 @@ export default {
   relatedHeading: 'Related Deal and Buying Guides',
   related: [
     {
+      kicker: 'Walking pads',
+      title: 'Best Pink Walking Pads',
+      blurb: 'Eight pink pads from $59.90, specs compared.',
+      url: '/best-pink-walking-pads/',
+    },
+    {
       kicker: 'Deals',
       title: 'Cyber Monday Treadmill Deals',
       blurb: 'This week’s offers on full-size treadmills, and which end on Monday.',

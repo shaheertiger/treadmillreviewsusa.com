@@ -536,6 +536,12 @@ export default {
   relatedHeading: 'Related iFIT Treadmill Guides',
   related: [
     {
+      kicker: 'Apps',
+      title: 'Best Treadmills That Sync With Strava',
+      blurb: 'Seven treadmills whose apps send runs to Strava.',
+      url: '/best-treadmills-that-sync-with-strava/',
+    },
+    {
       kicker: 'Membership',
       title: 'Is iFIT Worth It?',
       blurb: 'What Train and Pro include, and who should pay for them.',

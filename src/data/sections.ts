@@ -922,6 +922,13 @@ export const SECTIONS: Section[] = [
             url: '/how-much-does-a-manual-treadmill-cost/',
           },
           {
+            title: 'Treadmill Console Replacement Cost',
+            description:
+              'A console assembly ran $300 to $900 on 2 Dec 2026 (median $585); boards $110 to $340, cables $10 to $120.',
+            badge: 'Repair',
+            url: '/treadmill-console-replacement-cost/',
+          },
+          {
             title: 'How Much Does a Bowflex Treadmill Cost?',
             description:
               'T6, T9 and T16 prices, delivery tiers, JRNY on top, and five-year cost.',

@@ -615,6 +615,12 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Life Fitness Treadmill Troubleshooting',
+      blurb: 'Nine manual-backed fixes for home and club models.',
+      url: '/life-fitness-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'All brands',
       title: 'Treadmill Troubleshooting by Symptom',
       blurb: 'Every common treadmill fault, diagnosed in the order worth checking.',

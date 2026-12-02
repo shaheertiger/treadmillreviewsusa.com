@@ -529,6 +529,12 @@ export default {
   relatedHeading: 'Related Maintenance Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'Treadmill Console Replacement Cost',
+      blurb: 'Consoles $300 to $900, median $585 (Dec 2026).',
+      url: '/treadmill-console-replacement-cost/',
+    },
+    {
       kicker: 'How-To',
       title: 'How to Replace a Treadmill Belt',
       blurb: 'The full procedure, stage by stage, with the common snags.',

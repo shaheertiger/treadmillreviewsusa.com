@@ -545,6 +545,12 @@ export default {
   relatedHeading: 'Related Fault and Connection Guides',
   related: [
     {
+      kicker: 'Apps',
+      title: 'Best Treadmills That Sync With Strava',
+      blurb: 'Seven treadmills whose apps send runs to Strava.',
+      url: '/best-treadmills-that-sync-with-strava/',
+    },
+    {
       kicker: 'Fix',
       title: 'Yesoul Treadmill Troubleshooting',
       blurb: '27 error codes from three Yesoul manuals, plus fixes.',

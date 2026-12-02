@@ -353,6 +353,12 @@ export default {
   relatedHeading: 'Related Training Guides',
   related: [
     {
+      kicker: 'Apps',
+      title: 'Best Treadmills That Sync With Strava',
+      blurb: 'Seven treadmills whose apps send runs to Strava.',
+      url: '/best-treadmills-that-sync-with-strava/',
+    },
+    {
       kicker: 'Training',
       title: 'Treadmill Heart Rate Zones',
       blurb: 'What to do with the heart-rate data your watch records.',
