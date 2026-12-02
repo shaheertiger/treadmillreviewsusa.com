@@ -118,7 +118,7 @@ export default {
             Three patterns stand out. <strong>Button-and-LCD consoles on older iFIT machines</strong>
             (NordicTrack and ProForm) mostly sat between about $235 and $660. <strong>Horizon's console
             sets cost more than you might expect</strong> for mid-range treadmills: $845.99 for a 7.0 AT
-            console set and $1,248.99 for a 7.4 AT one, because the set includes the console housing as well
+            console set and $1,248.99 for a <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>7.4 AT</a> one, because the set includes the console housing as well
             as the electronics. <strong>Large touchscreens are the most expensive</strong>: Bowflex's 22-inch
             touch panel was $1,299 and an X15i console listed at $1,480.49.
           </p>
@@ -318,7 +318,7 @@ export default {
             example of the hardest case: an older treadmill whose console is no longer easy to find. On 2
             December 2026 we found no console for the ProForm 485 pi in Treadmill Doctor's treadmill console
             category or in Amazon search results. Aftermarket sellers still listed some wear parts for it: a
-            walking belt at $139.99 and a motor belt at $31.99, both listed as compatible with &ldquo;ProForm
+            walking belt at $139.99 and a <a href="/treadmill-drive-belt/" class="text-[#0F62FE] font-medium" data-autolink>motor belt</a> at $31.99, both listed as compatible with &ldquo;ProForm
             291700 - 485&rdquo; on Amazon. That pattern is common on older machines: belts, keys and boards
             keep being made long after the console stops.
           </p>
@@ -483,7 +483,7 @@ export default {
             <a href="/treadmill-repair-guide/" class="text-[#0F62FE] font-medium">treadmill repair guide</a>:
             repair when the all-in cost, parts plus labor, is well under half the price of a comparable new
             machine and the frame, deck, belt and motor are sound. On those numbers, a Sole display board or a
-            NordicTrack Commercial 1750 console is usually worth fitting; a Bowflex T9 upper console is
+            NordicTrack Commercial 1750 console is usually worth fitting; a <a href="/bowflex-t9-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Bowflex T9</a> upper console is
             borderline once a $270 visit is added; and a complete Horizon T101 or 7.0 AT console set out of
             warranty costs most of a new machine.
           </p>
@@ -492,7 +492,7 @@ export default {
             found puts a firm age on it, and age matters less than condition and parts supply. Three practical
             signals help: whether the maker or a parts retailer still lists your console or board by model
             number (if not, you are into kits and used parts); whether other wear parts, such as the belt, deck
-            and motor brushes, are also due; and whether the treadmill's warranty would restart with a new
+            and <a href="/treadmill-motor-brushes/" class="text-[#0F62FE] font-medium" data-autolink>motor brushes</a>, are also due; and whether the treadmill's warranty would restart with a new
             machine. A new treadmill brings fresh parts and labor cover, often including a lifetime motor,
             which a repaired one does not.
           </p>

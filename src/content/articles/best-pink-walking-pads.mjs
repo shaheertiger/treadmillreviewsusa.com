@@ -45,9 +45,9 @@ export default {
           <ul>
             <li><strong>Best overall:</strong> WELLFIT Pink Walking Pad With 10% Incline and Handle Bar, $199.99, 36 x 16 in. belt, 350 lb, 0.6&ndash;6.2 mph, app, 42.2 lb.</li>
             <li><strong>Best value:</strong> Cardirun Pink Walking Pad With 10% Incline &amp; Handle Bar, $159.99, the same 36 x 16 in. belt, 350 lb and 6.2 mph, folds to 5 in. high.</li>
-            <li><strong>Cheapest:</strong> FUNMILY 3-in-1 Walking Pad (Pink), $59.90, 8% incline, 300 lb, 0.5&ndash;4.0 mph; the listing gives no belt size and two different motor ratings.</li>
+            <li><strong>Cheapest:</strong> <a href="/funmily-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>FUNMILY</a> 3-in-1 Walking Pad (Pink), $59.90, 8% incline, 300 lb, 0.5&ndash;4.0 mph; the listing gives no belt size and two different motor ratings.</li>
             <li><strong>Widest belt:</strong> beachey Pink Under Desk Treadmill, $69.47, a 17 x 40 in. walking surface, 300 lb and a one-year warranty stated.</li>
-            <li><strong>With a vibration plate:</strong> ANCHEER Pink Walking Pad With Vibration Plate, $169.99, 8 vibration levels, 29 lb, 265 lb recommended.</li>
+            <li><strong>With a vibration plate:</strong> ANCHEER Pink Walking Pad With <a href="/best-vibration-plates/" class="text-[#0F62FE] font-medium" data-autolink>Vibration Plate</a>, $169.99, 8 vibration levels, 29 lb, 265 lb recommended.</li>
           </ul>
           <p>
             Every pink pad here is a standard walking pad that happens to come in pink, so the usual checks apply: top
@@ -132,7 +132,7 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Check the colour option you are paying for</h3>
           <p>
-            Many Amazon walking pad listings carry several colours under one product page, each with its own price and
+            Many <a href="/best-walking-pads-on-amazon/" class="text-[#0F62FE] font-medium" data-autolink>Amazon walking pad</a> listings carry several colours under one product page, each with its own price and
             stock. Pick the pink option on the page before you compare prices, and look at the price again once it is in
             your basket. If the listing&rsquo;s colour selector offers the same pad in another colour for less and the
             colour does not matter to you or to the person you are buying for, you lose nothing by choosing it. If pink is
@@ -141,7 +141,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Lookalike listings</h3>
           <p>
             Pink walking pads attract copycat listings. In our searches, three listings from three different brand names
-            (ANCHEER, judvx and Krisrate) used almost word-for-word the same bullets for a pink walking pad with a vibration
+            (<a href="/ancheer-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>ANCHEER</a>, judvx and Krisrate) used almost word-for-word the same bullets for a pink walking pad with a vibration
             plate, but gave different incline figures (5%, 8% and 12%), different capacities (350 lb and 300 lb) and
             prices from $69.99 to $179.99. Two of them even used the same product photo. When bullets match but numbers
             differ, the listing cannot be trusted to describe what arrives. We kept only the ANCHEER, which is the brand

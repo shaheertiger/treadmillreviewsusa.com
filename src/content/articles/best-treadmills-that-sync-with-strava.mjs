@@ -45,7 +45,7 @@ export default {
             <li><strong>Best overall:</strong> NordicTrack T Series 10, about $989, with a 10-inch touchscreen, 12 mph and 12% incline. Its listing ties Strava sync to iFIT Pro at $39 a month.</li>
             <li><strong>Cheapest automatic sync:</strong> ProForm Carbon TL, about $479, which syncs to Strava with the cheaper iFIT Train membership ($15 a month on iFIT's site, 2 Dec 2026).</li>
             <li><strong>No subscription:</strong> SOLE F80, about $1,500. SOLE says its free SOLE+ app uploads finished workouts to Strava.</li>
-            <li><strong>Best for Zwift and Kinomap:</strong> Horizon 7.4 AT, about $1,500, which sends its speed over Bluetooth FTMS. Zwift running is free and Zwift uploads to Strava.</li>
+            <li><strong>Best for Zwift and Kinomap:</strong> <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.4 AT</a>, about $1,500, which sends its speed over Bluetooth FTMS. Zwift running is free and Zwift uploads to Strava.</li>
             <li><strong>Any treadmill at all:</strong> record the run on an Apple Watch or Garmin and let the watch sync. Our guide to <a href="/how-to-connect-apple-watch-to-treadmill/" class="text-[#0F62FE] font-medium">connecting an Apple Watch to a treadmill</a> covers that route.</li>
           </ul>
           <p>
@@ -153,7 +153,7 @@ export default {
             then upload the finished session to Strava. Zwift's support page lists Strava among the
             platforms that receive Zwift activity data, and Zwift's pricing FAQ (updated 1 December
             2026) says running on Zwift is free; a paid membership is needed only for automatic
-            incline on a treadmill such as the Wahoo KICKR RUN. Without FTMS, a Bluetooth foot pod
+            incline on a treadmill such as the <a href="/wahoo-kickr-run-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Wahoo KICKR RUN</a>. Without FTMS, a Bluetooth foot pod
             gives the same apps a speed signal on any treadmill. Our
             <a href="/best-treadmills-for-zwift/" class="text-[#0F62FE] font-medium">best treadmills for Zwift</a>
             guide compares the machines and foot pods in detail.
@@ -272,7 +272,7 @@ export default {
           </p>
           <p>
             <strong>Peloton.</strong> Peloton's membership page gave All-Access as $49.99 a month on
-            2 December 2026, which matches the Peloton Tread's Amazon listing; one promotional
+            2 December 2026, which matches the <a href="/peloton-tread/" class="text-[#0F62FE] font-medium" data-autolink>Peloton Tread</a>'s Amazon listing; one promotional
             banner on the same page still quoted "$44/mo thereafter" after a free month, so check
             the figure at checkout. Peloton says a Tread touchscreen needs All-Access to access
             content and connected features, and that without it your workout history is not saved,
@@ -282,7 +282,7 @@ export default {
             adds delivery and accessories.
           </p>
           <p>
-            <strong>Echelon.</strong> The Echelon Stride's Amazon listing includes a free 30-day
+            <strong>Echelon.</strong> The <a href="/echelon-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Echelon Stride</a>'s Amazon listing includes a free 30-day
             trial of the Echelon Premier membership. We could not read a current membership price
             on Echelon's site on 2 December 2026, so it is left out of the table; our
             <a href="/how-much-does-an-echelon-treadmill-cost/" class="text-[#0F62FE] font-medium">Echelon cost guide</a>

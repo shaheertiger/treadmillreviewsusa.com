@@ -128,7 +128,7 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Program peak speeds and heart-rate programs (Sole)</h3>
           <p>
-            The 2026 Sole F65 owner&rsquo;s manual says that when you set up a built-in program, the speed window shows
+            The 2026 <a href="/sole-f65-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F65</a> owner&rsquo;s manual says that when you set up a built-in program, the speed window shows
             the program&rsquo;s preset maximum speed, which you can change, and that this limits the highest speed the
             program will reach at its peak. Set it low once and every run of that program stays low. The same manual
             says you can still raise or lower the speed at any time during a program with the speed knob. Sole&rsquo;s
@@ -395,7 +395,7 @@ export default {
             how much power to send to the motor. Boards protect themselves: on the 2026 Sole F65, the console shows
             <strong>E01</strong> for over-current protection. The manual&rsquo;s causes include exceeding the rated load,
             something stuck so the motor cannot turn freely, and its remedies run from restarting the treadmill or adding
-            lubricant, through replacing the motor if it makes a grinding sound or smells of burning, to replacing the
+            lubricant, through replacing the motor if it makes a <a href="/treadmill-grinding-noise/" class="text-[#0F62FE] font-medium" data-autolink>grinding sound</a> or smells of burning, to replacing the
             controller. A board that is protecting itself may let the belt run at low speed and cut out or refuse to go
             faster under load. Board failures are often the result of friction or power problems, which is why fixing
             those first matters even if the board does need replacing.
