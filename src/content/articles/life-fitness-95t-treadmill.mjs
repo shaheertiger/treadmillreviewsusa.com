@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Life Fitness 95T Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.3k',
   h1: ['Life Fitness 95T and 95Ti:', 'Buying a Remanufactured Club Treadmill'],
   standfirst:

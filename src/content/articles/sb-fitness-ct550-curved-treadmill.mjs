@@ -4,10 +4,10 @@ export default {
   description: "The SB Fitness CT550 is a $1,995 motorless curved treadmill: 62 x 20 in. surface, 8 magnetic resistance levels, 350 lb. Where listings conflict, who it suits.",
   crumbLabel: 'SB Fitness CT550',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.4k',
   h1: ['SB Fitness CT550', 'Self-Generated Curved Treadmill'],
   standfirst:

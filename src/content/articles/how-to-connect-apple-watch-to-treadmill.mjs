@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'How to Connect Apple Watch to a Treadmill',
   kicker: 'How-To',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-12-02',
   socialProof: '2.3k',
   h1: ['How to Connect Apple Watch', 'to a Treadmill'],
   standfirst:

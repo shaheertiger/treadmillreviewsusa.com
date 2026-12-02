@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Water Damage',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-09',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '1.4k',
   h1: ['Can a Treadmill Be Fixed', 'After Water Damage?'],
   standfirst:

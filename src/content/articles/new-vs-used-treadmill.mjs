@@ -5,10 +5,10 @@ export default {
     'A used treadmill buys roughly twice the hardware per dollar. Whether that is a bargain depends on four things you can check before paying — and one you cannot.',
   crumbLabel: 'New vs. Used Treadmill',
   kicker: 'Comparison',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '3.9k',
   h1: ['New vs. Used', 'Treadmill'],
   standfirst:

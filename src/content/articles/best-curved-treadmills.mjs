@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Curved Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.8k',
   h1: ['Best Curved Treadmills', 'Seven Self-Powered Trainers'],
   standfirst:

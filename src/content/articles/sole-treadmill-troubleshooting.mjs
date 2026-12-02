@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-21',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   h1: ['Sole Treadmill Troubleshooting:', 'Console, Belt, Speed and Error Codes'],
   standfirst: `Most Sole faults come down to five things: a safety key that is not in, a tripped breaker on the front of the frame, a deck that is due its 90-hour lube, a belt that needs a quarter-turn of tension or tracking, or a circuit shared with something else. Here is the order to check them in, what Sole's own manuals say to do, and what to have ready before you call Sole on 866-780-7653.`,
   ctas: [

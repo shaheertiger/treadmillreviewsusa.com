@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'New Year 2027',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-30',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '1.1k',
   h1: ['New Year', 'Walking Pad Deals 2027'],
   standfirst:

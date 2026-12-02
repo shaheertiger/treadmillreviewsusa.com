@@ -5,10 +5,10 @@ export default {
     "The SB Fitness CT700 is a self-generated curved treadmill with 8 magnetic levels, sold direct for $2,595. Its listed specs, the conflicts, and CT700 vs CT550.",
   crumbLabel: 'SB Fitness CT700',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.4k',
   h1: ['SB Fitness CT700', 'Self-Generated Curved Treadmill'],
   standfirst:

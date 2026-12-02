@@ -5,10 +5,10 @@ export default {
     "The TKO AirRaid Runner 8CTM is a commercial curved manual treadmill with 4 magnetic resistance levels, now sold as the AirRaid Force. Specs and who it suits.",
   crumbLabel: 'TKO AirRaid Runner 8CTM',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.2k',
   h1: ['TKO AirRaid Runner 8CTM', 'Manual Treadmill Review'],
   standfirst:

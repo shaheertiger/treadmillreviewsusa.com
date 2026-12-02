@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Repair Near Me',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-29',
+  modified: '2026-12-02',
   socialProof: '1.9k',
   h1: ['Treadmill Repair Near Me:', 'How to Find a Technician Worth Booking'],
   standfirst:

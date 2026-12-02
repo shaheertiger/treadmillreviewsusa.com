@@ -5,10 +5,10 @@ export default {
     'The AssaultRunner Pro treadmill is a 17 x 62 in. curved, motorless slat trainer rated to 350 lb. What Assault confirms, the warranty conflict, stock, and who it suits.',
   crumbLabel: 'AssaultRunner Pro',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.9k',
   h1: ['AssaultRunner Pro', 'Treadmill Review'],
   standfirst:

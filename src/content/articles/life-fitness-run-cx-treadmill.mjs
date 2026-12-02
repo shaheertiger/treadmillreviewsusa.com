@@ -5,10 +5,10 @@ export default {
     'The Life Fitness Run CX treadmill: a 22 x 60 in. FlexDeck, 3.0 HP continuous motor, 15% incline, 400 lb capacity and lifetime frame cover at about $4,800-$4,900. Who it suits.',
   crumbLabel: 'Life Fitness Run CX Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.9k',
   h1: ['Run CX Treadmill', 'Review: Life Fitness at Home'],
   standfirst:

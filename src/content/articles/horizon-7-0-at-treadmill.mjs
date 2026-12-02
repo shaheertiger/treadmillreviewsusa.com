@@ -5,10 +5,10 @@ export default {
     'Horizon 7.0 AT treadmill: 20 x 60 in. deck, 12 mph, 15% incline, 325 lb limit, no subscription, checked against Horizon and three independent reviews.',
   crumbLabel: 'Horizon 7.0 AT Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '1.8k',
   h1: ['Horizon 7.0 AT', 'Treadmill Review'],
   standfirst:

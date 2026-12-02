@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Christmas Treadmill Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Christmas 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-28',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '1.1k',
   h1: ['Christmas', 'Treadmill Deals 2026'],
   standfirst:

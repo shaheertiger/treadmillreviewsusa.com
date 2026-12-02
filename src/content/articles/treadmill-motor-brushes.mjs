@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Motor Brushes',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair',
-  updated: 'November 2026',
-  updatedLong: 'November 25, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-06',
-  modified: '2026-11-25',
+  modified: '2026-12-02',
   socialProof: '1.3k',
   h1: ['Treadmill', 'Motor Brushes'],
   standfirst:

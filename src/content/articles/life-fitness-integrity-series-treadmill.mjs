@@ -5,10 +5,10 @@ export default {
     'The Life Fitness Integrity Series treadmill for home: the current Integrity+ specs, the SL and SE4 consoles, what it costs, where home buyers can get one, and what free delivery and install really covers.',
   crumbLabel: 'Life Fitness Integrity Series Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '1.6k',
   h1: ['Life Fitness Integrity Series', 'Treadmill Review'],
   standfirst:

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Is iFIT Worth It?',
   kicker: 'Ownership Cost',
   breadcrumb: { name: 'By Price', url: '/price/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '3.2k',
   h1: ['Is iFIT', 'Worth It?'],
   standfirst:

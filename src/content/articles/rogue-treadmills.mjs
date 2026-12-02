@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Rogue Treadmills',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.2k',
   h1: ['Rogue Treadmills:', 'What Rogue Fitness Actually Sells'],
   standfirst:

@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Precor Treadmill Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-29',
-  modified: '2026-11-29',
+  modified: '2026-12-02',
   h1: ['Precor Treadmill Troubleshooting:', 'Power, Belts, Codes and Consoles'],
   standfirst:
     'Most Precor treadmill faults start at the wall. Precor&rsquo;s manuals require a dedicated, grounded 20-amp branch circuit, and its own service manual says the circuit must be put right before any other troubleshooting means anything. After that, check the reset switch the safety clip pops, the console&rsquo;s settings and error log, and the coloured status light on the hood. Here is what Precor&rsquo;s assembly guides, console guides, service manual and an older home owner&rsquo;s manual say about each fault, and the point where a job belongs to a Precor-authorised technician.',

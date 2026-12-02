@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Does a Fitness Tracker Count Steps on a Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '2.2k',
   h1: ['Does a Fitness Tracker Count Steps', 'on a Treadmill?'],
   standfirst:
