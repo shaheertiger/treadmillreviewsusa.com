@@ -325,7 +325,7 @@ export default {
             running a new circuit and fitting the right outlet before delivery. Price that in, and do
             not use an adaptor or an extension lead. Our guide to
             <a href="/treadmill-extension-cord/" class="text-[#0F62FE] font-medium">extension cords and dedicated circuits</a>
-            explains the reasons.
+            explains the reasons. A circuit that is not up to the job is also one of the first things our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> checks when an Integrity will not run properly.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Weight and the route in</h3>
           <p>

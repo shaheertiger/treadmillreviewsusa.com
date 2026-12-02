@@ -241,7 +241,7 @@ export default {
             call-out fee alone at about $75 to $150, before labour. Second, a used or remanufactured Life Fitness does
             not carry the original owner’s home warranty; remanufacturers give their own, usually shorter, terms. Our
             ${A('/best-treadmills-with-long-warranty/', 'longest-warranty treadmills')} guide sets Life Fitness against
-            Sole, Horizon and Landice.
+            Sole, Horizon and Landice. Not every fault needs that visit; our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> covers nine fixes drawn from Life Fitness's own manuals.
           </p>`,
     },
     {

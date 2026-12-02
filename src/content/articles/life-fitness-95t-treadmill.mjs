@@ -350,7 +350,7 @@ export default {
             Our <a href="/gym-treadmill-for-home/" class="text-[#0F62FE] font-medium">guide to putting a gym treadmill in a home</a>
             covers circuits, floors and access routes in detail, and our
             <a href="/commercial-treadmills/" class="text-[#0F62FE] font-medium">commercial treadmills</a> guide
-            compares other club brands.
+            compares other club brands. Once it is installed, our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> covers the first checks for a 95T that will not start or run properly, from the E-Stop key to the circuit and belt tracking.
           </p>`,
     },
     {

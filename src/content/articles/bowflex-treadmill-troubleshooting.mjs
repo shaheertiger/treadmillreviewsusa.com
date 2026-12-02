@@ -305,7 +305,7 @@ export default {
             it. A belt that runs for five seconds or less and stops points at the cables between the
             console and the motor control board; a belt that runs longer and then stops points at
             the speed sensor and its wire by the front roller. A burning smell, scorch marks or
-            smoke mean stop, unplug and call support.
+            smoke mean stop, unplug and call support. A belt that runs but will not reach the speed you set is a different problem, covered in our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a>.
           </p>`,
     },
     {

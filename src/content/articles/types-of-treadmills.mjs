@@ -155,7 +155,7 @@ export default {
             A manual treadmill has no motor driving the belt. You move it with your own legs, which
             means no plug, no electronics to fail beyond a small battery console, and a pace that
             responds instantly to how hard you push. Beyond that, the two kinds of manual treadmill
-            are entirely different machines.
+            are entirely different machines. They are priced differently too, as our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what manual treadmills cost</a> shows.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Flat manual treadmills</h3>
           <p>

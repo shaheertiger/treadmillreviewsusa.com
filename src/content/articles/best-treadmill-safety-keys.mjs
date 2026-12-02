@@ -163,7 +163,7 @@ export default {
             brands.</strong> Start with the maker's own parts store or support desk. Keys for these
             machines are less often sold by third parties, and an original key is the safest
             choice on a machine you paid this much for. TreadLife does sell a key for the <a href="/bowflex/" class="text-[#0F62FE] font-medium" data-autolink>Bowflex</a>
-            TreadClimber TC100 and TC200, which its listing says will not work on other models.
+            TreadClimber TC100 and TC200, which its listing says will not work on other models. On a Life Fitness, check that the red E-Stop magnet is properly seated before ordering a new one, as our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> explains.
           </p>
           <p>
             <strong>Walking pads and budget folding treadmills.</strong> Many use a small magnetic

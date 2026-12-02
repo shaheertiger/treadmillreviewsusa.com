@@ -76,7 +76,7 @@ export default {
             when the deck lifts. Through a long thin cord, those surges arrive at the machine as
             dips in voltage. The motor controller sees supply it was not designed for, and the
             results range from sluggish starts and a belt that hesitates underfoot to error codes,
-            shutdowns and, over time, stress on the controller's components.
+            shutdowns and, over time, stress on the controller's components. A supply that sags like this is one of the causes in our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Heat</h3>
           <p>

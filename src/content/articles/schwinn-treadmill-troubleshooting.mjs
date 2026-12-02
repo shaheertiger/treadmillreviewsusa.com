@@ -141,7 +141,7 @@ export default {
             says the cord must go straight into a 3-prong outlet with no extension cord. The newer manuals go
             further: the treadmill must be on a dedicated circuit of at least 15 amps, it is &ldquo;not
             compatible with GFCI-equipped outlets,&rdquo; and it should not be plugged into a power strip,
-            surge protector or extension cord.
+            surge protector or extension cord. A cord that starves the motor of voltage can also hold the belt below its set speed, one of the causes in our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a>.
           </p>
           <h3 class="${h3}">2. The power switch and the treadmill&rsquo;s own breaker</h3>
           <p>
@@ -177,7 +177,7 @@ export default {
             reasonable for a confident owner, but they are also the point where a call costs less than a
             mistake. Our guide to a
             <a href="/treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">treadmill that won&rsquo;t turn on</a>
-            explains what each of those parts does.
+            explains what each of those parts does. If the console itself turns out to be the fault, our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> sets out what a new one costs.
           </p>
           <h3 class="${h3}">When it stops mid-workout or trips a breaker</h3>
           <p>

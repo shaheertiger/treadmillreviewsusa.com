@@ -130,7 +130,7 @@ export default {
             either, ask an authorised dealer and get the quote in writing with delivery, installation and
             warranty spelled out; the next section explains why that quote may differ from anything you
             see online. If you already own a Precor, our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> covers the faults club models
-            report.
+            report. For a Life Fitness, our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> covers nine fixes from its manuals, including for the Integrity.
           </p>`,
     },
     {

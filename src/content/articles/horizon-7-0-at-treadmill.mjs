@@ -211,7 +211,7 @@ export default {
           <p>
             Nothing on the 7.0 AT needs a membership. It sends live speed, incline and distance over
             Bluetooth FTMS, and Horizon names Peloton, Zwift and Kinomap, plus syncing with Strava and
-            other tracking apps. Those apps carry their own fees. Note what FTMS does here: the apps read
+            other tracking apps. For more machines whose apps send runs to Strava, see our roundup of <a href="/best-treadmills-that-sync-with-strava/" class="text-[#0F62FE] font-medium">treadmills that sync with Strava</a>. Those apps carry their own fees. Note what FTMS does here: the apps read
             the treadmill’s data but do not control it, so when a Zwift route climbs or a class calls for
             a change, you turn the dial yourself. If automatic control is what keeps you training, a
             NordicTrack or ProForm built around iFIT is designed for that; our

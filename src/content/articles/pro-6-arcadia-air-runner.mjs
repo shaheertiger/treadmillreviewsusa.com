@@ -284,7 +284,7 @@ export default {
       heading: 'Warranty, Returns and Delivery',
       html: `          <p>
             On a $4,500 machine from a small brand, the terms behind it matter as much as the hardware,
-            and this is where the Arcadia is weakest.
+            and this is where the Arcadia is weakest. For context, our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a> puts the median curved model we checked at about $2,100, so this is a well above-median price.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A one-year parts warranty</h3>
           <p>

@@ -305,7 +305,7 @@ export default {
             Many treadmill consoles go to sleep after a period without use, and a sleeping console
             can look exactly like a machine that is switched off. Touching the screen, pressing a
             button or reinserting the safety key usually wakes it. If the power switch at the base
-            is on and the console is dark, try waking it before assuming a fault.
+            is on and the console is dark, try waking it before assuming a fault. On a Life Fitness, that sleep state is Energy Saver mode, and pressing the Energy Saver button wakes it, as our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> explains.
           </p>
           <p>
             Some machines also have a standby or low-power mode that keeps the console partly

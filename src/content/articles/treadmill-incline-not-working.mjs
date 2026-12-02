@@ -138,7 +138,7 @@ export default {
             on the wrong machine can change settings you did not mean to touch. If the manual is
             lost, most manufacturers publish manuals online by model number, and their support
             lines can talk you through it. On an <a href="/echelon-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Echelon Stride</a>, error E04 points at the incline and a
-            calibration is the first fix, as our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> explains. On a Sunny, a stuck incline is often a loose incline motor wire under the motor cover, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> explains.
+            calibration is the first fix, as our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> explains. On a Sunny, a stuck incline is often a loose incline motor wire under the motor cover, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> explains. On a Life Fitness, the incline calibration runs from the Diagnostics menu, as our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> explains.
           </p>
           <p>
             When you run it: nobody on the belt, nothing under or around the frame, and stay clear

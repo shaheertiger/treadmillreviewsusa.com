@@ -198,7 +198,7 @@ export default {
           <p>
             Whether a plan is worth it depends on the machine. On a touchscreen ProForm, where the
             console and motor control board are the expensive parts, one failure outside the warranty
-            can cost more than the plan. On a simple LCD model bought cheaply, the arithmetic is much
+            can cost more than the plan. Our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> has dated prices for both. On a simple LCD model bought cheaply, the arithmetic is much
             less favourable. Third-party plans sold by retailers are separate contracts with their own
             terms, and are claimed through the retailer&rsquo;s administrator rather than iFIT.
           </p>`,

@@ -171,7 +171,7 @@ export default {
             load, sudden total failure, or error codes point at the electronics rather than the
             brushes. Our page on a
             <a href="/treadmill-belt-slows-down-when-i-step-on-it/" class="text-[#0F62FE] font-medium">belt that slows down when you step on it</a>
-            works through the load-related causes in order.
+            works through the load-related causes in order. If the belt never reaches the speed you set even with nobody on it, our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">why a treadmill won't speed up</a> covers speed caps, low voltage, the sensor and the motor board.
           </p>
           <p>
             If the machine is relatively new and lightly used, worn brushes are unlikely. If it has

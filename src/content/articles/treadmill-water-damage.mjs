@@ -62,7 +62,7 @@ export default {
             and motor for a flooded machine, which on a <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>budget treadmill</a> can exceed what the
             machine is worth. The cost section below sets out estimated ranges, and our
             <a href="/treadmill-repair-guide/" class="text-[#0F62FE] font-medium">treadmill repair guide</a>
-            covers the components in more detail.
+            covers the components in more detail. If the console took the water, our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> sets out what a new one costs.
           </p>`,
     },
     {

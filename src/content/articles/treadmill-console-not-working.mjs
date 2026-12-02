@@ -200,7 +200,7 @@ export default {
           <p>
             <strong>One or a few buttons dead.</strong> Almost always the keypad itself. Membrane
             contacts wear with repeated presses, and the most-used buttons — speed up, start, stop —
-            fail first. Sweat that has crept under the overlay corrodes the contacts too.
+            fail first. Sweat that has crept under the overlay corrodes the contacts too. If the button responds and the display climbs but the belt does not follow, the console is not the problem; see our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a>.
           </p>
           <p>
             <strong>A button that acts on its own</strong> — speed creeping up, a programme

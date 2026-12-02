@@ -108,7 +108,7 @@ export default {
           </p>
           <p>
             Prices on Amazon change without notice and can differ by seller, colour and delivery option. Every figure here is
-            what the API or the store showed on the stated day. Check the price in your basket before you pay.
+            what the API or the store showed on the stated day. Check the price in your basket before you pay. If you want a pink pad specifically, our roundup of <a href="/best-pink-walking-pads/" class="text-[#0F62FE] font-medium">pink walking pads</a> compares eight from $59.90.
           </p>`,
     },
     {

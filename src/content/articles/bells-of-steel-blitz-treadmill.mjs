@@ -276,7 +276,7 @@ export default {
             motorized treadmill will be more comfortable), if you mainly walk (see our
             <a href="/manual-vs-motorized-treadmill/" class="text-[#0F62FE] font-medium">manual vs motorized comparison</a>),
             or if price matters, since the SOLE C80 delivers resisted curved running for about half the
-            money. And if you live upstairs, Bells of Steel's own advice is to install it on a ground floor.
+            money. Our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a> covers the whole price range, flat and curved. And if you live upstairs, Bells of Steel's own advice is to install it on a ground floor.
           </p>`,
     },
   ],

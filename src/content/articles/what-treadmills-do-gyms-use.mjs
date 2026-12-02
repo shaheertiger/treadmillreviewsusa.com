@@ -98,7 +98,7 @@ ${row('Landice', 'Family-run, New Jersey', 'L-Series club and rehabilitation mod
             a dedicated 120-volt, 20-amp circuit. Our
             <a href="/life-fitness/" class="text-[#0F62FE] font-medium">Life Fitness brand guide</a>
             and <a href="/life-fitness-integrity-series-treadmill/" class="text-[#0F62FE] font-medium">Integrity Series review</a>
-            cover the range. If you want a similar 4 HP AC drive at home, our <a href="/best-treadmills-with-ac-motor/" class="text-[#0F62FE] font-medium">AC-motor treadmill guide</a> picks the Precor TRM 835 at about $2,778.
+            cover the range. Owners of a Life Fitness will find manual-backed fixes for common faults in our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a>. If you want a similar 4 HP AC drive at home, our <a href="/best-treadmills-with-ac-motor/" class="text-[#0F62FE] font-medium">AC-motor treadmill guide</a> picks the Precor TRM 835 at about $2,778.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Precor</h3>
           <p>

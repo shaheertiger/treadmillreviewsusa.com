@@ -347,7 +347,7 @@ export default {
       heading: 'What a Woodway Costs, and Why',
       html: `          <p>
             These are the prices Woodway's own shop listed on the day we checked (20 Oct 2026). They
-            change, they exclude delivery and tax, and most of the range is sold only by quote.
+            change, they exclude delivery and tax, and most of the range is sold only by quote. To see how the Curve LTG's price compares with other self-powered machines, flat and curved, see our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead>

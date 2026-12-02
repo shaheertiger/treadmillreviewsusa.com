@@ -274,7 +274,7 @@ export default {
             <strong>Console and touchscreen.</strong> Most touchscreen faults are software: a frozen screen, a
             stalled update or a Wi-Fi drop. iFIT support can often recover a console remotely or walk you
             through a software recovery before any hardware is replaced. If the screen itself has failed, note
-            that the X24 manual covers the tablet for 1 year, shorter than the 2-year parts term.
+            that the X24 manual covers the tablet for 1 year, shorter than the 2-year parts term. Out of warranty, our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> sets out what a new console or control board costs.
           </p>`,
     },
     {

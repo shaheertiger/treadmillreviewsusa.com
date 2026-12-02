@@ -197,7 +197,7 @@ export default {
             you less than a continuous rating, so compare belt size and weight limit instead. And the cheapest models have
             the lowest published weight limits; if you are near a model’s limit, step up to one of the 300 lb-rated machines,
             such as the 20-inch SF-T723016 at $799.99, rather than the cheapest pad. For an incline-decline machine at a lower price, our
-            ${A('/best-treadmills-with-decline/', 'treadmills with decline')} roundup compares Sunny with other brands.
+            ${A('/best-treadmills-with-decline/', 'treadmills with decline')} roundup compares Sunny with other brands. For non-electric walkers and curved trainers across all brands, see our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a>.
           </p>`,
     },
     {

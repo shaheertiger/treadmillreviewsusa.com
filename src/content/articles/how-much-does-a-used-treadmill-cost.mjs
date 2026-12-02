@@ -259,7 +259,7 @@ export default {
       navLabel: 'Hidden Costs',
       html: `          <p>
             The asking price is only the start. These are the costs a new machine bought on sale usually does not carry,
-            with dated prices where a seller published one.
+            with dated prices where a seller published one. For a failed console, which this table does not cover, see our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Cost</th><th class="${th}">Price</th><th class="${th}">Source and date</th></tr></thead>
