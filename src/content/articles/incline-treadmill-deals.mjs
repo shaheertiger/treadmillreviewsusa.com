@@ -6,19 +6,19 @@ export default {
   slug: 'incline-treadmill-deals',
   title: 'Incline Treadmill Deals (2026): Cyber Monday Prices, 12% to 45%',
   description:
-    'On Cyber Monday (30 Nov 2026) the 12% NordicTrack Commercial LE fell to $999.99 and the 45% Sunny Versatile held $1,898; 8 incline deals checked.',
+    'On 2 Dec 2026 the 12% NordicTrack Commercial LE was still $999.99 and the 45% Sunny Versatile fell to $1,840.70; the THERUN and MERACH deals went back up.',
   crumbLabel: 'Incline Treadmill Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
-  kicker: 'Cyber Monday 2026',
+  kicker: 'Re-checked 2 Dec 2026',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-30',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   h1: ['Incline Treadmill Deals', 'Cyber Monday 2026'],
   standfirst:
-    'We read the price of every incline treadmill on this page on Cyber Monday, 30 November 2026, from Amazon and from Sole’s and Horizon’s own stores, and set each one against the prices we recorded earlier this autumn. Two are clearly better than before: the NordicTrack Commercial LE (12% incline, -3% decline) at $999.99 and the 45% Sunny Health & Fitness Versatile at $1,898. Most of the rest are fair sale prices that match Black Friday rather than beat it. We will check them again in early December.',
+    'We read the price of every incline treadmill on this page on Cyber Monday, 30 November 2026, and again on Wednesday 2 December, after Amazon’s Cyber Monday deal labels had ended, from Amazon and from Sole’s and Horizon’s own stores. Two deals are still clearly better than anything we recorded before Cyber Monday: the NordicTrack Commercial LE (12% incline, -3% decline), still $999.99, and the 45% Sunny Health & Fitness Versatile, now $1,840.70. The budget THERUN and MERACH folders went back up by $70 to $180, while Sole’s and Horizon’s sale prices are unchanged and run to 5 and 6 December.',
   ctas: [
-    { label: 'Cyber Monday Prices', href: '#cyber-monday-prices' },
+    { label: 'Prices, 30 Nov vs 2 Dec', href: '#cyber-monday-prices' },
     { label: 'Real Deal or Not', href: '#real-deal-verdicts' },
     { label: 'When the Deals End', href: '#when-deals-end' },
   ],
@@ -35,7 +35,9 @@ export default {
           cost $380 or $1,500 depending on the frame, the motor rating and who stands behind the warranty. On
           Cyber Monday, Monday 30 November 2026, we read the current price of each incline treadmill below
           from Amazon’s product data and, for Sole and Horizon, from the brands’ own stores, then set each one
-          against the dated prices we recorded on this site from October onwards. This page is for anyone who
+          against the dated prices we recorded on this site from October onwards. On Wednesday 2 December we
+          read every price again, to see which Cyber Monday prices survived the end of Amazon’s deal event.
+          This page is for anyone who
           wants a hill on the treadmill: budget 15% to 20% folding machines, the mid-range Sole, Horizon and
           NordicTrack models, and the 42% to 45% climbers. For the full picks with no sale angle, see our
           ${A('/best-incline-treadmills/', 'best incline treadmills')} guide; for the brand-wide Cyber Monday
