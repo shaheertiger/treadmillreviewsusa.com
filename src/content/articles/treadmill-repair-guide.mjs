@@ -5,8 +5,8 @@ export default {
   crumbLabel: 'Treadmill Repair Guide',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-08',
   socialProof: '2.2k',
   h1: ['Treadmill Repair Guide:', 'What to Fix Yourself, What to Pay For'],
@@ -560,6 +560,12 @@ export default {
   relatedHeading: 'Related Maintenance Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'Treadmill Console Replacement Cost',
+      blurb: 'Consoles $300 to $900, median $585 (Dec 2026).',
+      url: '/treadmill-console-replacement-cost/',
+    },
+    {
       kicker: 'Costs',
       title: 'Treadmill Maintenance Cost',
       blurb: 'What a treadmill costs to own and keep running over its life.',
@@ -608,5 +614,5 @@ export default {
             <a href="/treadmill-warranty-guide/" class="text-[#5AA9FF] font-bold no-underline">warranty guide</a>
             explains what is usually covered.`,
   ],
-  modified: '2026-11-30',
+  modified: '2026-12-02',
 };

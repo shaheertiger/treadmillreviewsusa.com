@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Warranty Guide',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '2.6k',
   h1: ['Treadmill Warranties', 'Explained'],
   standfirst:
@@ -68,7 +68,7 @@ export default {
             electronics, incline motor, rollers, bearings, sensors and fold mechanism. Some
             warranties split electronics out with a different term. Parts terms on home treadmills
             are commonly in the range of one to five years, and this is the tier that covers most
-            real-world failures.
+            real-world failures. Out of warranty, a new console alone can cost several hundred dollars, as our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> shows.
           </p>
           <p>
             <strong>Labour.</strong> The technician's time to diagnose and fit the part. Labour terms

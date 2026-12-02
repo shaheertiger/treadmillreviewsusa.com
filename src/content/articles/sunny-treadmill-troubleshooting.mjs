@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-30',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '1.0k',
   h1: ['Sunny Treadmill Troubleshooting:', 'Power, Belt, Console and Remote'],
   standfirst:
@@ -182,7 +182,7 @@ export default {
             treadmill, disconnect the red and black motor wires from the control board, then flip the power switch
             on and off five times with the cord unplugged to drain the board. Reconnect the motor wires and plug the
             treadmill in. Sunny says the power switch should then light and the control board should show a flashing
-            LED.
+            LED. If the board still shows no sign of life, our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> covers what replacement control boards and consoles cost.
           </p>`,
     },
     {
@@ -265,7 +265,7 @@ export default {
             with other major appliances, which can pull the voltage down. Only if the outlet is fine does Sunny move
             on to the control board reset (above) and a motor test, in which the red and black motor wires are
             connected to a 9 V battery to see if the motor turns. Sunny notes that a motor that moves on the battery
-            is not proof that it is healthy.
+            is not proof that it is healthy. Low incoming voltage can also show up as a belt that will not reach its set speed; our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a> covers that and the other causes.
           </p>
           <h3 class="${h3}">E05 and the Overload Protector</h3>
           <p>

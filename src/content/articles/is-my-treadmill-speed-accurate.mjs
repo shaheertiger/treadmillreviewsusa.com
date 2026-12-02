@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Is My Treadmill Speed Accurate?',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.9k',
   h1: ['Is My Treadmill', 'Speed Accurate?'],
   standfirst:
@@ -103,7 +103,7 @@ export default {
             drag the motor has to overcome. If it cannot hold the set speed under load, the belt
             slows while the console may keep showing the number you chose. If the belt visibly
             slows when you step on, see our page on a
-            <a href="/treadmill-belt-slows-down-when-i-step-on-it/" class="text-[#0F62FE] font-medium">belt that slows down when you step on it</a>.
+            <a href="/treadmill-belt-slows-down-when-i-step-on-it/" class="text-[#0F62FE] font-medium">belt that slows down when you step on it</a>. If it never reaches the set speed at all, see our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a>.
           </p>
           <p>
             <strong>Drive belt slip.</strong> If the speed sensor reads the motor rather than the

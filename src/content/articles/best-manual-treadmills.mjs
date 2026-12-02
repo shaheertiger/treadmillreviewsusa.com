@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Manual Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '2.1k',
   h1: ['Best Manual Treadmills', 'Flat Walkers and Curved Runners'],
   standfirst:
@@ -542,6 +542,12 @@ export default {
   ],
   relatedHeading: 'Related Manual &amp; Curved Treadmill Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'How Much Does a Manual Treadmill Cost?',
+      blurb: '$50 flat walkers to $10,195 curved (Dec 2026).',
+      url: '/how-much-does-a-manual-treadmill-cost/',
+    },
     {
       kicker: 'Comparison',
       title: 'Manual vs Motorized Treadmill',

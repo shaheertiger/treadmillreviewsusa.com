@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-18',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '2.4k',
   h1: ['What Is the Best', 'Walking Pad?'],
   standfirst:
@@ -304,7 +304,7 @@ export default {
             <strong>DeerRun pads</strong> are not here because too few of their figures could be
             cross-checked; our <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium">Deer Run treadmill guide</a> reads its
             listings claim by claim. If you want a pad that looks like furniture, our
-            <a href="/wooden-walking-pad/" class="text-[#0F62FE] font-medium">wooden walking pad guide</a> explains which ones are actually wood.
+            <a href="/wooden-walking-pad/" class="text-[#0F62FE] font-medium">wooden walking pad guide</a> explains which ones are actually wood. If you would rather have one in pink, our roundup of <a href="/best-pink-walking-pads/" class="text-[#0F62FE] font-medium">pink walking pads</a> compares eight from $59.90.
           </p>
           <p>
             <strong>The WalkingPad R3 Hybrid+</strong> has the longest deck of any 2-in-1 pad we

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Does a Fitness Tracker Count Steps on a Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '2.2k',
   h1: ['Does a Fitness Tracker Count Steps', 'on a Treadmill?'],
   standfirst:
@@ -295,7 +295,7 @@ export default {
             a treadmill platform or training app that pushes completed sessions across. In every
             case, the distance Strava shows is only as good as its source — so the handrail,
             stride and calibration points above apply in full. If the source counted too few steps,
-            the Strava activity is short by the same amount.
+            the Strava activity is short by the same amount. If you would rather the treadmill send the run itself, our roundup of <a href="/best-treadmills-that-sync-with-strava/" class="text-[#0F62FE] font-medium">treadmills that sync with Strava</a> compares seven machines whose apps do that, from $297 to $2,560.
           </p>
           <p>
             Two habits keep a Strava record tidy. Mark the activity as a treadmill or indoor

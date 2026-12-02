@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-28',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   h1: ['LifeSpan Treadmill Troubleshooting:', 'Stops, Consoles, Codes and Belts'],
   standfirst:
     'Most LifeSpan desk treadmill faults are not faults. Intelli-Guard stops the belt when it stops counting your steps. A safety key that is only half in, a speed limit left at 2 mph or a loose console cable will also look like a broken treadmill. The rest come down to a GFI outlet or extension cord, a dry belt on models that need lubricating, or a belt that needs tension or centring. Here is the order to check them in, what LifeSpan&rsquo;s own manuals say each error code means, and how its warranty and return rules work.',
@@ -262,7 +262,7 @@ export default {
             Pause for 4 seconds to leave. On the older DT consoles, the 2021 settings post lists the Maximum Speed setting
             with 2.0 mph as the default and 4.0 as the alternative, so a used desk treadmill that will not pass 2 mph may
             simply never have been changed. And on the TX6, holding + and &minus; together on the remote locks the speed at 2 mph.
-            The manual says to unlock it before connecting a desk console, or the speed stays locked at 2 mph.
+            The manual says to unlock it before connecting a desk console, or the speed stays locked at 2 mph. If none of these settings is the cause, our general guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a> covers voltage, belt drag, the speed sensor and the motor board.
           </p>
           <p>
             The TX6 also has a hard ceiling with the console: LifeSpan&rsquo;s product page says its top speed is limited to

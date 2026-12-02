@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Water Damage',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-09',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '1.4k',
   h1: ['Can a Treadmill Be Fixed', 'After Water Damage?'],
   standfirst:
@@ -62,7 +62,7 @@ export default {
             and motor for a flooded machine, which on a <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>budget treadmill</a> can exceed what the
             machine is worth. The cost section below sets out estimated ranges, and our
             <a href="/treadmill-repair-guide/" class="text-[#0F62FE] font-medium">treadmill repair guide</a>
-            covers the components in more detail.
+            covers the components in more detail. If the console took the water, our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> sets out what a new one costs.
           </p>`,
     },
     {

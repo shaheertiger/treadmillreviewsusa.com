@@ -5,10 +5,10 @@ export default {
     "The SB Fitness CT700 is a self-generated curved treadmill with 8 magnetic levels, sold direct for $2,595. Its listed specs, the conflicts, and CT700 vs CT550.",
   crumbLabel: 'SB Fitness CT700',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.4k',
   h1: ['SB Fitness CT700', 'Self-Generated Curved Treadmill'],
   standfirst:
@@ -356,7 +356,7 @@ export default {
           </p>
           <p>
             <strong>It suits buyers who want resistance without a premium price.</strong> At $2,595, it costs
-            about half as much as commercial curved treadmills with resistance, such as TKO's AirRaid range.
+            about half as much as commercial curved treadmills with resistance, such as TKO's AirRaid range. Our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a> shows the full spread, from flat folding walkers under $300 to curved trainers over $10,000.
           </p>
           <p>
             <strong>Walkers, desk users and tight spaces should look elsewhere.</strong> The CT550 is lower,

@@ -5,10 +5,10 @@ export default {
     'The AssaultRunner Pro treadmill is a 17 x 62 in. curved, motorless slat trainer rated to 350 lb. What Assault confirms, the warranty conflict, stock, and who it suits.',
   crumbLabel: 'AssaultRunner Pro',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.9k',
   h1: ['AssaultRunner Pro', 'Treadmill Review'],
   standfirst:
@@ -492,7 +492,7 @@ export default {
           </p>
           <p>
             <strong>Look at the SOLE C80 if you want resistance or a wider surface</strong>, and at the
-            TrueForm Trainer if a natural, shallow-curve stride matters more than sprint response. Rogue Fitness sells the TrueForm Trainer at the same $3,495 as its Rogue-branded Woodway Curve LTG, as our <a href="/rogue-treadmills/" class="text-[#0F62FE] font-medium">Rogue treadmills page</a> notes.
+            TrueForm Trainer if a natural, shallow-curve stride matters more than sprint response. Rogue Fitness sells the TrueForm Trainer at the same $3,495 as its Rogue-branded Woodway Curve LTG, as our <a href="/rogue-treadmills/" class="text-[#0F62FE] font-medium">Rogue treadmills page</a> notes. Our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a> shows where all of these sit in the wider category, from flat folding walkers to curved trainers over $10,000.
           </p>
           <p>
             <strong>Do not buy it to walk, or to run easy miles at a set pace.</strong> A motorised treadmill

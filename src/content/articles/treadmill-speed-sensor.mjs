@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Speed Sensor',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-08',
-  modified: '2026-11-29',
+  modified: '2026-12-02',
   socialProof: '1.8k',
   h1: ['Treadmill Speed Sensor', 'Not Working? Symptoms, Tests and Fixes'],
   standfirst:
@@ -550,6 +550,12 @@ export default {
   ],
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Won\'t Speed Up',
+      blurb: 'Eight causes, from speed caps to the motor board.',
+      url: '/treadmill-wont-speed-up/',
+    },
     {
       kicker: 'Diagnosis',
       title: "Treadmill Turns On but Belt Won't Move",

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Bells of Steel Blitz Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 17, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-05',
-  modified: '2026-11-17',
+  modified: '2026-12-02',
   socialProof: '0.9k',
   h1: ['Bells of Steel Blitz', 'Manual Treadmill Review'],
   standfirst:
@@ -276,7 +276,7 @@ export default {
             motorized treadmill will be more comfortable), if you mainly walk (see our
             <a href="/manual-vs-motorized-treadmill/" class="text-[#0F62FE] font-medium">manual vs motorized comparison</a>),
             or if price matters, since the SOLE C80 delivers resisted curved running for about half the
-            money. And if you live upstairs, Bells of Steel's own advice is to install it on a ground floor.
+            money. Our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a> covers the whole price range, flat and curved. And if you live upstairs, Bells of Steel's own advice is to install it on a ground floor.
           </p>`,
     },
   ],

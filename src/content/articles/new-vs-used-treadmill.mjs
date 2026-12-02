@@ -5,10 +5,10 @@ export default {
     'A used treadmill buys roughly twice the hardware per dollar. Whether that is a bargain depends on four things you can check before paying — and one you cannot.',
   crumbLabel: 'New vs. Used Treadmill',
   kicker: 'Comparison',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '3.9k',
   h1: ['New vs. Used', 'Treadmill'],
   standfirst:
@@ -105,7 +105,7 @@ export default {
           <p>
             <strong>Console electronics.</strong> Occasionally fail, often expensively on
             screen-based machines, and are the strongest argument for buying a used machine with a
-            simple LED console rather than a touchscreen.
+            simple LED console rather than a touchscreen. Our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> puts a console assembly at about $300 to $900.
           </p>`,
     },
     {

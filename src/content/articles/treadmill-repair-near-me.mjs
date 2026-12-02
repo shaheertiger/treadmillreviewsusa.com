@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Repair Near Me',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-29',
+  modified: '2026-12-02',
   socialProof: '1.9k',
   h1: ['Treadmill Repair Near Me:', 'How to Find a Technician Worth Booking'],
   standfirst:
@@ -459,6 +459,12 @@ export default {
   ],
   relatedHeading: 'Related Repair Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'Treadmill Console Replacement Cost',
+      blurb: 'Consoles $300 to $900, median $585 (Dec 2026).',
+      url: '/treadmill-console-replacement-cost/',
+    },
     {
       kicker: 'Repair',
       title: 'Treadmill Repair Guide',

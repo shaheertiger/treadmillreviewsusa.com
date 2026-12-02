@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'NordicTrack Treadmill Repair',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.1k',
   h1: ['NordicTrack Treadmill Repair:', 'Warranty Service, Parts and What It Costs'],
   standfirst:
@@ -274,7 +274,7 @@ export default {
             <strong>Console and touchscreen.</strong> Most touchscreen faults are software: a frozen screen, a
             stalled update or a Wi-Fi drop. iFIT support can often recover a console remotely or walk you
             through a software recovery before any hardware is replaced. If the screen itself has failed, note
-            that the X24 manual covers the tablet for 1 year, shorter than the 2-year parts term.
+            that the X24 manual covers the tablet for 1 year, shorter than the 2-year parts term. Out of warranty, our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> sets out what a new console or control board costs.
           </p>`,
     },
     {

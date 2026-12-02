@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best iFIT Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '2.1k',
   h1: ['The Best Treadmills', 'With iFIT'],
   standfirst:
@@ -535,6 +535,12 @@ export default {
   ],
   relatedHeading: 'Related iFIT Treadmill Guides',
   related: [
+    {
+      kicker: 'Apps',
+      title: 'Best Treadmills That Sync With Strava',
+      blurb: 'Seven treadmills whose apps send runs to Strava.',
+      url: '/best-treadmills-that-sync-with-strava/',
+    },
     {
       kicker: 'Membership',
       title: 'Is iFIT Worth It?',

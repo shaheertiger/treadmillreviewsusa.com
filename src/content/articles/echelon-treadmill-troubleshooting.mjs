@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-28',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '1.1k',
   h1: ['Echelon Treadmill Troubleshooting:', 'Power, Error Codes, Belt, Heart Rate and App'],
   standfirst:
@@ -50,7 +50,7 @@ export default {
             <strong>Seat the safety key firmly, plug the Stride straight into a grounded outlet that is not a
             GFCI or AFCI outlet, remove any extension cord or surge protector, make sure the app and firmware
             are up to date, and do a clean power cycle.</strong> That clears most Echelon problems. If it does
-            not, match your symptom below.
+            not, match your symptom below. If the belt runs but will not climb to the speed you set, our general guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a> covers that symptom.
           </p>
           <ul>
             <li><strong>Dead console:</strong> safety key, the <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> beside the power cord, the wall outlet, then your breaker panel. The console also sleeps after 10 minutes idle.</li>
@@ -118,7 +118,7 @@ export default {
             the next section). The original Stride manual says not to use a GFCI outlet or GFCI circuit
             breaker at all, and recommends a dedicated line. If the console is still dark, our guide to a
             ${A('/treadmill-wont-turn-on/', 'treadmill that won&rsquo;t turn on')} works through the cord and
-            the controller.
+            the controller. If the console itself has failed, our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> sets out what a replacement costs.
           </p>
           <h3 class="${h3}">Sleep mode and the start-up sequence</h3>
           <p>

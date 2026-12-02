@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Shuts Off by Itself',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '2.4k',
   h1: ['Treadmill Shuts Off', 'by Itself?'],
   standfirst:
@@ -160,7 +160,7 @@ export default {
           <p>
             <strong>Idle and sleep timers.</strong> Many machines power the console down or end the
             session after a period of inactivity. If you paused to stretch or answer the door and
-            came back to a <a href="/treadmill-console-not-working/" class="text-[#0F62FE] font-medium" data-autolink>dead console</a>, that is a timer, not a fault. LifeSpan desk treadmills go further: Intelli-Guard stops the belt when it does not count steps, as our <a href="/lifespan-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LifeSpan treadmill troubleshooting</a> guide explains. A Precor&rsquo;s Auto Stop ends the session after two minutes with nobody on the belt, one of the timers in our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a>.
+            came back to a <a href="/treadmill-console-not-working/" class="text-[#0F62FE] font-medium" data-autolink>dead console</a>, that is a timer, not a fault. LifeSpan desk treadmills go further: Intelli-Guard stops the belt when it does not count steps, as our <a href="/lifespan-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LifeSpan treadmill troubleshooting</a> guide explains. A Precor&rsquo;s Auto Stop ends the session after two minutes with nobody on the belt, one of the timers in our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a>. On a Life Fitness, a dark console may simply be asleep in Energy Saver mode, as our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> explains.
           </p>
           <p>
             <strong>Heart-rate programs.</strong> On machines with heart-rate-controlled workouts,

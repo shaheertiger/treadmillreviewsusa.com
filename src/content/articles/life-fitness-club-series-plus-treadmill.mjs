@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Life Fitness Club Series+ Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.3k',
   h1: ['Life Fitness Club Series+', 'Treadmill: SE4 and SL Guide'],
   standfirst:
@@ -327,7 +327,7 @@ export default {
             and to each side; Life Fitness's own manual is the authority for your unit. In practice that
             means a room or a garage bay, not a corner of a bedroom. Our
             <a href="/gym-treadmill-for-home/" class="text-[#0F62FE] font-medium">guide to putting a gym treadmill in a home</a>
-            covers the space, the floor and the access route in detail.
+            covers the space, the floor and the access route in detail. Once it is in, our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> covers the owner-level fixes from Life Fitness's manuals, from the E-Stop key to belt tracking and incline calibration.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Ceiling height</h3>
           <p>

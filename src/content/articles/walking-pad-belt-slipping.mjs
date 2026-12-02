@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-23',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '1.1k',
   h1: ['Walking Pad Belt Slipping or Off-Center?', 'How to Fix It'],
   standfirst:
@@ -90,7 +90,7 @@ export default {
             <strong>A simple test for true slip.</strong> Run the pad at a slow walking speed and stand with one foot
             planted, as if braking gently. A belt that is slipping on the roller will stop under your foot while you can
             still hear the motor and see the roller turning (or hear it spin). A belt that is only hesitating slows
-            everything down together, motor included, which points to drag or load rather than grip.
+            everything down together, motor included, which points to drag or load rather than grip. If the belt runs smoothly but simply will not climb past a certain speed, that is a different fault, covered in our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a>.
           </p>
           <p>
             <strong>A simple test for drift.</strong> Clear the belt, start it with the remote or the pad&rsquo;s button at

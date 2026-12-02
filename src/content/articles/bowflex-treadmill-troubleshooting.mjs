@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-21',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '1.4k',
   h1: ['Bowflex Treadmill Troubleshooting:', 'Power, Belt, Lube and JRNY Problems'],
   standfirst: `Most Bowflex treadmill faults come down to a safety key that is not seated, an outlet the manual does not allow (GFCI, power strip or extension cord), a belt that needs a quarter-turn of tension or a centring tweak, a deck that is due for silicone, or a phone that has lost its JRNY connection. Here is the order to check them in, using Bowflex&rsquo;s own manuals and support guides.`,
@@ -305,7 +305,7 @@ export default {
             it. A belt that runs for five seconds or less and stops points at the cables between the
             console and the motor control board; a belt that runs longer and then stops points at
             the speed sensor and its wire by the front roller. A burning smell, scorch marks or
-            smoke mean stop, unplug and call support.
+            smoke mean stop, unplug and call support. A belt that runs but will not reach the speed you set is a different problem, covered in our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a>.
           </p>`,
     },
     {

@@ -5,10 +5,10 @@ export default {
     'The Life Fitness Integrity Series treadmill for home: the current Integrity+ specs, the SL and SE4 consoles, what it costs, where home buyers can get one, and what free delivery and install really covers.',
   crumbLabel: 'Life Fitness Integrity Series Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '1.6k',
   h1: ['Life Fitness Integrity Series', 'Treadmill Review'],
   standfirst:
@@ -325,7 +325,7 @@ export default {
             running a new circuit and fitting the right outlet before delivery. Price that in, and do
             not use an adaptor or an extension lead. Our guide to
             <a href="/treadmill-extension-cord/" class="text-[#0F62FE] font-medium">extension cords and dedicated circuits</a>
-            explains the reasons.
+            explains the reasons. A circuit that is not up to the job is also one of the first things our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> checks when an Integrity will not run properly.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Weight and the route in</h3>
           <p>

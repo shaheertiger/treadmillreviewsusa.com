@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Curved Treadmill Guide',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.6k',
   h1: [
     'Curved Treadmills:',
@@ -314,7 +314,7 @@ export default {
             decks and light frames do not suit it. They share the "no electricity" and "you set the
             pace" properties with curved machines and almost nothing else. A curved treadmill is
             not a flat manual treadmill with a bend in it; it is a different class of equipment
-            with a different price, build and purpose.
+            with a different price, build and purpose. Our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a> puts numbers on that gap: flat folding walkers ran $50 to $257 when we checked, curved models about $800 to $10,195.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Motorised treadmills</h3>
           <p>

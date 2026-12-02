@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-20',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '1.8k',
   h1: ['NordicTrack Treadmill Troubleshooting:', 'Reset, Belt, Incline and iFIT Problems'],
   standfirst:
@@ -140,7 +140,7 @@ export default {
             motor controller problem. A belt that speeds up and will not slow down, or does not stop when
             you pull the key, is a safety issue: stop using the treadmill and call support. Our
             <a href="/treadmill-speed-sensor/" class="text-[#0F62FE] font-medium">treadmill speed sensor guide</a>
-            covers the sensor checks.
+            covers the sensor checks. If the belt simply refuses to go faster rather than surging, our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a> works through speed caps, voltage, belt drag, the sensor and the motor board in order.
           </p>
           <p>
             The same logic applies to incline. A deck that moves during a route is the route; a deck that
@@ -426,6 +426,12 @@ export default {
   ],
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Life Fitness Treadmill Troubleshooting',
+      blurb: 'Nine manual-backed fixes for home and club models.',
+      url: '/life-fitness-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Fixes',
       title: 'Sole Treadmill Troubleshooting',

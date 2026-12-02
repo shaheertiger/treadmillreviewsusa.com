@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-16',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '2.1k',
   h1: ['Best Walking Pads', 'on Amazon'],
   standfirst:
@@ -472,7 +472,7 @@ export default {
             <strong>The WalkingPad C2</strong> is on Amazon at about $399, and it folds in half like the
             Z1. But its 220 lb limit is lower, and on the figures we have its walking area is no longer,
             so for most buyers the Z1 does the same job for about $100 less. It remains a reasonable pick
-            if you prefer its FootSense speed control or its colours.
+            if you prefer its FootSense speed control or its colours. If colour is the deciding factor, our roundup of <a href="/best-pink-walking-pads/" class="text-[#0F62FE] font-medium">pink walking pads</a> compares eight pink pads from $59.90.
           </p>
           <p>
             <strong>DeerRun pads</strong> sell in large numbers on Amazon, and the DeerRun Z10 appears in

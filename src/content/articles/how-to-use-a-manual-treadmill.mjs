@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How to Use a Manual Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.6k',
   h1: ['How to Use a Manual Treadmill', 'Without Fighting the Belt'],
   standfirst:
@@ -547,6 +547,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'How Much Does a Manual Treadmill Cost?',
+      blurb: '$50 flat walkers to $10,195 curved (Dec 2026).',
+      url: '/how-much-does-a-manual-treadmill-cost/',
+    },
     {
       kicker: 'Roundup',
       title: 'Best Manual Treadmills',

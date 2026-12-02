@@ -535,6 +535,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-zwift/',
           },
           {
+            title: 'Best Treadmills That Sync With Strava',
+            description:
+              'Seven treadmills whose apps send runs to Strava, $297 to $2,560 (2 Dec 2026), via iFIT, SOLE+, Peloton, Echelon, Zwift or Kinomap.',
+            badge: 'Strava',
+            url: '/best-treadmills-that-sync-with-strava/',
+          },
+          {
             title: 'Best Treadmills With Kinomap',
             description:
               'Six treadmills whose listings name Kinomap, from a $212 rehab walker to a 20% incline runner, and what “compatible” means.',
@@ -575,6 +582,13 @@ export const SECTIONS: Section[] = [
               'Six walking pad and vibration plate combos from $99.99, plus the pad-and-separate-plate option.',
             badge: 'Vibration',
             url: '/best-walking-pads-with-vibration/',
+          },
+          {
+            title: 'Best Pink Walking Pads',
+            description:
+              'Eight pink walking pads from $59.90 compared by speed, incline, capacity and size.',
+            badge: 'Pink',
+            url: '/best-pink-walking-pads/',
           },
           {
             title: 'Best 3 HP Treadmills',
@@ -899,6 +913,20 @@ export const SECTIONS: Section[] = [
               'Fold-flat pads $127 to $600, full-size folders $238 to $1,100, premium $1,199 to $2,700 (1 Dec 2026).',
             badge: 'Folding',
             url: '/how-much-does-a-folding-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a Manual Treadmill Cost?',
+            description:
+              'Flat folding walkers $50 to $257; curved manual treadmills $800 to $10,195 (2 Dec 2026).',
+            badge: 'Manual',
+            url: '/how-much-does-a-manual-treadmill-cost/',
+          },
+          {
+            title: 'Treadmill Console Replacement Cost',
+            description:
+              'A console assembly ran $300 to $900 on 2 Dec 2026 (median $585); boards $110 to $340, cables $10 to $120.',
+            badge: 'Repair',
+            url: '/treadmill-console-replacement-cost/',
           },
           {
             title: 'How Much Does a Bowflex Treadmill Cost?',
@@ -3237,6 +3265,20 @@ export const SECTIONS: Section[] = [
               '27 error codes from three Yesoul manuals, plus safety key, remote, belt and warranty fixes.',
             badge: 'Yesoul',
             url: '/yesoul-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Life Fitness Treadmill Troubleshooting',
+            description:
+              'Nine manual-backed fixes: E-Stop key, circuit, belt tracking, Energy Saver and incline calibration.',
+            badge: 'Life Fitness',
+            url: '/life-fitness-treadmill-troubleshooting/',
+          },
+          {
+            title: "Treadmill Won't Speed Up",
+            description:
+              'Eight causes in check order: speed caps and modes, low voltage, belt drag, the speed sensor and the motor board.',
+            badge: 'Speed',
+            url: '/treadmill-wont-speed-up/',
           },
           {
             title: 'LifeSpan Treadmill Troubleshooting',

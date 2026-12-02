@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Tripping the Breaker',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '1.9k',
   h1: ['Treadmill Tripping', 'the Breaker?'],
   standfirst:
@@ -252,7 +252,7 @@ export default {
             motor draw harder, and it heats the cord itself — a fire risk, particularly if the cord
             is coiled or runs under a rug. Poor connections where the cord joins can also arc,
             which is one way to end up with AFCI trips. If the outlet is in the wrong place, move
-            the treadmill or have an outlet installed; do not bridge the gap with a cord.
+            the treadmill or have an outlet installed; do not bridge the gap with a cord. A motor starved of voltage this way can also struggle to reach its set speed, one of the causes in our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a>.
           </p>
           <p>
             <strong>Power strips</strong> are usually rated for the combined load of light

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Types of Treadmills',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Explainer',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.6k',
   h1: ['Types of Treadmills,', 'Explained'],
   standfirst:
@@ -155,7 +155,7 @@ export default {
             A manual treadmill has no motor driving the belt. You move it with your own legs, which
             means no plug, no electronics to fail beyond a small battery console, and a pace that
             responds instantly to how hard you push. Beyond that, the two kinds of manual treadmill
-            are entirely different machines.
+            are entirely different machines. They are priced differently too, as our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what manual treadmills cost</a> shows.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Flat manual treadmills</h3>
           <p>

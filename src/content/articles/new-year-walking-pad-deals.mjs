@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'New Year 2027',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-30',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '1.1k',
   h1: ['New Year', 'Walking Pad Deals 2027'],
   standfirst:
@@ -108,7 +108,7 @@ export default {
           </p>
           <p>
             Prices on Amazon change without notice and can differ by seller, colour and delivery option. Every figure here is
-            what the API or the store showed on the stated day. Check the price in your basket before you pay.
+            what the API or the store showed on the stated day. Check the price in your basket before you pay. If you want a pink pad specifically, our roundup of <a href="/best-pink-walking-pads/" class="text-[#0F62FE] font-medium">pink walking pads</a> compares eight from $59.90.
           </p>`,
     },
     {

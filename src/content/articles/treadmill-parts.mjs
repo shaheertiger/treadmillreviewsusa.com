@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Parts',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.9k',
   h1: ['Treadmill Parts:', 'Where to Buy the Right One'],
   standfirst:
@@ -267,7 +267,7 @@ export default {
             Sportsmith and FitnessRepairParts sell Life Fitness treadmill parts by serial range, including for
             discontinued home models such as the 95T. See our
             <a href="/life-fitness/" class="text-[#0F62FE] font-medium">Life Fitness guide</a> for the
-            current range.
+            current range. Before ordering a part, check whether the fault is one of the owner fixes in our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a>.
           </p>
           <p>
             <strong>Precor.</strong> Precor sells replacement parts through its dealers and directly, asks for
@@ -565,6 +565,12 @@ export default {
   ],
   relatedHeading: 'Related Repair &amp; Maintenance Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'Treadmill Console Replacement Cost',
+      blurb: 'Consoles $300 to $900, median $585 (Dec 2026).',
+      url: '/treadmill-console-replacement-cost/',
+    },
     {
       kicker: 'Repairs',
       title: 'Treadmill Repair Guide',

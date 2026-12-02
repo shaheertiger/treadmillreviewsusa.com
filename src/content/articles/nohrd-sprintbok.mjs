@@ -5,10 +5,10 @@ export default {
     'The NOHrD Sprintbok treadmill is a handmade wooden curved manual treadmill from $8,199 in the US. What NOHrD confirms, the V2 vs Pro, the short warranty, and who it suits.',
   crumbLabel: 'NOHrD Sprintbok',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.3k',
   h1: ['NOHrD Sprintbok', 'Treadmill Review'],
   standfirst:
@@ -309,7 +309,7 @@ export default {
           </p>
           <p>
             <strong>Value buyers should look elsewhere.</strong> If you judge on features per dollar, the
-            Sprintbok loses to most rivals: no resistance, a short warranty and a price over $8,000.
+            Sprintbok loses to most rivals: no resistance, a short warranty and a price over $8,000. That puts it near the top of the range in our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a>, where the curved models we checked ran from about $800 to $10,195.
           </p>
           <p>
             <strong>Walkers should look elsewhere.</strong> A curved belt is a poor tool for slow walking,

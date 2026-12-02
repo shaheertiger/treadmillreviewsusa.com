@@ -5,10 +5,10 @@ export default {
     'The Life Fitness Run CX treadmill: a 22 x 60 in. FlexDeck, 3.0 HP continuous motor, 15% incline, 400 lb capacity and lifetime frame cover at about $4,800-$4,900. Who it suits.',
   crumbLabel: 'Life Fitness Run CX Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.9k',
   h1: ['Run CX Treadmill', 'Review: Life Fitness at Home'],
   standfirst:
@@ -345,7 +345,7 @@ export default {
             technician's visit to fit it does not. Price a local call-out before you decide the labour
             term does not matter, and ask the seller whether an extended labour plan is offered where
             you live. One dealer we checked offers two-, three- and five-year labour extensions, but
-            only in four states.
+            only in four states. Some faults never need that visit: our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> covers the fixes Life Fitness's manuals give owners, from the E-Stop key to Energy Saver mode and incline calibration.
           </p>
           <p>
             Three conditions from Life Fitness's own pages are worth noting. The warranty applies to the

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Life Fitness 95T Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.3k',
   h1: ['Life Fitness 95T and 95Ti:', 'Buying a Remanufactured Club Treadmill'],
   standfirst:
@@ -350,7 +350,7 @@ export default {
             Our <a href="/gym-treadmill-for-home/" class="text-[#0F62FE] font-medium">guide to putting a gym treadmill in a home</a>
             covers circuits, floors and access routes in detail, and our
             <a href="/commercial-treadmills/" class="text-[#0F62FE] font-medium">commercial treadmills</a> guide
-            compares other club brands.
+            compares other club brands. Once it is installed, our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> covers the first checks for a 95T that will not start or run properly, from the E-Stop key to the circuit and belt tracking.
           </p>`,
     },
     {

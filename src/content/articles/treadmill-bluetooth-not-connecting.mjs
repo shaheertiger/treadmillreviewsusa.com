@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-29',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '1.1k',
   h1: ['Treadmill Bluetooth', 'Not Connecting?'],
   standfirst:
@@ -544,6 +544,12 @@ export default {
   ],
   relatedHeading: 'Related Fault and Connection Guides',
   related: [
+    {
+      kicker: 'Apps',
+      title: 'Best Treadmills That Sync With Strava',
+      blurb: 'Seven treadmills whose apps send runs to Strava.',
+      url: '/best-treadmills-that-sync-with-strava/',
+    },
     {
       kicker: 'Fix',
       title: 'Yesoul Treadmill Troubleshooting',

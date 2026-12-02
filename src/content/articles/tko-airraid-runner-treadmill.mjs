@@ -5,10 +5,10 @@ export default {
     "The TKO AirRaid Runner 8CTM is a commercial curved manual treadmill with 4 magnetic resistance levels, now sold as the AirRaid Force. Specs and who it suits.",
   crumbLabel: 'TKO AirRaid Runner 8CTM',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.2k',
   h1: ['TKO AirRaid Runner 8CTM', 'Manual Treadmill Review'],
   standfirst:
@@ -336,7 +336,7 @@ export default {
             <strong>Home buyers should compare prices first.</strong> At $5,000 to $5,500, the 8CTM costs
             roughly twice as much as some curved treadmills with more resistance levels and longer home
             warranties. If you do not need the connectivity or the commercial build, you are paying for
-            things you will not use.
+            things you will not use. Our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a> sets out the full range of curved prices, where the median model we checked was about $2,100.
           </p>
           <p>
             <strong>Walkers should look elsewhere.</strong> A curved, self-powered belt is a poor tool for

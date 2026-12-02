@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Incline Not Working',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '1.8k',
   h1: ['Treadmill Incline', 'Not Working?'],
   standfirst:
@@ -138,7 +138,7 @@ export default {
             on the wrong machine can change settings you did not mean to touch. If the manual is
             lost, most manufacturers publish manuals online by model number, and their support
             lines can talk you through it. On an <a href="/echelon-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Echelon Stride</a>, error E04 points at the incline and a
-            calibration is the first fix, as our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> explains. On a Sunny, a stuck incline is often a loose incline motor wire under the motor cover, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> explains.
+            calibration is the first fix, as our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> explains. On a Sunny, a stuck incline is often a loose incline motor wire under the motor cover, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> explains. On a Life Fitness, the incline calibration runs from the Diagnostics menu, as our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> explains.
           </p>
           <p>
             When you run it: nobody on the belt, nothing under or around the frame, and stay clear

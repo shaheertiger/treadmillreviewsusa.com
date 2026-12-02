@@ -5,10 +5,10 @@ export default {
     'Routine treadmill maintenance runs $15-$40 a year. The repairs it prevents run $300-$800. Here is the full cost picture, including when repair stops making sense.',
   crumbLabel: 'Treadmill Maintenance Cost',
   kicker: 'Ownership',
-  updated: 'November 2026',
-  updatedLong: 'November 16, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-09-08',
-  modified: '2026-11-16',
+  modified: '2026-12-02',
   socialProof: '3.2k',
   h1: ['Treadmill', 'Maintenance Cost'],
   standfirst:
@@ -132,7 +132,7 @@ export default {
           <p>
             <strong>Console or display: $150-$700</strong>, and this is where screen-based machines
             become expensive. A large touchscreen assembly can cost a substantial fraction of a
-            <a href="/treadmills-under-1500/" class="text-[#0F62FE] font-medium" data-autolink>mid-range treadmill</a>'s value, which is a quiet argument for simpler consoles.
+            <a href="/treadmills-under-1500/" class="text-[#0F62FE] font-medium" data-autolink>mid-range treadmill</a>'s value, which is a quiet argument for simpler consoles. Our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> has dated prices for console assemblies, control boards and cables.
           </p>
           <p>
             <strong>Service call-out: $80-$150</strong> before any parts or labour, and many

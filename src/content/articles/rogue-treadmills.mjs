@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Rogue Treadmills',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.2k',
   h1: ['Rogue Treadmills:', 'What Rogue Fitness Actually Sells'],
   standfirst:
@@ -299,7 +299,7 @@ export default {
             and the further up the front of the curve you run, the faster it goes. That makes it excellent for
             sprints and intervals, because you can change speed instantly with no buttons, and it builds a
             forefoot, upright running style. It makes steady easy running harder than on a motorized belt, and
-            there is no incline and no way to set a pace and hold it.
+            there is no incline and no way to set a pace and hold it. Curved machines are also far dearer than flat manual ones, as our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a> shows: flat folding walkers ran $50 to $257 when we checked, curved models about $800 to $10,195.
           </p>
           <ul>
             <li><strong>Pick a curved manual treadmill</strong> (Curve LTG, TrueForm, TREADSLED) for sprints,

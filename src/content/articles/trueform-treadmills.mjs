@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'TrueForm Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.1k',
   h1: ['TrueForm Treadmills:', 'Runner vs Trainer, Explained'],
   standfirst:
@@ -314,7 +314,7 @@ export default {
             <strong>A TrueForm Runner suits</strong> a performance facility, a team, a clinic or a very
             committed athlete, where heavy daily use, custom branding and turf or track treads justify the
             price. For a home runner it is far more machine than needed, and the money would buy a curved
-            trainer and a good motorized treadmill.
+            trainer and a good motorized treadmill. Our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a> puts that in context: the curved models we checked ran from about $800 to $10,195, with a median near $2,100.
           </p>
           <p>
             <strong>Buy something else if</strong> you mainly want to walk (a motorized treadmill or a

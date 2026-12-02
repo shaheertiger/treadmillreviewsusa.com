@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-24',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '1.2k',
   h1: ['XTERRA Treadmill Troubleshooting:', 'Power, Belt, Error Codes and Console'],
   standfirst:
@@ -116,7 +116,7 @@ export default {
             treadmill should be the only appliance on that circuit. If the console is still dark after all
             of this, our guide to a
             <a href="/treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">treadmill that won&rsquo;t turn on</a>
-            works through the cord and the controller.
+            works through the cord and the controller. If the console itself has failed, our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> sets out what a replacement costs.
           </p>
           <h3 class="${h3}">A clean power cycle</h3>
           <p>
@@ -162,7 +162,7 @@ export default {
             speed. Its explanation is low AC voltage, and its fix is to remove the extension cord and have
             an electrician or your dealer check the supply, with a minimum of 120 volts required. The
             manuals also say that if voltage varies by 10% or more, performance may suffer, and that such
-            conditions are not covered under warranty.
+            conditions are not covered under warranty. Our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a> covers low voltage alongside the other reasons a belt will not reach its set speed.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

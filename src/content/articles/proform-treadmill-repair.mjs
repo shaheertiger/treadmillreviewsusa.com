@@ -8,10 +8,10 @@ export default {
   crumbLabel: 'ProForm Treadmill Repair',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair and Service',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.4k',
   h1: ['ProForm Treadmill Repair:', 'Warranty Service, Technicians, Parts and Cost'],
   standfirst: `A ProForm still inside its warranty is repaired through iFIT, ProForm's parent company, after a pre-authorised claim, usually for no more than a small handling or trip charge. Out of warranty, you pay for parts and labour: tens of dollars for the jobs an owner can do, and commonly $350 to $700 when a technician replaces a motor control board or drive motor.`,
@@ -198,7 +198,7 @@ export default {
           <p>
             Whether a plan is worth it depends on the machine. On a touchscreen ProForm, where the
             console and motor control board are the expensive parts, one failure outside the warranty
-            can cost more than the plan. On a simple LCD model bought cheaply, the arithmetic is much
+            can cost more than the plan. Our guide to <a href="/treadmill-console-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill console replacement cost</a> has dated prices for both. On a simple LCD model bought cheaply, the arithmetic is much
             less favourable. Third-party plans sold by retailers are separate contracts with their own
             terms, and are claimed through the retailer&rsquo;s administrator rather than iFIT.
           </p>`,

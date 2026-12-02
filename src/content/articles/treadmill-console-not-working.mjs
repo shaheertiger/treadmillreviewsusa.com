@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-06',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '2.1k',
   h1: ['Treadmill Console', 'Not Working?'],
   standfirst:
@@ -200,7 +200,7 @@ export default {
           <p>
             <strong>One or a few buttons dead.</strong> Almost always the keypad itself. Membrane
             contacts wear with repeated presses, and the most-used buttons — speed up, start, stop —
-            fail first. Sweat that has crept under the overlay corrodes the contacts too.
+            fail first. Sweat that has crept under the overlay corrodes the contacts too. If the button responds and the display climbs but the belt does not follow, the console is not the problem; see our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a>.
           </p>
           <p>
             <strong>A button that acts on its own</strong> — speed creeping up, a programme
@@ -423,6 +423,18 @@ export default {
   ],
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Life Fitness Treadmill Troubleshooting',
+      blurb: 'Nine manual-backed fixes for home and club models.',
+      url: '/life-fitness-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Cost',
+      title: 'Treadmill Console Replacement Cost',
+      blurb: 'Consoles $300 to $900, median $585 (Dec 2026).',
+      url: '/treadmill-console-replacement-cost/',
+    },
     {
       kicker: 'Diagnosis',
       title: "Treadmill Won't Turn On",

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Woodway Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer\'s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-20',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.1k',
   h1: ['Woodway Treadmills:', 'Slat Belts, Prices and Who Should Buy One'],
   standfirst:
@@ -347,7 +347,7 @@ export default {
       heading: 'What a Woodway Costs, and Why',
       html: `          <p>
             These are the prices Woodway's own shop listed on the day we checked (20 Oct 2026). They
-            change, they exclude delivery and tax, and most of the range is sold only by quote.
+            change, they exclude delivery and tax, and most of the range is sold only by quote. To see how the Curve LTG's price compares with other self-powered machines, flat and curved, see our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">what a manual treadmill costs</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead>

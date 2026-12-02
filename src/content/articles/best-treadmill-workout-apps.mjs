@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmill Workout Apps',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '2.2k',
   h1: ['Best Treadmill Workout Apps', 'and What Each One Controls'],
   standfirst:
@@ -458,6 +458,12 @@ export default {
   ],
   relatedHeading: 'Related Training Guides',
   related: [
+    {
+      kicker: 'Apps',
+      title: 'Best Treadmills That Sync With Strava',
+      blurb: 'Seven treadmills whose apps send runs to Strava.',
+      url: '/best-treadmills-that-sync-with-strava/',
+    },
     {
       kicker: 'Zwift',
       title: 'Zwift Treadmill Guide',

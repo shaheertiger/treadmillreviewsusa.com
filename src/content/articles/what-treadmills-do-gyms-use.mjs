@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'What Treadmills Do Gyms Use',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-18',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '1.3k',
   h1: ['What Treadmills', 'Do Gyms Use?'],
   standfirst:
@@ -98,7 +98,7 @@ ${row('Landice', 'Family-run, New Jersey', 'L-Series club and rehabilitation mod
             a dedicated 120-volt, 20-amp circuit. Our
             <a href="/life-fitness/" class="text-[#0F62FE] font-medium">Life Fitness brand guide</a>
             and <a href="/life-fitness-integrity-series-treadmill/" class="text-[#0F62FE] font-medium">Integrity Series review</a>
-            cover the range. If you want a similar 4 HP AC drive at home, our <a href="/best-treadmills-with-ac-motor/" class="text-[#0F62FE] font-medium">AC-motor treadmill guide</a> picks the Precor TRM 835 at about $2,778.
+            cover the range. Owners of a Life Fitness will find manual-backed fixes for common faults in our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a>. If you want a similar 4 HP AC drive at home, our <a href="/best-treadmills-with-ac-motor/" class="text-[#0F62FE] font-medium">AC-motor treadmill guide</a> picks the Precor TRM 835 at about $2,778.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Precor</h3>
           <p>

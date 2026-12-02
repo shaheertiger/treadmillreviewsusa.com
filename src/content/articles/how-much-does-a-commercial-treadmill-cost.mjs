@@ -8,10 +8,10 @@ export default {
   crumbLabel: 'How Much Does a Commercial Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-21',
-  modified: '2026-11-30',
+  modified: '2026-12-02',
   socialProof: '1.2k',
   h1: ['How Much Does a', 'Commercial Treadmill Cost?'],
   standfirst: `A new full-commercial gym treadmill listed at roughly $9,000 to $14,000 at US dealers in November 2026, and a remanufactured one from about $2,500 to $4,000. Here is what each brand charges, where the light-commercial and used prices fall, and what delivery, service and leasing add.`,
@@ -130,7 +130,7 @@ export default {
             either, ask an authorised dealer and get the quote in writing with delivery, installation and
             warranty spelled out; the next section explains why that quote may differ from anything you
             see online. If you already own a Precor, our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> covers the faults club models
-            report.
+            report. For a Life Fitness, our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> covers nine fixes from its manuals, including for the Integrity.
           </p>`,
     },
     {

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Belt Jerking',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-12-02',
   socialProof: '1.9k',
   h1: ['Treadmill Belt Jerking,', 'Stuttering or Surging?'],
   standfirst:
@@ -219,7 +219,7 @@ export default {
             guide on
             <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">belt slipping and tracking</a>
             covers both together. On a Precor, a belt that hesitates with each step is a tension job for a
-            technician, as our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> notes.
+            technician, as our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> notes. If the belt never reaches the speed you set at all, rather than hesitating under load, our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a> sorts the usual causes, from speed caps to the motor board.
           </p>
           <p>
             One overlap worth flagging: a dry patch on the deck, rather than a uniformly dry deck,

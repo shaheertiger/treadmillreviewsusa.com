@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Life Fitness F3 Folding Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.2k',
   h1: ['Life Fitness F3', 'Folding Treadmill Review'],
   standfirst:
@@ -263,7 +263,7 @@ export default {
             sets out the general checks, and the owner&rsquo;s and assembly manuals are linked from the
             F3&rsquo;s page on Life Fitness&rsquo;s store. Because the warranty covers labour for only the first
             year, it is worth registering the treadmill on delivery and reporting any fault early, while a
-            technician visit is still covered.
+            technician visit is still covered. For the checks to try before you call, such as the E-Stop key, the circuit and belt tracking, see our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a>.
           </p>`,
     },
     {

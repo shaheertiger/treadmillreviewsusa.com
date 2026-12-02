@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-11-24',
-  modified: '2026-12-01',
+  modified: '2026-12-02',
   socialProof: '1.2k',
   h1: ['Peloton Tread Troubleshooting:', 'Power, Safety Key, Screen, Knobs and Belt'],
   standfirst:
@@ -152,7 +152,7 @@ export default {
             obvious: make sure the power switch on the base is on, and that the power cord is fully seated
             at both ends, in the wall and in the Tread. Cords get knocked loose when a Tread is moved or
             when the cord runs across a walkway. Peloton says not to use a power strip, power adapter or
-            extension cord.
+            extension cord. Voltage drop through a cord is also one reason a treadmill will not reach its set speed, as our guide to <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">a treadmill that won't speed up</a> explains.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Check the outlet</h3>
           <p>
