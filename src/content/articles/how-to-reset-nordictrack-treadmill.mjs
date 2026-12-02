@@ -1,15 +1,15 @@
 export default {
   slug: 'how-to-reset-nordictrack-treadmill',
-  title: 'How to Reset a NordicTrack Treadmill: 3 Resets, in Order',
+  title: 'NordicTrack Treadmill Reset Button and Pin: 3 Resets, in Order',
   description:
-    'To reset a NordicTrack treadmill, switch off and unplug for 1 minute, press in the reset breaker by the power switch, then restart the console. When to go further.',
+    'Reset a NordicTrack treadmill in 3 steps: unplug for 1 minute, press the reset button beside the power switch on the base, then try the console pinhole reset.',
   crumbLabel: 'How to Reset a NordicTrack Treadmill',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 2, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-02',
   socialProof: '1.9k',
   h1: ['How to Reset a', 'NordicTrack Treadmill'],
   standfirst:
@@ -18,7 +18,7 @@ export default {
     { label: 'Turn It On Properly', href: '#turn-it-on' },
     { label: 'Reset It', href: '#soft-reset' },
   ],
-  tags: ['how to reset nordictrack treadmill', 'how to turn on nordictrack treadmill', 'nordictrack reset button', 'nordictrack console reset', 'nordictrack treadmill troubleshooting'],
+  tags: ['how to reset nordictrack treadmill', 'how to turn on nordictrack treadmill', 'nordictrack reset button', 'nordictrack treadmill reset pin', 'nordictrack console reset', 'nordictrack treadmill troubleshooting'],
   stickyCta: { text: 'Reset It', link: '#soft-reset' },
   lead: `NordicTrack has sold a great many treadmills across several console generations, from
           simple LED displays to large iFIT touchscreens, and the exact buttons and menus differ
@@ -120,6 +120,51 @@ export default {
           </p>`,
     },
     {
+      id: 'reset-pin',
+      heading: 'The Reset Pin and the T 8.5 S Screen',
+      html: `<p>
+            Two different things get called a NordicTrack “reset button”. The first is the reset
+            button or breaker on the base, described above: on many models it sits beside the power
+            switch at the front of the base, near where the cord enters. On a T-series machine such as
+            the T 8.5 S or T 10, look there first, and use the parts diagram in your manual to confirm
+            where yours is. The second is a <strong>reset pin</strong>: a small pinhole on
+            some touchscreen consoles, pressed with a paperclip. That pinhole is not a quick restart.
+            NordicTrack describes it as a <strong>factory reset</strong> of the console.
+          </p>
+          <p>
+            According to NordicTrack's iFIT help article on performing a factory reset (updated 13 July
+            2022), the pinhole reset works only on consoles with firmware version 7.1 or later, which you can check in the
+            console's settings, and a machine with a USB or HDMI port is not compatible with it.
+            NordicTrack suggests two people and these steps:
+          </p>
+          <ol>
+            <li>Turn the machine off at the power switch.</li>
+            <li>Find the pinhole, usually on one side or the back of the console; the owner's manual shows it if you cannot.</li>
+            <li>Push a straightened paperclip into the pinhole and hold it down.</li>
+            <li>While it is held, the second person switches the power back on.</li>
+            <li>Remove the paperclip once the screen lights up.</li>
+          </ol>
+          <p>
+            The screen should show the iFIT logo with “system recovery: please wait” in blue text; if
+            that text does not appear, NordicTrack says to repeat the reset. It can take up to 30
+            minutes before the machine begins its onboarding, and if the boot screen stays up for
+            longer than 30 minutes the reset needs to be attempted again. Afterwards you reconnect to
+            Wi-Fi, choose units and a time zone, let the machine update its software and sign back in
+            to iFIT. Source: <a href="https://blog.nordictrack.com/learn/ifit-help-factory-reset-on-machine/" rel="noopener" target="_blank" class="text-[#0F62FE] font-medium">NordicTrack, iFIT Help: Performing a Factory Reset on Your Machine</a>.
+          </p>
+          <p>
+            <strong>Resetting a frozen T 8.5 S screen.</strong> Start with the soft reset below:
+            safety key out, power switch off, unplug for about a minute, then restart and let the
+            touchscreen boot fully. Most frozen screens recover there. Only if the freeze survives a
+            clean power cycle, check the firmware version in the console settings and look for a USB
+            or HDMI port on the console. If the firmware is version 7.1 or later and there is no such port,
+            the pinhole reset above applies; if not, contact NordicTrack or iFIT support with your
+            model and serial numbers rather than trying a sequence meant for another console. Either
+            way, a factory reset erases what is stored on the console, so read the
+            <a href="#factory-reset" class="text-[#0F62FE] font-medium">factory reset section</a> first.
+          </p>`,
+    },
+    {
       id: 'wont-turn-on',
       heading: 'If It Still Will Not Turn On',
       html: `          <p>
@@ -194,7 +239,9 @@ export default {
             <strong>We are deliberately not giving a menu path or button sequence here.</strong>
             The route differs between console generations and changes with software updates, and a
             wrong sequence on some consoles can put you into service menus you did not intend to
-            enter. Use the manual for your exact model, or NordicTrack's support pages and support
+            enter. The one procedure NordicTrack publishes in general form, the pinhole reset for
+            consoles on firmware 7.1 or later, is in the <a href="#reset-pin" class="text-[#0F62FE] font-medium">reset pin section</a> above.
+            For anything else, use the manual for your exact model, or NordicTrack's support pages and support
             team, who can identify your console from the model number.
           </p>
           <p>
@@ -409,6 +456,10 @@ export default {
     {
       q: 'Where is the reset button on a NordicTrack treadmill?',
       a: `On many NordicTrack treadmills it is a small button or circuit breaker beside the power switch at the front of the base, near where the cord enters. When tripped it usually stands slightly proud. Not every model is the same, so check the parts diagram in your manual if you cannot find it.`,
+    },
+    {
+      q: 'Where is the reset pin on a NordicTrack treadmill?',
+      a: `On touchscreen consoles that support it, the reset pinhole is usually on one side or the back of the console. NordicTrack's iFIT help article says it is a factory reset for consoles on firmware 7.1 or later without a USB or HDMI port: switch off, hold a paperclip in the pinhole while a second person switches the power back on, and release once the screen lights. It erases data stored on the console.`,
     },
     {
       q: 'How do you take apart a NordicTrack treadmill?',
