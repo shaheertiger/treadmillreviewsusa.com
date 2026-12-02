@@ -3260,6 +3260,13 @@ export const SECTIONS: Section[] = [
             url: '/life-fitness-treadmill-troubleshooting/',
           },
           {
+            title: "Treadmill Won't Speed Up",
+            description:
+              'Eight causes in check order: speed caps and modes, low voltage, belt drag, the speed sensor and the motor board.',
+            badge: 'Speed',
+            url: '/treadmill-wont-speed-up/',
+          },
+          {
             title: 'LifeSpan Treadmill Troubleshooting',
             description:
               'Intelli-Guard stops, Omni Hub UART errors, DC codes, belt and lube, from LifeSpan manuals.',
