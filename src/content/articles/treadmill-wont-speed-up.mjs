@@ -249,7 +249,9 @@ export default {
             minimum of 120 volts AC is required. The checklist says that if an extension cord is unavoidable it should be
             as short as possible and heavy duty, 16 gauge minimum, while the front of the same manual says not to use one
             unless it is 14 AWG or better with only one outlet on the end. Where a manual is inconsistent, follow the
-            stricter figure: 14 AWG is the thicker wire.
+            stricter figure: 14 AWG is the thicker wire. The manual&rsquo;s electrical page adds that if the voltage varies
+            by 10% or more, the treadmill&rsquo;s performance may be affected, and that such conditions are not covered
+            by the warranty; if you suspect low voltage, it says to contact your power company or a licensed electrician.
           </p>
           <p>
             Horizon&rsquo;s help-centre article on treadmill electrical requirements says most of its North American
@@ -353,9 +355,8 @@ export default {
       html: `          <p>
             <strong>Most home treadmills only know how fast the belt is moving because a small sensor counts a magnet
             going past.</strong> On many machines it is a reed switch or Hall sensor on a bracket by the front roller or
-            motor pulley, reading a magnet set into the pulley. Sole&rsquo;s own maintenance article describes its speed
-            sensor this way: a small magnetic sensor reading a magnet mounted on the front roller to track belt speed in
-            real time.
+            motor pulley, reading a magnet set into the pulley or roller. The exact type and position vary by model, so
+            the parts diagram in your manual is the place to find yours.
           </p>
           <p>
             The controller uses that signal to hold the speed you asked for. If the signal is weak, dirty or
