@@ -535,6 +535,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-zwift/',
           },
           {
+            title: 'Best Treadmills That Sync With Strava',
+            description:
+              'Seven treadmills whose apps send runs to Strava, $297 to $2,560 (2 Dec 2026), via iFIT, SOLE+, Peloton, Echelon, Zwift or Kinomap.',
+            badge: 'Strava',
+            url: '/best-treadmills-that-sync-with-strava/',
+          },
+          {
             title: 'Best Treadmills With Kinomap',
             description:
               'Six treadmills whose listings name Kinomap, from a $212 rehab walker to a 20% incline runner, and what “compatible” means.',

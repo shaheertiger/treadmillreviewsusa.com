@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "NordicTrack",
     category: "Best Treadmill That Syncs With Strava Overall",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=NordicTrack%20T%20Series%2010%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D7XGWMRD?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31wLaGglpFL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $989 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":989,"high":989},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "ProForm",
     category: "Cheapest Treadmill With Automatic Strava Sync",
     badge: "Best Value",
-    amazonUrl: "https://www.amazon.com/s?k=ProForm%20Carbon%20TL%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BS4CRS8C?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31yv4f1FxpL._SL500_.jpg","width":500,"height":488},
     reviewUrl: null,
     priceRange: "About $479 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":479,"high":479},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "SOLE",
     category: "Best Strava Treadmill Without a Subscription",
     badge: "No Subscription",
-    amazonUrl: "https://www.amazon.com/s?k=SOLE%20F80%20Folding%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H5KW26DW?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31VQF5L4-ML._SL500_.jpg","width":500,"height":333},
     reviewUrl: null,
     priceRange: "About $1,500 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":1500,"high":1500},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "Horizon Fitness",
     category: "Best Treadmill for Strava via Zwift or Kinomap",
     badge: "Best for Zwift",
-    amazonUrl: "https://www.amazon.com/s?k=Horizon%20Fitness%207.4%20AT%20Studio%20Series%20Smart%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B08JQQHR7R?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41wMaZFsNwL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $1,500 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":1500,"high":1500},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "Peloton",
     category: "Best Strava Treadmill for Live Classes",
     badge: "Best for Classes",
-    amazonUrl: "https://www.amazon.com/s?k=Peloton%20Tread+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FLQQ6Q4P?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31Z08HxiXYL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $2,560 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":2560,"high":2560},
@@ -148,9 +148,9 @@ const PRODUCTS = [
     brand: "Echelon",
     category: "Best Folding Treadmill With a Strava-Linked Class App",
     badge: "Most Compact Fold",
-    amazonUrl: "https://www.amazon.com/s?k=Echelon%20Stride%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B08BQS61MR?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41q-d1iPlwL._SL500_.jpg","width":461,"height":500},
     reviewUrl: null,
     priceRange: "About $1,300 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":1300,"high":1300},
@@ -374,9 +374,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 
       <figure class="ed-hero">
         <div class="ed-hero-collage">
-          <a href="#serenelife-kinomap-zwift"><img src="https://m.media-amazon.com/images/I/41zpGFc+5VL._SL500_.jpg" alt="SereneLife Foldable Treadmill with Handrail" width="500" height="500" decoding="async" /></a>
+          <a href="#nordictrack-t-series-10"><img src="https://m.media-amazon.com/images/I/31wLaGglpFL._SL500_.jpg" alt="NordicTrack T Series 10 Treadmill" width="500" height="500" decoding="async" /></a>
+          <a href="#proform-carbon-tl"><img src="https://m.media-amazon.com/images/I/31yv4f1FxpL._SL500_.jpg" alt="ProForm Carbon TL Treadmill" width="500" height="488" decoding="async" /></a>
+          <a href="#sole-f80"><img src="https://m.media-amazon.com/images/I/31VQF5L4-ML._SL500_.jpg" alt="SOLE F80 Folding Treadmill" width="500" height="333" decoding="async" /></a>
         </div>
-        <figcaption>SereneLife Foldable Treadmill with Handrail</figcaption>
+        <figcaption>NordicTrack T Series 10 Treadmill · ProForm Carbon TL Treadmill · SOLE F80 Folding Treadmill</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
