@@ -5,7 +5,7 @@ export default {
   slug: 'treadmill-wont-speed-up',
   title: "Treadmill Won't Speed Up: 8 Causes, From Speed Caps to the Motor",
   description:
-    "A treadmill that won't speed up is usually 1 of 4 things: a speed cap or mode, low voltage, a dry or tight belt, or a sensor or board fault. Check in that order.",
+    "A treadmill that won't speed up is usually 1 of 4 things: a speed cap or mode, low voltage, a dry or tight belt, or a sensor or board fault. Check in order.",
   crumbLabel: "Treadmill Won't Speed Up",
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',

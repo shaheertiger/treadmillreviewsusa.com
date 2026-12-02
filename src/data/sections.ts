@@ -577,6 +577,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads-with-vibration/',
           },
           {
+            title: 'Best Pink Walking Pads',
+            description:
+              'Eight pink walking pads from $59.90 compared by speed, incline, capacity and size.',
+            badge: 'Pink',
+            url: '/best-pink-walking-pads/',
+          },
+          {
             title: 'Best 3 HP Treadmills',
             description:
               'Seven picks, each labelled continuous, peak or unstated for its 3 HP rating.',
@@ -899,6 +906,13 @@ export const SECTIONS: Section[] = [
               'Fold-flat pads $127 to $600, full-size folders $238 to $1,100, premium $1,199 to $2,700 (1 Dec 2026).',
             badge: 'Folding',
             url: '/how-much-does-a-folding-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a Manual Treadmill Cost?',
+            description:
+              'Flat folding walkers $50 to $257; curved manual treadmills $800 to $10,195 (2 Dec 2026).',
+            badge: 'Manual',
+            url: '/how-much-does-a-manual-treadmill-cost/',
           },
           {
             title: 'How Much Does a Bowflex Treadmill Cost?',
@@ -3237,6 +3251,13 @@ export const SECTIONS: Section[] = [
               '27 error codes from three Yesoul manuals, plus safety key, remote, belt and warranty fixes.',
             badge: 'Yesoul',
             url: '/yesoul-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Life Fitness Treadmill Troubleshooting',
+            description:
+              'Nine manual-backed fixes: E-Stop key, circuit, belt tracking, Energy Saver and incline calibration.',
+            badge: 'Life Fitness',
+            url: '/life-fitness-treadmill-troubleshooting/',
           },
           {
             title: 'LifeSpan Treadmill Troubleshooting',

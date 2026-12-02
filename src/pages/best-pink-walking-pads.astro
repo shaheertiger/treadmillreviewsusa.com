@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "WELLFIT",
     category: "Best Pink Walking Pad for Most People",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=WELLFIT%20Pink%20Walking%20Pad%20With%2010%25%20Incline%20and%20Handle%20Bar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DDKHWLLN?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/414foEH58bL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $200 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":200,"high":200},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "Cardirun",
     category: "Best-Value Pink Walking Pad With a Handlebar",
     badge: "Best Value",
-    amazonUrl: "https://www.amazon.com/s?k=Cardirun%20Pink%20Walking%20Pad%20With%2010%25%20Incline%20%26%20Handle%20Bar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FT38T6Q8?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41fC96LrMvL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $160 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":160,"high":160},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "FUNMILY",
     category: "Cheapest Pink Walking Pad",
     badge: "Cheapest",
-    amazonUrl: "https://www.amazon.com/s?k=FUNMILY%203-in-1%20Walking%20Pad%20(Pink)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GTZM3M59?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31rNLl4uQbL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $60 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":60,"high":60},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "beachey",
     category: "Pink Walking Pad With the Widest Belt",
     badge: "Widest Belt",
-    amazonUrl: "https://www.amazon.com/s?k=beachey%20Pink%20Under%20Desk%20Treadmill%20(17%20x%2040%20in.)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D3WCWLFF?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41Srdba88SL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $69 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":69,"high":69},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "FLIMDER",
     category: "Light, Slim Pink Walking Pad",
     badge: "Light and Slim",
-    amazonUrl: "https://www.amazon.com/s?k=FLIMDER%20Walking%20Pad%20(Pink)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H1V56KVZ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41qSOrKoaTL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $130 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":130,"high":130},
@@ -175,9 +175,9 @@ const PRODUCTS = [
     brand: "ANCHEER",
     category: "Pink Walking Pad With a Built-In Desk",
     badge: "With Desk Tabletop",
-    amazonUrl: "https://www.amazon.com/s?k=ANCHEER%20Pink%20Walking%20Pad%20With%20Desk%20Tabletop%20(5%25%20Incline)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GWC8K9WW?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41E8hrHqKlL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $154 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":154,"high":154},
@@ -202,9 +202,9 @@ const PRODUCTS = [
     brand: "HOMEFITNESSCODE",
     category: "Pink Walking Pad With the Longest Stated Warranty",
     badge: "Longest Warranty",
-    amazonUrl: "https://www.amazon.com/s?k=HOMEFITNESSCODE%203-in-1%20Pink%20Walking%20Pad%20(8%25%20Incline)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FQBYVFQ6?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41tscc-EjBL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $122 (Amazon, 2 Dec 2026)",
     priceBounds: {"low":122,"high":122},
@@ -391,9 +391,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 
       <figure class="ed-hero">
         <div class="ed-hero-collage">
-          <a href="#ancheer-pink-vibration"><img src="https://m.media-amazon.com/images/I/41amtp5XsYL._SL500_.jpg" alt="ANCHEER Pink Walking Pad With Vibration Plate" width="500" height="500" decoding="async" /></a>
+          <a href="#wellfit-pink-10-incline-handle-bar"><img src="https://m.media-amazon.com/images/I/414foEH58bL._SL500_.jpg" alt="WELLFIT Pink Walking Pad With 10% Incline and Handle Bar" width="500" height="500" decoding="async" /></a>
+          <a href="#cardirun-pink-10-incline-handle-bar"><img src="https://m.media-amazon.com/images/I/41fC96LrMvL._SL500_.jpg" alt="Cardirun Pink Walking Pad With 10% Incline &amp; Handle Bar" width="500" height="500" decoding="async" /></a>
+          <a href="#funmily-3-in-1-pink"><img src="https://m.media-amazon.com/images/I/31rNLl4uQbL._SL500_.jpg" alt="FUNMILY 3-in-1 Walking Pad (Pink)" width="500" height="500" decoding="async" /></a>
         </div>
-        <figcaption>ANCHEER Pink Walking Pad With Vibration Plate</figcaption>
+        <figcaption>WELLFIT Pink Walking Pad With 10% Incline and Handle Bar · Cardirun Pink Walking Pad With 10% Incline &amp; Handle Bar · FUNMILY 3-in-1 Walking Pad (Pink)</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
