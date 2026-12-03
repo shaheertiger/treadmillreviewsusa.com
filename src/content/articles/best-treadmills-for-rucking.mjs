@@ -295,8 +295,8 @@ export default {
       id: 'deck-size',
       heading: 'Deck Length and Width for a Loaded Stride',
       html: `          <p>
-            A pack changes how you walk. It tends to push your stride forward and widen your stance a little, and on a
-            moving belt you have no room to recover a misstep the way you would on a road. That is why deck size
+            A pack changes your balance, and on a moving belt you have less room to recover a misstep than you would
+            on a road. That is why deck size
             matters more for rucking than its walking pace suggests.
           </p>
           <ul>
@@ -320,8 +320,8 @@ export default {
       heading: 'Walking-Speed Control and Hands-Free Walking',
       navLabel: 'Speed control and handrails',
       html: `          <p>
-            Rucking lives between about 2.5 and 4 mph for most people, so a treadmill's top speed is almost
-            irrelevant and its control at the bottom of the range is what you use. Three things help.
+            Rucking is walking, and GORUCK's suggested first-ruck pace of 20 minutes per mile is 3 mph, so a
+            treadmill's top speed is almost irrelevant and its control at the bottom of the range is what you use. Three things help.
           </p>
           <ul>
             <li><strong>A low starting speed.</strong> The Sunny starts at 0.3 mph, the Horizons and SOLE at 0.5 mph and the BORGUSI at 0.6 mph. The WELLFIT starts at 1.0 mph, which matters only if you want a very slow warm-up under load.</li>
@@ -580,7 +580,7 @@ export default {
       bottomLine:
         'For lighter ruckers who want steep grades on a full-size belt under $1,000. Check your loaded weight against 300 lb first.',
       description:
-        "The THERUN 20% Auto Incline Treadmill gives lighter ruckers the steepest grade on a full-size belt under $1,000. Its Amazon listing describes an automatic incline up to 20%, about 11.3 degrees, a 55 by 20-inch running belt that it says comfortably supports users up to 300 lbs and runners up to 6 feet 3 inches, speeds up to 12 mph from a 3.5 HP motor with dual-layer shock absorption, and an LCD console with a cooling fan, wireless charging, Bluetooth speakers and cup holders. It connects to Zwift, FitShow and Kinomap, and side LED lights change color with pace: green from 0.5 to 4 mph, which is where a rucker will spend nearly all their time. The listing's claim that 20% engages 30% more muscles than 15% models is the seller's and is not repeated here as a fact. For rucking, the 300 lb rating is the catch: a 225 lb rucker with a 45 lb pack and boots is already close to it. The listing states no warranty term, folded dimensions or machine weight. Amazon showed $799.99 on 3 December 2026.",
+        "The THERUN 20% Auto Incline Treadmill gives lighter ruckers the steepest grade on a full-size belt under $1,000. Its Amazon listing describes an automatic incline up to 20%, about 11.3 degrees, a 55 by 20-inch running belt that it says comfortably supports users up to 300 lbs and runners up to 6 feet 3 inches, speeds up to 12 mph from a 3.5 HP motor with dual-layer shock absorption, and an LCD console with a cooling fan, wireless charging, Bluetooth speakers and cup holders. It connects to Zwift, FitShow and Kinomap, and side LED lights change color with pace: green from 0.5 to 4 mph, which is where a rucker will spend nearly all their time. The listing's claim that 20% engages 30% more muscles than 15% models is the seller's and is not repeated here as a fact. For rucking, the 300 lb rating is the catch: a 225 lb rucker with a 45 lb pack puts 270 lb on the deck before boots, 30 lb under the rating. The listing states no warranty term, folded dimensions or machine weight. Amazon showed $799.99 on 3 December 2026.",
     },
     {
       id: 'sunny-commercial-ultimate-incline-decline',
@@ -629,7 +629,7 @@ export default {
     },
     {
       q: 'Can you ruck on a walking pad?',
-      a: `Some walking pads list 300 to 400 lb ratings, but most have belts around 15 to 18 inches wide and 40 inches long, which is cramped for a loaded stride, and many have low handlebars or none. For regular rucking, a full-size treadmill with a 20-inch-wide deck is the safer choice. If you do use a pad, count the pack toward its rating like any other treadmill.`,
+      a: `Some walking pads list 350 to 400 lb ratings, but their belts are often narrow and short: the CURSOR 32% Incline Treadmill, for example, lists a 38.6 by 15.4-inch belt, which is cramped for a loaded stride. For regular rucking, a full-size treadmill with a 20-inch-wide deck is the safer choice. If you do use a pad, count the pack toward its rating like any other treadmill.`,
     },
     {
       q: 'Should I wear boots to ruck on a treadmill?',
@@ -642,7 +642,7 @@ export default {
   mistakes: [
     {
       title: 'Leaving the pack out of the weight rating',
-      body: 'A 230 lb rucker with a 45 lb pack and boots puts about 280 lb on the deck. On a 300 lb machine that leaves almost nothing to progress. Weigh yourself wearing the loaded pack and buy for the load you are working toward.',
+      body: 'A 230 lb rucker with a 45 lb pack puts 275 lb on the deck before boots. On a 300 lb machine that leaves almost nothing to progress. Weigh yourself wearing the loaded pack and buy for the load you are working toward.',
     },
     {
       title: 'Comparing peak horsepower figures',

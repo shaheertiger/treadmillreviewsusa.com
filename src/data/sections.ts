@@ -801,6 +801,13 @@ export const SECTIONS: Section[] = [
             url: '/best-incline-treadmills-under-1000/',
           },
           {
+            title: 'Best Treadmills for Rucking',
+            description:
+              'Seven treadmills rated 300 to 500 lb with real incline for walking with a weighted pack (3 Dec 2026 prices).',
+            badge: 'Rucking',
+            url: '/best-treadmills-for-rucking/',
+          },
+          {
             title: "Best Treadmills Under $200",
             description: "Walking pads, 2-in-1s and a manual treadmill under $200, and why nothing at this price is for running.",
             badge: "Under $200",
