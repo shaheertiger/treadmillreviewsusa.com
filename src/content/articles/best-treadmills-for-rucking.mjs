@@ -42,8 +42,8 @@ export default {
           <ul>
             <li><strong>Best overall:</strong> <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium">Horizon 7.4 AT</a>, $1,499.99, the only pick whose listing states a continuous-duty motor rating, plus a 500 lb thrust incline motor and a lifetime frame and motor warranty from Horizon.</li>
             <li><strong>Best with a touchscreen:</strong> SOLE F83, $1,699.99, with the same 350 lb rating and 22 by 60-inch deck, incline quick keys at 0, 5, 10 and 15, and a lifetime frame and motor warranty.</li>
-            <li><strong>Highest capacity:</strong> WELLFIT 15% Auto Incline Treadmill, $849.99, rated for 500 lb per its listing, which leaves the most room for a heavy pack.</li>
-            <li><strong>Best value from a major brand:</strong> <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium">Horizon T202</a>, $799.99, 325 lb, 12% incline and a 20 by 60-inch deck.</li>
+            <li><strong>Highest capacity:</strong> <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> 15% Auto Incline Treadmill, $849.99, rated for 500 lb per its listing, which leaves the most room for a heavy pack.</li>
+            <li><strong>Best value from a major brand:</strong> <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium">Horizon T202</a>, $799.99, 325 lb, <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% incline</a> and a 20 by 60-inch deck.</li>
             <li><strong>Steepest climb:</strong> Sunny Health &amp; Fitness Commercial Level Ultimate Incline Decline Treadmill, $2,999.99, from -5% to 50% at walking speeds, rated for 330 lb by Sunny.</li>
           </ul>
           <p>
