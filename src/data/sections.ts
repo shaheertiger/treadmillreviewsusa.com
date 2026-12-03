@@ -522,6 +522,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-with-bluetooth-speakers/',
           },
           {
+            title: 'Best Treadmills With USB Charging Ports',
+            description:
+              'Eight treadmills whose maker or listing states a USB charging port, $249.99 to $1,299.99 (3 Dec 2026).',
+            badge: 'USB',
+            url: '/best-treadmills-with-usb-charging/',
+          },
+          {
             title: "Best iFIT Treadmills",
             description: "Six NordicTrack and ProForm treadmills with iFIT, and which membership each one needs.",
             badge: "iFIT",
