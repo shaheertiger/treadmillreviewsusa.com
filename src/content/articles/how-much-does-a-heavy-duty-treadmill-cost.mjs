@@ -113,9 +113,9 @@ export default {
               <tr><td class="${td}">BowFlex T6</td><td class="${td}">$899 (BowFlex, $400 off to 5 Dec)</td><td class="${td}">325 lb</td><td class="${td}">20 x 60 in.</td><td class="${td}">No subscription required, per BowFlex</td></tr>
               <tr><td class="${td}">Sole F50</td><td class="${td}">$899.99 (Sole and Amazon)</td><td class="${td}">300 lb</td><td class="${td}">20 x 55 in., 18 mm</td><td class="${td}">Brushless motor; lifetime frame and motor warranty</td></tr>
               <tr><td class="${td}">Sunny Auto Incline/Decline, Flex Shock</td><td class="${td}">$999.99 (Amazon)</td><td class="${td}">300 lb</td><td class="${td}">20 x 55 in.</td><td class="${td}">4 HP peak, &minus;5% to 12%, 12 mph</td></tr>
-              <tr><td class="${td}">Horizon 7.0 AT</td><td class="${td}">$1,099 (Horizon)</td><td class="${td}">325 lb</td><td class="${td}">20 x 60 in.</td><td class="${td}">3-zone cushioned deck, folding</td></tr>
+              <tr><td class="${td}">Horizon 7.0 AT</td><td class="${td}">$1,099 (Horizon)</td><td class="${td}">325 lb</td><td class="${td}">20 x 60 in.</td><td class="${td}">3-zone cushioned deck, Quick Dial controls</td></tr>
               <tr><td class="${td}">Sole F63</td><td class="${td}">$1,099.99 (Sole)</td><td class="${td}">325 lb</td><td class="${td}">20 x 60 in., 18 mm</td><td class="${td}">Kick-release fold with hydraulic assist</td></tr>
-              <tr><td class="${td}">Echelon Stride</td><td class="${td}">$1,299.99 (Amazon)</td><td class="${td}">300 lb</td><td class="${td}">Not stated in title</td><td class="${td}">Auto-fold, motorized incline</td></tr>
+              <tr><td class="${td}">Echelon Stride</td><td class="${td}">$1,299.99 (Amazon)</td><td class="${td}">300 lb</td><td class="${td}">Not stated in title</td><td class="${td}">Foldable, motorized incline (title)</td></tr>
               <tr><td class="${td}">Body-Solid Endurance T50 rehab walker</td><td class="${td}">$1,385 (Amazon)</td><td class="${td}">310 lb</td><td class="${td}">18.9 x 53 in.</td><td class="${td}">1.5 HP, 0.1&ndash;5 mph, 162 lb unit, lifetime frame warranty</td></tr>
               <tr><td class="${td}">Peloton Tread</td><td class="${td}">$2,560 (Amazon)</td><td class="${td}">300 lb</td><td class="${td}">59 in. running space</td><td class="${td}">24 in. swivel screen; users 4 ft 11 in. to 6 ft 4 in.</td></tr>
               <tr><td class="${td}">Niceday TM3 &ldquo;Commercial Series&rdquo;</td><td class="${td}">$2,699.99 (Amazon)</td><td class="${td}">330 lb</td><td class="${td}">20 x 60 in., 20 mm</td><td class="${td}">4.0 HP brushless, 2 yr parts and 1 yr labor</td></tr>
@@ -141,18 +141,18 @@ export default {
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Model</th><th class="${th}">Price</th><th class="${th}">Max user</th><th class="${th}">Deck</th><th class="${th}">Motor, as stated</th></tr></thead>
             <tbody>
-              <tr><td class="${td}">MERACH 15/18% Auto Incline</td><td class="${td}">$499.99 (Amazon)</td><td class="${td}">350 lb</td><td class="${td}">18 x 47 in. (55 in. version)</td><td class="${td}">3.5 HP max, brushless; 122 lb unit</td></tr>
+              <tr><td class="${td}">MERACH 15/18% Auto Incline</td><td class="${td}">$499.99 (Amazon)</td><td class="${td}">350 lb</td><td class="${td}">18 x 47 or 19 x 55 in. by version</td><td class="${td}">3.5 HP max, brushless; 122 lb unit</td></tr>
               <tr><td class="${td}">BORGUSI 15% Auto Incline</td><td class="${td}">$633.99 (Amazon)</td><td class="${td}">350 lb</td><td class="${td}">20 x 50 in.</td><td class="${td}">3.5 HP</td></tr>
               <tr><td class="${td}">Sole F65</td><td class="${td}">$1,199.99 (Sole and Amazon)</td><td class="${td}">350 lb</td><td class="${td}">20 x 60 in., 18 mm</td><td class="${td}">3.25 HP brushless</td></tr>
               <tr><td class="${td}">BowFlex T9</td><td class="${td}">$1,399 (BowFlex, $400 off to 5 Dec)</td><td class="${td}">350 lb</td><td class="${td}">22 x 60 in.</td><td class="${td}">Not given on the listing page</td></tr>
               <tr><td class="${td}">Horizon 7.4 AT</td><td class="${td}">$1,499.99 (Amazon); $1,799 (Horizon)</td><td class="${td}">350 lb</td><td class="${td}">22 x 60 in.</td><td class="${td}">3.5 CHP, &ldquo;continuous-duty&rdquo;</td></tr>
-              <tr><td class="${td}">Sole F80</td><td class="${td}">$1,499.99 (Sole)</td><td class="${td}">350 lb</td><td class="${td}">20 x 60 in.</td><td class="${td}">Brushless; 223 lb unit</td></tr>
+              <tr><td class="${td}">Sole F80</td><td class="${td}">$1,499.99 (Sole)</td><td class="${td}">350 lb</td><td class="${td}">Not given in store text</td><td class="${td}">Brushless; 223 lb unit</td></tr>
               <tr><td class="${td}">Sole F83</td><td class="${td}">$1,699.99 (Sole and Amazon)</td><td class="${td}">350 lb</td><td class="${td}">22 x 60 in.</td><td class="${td}">3.5 HP</td></tr>
               <tr><td class="${td}">BowFlex T16</td><td class="${td}">$1,899 (BowFlex, to 5 Dec); $2,150 (Amazon)</td><td class="${td}">375 lb</td><td class="${td}">22 x 60 in.</td><td class="${td}">3.5 HP</td></tr>
               <tr><td class="${td}">Horizon 7.8 AT</td><td class="${td}">$1,999 (Horizon)</td><td class="${td}">375 lb</td><td class="${td}">22 x 60 in.</td><td class="${td}">Not given on the store listing</td></tr>
               <tr><td class="${td}">Sole F85</td><td class="${td}">$1,999.99 (Sole)</td><td class="${td}">350 lb</td><td class="${td}">22 x 60 in., 18 mm</td><td class="${td}">3.5 HP; 250 lb unit</td></tr>
               <tr><td class="${td}">Spirit XT285</td><td class="${td}">$2,299 (Amazon); $2,599 (Spirit)</td><td class="${td}">350 lb (Spirit)</td><td class="${td}">20 x 60 in., 1 in. thick</td><td class="${td}">3.25 HP per Spirit; 3.0 HP per Amazon</td></tr>
-              <tr><td class="${td}">Spirit XT385</td><td class="${td}">$2,399 (Amazon); $2,699.99 (Spirit)</td><td class="${td}">375 lb (Spirit)</td><td class="${td}">22 x 60 in., 1 in. thick</td><td class="${td}">3.5 HP; 286.6 lb unit</td></tr>
+              <tr><td class="${td}">Spirit XT385</td><td class="${td}">$2,399 (Amazon); $2,699.99 (Spirit, out of stock)</td><td class="${td}">375 lb (Spirit)</td><td class="${td}">22 x 60 in., 1 in. thick</td><td class="${td}">3.5 HP; 286.6 lb unit</td></tr>
               <tr><td class="${td}">3G Cardio Pro Runner X</td><td class="${td}">$2,399 (Amazon and 3G)</td><td class="${td}">350 lb</td><td class="${td}">20.5 x 58 in.</td><td class="${td}">3.0 HP; 216 lb unit, 6.5 in. step-up</td></tr>
               <tr><td class="${td}">Sole F89</td><td class="${td}">$2,699.99 (Sole)</td><td class="${td}">375 lb</td><td class="${td}">22 x 60 in., 18 mm</td><td class="${td}">3.75 HP</td></tr>
             </tbody>
@@ -162,7 +162,7 @@ export default {
             F85 ($1,999.99) share a 3.5 HP motor, a 22 x 60-inch deck and a 350 lb rating, and the $300 difference is the
             15.6-inch touchscreen against a 10.1-inch one. The step from 350 to 375 lb costs less than you might think when a
             sale is on: BowFlex&rsquo;s T16 at 375 lb was $1,899 on its own store, $500 more than the 350 lb T9. One outlier
-            sits far above the tier: the non-motorized AssaultRunner was $5,999.99 on Amazon with a 350 lb maximum user weight,
+            sits far above the tier: the AssaultRunner, a curved manual treadmill, was $5,999.99 on Amazon with a 350 lb maximum user weight,
             which makes it the most expensive 350 lb treadmill we found. Brand-by-brand prices are in our
             <a href="/how-much-does-a-sole-treadmill-cost/" class="${lk}">Sole</a>,
             <a href="/how-much-does-a-horizon-treadmill-cost/" class="${lk}">Horizon</a> and
@@ -191,7 +191,7 @@ export default {
               <tr><td class="${td}">WELLFIT 15% Auto Incline, 4.0HP</td><td class="${td}">$599.99 (Amazon)</td><td class="${td}">400 lb</td><td class="${td}">18 x 43 in.</td><td class="${td}">4.0 HP <em>peak</em>, 1.0&ndash;8.7 mph</td></tr>
               <tr><td class="${td}">BORGUSI Heavy Duty</td><td class="${td}">$849.99 (Amazon)</td><td class="${td}">400 lb</td><td class="${td}">18.9 x 51.2 in.</td><td class="${td}">4.0 HP brushless, 12 mph</td></tr>
               <tr><td class="${td}"><strong>Spirit XT485</strong></td><td class="${td}">$2,649 (Amazon); $2,949.99 (Spirit)</td><td class="${td}">425 lb</td><td class="${td}">22 x 60 in., 1 in. deck</td><td class="${td}">4.0 HP, 12 mph; 288.8 lb unit</td></tr>
-              <tr><td class="${td}"><strong>Spirit XT685</strong> (non-folding)</td><td class="${td}">$2,899 (Amazon); $3,199.99 (Spirit, out of stock)</td><td class="${td}">425 lb</td><td class="${td}">22 x 60 in., waxed deck</td><td class="${td}">4.0 HP, 3 in. rollers; 277.8 lb unit</td></tr>
+              <tr><td class="${td}"><strong>Spirit XT685</strong> (no folding frame listed)</td><td class="${td}">$2,899 (Amazon); $3,199.99 (Spirit, out of stock)</td><td class="${td}">425 lb</td><td class="${td}">22 x 60 in., waxed deck</td><td class="${td}">4.0 HP, 3 in. rollers; 277.8 lb unit</td></tr>
               <tr><td class="${td}"><strong>Sole TT8</strong> (non-folding)</td><td class="${td}">$2,899.99 (Sole, sold out)</td><td class="${td}">400 lb</td><td class="${td}">22 x 60 in., 25 mm reversible</td><td class="${td}">4.0 HP, &minus;6 to 15 levels; 319 lb net</td></tr>
               <tr><td class="${td}"><strong>Sole ST90</strong> slat belt</td><td class="${td}">$3,799.99 (Amazon)</td><td class="${td}">400 lb</td><td class="${td}">20 x 60 in. slat belt</td><td class="${td}">12 mph, 15 levels; 15.6 in. screen</td></tr>
               <tr><td class="${td}"><strong>3G Cardio Elite Runner X</strong></td><td class="${td}">$4,250 (Amazon and 3G)</td><td class="${td}">400 lb</td><td class="${td}">22 x 62 in.</td><td class="${td}">4.0 HP &ldquo;club-rated&rdquo;; 386 lb unit</td></tr>
@@ -211,8 +211,9 @@ export default {
       heading: '500 lb and Up: Mostly Amazon Brands, $750 to $3,000',
       html: `          <p>
             Ratings of 500 lb and above come almost entirely from Amazon brands, plus one Landice and one 600 lb machine
-            that calls itself commercial. None of the five established treadmill brands we checked (Sole, Horizon, BowFlex,
-            Spirit, 3G Cardio) listed a home treadmill above 425 lb on 3 December.
+            that calls itself commercial. Apart from Spirit&rsquo;s commercial CT800 at 450 lb, none of the five established
+            treadmill brands we checked (Sole, Horizon, BowFlex, Spirit, 3G Cardio) listed a treadmill above 425 lb on
+            3 December.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Model</th><th class="${th}">Price (Amazon)</th><th class="${th}">Max user</th><th class="${th}">Belt / deck</th><th class="${th}">Other figures stated</th></tr></thead>
@@ -290,14 +291,14 @@ export default {
               <tr><td class="${td}">Spirit XT285</td><td class="${td}">$2,599 (Spirit)</td><td class="${td}">350 lb</td><td class="${td}">3.25 HP</td><td class="${td}">2.5 / 2 in.</td><td class="${td}">1 in.</td><td class="${td}">Yes</td></tr>
               <tr><td class="${td}">Spirit XT385</td><td class="${td}">$2,699.99 (Spirit)</td><td class="${td}">375 lb</td><td class="${td}">3.5 HP</td><td class="${td}">2.5 / 2.5 in.</td><td class="${td}">1 in.</td><td class="${td}">Yes</td></tr>
               <tr><td class="${td}">Spirit XT485</td><td class="${td}">$2,949.99 (Spirit)</td><td class="${td}">425 lb</td><td class="${td}">4.0 HP</td><td class="${td}">2.5 / 2.5 in.</td><td class="${td}">1 in.</td><td class="${td}">Yes</td></tr>
-              <tr><td class="${td}">Spirit XT685</td><td class="${td}">$3,199.99 (Spirit)</td><td class="${td}">425 lb</td><td class="${td}">4.0 HP</td><td class="${td}">3 / 3 in.</td><td class="${td}">1 in., waxed</td><td class="${td}">No</td></tr>
-              <tr><td class="${td}">Spirit CT800 (commercial)</td><td class="${td}">No price shown</td><td class="${td}">450 lb</td><td class="${td}">4.0 HP DC</td><td class="${td}">3 in.</td><td class="${td}">1 in.</td><td class="${td}">No</td></tr>
+              <tr><td class="${td}">Spirit XT685</td><td class="${td}">$3,199.99 (Spirit)</td><td class="${td}">425 lb</td><td class="${td}">4.0 HP</td><td class="${td}">3 / 3 in.</td><td class="${td}">1 in., waxed</td><td class="${td}">Not listed</td></tr>
+              <tr><td class="${td}">Spirit CT800 (commercial)</td><td class="${td}">No price shown</td><td class="${td}">450 lb</td><td class="${td}">4.0 HP DC</td><td class="${td}">3 in.</td><td class="${td}">1 in.</td><td class="${td}">Not listed</td></tr>
             </tbody>
           </table></div>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">1. Motor size and how it is rated</h3>
           <p>
-            Every step up Sole&rsquo;s and Spirit&rsquo;s ranges adds motor: 3.25 HP at 350 lb, 3.5 to 3.75 HP at 375 lb, 4.0 HP
-            at 400 to 450 lb. A heavier user loads the motor more at every speed, which is why makers pair the biggest motors
+            Motor size climbs with the rating in both ranges: 3.25 HP on the 350 lb Sole F65 and Spirit XT285, 3.5 to 3.75 HP
+            on the 375 lb Spirit XT385 and Sole F89, and 4.0 HP on every model rated 400 to 450 lb. A heavier user loads the motor more at every speed, which is why makers pair the biggest motors
             with the highest ratings. What a bigger number does not tell you is how it was measured. BowFlex&rsquo;s Treadmill 10
             listing is unusually frank: it says the motor is 2.5 HP capable but runs at about 1.9 HP because of the amperage
             available from a home outlet. Our <a href="/treadmill-horsepower-guide/" class="${lk}">horsepower guide</a> covers
@@ -314,20 +315,20 @@ export default {
           <p>
             Sole&rsquo;s folding F series uses an 18 mm deck; the non-folding TT8 a 25 mm deck that is waxed (Sole says no
             lubrication is needed) and can be flipped. Spirit uses a 1-inch deck across the XT range and a 2-ply belt from the
-            XT385 up. A thicker, reversible deck costs more to make but doubles the running surface you get before replacement.
+            XT385 up. A thicker, reversible deck costs more to make but gives a second side to run on before it needs replacing.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">4. Frame steel and the fold</h3>
           <p>
             The 400 lb-plus machines are heavy: Spirit lists the XT485 at 288.8 lb and the CT800 at 379 lb, Sole the TT8 at
-            319 lb net, and 3G the Elite Runner X at 386 lb. The two non-folding models in Sole&rsquo;s and Spirit&rsquo;s tables
-            carry the biggest rollers and, at Sole, the highest rating; Sole&rsquo;s own comparison lists the folding F85 at
-            350 lb and the non-folding TT8 at 400 lb. Our
+            319 lb net, and 3G the Elite Runner X at 386 lb. The 3-inch rollers appear only on the models whose specs list
+            no folding frame (Sole TT8, Spirit XT685, Spirit CT800), and Sole&rsquo;s own comparison lists the folding F85 at
+            350 lb against the non-folding TT8 at 400 lb. Our
             <a href="/folding-vs-non-folding-treadmill/" class="${lk}">folding vs non-folding</a> guide weighs that trade.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">5. The warranty and the commercial rating</h3>
           <p>
-            A light-commercial warranty is a sign of a heavier build, because the maker expects the machine to survive
-            hotel and apartment-gym use. Spirit gives the XT685 both: a residential warranty of lifetime frame, motor and deck
+            A light-commercial warranty is a useful sign of build, because it means the maker will cover the machine in
+            settings such as hotel and apartment gyms. Spirit gives the XT685 both: a residential warranty of lifetime frame, motor and deck
             with 10 years parts and 1 year labor, and a light-commercial warranty (lifetime frame, 5 years motor, 3 years deck
             and parts, 1 year labor). The CT800 adds 2 years labor at home. Our
             <a href="/treadmill-warranty-guide/" class="${lk}">treadmill warranty guide</a> explains which terms matter.
@@ -344,7 +345,7 @@ export default {
             <thead><tr><th class="${th}">Model</th><th class="${th}">Amazon</th><th class="${th}">Maker&rsquo;s store</th><th class="${th}">Cheaper</th></tr></thead>
             <tbody>
               <tr><td class="${td}">Spirit XT285</td><td class="${td}">$2,299</td><td class="${td}">$2,599</td><td class="${td}">Amazon by $300</td></tr>
-              <tr><td class="${td}">Spirit XT385</td><td class="${td}">$2,399</td><td class="${td}">$2,699.99</td><td class="${td}">Amazon by $300.99</td></tr>
+              <tr><td class="${td}">Spirit XT385</td><td class="${td}">$2,399</td><td class="${td}">$2,699.99 (out of stock)</td><td class="${td}">Amazon by $300.99</td></tr>
               <tr><td class="${td}">Spirit XT485</td><td class="${td}">$2,649</td><td class="${td}">$2,949.99</td><td class="${td}">Amazon by $300.99</td></tr>
               <tr><td class="${td}">Spirit XT685</td><td class="${td}">$2,899</td><td class="${td}">$3,199.99 (out of stock)</td><td class="${td}">Amazon by $300.99</td></tr>
               <tr><td class="${td}">Horizon 7.4 AT</td><td class="${td}">$1,499.99</td><td class="${td}">$1,799 (compare at $2,399)</td><td class="${td}">Amazon by $299.01</td></tr>
@@ -383,7 +384,7 @@ export default {
           </table></div>
           <p>
             Budget about $50 to $100 for curbside delivery of an established-brand machine you assemble yourself, and about
-            $450 for Sole&rsquo;s in-room delivery with assembly on top of its $99.99 curbside charge. Two people are the minimum
+            $450 in total for Sole&rsquo;s in-room delivery with assembly on a 400 lb TT8 ($99.99 curbside plus $350). Two people are the minimum
             for moving a 300 lb-plus box; Peloton&rsquo;s listing warns that its treadmill is &ldquo;extremely heavy&rdquo; and
             to use lifting aids. Our <a href="/treadmill-delivery-guide/" class="${lk}">treadmill delivery guide</a> explains
             curbside, room of choice and white-glove service, and our
@@ -396,7 +397,7 @@ export default {
       html: `          <p>
             Our <a href="/treadmill-electricity-usage/" class="${lk}">treadmill electricity guide</a> puts a home treadmill at
             roughly 300 to 900 watts in use. At the US average of about 17 cents per kWh, 45 minutes a day at 750 watts comes to
-            about $2.87 a month. Spirit specifies a 110 V, 15 A circuit for its XT range and 120 V, 15 A for the CT800, so
+            about $2.87 a month. Spirit lists power as 110V/15A for its XT range and 120V/15A for the CT800, so
             check the outlet before delivery rather than paying an electrician afterwards.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
@@ -443,8 +444,8 @@ export default {
           <p>
             NordicTrack&rsquo;s Commercial listings say the machines work out of the box, with an iFIT Pro membership at $39 a
             month to unlock guided workouts and auto-adjusting speed and incline. Sole says SOLE+ has no monthly subscription;
-            BowFlex says its T6, T9 and T16 need no subscription; Spirit&rsquo;s XT models connect to the Spirit Fit app; 3G
-            Cardio uses Bluetooth FTMS to pair with third-party apps.
+            BowFlex says its T6, T9 and T16 need no subscription; Spirit&rsquo;s XT listings say they work with the Spirit Fit
+            app; 3G Cardio lists FreeSync FTMS Bluetooth connectivity. None of those listings mentions a monthly fee.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Five-year cost</h3>
           <p>
@@ -472,17 +473,17 @@ export default {
       id: 'how-much-to-spend',
       heading: 'How Much Should You Spend on a Heavy-Duty Treadmill?',
       html: `          <p>
-            The capacity you need sets the floor. Most makers and our
-            <a href="/treadmill-weight-capacity-guide/" class="${lk}">weight capacity guide</a> suggest leaving headroom
-            between your weight and the rating, more if you run. With that in mind:
+            The capacity you need sets the floor. Our
+            <a href="/treadmill-weight-capacity-guide/" class="${lk}">weight capacity guide</a> suggests buying a rating about
+            50 lb over your weight to walk and 75 to 100 lb over to run. With that in mind:
           </p>
           <ul>
-            <li><strong>Up to about 250 lb, walking or running: about $900 to $1,100.</strong> A 300 to 325 lb Sole F50, F63 or
-            Horizon 7.0 AT already gives margin, with lifetime frame and motor cover on the Soles.</li>
-            <li><strong>About 250 to 300 lb: about $1,200 to $1,900.</strong> A 350 to 375 lb machine with a 22-inch deck:
+            <li><strong>Up to about 250 lb walking, or 225 lb running: about $900 to $1,100.</strong> A 300 to 325 lb Sole F50,
+            F63 or Horizon 7.0 AT gives that margin, with lifetime frame and motor cover on the Soles.</li>
+            <li><strong>About 250 to 300 lb walking, or up to about 275 lb running: about $1,200 to $1,900.</strong> A 350 to 375 lb machine with a 22-inch deck:
             Sole F65 ($1,199.99, 20-inch deck), BowFlex T9 ($1,399), Horizon 7.4 AT ($1,499.99 on Amazon), Sole F83
             ($1,699.99) or BowFlex T16 ($1,899 on sale).</li>
-            <li><strong>About 300 to 375 lb: about $2,650 to $2,900.</strong> A 400 to 425 lb Spirit XT485 ($2,649 on Amazon),
+            <li><strong>About 300 to 375 lb walking, or up to about 325 lb running: about $2,650 to $2,900.</strong> A 400 to 425 lb Spirit XT485 ($2,649 on Amazon),
             Spirit XT685 ($2,899 on Amazon) or Sole TT8 ($2,899.99 when back in stock).</li>
             <li><strong>Heavy runners or households with several heavy users: $4,250 and up.</strong> The 3G Cardio Elite Runner
             X (400 lb, 22 x 62-inch deck, 10-year parts) or a commercial machine; see our
@@ -505,7 +506,7 @@ export default {
             Sole had $100 to $200 off its F series. Our <a href="/cyber-monday-treadmill-deals/" class="${lk}">Cyber Monday
             treadmill deals</a> page tracks offers.</li>
             <li><strong>Check Amazon for Spirit.</strong> All four XT models were about $300 cheaper on Amazon than on
-            Spirit&rsquo;s store.</li>
+            Spirit&rsquo;s store, where the XT385 and XT685 were also out of stock.</li>
             <li><strong>Watch stock on the biggest machines.</strong> The Sole TT8 was sold out on Sole&rsquo;s store and the
             Spirit XT685 out of stock on Spirit&rsquo;s, both on 3 December; 400 lb-plus machines from established brands are
             few, so a restock can be worth waiting for.</li>
@@ -536,7 +537,7 @@ export default {
     },
     {
       q: 'Does a heavier person need a bigger treadmill motor?',
-      a: `Usually, yes. Sole and Spirit both pair their highest ratings with their biggest motors: 3.25 HP at 350 lb and 4.0 HP at 400 to 450 lb. Check whether the figure is continuous or peak; several budget listings state peak horsepower.`,
+      a: `Usually, yes. Sole and Spirit both pair their highest ratings with their biggest motors: 3.25 HP on their 350 lb F65 and XT285, and 4.0 HP on every model rated 400 to 450 lb. Check whether the figure is continuous or peak; several budget listings state peak horsepower.`,
     },
     {
       q: 'How much does it cost to have a heavy treadmill delivered and assembled?',

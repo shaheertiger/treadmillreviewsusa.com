@@ -936,6 +936,13 @@ export const SECTIONS: Section[] = [
             url: '/how-much-does-a-manual-treadmill-cost/',
           },
           {
+            title: 'How Much Does a Heavy Duty Treadmill Cost?',
+            description:
+              '$250 to $900 for 400-500 lb Amazon-brand listings, $1,200 to $4,250 from Sole, Spirit or 3G; median about $2,300.',
+            badge: 'Heavy duty',
+            url: '/how-much-does-a-heavy-duty-treadmill-cost/',
+          },
+          {
             title: 'Treadmill Console Replacement Cost',
             description:
               'A console assembly ran $300 to $900 on 2 Dec 2026 (median $585); boards $110 to $340, cables $10 to $120.',
