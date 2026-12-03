@@ -685,6 +685,12 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Features',
+      title: 'Best Treadmills With USB Charging Ports',
+      blurb: 'Eight picks with a stated USB charging port.',
+      url: '/best-treadmills-with-usb-charging/',
+    },
+    {
       kicker: 'How-To',
       title: 'How to Connect Apple Watch to a Treadmill',
       blurb: 'GymKit, indoor runs, distance accuracy and getting the run onto Strava.',

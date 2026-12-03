@@ -546,6 +546,12 @@ export default {
   relatedHeading: 'Related Treadmill Screen Guides',
   related: [
     {
+      kicker: 'Features',
+      title: 'Best Treadmills With USB Charging Ports',
+      blurb: 'Eight picks with a stated USB charging port.',
+      url: '/best-treadmills-with-usb-charging/',
+    },
+    {
       kicker: 'Screens',
       title: 'Best Treadmills With Screens',
       blurb: 'Touchscreen treadmills ranked on the machine and the class platform, from 10 to 24 inches.',

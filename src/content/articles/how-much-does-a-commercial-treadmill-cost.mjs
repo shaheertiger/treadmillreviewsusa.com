@@ -469,6 +469,12 @@ export default {
   relatedHeading: 'Related Price Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a Heavy Duty Treadmill Cost?',
+      blurb: '$250 to $4,250 by capacity tier (Dec 2026).',
+      url: '/how-much-does-a-heavy-duty-treadmill-cost/',
+    },
+    {
       kicker: 'Price tiers',
       title: 'How Much Does a Treadmill Cost?',
       blurb: 'Every tier from walking pads to gym machines, and the costs after checkout.',

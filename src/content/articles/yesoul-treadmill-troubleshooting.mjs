@@ -713,6 +713,12 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'WELLFIT Walking Pad Troubleshooting',
+      blurb: 'Error codes from the TM037 manuals, remote and belt fixes.',
+      url: '/wellfit-walking-pad-troubleshooting/',
+    },
+    {
       kicker: 'Brand guide',
       title: 'Yesoul Treadmill Review: T3S Plus and T5',
       blurb: 'Every Yesoul model, its price, the trial terms and the warranty split.',

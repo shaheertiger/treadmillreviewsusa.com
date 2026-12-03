@@ -479,6 +479,12 @@ export default {
   relatedHeading: 'Related Incline Guides',
   related: [
     {
+      kicker: 'Rucking',
+      title: 'Best Treadmills for Rucking',
+      blurb: 'Seven picks rated 300 to 500 lb with real incline.',
+      url: '/best-treadmills-for-rucking/',
+    },
+    {
       kicker: 'Budget',
       title: 'Best Incline Treadmills Under $1,000',
       blurb: 'Seven picks with 10% to 20% powered incline.',

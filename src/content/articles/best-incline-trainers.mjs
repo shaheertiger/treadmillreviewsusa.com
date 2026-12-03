@@ -491,6 +491,12 @@ export default {
   relatedHeading: 'Related Incline Trainer Guides',
   related: [
     {
+      kicker: 'Rucking',
+      title: 'Best Treadmills for Rucking',
+      blurb: 'Seven picks rated 300 to 500 lb with real incline.',
+      url: '/best-treadmills-for-rucking/',
+    },
+    {
       kicker: 'Explainer',
       title: 'Incline Trainer vs Treadmill',
       blurb: 'Who needs 40% incline, and who is better off with a 15% treadmill.',

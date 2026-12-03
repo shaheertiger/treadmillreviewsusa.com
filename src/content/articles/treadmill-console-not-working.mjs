@@ -425,6 +425,12 @@ export default {
   related: [
     {
       kicker: 'Fix',
+      title: 'Freemotion Treadmill Troubleshooting',
+      blurb: 'Ten manual-backed fixes for treadmills and incline trainers.',
+      url: '/freemotion-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Fix',
       title: 'Life Fitness Treadmill Troubleshooting',
       blurb: 'Nine manual-backed fixes for home and club models.',
       url: '/life-fitness-treadmill-troubleshooting/',

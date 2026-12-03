@@ -950,6 +950,13 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-console-replacement-cost/',
           },
           {
+            title: 'Treadmill Incline Motor Replacement Cost',
+            description:
+              'A lift motor cost $100 to $250 on 3 Dec 2026 (median $135); add $185 to $270 if a technician fits it.',
+            badge: 'Repair',
+            url: '/treadmill-incline-motor-replacement-cost/',
+          },
+          {
             title: 'How Much Does a Bowflex Treadmill Cost?',
             description:
               'T6, T9 and T16 prices, delivery tiers, JRNY on top, and five-year cost.',

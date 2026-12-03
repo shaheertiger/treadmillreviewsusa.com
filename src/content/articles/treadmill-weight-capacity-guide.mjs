@@ -454,6 +454,12 @@ export default {
   relatedHeading: 'Related Buying Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a Heavy Duty Treadmill Cost?',
+      blurb: '$250 to $4,250 by capacity tier (Dec 2026).',
+      url: '/how-much-does-a-heavy-duty-treadmill-cost/',
+    },
+    {
       kicker: 'Best Of',
       title: 'Best Treadmills for Heavy People',
       blurb: 'Machines ranked on rollers, frame flex and motor heat at 280 to 330 lb.',

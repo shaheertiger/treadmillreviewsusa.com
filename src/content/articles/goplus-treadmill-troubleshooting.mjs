@@ -662,6 +662,12 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'WELLFIT Walking Pad Troubleshooting',
+      blurb: 'Error codes from the TM037 manuals, remote and belt fixes.',
+      url: '/wellfit-walking-pad-troubleshooting/',
+    },
+    {
       kicker: 'Model review',
       title: 'Goplus 2-in-1 Treadmill Review',
       blurb: 'The SuperFit’s confirmed specs, speed modes and warranty by seller.',

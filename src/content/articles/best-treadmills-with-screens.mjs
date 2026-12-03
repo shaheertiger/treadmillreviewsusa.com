@@ -446,6 +446,12 @@ export default {
   relatedHeading: 'Related Treadmill Guides',
   related: [
     {
+      kicker: 'Features',
+      title: 'Best Treadmills With USB Charging Ports',
+      blurb: 'Eight picks with a stated USB charging port.',
+      url: '/best-treadmills-with-usb-charging/',
+    },
+    {
       kicker: 'Smart',
       title: 'Best Smart Treadmills',
       blurb: 'iFIT, Peloton, JRNY and Echelon platforms compared, and what each locks behind a membership.',

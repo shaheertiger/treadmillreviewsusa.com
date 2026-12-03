@@ -578,6 +578,12 @@ export default {
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'WELLFIT Walking Pad Troubleshooting',
+      blurb: 'Error codes from the TM037 manuals, remote and belt fixes.',
+      url: '/wellfit-walking-pad-troubleshooting/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Walking Pad Buying Guide',
       blurb: 'Which walking pad specifications to trust, and which to discount.',

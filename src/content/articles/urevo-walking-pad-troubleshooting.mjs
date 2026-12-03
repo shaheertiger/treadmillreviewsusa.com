@@ -353,6 +353,12 @@ export default {
   related: [
     {
       kicker: 'Fix',
+      title: 'WELLFIT Walking Pad Troubleshooting',
+      blurb: 'Error codes from the TM037 manuals, remote and belt fixes.',
+      url: '/wellfit-walking-pad-troubleshooting/',
+    },
+    {
+      kicker: 'Fix',
       title: 'Yesoul Treadmill Troubleshooting',
       blurb: '27 error codes from three Yesoul manuals, plus fixes.',
       url: '/yesoul-treadmill-troubleshooting/',

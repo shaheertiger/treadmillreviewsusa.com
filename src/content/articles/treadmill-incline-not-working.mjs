@@ -491,6 +491,18 @@ export default {
   relatedHeading: 'Related Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Freemotion Treadmill Troubleshooting',
+      blurb: 'Ten manual-backed fixes for treadmills and incline trainers.',
+      url: '/freemotion-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Cost',
+      title: 'Treadmill Incline Motor Replacement Cost',
+      blurb: 'Lift motors $100 to $250, median $135 (Dec 2026).',
+      url: '/treadmill-incline-motor-replacement-cost/',
+    },
+    {
       kicker: 'Troubleshooting',
       title: 'Treadmill Troubleshooting Guide',
       blurb: 'Every common fault sorted by symptom, including error code groups.',

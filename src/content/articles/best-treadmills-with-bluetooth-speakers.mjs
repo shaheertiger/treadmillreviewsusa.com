@@ -401,6 +401,12 @@ export default {
   relatedHeading: 'Related Treadmill Tech Guides',
   related: [
     {
+      kicker: 'Features',
+      title: 'Best Treadmills With USB Charging Ports',
+      blurb: 'Eight picks with a stated USB charging port.',
+      url: '/best-treadmills-with-usb-charging/',
+    },
+    {
       kicker: 'Apps',
       title: 'Best Treadmill Workout Apps',
       blurb: 'Which apps are worth paying for, and which treadmills they connect to.',

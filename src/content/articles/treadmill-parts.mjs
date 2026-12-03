@@ -567,6 +567,12 @@ export default {
   related: [
     {
       kicker: 'Cost',
+      title: 'Treadmill Incline Motor Replacement Cost',
+      blurb: 'Lift motors $100 to $250, median $135 (Dec 2026).',
+      url: '/treadmill-incline-motor-replacement-cost/',
+    },
+    {
+      kicker: 'Cost',
       title: 'Treadmill Console Replacement Cost',
       blurb: 'Consoles $300 to $900, median $585 (Dec 2026).',
       url: '/treadmill-console-replacement-cost/',

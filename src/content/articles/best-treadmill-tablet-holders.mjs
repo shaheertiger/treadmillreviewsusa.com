@@ -626,6 +626,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Features',
+      title: 'Best Treadmills With USB Charging Ports',
+      blurb: 'Eight picks with a stated USB charging port.',
+      url: '/best-treadmills-with-usb-charging/',
+    },
     { kicker: 'Motivation', title: 'How to Make Treadmill Running Less Boring', blurb: 'Structure, music and screens that make the time pass.', url: '/how-to-make-treadmill-running-less-boring/' },
     { kicker: 'Safety', title: 'Treadmill Safety Tips', blurb: 'The safety key, clearance, folding decks and attention.', url: '/treadmill-safety-tips/' },
     { kicker: 'Accessories', title: 'Best Treadmill Accessories', blurb: 'The mat, lubricant and other things worth buying first.', url: '/best-treadmill-accessories/' },

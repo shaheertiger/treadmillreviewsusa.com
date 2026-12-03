@@ -558,6 +558,12 @@ export default {
   relatedHeading: 'Related Training Guides',
   related: [
     {
+      kicker: 'Rucking',
+      title: 'Best Treadmills for Rucking',
+      blurb: 'Seven picks rated 300 to 500 lb with real incline.',
+      url: '/best-treadmills-for-rucking/',
+    },
+    {
       kicker: 'Workout',
       title: 'The 12-3-30 Treadmill Workout',
       blurb: 'The popular incline walk, how to build up to it, and when to add a vest.',

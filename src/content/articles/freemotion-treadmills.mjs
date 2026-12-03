@@ -462,6 +462,12 @@ export default {
   relatedHeading: 'Related Treadmill Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Freemotion Treadmill Troubleshooting',
+      blurb: 'Ten manual-backed fixes for treadmills and incline trainers.',
+      url: '/freemotion-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Category',
       title: 'Commercial Treadmills',
       blurb: 'Club treadmills from Life Fitness, Precor, Matrix and others, and what home buyers need.',

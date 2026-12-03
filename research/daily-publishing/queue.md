@@ -111,7 +111,7 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 - [x] 2026-12-01 · `how-much-does-an-incline-treadmill-cost`
 - [ ] `freemotion-treadmill-troubleshooting` — Freemotion Treadmill Troubleshooting: Error Codes, Belt, iFIT — /problems/ — pillar /freemotion-treadmills/ (Bing "ss73029200050 free motion treadmill could the ethernet be causing these errors 35 1,2" 2 imp, plus two "error 35 drive motor timeout" variants 1 imp each; maker manuals and iFIT support only)
 - [x] 2026-12-01 · `how-much-does-a-folding-treadmill-cost`
-- [ ] `lifesmart-treadmill-troubleshooting` — LifeSmart Treadmill Troubleshooting: Error Codes, Belt, Remote — /problems/ — pillar /lifesmart-treadmills/ (22 search visitors 22-28 Nov; the brand page has a short "Troubleshooting, Support and Parts" H2: go model by model from LifeSmart manuals and link back so the two do not compete)
+- [~] skipped 2026-12-03: frozen /lifesmart-treadmills/ already has the H2 "LifeSmart Treadmill Troubleshooting, Support and Parts" · `lifesmart-treadmill-troubleshooting`
 - [x] 2026-12-02 · `how-much-does-a-manual-treadmill-cost`
 - [x] 2026-12-01 · `yesoul-treadmill-troubleshooting`
 - [~] skipped 2026-12-02: /kingsmith-walkingpad/ already has the price H2 and FAQ · `how-much-does-a-walkingpad-cost`

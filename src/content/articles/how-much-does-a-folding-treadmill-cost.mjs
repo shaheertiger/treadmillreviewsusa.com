@@ -547,6 +547,12 @@ export default {
   related: [
     {
       kicker: 'Cost',
+      title: 'How Much Does a Heavy Duty Treadmill Cost?',
+      blurb: '$250 to $4,250 by capacity tier (Dec 2026).',
+      url: '/how-much-does-a-heavy-duty-treadmill-cost/',
+    },
+    {
+      kicker: 'Cost',
       title: 'How Much Does a Manual Treadmill Cost?',
       blurb: '$50 flat walkers to $10,195 curved (Dec 2026).',
       url: '/how-much-does-a-manual-treadmill-cost/',

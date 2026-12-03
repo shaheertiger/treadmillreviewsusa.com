@@ -498,6 +498,12 @@ export default {
   relatedHeading: 'Related Manual Treadmill and Price Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a Heavy Duty Treadmill Cost?',
+      blurb: '$250 to $4,250 by capacity tier (Dec 2026).',
+      url: '/how-much-does-a-heavy-duty-treadmill-cost/',
+    },
+    {
       kicker: 'Compare',
       title: 'Manual vs Motorized Treadmill',
       blurb: 'Which one suits you, and where a cheap flat manual falls short.',

@@ -492,6 +492,12 @@ export default {
   relatedHeading: 'Related Spirit and Treadmill Price Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a Heavy Duty Treadmill Cost?',
+      blurb: '$250 to $4,250 by capacity tier (Dec 2026).',
+      url: '/how-much-does-a-heavy-duty-treadmill-cost/',
+    },
+    {
       kicker: 'Brand',
       title: 'Spirit Treadmills',
       blurb: 'The XT range, the XT485 vs XT685 choice and the warranty.',

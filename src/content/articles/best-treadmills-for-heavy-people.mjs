@@ -447,6 +447,18 @@ export default {
   relatedHeading: 'Related Durability &amp; Ownership Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a Heavy Duty Treadmill Cost?',
+      blurb: '$250 to $4,250 by capacity tier (Dec 2026).',
+      url: '/how-much-does-a-heavy-duty-treadmill-cost/',
+    },
+    {
+      kicker: 'Rucking',
+      title: 'Best Treadmills for Rucking',
+      blurb: 'Seven picks rated 300 to 500 lb with real incline.',
+      url: '/best-treadmills-for-rucking/',
+    },
+    {
       kicker: 'Spec',
       title: 'What Horsepower Do I Need?',
       blurb: 'Continuous-duty versus peak horsepower, and what your weight actually requires.',
