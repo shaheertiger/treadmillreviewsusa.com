@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-20',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.8k',
   h1: ['NordicTrack Treadmill Troubleshooting:', 'Reset, Belt, Incline and iFIT Problems'],
   standfirst:
@@ -369,7 +369,7 @@ export default {
           </ul>
           <p>
             Out of warranty, support can still sell the right part for your model number, which matters
-            for controller boards and incline motors. Whether an older machine is worth repairing is
+            for controller boards and incline motors. Our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> has the current part prices. Whether an older machine is worth repairing is
             arithmetic: part plus technician visit against the treadmill&rsquo;s value. Our
             <a href="/treadmill-repair-guide/" class="text-[#0F62FE] font-medium">treadmill repair guide</a>
             and guide to
@@ -426,6 +426,12 @@ export default {
   ],
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Freemotion Treadmill Troubleshooting',
+      blurb: 'Ten manual-backed fixes for treadmills and incline trainers.',
+      url: '/freemotion-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Fix',
       title: 'Life Fitness Treadmill Troubleshooting',

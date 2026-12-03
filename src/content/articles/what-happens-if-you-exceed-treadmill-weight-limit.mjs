@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Exceeding a Treadmill Weight Limit',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '2.2k',
   h1: ['What Happens If You Exceed', 'a Treadmill Weight Limit?'],
   standfirst:
@@ -77,7 +77,7 @@ export default {
             <a href="/treadmill-weight-capacity-guide/" class="text-[#0F62FE] font-medium">treadmill weight capacity guide</a>
             covers how to read the number, how capacity tiers line up with motors, rollers and frames,
             and how to tell an honest rating from a marketing one. This page picks up from there and
-            concentrates on what happens when the number is exceeded.
+            concentrates on what happens when the number is exceeded. If the fix is a higher-rated machine, our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a> shows what each capacity tier sells for.
           </p>`,
     },
     {

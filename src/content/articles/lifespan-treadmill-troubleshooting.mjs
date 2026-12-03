@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-28',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   h1: ['LifeSpan Treadmill Troubleshooting:', 'Stops, Consoles, Codes and Belts'],
   standfirst:
     'Most LifeSpan desk treadmill faults are not faults. Intelli-Guard stops the belt when it stops counting your steps. A safety key that is only half in, a speed limit left at 2 mph or a loose console cable will also look like a broken treadmill. The rest come down to a GFI outlet or extension cord, a dry belt on models that need lubricating, or a belt that needs tension or centring. Here is the order to check them in, what LifeSpan&rsquo;s own manuals say each error code means, and how its warranty and return rules work.',
@@ -84,7 +84,7 @@ export default {
             If you smell burning from the motor area, the <a href="/treadmill-turns-on-but-belt-wont-move/" class="text-[#0F62FE] font-medium" data-autolink>belt will not move</a> at all, or the belt keeps moving when the key
             is out, stop using the treadmill, switch it off and unplug it, and contact LifeSpan. For the same checks on any
             brand, see our
-            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>. If your under-desk machine is a Goplus or a Yesoul walking pad instead, our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> and <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guides cover their own error codes, remotes and belt checks.
+            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>. If your under-desk machine is a Goplus or a Yesoul walking pad instead, our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> and <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guides cover their own error codes, remotes and belt checks. Our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide does the same for WELLFIT pads.
           </p>`,
     },
     {

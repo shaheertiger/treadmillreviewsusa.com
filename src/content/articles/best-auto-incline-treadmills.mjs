@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-06',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.9k',
   h1: ['The Best', 'Auto Incline Treadmills'],
   standfirst:
@@ -220,7 +220,7 @@ export default {
             with the incline motor covered under parts for a shorter time. If your incline does stop,
             our guide to
             <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">a treadmill incline that is not working</a>
-            covers the checks to make before calling support.
+            covers the checks to make before calling support. If the motor itself has failed, our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> found parts at $100 to $250 on 3 December 2026.
           </p>`,
     },
     {
@@ -478,6 +478,12 @@ export default {
   ],
   relatedHeading: 'Related Incline Guides',
   related: [
+    {
+      kicker: 'Rucking',
+      title: 'Best Treadmills for Rucking',
+      blurb: 'Seven picks rated 300 to 500 lb with real incline.',
+      url: '/best-treadmills-for-rucking/',
+    },
     {
       kicker: 'Budget',
       title: 'Best Incline Treadmills Under $1,000',

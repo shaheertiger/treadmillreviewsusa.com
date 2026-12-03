@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Gym Treadmill for Home',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-03',
   socialProof: '1.2k',
   h1: ['A Gym Treadmill', 'for Your Home'],
   standfirst:
@@ -47,7 +47,7 @@ export default {
           <p>
             If those all check out, a commercial treadmill can be an excellent home machine,
             particularly for heavy daily use by several people. If one of them does not, a
-            light-commercial or premium home treadmill is usually the better answer. What makes a
+            light-commercial or premium home treadmill is usually the better answer. If you do buy one, a brand-specific guide such as our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> page shows the kind of electrical and setup checks a commercial machine asks of a home owner. What makes a
             gym machine different in the first place is covered in our guide to
             <a href="/commercial-treadmills/" class="text-[#0F62FE] font-medium">commercial treadmills</a>;
             this page is about the practicalities of bringing one home. <a href="/true-fitness-treadmills/" class="text-[#0F62FE] font-medium">TRUE Fitness</a> is one maker that sells both kinds: its Z500 home treadmill is $3,499, and its Performance models run to $6,999. Our guide to <a href="/types-of-treadmills/" class="text-[#0F62FE] font-medium">types of treadmills</a> shows where commercial machines sit against folding, non-folding and incline models.

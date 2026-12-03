@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills With an AC Motor',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-24',
-  modified: '2026-11-30',
+  modified: '2026-12-03',
   socialProof: '1.1k',
   h1: ['Best Treadmills With an AC Motor', 'Commercial-Grade Picks'],
   standfirst:
@@ -56,7 +56,7 @@ export default {
             24 November 2026, mostly from third-party sellers, and they move. If you are still deciding
             whether you need an AC motor at all, read our
             <a href="/ac-vs-dc-treadmill-motor/" class="text-[#0F62FE] font-medium">AC vs DC treadmill motor guide</a>
-            first; this page assumes you have decided you do.
+            first; this page assumes you have decided you do. For prices across every machine rated for heavy use, not just AC models, see our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

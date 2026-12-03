@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair and Service',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-21',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.4k',
   h1: ['ProForm Treadmill Repair:', 'Warranty Service, Technicians, Parts and Cost'],
   standfirst: `A ProForm still inside its warranty is repaired through iFIT, ProForm's parent company, after a pre-authorised claim, usually for no more than a small handling or trip charge. Out of warranty, you pay for parts and labour: tens of dollars for the jobs an owner can do, and commonly $350 to $700 when a technician replaces a motor control board or drive motor.`,
@@ -298,7 +298,7 @@ export default {
           </p>
           <p>
             <strong>The incline motor</strong> is worth suspecting only after a recalibration has failed
-            and the connectors under the deck have been checked with the power off. <strong>The
+            and the connectors under the deck have been checked with the power off. If it does need replacing, our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> has part prices by brand and what a technician charges to fit one. <strong>The
             console</strong> is the most model-specific part on the machine; on iFIT touchscreens a
             replacement is ordered by model number and may need activating afterwards.
           </p>`,

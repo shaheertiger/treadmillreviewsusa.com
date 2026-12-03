@@ -5,10 +5,10 @@ export default {
     'The Treaflow walking pad is a $110-$160 under-desk pad sold on Amazon. What its listing confirms, the 8% peg incline, the warranty question, and who it suits.',
   crumbLabel: 'Treaflow Walking Pad',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '1.8k',
   h1: ['Treaflow Walking Pad', 'Review: The 3100W'],
   standfirst:
@@ -379,7 +379,7 @@ export default {
             <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium">walking pads with handrail</a>
             roundup covers two-in-one designs. For a similarly priced pad read the same careful way,
             see our
-            <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium">Wellfit TM037 review</a>.
+            <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium">Wellfit TM037 review</a>. Its owners have a <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide built on the TM037 and TM037 Pro manuals.
             And if you are comparing budget pads sold under marketplace names generally, our pages on
             the
             <a href="/streamdale-folding-treadmill/" class="text-[#0F62FE] font-medium">Streamdale folding treadmill</a>

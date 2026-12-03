@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-23',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Horizon Treadmill Cost?'],
   standfirst:
@@ -156,7 +156,7 @@ export default {
           <p>
             For most buyers the 7.0 AT is the sweet spot, because it is the cheapest Horizon with a 60-inch
             deck and 15% incline, and it has sold for under $1,000. Runners who are heavy or want a wider deck
-            should look at the 7.4 AT. Our ${A('/best-horizon-treadmills/', 'best Horizon treadmills')}
+            should look at the 7.4 AT. Our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a> shows how Horizon&rsquo;s 350 and 375 lb models price against Sole, BowFlex, Spirit and 3G. Our ${A('/best-horizon-treadmills/', 'best Horizon treadmills')}
             ranking compares the range in more depth, and
             ${A('/is-horizon-a-good-treadmill-brand/', 'is Horizon a good treadmill brand')} covers
             reliability and support.

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-06',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '2.6k',
   h1: ['Treadmill Safety Key', 'Not Working or Lost?'],
   standfirst:
@@ -128,7 +128,7 @@ export default {
             <strong>Reseat it firmly.</strong> Take the key out and press it back in with a
             deliberate push, then try seating it a little differently — rotated slightly, pushed
             toward one side of the recess. Some keys only sit one way round; if the manual shows an
-            orientation, follow it.
+            orientation, follow it. Freemotion is a good example of how much seating matters: our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide puts a key that is not fully inserted at the top of its no-power checks.
           </p>
           <p>
             <strong>Clean the recess.</strong> With the machine unplugged, look into the key
@@ -178,7 +178,7 @@ export default {
             with a second-hand machine, it is worth confirming the key actually belongs to this
             model. Keys from different manufacturers, and sometimes from different models of the
             same brand, vary in magnet strength, magnet position and shape. A key that fits the
-            recess is not necessarily a key that works. Newer Schwinn manuals also note that a magnetic key must still be magnetised, as our <a href="/schwinn-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Schwinn treadmill troubleshooting</a> guide points out. On an Echelon Stride, error E00 points at the safety key wiring, as our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> explains. A club Precor uses a reset switch rather than a magnetic key, as our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> explains. On some Sunny models dashes on the display mean the key is out or not seated, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> explains. A Yesoul T3S Plus shows E98 (Er98 in its fault table) when the key is out, as our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul troubleshooting guide</a> explains, while a Goplus SuperFit shows E07, as our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus troubleshooting guide</a> explains. A Life Fitness uses a red E-Stop magnet that must be fully seated, as our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> explains.
+            recess is not necessarily a key that works. Newer Schwinn manuals also note that a magnetic key must still be magnetised, as our <a href="/schwinn-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Schwinn treadmill troubleshooting</a> guide points out. On an Echelon Stride, error E00 points at the safety key wiring, as our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> explains. A club Precor uses a reset switch rather than a magnetic key, as our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> explains. On some Sunny models dashes on the display mean the key is out or not seated, as our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> explains. A Yesoul T3S Plus shows E98 (Er98 in its fault table) when the key is out, as our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul troubleshooting guide</a> explains, while a Goplus SuperFit shows E07, as our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus troubleshooting guide</a> explains. A Life Fitness uses a red E-Stop magnet that must be fully seated, as our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> explains. A WELLFIT walking pad shows E07 when its safety key is off the magnet, as our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide explains.
           </p>
           <p>
             The best test is a known-good key for the same model. If that works and yours does not,

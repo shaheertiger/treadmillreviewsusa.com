@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-12-01',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   h1: ['How Much Does an', 'Incline Treadmill Cost?'],
   standfirst:
     'An incline treadmill costs about $500 to $3,000 in December 2026, and the middle of the 29 branded full-size models we priced sits at about $1,100. Manual 32% to 40% walking treadmills start at about $190, and NordicTrack&rsquo;s 40% incline trainers list at $3,699 to $4,299. Every price below is from Amazon or the maker&rsquo;s own store on 1 December 2026 unless another date is given, with what each extra dollar buys and what an incline treadmill costs to run.',
@@ -289,7 +289,7 @@ export default {
             horsepower, which is not comparable with a continuous rating; BowFlex&rsquo;s own Treadmill 10 listing says its
             2.5 HP-capable motor runs at about 1.9 operational HP on a home outlet. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a> explains
-            the difference.
+            the difference. The incline motor is a separate part, and our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> shows what replacing one costs out of warranty: $100 to $250 for the part, median $135.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">3. Deck size and weight limit</h3>
           <p>
@@ -297,7 +297,7 @@ export default {
             x 55, T202 and 7.0 AT at 20 x 60), and from about $1,500 the 22 x 60-inch &ldquo;XL&rdquo; decks of the Horizon
             7.4 AT, Sole F83 and BowFlex T16. User limits rise with them, from 300 lb on the Sole F50 and <a href="/proform-pro-2000-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>ProForm Pro 2000</a> to
             350 lb on the F80 and F83 and 375 lb on the Sole F89, Horizon 7.8 AT and BowFlex T16. Several budget machines
-            claim high limits too (350 to 500 lb), so compare frame and warranty as well as the number.
+            claim high limits too (350 to 500 lb), so compare frame and warranty as well as the number. Our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a> compares those budget 400 to 500 lb listings with Sole, Spirit and 3G machines at $1,200 to $4,250.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">4. Incline range, auto vs manual</h3>
           <p>

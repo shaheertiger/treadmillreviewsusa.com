@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Weighted Vests for Walking',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 15, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-15',
-  modified: '2026-11-15',
+  modified: '2026-12-03',
   socialProof: '2.2k',
   h1: ['Best Weighted Vests', 'for Walking'],
   standfirst:
@@ -557,6 +557,12 @@ export default {
   ],
   relatedHeading: 'Related Training Guides',
   related: [
+    {
+      kicker: 'Rucking',
+      title: 'Best Treadmills for Rucking',
+      blurb: 'Seven picks rated 300 to 500 lb with real incline.',
+      url: '/best-treadmills-for-rucking/',
+    },
     {
       kicker: 'Workout',
       title: 'The 12-3-30 Treadmill Workout',

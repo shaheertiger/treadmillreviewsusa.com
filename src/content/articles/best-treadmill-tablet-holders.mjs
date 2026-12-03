@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmill Tablet Holders',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '1.6k',
   h1: ['Best Treadmill Tablet Holders', 'and Phone Mounts'],
   standfirst:
@@ -626,6 +626,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Features',
+      title: 'Best Treadmills With USB Charging Ports',
+      blurb: 'Eight picks with a stated USB charging port.',
+      url: '/best-treadmills-with-usb-charging/',
+    },
     { kicker: 'Motivation', title: 'How to Make Treadmill Running Less Boring', blurb: 'Structure, music and screens that make the time pass.', url: '/how-to-make-treadmill-running-less-boring/' },
     { kicker: 'Safety', title: 'Treadmill Safety Tips', blurb: 'The safety key, clearance, folding decks and attention.', url: '/treadmill-safety-tips/' },
     { kicker: 'Accessories', title: 'Best Treadmill Accessories', blurb: 'The mat, lubricant and other things worth buying first.', url: '/best-treadmill-accessories/' },

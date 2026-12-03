@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-08',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.8k',
   h1: ['Treadmill Belt Replacement Cost:', 'What You Will Actually Pay'],
   standfirst:
@@ -414,7 +414,7 @@ export default {
             used and otherwise quiet is an easy case: fit the belt. One that is approaching ten
             years, has had heavy use and is starting to show its age in other ways — a motor that
             runs hot, a console that is slow, an incline that groans — is a harder one, because a
-            new belt does nothing for any of those. Our guide to
+            new belt does nothing for any of those. If the incline is the weak point, our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> shows what that repair adds: $100 to $250 for the part and $185 to $270 if a technician fits it. Our guide to
             <a href="/how-long-do-treadmills-last/" class="text-[#0F62FE] font-medium">how long treadmills last</a>
             gives a sense of where a machine sits in its life.
           </p>

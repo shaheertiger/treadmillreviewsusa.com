@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-06',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.8k',
   h1: ['The Best', 'Incline Trainers'],
   standfirst:
@@ -308,7 +308,7 @@ export default {
             <strong>Confirm the seller and the warranty.</strong> On Amazon, check who is selling and
             fulfilling the order. A listing sold by the maker usually carries the maker's warranty; a
             third-party listing may not. For the FreeMotion i11.9 in particular, ask the seller what
-            warranty is included and whether the machine is new.
+            warranty is included and whether the machine is new. If you buy one and the incline misbehaves, our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide covers incline calibration, belt tension and the safety key on Freemotion treadmills and incline trainers.
           </p>
           <p>
             <strong>Measure three times.</strong> Floor space, ceiling height at the front of the deck
@@ -490,6 +490,12 @@ export default {
   ],
   relatedHeading: 'Related Incline Trainer Guides',
   related: [
+    {
+      kicker: 'Rucking',
+      title: 'Best Treadmills for Rucking',
+      blurb: 'Seven picks rated 300 to 500 lb with real incline.',
+      url: '/best-treadmills-for-rucking/',
+    },
     {
       kicker: 'Explainer',
       title: 'Incline Trainer vs Treadmill',

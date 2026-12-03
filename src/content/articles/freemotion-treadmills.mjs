@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Freemotion Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '1.2k',
   h1: ['Freemotion Treadmills:', 'A Buyer’s Guide to the Reflex Range'],
   standfirst:
@@ -461,6 +461,12 @@ export default {
   ],
   relatedHeading: 'Related Treadmill Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Freemotion Treadmill Troubleshooting',
+      blurb: 'Ten manual-backed fixes for treadmills and incline trainers.',
+      url: '/freemotion-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Category',
       title: 'Commercial Treadmills',

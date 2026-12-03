@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-18',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.3k',
   h1: ['What Treadmills', 'Do Gyms Use?'],
   standfirst:
@@ -151,7 +151,7 @@ ${row('Landice', 'Family-run, New Jersey', 'L-Series club and rehabilitation mod
             facilities; its Curve is a manual curved treadmill, a category covered in our
             <a href="/curved-treadmill-guide/" class="text-[#0F62FE] font-medium">curved treadmill guide</a>.
             <strong>Freemotion</strong> is the commercial equipment brand of iFIT, pairing gym hardware
-            with iFIT's workout content. <strong>Landice</strong>, a small family-run New Jersey maker,
+            with iFIT's workout content. If you own one, our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide works through ten fixes from Freemotion&rsquo;s manuals. <strong>Landice</strong>, a small family-run New Jersey maker,
             sells club and rehabilitation versions of its L-Series, which is why you may meet one in a
             physical therapy clinic or a university gym; our
             <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium">Landice guide</a>

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-12-02',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.1k',
   h1: ['Best Treadmills That', 'Sync With Strava'],
   standfirst:
@@ -684,6 +684,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Features',
+      title: 'Best Treadmills With USB Charging Ports',
+      blurb: 'Eight picks with a stated USB charging port.',
+      url: '/best-treadmills-with-usb-charging/',
+    },
     {
       kicker: 'How-To',
       title: 'How to Connect Apple Watch to a Treadmill',

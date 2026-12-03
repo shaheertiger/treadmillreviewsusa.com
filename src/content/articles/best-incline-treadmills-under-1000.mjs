@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-12-01',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.2k',
   h1: ['Best Incline Treadmills', 'Under $1000'],
   standfirst:
@@ -650,6 +650,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Rucking',
+      title: 'Best Treadmills for Rucking',
+      blurb: 'Seven picks rated 300 to 500 lb with real incline.',
+      url: '/best-treadmills-for-rucking/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Incline Treadmills',

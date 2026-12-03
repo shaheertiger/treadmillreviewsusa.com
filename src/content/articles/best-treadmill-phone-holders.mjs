@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmill Phone Holders',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '1.3k',
   h1: ['Best Treadmill Phone Holders', 'and Mounts'],
   standfirst:
@@ -265,7 +265,7 @@ export default {
             Phones get warm when they stream video with the screen at full brightness, and a phone
             in direct sun or next to a heater on a summer afternoon can get hot enough to dim the
             screen or pause charging. A fan pointed at you helps the phone too. If the phone warns
-            that it is too hot, take it out of the holder and let it cool before carrying on.
+            that it is too hot, take it out of the holder and let it cool before carrying on. If you want to keep it topped up as you go, our guide to the <a href="/best-treadmills-with-usb-charging/" class="text-[#0F62FE] font-medium">best treadmills with USB charging</a> lists eight machines whose maker or listing states a USB charging port.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Folding treadmills</h3>
           <p>

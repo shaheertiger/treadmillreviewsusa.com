@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills With a Fan',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-28',
-  modified: '2026-11-30',
+  modified: '2026-12-03',
   socialProof: '1.1k',
   h1: ['Best Treadmills With', 'a Built-In Fan'],
   standfirst:
@@ -185,7 +185,7 @@ export default {
             A clip-on fan is not worse by definition. Because it can be angled and moved, it may reach your
             face better than a fixed vent. But it also falls off, needs its cable or battery, and is easy to
             replace for a few dollars, so it should not be what tips you toward a $500 treadmill. If a listing
-            says &ldquo;fan included&rdquo;, read the bullets to see which kind you are getting.
+            says &ldquo;fan included&rdquo;, read the bullets to see which kind you are getting. If you want a port to power a clip fan or a phone, our guide to the <a href="/best-treadmills-with-usb-charging/" class="text-[#0F62FE] font-medium">best treadmills with USB charging</a> lists eight treadmills with a stated USB charging port, from $249.99 to $1,299.99.
           </p>`,
     },
     {

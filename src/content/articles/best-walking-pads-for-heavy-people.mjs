@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Walking Pads for Heavy People',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-13',
-  modified: '2026-11-30',
+  modified: '2026-12-03',
   socialProof: '2.3k',
   h1: ['Best Walking Pads', 'for Heavy People'],
   standfirst:
@@ -304,7 +304,7 @@ export default {
             ratings of 350 to 400 lb have larger motors, longer and wider decks, heavier frames and
             longer warranties. Our guide to the
             <a href="/best-treadmills-for-heavy-people/" class="text-[#0F62FE] font-medium">best treadmills for heavy people</a>
-            covers those machines.
+            covers those machines. For budgets, our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a> puts 400 to 500 lb Amazon-brand listings at $250 to $900 and Sole, Spirit and 3G machines at $1,200 to $4,250.
           </p>
           <p>
             <strong>If you want to jog or run,</strong> a pad is a poor fit at any weight, and the

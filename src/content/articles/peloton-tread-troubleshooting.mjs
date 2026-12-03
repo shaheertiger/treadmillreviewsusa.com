@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-24',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.2k',
   h1: ['Peloton Tread Troubleshooting:', 'Power, Safety Key, Screen, Knobs and Belt'],
   standfirst:
@@ -87,7 +87,7 @@ export default {
             covers every common symptom for any make, and our
             <a href="/peloton-tread/" class="text-[#0F62FE] font-medium">Peloton Tread review</a>
             explains how the current models differ. If you are weighing the closest connected rival, our
-            <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> covers the Stride&rsquo;s common faults. If your other machine is a Yesoul or a Goplus walking pad, our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> and <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guides cover their error codes, remote pairing and belt fixes.
+            <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a> covers the Stride&rsquo;s common faults. If your other machine is a Yesoul or a Goplus walking pad, our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> and <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guides cover their error codes, remote pairing and belt fixes. And if your gym-grade machine is a Freemotion, our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide covers its console, iFIT, Wi-Fi and Bluetooth problems alongside the power and belt checks.
           </p>`,
     },
     {

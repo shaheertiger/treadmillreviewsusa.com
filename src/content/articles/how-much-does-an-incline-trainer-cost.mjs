@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-23',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.1k',
   h1: ['How Much Does an', 'Incline Trainer Cost?'],
   standfirst:
@@ -97,7 +97,7 @@ export default {
             The Sunny&rsquo;s listing disagrees with itself: its title says 45% incline, its bullets say up to 50% with a -5%
             decline. Its price has also risen: it was $2,199.99 on Amazon on 6 November and $2,999.99 on 23 November. The
             FreeMotion i11.9 listing gives no top speed, weight rating or warranty. The TRUE and Freemotion commercial
-            prices are the figures we found for our incline trainer guide on 6 November 2026; neither is sold on Amazon.
+            prices are the figures we found for our incline trainer guide on 6 November 2026; neither is sold on Amazon. Whichever Freemotion you buy, our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide covers the common faults on its treadmills and incline trainers, from the safety key to incline calibration.
           </p>`,
     },
     {

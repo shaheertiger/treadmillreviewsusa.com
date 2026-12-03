@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-05',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.9k',
   h1: ['Treadmill Parts:', 'Where to Buy the Right One'],
   standfirst:
@@ -565,6 +565,12 @@ export default {
   ],
   relatedHeading: 'Related Repair &amp; Maintenance Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'Treadmill Incline Motor Replacement Cost',
+      blurb: 'Lift motors $100 to $250, median $135 (Dec 2026).',
+      url: '/treadmill-incline-motor-replacement-cost/',
+    },
     {
       kicker: 'Cost',
       title: 'Treadmill Console Replacement Cost',

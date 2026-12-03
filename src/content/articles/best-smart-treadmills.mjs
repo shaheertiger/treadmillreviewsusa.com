@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Smart Treadmills',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-13',
-  modified: '2026-11-30',
+  modified: '2026-12-03',
   socialProof: '2.7k',
   h1: ['Best Smart Treadmills', 'Screens, Apps and the Ongoing Cost'],
   standfirst:
@@ -247,7 +247,7 @@ export default {
             individual machines. A built-in touchscreen is the polished experience: the classes
             are on the console, the machine knows what the class wants, and nothing needs charging
             or propping up. A tablet holder is the flexible one: the screen is whatever device you
-            already own, and the app is whichever you choose.
+            already own, and the app is whichever you choose. If you go the tablet route, our guide to the <a href="/best-treadmills-with-usb-charging/" class="text-[#0F62FE] font-medium">best treadmills with USB charging</a> lists eight machines with a stated USB port and explains how much a 5-volt port can keep a tablet topped up.
           </p>
           <p>
             <strong>What a built-in screen does well.</strong> It integrates. On iFIT, Peloton and

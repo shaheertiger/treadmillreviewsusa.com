@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-21',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.1k',
   h1: ['NordicTrack Treadmill Repair:', 'Warranty Service, Parts and What It Costs'],
   standfirst:
@@ -268,7 +268,7 @@ export default {
             and on the X-series trainers that motor moves the deck from -6% to 40%. An incline that reads wrong
             usually needs calibration, not a part. One that hums without moving, or never moves at all with the
             connector seated, points to the motor or the board. The incline motor is heavy and the deck has to
-            be supported while it is changed, so get help or a technician.
+            be supported while it is changed, so get help or a technician. Our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill incline motor replacement cost</a> sets out what the part and the visit cost.
           </p>
           <p>
             <strong>Console and touchscreen.</strong> Most touchscreen faults are software: a frozen screen, a

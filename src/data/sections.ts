@@ -522,6 +522,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-with-bluetooth-speakers/',
           },
           {
+            title: 'Best Treadmills With USB Charging Ports',
+            description:
+              'Eight treadmills whose maker or listing states a USB charging port, $249.99 to $1,299.99 (3 Dec 2026).',
+            badge: 'USB',
+            url: '/best-treadmills-with-usb-charging/',
+          },
+          {
             title: "Best iFIT Treadmills",
             description: "Six NordicTrack and ProForm treadmills with iFIT, and which membership each one needs.",
             badge: "iFIT",
@@ -794,6 +801,13 @@ export const SECTIONS: Section[] = [
             url: '/best-incline-treadmills-under-1000/',
           },
           {
+            title: 'Best Treadmills for Rucking',
+            description:
+              'Seven treadmills rated 300 to 500 lb with real incline for walking with a weighted pack (3 Dec 2026 prices).',
+            badge: 'Rucking',
+            url: '/best-treadmills-for-rucking/',
+          },
+          {
             title: "Best Treadmills Under $200",
             description: "Walking pads, 2-in-1s and a manual treadmill under $200, and why nothing at this price is for running.",
             badge: "Under $200",
@@ -922,11 +936,25 @@ export const SECTIONS: Section[] = [
             url: '/how-much-does-a-manual-treadmill-cost/',
           },
           {
+            title: 'How Much Does a Heavy Duty Treadmill Cost?',
+            description:
+              '$250 to $900 for 400-500 lb Amazon-brand listings, $1,200 to $4,250 from Sole, Spirit or 3G; median about $2,300.',
+            badge: 'Heavy duty',
+            url: '/how-much-does-a-heavy-duty-treadmill-cost/',
+          },
+          {
             title: 'Treadmill Console Replacement Cost',
             description:
               'A console assembly ran $300 to $900 on 2 Dec 2026 (median $585); boards $110 to $340, cables $10 to $120.',
             badge: 'Repair',
             url: '/treadmill-console-replacement-cost/',
+          },
+          {
+            title: 'Treadmill Incline Motor Replacement Cost',
+            description:
+              'A lift motor cost $100 to $250 on 3 Dec 2026 (median $135); add $185 to $270 if a technician fits it.',
+            badge: 'Repair',
+            url: '/treadmill-incline-motor-replacement-cost/',
           },
           {
             title: 'How Much Does a Bowflex Treadmill Cost?',
@@ -3279,6 +3307,20 @@ export const SECTIONS: Section[] = [
               'Eight causes in check order: speed caps and modes, low voltage, belt drag, the speed sensor and the motor board.',
             badge: 'Speed',
             url: '/treadmill-wont-speed-up/',
+          },
+          {
+            title: 'Freemotion Treadmill Troubleshooting',
+            description:
+              'Ten manual-backed fixes: safety key, shared circuits, belt tension, incline calibration and the network.',
+            badge: 'Freemotion',
+            url: '/freemotion-treadmill-troubleshooting/',
+          },
+          {
+            title: 'WELLFIT Walking Pad Troubleshooting',
+            description:
+              'Error codes from the TM037 and TM037 Pro manuals, remote pairing, belt and lubrication fixes.',
+            badge: 'WELLFIT',
+            url: '/wellfit-walking-pad-troubleshooting/',
           },
           {
             title: 'LifeSpan Treadmill Troubleshooting',

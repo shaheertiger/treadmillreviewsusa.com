@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills With the Longest Warranty',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-21',
-  modified: '2026-11-29',
+  modified: '2026-12-03',
   socialProof: '1.3k',
   h1: ['Best Treadmills With', 'the Longest Warranty'],
   standfirst:
@@ -224,7 +224,7 @@ export default {
             incline motor replacement out of warranty can cost a meaningful share of a <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>budget treadmill</a>&rsquo;s
             price, plus a technician visit. Our
             <a href="/treadmill-repair-guide/" class="text-[#0F62FE] font-medium">treadmill repair guide</a>
-            sets out typical repair costs.
+            sets out typical repair costs. For the incline motor alone, our <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> guide puts the part at $100 to $250, plus $185 to $270 for a technician.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Comparison</th><th class="${th}">Extra price</th><th class="${th}">Extra cover</th></tr></thead>

@@ -4,10 +4,10 @@ export default {
   description: "Treadmills are typically rated 250–400 lb. Buy 50 lb over your weight to walk, 75–100 lb over to run: running strides load the deck at 2–3x body weight.",
   crumbLabel: 'Treadmill Weight Capacity Guide',
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-12-03',
   socialProof: '2.4k',
   h1: ['Treadmill Weight Capacity:', 'What Limit Do You Need?'],
   standfirst:
@@ -329,7 +329,7 @@ export default {
             The capacity applies to everything on the belt, not just the person. A <a href="/best-weighted-vests-for-walking/" class="text-[#0F62FE] font-medium" data-autolink>weighted vest</a>
             or a rucksack counts. So does a child being carried, which is a bad idea on a treadmill
             for reasons that have nothing to do with capacity. If you train in a 30 lb vest, your
-            effective weight for sizing purposes is your body weight plus 30 lb.
+            effective weight for sizing purposes is your body weight plus 30 lb. If you train loaded regularly, our <a href="/best-treadmills-for-rucking/" class="text-[#0F62FE] font-medium">best treadmills for rucking</a> guide picks seven machines rated 300 to 500 lb with real incline.
           </p>
           <p>
             Leaning on the handrails does not reduce the load in any useful sense — it moves some
@@ -453,6 +453,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'How Much Does a Heavy Duty Treadmill Cost?',
+      blurb: '$250 to $4,250 by capacity tier (Dec 2026).',
+      url: '/how-much-does-a-heavy-duty-treadmill-cost/',
+    },
     {
       kicker: 'Best Of',
       title: 'Best Treadmills for Heavy People',

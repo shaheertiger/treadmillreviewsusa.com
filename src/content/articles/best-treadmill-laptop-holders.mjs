@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Laptop Holders',
   breadcrumb: { name: 'Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '1.4k',
   h1: ['Best Treadmill Laptop Holders', 'Trays, Desks and Phone Mounts'],
   standfirst:
@@ -242,7 +242,7 @@ export default {
             range from about 9 lb to 66 lb across this page. Most laptops weigh between about 3 and 5 lb, so all of
             them carry a laptop; what they do not like is a laptop plus an elbow leaning on the edge. Route
             the charging cable along a rail and away from the belt, the motor hood and your feet. A cable
-            caught by a moving belt can pull the laptop off the board.
+            caught by a moving belt can pull the laptop off the board. A treadmill console&rsquo;s USB port is no substitute for a laptop charger; our guide to the <a href="/best-treadmills-with-usb-charging/" class="text-[#0F62FE] font-medium">best treadmills with USB charging</a> explains what those ports can and cannot charge.
           </p>
           <p>
             <strong>Height and posture.</strong> For typing, aim for forearms roughly level with the

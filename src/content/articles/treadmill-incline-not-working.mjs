@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-06',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.8k',
   h1: ['Treadmill Incline', 'Not Working?'],
   standfirst:
@@ -490,6 +490,18 @@ export default {
   ],
   relatedHeading: 'Related Diagnosis Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Freemotion Treadmill Troubleshooting',
+      blurb: 'Ten manual-backed fixes for treadmills and incline trainers.',
+      url: '/freemotion-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Cost',
+      title: 'Treadmill Incline Motor Replacement Cost',
+      blurb: 'Lift motors $100 to $250, median $135 (Dec 2026).',
+      url: '/treadmill-incline-motor-replacement-cost/',
+    },
     {
       kicker: 'Troubleshooting',
       title: 'Treadmill Troubleshooting Guide',

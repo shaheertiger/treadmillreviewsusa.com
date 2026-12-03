@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-27',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.0k',
   h1: ['UREVO Walking Pad', 'Troubleshooting'],
   standfirst:
@@ -351,6 +351,12 @@ export default {
   ],
   relatedHeading: 'Related UREVO and Walking Pad Fix Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'WELLFIT Walking Pad Troubleshooting',
+      blurb: 'Error codes from the TM037 manuals, remote and belt fixes.',
+      url: '/wellfit-walking-pad-troubleshooting/',
+    },
     {
       kicker: 'Fix',
       title: 'Yesoul Treadmill Troubleshooting',

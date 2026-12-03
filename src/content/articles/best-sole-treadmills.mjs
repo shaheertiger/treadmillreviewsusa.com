@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Sole Treadmills',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '2.4k',
   h1: ['Best Sole Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -351,7 +351,7 @@ export default {
             <strong>The TT8.</strong> Sole's non-folding, light-commercial model was listed as sold
             out on Sole's site on the day we checked. Sole lists a 4.0 HP motor, a 22 by 60-inch deck,
             incline from -6% to 15% and a 400 lb rating, and independent sources agree on those. If
-            it comes back into stock, it is the Sole with decline and the highest user rating.
+            it comes back into stock, it is the Sole with decline and the highest user rating. For how Sole&rsquo;s high-capacity models price against Spirit, 3G and the Amazon brands, see our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a>.
           </p>
           <p>
             <strong>Older stock and other names.</strong> Previous-generation F65s, F80s and F85s are

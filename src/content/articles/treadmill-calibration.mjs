@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Calibration',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '1.9k',
   h1: ['Treadmill Calibration:', 'The Machine, the Watch and Which to Trust'],
   standfirst:
@@ -246,7 +246,7 @@ export default {
             re-home at start-up. If the deck does not move at all, or moves and stalls, that is a
             fault rather than calibration, and our guide to a
             <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">treadmill incline that is not working</a>
-            is the next stop.
+            is the next stop. Brand guides show the routine in practice: our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide, for example, sets out calibration by console on Freemotion treadmills and incline trainers.
           </p>
           <p>
             Keep perspective. For training purposes, a grade error of a fraction of a percent is
@@ -498,6 +498,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'Treadmill Incline Motor Replacement Cost',
+      blurb: 'Lift motors $100 to $250, median $135 (Dec 2026).',
+      url: '/treadmill-incline-motor-replacement-cost/',
+    },
     {
       kicker: 'Accuracy',
       title: 'Is My Treadmill Speed Accurate?',

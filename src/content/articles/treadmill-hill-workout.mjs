@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Hill Workout',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 15, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-06',
-  modified: '2026-11-15',
+  modified: '2026-12-03',
   socialProof: '1.9k',
   h1: ['Treadmill Hill Workouts', 'That Use the Incline Properly'],
   standfirst:
@@ -289,7 +289,7 @@ export default {
             For hikers it doubles as specific preparation. Wearing the boots and a lightly loaded
             pack you will use on the trail, and building the duration over several weeks, is a
             sensible way to prepare for a hilly walking trip, though it does nothing for the
-            descents (see below).
+            descents (see below). For heavier packs, our guide to the <a href="/best-treadmills-for-rucking/" class="text-[#0F62FE] font-medium">best treadmills for rucking</a> lists seven machines rated 300 to 500 lb that can climb with the load on board.
           </p>
           <p>
             Our guide to

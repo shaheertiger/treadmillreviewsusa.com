@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills With Netflix',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-24',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '1.1k',
   h1: ['Best Treadmills With Netflix', 'Which Screens Actually Stream'],
   standfirst:
@@ -545,6 +545,12 @@ export default {
   ],
   relatedHeading: 'Related Treadmill Screen Guides',
   related: [
+    {
+      kicker: 'Features',
+      title: 'Best Treadmills With USB Charging Ports',
+      blurb: 'Eight picks with a stated USB charging port.',
+      url: '/best-treadmills-with-usb-charging/',
+    },
     {
       kicker: 'Screens',
       title: 'Best Treadmills With Screens',

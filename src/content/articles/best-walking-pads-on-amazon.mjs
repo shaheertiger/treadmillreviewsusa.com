@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-16',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '2.1k',
   h1: ['Best Walking Pads', 'on Amazon'],
   standfirst:
@@ -448,7 +448,7 @@ export default {
             caps at 2.5 mph with the handlebar down; and the
             <a href="/treaflow-walking-pad/" class="text-[#0F62FE] font-medium">Treaflow 3100W</a>
             is sold almost entirely through third-party sellers, with an 8% incline set by pegs and a
-            warranty question to settle first. They can make sense for light, occasional use. They are not better value than a pad whose figures you can check.
+            warranty question to settle first. They can make sense for light, occasional use. They are not better value than a pad whose figures you can check. If you already own the WELLFIT, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide decodes the error codes in the TM037 and TM037 Pro manuals.
           </p>
           <p>
             Before you buy any budget pad, look for three things: a belt size on the listing, not just

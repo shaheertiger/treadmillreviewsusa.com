@@ -7,9 +7,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-06',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.4k',
   h1: ['Incline Trainer vs', 'Treadmill'],
   standfirst:
@@ -132,7 +132,7 @@ export default {
             <strong>Hikers and mountain walkers.</strong> The clearest case. If you are preparing for a
             trip with sustained steep climbing and live somewhere flat, an incline trainer is about the
             closest you can get to rehearsing it indoors. Pair steep sessions with carrying the pack
-            you will use, building up gradually, and the specificity is hard to match.
+            you will use, building up gradually, and the specificity is hard to match. If the pack is the main load rather than the grade, our guide to the <a href="/best-treadmills-for-rucking/" class="text-[#0F62FE] font-medium">best treadmills for rucking</a> covers seven machines rated 300 to 500 lb, most with ordinary 12 to 15% inclines.
           </p>
           <p>
             <strong>People who want hard work without running.</strong> Some people cannot run, do not

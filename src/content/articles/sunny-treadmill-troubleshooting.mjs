@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-30',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.0k',
   h1: ['Sunny Treadmill Troubleshooting:', 'Power, Belt, Console and Remote'],
   standfirst:
@@ -81,7 +81,7 @@ export default {
           <p>
             For faults that are the same on every brand, our
             <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>
-            goes symptom by symptom. Owners of other budget walking pads can turn to our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide, built on three Yesoul manuals, or our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide, which covers Costway&rsquo;s E01 to E07 codes and remote pairing.
+            goes symptom by symptom. Owners of other budget walking pads can turn to our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide, built on three Yesoul manuals, or our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide, which covers Costway&rsquo;s E01 to E07 codes and remote pairing. WELLFIT owners have our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide, which decodes the TM037 and TM037 Pro error codes.
           </p>`,
     },
     {
@@ -481,7 +481,7 @@ export default {
             the incline rises and lowers as it resets, so keep clear. The SF-T7515SMART manual also says the incline
             should be at zero before folding. Our guide to a
             <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">treadmill incline not working</a>
-            covers the general causes.
+            covers the general causes. If the wire and the reset are not the problem and the motor itself has failed, our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> puts the part at $100 to $250.
           </p>`,
     },
     {

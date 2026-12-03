@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Spirit Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-14',
-  modified: '2026-11-29',
+  modified: '2026-12-03',
   socialProof: '1.6k',
   h1: ['Spirit Treadmills:', 'The XT Range, Warranty and Apps'],
   standfirst:
@@ -180,7 +180,7 @@ export default {
             mix of model years. For the XT285, Spirit lists 350 lb and a retailer comparison table
             325 lb. Retailer tables also give older, lower weight ratings for the XT485 and XT685
             than Spirit's current 425 lb, which is consistent with the ratings having risen between
-            generations. The figure on the frame label of the unit you buy is the one that counts.
+            generations. The figure on the frame label of the unit you buy is the one that counts. For how Spirit&rsquo;s prices compare with Sole, 3G and the Amazon brands at these ratings, see our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Speed and incline</h3>
           <p>

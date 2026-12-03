@@ -4,10 +4,10 @@ export default {
   description: "The Life Fitness T3 is the best treadmill for heavy people: 400 lb capacity, AC motor, 22 x 60 in. deck, 3 in. rollers. Six picks from the $1,199 Sole F65.",
   crumbLabel: 'Best Treadmills for Heavy People',
   kicker: "Buyer's Guide",
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-09-08',
-  modified: '2026-11-29',
+  modified: '2026-12-03',
   socialProof: '3.4k',
   h1: ['Best Treadmills for', 'Heavy People'],
   standfirst:
@@ -446,6 +446,18 @@ export default {
   ],
   relatedHeading: 'Related Durability &amp; Ownership Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'How Much Does a Heavy Duty Treadmill Cost?',
+      blurb: '$250 to $4,250 by capacity tier (Dec 2026).',
+      url: '/how-much-does-a-heavy-duty-treadmill-cost/',
+    },
+    {
+      kicker: 'Rucking',
+      title: 'Best Treadmills for Rucking',
+      blurb: 'Seven picks rated 300 to 500 lb with real incline.',
+      url: '/best-treadmills-for-rucking/',
+    },
     {
       kicker: 'Spec',
       title: 'What Horsepower Do I Need?',

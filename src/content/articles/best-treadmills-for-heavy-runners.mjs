@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills for Heavy Runners',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-24',
-  modified: '2026-11-30',
+  modified: '2026-12-03',
   socialProof: '1.2k',
   h1: ['Best Treadmills for Heavy Runners', '350 lb+ Capacity at 12 mph'],
   standfirst:
@@ -43,7 +43,7 @@ export default {
             and the longest deck here.</strong> The <a href="/sole-f85-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>SOLE F85</a> is the alternative folding runner with a
             large touchscreen, the Sole ST90 is a slat-belt machine for runners who want a 400 lb rating
             and a belt that does not need waxing, and the ATEEDGE is the only machine under $600 that
-            states 400 lb and 12 mph, with a short deck that limits how much running it suits.
+            states 400 lb and 12 mph, with a short deck that limits how much running it suits. For prices across the whole category, see our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a heavy-duty treadmill costs</a>, which found a median of about $2,300 on 3 December 2026.
           </p>
           <ul>
             <li><strong>Capacity for running:</strong> buy 75 to 100 lb above your weight, so a 300 lb runner needs a 375 to 400 lb rating.</li>

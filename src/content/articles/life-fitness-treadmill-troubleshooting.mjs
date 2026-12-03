@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-12-02',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.0k',
   h1: ['Life Fitness Treadmill Troubleshooting:', 'Power, E-Stop, Belt, Incline and Console Fixes'],
   standfirst:
@@ -644,6 +644,12 @@ export default {
   ],
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Freemotion Treadmill Troubleshooting',
+      blurb: 'Ten manual-backed fixes for treadmills and incline trainers.',
+      url: '/freemotion-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Brand',
       title: 'Life Fitness Treadmills',

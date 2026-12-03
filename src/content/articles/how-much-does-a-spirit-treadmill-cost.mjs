@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-29',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Spirit Treadmill Cost?'],
   standfirst:
@@ -491,6 +491,12 @@ export default {
   ],
   relatedHeading: 'Related Spirit and Treadmill Price Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'How Much Does a Heavy Duty Treadmill Cost?',
+      blurb: '$250 to $4,250 by capacity tier (Dec 2026).',
+      url: '/how-much-does-a-heavy-duty-treadmill-cost/',
+    },
     {
       kicker: 'Brand',
       title: 'Spirit Treadmills',

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-06',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.9k',
   h1: ['Treadmill Tripping', 'the Breaker?'],
   standfirst:
@@ -184,7 +184,7 @@ export default {
             Larger machines, and commercial-grade machines with <a href="/ac-vs-dc-treadmill-motor/" class="text-[#0F62FE] font-medium" data-autolink>AC motors</a>, are more likely to call
             for a dedicated 20-amp circuit, and some need a specific outlet type. Your rating plate
             and manual are the authority, not a general figure from the internet, including this
-            page. Schwinn’s guides, for instance, call for a dedicated 15-amp circuit, as our <a href="/schwinn-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Schwinn troubleshooting guide</a> notes.
+            page. Schwinn’s guides, for instance, call for a dedicated 15-amp circuit, as our <a href="/schwinn-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Schwinn troubleshooting guide</a> notes. Freemotion&rsquo;s gym and home-gym machines have their own electrical rules too, set out in our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide.
           </p>
           <p>
             In practice, most home treadmills run happily on a standard grounded 15-amp household
