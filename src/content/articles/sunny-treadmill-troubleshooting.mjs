@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-30',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.0k',
   h1: ['Sunny Treadmill Troubleshooting:', 'Power, Belt, Console and Remote'],
   standfirst:

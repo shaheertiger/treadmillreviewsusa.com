@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-27',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.1k',
   h1: ['Walking Pad Making Noise?', 'Squeak, Click and Hum Fixes'],
   standfirst:

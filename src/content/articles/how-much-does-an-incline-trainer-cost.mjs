@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-23',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.1k',
   h1: ['How Much Does an', 'Incline Trainer Cost?'],
   standfirst:

@@ -4,10 +4,10 @@ export default {
   description: "The NordicTrack X24 is a $4,299 home incline trainer: -6% to 40% grade, 4.25 CHP, 400 lb, 24-inch screen. Speed drops to 6 mph from 25% grade; iFIT $39/mo.",
   crumbLabel: 'NordicTrack X24 Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-05',
-  modified: '2026-11-30',
+  modified: '2026-12-03',
   socialProof: '1.9k',
   h1: ['NordicTrack X24', 'Treadmill Review'],
   standfirst:

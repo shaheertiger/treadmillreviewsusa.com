@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills With an AC Motor',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-24',
-  modified: '2026-11-30',
+  modified: '2026-12-03',
   socialProof: '1.1k',
   h1: ['Best Treadmills With an AC Motor', 'Commercial-Grade Picks'],
   standfirst:

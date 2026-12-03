@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How Much Does a Treadmill Weigh?',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-03',
   socialProof: '1.4k',
   h1: ['How Much Does', 'a Treadmill Weigh?'],
   standfirst:

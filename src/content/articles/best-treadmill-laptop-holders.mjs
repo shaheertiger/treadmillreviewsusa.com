@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Laptop Holders',
   breadcrumb: { name: 'Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '1.4k',
   h1: ['Best Treadmill Laptop Holders', 'Trays, Desks and Phone Mounts'],
   standfirst:

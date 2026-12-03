@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-22',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.3k',
   h1: ['Walking Pad Not Working?', 'Belt, Remote and Power Fixes'],
   standfirst:

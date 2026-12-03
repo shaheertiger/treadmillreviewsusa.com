@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmills With Bluetooth Speakers',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-06',
-  modified: '2026-11-30',
+  modified: '2026-12-03',
   socialProof: '1.8k',
   h1: ['Best Treadmills With', 'Bluetooth Speakers'],
   standfirst:

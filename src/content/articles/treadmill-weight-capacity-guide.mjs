@@ -4,10 +4,10 @@ export default {
   description: "Treadmills are typically rated 250–400 lb. Buy 50 lb over your weight to walk, 75–100 lb over to run: running strides load the deck at 2–3x body weight.",
   crumbLabel: 'Treadmill Weight Capacity Guide',
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-12-03',
   socialProof: '2.4k',
   h1: ['Treadmill Weight Capacity:', 'What Limit Do You Need?'],
   standfirst:

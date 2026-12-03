@@ -5,10 +5,10 @@ export default {
     'The Treaflow walking pad is a $110-$160 under-desk pad sold on Amazon. What its listing confirms, the 8% peg incline, the warranty question, and who it suits.',
   crumbLabel: 'Treaflow Walking Pad',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '1.8k',
   h1: ['Treaflow Walking Pad', 'Review: The 3100W'],
   standfirst:

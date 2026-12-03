@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-13',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '3.1k',
   h1: ['Best Treadmills', 'Under $300'],
   standfirst:

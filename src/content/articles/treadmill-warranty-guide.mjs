@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-06',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '2.6k',
   h1: ['Treadmill Warranties', 'Explained'],
   standfirst:

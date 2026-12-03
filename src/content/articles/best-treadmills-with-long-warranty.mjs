@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills With the Longest Warranty',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-21',
-  modified: '2026-11-29',
+  modified: '2026-12-03',
   socialProof: '1.3k',
   h1: ['Best Treadmills With', 'the Longest Warranty'],
   standfirst:

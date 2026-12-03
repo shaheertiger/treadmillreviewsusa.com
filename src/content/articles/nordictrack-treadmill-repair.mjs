@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-11-21',
-  modified: '2026-12-02',
+  modified: '2026-12-03',
   socialProof: '1.1k',
   h1: ['NordicTrack Treadmill Repair:', 'Warranty Service, Parts and What It Costs'],
   standfirst:

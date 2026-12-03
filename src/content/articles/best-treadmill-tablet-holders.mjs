@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmill Tablet Holders',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-12-03',
   socialProof: '1.6k',
   h1: ['Best Treadmill Tablet Holders', 'and Phone Mounts'],
   standfirst:

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Smart Treadmills',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-13',
-  modified: '2026-11-30',
+  modified: '2026-12-03',
   socialProof: '2.7k',
   h1: ['Best Smart Treadmills', 'Screens, Apps and the Ongoing Cost'],
   standfirst:

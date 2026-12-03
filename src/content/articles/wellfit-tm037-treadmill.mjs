@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Wellfit TM037',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 3, 2026',
   published: '2026-10-08',
-  modified: '2026-12-01',
+  modified: '2026-12-03',
   socialProof: '1.9k',
   h1: ['Wellfit Treadmill Reviews:', 'The TM037 Walking Pad'],
   standfirst:
