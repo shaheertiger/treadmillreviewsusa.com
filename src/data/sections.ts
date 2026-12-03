@@ -3281,6 +3281,20 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-wont-speed-up/',
           },
           {
+            title: 'Freemotion Treadmill Troubleshooting',
+            description:
+              'Ten manual-backed fixes: safety key, shared circuits, belt tension, incline calibration and the network.',
+            badge: 'Freemotion',
+            url: '/freemotion-treadmill-troubleshooting/',
+          },
+          {
+            title: 'WELLFIT Walking Pad Troubleshooting',
+            description:
+              'Error codes from the TM037 and TM037 Pro manuals, remote pairing, belt and lubrication fixes.',
+            badge: 'WELLFIT',
+            url: '/wellfit-walking-pad-troubleshooting/',
+          },
+          {
             title: 'LifeSpan Treadmill Troubleshooting',
             description:
               'Intelli-Guard stops, Omni Hub UART errors, DC codes, belt and lube, from LifeSpan manuals.',

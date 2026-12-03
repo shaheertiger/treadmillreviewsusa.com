@@ -185,8 +185,8 @@ export default {
             Treadmill</strong> ($247.99 and $289.99 versions) names a "USB Charging Port" in its Amazon title, but
             its feature bullets never mention it and Roomfitters publishes no spec sheet we could read, so we did
             not include it. The <strong>Ksports Foldable 16 Inch Wide</strong> treadmill ($264.99) lists
-            "USB/auxiliary ports for playing music", which is not a charging claim. And the XTERRA TR65 and TR75
-            listings we read did not mention a USB port at all.
+            "USB/auxiliary ports for playing music", which is not a charging claim. And the Amazon listing details we
+            could read for the XTERRA TR65 and TR75 did not mention a USB port at all.
           </p>`,
     },
     {
@@ -288,7 +288,7 @@ export default {
             The angle many buyers start from is a walking pad with a USB port to charge a phone at a standing
             desk. On 3 December 2026 we found very few. Most walking pads have no console at all, only a small
             display in the deck and a remote, so there is nowhere to put a socket. None of the walking pads from
-            established brands that we checked listed a USB charging port.
+            established brands that came up in our Amazon searches named a USB charging port in its title.
           </p>
           <p>
             The listings that do mention one are folding treadmills with a handlebar and console that sellers also
@@ -317,7 +317,7 @@ export default {
             sticks to what the makers' product pages and listings state, plus general care around a moving belt.
           </p>
           <ul>
-            <li><strong>Plug the treadmill into the right outlet.</strong> Horizon's spec tables for the T101 Connect, T202 and 7.0 AT give the electrical requirement as 60Hz, 120V and state "Not compatible w/ GFCI outlets". Check your outlet before delivery day. Our guide to a <a href="/treadmill-extension-cord/" class="text-[#0F62FE] font-medium">treadmill extension cord</a> explains why most makers advise against running one through an extension lead.</li>
+            <li><strong>Plug the treadmill into the right outlet.</strong> Horizon's spec tables for the T101 Connect, T202 and 7.0 AT give the electrical requirement as 60Hz, 120V and state "Not compatible w/ GFCI outlets". Check your outlet before delivery day. Our guide to a <a href="/treadmill-extension-cord/" class="text-[#0F62FE] font-medium">treadmill extension cord</a> explains why manuals advise against running one through an extension cord.</li>
             <li><strong>Keep the charging cable short and above the deck.</strong> A cable that hangs from the console can swing into the handrail or, worse, toward the belt. Use a cable just long enough to reach the holder, and route it up rather than down.</li>
             <li><strong>Do not reach for the phone at speed.</strong> Adjust the device before you start or after you slow down. Every Horizon and SOLE here has speed controls on the console or handgrips, so you should not need to touch the phone to change pace.</li>
             <li><strong>Use the safety key or lanyard.</strong> The Echelon Stride listing names a safety stop lanyard and a metal safety bar under the deck, and states it meets UL 1647 and EN 20957. Clip the lanyard on every time, especially when your attention is on a screen.</li>
@@ -578,7 +578,7 @@ export default {
       bottomLine:
         'The pick if storing the treadmill flat matters most and you plan to use Echelon\'s classes. Check the warranty and holder before buying.',
       description:
-        'The Echelon Stride is here for its storage rather than its console. Its Amazon listing title ends with "USB Charging Port + 30-Day Free Membership", and the feature bullets repeat "USB charging port" in a list that also includes a 20 by 55-inch running deck, integrated handlebar heart-rate sensors, a top speed of 12 mph, a maximum incline of 10%, side steps, Bluetooth, a steel handle, a safety stop lanyard and a patented auto-fold that folds the deck to 10 inches with built-in transport wheels. It states a 300 lb capacity, a metal safety bar under the running deck to stop objects being pulled under, and compliance with UL 1647 and EN 20957. The listing includes a free 30-day trial of the Echelon Premier Membership, with live and on-demand classes through the Echelon Fit app for up to five users. It does not state the port type or output, speakers, a tablet holder or a warranty term, and Echelon\'s own store no longer listed this model when we checked. Amazon showed $1,299.99 on 3 December 2026.',
+        'The Echelon Stride is here for its storage rather than its console. Its Amazon listing title ends with "USB Charging Port + 30-Day Free Membership", and the feature bullets repeat "USB charging port" in a list that also includes a 20 by 55-inch running deck, integrated handlebar heart-rate sensors, a top speed of 12 mph, a maximum incline of 10%, side steps, Bluetooth, a steel handle, a safety stop lanyard and a patented auto-fold that folds the deck to 10 inches with built-in transport wheels. It states a 300 lb capacity, a metal safety bar under the running deck to stop objects being pulled under, and compliance with UL 1647 and EN 20957. The listing includes a free 30-day trial of the Echelon Premier Membership, with live and on-demand classes through the Echelon Fit app for up to five users. It does not state the port type or output, speakers, a tablet holder or a warranty term, and Echelon\'s own store did not list this original Stride model in its product feed when we checked. Amazon showed $1,299.99 on 3 December 2026.',
     },
     {
       id: 'merax-3hp-incline-usb',
