@@ -78,7 +78,7 @@ export default {
             If anything smells hot, the belt keeps running after you pull the safety key, or a breaker
             trips the moment the belt starts, stop using the treadmill and call XTERRA. For the same
             checks on any brand, see our
-            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>. Owners of a Yesoul folding treadmill have their own <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul troubleshooting guide</a>, with the error codes from three Yesoul manuals.
+            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>. Owners of a Yesoul folding treadmill have their own <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul troubleshooting guide</a>, with the error codes from three Yesoul manuals. At the commercial end, our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide covers the same key, power and belt checks on Freemotion treadmills and incline trainers.
           </p>`,
     },
     {

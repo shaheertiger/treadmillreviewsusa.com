@@ -224,7 +224,7 @@ export default {
             incline motor replacement out of warranty can cost a meaningful share of a <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>budget treadmill</a>&rsquo;s
             price, plus a technician visit. Our
             <a href="/treadmill-repair-guide/" class="text-[#0F62FE] font-medium">treadmill repair guide</a>
-            sets out typical repair costs.
+            sets out typical repair costs. For the incline motor alone, our <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> guide puts the part at $100 to $250, plus $185 to $270 for a technician.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Comparison</th><th class="${th}">Extra price</th><th class="${th}">Extra cover</th></tr></thead>

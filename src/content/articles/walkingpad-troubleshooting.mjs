@@ -59,7 +59,7 @@ export default {
           <p>
             For a full-size treadmill, our <a href="/proform-treadmill-troubleshooting/" class="${a}">ProForm treadmill
             troubleshooting</a> guide follows the same order of checks, and for an office desk treadmill our
-            <a href="/lifespan-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LifeSpan desk treadmill fixes</a> guide covers Intelli-Guard and console cable faults. Other walking pads have their own codes: our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide covers the Yesoul W2 manual and its remote, and our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide covers Costway&rsquo;s E01 to E07 codes, remote pairing and the fuse.
+            <a href="/lifespan-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LifeSpan desk treadmill fixes</a> guide covers Intelli-Guard and console cable faults. Other walking pads have their own codes: our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide covers the Yesoul W2 manual and its remote, and our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide covers Costway&rsquo;s E01 to E07 codes, remote pairing and the fuse. For a WELLFIT pad, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide decodes the TM037 and TM037 Pro error codes, where E07 means the safety key is off.
           </p>`,
     },
     {

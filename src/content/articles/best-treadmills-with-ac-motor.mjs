@@ -56,7 +56,7 @@ export default {
             24 November 2026, mostly from third-party sellers, and they move. If you are still deciding
             whether you need an AC motor at all, read our
             <a href="/ac-vs-dc-treadmill-motor/" class="text-[#0F62FE] font-medium">AC vs DC treadmill motor guide</a>
-            first; this page assumes you have decided you do.
+            first; this page assumes you have decided you do. For prices across every machine rated for heavy use, not just AC models, see our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

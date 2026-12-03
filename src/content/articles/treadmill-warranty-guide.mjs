@@ -61,7 +61,7 @@ export default {
             range widely, from a few years to lifetime. Read the definition: a motor warranty
             usually covers the drive motor itself, not the motor controller board that drives it,
             and not the labour to fit a replacement. The incline motor is often treated as a part
-            rather than as "the motor".
+            rather than as "the motor". That distinction matters out of warranty: our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> puts the part at $100 to $250, plus $185 to $270 if a technician fits it.
           </p>
           <p>
             <strong>Parts.</strong> Everything else that can fail: the controller board, console

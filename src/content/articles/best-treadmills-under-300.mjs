@@ -85,7 +85,7 @@ export default {
             October 2026, and the three cards added on 9 November 2026 were checked against their
             Amazon listings and, for Sunny, its own store on 6 November. The Wellfit TM037, which
             was on this list until it could no longer be found on Amazon, has
-            <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium">its own review on this site</a>.
+            <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium">its own review on this site</a>. Owners can find its error codes, remote pairing and belt fixes in our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide.
           </p>
           <p>
             Four rules decided the list. <strong>Price:</strong> each machine had to be on sale

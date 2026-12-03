@@ -165,7 +165,7 @@ export default {
             $449, is rated for 300 lb, while its $359 Z1R is rated for 242 lb, and Goplus sells a
             walking pad titled with a 340 lb capacity for $179.99 on its own store (checked November
             2026). A higher rating is worth paying for if you are near the limit of a cheaper pad, but
-            a high number on a cheap pad deserves a close look at the motor and frame behind it. If you need more than a pad, the folding machines in our <a href="/best-treadmills-under-400/" class="text-[#0F62FE] font-medium">under-$400 roundup</a> carry 250 to 400 lb ratings.
+            a high number on a cheap pad deserves a close look at the motor and frame behind it. If you need more than a pad, the folding machines in our <a href="/best-treadmills-under-400/" class="text-[#0F62FE] font-medium">under-$400 roundup</a> carry 250 to 400 lb ratings. Our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a> covers what higher-rated full treadmills cost.
           </p>
           <p>
             <strong>The motor.</strong> Almost every walking pad advertises horsepower, and almost

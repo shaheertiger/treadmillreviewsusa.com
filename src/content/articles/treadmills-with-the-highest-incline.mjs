@@ -435,7 +435,7 @@ export default {
           <p>
             <strong>Hiking, trail and mountain events.</strong> This is where 30 to 40% earns its
             price. Steep trail sections regularly exceed 20%, and sustained walking at 20 to 40% with a
-            pack is the closest a treadmill gets to a long mountain climb. Our <a href="/best-treadmills-for-hiking/" class="text-[#0F62FE] font-medium">treadmills for hiking</a> guide picks six for this, including the CURSOR, which reaches 32% for $199.99.
+            pack is the closest a treadmill gets to a long mountain climb. Our <a href="/best-treadmills-for-hiking/" class="text-[#0F62FE] font-medium">treadmills for hiking</a> guide picks six for this, including the CURSOR, which reaches 32% for $199.99. If the load is a heavy pack rather than a steep grade, our guide to the <a href="/best-treadmills-for-rucking/" class="text-[#0F62FE] font-medium">best treadmills for rucking</a> picks seven machines rated 300 to 500 lb with real incline.
           </p>
           <p>
             <strong>Low-impact conditioning.</strong> Steep walking at low speed raises effort without

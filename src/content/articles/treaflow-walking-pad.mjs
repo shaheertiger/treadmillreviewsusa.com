@@ -379,7 +379,7 @@ export default {
             <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium">walking pads with handrail</a>
             roundup covers two-in-one designs. For a similarly priced pad read the same careful way,
             see our
-            <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium">Wellfit TM037 review</a>.
+            <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium">Wellfit TM037 review</a>. Its owners have a <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide built on the TM037 and TM037 Pro manuals.
             And if you are comparing budget pads sold under marketplace names generally, our pages on
             the
             <a href="/streamdale-folding-treadmill/" class="text-[#0F62FE] font-medium">Streamdale folding treadmill</a>

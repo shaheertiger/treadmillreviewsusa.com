@@ -220,7 +220,7 @@ export default {
             with the incline motor covered under parts for a shorter time. If your incline does stop,
             our guide to
             <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">a treadmill incline that is not working</a>
-            covers the checks to make before calling support.
+            covers the checks to make before calling support. If the motor itself has failed, our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> found parts at $100 to $250 on 3 December 2026.
           </p>`,
     },
     {

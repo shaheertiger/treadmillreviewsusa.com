@@ -111,7 +111,7 @@ export default {
             If the lubricant that came with the pad has run out, check the label of any replacement
             for two things: that it says 100% silicone, and that it is intended for treadmills. A
             bottle lasts a long time at walking pad quantities, so there is no need to buy a large
-            one. For UREVO pads, the maker gives 5 to 10 ml per application, as our <a href="/urevo-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">UREVO walking pad troubleshooting</a> guide notes.
+            one. For UREVO pads, the maker gives 5 to 10 ml per application, as our <a href="/urevo-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">UREVO walking pad troubleshooting</a> guide notes. For WELLFIT pads, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide sets out how often to lubricate, from the TM037 manuals.
           </p>`,
     },
     {

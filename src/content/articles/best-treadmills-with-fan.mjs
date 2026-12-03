@@ -185,7 +185,7 @@ export default {
             A clip-on fan is not worse by definition. Because it can be angled and moved, it may reach your
             face better than a fixed vent. But it also falls off, needs its cable or battery, and is easy to
             replace for a few dollars, so it should not be what tips you toward a $500 treadmill. If a listing
-            says &ldquo;fan included&rdquo;, read the bullets to see which kind you are getting.
+            says &ldquo;fan included&rdquo;, read the bullets to see which kind you are getting. If you want a port to power a clip fan or a phone, our guide to the <a href="/best-treadmills-with-usb-charging/" class="text-[#0F62FE] font-medium">best treadmills with USB charging</a> lists eight treadmills with a stated USB charging port, from $249.99 to $1,299.99.
           </p>`,
     },
     {

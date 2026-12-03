@@ -87,7 +87,7 @@ export default {
             surges or stops at random, an incline that will not move, an error code that returns
             after a reset, or grinding from the motor or rollers. Those point to a motor, a control
             board, a sensor, an incline motor or bearings, and they are worth a professional
-            diagnosis.
+            diagnosis. For the incline motor, our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> puts the part at $100 to $250 and a technician&rsquo;s fitting at $185 to $270.
           </p>`,
     },
     {

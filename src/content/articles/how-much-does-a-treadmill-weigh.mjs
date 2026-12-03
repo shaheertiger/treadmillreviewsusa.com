@@ -165,7 +165,7 @@ export default {
             because the frame, deck and motor that make them heavy are also what let them carry
             more load. But the rating is the manufacturer's stated limit, not something you can
             derive from the machine's weight, and the ratings themselves are not tested to one
-            common standard across brands. For the lightest machines, our <a href="/best-portable-treadmills/" class="text-[#0F62FE] font-medium">best portable treadmills</a> list five under 70 lb.
+            common standard across brands. What a higher rating costs is set out in our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a heavy-duty treadmill costs</a>. For the lightest machines, our <a href="/best-portable-treadmills/" class="text-[#0F62FE] font-medium">best portable treadmills</a> list five under 70 lb.
           </p>
           <p>
             Running loads the deck well beyond your standing body weight, because each footstrike

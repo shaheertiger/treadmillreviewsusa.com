@@ -289,7 +289,7 @@ export default {
             For hikers it doubles as specific preparation. Wearing the boots and a lightly loaded
             pack you will use on the trail, and building the duration over several weeks, is a
             sensible way to prepare for a hilly walking trip, though it does nothing for the
-            descents (see below).
+            descents (see below). For heavier packs, our guide to the <a href="/best-treadmills-for-rucking/" class="text-[#0F62FE] font-medium">best treadmills for rucking</a> lists seven machines rated 300 to 500 lb that can climb with the load on board.
           </p>
           <p>
             Our guide to

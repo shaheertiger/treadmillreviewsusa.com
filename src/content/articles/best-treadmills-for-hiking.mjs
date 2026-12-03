@@ -373,7 +373,7 @@ export default {
             loading your full trip weight on day one. A well-fitted hiking pack or a
             <a href="/best-weighted-vests-for-walking/" class="text-[#0F62FE] font-medium">weighted vest for walking</a>
             both work; a pack rehearses the real thing, a vest sits closer to the body and is easier
-            to hold steady. Remember the machine’s weight limit covers you plus the load.
+            to hold steady. Remember the machine’s weight limit covers you plus the load. If you plan to train with a heavy pack every week, our guide to the <a href="/best-treadmills-for-rucking/" class="text-[#0F62FE] font-medium">best treadmills for rucking</a> picks seven machines rated 300 to 500 lb with real incline.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr>

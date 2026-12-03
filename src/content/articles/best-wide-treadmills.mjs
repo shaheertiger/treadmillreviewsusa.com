@@ -311,7 +311,7 @@ export default {
             350 to 400 lb where sources agree; two machines have ratings that differ between
             sources and are discussed on their cards. Our
             <a href="/treadmill-weight-capacity-guide/" class="text-[#0F62FE] font-medium">weight capacity guide</a>
-            explains what the rating does and does not tell you.
+            explains what the rating does and does not tell you. Our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a heavy-duty treadmill costs</a> shows what a higher rating adds to the price.
           </p>
           <p>
             <strong>Motor.</strong> Motor ratings were the figure sources disagreed on most often,

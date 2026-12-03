@@ -179,7 +179,7 @@ export default {
             <strong>The serious runner.</strong> Thirty-plus miles a week, or two runners in the
             house, or over 6'2". <strong>$1,800-$2,800.</strong> Deck width, frame mass and motor
             margin all start to matter within your ownership window. Our guide to
-            <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> shows what one heavy-duty brand charges at this level.
+            <a href="/how-much-does-a-spirit-treadmill-cost/" class="text-[#0F62FE] font-medium">Spirit treadmill prices</a> shows what one heavy-duty brand charges at this level. For the wider market, our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">what a heavy-duty treadmill costs</a> sets $250 to $900 Amazon-brand listings rated 400 to 500 lb against $1,200 to $4,250 machines from Sole, Spirit and 3G.
           </p>
           <p>
             <strong>The high-capacity or multi-user household.</strong> Over 250 lbs, or three-plus

@@ -425,7 +425,7 @@ export default {
             suspect, and recalibrating the MCB is the next step. The newer manuals check that the display changes
             when you press the incline buttons, then the cable connections at the top of the mast and under the
             motor cover. A creak when inclining is usually dry joints in the elevation rack or a dry incline motor
-            screw, according to the care guide, which recommends PTFE grease and spray for them. See also our
+            screw, according to the care guide, which recommends PTFE grease and spray for them. If the motor itself has failed, our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> prices the part and covers a Schwinn incline stuck on high. See also our
             guide to a
             <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">treadmill incline not working</a>.
           </p>

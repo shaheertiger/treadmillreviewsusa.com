@@ -298,7 +298,7 @@ export default {
           </p>
           <p>
             <strong>The incline motor</strong> is worth suspecting only after a recalibration has failed
-            and the connectors under the deck have been checked with the power off. <strong>The
+            and the connectors under the deck have been checked with the power off. If it does need replacing, our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> has part prices by brand and what a technician charges to fit one. <strong>The
             console</strong> is the most model-specific part on the machine; on iFIT touchscreens a
             replacement is ordered by model number and may need activating afterwards.
           </p>`,

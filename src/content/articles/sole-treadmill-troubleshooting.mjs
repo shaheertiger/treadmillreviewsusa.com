@@ -89,7 +89,7 @@ export default {
             manuals make regular lubrication part of the warranty, and our
             <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon treadmill troubleshooting</a> guide notes that the original Echelon Stride&rsquo;s manual
             does not call for lubrication. Do not carry advice from one
-            brand to the other without checking your own manual. The same goes for budget brands: our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide works from three Yesoul manuals, and our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide from Costway&rsquo;s SuperFit manual.
+            brand to the other without checking your own manual. The same goes for budget brands: our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide works from three Yesoul manuals, and our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide from Costway&rsquo;s SuperFit manual. Gym-grade machines have one too: our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide collects ten manual-backed fixes for Freemotion treadmills and incline trainers.
           </p>`,
     },
     {
@@ -451,7 +451,7 @@ export default {
             With the machine unplugged, look for anything under the deck in the incline's path
             before running anything. Calibration uses the model-specific key sequence described in
             the reset section, with nobody on the belt. If the incline motor does not respond after
-            a calibration, contact Sole service.
+            a calibration, contact Sole service. Our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> covers what a replacement costs and whether a lifetime motor warranty covers it.
           </p>`,
     },
     {

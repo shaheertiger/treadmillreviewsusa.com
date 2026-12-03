@@ -85,7 +85,7 @@ export default {
             If the belt keeps moving after you pull the clip, you smell burning, or the treadmill trips its breaker the
             moment it is switched on, stop using it, turn it off, unplug it and call for service. For the same checks
             on any brand, see our
-            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>.
+            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>. If your gym or home gym also runs Freemotion machines, our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide covers that brand&rsquo;s own electrical rules, belt tension and incline calibration.
           </p>`,
     },
     {

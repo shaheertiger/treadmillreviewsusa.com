@@ -106,7 +106,7 @@ export default {
             A few familiar names are missing on purpose. The <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Wellfit TM037</a> has a fold-up rail and
             appears in our list of
             <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">walking pads with incline</a>,
-            so we have not repeated it here. Several low-cost 2-in-1 pads sold under many brand
+            so we have not repeated it here. If you already own a TM037, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide covers its error codes, remote pairing and belt care. Several low-cost 2-in-1 pads sold under many brand
             names had capacities and belt sizes that changed from one listing to the next, and
             Mobvoi's handrail models were described so differently across regions that we could
             not be sure which one a US buyer would receive.

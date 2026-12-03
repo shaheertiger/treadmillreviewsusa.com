@@ -100,7 +100,7 @@ export default {
             The X24 and X16 are sold by NordicTrack rather than on Amazon US, so the two cards
             below show the nearest machines Amazon does sell: an older 30% incline trainer from
             NordicTrack's sister brand <a href="/freemotion-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Freemotion</a>, and NordicTrack's own Commercial 2450 with the
-            same screen size. For most buyers the decision is not X24 or something else but X24 or X16. They share every
+            same screen size. If you go the Freemotion route, our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide covers incline calibration and the other fixes from Freemotion&rsquo;s manuals. For most buyers the decision is not X24 or something else but X24 or X16. They share every
             mechanical figure and the warranty; the X16 has a 16-inch screen and was $600 cheaper on
             NordicTrack’s checkout page on 5 November 2026. We have not tested the X24; what follows is
             what NordicTrack’s figures and independent coverage show.

@@ -246,7 +246,7 @@ export default {
             re-home at start-up. If the deck does not move at all, or moves and stalls, that is a
             fault rather than calibration, and our guide to a
             <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">treadmill incline that is not working</a>
-            is the next stop.
+            is the next stop. Brand guides show the routine in practice: our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide, for example, sets out calibration by console on Freemotion treadmills and incline trainers.
           </p>
           <p>
             Keep perspective. For training purposes, a grade error of a fraction of a percent is

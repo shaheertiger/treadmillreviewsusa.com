@@ -127,7 +127,7 @@ export default {
           </p>
           <p>
             <strong>Incline motor: $100-$300.</strong> An awkward but self-contained failure,
-            unrelated to belt friction.
+            unrelated to belt friction. Our <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> guide found a median part price of $135 across 415 listings on 3 December 2026, with a technician adding $185 to $270.
           </p>
           <p>
             <strong>Console or display: $150-$700</strong>, and this is where screen-based machines
