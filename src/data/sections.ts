@@ -963,6 +963,13 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-incline-motor-replacement-cost/',
           },
           {
+            title: 'Treadmill Roller Replacement Cost',
+            description:
+              'A front or rear roller cost $80 to $140 on 4 Dec 2026 (median $117); add $185 to $270 if a technician fits it.',
+            badge: 'Repair',
+            url: '/treadmill-roller-replacement-cost/',
+          },
+          {
             title: 'How Much Does a Bowflex Treadmill Cost?',
             description:
               'T6, T9 and T16 prices, delivery tiers, JRNY on top, and five-year cost.',
