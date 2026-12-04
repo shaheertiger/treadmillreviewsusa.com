@@ -5,10 +5,10 @@ export default {
     'Under $500 you are buying a walking machine, and the honest question is which compromises are acceptable. We compared six options, and two of them are walking pads rather than treadmills.',
   crumbLabel: 'Best Treadmills Under $500',
   kicker: "Buyer's Guide",
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-09-08',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '6.2k',
   h1: ['Best Treadmills', 'Under $500'],
   standfirst:
@@ -75,7 +75,7 @@ export default {
             <strong>Budget folding treadmills</strong> have an upright, a console, handrails and
             usually some incline. They look like a proper treadmill and, at this price, are
             spread thin: the same money is buying twice as much structure, so the deck, motor and
-            frame are all weaker than the walking pad equivalent.
+            frame are all weaker than the walking pad equivalent. Goplus’s auto-incline folding treadmills, for example, listed at $399.99 to $629.99 on Amazon on 4 December 2026, as our guide to <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a> shows.
           </p>
           <p>
             The decision comes down to whether you need handrails and incline. If you want

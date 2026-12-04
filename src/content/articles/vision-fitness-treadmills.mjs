@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Vision Fitness Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-05',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.3k',
   h1: ['Vision Fitness Treadmills:', 'The T600 Today, and the Home Models Before It'],
   standfirst:
@@ -169,7 +169,7 @@ export default {
             and, later, premium home machines, and Vision sat between them: home treadmills such as the TF20, T40 and
             T80 sold through specialty fitness dealers, plus light-commercial equipment. The recall notice lists Vision
             among the brands sold through dealers including G&amp;G Fitness, Fitness Expo and Treadmill Outlet, and
-            online at visionfitness.com, from 2012 until May 2025.
+            online at visionfitness.com, from 2012 until May 2025. For the sister brand’s machines, our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide covers the faults listed in Matrix and Johnson Health Tech manuals.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What Vision sells now</h3>
           <p>

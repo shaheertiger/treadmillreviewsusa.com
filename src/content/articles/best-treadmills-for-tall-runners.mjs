@@ -5,10 +5,10 @@ export default {
     'Above 6 feet, most treadmills are too short and some rooms are too low. We compared six 60-inch machines on deck width, frame mass and incline headroom.',
   crumbLabel: 'Best Treadmills for Tall Runners',
   kicker: "Buyer's Guide",
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-09-08',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '2.9k',
   h1: ['Best Treadmills for', 'Tall Runners'],
   standfirst:
@@ -439,6 +439,12 @@ export default {
   ],
   relatedHeading: 'Related Running &amp; Sizing Guides',
   related: [
+    {
+      kicker: 'Buying Guide',
+      title: 'Best Treadmills for Tall Walkers',
+      blurb: 'Seven walking treadmills with 55 to 60 in. belts, step-up heights and ceiling math.',
+      url: '/best-treadmills-for-tall-walkers/',
+    },
     {
       kicker: 'Runners',
       title: 'Best Treadmills for Running',

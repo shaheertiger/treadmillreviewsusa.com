@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-14',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.9k',
   h1: ['Treadmill Repair Near Me:', 'How to Find a Technician Worth Booking'],
   standfirst:
@@ -220,7 +220,7 @@ export default {
             with a treadmill; many have never opened one. They can be fine for mechanical jobs such
             as a belt or rollers, but for electronics, ask directly how many treadmills they repair
             and whether they can source parts for your brand. If the answer is vague, keep
-            looking.
+            looking. Our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide sets out what technicians charged to fit a roller on 4 December 2026, so you can compare quotes.
           </p>
           <p>
             <strong>Rural areas.</strong> Coverage can be thin outside towns. Some technicians

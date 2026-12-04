@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How to Replace a Treadmill Belt',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '2.4k',
   h1: ['How to Replace', 'a Treadmill Belt'],
   standfirst:
@@ -224,7 +224,7 @@ export default {
             <strong>2. Record the rear roller bolt positions.</strong> Put a paint-pen or tape mark
             on each tension bolt head and count the turns as you loosen them in the next steps. It
             gives you a starting point for retensioning, though a new belt will need its own
-            adjustment.
+            adjustment. With the belt off, it is also the cheapest moment to swap a worn roller; our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide covers doing both in one session.
           </p>
           <p>
             <strong>3. Remove the motor hood.</strong> Usually a handful of screws at the front of

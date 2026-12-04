@@ -136,6 +136,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-tall-runners/',
           },
           {
+            title: 'Best Treadmills for Tall Walkers',
+            description:
+              'Seven walking treadmills with 55 to 60 in. belts, compared by step-up height, ceiling math and weight rating.',
+            badge: 'Tall walkers',
+            url: '/best-treadmills-for-tall-walkers/',
+          },
+          {
             title: "Best Treadmills for Short People",
             description:
               "Five treadmills with a low step-up, from a 2.9 in. Jogtica deck to Horizon's 7 1/8 in. T101, plus reach and fold weight.",
@@ -598,6 +605,12 @@ export const SECTIONS: Section[] = [
             url: '/best-pink-walking-pads/',
           },
           {
+            title: 'Best Walking Pads for Jogging',
+            description:
+              'Walking pads and 2-in-1 pads that reach 6 to 7.6 mph, ranked by belt length, with the limits of jogging on one.',
+            url: '/best-walking-pads-for-jogging/',
+          },
+          {
             title: 'Best 3 HP Treadmills',
             description:
               'Seven picks, each labelled continuous, peak or unstated for its 3 HP rating.',
@@ -957,6 +970,13 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-incline-motor-replacement-cost/',
           },
           {
+            title: 'Treadmill Roller Replacement Cost',
+            description:
+              'A front or rear roller cost $80 to $140 on 4 Dec 2026 (median $117); add $185 to $270 if a technician fits it.',
+            badge: 'Repair',
+            url: '/treadmill-roller-replacement-cost/',
+          },
+          {
             title: 'How Much Does a Bowflex Treadmill Cost?',
             description:
               'T6, T9 and T16 prices, delivery tiers, JRNY on top, and five-year cost.',
@@ -1032,6 +1052,13 @@ export const SECTIONS: Section[] = [
               'Every LifeSmart from the $599 AT1 Pro to the $1,699 TM5000, Costco models and delivery.',
             badge: 'LifeSmart',
             url: '/how-much-does-a-lifesmart-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a Goplus Treadmill Cost?',
+            description:
+              'Goplus treadmills ran $119.99 to $629.99 on Amazon (median $259.99) and up to $722.99 at Costway on 4 Dec 2026.',
+            badge: 'Goplus',
+            url: '/how-much-does-a-goplus-treadmill-cost/',
           },
           {
             title: 'How Much Does an XTERRA Treadmill Cost?',
@@ -3314,6 +3341,20 @@ export const SECTIONS: Section[] = [
               'Ten manual-backed fixes: safety key, shared circuits, belt tension, incline calibration and the network.',
             badge: 'Freemotion',
             url: '/freemotion-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Star Trac Treadmill Troubleshooting',
+            description:
+              'Nine manual-backed fixes: stop switch, shared circuits, belt tension, incline calibration and E Series codes.',
+            badge: 'Star Trac',
+            url: '/star-trac-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Matrix Treadmill Troubleshooting',
+            description:
+              'Ten manual-backed fixes: safety key, shared circuits, the LUBE lockout, belt tension and Matrix error codes.',
+            badge: 'Matrix',
+            url: '/matrix-treadmill-troubleshooting/',
           },
           {
             title: 'WELLFIT Walking Pad Troubleshooting',

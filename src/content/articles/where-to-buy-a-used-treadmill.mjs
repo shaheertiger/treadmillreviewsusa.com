@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Where to Buy a Used Treadmill',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '2.2k',
   h1: ['Where to Buy', 'a Used Treadmill'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             homeowners, service the machines and resell them. Prices sit above private sale, but you
             typically get a machine that has been cleaned and checked, often a short warranty,
             and sometimes delivery. This is the most reliable local source of commercial-grade
-            treadmills.
+            treadmills. Club brands such as Star Trac turn up here often, and our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide covers what to check on one.
           </p>
           <p>
             <strong>Gym and hotel liquidations.</strong> When a facility refits or closes, its

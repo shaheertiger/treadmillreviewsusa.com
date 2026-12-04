@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Treadmill Humming Noise',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-23',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.1k',
   h1: ['Treadmill Humming Noise:', 'Normal Hum or a Failing Motor?'],
   standfirst:
@@ -140,7 +140,7 @@ export default {
             break the friction, or a drive belt that has snapped or jumped off its pulley (in which case the motor may spin
             freely with a hum while the belt sits still). Electrical: the motor cannot produce enough turning force. On
             <a href="/best-treadmills-with-ac-motor/" class="text-[#0F62FE] font-medium" data-autolink>treadmills with an AC motor</a>, a failed start capacitor is a classic cause of a hum with no rotation. On DC
-            machines, worn brushes or a fault in the motor or controller can do the same.
+            machines, worn brushes or a fault in the motor or controller can do the same. Most roller failures are really bearing failures, and our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide compares a new roller with the few-dollar bearing route.
           </p>
           <p>
             With the treadmill unplugged, look under and around the belt for anything caught, then try to move the belt by

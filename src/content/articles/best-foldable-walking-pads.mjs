@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-30',
-  modified: '2026-12-01',
+  modified: '2026-12-04',
   socialProof: '1.1k',
   h1: ['Best Foldable', 'Walking Pads'],
   standfirst:
@@ -122,7 +122,7 @@ export default {
             Z1R, a Z1 with a removable handle, is listed by WalkingPad at 49.2 inches long folded, which is 88%
             of its unfolded length and not what most people picture when they read "folds in half". Its
             Amazon listing and WalkingPad's copy both describe a 180-degree fold, so if the Z1R interests you,
-            ask WalkingPad which figure is right before relying on it to fit a tight space.
+            ask WalkingPad which figure is right before relying on it to fit a tight space. The R2 is also the priciest of the eight in our <a href="/best-walking-pads-for-jogging/" class="text-[#0F62FE] font-medium">best walking pads for jogging</a> guide, at $599, with a running mode of 7.5 mph once the rail is up.
           </p>
           <p>
             One more warning: <strong>trust the dimensions, not the square-metre claims.</strong> WalkingPad's

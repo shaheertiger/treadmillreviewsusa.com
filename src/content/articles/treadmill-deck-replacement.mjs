@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Deck Replacement',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.6k',
   h1: ['Treadmill Deck Replacement:', 'Worn Decks, Flipping and What It Costs'],
   standfirst:
@@ -41,7 +41,7 @@ export default {
             a typical home treadmill, and more for long or commercial-grade boards. Fitted by a
             technician, and usually done together with a new belt because the two wear together,
             owners commonly report totals in the region of $300 to $600 or more. A flip, by
-            contrast, costs only labour, and that labour is yours if you do it.
+            contrast, costs only labour, and that labour is yours if you do it. Rollers, which come out on many machines when the deck does, cost $80 to $140 in most listings on 4 December 2026, per our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide.
           </p>
           <p>
             Before any of that, confirm the deck is actually the problem. The symptoms overlap with

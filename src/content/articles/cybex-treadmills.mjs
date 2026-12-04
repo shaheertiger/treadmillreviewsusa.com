@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Cybex Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.1k',
   h1: ['Cybex Treadmills:', 'What to Know Before Buying One Used'],
   standfirst:
@@ -161,7 +161,7 @@ export default {
             numbers and are now replacing them. Remanufactured 770Ts were listed between about $2,795 and
             $3,899 in search results on the day we checked, and a remanufactured R Series at $3,095 (sold
             out). Those are reasonable prices for a club treadmill, provided you get a real warranty, have a
-            dedicated circuit and know which model you are buying. We have not tested any Cybex treadmill. A remanufactured Precor, for comparison, cost $2,495 to $4,799 with a one-year warranty in late November 2026, per our <a href="/how-much-does-a-precor-treadmill-cost/" class="text-[#0F62FE] font-medium">Precor cost page</a>.
+            dedicated circuit and know which model you are buying. We have not tested any Cybex treadmill. A remanufactured Precor, for comparison, cost $2,495 to $4,799 with a one-year warranty in late November 2026, per our <a href="/how-much-does-a-precor-treadmill-cost/" class="text-[#0F62FE] font-medium">Precor cost page</a>. Star Trac machines reach the used market the same way, and our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide covers their common faults.
           </p>`,
     },
     {

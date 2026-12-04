@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-28',
-  modified: '2026-12-01',
+  modified: '2026-12-04',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'MERACH Treadmill Cost?'],
   standfirst:
@@ -199,7 +199,7 @@ export default {
             MERACH’s $30 code applies. MERACH was cheaper only on the T12 Aura. Buying direct has two advantages that may be worth a little: MERACH’s 30-day home trial
             covers its own store, and you deal with MERACH alone if something goes wrong. Buying from Amazon.com as the
             seller puts the return under Amazon’s rules instead. Our guide to
-            ${A('/treadmill-return-policies/', 'treadmill return policies')} explains the difference.
+            ${A('/treadmill-return-policies/', 'treadmill return policies')} explains the difference. Goplus shows a similar split: on 4 December 2026 the cheaper seller between Amazon and Costway’s store depended on the model, as our guide to <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a> shows.
           </p>`,
     },
     {

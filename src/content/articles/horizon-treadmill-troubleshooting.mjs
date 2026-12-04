@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-21',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.2k',
   h1: ['Horizon Treadmill Troubleshooting:', 'Won’t Start, Belt and Console Problems'],
   standfirst: `Most Horizon faults come down to the safety key, a power supply Horizon does not allow (a GFCI outlet, a power strip or a shared circuit), a running belt that needs a quarter-turn of tension or centring, or a LUBE message that stops the belt until it is cleared. Here is the order to check them in, using Horizon’s own help-centre procedures, and what to have ready when you call Horizon support.`,
@@ -607,6 +607,12 @@ export default {
   ],
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
+    {
+      kicker: 'Fix Guide',
+      title: 'Matrix Treadmill Troubleshooting',
+      blurb: 'Manual-backed fixes for Matrix safety keys, LUBE lockouts, belts and error codes.',
+      url: '/matrix-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Horizon',
       title: 'How to Start a Horizon Treadmill',

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-15',
-  modified: '2026-12-01',
+  modified: '2026-12-04',
   socialProof: '1.7k',
   h1: ['Best Non-Folding Treadmills', 'for a Permanent Spot at Home'],
   standfirst:
@@ -160,7 +160,7 @@ export default {
             treadmills. Life Fitness illustrates the point within its own range. On its own
             comparison table, the folding F3 and the non-folding T3 started at the same $3,499 on 15
             October, but the F3 had a 55 by 20-inch running surface, a 10 mph top speed and 12%
-            incline, while the T3 had 60 by 20 inches, 12 mph and 15%. By 27 November the Black Friday sale had cut them to $2,799 and $2,974, as our <a href="/how-much-does-a-life-fitness-treadmill-cost/" class="text-[#0F62FE] font-medium">Life Fitness price breakdown</a> shows.
+            incline, while the T3 had 60 by 20 inches, 12 mph and 15%. By 27 November the Black Friday sale had cut them to $2,799 and $2,974, as our <a href="/how-much-does-a-life-fitness-treadmill-cost/" class="text-[#0F62FE] font-medium">Life Fitness price breakdown</a> shows. For a tall walker, our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> sets belt length and width against step-on height and ceiling clearance.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Longer warranties</h3>
           <p>

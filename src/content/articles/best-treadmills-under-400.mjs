@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills Under $400',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-26',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'Under $400'],
   standfirst:
@@ -213,7 +213,7 @@ export default {
             Several popular machines in this price band appear in other guides instead. The
             WELLFIT Heavy Duty Auto Incline Foldable Treadmill and the Goplus 3.75HP Folding
             Treadmill with Incline, both picks in our under-$500 guide, are different listings from
-            the WELLFIT and Goplus models here.
+            the WELLFIT and Goplus models here. Our guide to <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a> prices every Goplus listing on Amazon, including folding running treadmills at $239.99 to $307.97 on 4 December 2026.
           </p>`,
     },
     {

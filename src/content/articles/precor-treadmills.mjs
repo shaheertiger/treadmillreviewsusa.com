@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'Precor Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer\'s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-20',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.3k',
   h1: ['Precor Treadmill:', 'A Buyer’s Guide for Home Use'],
   standfirst:
@@ -189,7 +189,7 @@ ${row('TRM 500 (581, 531)', 'Not published', '0.5–12 mph', '0% to 15%', '350 l
             trusting a listing title. Second, Precor's warranty summary says post-warranty support
             for discontinued products "may be available for up to 7 years beyond the last date of
             manufacture", subject to parts availability. On a home model last made a decade ago,
-            assume factory parts are a question, not a given.
+            assume factory parts are a question, not a given. Star Trac owners face the same question with older models such as the 4930, which our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide covers.
           </p>`,
     },
     {

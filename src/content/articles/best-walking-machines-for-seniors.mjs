@@ -17,10 +17,10 @@ export default {
   crumbLabel: 'Best Walking Machines for Seniors',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-17',
-  modified: '2026-11-29',
+  modified: '2026-12-04',
   h1: ['Best Walking Machines', 'for Seniors'],
   standfirst:
     'The best walking machine for an older person depends less on the machine than on the walker: how steady they are, how high they can step and whether they need something to hold. Here are six machines across four types, from a full-rail treadmill to a seated stepper, and a simple table for choosing between them.',
@@ -307,7 +307,7 @@ export default {
             than full-size treadmills: 16 to 16.5 inches wide against the 20 to 22 inches of a full-size
             machine. A narrow belt leaves less margin for a step that lands off-centre, which is one more
             reason to keep a hand near the rail and the speed modest. A tall walker with a long stride
-            should look for a belt of at least 45 inches for walking.
+            should look for a belt of at least 45 inches for walking. Our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> covers belt length, step-on height and ceiling clearance in detail.
           </p>
           <p>
             <strong>Seat and entry on seated machines.</strong> On a seated cross trainer the details

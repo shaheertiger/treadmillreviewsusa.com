@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-12-01',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.0k',
   h1: ['Goplus Treadmill Troubleshooting:', 'Power, Remote Pairing, Error Codes and Belt'],
   standfirst:
@@ -661,6 +661,12 @@ export default {
   ],
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
+    {
+      kicker: 'Cost Guide',
+      title: 'How Much Does a Goplus Treadmill Cost?',
+      blurb: 'Every Goplus treadmill and walking pad priced on Amazon and Costway, 4 Dec 2026.',
+      url: '/how-much-does-a-goplus-treadmill-cost/',
+    },
     {
       kicker: 'Fix',
       title: 'WELLFIT Walking Pad Troubleshooting',

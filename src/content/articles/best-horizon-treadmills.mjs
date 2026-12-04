@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Horizon Treadmills',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-13',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.8k',
   h1: ['Best Horizon Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -204,7 +204,7 @@ export default {
             directly: deck, belt thickness, speed, incline, step-on height, weight, console,
             connectivity and warranty. We then compared those figures with independent coverage of
             the range and, for the 7.4 AT, with a Johnson Fitness &amp; Wellness store listing.
-            Where everything agreed, the figure went into the spec line.
+            Where everything agreed, the figure went into the spec line. Our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> ranks the T202, T101 Connect and 7.4 AT for walkers with a long stride.
           </p>
           <p>
             One figure never made it, on any model: <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium" data-autolink>motor horsepower</a>. Horizon describes its drive

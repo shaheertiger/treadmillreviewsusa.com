@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-13',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.9k',
   h1: ['Best Walking Pads', 'With Handrail'],
   standfirst:
@@ -183,7 +183,7 @@ export default {
             that clamp the upright is steadier than a friction hinge. On the Goplus, the hands-on
             reviewer found the handles are bolted to the upright and have to be removed before the
             rail will fold — an extra step each time, but a sign that the handle joint is a solid
-            fixing rather than a clip.
+            fixing rather than a clip. Goplus’s 2-in-1 pads listed at $119.99 to $199.99 for the 2.25 HP SuperFit and $329.99 for the 4.75 HP model on Amazon on 4 December 2026, as our <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">Goplus treadmill cost</a> guide shows.
           </p>
           <p>
             <strong>One upright or two.</strong> A single central post carries everything through
@@ -467,6 +467,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad Guides',
   related: [
+    {
+      kicker: 'Buying Guide',
+      title: 'Best Walking Pads for Jogging',
+      blurb: 'Eight pads that reach 6 to 7.6 mph, ranked by belt length, with the limits of jogging on one.',
+      url: '/best-walking-pads-for-jogging/',
+    },
     {
       kicker: 'Explainer',
       title: 'Can You Run on a Walking Pad?',

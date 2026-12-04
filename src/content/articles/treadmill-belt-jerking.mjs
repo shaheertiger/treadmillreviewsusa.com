@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-06',
-  modified: '2026-12-02',
+  modified: '2026-12-04',
   socialProof: '1.9k',
   h1: ['Treadmill Belt Jerking,', 'Stuttering or Surging?'],
   standfirst:
@@ -38,7 +38,7 @@ export default {
             slack belt letting the belt hesitate under your weight. <strong>Speed that surges or
             fluctuates on its own</strong>, independent of the belt position and your stride, is
             electrical: the speed sensor, the controller board, worn <a href="/treadmill-motor-brushes/" class="text-[#0F62FE] font-medium" data-autolink>motor brushes</a> or a loose
-            connection.
+            connection. If a roller is the cause, our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide shows how to confirm it before you buy one.
           </p>
           <p>
             The first two are usually owner-fixable or at least owner-diagnosable. The third is not,

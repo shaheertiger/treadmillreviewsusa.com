@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-18',
-  modified: '2026-12-02',
+  modified: '2026-12-04',
   socialProof: '2.4k',
   h1: ['What Is the Best', 'Walking Pad?'],
   standfirst:
@@ -112,7 +112,7 @@ export default {
             considered and left out, and found none. And it had to be the clearest answer to one of
             the questions people actually ask when they shop for a pad: which is best overall,
             which is cheapest without being a false economy, which suits a long stride, which
-            carries a heavier walker, which adds incline and which allows a jog.
+            carries a heavier walker, which adds incline and which allows a jog. For that last case, our guide to the <a href="/best-walking-pads-for-jogging/" class="text-[#0F62FE] font-medium">best walking pads for jogging</a> goes further, with eight pads from $119.99 to $599.
           </p>
           <p>
             We weighted belt length and weight limit above everything else, because those two
@@ -147,7 +147,7 @@ export default {
             Walking Pad is one. A flat pad suits slow walking at a desk and short walks around the
             house, and it is the right first pad for someone who is not sure how much they will use
             it. Its weaknesses are a shorter belt, commonly in the mid-30-inch range at the budget
-            end, and nothing to make the walk harder once 4 mph feels easy. Adding one under a standing desk you already own costs about $150 to $350 in total, as our <a href="/how-much-does-a-treadmill-desk-cost/" class="text-[#0F62FE] font-medium">treadmill desk pricing</a> page shows.
+            end, and nothing to make the walk harder once 4 mph feels easy. Adding one under a standing desk you already own costs about $150 to $350 in total, as our <a href="/how-much-does-a-treadmill-desk-cost/" class="text-[#0F62FE] font-medium">treadmill desk pricing</a> page shows. For a cheaper brand, Goplus walking pads were $139.99 to $149.99 on Amazon on 4 December 2026, per our <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">Goplus treadmill cost</a> guide.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A folding pad</h3>
           <p>

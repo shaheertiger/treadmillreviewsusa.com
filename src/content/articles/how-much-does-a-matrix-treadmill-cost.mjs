@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'How Much Does a Matrix Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Matrix Treadmill Cost?'],
   standfirst:
@@ -258,7 +258,7 @@ export default {
             receptacle on 120 volts, and our T5x review found its specifications conflicting between sources. A rebuilt
             club treadmill comes with the seller’s warranty only, and Matrix’s commercial warranties were written for
             the original facility. A new home Matrix comes with a lifetime frame and motor warranty in your name. That is
-            the real trade at $3,800 to $4,500.
+            the real trade at $3,800 to $4,500. Before buying a rebuilt club unit, our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide shows the faults an owner usually fixes at home, from belt slip to four-digit error codes.
           </p>`,
     },
     {

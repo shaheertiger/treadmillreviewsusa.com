@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-12-03',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.0k',
   h1: ['Freemotion Treadmill Troubleshooting:', 'Power, Key, Belt, Incline, iFIT and Error Fixes'],
   standfirst:
@@ -91,7 +91,7 @@ export default {
             brand and its range, see our <a href="/freemotion-treadmills/" class="text-[#0F62FE] font-medium">Freemotion treadmill guide</a>;
             because Freemotion shares its parent company with NordicTrack, our
             <a href="/nordictrack-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">NordicTrack troubleshooting guide</a>
-            covers many of the same iFIT console habits.
+            covers many of the same iFIT console habits. For Matrix, another club brand, our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide follows the same manual-first approach.
           </p>`,
     },
     {
@@ -671,6 +671,12 @@ export default {
   ],
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
+    {
+      kicker: 'Fix Guide',
+      title: 'Star Trac Treadmill Troubleshooting',
+      blurb: 'Manual-backed fixes for Star Trac stop switches, belts, incline and E Series codes.',
+      url: '/star-trac-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Brand',
       title: 'Freemotion Treadmills',

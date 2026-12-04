@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-21',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.2k',
   h1: ['How Much Does a', 'Commercial Treadmill Cost?'],
   standfirst: `A new full-commercial gym treadmill listed at roughly $9,000 to $14,000 at US dealers in November 2026, and a remanufactured one from about $2,500 to $4,000. Here is what each brand charges, where the light-commercial and used prices fall, and what delivery, service and leasing add.`,
@@ -112,7 +112,7 @@ export default {
             itself as an authorised Star Trac dealer, listed the 8 Series TRx with a touchscreen at $10,099
             against a regular $11,299. <strong>True</strong> does not publish prices on its own site, but
             Schellers listed the TC900 at $10,099 to $13,399 across four console options, with a five-year
-            motor, three-year parts and three-year labour warranty.
+            motor, three-year parts and three-year labour warranty. For faults on one, our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide works from Star Trac and Core Health &amp; Fitness manuals.
           </p>
           <p>
             <strong>Woodway</strong> is the outlier. Its 4Front uses a slatted belt on ball bearings rather
@@ -130,7 +130,7 @@ export default {
             either, ask an authorised dealer and get the quote in writing with delivery, installation and
             warranty spelled out; the next section explains why that quote may differ from anything you
             see online. If you already own a Precor, our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> covers the faults club models
-            report. For a Life Fitness, our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> covers nine fixes from its manuals, including for the Integrity.
+            report. For a Life Fitness, our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> covers nine fixes from its manuals, including for the Integrity. Our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide does the same for Matrix machines, down to the MCB blink codes.
           </p>`,
     },
     {

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-06',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.8k',
   h1: ['Treadmill Incline', 'Not Working?'],
   standfirst:
@@ -46,7 +46,7 @@ export default {
             That last point explains most incline faults. If the board's idea of where the deck is
             stops matching where the deck actually is, it will refuse to move, stop early, or report
             an error even though every part is healthy. Calibration exists to bring those two back
-            into agreement, which is why it appears so often in this guide.
+            into agreement, which is why it appears so often in this guide. On a Star Trac, EL STL, EL RNG and EL LOST messages are handled by letting the lift motor cool and running Elevation Calibration in Maintenance Mode, as our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide explains.
           </p>
           <p>
             Grades are usually displayed as a percentage rather than an angle; our explainer on
@@ -64,7 +64,7 @@ export default {
           <p>
             <strong>Note the error code, if there is one.</strong> Write it down or photograph the
             console before you do anything else, because many codes clear when the machine is
-            switched off and you will want it for the manual or the support call.
+            switched off and you will want it for the manual or the support call. Matrix, for example, shows four-digit codes that our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide matches to the speed sensor, motor, incline, voltage or cable fault behind them.
           </p>
           <p>
             <strong>Power cycle properly.</strong> Switch off at the machine, unplug at the wall,

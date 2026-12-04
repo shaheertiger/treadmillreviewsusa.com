@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-08',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.8k',
   h1: ['Treadmill Belt Replacement Cost:', 'What You Will Actually Pay'],
   standfirst:
@@ -528,6 +528,12 @@ export default {
   ],
   relatedHeading: 'Related Maintenance Guides',
   related: [
+    {
+      kicker: 'Cost Guide',
+      title: 'Treadmill Roller Replacement Cost',
+      blurb: 'Front and rear roller prices across 1,665 listings, plus labour and warranty.',
+      url: '/treadmill-roller-replacement-cost/',
+    },
     {
       kicker: 'Cost',
       title: 'Treadmill Console Replacement Cost',

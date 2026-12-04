@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-12-02',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.0k',
   h1: ['Life Fitness Treadmill Troubleshooting:', 'Power, E-Stop, Belt, Incline and Console Fixes'],
   standfirst:
@@ -644,6 +644,18 @@ export default {
   ],
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
+    {
+      kicker: 'Fix Guide',
+      title: 'Matrix Treadmill Troubleshooting',
+      blurb: 'Manual-backed fixes for Matrix safety keys, LUBE lockouts, belts and error codes.',
+      url: '/matrix-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Fix Guide',
+      title: 'Star Trac Treadmill Troubleshooting',
+      blurb: 'Manual-backed fixes for Star Trac stop switches, belts, incline and E Series codes.',
+      url: '/star-trac-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Fix',
       title: 'Freemotion Treadmill Troubleshooting',

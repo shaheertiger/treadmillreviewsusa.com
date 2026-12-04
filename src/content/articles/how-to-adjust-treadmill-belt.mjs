@@ -8,8 +8,8 @@ export default {
   crumbLabel: 'How to Tighten a Treadmill Belt',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-06',
   socialProof: '2.4k',
   h1: ['How to Tighten', 'a Treadmill Belt'],
@@ -64,7 +64,7 @@ export default {
             Both adjustments work by moving the rear roller. Each end of that roller is held by a
             bolt that runs fore and aft through the frame; turning a bolt clockwise draws its end
             of the roller backward, away from the front roller, and turning it anticlockwise lets
-            it come forward.
+            it come forward. If a roller bearing has worn and adjustment no longer helps, our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide prices a new front or rear roller.
           </p>
           <p>
             <strong>Tension</strong> is how hard the belt is stretched between the two rollers.
@@ -659,5 +659,5 @@ export default {
             <a href="/how-to-center-treadmill-belt/" class="text-[#5AA9FF] font-bold no-underline">Our centring guide</a>
             covers what to do if it will not stay put.`,
   ],
-  modified: '2026-11-28',
+  modified: '2026-12-04',
 };

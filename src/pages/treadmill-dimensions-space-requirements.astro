@@ -3,9 +3,9 @@ import Layout from "../layouts/Layout.astro";
 import TrustBadge from "../components/TrustBadge.astro";
 import SocialProof from "../components/SocialProof.astro";
 
-const title = "Treadmill Dimensions and Size in Feet: Plan for 12 x 7 ft";
+const title = "Treadmill Dimensions in Feet and mm: 6.7 x 3 ft, 2032 x 914 mm";
 const description =
-  "A full-size treadmill is about 80 x 36 in. (6.7 x 3 ft). With 6 ft behind and 2 ft each side it needs about 12 x 7 ft of floor, plus headroom and a 32 in. door.";
+  "A full-size treadmill is about 80 x 36 in. (2,032 x 914 mm). With 6 ft behind and 2 ft each side it needs 12 ft 8 in. x 7 ft (3.86 x 2.13 m) of floor.";
 
 const FOOTPRINTS = [
   {
@@ -118,6 +118,22 @@ const schema = {
             text: "NordicTrack and ProForm manuals commonly ask for at least 8 feet behind the treadmill and 2 feet on each side, more than the 2 metres (about 6.5 feet) behind and 0.5 metres each side in a Life Fitness manual summarising the ASTM F2115 standard. For an 80 by 36-inch machine, 8 feet behind means a clear area of about 14 feet 8 inches by 7 feet. Check the figure in your own model's manual.",
           },
         },
+        {
+          "@type": "Question",
+          name: "What are treadmill dimensions in mm?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A typical full-size home treadmill is about 80 x 36 inches, which is 2,032 x 914 mm. A mid-range folding treadmill at about 72 x 34 inches is 1,829 x 864 mm, and an under-desk walking pad at about 50 x 22 inches is 1,270 x 559 mm. With 6 feet behind and 2 feet each side, a full-size machine needs about 3.86 x 2.13 m of floor.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can you use a treadmill without a stand or platform?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Home treadmills are designed to stand directly on the floor on their own feet. The floor should be hard and level, with the machine's adjustable feet used to correct small differences, and a firm mat underneath protects the floor. A raised platform adds to the deck height and eats into ceiling clearance, so use one only to level a badly uneven floor.",
+          },
+        },
       ],
     },
     {
@@ -126,7 +142,7 @@ const schema = {
       description: description,
       author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
       datePublished: "2026-09-06",
-      dateModified: "2026-11-28",
+      dateModified: "2026-12-04",
       publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
     },
   ],
@@ -139,13 +155,14 @@ const schema = {
   ogType="article"
   article={{
     publishedTime: "2026-09-06",
-    modifiedTime: "2026-11-28",
+    modifiedTime: "2026-12-04",
     author: "Shaheer Ali Khan",
     section: "Fitness Equipment",
     tags: [
       "treadmill dimensions",
       "treadmill space requirements",
       "treadmill footprint",
+      "treadmill dimensions in mm",
       "home gym setup",
       "ceiling height",
     ],
@@ -170,7 +187,7 @@ const schema = {
             Buyer's Guide
           </span>
           <span class="bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">
-            Updated November 2026
+            Updated December 2026
           </span>
         </div>
         <h1 class="text-4xl lg:text-6xl font-black text-white leading-tight mb-8">
@@ -203,7 +220,7 @@ const schema = {
         </div>
         <div class="hidden sm:block w-px h-8 bg-gray-200"></div>
         <p class="text-gray-500 text-sm">
-          Last Updated: <strong class="text-gray-700">November 28, 2026</strong>
+          Last Updated: <strong class="text-gray-700">December 4, 2026</strong>
         </p>
         <div class="ml-auto">
           <SocialProof users="5.2k" />
@@ -228,7 +245,7 @@ const schema = {
           In This Guide
         </h2>
         <nav class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-          <a href="#footprints" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">1. Footprints by Machine Type</a>
+          <a href="#footprints" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">1. Footprints by Machine Type (inches and mm)</a>
           <a href="#clearance" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">2. The Clearance Rules</a>
           <a href="#clearance-by-maker" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">3. Clearance by Maker and ASTM Standard</a>
           <a href="#ceiling" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">4. Ceiling Height and Deck Height</a>
@@ -303,6 +320,52 @@ const schema = {
           delivery route rather than the room the real constraint.
         </p>
 
+        <div id="metric" class="scroll-mt-24">
+          <h3 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Treadmill Dimensions in mm and Metres</h3>
+          <p>
+            The same footprints in metric, for anyone reading a European or Asian
+            spec sheet or measuring with a metric tape. One inch is exactly 25.4
+            mm, so these are straight conversions of the table above, rounded to
+            the millimetre. The last column adds this page's clearance rule (6
+            feet, or 1.83 m, behind and 2 feet, or 0.61 m, on each side) to give the
+            floor area to clear. A walking pad used only for walking needs less
+            behind it, as the small-rooms section explains.
+          </p>
+        </div>
+      </div>
+
+      <div class="not-prose my-8 overflow-x-auto">
+        <table class="min-w-[680px] w-full text-sm border border-gray-200 rounded-2xl overflow-hidden">
+          <thead class="bg-gray-900 text-white">
+            <tr>
+              <th class="text-left px-4 py-3 font-black">Machine Type</th>
+              <th class="text-left px-4 py-3 font-black">Footprint (inches)</th>
+              <th class="text-left px-4 py-3 font-black">Footprint (mm)</th>
+              <th class="text-left px-4 py-3 font-black">Floor with clearance (metres)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="bg-white"><td class="px-4 py-3 font-bold text-gray-900 align-top">Under-desk walking pad</td><td class="px-4 py-3 text-gray-700 align-top">50 x 22 in.</td><td class="px-4 py-3 text-gray-700 align-top">1,270 x 559 mm</td><td class="px-4 py-3 text-gray-700 align-top">3.10 x 1.78 m</td></tr>
+            <tr class="bg-gray-50"><td class="px-4 py-3 font-bold text-gray-900 align-top">Compact folding treadmill</td><td class="px-4 py-3 text-gray-700 align-top">62 x 28 in.</td><td class="px-4 py-3 text-gray-700 align-top">1,575 x 711 mm</td><td class="px-4 py-3 text-gray-700 align-top">3.40 x 1.93 m</td></tr>
+            <tr class="bg-white"><td class="px-4 py-3 font-bold text-gray-900 align-top">Mid-range folding treadmill</td><td class="px-4 py-3 text-gray-700 align-top">72 x 34 in.</td><td class="px-4 py-3 text-gray-700 align-top">1,829 x 864 mm</td><td class="px-4 py-3 text-gray-700 align-top">3.66 x 2.08 m</td></tr>
+            <tr class="bg-gray-50"><td class="px-4 py-3 font-bold text-gray-900 align-top">Full-size home treadmill</td><td class="px-4 py-3 text-gray-700 align-top">80 x 36 in.</td><td class="px-4 py-3 text-gray-700 align-top">2,032 x 914 mm</td><td class="px-4 py-3 text-gray-700 align-top">3.86 x 2.13 m</td></tr>
+            <tr class="bg-white"><td class="px-4 py-3 font-bold text-gray-900 align-top">Incline trainer</td><td class="px-4 py-3 text-gray-700 align-top">72 x 40 in.</td><td class="px-4 py-3 text-gray-700 align-top">1,829 x 1,016 mm</td><td class="px-4 py-3 text-gray-700 align-top">3.66 x 2.24 m</td></tr>
+            <tr class="bg-gray-50"><td class="px-4 py-3 font-bold text-gray-900 align-top">Commercial-grade treadmill</td><td class="px-4 py-3 text-gray-700 align-top">84 x 38 in.</td><td class="px-4 py-3 text-gray-700 align-top">2,134 x 965 mm</td><td class="px-4 py-3 text-gray-700 align-top">3.96 x 2.18 m</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="prose prose-lg prose-blue max-w-none text-gray-700 leading-relaxed">
+        <p>
+          The other numbers on this page convert the same way. A standard 32-inch
+          interior door is about 813 mm clear; the 12 inches of head clearance is
+          305 mm; and deck heights of about 5, 7.1 and 11.7 inches are about 127,
+          180 and 297 mm. For a real machine, Horizon gives the T202 as 76 x 34 x
+          57 inches assembled, which is 1,930 x 864 x 1,448 mm, and Sole gives the
+          F65 as 77 x 36 x 55 inches in use, or 1,956 x 914 x 1,397 mm (both
+          checked on the makers' pages on 4 December 2026).
+        </p>
+
         <div id="clearance" class="scroll-mt-24">
           <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">2. The Clearance Rules</h2>
           <p>
@@ -356,7 +419,7 @@ const schema = {
             Here is what each rule means for the floor area you need, using two
             real footprints: the 80 by 36-inch full-size machine from the table
             above, and Horizon's T202 folding treadmill, which Horizon's spec table
-            gives as 76 by 34 inches assembled.
+            gives as 76 by 34 inches assembled. The T202 is also the first pick in our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a>, where its 7 1/4-inch step-on height helps with ceiling clearance.
           </p>
         </div>
       </div>
@@ -702,6 +765,31 @@ const schema = {
             own set of rules, which we work through in
             <a href="/treadmill-on-carpet/" class="text-[#0F62FE] font-medium">putting a treadmill on carpet</a>.
           </p>
+          <h3 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Floor Requirements Without a Stand or Platform</h3>
+          <p>
+            A home treadmill does not need a stand or a platform. It is built to
+            stand directly on the floor on its own feet and rear rollers, and what
+            it needs from that floor is short: hard, level, strong enough, and
+            protected. Hard matters because carpet lets the feet sink unevenly.
+            Level matters because a frame that leans pulls the belt to one side;
+            most machines have adjustable feet for small differences. Strength is
+            rarely the issue: as the upstairs section notes, a treadmill plus user
+            is typically 400 to 600 lb, within the design load of a residential
+            floor. On the makers' own figures, Horizon's T202 weighs 187 lb with a
+            325 lb user limit (512 lb together) and Sole's F80 weighs 223 lb with a
+            350 lb limit (573 lb), checked on 4 December 2026.
+          </p>
+          <p>
+            What goes under the machine instead of a platform is a mat. On a hard
+            floor, a firm mat around 1/4 inch thick protects it from dents and
+            sweat; on carpet, a dense, firm mat, with a rigid board beneath it if
+            the pile is deep. Our guide to
+            <a href="/how-thick-should-a-treadmill-mat-be/" class="text-[#0F62FE] font-medium">how thick a treadmill mat should be</a>
+            covers sizing a mat to the footprints above. Avoid building a raised
+            platform unless you have to level a badly uneven floor: every inch it
+            adds raises the deck by the same amount, and that comes straight out
+            of your ceiling clearance in the calculation above.
+          </p>
         </div>
 
         <div id="small-rooms" class="scroll-mt-24">
@@ -814,6 +902,18 @@ const schema = {
               <h3 class="font-bold text-gray-900 mb-2">How much space does NordicTrack say you need behind a treadmill?</h3>
               <p class="text-gray-700 text-sm leading-relaxed">
                 NordicTrack and ProForm manuals commonly ask for at least 8 feet behind the treadmill and 2 feet on each side, more than the 2 metres (about 6.5 feet) behind and 0.5 metres each side in a Life Fitness manual summarising the ASTM F2115 standard. For an 80 by 36-inch machine, 8 feet behind means a clear area of about 14 feet 8 inches by 7 feet. Check the figure in your own model's manual.
+              </p>
+            </div>
+            <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+              <h3 class="font-bold text-gray-900 mb-2">What are treadmill dimensions in mm?</h3>
+              <p class="text-gray-700 text-sm leading-relaxed">
+                A typical full-size home treadmill is about 80 x 36 inches, which is 2,032 x 914 mm. A mid-range folding treadmill at about 72 x 34 inches is 1,829 x 864 mm, and an under-desk walking pad at about 50 x 22 inches is 1,270 x 559 mm. With 6 feet behind and 2 feet each side, a full-size machine needs about 3.86 x 2.13 m of floor.
+              </p>
+            </div>
+            <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+              <h3 class="font-bold text-gray-900 mb-2">Can you use a treadmill without a stand or platform?</h3>
+              <p class="text-gray-700 text-sm leading-relaxed">
+                Yes. Home treadmills are designed to stand directly on the floor on their own feet. The floor should be hard and level, with the machine's adjustable feet used to correct small differences, and a firm mat underneath protects the floor. A raised platform adds to the deck height and eats into ceiling clearance, so use one only to level a badly uneven floor.
               </p>
             </div>
           </div>

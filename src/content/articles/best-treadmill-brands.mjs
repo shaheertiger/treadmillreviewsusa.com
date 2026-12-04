@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmill Brands',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '2.6k',
   h1: ['The Best Treadmill Brands', 'and How to Judge Them'],
   standfirst:
@@ -231,7 +231,7 @@ export default {
             home treadmills aimed mainly at the mid-range, and is frequently compared with Sole and
             ProForm by shoppers at those prices. For the Matrix home and club range itself, our guide to
             <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a>
-            prices each model by console.
+            prices each model by console. When one goes wrong, our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide covers the fixes from Matrix’s manuals.
           </p>
           <p>
             We are deliberately cautious about brand-wide claims here. The current models, checked
@@ -254,7 +254,7 @@ export default {
             Life Fitness and Matrix Fitness are primarily commercial gym-equipment manufacturers —
             the brands behind many machines in health clubs, hotels and university gyms — and both
             sell home lines built on that engineering. Matrix is a brand of Johnson Health Tech; Life
-            Fitness has made commercial equipment since the late 1960s. Two more names in this space have their own guides: <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium">Landice</a> and <a href="/star-trac-treadmills/" class="text-[#0F62FE] font-medium">Star Trac</a>.
+            Fitness has made commercial equipment since the late 1960s. Two more names in this space have their own guides: <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium">Landice</a> and <a href="/star-trac-treadmills/" class="text-[#0F62FE] font-medium">Star Trac</a>. If you own a Star Trac, our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide covers its faults from the manuals.
           </p>
           <p>
             <strong>Strengths:</strong> commercial construction philosophy, typically including AC

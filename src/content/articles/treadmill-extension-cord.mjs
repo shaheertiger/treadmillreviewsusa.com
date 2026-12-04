@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-08',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.7k',
   h1: ['Treadmill Extension Cords:', 'What the Manual Says and Why'],
   standfirst:
@@ -211,7 +211,7 @@ export default {
             figure for your model is on the label by the power inlet and in the manual; we are
             deliberately not quoting numbers for specific machines here. What matters more than the
             running draw is the surge on start-up and under load, which can be several times the
-            steady figure for a fraction of a second. For one commercial brand&rsquo;s rules in practice, our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide traces several Freemotion faults back to a circuit that is shared or too small.
+            steady figure for a fraction of a second. For one commercial brand&rsquo;s rules in practice, our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide traces several <a href="/freemotion-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Freemotion</a> faults back to a circuit that is shared or too small.
           </p>
           <p>
             <strong>Why sharing trips breakers.</strong> A circuit breaker protects the wiring in

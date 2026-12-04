@@ -18,10 +18,10 @@ export default {
     'The Horizon T202 treadmill checked against Horizon’s listing and two independent reviews on 5 November 2026: 20 x 60 in. deck, 12 mph, 325 lb, lifetime motor cover, the motor figure Horizon does not publish, and how it compares with the T101 and 7.0 AT.',
   crumbLabel: 'Horizon T202 Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.4k',
   h1: ['Horizon T202', 'Treadmill Review'],
   standfirst:
@@ -142,7 +142,7 @@ export default {
             Buy it if you mainly walk, sometimes jog, and want room for a longer stride than a 55-inch deck
             allows. Buy the T101 Connect if you will only walk and want to save money, and the 7.0 AT if you
             will run several times a week. We have not tested the T202; what follows is what Horizon’s figures
-            and independent coverage show.
+            and independent coverage show. For tall walkers, our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> picks the T202 first, for its 20 by 60-inch belt, 7 1/4-inch step-on height and 325 lb rating.
           </p>`,
     },
     {

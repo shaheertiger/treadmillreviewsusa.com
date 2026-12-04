@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Star Trac Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.2k',
   h1: ['Star Trac Treadmill:', 'Club Machines, Used Value and Home Use'],
   standfirst:
@@ -378,6 +378,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Fix Guide',
+      title: 'Star Trac Treadmill Troubleshooting',
+      blurb: 'Manual-backed fixes for Star Trac stop switches, belts, incline and E Series codes.',
+      url: '/star-trac-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Refurbished',
       title: 'Refurbished Treadmills',

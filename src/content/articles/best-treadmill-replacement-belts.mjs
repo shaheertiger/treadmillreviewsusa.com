@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Treadmill Replacement Belts',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.2k',
   h1: ['Best Treadmill Replacement Belts', 'and How to Match One'],
   standfirst:
@@ -97,7 +97,7 @@ export default {
             rollers with the tension bolts backed off, and short enough that tightening those bolts
             pulls it taut before they run out of travel. Most treadmills give you only a small
             amount of adjustment, typically a fraction of an inch to an inch or so at the rear
-            roller, so the loop length has to be close to the original.
+            roller, so the loop length has to be close to the original. If the rollers themselves are worn, our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide covers what a new one costs and when to replace it with the belt.
           </p>
           <p>
             Width is just as fixed. A belt that is too narrow exposes the deck at the edges and

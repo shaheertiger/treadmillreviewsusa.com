@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'What Is a Walking Pad?',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-09',
-  modified: '2026-11-29',
+  modified: '2026-12-04',
   socialProof: '1.6k',
   h1: ['What Is a', 'Walking Pad?'],
   standfirst:
@@ -59,7 +59,7 @@ export default {
             What a walking pad is for, in one sentence: adding low-intensity walking to time you
             would otherwise spend sitting or standing still, in a space that could not take a full
             treadmill. What it is not for is running, steep incline work, or replacing a proper
-            training machine for someone who wants to get faster or fitter in a structured way.
+            training machine for someone who wants to get faster or fitter in a structured way. A few 2-in-1 pads do allow a slow jog; our <a href="/best-walking-pads-for-jogging/" class="text-[#0F62FE] font-medium">best walking pads for jogging</a> guide lists the ones whose listings state a running mode of 6 mph or more.
           </p>`,
     },
     {

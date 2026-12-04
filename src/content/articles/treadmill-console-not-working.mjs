@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-06',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '2.1k',
   h1: ['Treadmill Console', 'Not Working?'],
   standfirst:
@@ -115,7 +115,7 @@ export default {
           <p>
             One related behaviour worth knowing: some consoles show a message asking for the key,
             or flash a code, rather than going fully blank. If your display is showing anything at
-            all when the key is out, compare it with the manual before assuming a fault.
+            all when the key is out, compare it with the manual before assuming a fault. On a Star Trac, KEY DN means a key was held or stuck at power-up, as our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide explains.
           </p>`,
     },
     {

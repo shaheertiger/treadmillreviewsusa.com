@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-25',
-  modified: '2026-12-01',
+  modified: '2026-12-04',
   h1: ['How Much Does a', 'Used Treadmill Cost?'],
   standfirst:
     'It depends far more on who is selling than on the brand. On 25 November 2026 maker scratch-and-dent units were selling at about 87% of the new price, remanufactured gym treadmills cost $3,799 to $10,599 at one specialist dealer, and one resale marketplace put a typical used Peloton Tread sale at about $1,800. With Black Friday cutting new prices this week, a used home treadmill is only a bargain once moving, wear parts and the missing warranty are counted. Here are the dated pairs, the hidden costs and the sums.',
@@ -226,7 +226,7 @@ export default {
           <p>
             The practical reading: a three-year-old walking pad or budget folder may have used most of its life, so it
             is worth little whatever its owner paid. A three-year-old premium or commercial machine can have most of its
-            life ahead of it, which is why rebuilt club treadmills hold their prices so well. A remanufactured <a href="/cybex-treadmills/" class="text-[#0F62FE] font-medium">Cybex 770T or R Series</a>, for example, runs about $3,000.
+            life ahead of it, which is why rebuilt club treadmills hold their prices so well. A remanufactured <a href="/cybex-treadmills/" class="text-[#0F62FE] font-medium">Cybex 770T or R Series</a>, for example, runs about $3,000. If you buy a rebuilt Matrix, our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide covers the used club models and their error codes.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Hours and distance</h3>
           <p>
@@ -235,7 +235,7 @@ export default {
             commercial-grade machine is not alarming. High miles with modest hours means it was run on rather than walked
             on, which is harder on the motor, belt and deck. Hours matter less than lubrication: a dry deck wears the belt
             and loads the motor and control board, so ask when it was last lubricated, and price a vague answer as a belt
-            replacement.
+            replacement. On a Star Trac Pro or TR 4500, the console also tracks a 2,000-mile belt-wax reminder, as our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide explains.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Generation and software</h3>
           <p>

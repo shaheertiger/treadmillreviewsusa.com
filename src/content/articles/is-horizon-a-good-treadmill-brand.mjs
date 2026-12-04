@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Is Horizon a Good Treadmill Brand',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.6k',
   h1: ['Is Horizon a Good', 'Treadmill Brand?'],
   standfirst:
@@ -84,7 +84,7 @@ export default {
             Drive System, and the Bowflex T6, now made by the same parent company, lines up closely with
             the <a href="/horizon-7-0-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.0 AT</a> on deck, speed, incline and capacity. If you are cross-shopping the two,
             you are partly comparing styling, consoles and warranty terms rather than fundamentally
-            different machines.
+            different machines. The overlap shows in fault-finding too: our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide draws on many of the same Johnson Health Tech documents as Horizon’s.
           </p>
           <p>
             <strong>Accountability runs to the parent.</strong> The flip side is that the parent

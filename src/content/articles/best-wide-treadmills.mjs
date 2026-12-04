@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-15',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.9k',
   h1: ['Best Wide Treadmills:', 'Six 22-Inch Belts'],
   standfirst:
@@ -72,7 +72,7 @@ export default {
             maker and at least one independent source agreed on. The specification lines are
             otherwise deliberately short: on four of the six machines, at least one other figure —
             usually the motor rating or the maximum user weight — is quoted differently by different
-            sources, and those figures are discussed in the description rather than printed as fact.
+            sources, and those figures are discussed in the description rather than printed as fact. If height rather than width is your concern, our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> weighs belt length, step-on height and ceiling clearance.
           </p>
           <p>
             Two machines that many readers will expect to see are missing. The reasons are in the

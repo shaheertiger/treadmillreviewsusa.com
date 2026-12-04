@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmills for Low Ceilings',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.6k',
   h1: ['Best Treadmills for', 'Low Ceilings'],
   standfirst:
@@ -425,6 +425,12 @@ export default {
   ],
   relatedHeading: 'Related Small-Space Treadmill Guides',
   related: [
+    {
+      kicker: 'Buying Guide',
+      title: 'Best Treadmills for Tall Walkers',
+      blurb: 'Seven walking treadmills with 55 to 60 in. belts, step-up heights and ceiling math.',
+      url: '/best-treadmills-for-tall-walkers/',
+    },
     {
       kicker: 'Small homes',
       title: 'Best Treadmills for Small Spaces',

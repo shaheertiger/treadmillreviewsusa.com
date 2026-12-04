@@ -5,10 +5,10 @@ export default {
     "The Matrix T5x is a commercial gym treadmill now sold mostly remanufactured, at about $4,000 to $4,400. Which specs agree, which conflict, and what to check.",
   crumbLabel: 'Matrix T5x Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.1k',
   h1: ['Matrix T5x', 'Treadmill Review'],
   standfirst:
@@ -80,7 +80,7 @@ export default {
             warranty is not the realistic route. If you want a current Matrix for a home, read our
             <a href="/matrix-fitness/" class="text-[#0F62FE] font-medium">Matrix brand page</a>
             alongside the recall note below. If you want a club treadmill at a used price, the T5x is
-            a reasonable candidate, and the rest of this review is about buying one well.
+            a reasonable candidate, and the rest of this review is about buying one well. Once one is home, our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide covers running a used T3x, T5x or T7xe club machine in a house, along with Matrix’s error codes.
           </p>`,
     },
     {

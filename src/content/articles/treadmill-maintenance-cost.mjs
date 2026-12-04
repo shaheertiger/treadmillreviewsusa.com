@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treadmill Maintenance Cost',
   kicker: 'Ownership',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-09-08',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '3.2k',
   h1: ['Treadmill', 'Maintenance Cost'],
   standfirst:
@@ -101,7 +101,7 @@ export default {
           </p>
           <p>
             <strong>Rollers: $60-$200 each.</strong> These rarely need replacing on a home machine
-            and announce themselves clearly when they do, as a rumble that rises with speed.
+            and announce themselves clearly when they do, as a rumble that rises with speed. In our 4 December 2026 check, nine in ten complete rollers cost $80 to $140, with a median of $117; our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide has the brand-by-brand prices.
           </p>
           <p>
             Belt and deck are frequently replaced together, since the labour overlaps almost

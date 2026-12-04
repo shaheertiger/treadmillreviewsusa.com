@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-06',
-  modified: '2026-12-02',
+  modified: '2026-12-04',
   socialProof: '1.9k',
   h1: ['Best Treadmills', 'Under $200'],
   standfirst:
@@ -90,7 +90,7 @@ export default {
             It adds an easy jog to the walking, not a run. The UREVO Strol 2E and Strol 2E Pro and the
             Goplus 2.25HP are 2-in-1s; our
             <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium">best 2-in-1 folding treadmills</a> guide covers
-            the type in more depth, including models above $200.
+            the type in more depth, including models above $200. Our <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">Goplus treadmill cost</a> guide shows the 2.25 HP SuperFit 2-in-1 at $119.99 to $199.99 across its Amazon listings on 4 December 2026.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A manual treadmill</h3>
           <p>

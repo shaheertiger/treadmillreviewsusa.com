@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-05',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.9k',
   h1: ['Treadmill Parts:', 'Where to Buy the Right One'],
   standfirst:
@@ -133,7 +133,7 @@ export default {
           <p>
             Also on the list: rollers and their bearings (a rhythmic noise that rises with speed), incline
             motors on machines with powered incline, and power cords and switches. Before you buy any part,
-            confirm the diagnosis. A board is a $200 guess if the real fault was a $25 drive belt.
+            confirm the diagnosis. A board is a $200 guess if the real fault was a $25 drive belt. Our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide lists dated roller prices by brand, from $34.99 to $184.99 at the makers’ parts stores.
           </p>`,
     },
     {

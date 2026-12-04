@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Goplus 2-in-1 Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-14',
-  modified: '2026-12-01',
+  modified: '2026-12-04',
   socialProof: '2.1k',
   h1: ['Goplus 2-in-1 Treadmill', 'Review: The SuperFit'],
   standfirst:
@@ -429,6 +429,12 @@ export default {
   ],
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
+    {
+      kicker: 'Cost Guide',
+      title: 'How Much Does a Goplus Treadmill Cost?',
+      blurb: 'Every Goplus treadmill and walking pad priced on Amazon and Costway, 4 Dec 2026.',
+      url: '/how-much-does-a-goplus-treadmill-cost/',
+    },
     {
       kicker: 'Fix',
       title: 'Goplus Treadmill Troubleshooting',

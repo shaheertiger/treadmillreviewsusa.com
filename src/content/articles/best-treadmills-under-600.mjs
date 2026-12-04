@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills Under $600',
   breadcrumb: { name: 'Treadmills by Budget', url: '/price/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-21',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.4k',
   h1: ['Best Treadmills Under $600', 'Real Treadmills, Not Walking Pads'],
   standfirst:
@@ -133,7 +133,7 @@ export default {
             Goplus, WELLFIT and <a href="/xterra-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>XTERRA</a> machines on our under-$500 page and the NordicTrack T Series 5
             and Horizon T101 on our under-$800 page are all sensible buys, but they are covered there,
             and this page is more useful if it shows you the alternatives in the $550 to $600 band. Our guide
-            to <a href="/how-much-does-an-xterra-treadmill-cost/" class="text-[#0F62FE] font-medium">what XTERRA treadmills cost</a> lists every XTERRA model, from the Compact folders up.
+            to <a href="/how-much-does-an-xterra-treadmill-cost/" class="text-[#0F62FE] font-medium">what XTERRA treadmills cost</a> lists every XTERRA model, from the Compact folders up. Goplus’s own range tops out at $629.99 on Amazon, as our <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">Goplus treadmill cost</a> guide shows.
           </p>
           <p>
             We gave the most weight to belt size and weight limit, because those decide comfort and how

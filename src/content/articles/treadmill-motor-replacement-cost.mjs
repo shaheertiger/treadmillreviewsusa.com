@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-25',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.2k',
   h1: ['Treadmill Motor Replacement Cost:', 'Parts, Labor and Whether It Pays'],
   standfirst: `For most home treadmills the drive motor itself costs roughly $130 to $550, and a technician's visit adds about $185 to $270 on the published rates we found, so a fitted motor usually lands somewhere around $320 to $820. Before you pay anything, check the warranty: many brands cover the motor for life.`,
@@ -272,7 +272,7 @@ export default {
             NordicTrack and ProForm listed at $198.99 on Amazon, Treadmill Doctor's MC-2100 board at $199.99,
             aftermarket <a href="/sole-f63-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F63</a> boards at $128.89 to $152.99 on Amazon, Treadmill Doctor's Sole board at
             $296.99, and Horizon boards at $179.00 to $359.99 on Amazon. A board can cost as much as a motor,
-            so guessing wrong is expensive either way.
+            so guessing wrong is expensive either way. A roller is cheaper: our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide found a median of $117 for a complete roller on 4 December 2026.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

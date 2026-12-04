@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-09',
-  modified: '2026-12-01',
+  modified: '2026-12-04',
   socialProof: '2.1k',
   h1: ['Are Walking Pads', 'Worth It?'],
   standfirst:
@@ -138,7 +138,7 @@ export default {
             expecting to jog on it, or to graduate to running later, finds the ceiling quickly. Our
             page on
             <a href="/can-you-run-on-a-walking-pad/" class="text-[#0F62FE] font-medium">whether you can run on a walking pad</a>
-            goes through why.
+            goes through why. If a short, slow jog is all you want, our guide to the <a href="/best-walking-pads-for-jogging/" class="text-[#0F62FE] font-medium">best walking pads for jogging</a> names eight pads rated for it.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">People who wanted a workout</h3>
           <p>

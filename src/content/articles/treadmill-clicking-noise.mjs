@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Treadmill Clicking Noise',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-22',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.2k',
   h1: ['Treadmill Clicking Noise:', 'Find It by When It Clicks'],
   standfirst:
@@ -209,7 +209,7 @@ export default {
             bearing, the drive belt, or a deck isolator. Before ordering anything, find the model and serial number on the
             frame label, check whether the treadmill is still under its parts warranty, and send the maker a short video
             with sound. Warranty parts are often sent free, with labour covered for a shorter period, so the order matters:
-            ask first, then repair.
+            ask first, then repair. If the roller itself has to go, our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide puts a roller fitted by a technician at roughly $300 to $420.
           </p>
           <p>
             For a treadmill out of warranty, our
