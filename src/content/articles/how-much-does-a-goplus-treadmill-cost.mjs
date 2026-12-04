@@ -82,10 +82,10 @@ export default {
             </thead>
             <tbody>
               <tr><td class="${td}">Walking pad, no rail</td><td class="${td}">$139.99&ndash;$149.99 (3 listings)</td><td class="${td}">$129.99&ndash;$169.99 (5 models, all out of stock in the default colour)</td><td class="${td}">Desk walking at 0.5 to 4 mph</td></tr>
-              <tr><td class="${td}">2.25 HP 2-in-1 (SuperFit)</td><td class="${td}">$119.99&ndash;$199.99 (11 listings)</td><td class="${td}">$139.99&ndash;$259.99 (6 models)</td><td class="${td}">Desk walking with the rail down, a jog with it up</td></tr>
+              <tr><td class="${td}">2-in-1 or 3-in-1, 2.25 to 3 HP (SuperFit family)</td><td class="${td}">$119.99&ndash;$199.99 (11 listings, all 2.25 HP)</td><td class="${td}">$139.99&ndash;$259.99 (7 models)</td><td class="${td}">Desk walking with the rail down, a jog with it up</td></tr>
               <tr><td class="${td}">4.75 HP 2-in-1</td><td class="${td}">$329.99 (7 listings)</td><td class="${td}">$699.99</td><td class="${td}">Faster running mode, 0.6 to 10.5 mph</td></tr>
               <tr><td class="${td}">Walking treadmill with long rails</td><td class="${td}">$259.99</td><td class="${td}">$254.99</td><td class="${td}">Steady walking with full-length handrails, 300 lb</td></tr>
-              <tr><td class="${td}">Folding treadmill, no incline</td><td class="${td}">$239.99&ndash;$307.97 (7 listings)</td><td class="${td}">$169.99&ndash;$499.99 (9 models)</td><td class="${td}">Walking and running on a 40 to 52-inch belt</td></tr>
+              <tr><td class="${td}">Folding treadmill, no powered incline</td><td class="${td}">$239.99&ndash;$307.97 (7 listings)</td><td class="${td}">$169.99&ndash;$499.99 (9 models)</td><td class="${td}">Walking and running on a 40 to 52-inch belt</td></tr>
               <tr><td class="${td}">Folding treadmill, 15% auto incline</td><td class="${td}">$399.99&ndash;$629.99 (4 listings)</td><td class="${td}">$429.99&ndash;$722.99 (4 models)</td><td class="${td}">Hill walking and running</td></tr>
             </tbody>
           </table></div>
@@ -116,7 +116,7 @@ export default {
               <tr><td class="${td}">Walking pad, watch-like remote, 12 programs</td><td class="${td}">$139.99</td><td class="${td}">2.25 HP</td><td class="${td}">0.5&ndash;4 mph</td><td class="${td}">Not stated</td><td class="${td}">265 lb</td></tr>
               <tr><td class="${td}">Walking pad, manual incline via front feet</td><td class="${td}">$149.99</td><td class="${td}">2.25 HP</td><td class="${td}">0.6&ndash;3.8 mph</td><td class="${td}">36.6 x 16 in.</td><td class="${td}">265 lb</td></tr>
               <tr><td class="${td}">Walking pad, 2.5 HP brushless, 3 countdown modes</td><td class="${td}">$149.99</td><td class="${td}">2.5 HP brushless</td><td class="${td}">0.6&ndash;4 mph</td><td class="${td}">Not stated</td><td class="${td}">Not stated</td></tr>
-              <tr><td class="${td}">SuperFit 2-in-1, single LED display (8 listings)</td><td class="${td}">$119.99&ndash;$199.99</td><td class="${td}">2.25 HP</td><td class="${td}">0.6&ndash;2.5 / 0.6&ndash;7.5 mph</td><td class="${td}">39.3 or 40 x 16 in.</td><td class="${td}">265 lb on 2 listings; not stated on 6</td></tr>
+              <tr><td class="${td}">SuperFit 2-in-1, single LED display (7 listings)</td><td class="${td}">$119.99&ndash;$199.99</td><td class="${td}">2.25 HP</td><td class="${td}">0.6&ndash;2.5 / 0.6&ndash;7.5 mph (1&ndash;4 / 1&ndash;12 km/h on 2 listings)</td><td class="${td}">39.3 or 40 x 16 in.</td><td class="${td}">265 lb on 2 listings; not stated on 5</td></tr>
               <tr><td class="${td}">SuperFit 2-in-1, dual display (2 listings)</td><td class="${td}">$149.99</td><td class="${td}">2.25 HP</td><td class="${td}">1&ndash;4 / 1&ndash;12 km/h</td><td class="${td}">Not stated</td><td class="${td}">Not stated</td></tr>
               <tr><td class="${td}">SuperFit 2-in-1, touch panel</td><td class="${td}">$149.99</td><td class="${td}">2.25 HP</td><td class="${td}">0.6&ndash;2.5 / 0.6&ndash;7.5 mph</td><td class="${td}">39.3 x 16 in.</td><td class="${td}">265 lb</td></tr>
               <tr><td class="${td}">2-in-1, dual LED, 9 mph running mode</td><td class="${td}">$199.99</td><td class="${td}">2.25 HP</td><td class="${td}">0.6&ndash;2.5 / 0.6&ndash;9 mph</td><td class="${td}">Not stated</td><td class="${td}">Not stated</td></tr>
@@ -247,11 +247,11 @@ export default {
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Step</th><th class="${th}">Price (Amazon, 4 Dec 2026)</th><th class="${th}">What you gain</th><th class="${th}">What you still do not get</th></tr></thead>
             <tbody>
-              <tr><td class="${td}">Walking pad</td><td class="${td}">$139.99&ndash;$149.99</td><td class="${td}">A flat pad, remote, up to 3.8&ndash;4 mph, 265 lb on two of three</td><td class="${td}">No rail, no running mode</td></tr>
+              <tr><td class="${td}">Walking pad</td><td class="${td}">$139.99&ndash;$149.99</td><td class="${td}">A flat pad, remote, up to 3.8&ndash;4 mph, 265 lb stated on two of three</td><td class="${td}">No rail, no running mode</td></tr>
               <tr><td class="${td}">2.25 HP SuperFit 2-in-1</td><td class="${td}">$119.99&ndash;$199.99</td><td class="${td}">A fold-up rail that unlocks 7.5 mph; 39.3 to 40 x 16 in. belt</td><td class="${td}">Walking mode stops at 2.5 mph; remote-only control on most versions</td></tr>
               <tr><td class="${td}">4.75 HP 2-in-1</td><td class="${td}">$329.99</td><td class="${td}">3 mph under the desk, 10.5 mph with the rail up, a touch screen; Costway lists a 49 x 20 in. belt</td><td class="${td}">No incline; 265 lb on Costway&rsquo;s page</td></tr>
               <tr><td class="${td}">Folding running treadmill</td><td class="${td}">$239.99&ndash;$307.97</td><td class="${td}">A console, handrails and 7.5 to 9 mph</td><td class="${td}">Belt and weight limit often not stated on Amazon</td></tr>
-              <tr><td class="${td}">15% auto incline</td><td class="${td}">$399.99&ndash;$629.99</td><td class="${td}">Powered incline, 51 to 52-inch belt, 10 to 12 mph, 20 programs on the 4.75 HP models</td><td class="${td}">Still 265 lb; 140 to 176 lb to move</td></tr>
+              <tr><td class="${td}">15% auto incline</td><td class="${td}">$399.99&ndash;$629.99</td><td class="${td}">Powered incline, 51 to 52-inch belt, 10 to 12 mph, 20 programs on the 4.75 HP models</td><td class="${td}">Still 264.5 to 265 lb on Costway&rsquo;s pages; 140 to 176 lb to move</td></tr>
             </tbody>
           </table></div>
           <p>
@@ -267,13 +267,13 @@ export default {
             less; see the comparison below and our ${A('/best-walking-pads-with-incline/', 'best walking pads with incline')}.
           </p>
           <p>
-            <strong>Belt.</strong> Every Goplus walking pad and 2-in-1 sits around 36 to 40 inches long and 15 to 16 inches wide.
-            That is walking room. The running treadmills step up to 47 to 52 inches, and only the 4.75 HP models reach 51 inches
-            and beyond. For running at 6 mph and up, the belt length is a better guide than the motor.
+            <strong>Belt.</strong> Every Goplus walking pad and 2.25 HP 2-in-1 sits around 35.5 to 41 inches long and 15 to 16 inches
+            wide. That is walking room. The folding running treadmills on Costway&rsquo;s pages range from 37 to 48.5 inches, and
+            only the 4.75 HP 2-in-1 (49 inches) and the incline models (51 to 52 inches) go further. For running at 6 mph and up, the belt length is a better guide than the motor.
           </p>
           <p>
             <strong>Capacity.</strong> This is where the range is weakest. Across all 27 Costway machines the highest weight
-            limit was 340 lb, on two under-desk pads that were both out of stock, and the incline treadmills were all rated
+            limit was 340 lb, on an under-desk pad and a 3-in-1 folding treadmill, both out of stock, and the incline treadmills were all rated
             for 264.5 to 265 lb. Spending more on a Goplus does not raise the weight limit. If you need 300 lb or more, compare our
             ${A('/best-treadmills-for-seniors/', 'treadmills for seniors')} and heavy-duty options before you pick a Goplus.
           </p>`,
@@ -359,7 +359,7 @@ export default {
             ${A('/treadmill-warranty-guide/', 'treadmill warranty guide')} explains what to save on the day you buy.
           </p>
           <p>
-            Weight is the other delivery cost. Costway lists 36 to 48.5 lb for its walking pads, 69.5 to 75 lb for the 2-in-1s
+            Weight is the other delivery cost. Costway lists 36 to 48.5 lb for its walking pads, 51 to 106 lb for the 2-in-1s
             and 140 to 176 lb for the incline treadmills. A walking pad is a one-person carry; a 176 lb incline treadmill is not.
             Keep the box for the first 30 days, because a return without it costs $45 at Costway.
           </p>`,
@@ -382,13 +382,13 @@ export default {
           </table></div>
           <p>
             The pattern is consistent. At the same price, WELLFIT&rsquo;s listings state higher weight limits (350 to 400 lb against
-            Goplus&rsquo;s 265 lb) and a written frame warranty, and both rivals add incline sooner: a powered 12% incline at about
+            Goplus&rsquo;s 265 lb), two of them with a written three-year frame warranty, and both rivals add incline sooner: a powered 12% incline at about
             $300 from WELLFIT, against $399.99 for the first powered incline from Goplus. Where Goplus wins is speed and belt
             length. Its $189.99 2-in-1 reaches 7.5 mph against 6.2 mph on UREVO&rsquo;s Strol 2E Pro, and its $399.99 incline model
             has a 51-inch belt and a 10.8 mph top speed, against 43 inches and 8.8 mph on the WELLFIT at the same price.
           </p>
           <p>
-            UREVO&rsquo;s own store prices were lower than Amazon&rsquo;s for several pads in late November; see
+            Neither UREVO seller was always cheaper in late November: one model was cheaper on Amazon and another on UREVO&rsquo;s store; see
             ${A('/how-much-does-a-urevo-walking-pad-cost/', 'how much a UREVO walking pad costs')} for that comparison. For a
             WELLFIT in detail, see our ${A('/wellfit-tm037-treadmill/', 'WELLFIT TM037 review')}.
           </p>

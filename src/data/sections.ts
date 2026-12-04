@@ -1047,6 +1047,13 @@ export const SECTIONS: Section[] = [
             url: '/how-much-does-a-lifesmart-treadmill-cost/',
           },
           {
+            title: 'How Much Does a Goplus Treadmill Cost?',
+            description:
+              'Goplus treadmills ran $119.99 to $629.99 on Amazon (median $259.99) and up to $722.99 at Costway on 4 Dec 2026.',
+            badge: 'Goplus',
+            url: '/how-much-does-a-goplus-treadmill-cost/',
+          },
+          {
             title: 'How Much Does an XTERRA Treadmill Cost?',
             description:
               'Every XTERRA from the $399.99 WS200 to the $2,199.99 TR95H, sale vs regular, warranty.',
