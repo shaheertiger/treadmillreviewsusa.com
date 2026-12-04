@@ -102,7 +102,7 @@ export default {
             either in half (WalkingPad&rsquo;s design) or by dropping a handlebar flat so the whole unit lies a few inches
             tall and slides under a sofa or bed. Most arrive assembled. They are built for walking and, at best, light
             jogging: belts are short and narrow next to a full treadmill. Figures below are from each Amazon listing on
-            1 December 2026.
+            1 December 2026. Goplus is a typical budget brand here: its walking pads were $139.99 to $149.99 and its folding running treadmills $239.99 to $307.97 on Amazon on 4 December 2026, as our <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">Goplus treadmill cost</a> guide shows.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Model</th><th class="${th}">Price</th><th class="${th}">Belt</th><th class="${th}">Speed</th><th class="${th}">Max user</th><th class="${th}">How it folds, per the listing</th></tr></thead>

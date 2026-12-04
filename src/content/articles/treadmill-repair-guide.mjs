@@ -56,7 +56,7 @@ export default {
             worth. The repair-or-replace rule that follows from that is at the end of this page,
             and our guide to
             <a href="/treadmill-maintenance-cost/" class="text-[#0F62FE] font-medium">treadmill maintenance cost</a>
-            sets the repairs in the context of what a machine costs to own over its life.
+            sets the repairs in the context of what a machine costs to own over its life. A roller sits in the middle: our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide found a median of $117 for one on 4 December 2026, plus roughly $185 to $270 if a technician fits it.
           </p>`,
     },
     {

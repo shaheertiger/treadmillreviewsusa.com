@@ -307,7 +307,7 @@ export default {
             than full-size treadmills: 16 to 16.5 inches wide against the 20 to 22 inches of a full-size
             machine. A narrow belt leaves less margin for a step that lands off-centre, which is one more
             reason to keep a hand near the rail and the speed modest. A tall walker with a long stride
-            should look for a belt of at least 45 inches for walking.
+            should look for a belt of at least 45 inches for walking. Our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> covers belt length, step-on height and ceiling clearance in detail.
           </p>
           <p>
             <strong>Seat and entry on seated machines.</strong> On a seated cross trainer the details

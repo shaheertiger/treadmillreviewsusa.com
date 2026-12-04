@@ -85,7 +85,7 @@ export default {
             If the belt keeps moving after you pull the clip, you smell burning, or the treadmill trips its breaker the
             moment it is switched on, stop using it, turn it off, unplug it and call for service. For the same checks
             on any brand, see our
-            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>. If your gym or home gym also runs Freemotion machines, our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide covers that brand&rsquo;s own electrical rules, belt tension and incline calibration.
+            <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting guide</a>. If your gym or home gym also runs Freemotion machines, our <a href="/freemotion-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Freemotion treadmill troubleshooting</a> guide covers that brand&rsquo;s own electrical rules, belt tension and incline calibration. Matrix club and home machines have their own <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide, built from Matrix and Johnson Health Tech manuals.
           </p>`,
     },
     {
@@ -234,7 +234,7 @@ export default {
             attached to the red STOP button on the console; after it trips, the manual says to reattach the clip, enter the
             password and press SPEED &#9650;. If your clip or lanyard is lost or worn, our
             <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium">safety key guide</a>
-            covers replacements, and the M9.3xi manual says to replace a worn or missing lanyard before using the treadmill.
+            covers replacements, and the M9.3xi manual says to replace a worn or missing lanyard before using the treadmill. Star Trac club treadmills also stop through a stop switch, pull cord or lanyard; our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide covers resetting one.
           </p>
           <h3 class="${h3}">A code or PIN screen</h3>
           <p>

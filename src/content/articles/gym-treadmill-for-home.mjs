@@ -153,7 +153,7 @@ export default {
             receptacle. Depending on the distance, the panel's capacity and local code, that can be
             straightforward or a significant job, and in a detached garage or finished basement it
             can involve opening walls. Get the quote before buying the machine, and include it in
-            the cost comparison against a home treadmill that plugs into an existing outlet.
+            the cost comparison against a home treadmill that plugs into an existing outlet. Our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide lists a shared or GFCI circuit among the first causes of a Matrix that trips its breaker or will not start.
           </p>
           <p>
             Never solve a plug mismatch with an adaptor, never modify the plug, and never use an
@@ -203,7 +203,7 @@ export default {
             only sell or support their commercial lines through authorised dealers, and may make
             cover conditional on professional installation or on the machine being bought new from
             one. Labour and in-home service terms, which matter most in practice, vary as much as the
-            headline figures.
+            headline figures. For a club Star Trac at home, our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide covers when to call Core Health &amp; Fitness for parts and service.
           </p>
           <p>
             The practical step is the one our

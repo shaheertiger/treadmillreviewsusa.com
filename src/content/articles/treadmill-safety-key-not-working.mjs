@@ -64,12 +64,12 @@ export default {
             contains a small magnet. Behind the console, under the recess, is a magnetically
             operated switch — commonly a <a href="/treadmill-speed-sensor/" class="text-[#0F62FE] font-medium" data-autolink>reed switch</a>, a pair of contacts in a sealed glass tube that
             close when a magnet is near. With the key in place, the switch is closed and the
-            controller is allowed to run the motor. Remove the key and the switch opens.
+            controller is allowed to run the motor. Remove the key and the switch opens. A magnet can also weaken: Matrix’s manuals say to check that a magnetic key is still magnetised, as our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide notes.
           </p>
           <p>
             <strong>Mechanical keys</strong> are used on some machines, particularly older and
             commercial designs. The key is a shaped clip or plug that presses or holds a
-            switch physically, rather than magnetically. The principle is identical.
+            switch physically, rather than magnetically. The principle is identical. Star Trac club machines use a stop switch with a pull cord or lanyard, and our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide covers resetting it.
           </p>
           <p>
             In both cases the design is fail-safe: the default state, with nothing present, is

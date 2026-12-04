@@ -47,7 +47,7 @@ export default {
             with nobody on that rises with belt speed is usually a roller bearing (front or rear) or a motor bearing. A grind
             only under your weight points to a dry or worn deck or grit under the belt. A grind only while the incline moves is
             the incline motor or its gear.</strong> Cleaning and lubricating fix the load-only cases; bearings and motors are
-            parts jobs, so check the warranty first.
+            parts jobs, so check the warranty first. A replacement roller cost $80 to $140 in most listings on 4 December 2026, as our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide shows.
           </p>
           <ul>
             <li><strong>Empty belt, gets faster with speed:</strong> roller bearings, motor bearings, drive belt or pulley.</li>

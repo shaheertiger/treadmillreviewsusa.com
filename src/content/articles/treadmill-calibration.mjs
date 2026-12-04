@@ -40,7 +40,7 @@ export default {
             through its full travel to re-learn the end points. The manual-only method, which works
             on every treadmill, is to mark the belt, measure its length, time a number of
             revolutions at a set speed and do the arithmetic: belt length multiplied by revolutions,
-            divided by time, gives the true belt speed.
+            divided by time, gives the true belt speed. Star Trac, for example, runs Elevation Calibration from its Maintenance Mode, and our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide also covers recalibrating speed.
           </p>
           <p>
             <strong>Calibrating a device to the treadmill</strong> is about your watch or foot pod.

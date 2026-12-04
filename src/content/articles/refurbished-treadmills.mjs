@@ -170,7 +170,7 @@ export default {
             below the current new price; manufacturer-refurbished home machines roughly 20 to 40
             percent below; dealer-refurbished ex-commercial machines can be 40 to 70 percent below
             what they cost new, which still often leaves them in the price range of a premium home
-            treadmill.
+            treadmill. If the rebuilt machine is a Matrix T3x, T5x or T7xe, our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide covers running one at home.
           </p>
           <p>
             Compare those with the used market. A privately sold machine typically goes for about
@@ -334,7 +334,7 @@ export default {
           <p>
             <strong>Dealer-refurbished is worth it from a good dealer</strong>, especially for
             ex-commercial machines, provided the warranty is in-home and the dealer can list the
-            work done.
+            work done. For a rebuilt Star Trac, our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide shows the stop-switch, belt and elevation checks you can run yourself.
           </p>
           <p>
             <strong>"Refurbished" from a private seller is used.</strong> Pay <a href="/how-much-does-a-used-treadmill-cost/" class="text-[#0F62FE] font-medium" data-autolink>used prices</a>, inspect

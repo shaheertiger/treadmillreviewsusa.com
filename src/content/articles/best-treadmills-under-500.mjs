@@ -75,7 +75,7 @@ export default {
             <strong>Budget folding treadmills</strong> have an upright, a console, handrails and
             usually some incline. They look like a proper treadmill and, at this price, are
             spread thin: the same money is buying twice as much structure, so the deck, motor and
-            frame are all weaker than the walking pad equivalent.
+            frame are all weaker than the walking pad equivalent. Goplus’s auto-incline folding treadmills, for example, listed at $399.99 to $629.99 on Amazon on 4 December 2026, as our guide to <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a> shows.
           </p>
           <p>
             The decision comes down to whether you need handrails and incline. If you want

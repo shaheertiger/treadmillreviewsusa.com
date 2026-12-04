@@ -324,7 +324,7 @@ export default {
             <strong>Rail fold (2-in-1 walking pads).</strong> The pad itself stays flat and only the
             handrail folds down. The MERACH T19 and <a href="/goplus-2-in-1-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Goplus SuperFit</a> work this way, and the rail position
             usually doubles as a speed switch — walking speeds with the rail down, running speeds with
-            it up.
+            it up. The 2.25 HP SuperFit listed at $119.99 to $199.99 on Amazon on 4 December 2026, per our <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">Goplus treadmill cost</a> guide.
           </p>
           <p>
             <strong>No fold at all.</strong> Flat walking pads such as the UREVO SpaceWalk 3S do not

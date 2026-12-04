@@ -91,7 +91,7 @@ export default {
             brand and its range, see our <a href="/freemotion-treadmills/" class="text-[#0F62FE] font-medium">Freemotion treadmill guide</a>;
             because Freemotion shares its parent company with NordicTrack, our
             <a href="/nordictrack-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">NordicTrack troubleshooting guide</a>
-            covers many of the same iFIT console habits.
+            covers many of the same iFIT console habits. For Matrix, another club brand, our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide follows the same manual-first approach.
           </p>`,
     },
     {

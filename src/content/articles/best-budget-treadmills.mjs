@@ -109,7 +109,7 @@ export default {
             We did not run or walk on any of these treadmills, measure a deck, time an incline change
             or assemble one. The prices are the ones shown on the dates given, not prices we paid,
             and they will move. The Goplus card is the thinnest: its figures come from its Amazon
-            listing, which leaves out the top speed, so the card says so rather than filling the gap.
+            listing, which leaves out the top speed, so the card says so rather than filling the gap. For every Goplus model and its price, our guide to <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a> lists 33 Amazon listings, from $119.99 to $629.99 on 4 December 2026.
           </p>
           <p>
             Four rules decided the list. <strong>On sale now:</strong> each machine had to be listed

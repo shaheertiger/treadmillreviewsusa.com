@@ -112,7 +112,7 @@ export default {
             itself as an authorised Star Trac dealer, listed the 8 Series TRx with a touchscreen at $10,099
             against a regular $11,299. <strong>True</strong> does not publish prices on its own site, but
             Schellers listed the TC900 at $10,099 to $13,399 across four console options, with a five-year
-            motor, three-year parts and three-year labour warranty.
+            motor, three-year parts and three-year labour warranty. For faults on one, our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide works from Star Trac and Core Health &amp; Fitness manuals.
           </p>
           <p>
             <strong>Woodway</strong> is the outlier. Its 4Front uses a slatted belt on ball bearings rather
@@ -130,7 +130,7 @@ export default {
             either, ask an authorised dealer and get the quote in writing with delivery, installation and
             warranty spelled out; the next section explains why that quote may differ from anything you
             see online. If you already own a Precor, our <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> covers the faults club models
-            report. For a Life Fitness, our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> covers nine fixes from its manuals, including for the Integrity.
+            report. For a Life Fitness, our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a> covers nine fixes from its manuals, including for the Integrity. Our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide does the same for Matrix machines, down to the MCB blink codes.
           </p>`,
     },
     {

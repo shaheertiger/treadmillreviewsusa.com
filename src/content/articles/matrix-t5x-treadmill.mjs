@@ -80,7 +80,7 @@ export default {
             warranty is not the realistic route. If you want a current Matrix for a home, read our
             <a href="/matrix-fitness/" class="text-[#0F62FE] font-medium">Matrix brand page</a>
             alongside the recall note below. If you want a club treadmill at a used price, the T5x is
-            a reasonable candidate, and the rest of this review is about buying one well.
+            a reasonable candidate, and the rest of this review is about buying one well. Once one is home, our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide covers running a used T3x, T5x or T7xe club machine in a house, along with Matrix’s error codes.
           </p>`,
     },
     {

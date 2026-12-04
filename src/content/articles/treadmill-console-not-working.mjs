@@ -115,7 +115,7 @@ export default {
           <p>
             One related behaviour worth knowing: some consoles show a message asking for the key,
             or flash a code, rather than going fully blank. If your display is showing anything at
-            all when the key is out, compare it with the manual before assuming a fault.
+            all when the key is out, compare it with the manual before assuming a fault. On a Star Trac, KEY DN means a key was held or stuck at power-up, as our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide explains.
           </p>`,
     },
     {

@@ -209,7 +209,7 @@ export default {
             bearing, the drive belt, or a deck isolator. Before ordering anything, find the model and serial number on the
             frame label, check whether the treadmill is still under its parts warranty, and send the maker a short video
             with sound. Warranty parts are often sent free, with labour covered for a shorter period, so the order matters:
-            ask first, then repair.
+            ask first, then repair. If the roller itself has to go, our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide puts a roller fitted by a technician at roughly $300 to $420.
           </p>
           <p>
             For a treadmill out of warranty, our

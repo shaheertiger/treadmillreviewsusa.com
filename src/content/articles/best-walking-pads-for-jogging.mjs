@@ -244,7 +244,7 @@ export default {
             Sunny stops at 3.7 mph with the rail down and goes to 6 mph with it raised; the WalkingPad R2 is 3.7 and 7.5; the
             Goplus is 4 km/h and 12 km/h; the SereneLife is 5 mph and up to 8.7 mph by its bullet. That design is a good
             thing: it means the pad expects you to have something to hold before it lets you jog. A pad that reaches 7.5 mph
-            flat, with no rail, is a pad that expects you to jog with nothing in front of you.
+            flat, with no rail, is a pad that expects you to jog with nothing in front of you. The Goplus is also the cheapest pad here; our guide to <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a> lists every Goplus model and its price on 4 December 2026.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">3. Weight limit, with room to spare</h3>
           <p>

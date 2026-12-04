@@ -51,7 +51,7 @@ export default {
             something to hold and the option of a light jog, but it does not turn a pad into a
             treadmill. If that middle ground sounds like you, our pick of the
             <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium">best 2-in-1 walking pads with a handrail</a>
-            is the place to look.
+            is the place to look. For jogging in particular, our <a href="/best-walking-pads-for-jogging/" class="text-[#0F62FE] font-medium">best walking pads for jogging</a> guide lists the eight whose Amazon listings state a running mode of 6 mph or more, a 40-inch or longer belt and a handrail.
           </p>
           <p>
             If you are still at the earlier question — a pad or any full-size treadmill, folding or

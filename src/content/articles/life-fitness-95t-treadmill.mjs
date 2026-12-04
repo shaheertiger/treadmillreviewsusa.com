@@ -132,7 +132,7 @@ export default {
             That is not a bad thing. These were among the most common club treadmills in the US, so there are
             plenty of them, and specialist remanufacturers strip them down, replace wear parts and sell them with
             their own warranties. On the day we checked, Fitness Superstore listed remanufactured 95Ts from $4,099
-            and GymStore a 95Ti at $2,599. We have not tested any of them.
+            and GymStore a 95Ti at $2,599. We have not tested any of them. Star Trac club treadmills are rebuilt and resold the same way; our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide covers their faults.
           </p>`,
     },
     {

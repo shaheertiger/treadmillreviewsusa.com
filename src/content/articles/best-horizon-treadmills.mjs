@@ -204,7 +204,7 @@ export default {
             directly: deck, belt thickness, speed, incline, step-on height, weight, console,
             connectivity and warranty. We then compared those figures with independent coverage of
             the range and, for the 7.4 AT, with a Johnson Fitness &amp; Wellness store listing.
-            Where everything agreed, the figure went into the spec line.
+            Where everything agreed, the figure went into the spec line. Our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> ranks the T202, T101 Connect and 7.4 AT for walkers with a long stride.
           </p>
           <p>
             One figure never made it, on any model: <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium" data-autolink>motor horsepower</a>. Horizon describes its drive

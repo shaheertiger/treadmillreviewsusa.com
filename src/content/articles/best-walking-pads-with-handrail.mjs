@@ -183,7 +183,7 @@ export default {
             that clamp the upright is steadier than a friction hinge. On the Goplus, the hands-on
             reviewer found the handles are bolted to the upright and have to be removed before the
             rail will fold — an extra step each time, but a sign that the handle joint is a solid
-            fixing rather than a clip.
+            fixing rather than a clip. Goplus’s 2-in-1 pads listed at $119.99 to $199.99 for the 2.25 HP SuperFit and $329.99 for the 4.75 HP model on Amazon on 4 December 2026, as our <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">Goplus treadmill cost</a> guide shows.
           </p>
           <p>
             <strong>One upright or two.</strong> A single central post carries everything through

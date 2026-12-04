@@ -90,7 +90,7 @@ export default {
             itself (who owns it, which models are current, what a used one costs) see our
             <a href="/star-trac-treadmills/" class="text-[#0F62FE] font-medium">Star Trac treadmill overview</a>;
             for the other big club brands, our <a href="/life-fitness-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Life Fitness troubleshooting guide</a>
-            uses the same manual-first approach.
+            uses the same manual-first approach. Our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide does the same for Matrix.
           </p>`,
     },
     {

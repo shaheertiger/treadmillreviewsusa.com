@@ -100,7 +100,7 @@ export default {
             fold-in-half pad (WalkingPad C2), two are low-cost incline pads (FOUSAE at 10% adjustable and
             Cybergoing at a fixed 7%), and one is a pad with a handlebar and powered incline (WELLFIT). What
             they share is a remote in the box. What separates them, for the purposes of this page, is how
-            much you can still do when the remote is not in your hand.
+            much you can still do when the remote is not in your hand. Goplus walking pads were $139.99 to $149.99 on Amazon on 4 December 2026, and a spare remote $32.99, per our guide to <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a>.
           </p>`,
     },
     {

@@ -220,7 +220,7 @@ export default {
             with a treadmill; many have never opened one. They can be fine for mechanical jobs such
             as a belt or rollers, but for electronics, ask directly how many treadmills they repair
             and whether they can source parts for your brand. If the answer is vague, keep
-            looking.
+            looking. Our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide sets out what technicians charged to fit a roller on 4 December 2026, so you can compare quotes.
           </p>
           <p>
             <strong>Rural areas.</strong> Coverage can be thin outside towns. Some technicians

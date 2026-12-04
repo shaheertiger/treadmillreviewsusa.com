@@ -269,7 +269,7 @@ ${row('8. Gym closeouts and surplus auctions (GovDeals, liquidators)', 'Can be v
             almost always buying a walking pad or a very light folding machine, frequently from a
             marketplace brand, and the listing's motor horsepower, speed and weight capacity can
             disagree with the manual. That does not make them bad buys. It makes them buys for a
-            specific job. Four tactics keep them honest:
+            specific job. Goplus is a typical example: its 33 Amazon listings ran from $119.99 to $629.99 on 4 December 2026, as our guide to <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a> shows. Four tactics keep them honest:
           </p>
           <ul>
             <li><strong>Read the belt size, not the headline.</strong> A belt shorter than about 50 inches is a walking surface, whatever the listing says about running.</li>

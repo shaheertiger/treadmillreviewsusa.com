@@ -87,7 +87,7 @@ export default {
             key, stop using the treadmill and call Matrix. For the brand itself, see our
             <a href="/matrix-fitness/" class="text-[#0F62FE] font-medium">Matrix Fitness overview</a>; Matrix&rsquo;s
             sister brand has its own <a href="/horizon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Horizon treadmill troubleshooting</a>
-            guide, built on many of the same Johnson Health Tech documents.
+            guide, built on many of the same Johnson Health Tech documents. For the club brand from Core Health &amp; Fitness, our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide takes the same manual-first approach.
           </p>`,
     },
     {

@@ -120,7 +120,7 @@ ${row('Landice', 'Family-run, New Jersey', 'L-Series club and rehabilitation mod
             a fire hazard; the remedy is a power cord bracket. In January 2026 the recall was extended
             to some Matrix retail and Vision home treadmills. Our
             <a href="/matrix-fitness/" class="text-[#0F62FE] font-medium">Matrix Fitness guide</a>
-            covers the brand's home models, and our guide to <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a> prices them.
+            covers the brand's home models, and our guide to <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a> prices them. If you own one, our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide covers its faults and error codes from Matrix’s manuals.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Technogym</h3>
           <p>
@@ -137,7 +137,7 @@ ${row('Landice', 'Family-run, New Jersey', 'L-Series club and rehabilitation mod
             hotels and apartment-building gyms, through the 6TR and the 8TRx to the FreeRunner 10TRx.
             Star Trac treadmills are very common on the used market because clubs replace them on a
             cycle; our <a href="/star-trac-treadmills/" class="text-[#0F62FE] font-medium">Star Trac guide</a>
-            covers what to check on one.
+            covers what to check on one. Our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide explains its console messages and error codes.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Cybex, TRUE, Woodway, Freemotion and Landice</h3>
           <p>

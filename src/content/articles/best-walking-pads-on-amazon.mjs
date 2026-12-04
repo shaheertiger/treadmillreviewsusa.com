@@ -135,7 +135,7 @@ export default {
             snapshot. <a href="/how-much-does-a-walking-pad-cost/" class="text-[#0F62FE] font-medium" data-autolink>Walking pad prices</a> on Amazon move with coupons, lightning deals and on-page promo
             codes, so a price here is a guide to the usual level rather than a promise. Our
             <a href="/black-friday-walking-pad-deals/" class="text-[#0F62FE] font-medium">walking pad deals guide</a>
-            tracks the sale prices worth waiting for.
+            tracks the sale prices worth waiting for. For one budget brand’s full Amazon range, our guide to <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a> lists 33 Goplus listings from $119.99 to $629.99 on 4 December 2026.
           </p>`,
     },
     {
