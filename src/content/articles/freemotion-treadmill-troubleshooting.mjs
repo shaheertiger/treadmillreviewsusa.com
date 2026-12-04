@@ -672,6 +672,12 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix Guide',
+      title: 'Star Trac Treadmill Troubleshooting',
+      blurb: 'Manual-backed fixes for Star Trac stop switches, belts, incline and E Series codes.',
+      url: '/star-trac-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Brand',
       title: 'Freemotion Treadmills',
       blurb: 'The Reflex and incline trainer range, what each costs and what a home needs to run one.',

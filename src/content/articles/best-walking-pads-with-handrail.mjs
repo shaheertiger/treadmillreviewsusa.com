@@ -468,6 +468,12 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Buying Guide',
+      title: 'Best Walking Pads for Jogging',
+      blurb: 'Eight pads that reach 6 to 7.6 mph, ranked by belt length, with the limits of jogging on one.',
+      url: '/best-walking-pads-for-jogging/',
+    },
+    {
       kicker: 'Explainer',
       title: 'Can You Run on a Walking Pad?',
       blurb: 'What a 2-in-1 can handle with the rail up, and why the belt length is the real limit.',

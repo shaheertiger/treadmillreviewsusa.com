@@ -608,6 +608,12 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix Guide',
+      title: 'Matrix Treadmill Troubleshooting',
+      blurb: 'Manual-backed fixes for Matrix safety keys, LUBE lockouts, belts and error codes.',
+      url: '/matrix-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Horizon',
       title: 'How to Start a Horizon Treadmill',
       blurb: 'Switch, key and START, model by model, from Horizon’s manuals.',

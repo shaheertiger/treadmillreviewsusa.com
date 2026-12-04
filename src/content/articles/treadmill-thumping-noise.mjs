@@ -709,6 +709,12 @@ export default {
   relatedHeading: 'Related Diagnosis Guides',
   related: [
     {
+      kicker: 'Cost Guide',
+      title: 'Treadmill Roller Replacement Cost',
+      blurb: 'Front and rear roller prices across 1,665 listings, plus labour and warranty.',
+      url: '/treadmill-roller-replacement-cost/',
+    },
+    {
       kicker: 'Diagnosis',
       title: 'Treadmill Making a Squeaking Noise',
       blurb: 'The friction family: bolts, bearings, dry decks and the incline motor.',

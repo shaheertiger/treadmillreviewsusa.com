@@ -412,6 +412,12 @@ export default {
   relatedHeading: 'Related Treadmill Guides',
   related: [
     {
+      kicker: 'Buying Guide',
+      title: 'Best Walking Pads for Jogging',
+      blurb: 'Eight pads that reach 6 to 7.6 mph, ranked by belt length, with the limits of jogging on one.',
+      url: '/best-walking-pads-for-jogging/',
+    },
+    {
       kicker: 'Running',
       title: 'Best Treadmills for Running',
       blurb: 'Machines built for regular running: belt length, motor, cushioning and speed.',

@@ -645,6 +645,18 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix Guide',
+      title: 'Matrix Treadmill Troubleshooting',
+      blurb: 'Manual-backed fixes for Matrix safety keys, LUBE lockouts, belts and error codes.',
+      url: '/matrix-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Fix Guide',
+      title: 'Star Trac Treadmill Troubleshooting',
+      blurb: 'Manual-backed fixes for Star Trac stop switches, belts, incline and E Series codes.',
+      url: '/star-trac-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Fix',
       title: 'Freemotion Treadmill Troubleshooting',
       blurb: 'Ten manual-backed fixes for treadmills and incline trainers.',

@@ -577,6 +577,12 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Buying Guide',
+      title: 'Best Walking Pads for Jogging',
+      blurb: 'Eight pads that reach 6 to 7.6 mph, ranked by belt length, with the limits of jogging on one.',
+      url: '/best-walking-pads-for-jogging/',
+    },
+    {
       kicker: 'Walking pads',
       title: 'Best Pink Walking Pads',
       blurb: 'Eight pink pads from $59.90, specs compared.',

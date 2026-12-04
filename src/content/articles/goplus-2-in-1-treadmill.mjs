@@ -430,6 +430,12 @@ export default {
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
     {
+      kicker: 'Cost Guide',
+      title: 'How Much Does a Goplus Treadmill Cost?',
+      blurb: 'Every Goplus treadmill and walking pad priced on Amazon and Costway, 4 Dec 2026.',
+      url: '/how-much-does-a-goplus-treadmill-cost/',
+    },
+    {
       kicker: 'Fix',
       title: 'Goplus Treadmill Troubleshooting',
       blurb: 'E01 to E07 codes, remote pairing, belt and fuse fixes.',

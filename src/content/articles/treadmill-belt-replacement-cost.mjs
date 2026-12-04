@@ -529,6 +529,12 @@ export default {
   relatedHeading: 'Related Maintenance Guides',
   related: [
     {
+      kicker: 'Cost Guide',
+      title: 'Treadmill Roller Replacement Cost',
+      blurb: 'Front and rear roller prices across 1,665 listings, plus labour and warranty.',
+      url: '/treadmill-roller-replacement-cost/',
+    },
+    {
       kicker: 'Cost',
       title: 'Treadmill Console Replacement Cost',
       blurb: 'Consoles $300 to $900, median $585 (Dec 2026).',

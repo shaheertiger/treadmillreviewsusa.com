@@ -597,6 +597,12 @@ export default {
   relatedHeading: 'Related Repair and Price Guides',
   related: [
     {
+      kicker: 'Cost Guide',
+      title: 'Treadmill Roller Replacement Cost',
+      blurb: 'Front and rear roller prices across 1,665 listings, plus labour and warranty.',
+      url: '/treadmill-roller-replacement-cost/',
+    },
+    {
       kicker: 'Troubleshooting',
       title: 'Treadmill Incline Not Working?',
       blurb: 'The checks to run before you price a new incline motor.',

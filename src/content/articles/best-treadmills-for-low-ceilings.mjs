@@ -426,6 +426,12 @@ export default {
   relatedHeading: 'Related Small-Space Treadmill Guides',
   related: [
     {
+      kicker: 'Buying Guide',
+      title: 'Best Treadmills for Tall Walkers',
+      blurb: 'Seven walking treadmills with 55 to 60 in. belts, step-up heights and ceiling math.',
+      url: '/best-treadmills-for-tall-walkers/',
+    },
+    {
       kicker: 'Small homes',
       title: 'Best Treadmills for Small Spaces',
       blurb: 'Compact and folding machines for rooms where every inch counts.',

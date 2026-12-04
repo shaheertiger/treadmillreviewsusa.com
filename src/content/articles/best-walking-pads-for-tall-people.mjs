@@ -484,6 +484,12 @@ export default {
   related: [
     {
       kicker: 'Buying Guide',
+      title: 'Best Treadmills for Tall Walkers',
+      blurb: 'Seven walking treadmills with 55 to 60 in. belts, step-up heights and ceiling math.',
+      url: '/best-treadmills-for-tall-walkers/',
+    },
+    {
+      kicker: 'Buying Guide',
       title: 'Best Treadmills for Tall Runners',
       blurb: 'When a walking pad is not long enough: 60-inch decks for tall users.',
       url: '/best-treadmills-for-tall-runners/',

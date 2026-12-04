@@ -379,6 +379,12 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Fix Guide',
+      title: 'Star Trac Treadmill Troubleshooting',
+      blurb: 'Manual-backed fixes for Star Trac stop switches, belts, incline and E Series codes.',
+      url: '/star-trac-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Refurbished',
       title: 'Refurbished Treadmills',
       blurb: 'What refurbished really means, and what to ask the reseller.',

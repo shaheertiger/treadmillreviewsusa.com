@@ -448,6 +448,12 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Cost Guide',
+      title: 'How Much Does a Goplus Treadmill Cost?',
+      blurb: 'Every Goplus treadmill and walking pad priced on Amazon and Costway, 4 Dec 2026.',
+      url: '/how-much-does-a-goplus-treadmill-cost/',
+    },
+    {
       kicker: 'Price Guide',
       title: 'How Much Does a Treadmill Cost?',
       blurb: 'Every tier above walking pads, from budget folding machines to gym treadmills.',
