@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Deck Replacement',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.6k',
   h1: ['Treadmill Deck Replacement:', 'Worn Decks, Flipping and What It Costs'],
   standfirst:

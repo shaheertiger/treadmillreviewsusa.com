@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Buyer’s Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-05',
-  modified: '2026-12-02',
+  modified: '2026-12-04',
   socialProof: '1.3k',
   h1: ['Life Fitness 95T and 95Ti:', 'Buying a Remanufactured Club Treadmill'],
   standfirst:

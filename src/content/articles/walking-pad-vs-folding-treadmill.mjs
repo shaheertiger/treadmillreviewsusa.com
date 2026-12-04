@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-13',
-  modified: '2026-12-01',
+  modified: '2026-12-04',
   socialProof: '2.1k',
   h1: ['Walking Pad vs', 'Folding Treadmill'],
   standfirst:

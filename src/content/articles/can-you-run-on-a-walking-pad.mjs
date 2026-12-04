@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Can You Run on a Walking Pad?',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.4k',
   h1: ['Can You Run on', 'a Walking Pad?'],
   standfirst:

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Is Horizon a Good Treadmill Brand',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.6k',
   h1: ['Is Horizon a Good', 'Treadmill Brand?'],
   standfirst:

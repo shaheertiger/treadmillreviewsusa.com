@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-06',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '2.6k',
   h1: ['Treadmill Safety Key', 'Not Working or Lost?'],
   standfirst:

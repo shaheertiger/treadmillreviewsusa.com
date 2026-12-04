@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-12-01',
-  modified: '2026-12-02',
+  modified: '2026-12-04',
   method:
     'How we chose: Amazon listings (titles and bullet points) read through Amazon’s product API on 1 Dec 2026, plus makers’ own pages where they loaded. Not tested hands-on.',
   h1: ['Best Cheap', 'Walking Pads'],

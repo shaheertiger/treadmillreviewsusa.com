@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treadmill Maintenance Cost',
   kicker: 'Ownership',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-09-08',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '3.2k',
   h1: ['Treadmill', 'Maintenance Cost'],
   standfirst:

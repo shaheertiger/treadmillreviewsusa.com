@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'Precor Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer\'s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-20',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.3k',
   h1: ['Precor Treadmill:', 'A Buyer’s Guide for Home Use'],
   standfirst:

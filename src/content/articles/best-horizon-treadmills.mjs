@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Horizon Treadmills',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-13',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.8k',
   h1: ['Best Horizon Treadmills', 'Which Model to Buy in 2026'],
   standfirst:

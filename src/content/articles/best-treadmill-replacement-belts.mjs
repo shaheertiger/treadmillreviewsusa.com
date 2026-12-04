@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Treadmill Replacement Belts',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.2k',
   h1: ['Best Treadmill Replacement Belts', 'and How to Match One'],
   standfirst:

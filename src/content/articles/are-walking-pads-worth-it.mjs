@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-09',
-  modified: '2026-12-01',
+  modified: '2026-12-04',
   socialProof: '2.1k',
   h1: ['Are Walking Pads', 'Worth It?'],
   standfirst:

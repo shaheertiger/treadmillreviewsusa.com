@@ -5,10 +5,10 @@ export default {
     "The Matrix T5x is a commercial gym treadmill now sold mostly remanufactured, at about $4,000 to $4,400. Which specs agree, which conflict, and what to check.",
   crumbLabel: 'Matrix T5x Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.1k',
   h1: ['Matrix T5x', 'Treadmill Review'],
   standfirst:

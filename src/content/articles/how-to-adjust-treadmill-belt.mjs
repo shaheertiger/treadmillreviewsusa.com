@@ -8,8 +8,8 @@ export default {
   crumbLabel: 'How to Tighten a Treadmill Belt',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-06',
   socialProof: '2.4k',
   h1: ['How to Tighten', 'a Treadmill Belt'],
@@ -659,5 +659,5 @@ export default {
             <a href="/how-to-center-treadmill-belt/" class="text-[#5AA9FF] font-bold no-underline">Our centring guide</a>
             covers what to do if it will not stay put.`,
   ],
-  modified: '2026-11-28',
+  modified: '2026-12-04',
 };

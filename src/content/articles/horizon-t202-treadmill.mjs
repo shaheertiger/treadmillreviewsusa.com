@@ -18,10 +18,10 @@ export default {
     'The Horizon T202 treadmill checked against Horizon’s listing and two independent reviews on 5 November 2026: 20 x 60 in. deck, 12 mph, 325 lb, lifetime motor cover, the motor figure Horizon does not publish, and how it compares with the T101 and 7.0 AT.',
   crumbLabel: 'Horizon T202 Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.4k',
   h1: ['Horizon T202', 'Treadmill Review'],
   standfirst:

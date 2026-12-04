@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Treadmill Humming Noise',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-23',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.1k',
   h1: ['Treadmill Humming Noise:', 'Normal Hum or a Failing Motor?'],
   standfirst:

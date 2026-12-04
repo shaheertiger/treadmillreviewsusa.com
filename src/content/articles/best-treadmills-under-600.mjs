@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills Under $600',
   breadcrumb: { name: 'Treadmills by Budget', url: '/price/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-21',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.4k',
   h1: ['Best Treadmills Under $600', 'Real Treadmills, Not Walking Pads'],
   standfirst:

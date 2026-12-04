@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Refurbished Treadmills',
   kicker: 'Price Guide',
   breadcrumb: { name: 'By Price', url: '/price/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.6k',
   h1: ['Refurbished Treadmills:', 'Are They Worth It?'],
   standfirst:

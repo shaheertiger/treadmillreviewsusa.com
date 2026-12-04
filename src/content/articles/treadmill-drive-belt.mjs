@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Drive Belt',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.5k',
   h1: ['Treadmill', 'Drive Belt'],
   standfirst:

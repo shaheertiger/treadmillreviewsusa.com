@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-14',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   socialProof: '1.9k',
   h1: ['Treadmill Repair Near Me:', 'How to Find a Technician Worth Booking'],
   standfirst:

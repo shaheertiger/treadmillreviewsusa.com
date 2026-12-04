@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Low Profile Treadmills',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '2.1k',
   h1: ['Best Low Profile Treadmills', 'Slimline, Fold-Flat and Lightweight'],
   standfirst:

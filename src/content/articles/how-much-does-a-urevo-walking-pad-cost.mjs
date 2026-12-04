@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'How Much Does a UREVO Walking Pad Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-27',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'UREVO Walking Pad Cost?'],
   standfirst:

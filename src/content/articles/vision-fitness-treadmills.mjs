@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Vision Fitness Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-05',
-  modified: '2026-11-30',
+  modified: '2026-12-04',
   socialProof: '1.3k',
   h1: ['Vision Fitness Treadmills:', 'The T600 Today, and the Home Models Before It'],
   standfirst:

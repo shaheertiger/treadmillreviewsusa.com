@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Cybex Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 4, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-04',
   socialProof: '1.1k',
   h1: ['Cybex Treadmills:', 'What to Know Before Buying One Used'],
   standfirst:
