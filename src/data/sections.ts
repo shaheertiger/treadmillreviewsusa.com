@@ -598,6 +598,12 @@ export const SECTIONS: Section[] = [
             url: '/best-pink-walking-pads/',
           },
           {
+            title: 'Best Walking Pads for Jogging',
+            description:
+              'Walking pads and 2-in-1 pads that reach 6 to 7.6 mph, ranked by belt length, with the limits of jogging on one.',
+            url: '/best-walking-pads-for-jogging/',
+          },
+          {
             title: 'Best 3 HP Treadmills',
             description:
               'Seven picks, each labelled continuous, peak or unstated for its 3 HP rating.',

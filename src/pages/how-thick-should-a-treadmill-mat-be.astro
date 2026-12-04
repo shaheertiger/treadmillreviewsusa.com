@@ -46,10 +46,42 @@ const schema = {
         },
         {
           "@type": "Question",
-          name: "Can a treadmill mat be too thick?",
+          name: "What thickness treadmill mat is best for carpet vs hardwood?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes, in two ways. A soft mat that is too thick lets the machine move and sink unevenly, which affects belt tracking and stability. And any thick mat raises the deck, adds weight, and leaves a raised edge to trip on when you step off. Thick only makes sense for dense rubber in a room where vibration is the problem.",
+            text: "On hardwood, laminate and vinyl, a firm PVC or vinyl mat of about 4 mm to 1/4 inch is usually enough, because the floor is rigid and the mat only has to protect it. On carpet, choose a dense rubber or heavy vinyl mat around 3/16 inch for grip and firmness, not a thick one, since the carpet is already soft. On deep pile, add a rigid board under the mat.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is a 22 mm thick foam mat good under a treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually not. 22 mm is about 7/8 inch, and soft foam that thick lets the treadmill's feet sink by different amounts on every stride, so the frame rocks and the belt drifts. It also takes a permanent set over time. A 22 mm high-density rubber gym tile is a different product and can work; soft foam belongs beside the treadmill, not under it.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does a thicker treadmill mat help heavier users?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. A mat does not change the treadmill's maximum user weight or how its deck is supported. Heavier users put more load through each foot, so they need a firmer mat, not a thicker or softer one. Choose a dense rubber or solid vinyl mat of normal thickness and a machine rated comfortably above your weight.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How big should a treadmill mat be?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "At least the treadmill's stated length and width plus a few inches at each end, with every foot and roller on the mat. For most folding treadmills that is 36 x 78 to 36 x 84 inches; long or wide machines need 36 x 90 inches or a 48-inch-wide mat. On vinyl and hardwood, go a size up.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do you measure for a replacement treadmill mat?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Unfold the treadmill and measure from the front of the front feet to the back of the rear feet or rollers, and across the outside of the feet. Add a few inches at each end and side, check the motor intake is covered, then choose the nearest standard size that covers it. Measure the old mat's edge thickness too, and go firmer if it has pits under the feet.",
           },
         },
         {
@@ -60,14 +92,6 @@ const schema = {
             text: "For protecting a hard ground floor from dents, scuffs and sweat, a firm 4 mm mat that is large enough is generally adequate, and many standard treadmill mats sit at about that thickness. It will do very little for noise in a room below, and a foamed 4 mm mat may dent permanently under a heavy machine's feet.",
           },
         },
-        {
-          "@type": "Question",
-          name: "Does a rubber mat need to be thicker than a PVC mat?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Not necessarily. At the same thickness, rubber is usually denser, grips better and damps more vibration than PVC, so a thin rubber mat around 3/16 inch already suits carpet well. Rubber only needs to be thicker, around 3/8 inch or more, when the goal is reducing the vibration heard in the room below.",
-          },
-        },
       ],
     },
     {
@@ -76,7 +100,7 @@ const schema = {
       description: description,
       author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
       datePublished: "2026-10-13",
-      dateModified: "2026-11-30",
+      dateModified: "2026-12-04",
       publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
     },
   ],
@@ -99,7 +123,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
   ogType="article"
   article={{
     publishedTime: "2026-10-13",
-    modifiedTime: "2026-11-30",
+    modifiedTime: "2026-12-04",
     author: "Shaheer Ali Khan",
     section: "Fitness Equipment",
     tags: [
@@ -108,6 +132,8 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       "treadmill mat for upstairs",
       "rubber vs pvc treadmill mat",
       "treadmill mat density",
+      "how big should a treadmill mat be",
+      "treadmill mat carpet vs hardwood",
     ],
   }}
   jsonLd={schema}
@@ -130,7 +156,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
         <div class="ed-byline-text">
           By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
-          Updated November 30, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          Updated December 4, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
           <span class="ed-method">Based on manufacturer specifications and manuals, and independent sources.</span>
         </div>
         <a href="#thickness-bands" class="btn-ghost">Thickness Bands Table</a>
@@ -146,9 +172,9 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           heavier, denser rubber mat matters more than any particular thickness. For an upstairs
           room where the people below are the concern, look for dense rubber at 3/8 inch or more.
           Beyond that, thickness stops being the useful number and density takes over. This page
-          explains each band, why a thick soft mat makes a treadmill less stable rather than
-          more, and why the size of the mat should be settled before you think about its
-          thickness at all.
+          explains each band, how the answer changes on carpet, hardwood and vinyl, why a thick
+          soft mat makes a treadmill less stable rather than more (heavier users most of all),
+          and how to size and measure a mat against real treadmill footprints.
         </p>
 
         <nav class="ed-toc not-prose" aria-label="In this guide">
@@ -157,10 +183,14 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><a href="#short-answer">How Thick Should a Treadmill Mat Be? The Short Answer</a></li>
             <li><a href="#thickness-bands">Treadmill Mat Thickness Bands and What Each Does</a></li>
             <li><a href="#by-job">Choose the Thickness by the Job, Not the Number</a></li>
+            <li><a href="#carpet-hardwood-vinyl">Carpet vs hardwood vs vinyl</a></li>
             <li><a href="#too-thick-or-soft">Why a Mat That Is Too Thick or Too Soft Makes a Treadmill Unstable</a></li>
+            <li><a href="#thick-foam-22mm">22 mm foam mats</a></li>
             <li><a href="#density">Density Matters More Than Thickness</a></li>
+            <li><a href="#heavier-users">Heavier users</a></li>
             <li><a href="#rubber-vs-pvc">Rubber vs PVC at the Same Thickness</a></li>
-            <li><a href="#size-before-thickness">Size Comes Before Thickness</a></li>
+            <li><a href="#size-before-thickness">How big a mat should be</a></li>
+            <li><a href="#measure-replacement-mat">Measuring for a replacement</a></li>
             <li><a href="#hidden-costs">What Extra Thickness Costs You</a></li>
             <li><a href="#walking-pads-and-special-cases">Walking Pads, Stacked Mats and Other Special Cases</a></li>
             <li><a href="#checking-a-mat">How to Check the Thickness and Firmness of the Mat You Bought</a></li>
@@ -287,6 +317,65 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
         </div>
 
+        <div id="carpet-hardwood-vinyl" class="scroll-mt-24">
+          <h2>Treadmill Mat Thickness on Carpet vs Hardwood vs Vinyl</h2>
+<p>
+            <strong>On hardwood and vinyl, a firm 4 mm to 1/4-inch mat is the usual answer; on carpet,
+            the floor is already soft, so the mat should be thin, dense and firm rather than
+            thick.</strong> The surprise for most people is that the softer the floor, the less
+            cushioning the mat should add. The table sets out the common floors side by side. The
+            thickness ranges are general guidance drawn from the bands above, not measured
+            results.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Floor</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Mat thickness</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Best material</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What to watch</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hardwood (solid or engineered)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 mm to 1/4 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Firm PVC or solid vinyl</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dents under the feet; pale finishes can mark under some rubber</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Luxury vinyl plank or sheet vinyl</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 mm to 1/4 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Firm PVC or solid vinyl</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Soft wear layer dents easily; some rubber can discolour vinyl</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Laminate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 mm to 1/4 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Firm PVC or solid vinyl</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Floating boards flex; keep the machine level</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Tile or sealed concrete</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Under 1/8 in. to 1/4 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Any firm mat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mainly a scuff, sweat and noise layer</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Low-pile or flat carpet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 3/16 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dense rubber or heavy vinyl</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fibre near the motor intake; feet creeping</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Deep pile or thick underlay</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 3/16 in. on a rigid board</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dense rubber over plywood or similar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Uneven sinking; a thicker mat does not fix it</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Upstairs, any floor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3/8 in. or more</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dense or vulcanized rubber</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Thud heard below; weight of the mat itself</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Hardwood and laminate</h3>
+          <p>
+            A hard floor does not move, so the mat only has to protect it. Coverage and firmness
+            are what count: the mat needs to sit under every foot and roller and must not let them
+            sink. A firm 1/4-inch vinyl mat does this. A thick soft mat on hardwood is the worst
+            combination on the floor list, because it turns a rigid base into a spongy one, and the
+            frame starts to move on every stride. Laminate is a floating floor that already flexes
+            a little over its underlay, which is one more reason to keep the layer on top of it
+            firm.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Vinyl flooring</h3>
+          <p>
+            Luxury vinyl plank and sheet vinyl behave like hardwood with one extra concern: the
+            wear layer is soft and dents more easily under small, heavy feet, so full coverage
+            matters more than on tile. Several pages on this site note that some rubber products
+            can discolour vinyl, laminate or pale wood underneath. That is why firm PVC or solid
+            vinyl is the usual choice on vinyl floors, and why, if you do use rubber there, you
+            should check the floor maker's care guidance and lift a corner after a few weeks to
+            look underneath. The size question for vinyl is answered in the sizing section below:
+            go bigger than you would on tile, because every part of the floor the mat does not
+            cover is floor the machine can mark.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Carpet</h3>
+          <p>
+            Carpet is the floor where thick mats do the most harm. The pile and underlay are
+            already a compressible layer, so a thick or soft mat adds a second one, and the feet
+            sink unevenly through both. What carpet needs from a mat is weight, grip and a firm
+            surface: a dense rubber mat around 3/16 inch, or a heavy vinyl mat, that stays put and
+            keeps fibre away from the motor. If the pile is deep, the fix is a rigid board under
+            the mat, as our <a href="/treadmill-on-carpet/" class="text-[#0F62FE] font-medium">treadmill on carpet guide</a> explains, not a thicker mat. Our <a href="/best-treadmill-mats-for-carpet/" class="text-[#0F62FE] font-medium">treadmill mats for carpet</a> page lists dense mats that suit it.
+          </p>
+        </div>
+
         <div id="too-thick-or-soft" class="scroll-mt-24">
           <h2>Why a Mat That Is Too Thick or Too Soft Makes a Treadmill Unstable</h2>
 <p>
@@ -332,6 +421,40 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
         </div>
 
+        <div id="thick-foam-22mm" class="scroll-mt-24">
+          <h2>Is a 22 mm Thick Foam Mat Stable Under a Treadmill?</h2>
+<p>
+            <strong>Usually not. A 22 mm foam mat is about 7/8 inch thick, more than twice the
+            3/8-inch dense rubber this page suggests for upstairs rooms, and if it is soft foam
+            the treadmill's feet will sink into it unevenly.</strong> Thick foam mats are sold for
+            floor exercise, where softness is the point. Under a treadmill, softness is the
+            problem.
+          </p>
+          <p>
+            Put the number in context. 22 mm divided by 25.4 is 0.87 inch. Using the quarter-coin
+            check from the bands section, that is the height of about twelve and a half US quarters
+            stacked. Every one of those millimetres can compress, and it compresses by a different
+            amount under each foot as your weight moves from one side to the other with every
+            stride. On a 4 mm firm mat, the difference between the most-loaded and least-loaded
+            foot is a fraction of a millimetre. On 22 mm of soft foam it can be several, which is
+            enough to tilt the frame, pull the belt off centre and make the handrails feel loose.
+          </p>
+          <p>
+            There is also the slow problem. Foam under a constant point load takes a permanent
+            set, as described in the section on soft mats above. A thick foam mat gives the feet
+            more depth to sink into over months, so the pits get deeper and the machine drifts
+            further out of level than it would on a thin mat.
+          </p>
+          <p>
+            The exceptions are narrow. If the 22 mm product is a high-density rubber gym tile
+            rather than foam, it is a different material, and firm rubber flooring can carry a
+            treadmill, as the interlocking-tile note further down explains; the <a href="/best-gym-flooring/" class="text-[#0F62FE] font-medium">gym flooring guide</a> covers rubber tile thicknesses. And if someone needs a soft exercise area next to the
+            treadmill, a thick foam mat can sit beside the machine rather than under it. The
+            thumb test settles it: if your thumb sinks noticeably into the mat or leaves a dent
+            that stays, it should not go under a treadmill, whatever the listing calls it.
+          </p>
+        </div>
+
         <div id="density" class="scroll-mt-24">
           <h2>Density Matters More Than Thickness</h2>
 <p>
@@ -366,6 +489,60 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             different thicknesses by different sellers, and owners of budget PVC mats have
             reported measuring them thinner than advertised. Weight and material are harder to
             misstate, and you can check both the day the mat arrives.
+          </p>
+        </div>
+
+        <div id="heavier-users" class="scroll-mt-24">
+          <h2>Does a Thicker Treadmill Mat Help Heavier Users?</h2>
+<p>
+            <strong>A thicker mat does not raise what the treadmill or its deck can carry; the
+            maker's maximum user weight stays the same with or without a mat. What a heavier user
+            needs from a mat is firmness, because the feet carry more load and sink further into
+            anything soft.</strong> If you are near your machine's limit, the useful choices are a
+            dense rubber or solid vinyl mat of normal thickness and a machine rated comfortably
+            above your weight.
+          </p>
+          <p>
+            It helps to see how much weight the mat is actually holding up. Makers publish both the
+            machine weight and the maximum user weight, and the two together are the static load
+            on the mat before any footstrike adds to it. These are the figures on the makers' own
+            pages, checked on 4 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Machine weight</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user weight</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Machine plus max user</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon T101</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">180 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">480 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon T202</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">187 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">512 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F80</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">223 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">573 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.8 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">330 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">375 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">705 lb</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            That load rests on a handful of small feet, so the pressure under each one is high,
+            and it rises further each time a foot lands. A heavier runner increases both the steady
+            load and the peaks. On a firm mat, the feet settle a fraction once and stay put. On a
+            soft or very thick one, the extra load means more sinking, more difference between the
+            feet and faster permanent pitting. In other words, a heavier user is exactly the person
+            for whom a soft, thick mat is the wrong choice, even though it feels intuitively like
+            more protection.
+          </p>
+          <p>
+            Two things genuinely help. First, density: a dense rubber or solid vinyl mat spreads
+            each foot's load over the floor without compressing much, and protects the floor from
+            the higher point pressure. Second, the machine itself. Deck cushioning, frame stiffness
+            and the rated limit are properties of the treadmill, and no mat changes them. If your
+            weight is close to your machine's limit, our guide to <a href="/what-happens-if-you-exceed-treadmill-weight-limit/" class="text-[#0F62FE] font-medium">what happens if you exceed a treadmill weight limit</a> explains the risks, and the <a href="/best-treadmills-for-heavy-people/" class="text-[#0F62FE] font-medium">treadmills for heavy people</a> roundup lists machines with higher ratings. A common rule of thumb is to choose a
+            treadmill rated well above your body weight rather than right at it.
+          </p>
+          <p>
+            If the question is about a specific model's deck, the answer is the same: look up its
+            maximum user weight in the manual or on the maker's page, and treat the mat as floor
+            protection, not as extra capacity. A firm mat of normal thickness is the right choice
+            under any deck; a thicker one only earns its place upstairs, for noise.
           </p>
         </div>
 
@@ -410,33 +587,134 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         </div>
 
         <div id="size-before-thickness" class="scroll-mt-24">
-          <h2>Size Comes Before Thickness</h2>
+          <h2>How Big Should a Treadmill Mat Be?</h2>
 <p>
-            If you only have the budget or patience to get one dimension right, get the size
-            right. A mat that is thick enough but too small fails at the edges, which is exactly
-            where the treadmill's feet, rear rollers and motor intake are. A thinner mat that
-            extends well beyond the machine on every side protects the floor and keeps dust and
-            fibre away from the motor, which are the jobs most people actually need done.
+            <strong>A treadmill mat should be at least as long and as wide as the machine's stated
+            footprint, plus a few inches at each end and enough width to carry every foot and
+            roller; for most folding treadmills that means 36 x 78 to 36 x 84 inches, and for long
+            or wide machines 36 x 90 inches or a 48-inch-wide mat.</strong> Get the size right
+            before thinking about thickness. A mat that is thick enough but too small fails at the
+            edges, which is exactly where the feet, rear rollers and motor intake are.
           </p>
           <p>
             Measure the machine, not the belt. The belt size is on the box, and it is always
-            smaller than the frame: a 20 x 60-inch belt can sit on a machine 35 inches wide and 75
-            inches long or more. Use the assembled footprint from the manual, measured unfolded,
-            and add a few inches on every side and more at the front and back. In practice that
-            usually means about 30 x 60 inches for a compact <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a>, 36 x 78 inches for a
-            typical folding treadmill, and 36 x 90 inches or a 48-inch-wide mat for long or wide
-            machines. The mat sits inside the safety clearance the manual asks for behind the
-            machine; it does not replace it.
+            smaller than the frame: Horizon's T202 has a 20 x 60-inch running area on a frame
+            Horizon gives as 76 x 34 inches. The table below takes the assembled footprint each
+            maker publishes (checked on the makers' pages on 4 December 2026) and works out how
+            much margin common mat sizes leave. "Ends" is the margin at the front and at the back
+            if the mat is centred; "sides" is the margin on each side. A negative figure means the
+            mat is shorter or narrower than the frame's outline.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill (stated footprint)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">In cm</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">36 x 78 in. mat</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">36 x 84 in. mat</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">48 x 90 in. mat</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon T101 (70.5 x 33.5 in.)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">179 x 85 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 3.75 in., sides 1.25 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 6.75 in., sides 1.25 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 9.75 in., sides 7.25 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon T202 (76 x 34 in.)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">193 x 86 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 1 in., sides 1 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 4 in., sides 1 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 7 in., sides 7 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F65 or F80 (77 x 36 in.)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">196 x 91 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 0.5 in., sides 0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 3.5 in., sides 0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 6.5 in., sides 6 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.8 AT (76 x 37 in.)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">193 x 94 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 1 in., sides -0.5 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 4 in., sides -0.5 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ends 7 in., sides 5.5 in.</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read it with one caution. The stated width is the widest point of the machine, which
+            on most treadmills is the handrails or the motor hood, not the feet. The feet usually
+            sit inside that outline, so a 36-inch mat under a 37-inch-wide machine may still carry
+            every foot with room to spare. That is why the measuring steps below start with the
+            feet. The table is still the quickest way to rule sizes out: a 72-inch-long mat, for
+            example, is shorter than every machine in it except the T101, and even there it
+            leaves only three-quarters of an inch at each end.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Common mat sizes on sale, and what they fit</h3>
+          <p>
+            Mats come in a handful of standard sizes. These are sizes and prices from current
+            Amazon listings, checked on 4 December 2026; prices change often, and thickness is
+            shown only where the listing states it. For picks by floor and machine, see the <a href="/best-treadmill-mats/" class="text-[#0F62FE] font-medium">best treadmill mats roundup</a>;
+            this table is only about size.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Listing</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Size</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Thickness (as listed)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price, 4 Dec 2026</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fits</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SuperMats 30GS vinyl</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 x 72 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated in title</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$36.95</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pads and compact folders</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Marcy MAT-366</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">78 x 36 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.25 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$24.49</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Machines up to about 76 x 34 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny Health &amp; Fitness Medium</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">79 x 35.5 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.2 mm PVC foam</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$36.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Machines up to about 76 x 34 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MotionTex</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 x 84 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$43.28</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Most folding treadmills</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dimex</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 x 90 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.11 in. PVC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$62.65</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long decks, extra rear margin</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">FALUCKYY</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">96 x 36 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6 mm PVC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$50.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long decks, or a long rear margin</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rubber-Cal recycled rubber</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 x 7.5 ft (48 x 90 in.)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3/16 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$62.70</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wide machines; carpet</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two patterns stand out. Widths cluster at 30, 36 and 48 inches, and almost nothing sits
+            between 36 and 48, so a machine whose feet sit wider than about 34 inches apart pushes
+            you straight to a 48-inch mat. And the thin vinyl and PVC mats come in the longest
+            sizes, while dense rubber tends to come in shorter sheets, because a long sheet of thick
+            rubber is very heavy. Our FlooringInc pick in the roundup, at 3/8 inch, is 72 inches
+            long, which is shorter than many full-size treadmills. If the thick mat you want is not
+            long enough, two mats butted end to end work, provided the join does not sit under a
+            foot or a roller, where it will lift and curl over time. Do not stack a small thick mat
+            on top of a thinner one under the motor end; the step between them puts the frame on
+            two different heights.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How big a mat for vinyl, hardwood or carpet</h3>
+          <p>
+            On vinyl and hardwood, go for the next size up rather than the closest fit. Those
+            floors mark wherever the machine can reach, and a treadmill creeps slightly over weeks
+            of use, so a margin of several inches at each end keeps the feet on the mat after the
+            machine has moved. On carpet, size matters for a different reason: the mat should be
+            large enough that no foot sits near its edge, because the edge of a mat on carpet is
+            where it bends down into the pile. On any floor, the mat sits inside the safety
+            clearance the manual asks for behind the machine; it does not replace it. For the full
+            room calculation, see our guide to <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">treadmill dimensions and space requirements</a>.
+          </p>
+        </div>
+
+        <div id="measure-replacement-mat" class="scroll-mt-24">
+          <h2>How to Measure for a Replacement Treadmill Mat</h2>
+<p>
+            <strong>Measure where the treadmill's feet and rollers actually touch the floor, add
+            your margin, then compare with the old mat; do not just copy the old mat's size or the
+            belt size.</strong> A replacement is the best chance to fix a mat that was too small,
+            too soft or the wrong material in the first place. It takes about ten minutes.
+          </p>
+          <ol>
+            <li><strong>Find the stated footprint.</strong> Look up the assembled length and width
+            in the manual or on the maker's page, as in the table above. This is your outer
+            limit.</li>
+            <li><strong>Measure the contact points.</strong> With the machine unfolded and level,
+            measure from the front edge of the front feet to the back edge of the rear feet or
+            rollers, and from the outside of the left feet to the outside of the right feet. This
+            is the area that must be on the mat. On many machines it is noticeably narrower than
+            the handrails.</li>
+            <li><strong>Check the motor end.</strong> Look under the motor hood for the cooling
+            intake. The mat should run past it, so that carpet fibre and dust from the bare floor
+            stay away from it.</li>
+            <li><strong>Add the margin.</strong> A few inches at each end and on each side of the
+            contact area is a sensible minimum; more at the back if you dismount there in socks or
+            the floor is vinyl or hardwood.</li>
+            <li><strong>Measure the old mat.</strong> Length, width and the edge thickness in
+            three or four places with a ruler or calipers. If the old mat has pits under the feet
+            or has crept off the machine, that tells you to go firmer or bigger.</li>
+            <li><strong>Check the room.</strong> Make sure the new size does not run into the
+            space behind the machine you walk through, or under a door, and that the deck still
+            folds with the mat's thickness under the feet.</li>
+          </ol>
+          <p>
+            Then pick the nearest standard size that covers the contact area plus your margin,
+            from the sizes listed above. If nothing standard fits, a cut-to-size rubber roll or two
+            mats butted with the join away from every foot are the usual options. Write the
+            figures down and keep them with the manual; the next replacement takes one minute.
           </p>
           <p>
-            Size and thickness also interact in one awkward way. Thick rubber mats tend to come in
-            smaller sheets, because a large sheet of thick rubber is very heavy. The FlooringInc
-            mat in our roundup, at 3/8 inch, is 72 inches long, which is shorter than many
-            full-size treadmills. If the thick mat you want is not long enough, two mats butted
-            end to end work, provided the join does not sit under a foot or a roller, where it
-            will lift and curl over time. Do not solve the problem by buying a thinner mat that
-            fits and stacking a smaller thick one on top under the motor end; the step between
-            them puts the frame on two different heights.
+            For a walking pad, the same steps apply on a smaller scale. Pads are short and narrow,
+            so compact mats around 30 inches wide usually work, but check where the vents are, as
+            some pads draw air from underneath.
           </p>
         </div>
 
@@ -639,21 +917,39 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             </p>
           </details>
           <details>
-            <summary><h3>Can a treadmill mat be too thick?</h3></summary>
+            <summary><h3>What thickness treadmill mat is best for carpet vs hardwood?</h3></summary>
             <p class="faq-a">
-              Yes, in two ways. A soft mat that is too thick lets the machine move and sink unevenly, which affects belt tracking and stability. And any thick mat raises the deck, adds weight, and leaves a raised edge to trip on when you step off. Thick only makes sense for dense rubber in a room where vibration is the problem.
+              On hardwood, laminate and vinyl, a firm PVC or vinyl mat of about 4 mm to 1/4 inch is usually enough, because the floor is rigid and the mat only has to protect it. On carpet, choose a dense rubber or heavy vinyl mat around 3/16 inch for grip and firmness, not a thick one, since the carpet is already soft. On deep pile, add a rigid board under the mat.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is a 22 mm thick foam mat good under a treadmill?</h3></summary>
+            <p class="faq-a">
+              Usually not. 22 mm is about 7/8 inch, and soft foam that thick lets the treadmill's feet sink by different amounts on every stride, so the frame rocks and the belt drifts. It also takes a permanent set over time. A 22 mm high-density rubber gym tile is a different product and can work; soft foam belongs beside the treadmill, not under it.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does a thicker treadmill mat help heavier users?</h3></summary>
+            <p class="faq-a">
+              No. A mat does not change the treadmill's maximum user weight or how its deck is supported. Heavier users put more load through each foot, so they need a firmer mat, not a thicker or softer one. Choose a dense rubber or solid vinyl mat of normal thickness and a machine rated comfortably above your weight.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How big should a treadmill mat be?</h3></summary>
+            <p class="faq-a">
+              At least the treadmill's stated length and width plus a few inches at each end, with every foot and roller on the mat. For most folding treadmills that is 36 x 78 to 36 x 84 inches; long or wide machines need 36 x 90 inches or a 48-inch-wide mat. On vinyl and hardwood, go a size up.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How do you measure for a replacement treadmill mat?</h3></summary>
+            <p class="faq-a">
+              Unfold the treadmill and measure from the front of the front feet to the back of the rear feet or rollers, and across the outside of the feet. Add a few inches at each end and side, check the motor intake is covered, then choose the nearest standard size that covers it. Measure the old mat's edge thickness too, and go firmer if it has pits under the feet.
             </p>
           </details>
           <details>
             <summary><h3>Is 4 mm thick enough for a treadmill mat?</h3></summary>
             <p class="faq-a">
               For protecting a hard ground floor from dents, scuffs and sweat, a firm 4 mm mat that is large enough is generally adequate, and many standard treadmill mats sit at about that thickness. It will do very little for noise in a room below, and a foamed 4 mm mat may dent permanently under a heavy machine's feet.
-            </p>
-          </details>
-          <details>
-            <summary><h3>Does a rubber mat need to be thicker than a PVC mat?</h3></summary>
-            <p class="faq-a">
-              Not necessarily. At the same thickness, rubber is usually denser, grips better and damps more vibration than PVC, so a thin rubber mat around 3/16 inch already suits carpet well. Rubber only needs to be thicker, around 3/8 inch or more, when the goal is reducing the vibration heard in the room below.
             </p>
           </details>
         </section>
