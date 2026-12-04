@@ -3322,6 +3322,13 @@ export const SECTIONS: Section[] = [
             url: '/freemotion-treadmill-troubleshooting/',
           },
           {
+            title: 'Star Trac Treadmill Troubleshooting',
+            description:
+              'Nine manual-backed fixes: stop switch, shared circuits, belt tension, incline calibration and E Series codes.',
+            badge: 'Star Trac',
+            url: '/star-trac-treadmill-troubleshooting/',
+          },
+          {
             title: 'WELLFIT Walking Pad Troubleshooting',
             description:
               'Error codes from the TM037 and TM037 Pro manuals, remote pairing, belt and lubrication fixes.',
