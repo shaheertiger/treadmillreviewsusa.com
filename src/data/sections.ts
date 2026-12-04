@@ -136,6 +136,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-tall-runners/',
           },
           {
+            title: 'Best Treadmills for Tall Walkers',
+            description:
+              'Seven walking treadmills with 55 to 60 in. belts, compared by step-up height, ceiling math and weight rating.',
+            badge: 'Tall walkers',
+            url: '/best-treadmills-for-tall-walkers/',
+          },
+          {
             title: "Best Treadmills for Short People",
             description:
               "Five treadmills with a low step-up, from a 2.9 in. Jogtica deck to Horizon's 7 1/8 in. T101, plus reach and fold weight.",

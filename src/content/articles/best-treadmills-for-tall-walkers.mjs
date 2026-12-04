@@ -84,7 +84,7 @@ export default {
           </table></div>
           <p>
             Four of the seven are Horizon machines, and that is not brand loyalty. Horizon is the one maker here that
-            publishes a step-on height for every model, which is the figure a tall walker needs to work out ceiling
+            publishes a step-on height for each of its models on this list, which is the figure a tall walker needs to work out ceiling
             clearance. Where a maker does not publish it, the tables below say so.
           </p>`,
     },
@@ -156,8 +156,9 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Read together, the tables show the trade-off a tall walker makes. The three Horizon machines under
-            $1,100 and the SOLE F63 pair a 60-inch belt with a lifetime frame and motor warranty but stop at 325 lb.
+            Read together, the tables show the trade-off a tall walker makes. The Horizon T202, the Horizon 7.0 AT and the
+            SOLE F63 pair a 60-inch belt with a lifetime frame and motor warranty but stop at 325 lb, and the 7.4 AT
+            reaches 350 lb for $1,499.00.
             The two Amazon-brand machines with 55-inch belts cost less for their capacity, the WELLFIT reaching
             500 lb, but publish no warranty term, no step-on height and no assembled dimensions in their listings.
           </p>`,
@@ -289,9 +290,10 @@ export default {
             on it.
           </p>
           <p>
-            What the table means in practice. At 6 feet 0 to 6 feet 2, a standard 8-foot (96-inch) ceiling is enough on
-            every pick, flat and on incline. At 6 feet 4, an 8-foot ceiling covers the low-deck Horizons when flat but
-            not the 7.4 AT on a steep grade. At 6 feet 6 and above, an 8-foot ceiling is short of the 12-inch margin on
+            What the table means in practice. At 6 feet 0 to 6 feet 2, a standard 8-foot (96-inch) ceiling covers every
+            Horizon pick with the deck flat, but the 7.4 AT at a steep grade passes 8 feet in our estimate. At 6 feet 4,
+            an 8-foot ceiling covers the two low-deck Horizons, the T101 Connect and T202, when flat; the 7.0 AT and
+            7.4 AT need just over 8 feet even flat. At 6 feet 6 and above, an 8-foot ceiling is short of the 12-inch margin on
             every machine here, even flat. You can still walk with less, because walking does not bounce, but measure to
             the lowest thing above the deck, including beams, ducts and light fittings, and choose the lowest deck you
             can: the T101 Connect at 7 1/8 inches or the T202 at 7 1/4.
@@ -317,9 +319,9 @@ export default {
             Those figures are measured from the floor, so subtract the step-on height to see how far the top of the
             console sits above the belt. On the T202 that is about 50 inches; on the 7.0 AT, about 58. A 6-foot-6
             walker's hands hang well above a typical console, which is why the controls that matter most are the
-            ones on the handgrips: Horizon's EasyDial (T101 Connect, T202) and QuickDial (7.0 AT, 7.4 AT) controls, and
-            the dial-style speed and incline controls SOLE builds into the F63's hand grips. You adjust pace without
-            bending to the console.
+            dials: Horizon's EasyDial (T101 Connect, T202) and QuickDial (7.0 AT, 7.4 AT) controls, which Horizon
+            describes on the T202 as in-reach speed and incline controls, and the dial-style speed and incline
+            controls SOLE builds into the F63's hand grips. They let you change pace without bending to the console.
           </p>
           <p>
             Handrails matter more for tall walkers who use them to step on and off, or who want something to hold at
@@ -376,7 +378,7 @@ export default {
             <li><strong>A running treadmill</strong> earns its price only if you run. The <a href="/best-treadmills-for-tall-runners/" class="text-[#0F62FE] font-medium">tall runners</a> guide covers 60-inch decks with bigger motors and stiffer frames for that job, at $899 to over $4,000.</li>
           </ul>
           <p>
-            A Bing search that brought people to this site asked for a walking pad "for tall people with 12% incline and
+            One Bing search we see on this topic asks for a walking pad "for tall people with 12% incline and
             3.0 HP motor". That combination exists, but the belt usually gives way first. The WELLFIT Walking Pad with
             12% Auto Incline &amp; Handle Bar, for example, lists a 40 by 16-inch belt ($299.99 on Amazon on 4 December),
             far short of what a tall walker wants on a grade. If incline matters to you, a full-size machine like the
@@ -414,7 +416,7 @@ export default {
             <li><strong>A stated belt of 55 inches or longer and 20 inches or wider.</strong> This is what separates a walking treadmill for a tall person from a walking pad.</li>
             <li><strong>A walking-friendly price.</strong> Every pick was under $1,500 on the day; the running-deck machines on our tall runners page start where this list ends.</li>
             <li><strong>A stated weight rating of at least 300 lb.</strong></li>
-            <li><strong>Published height data where possible.</strong> Horizon publishes step-on height for every model, which is why four Horizons made the list.</li>
+            <li><strong>Published height data where possible.</strong> Horizon publishes step-on height for each of its models here, which is why four Horizons made the list.</li>
             <li><strong>Genuinely different.</strong> Each pick leads on one thing: price, step-on height, width, incline, capacity or a stated user height.</li>
           </ul>
           <p>
@@ -458,7 +460,7 @@ export default {
         'A 60-inch belt for $799.99, the cheapest 60-inch deck here',
         'A 7 1/4-inch step-on height, per Horizon, which keeps ceiling needs low',
         '325 lb rating, stated on both Amazon and Horizon',
-        'EasyDial speed and incline controls on the handgrips',
+        'EasyDial speed and incline controls, which Horizon calls in-reach',
       ],
       cons: [
         'A 20-inch width; very broad users may prefer the 7.4 AT\'s 22 inches',
@@ -514,7 +516,7 @@ export default {
       bottomLine:
         'For tall walkers who walk uphill most days: a 60-inch belt, 15 incline levels and a longer parts warranty for about $300 more than the T202.',
       description:
-        "The Horizon 7.0 AT is the step up for tall walkers who use incline. Its Amazon listing describes a 20 by 60-inch running area with 3-zone variable response cushioning, speeds from 0.5 to 12 mph, QuickDial speed and incline controls, a RapidSync motor and app connections including Peloton, Strava and Zwift. Horizon's own spec table, read on 4 December 2026, adds 15 incline levels, a 325 lb maximum user weight, an 8 5/8-inch step-on height, assembled dimensions of 76 by 35 by 67 inches, a 500 lb thrust incline motor, and a lifetime frame and motor warranty with 3 years on parts and 1 year on labor. For a tall walker the trade is clear: more grade and a longer parts warranty than the T202, at the cost of 1 3/8 inches more deck height, which matters in a low room. Use the ceiling table before you buy if you are over 6 feet 4. The Amazon listing showed no price on the day; Horizon's store showed $1,099.00, or $934 with a code ending 5 December.",
+        "The Horizon 7.0 AT is the step up for tall walkers who use incline. Its Amazon listing describes a 20 by 60-inch running area with 3-zone variable response cushioning, speeds from 0.5 to 12 mph, QuickDial speed and incline controls, a RapidSync motor and app connections including Peloton, Strava and Zwift. Horizon's own spec table, read on 4 December 2026, adds 15 incline levels, a 325 lb maximum user weight, an 8 5/8-inch step-on height, assembled dimensions of 76 by 35 by 67 inches, and a lifetime frame and motor warranty with 3 years on parts and 1 year on labor. For a tall walker the trade is clear: more grade and a longer parts warranty than the T202, at the cost of 1 3/8 inches more deck height, which matters in a low room. Use the ceiling table before you buy if you are over 6 feet 4. The Amazon listing showed no price on the day; Horizon's store showed $1,099.00, or $934 with a code ending 5 December.",
     },
     {
       id: 'horizon-7-4-at',
