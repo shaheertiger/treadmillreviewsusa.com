@@ -156,8 +156,8 @@ export default {
             keep the power cord out from under the treadmill and away from the elevation screws, where it
             can be pinched or bind the incline. Inspect it for damage; a damaged cord is a replacement, not
             a repair.</li>
-            <li><strong>Check console cables if a new install never lit up.</strong> The Pro and E Series
-            assembly steps route the stop switch cable from the left handrail to the display and warn
+            <li><strong>Check console cables if a new install never lit up.</strong> The Pro assembly steps
+            route the stop switch cable from the left handrail to the display and warn
             against pinching it. On embedded-display E Series machines, codes 4, 5, 6, 14, 21, 22 and 23
             all mean one board did not hear from another at boot: re-boot first, then check the
             communication cables.</li>
@@ -349,8 +349,8 @@ export default {
             treadmills. Silicone on a deck designed for wax powder, or anything at all on the E
             Series&rsquo; waxless system, is a guess the manuals do not support. If the manual for your model
             is missing, ask Core before adding anything. One thing every older Star Trac manual does
-            lubricate is the elevation screws: wipe them and coat them with silicone spray monthly, with the
-            treadmill raised, switched off and unplugged. Our guide to
+            lubricate is the elevation screws: wipe them and coat them with silicone spray monthly (the TR
+            4500 manual says to do it with the treadmill raised, then switched off and unplugged). Our guide to
             <a href="/treadmill-belt-lubrication/" class="text-[#0F62FE] font-medium">treadmill belt lubrication</a>
             explains the differences between deck systems in general.
           </p>`,
@@ -386,7 +386,7 @@ export default {
           <p>
             Maximum speed is a setting. On the E-TR the default is 10.0 mph, adjustable up to 12.5 mph; the
             manual notes 110-volt units run 0.5 to 10.0 mph and 220-volt units up to 12.0 mph in normal
-            programs. On the 8 Series the maximum is 12.5 mph for the 8-TR and 15.0 mph for the 8-TRx.
+            programs. On the 8 Series the default is 12.5 mph, and the setting goes up to 12.5 mph on the 8-TR and 15.0 mph on the 8-TRx.
             Changing it triggers an automatic calibration, and the manuals warn that everyone who uses the
             treadmill should be told about the change.
           </p>
