@@ -3329,6 +3329,13 @@ export const SECTIONS: Section[] = [
             url: '/star-trac-treadmill-troubleshooting/',
           },
           {
+            title: 'Matrix Treadmill Troubleshooting',
+            description:
+              'Ten manual-backed fixes: safety key, shared circuits, the LUBE lockout, belt tension and Matrix error codes.',
+            badge: 'Matrix',
+            url: '/matrix-treadmill-troubleshooting/',
+          },
+          {
             title: 'WELLFIT Walking Pad Troubleshooting',
             description:
               'Error codes from the TM037 and TM037 Pro manuals, remote pairing, belt and lubrication fixes.',
