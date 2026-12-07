@@ -41,7 +41,7 @@ export default {
   products: [
     {
       id: 'lifesmart-tm3000',
-      name: 'LifeSmart TM3000 PowerTouch Treadmill',
+      name: 'LifeSmart TM3000',
       category: 'Self-Folding Walking and Jogging Treadmill',
       badge: 'Mid-Range LifeSmart PowerTouch',
       priceRange: 'About $1,199 (Amazon, 7 Dec 2026); $999 at LifeSmart (5 Nov 2026)',

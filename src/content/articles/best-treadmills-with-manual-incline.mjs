@@ -443,7 +443,7 @@ export default {
     },
     {
       id: 'sunny-smart-manual-incline-wifi',
-      name: 'Sunny Health & Fitness Smart Manual Incline Wi-Fi Treadmill',
+      name: 'Sunny Health & Fitness Active 300 Smart Incline Treadmill (SF-T724011)',
       category: 'Longest-Belt Treadmill With Manual Incline',
       badge: 'Longest Belt',
       priceRange: 'About $600 (Amazon, 7 Dec 2026)',
@@ -489,7 +489,7 @@ export default {
     },
     {
       id: 'lontek-32-manual-incline',
-      name: 'LONTEK 15%/32% Incline Walking Pad with Handle Bar',
+      name: 'LONTEK 15%/32% Incline Walking Pad',
       category: 'Steepest Manual Incline Walking Pad',
       badge: 'Steepest Incline',
       priceRange: 'About $198 (Amazon, 7 Dec 2026)',

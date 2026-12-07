@@ -246,7 +246,8 @@ export default {
             The NordicTrack pair are the cheapest big-brand folders with a real touchscreen, but the membership is
             part of their price if you want the screen to do more than run manual workouts. At $39 a month, a year
             of iFIT Pro adds $468, which means a T Series 10 plus one year costs $1,467, more than a Sole F80 with
-            nothing further to pay, and three years bring it to $2,403. Our guide to whether you
+            nothing further to pay, and three years bring it to $2,403. Our <a href="/bowflex-t16-treadmill/" class="text-[#0F62FE] font-medium">Bowflex T16 review</a>
+            looks at JRNY in more detail. Our guide to whether you
             <a href="/can-you-use-nordictrack-without-ifit/" class="text-[#0F62FE] font-medium">can use NordicTrack without iFIT</a>
             covers what still works if you cancel, and for Sole, see
             <a href="/does-sole-treadmill-require-a-subscription/" class="text-[#0F62FE] font-medium">does a Sole treadmill require a subscription</a>.
@@ -279,8 +280,8 @@ export default {
       heading: 'Folding a Treadmill That Has a Big Screen',
       navLabel: 'Folding with a screen',
       html: `          <p>
-            A touchscreen changes how a folding treadmill stores. On every pick here the deck lifts toward the
-            console, so the screen stays on top of the uprights, and the folded machine is as tall as the deck
+            A touchscreen changes how a folding treadmill stores. On a folding treadmill like these the deck lifts
+            toward the console, so the screen stays on top of the uprights, and the folded machine is as tall as the deck
             standing on end plus the console above it. Sole gives the F80's folded size as 48 by 36 by 66 inches, so
             it needs 66 inches of height and a floor space of about 4 by 3 feet when stored, against 75 by 34 by
             52 inches set up. Use those figures to plan, and check the folded height for any other model before you
@@ -396,8 +397,8 @@ export default {
       heading: 'Who Should Spend More, and Who Should Not',
       html: `          <p>
             <strong>Spend on the Sole F83 or Bowflex T16</strong> if you run, if you are tall or heavy, or if the
-            treadmill will be used every day. Both have 22 by 60-inch decks, and the Bowflex's 375 lb rating is the
-            highest of the full-size picks. The extra width matters most at running speeds.
+            treadmill will be used every day. Both have 22 by 60-inch decks, and the Bowflex's 375 lb rating is shared
+            only by the Sole F89 among the full-size picks. The extra width matters most at running speeds.
           </p>
           <p>
             <strong>Spend on the 16 or 24-inch screens</strong> only if you will watch the screen for long sessions.
@@ -538,7 +539,7 @@ export default {
       specs: '16 in. HD touchscreen · 22 x 60 in. deck · 0.5–12 mph · up to 15% incline · 3.5 HP · 375 lb capacity · SoftDrop fold · lifetime frame and motor (per the Amazon listing)',
       pros: [
         'Streams Netflix, Prime Video and Spotify from the console, per the listing',
-        'A 22 by 60-inch deck and a 375 lb rating, the highest of the full-size picks',
+        'A 22 by 60-inch deck and a 375 lb rating, matched only by the Sole F89 among the full-size picks',
         'Works with JRNY, Peloton and Zwift apps on your phone or tablet',
         'Lifetime frame and motor warranty, per the listing',
       ],
@@ -548,9 +549,9 @@ export default {
         'The 3.5 HP figure is not labelled continuous or peak',
       ],
       bottomLine:
-        'A full-size runner with a 16-inch streaming screen and the highest capacity of the full-size folders here.',
+        'A full-size runner with a 16-inch streaming screen and a 375 lb rating, for $750 less than the 24-inch Sole F89.',
       description:
-        "The Bowflex T16 is the pick for runners who want a big screen on a full-size deck. Its Amazon listing, read on 7 December 2026, describes a 16-inch HD touchscreen that runs JRNY adaptive workouts and streams Netflix, Prime Video and Spotify directly from the console, a MaxReact drive with a 3.5 HP motor, speeds of 0.5 to 12 mph, up to 15% motorized incline, a 22 by 60-inch running deck with FlexZone XL cushioning, syncing with Apple Watch and Samsung Galaxy Watch, compatibility with JRNY, Peloton and Zwift on a phone or tablet, a folding SoftDrop frame, Bluetooth speakers, dual cooling fans, a media shelf and a bottle holder, a 375 lb maximum user weight and a lifetime frame and motor warranty. It does not state what JRNY costs or whether it is needed for the adaptive workouts; our <a href=\"/bowflex-t16-treadmill/\" class=\"text-[#0F62FE] font-medium\">Bowflex T16 review</a> covers that. Amazon showed $2,150.00.",
+        "The Bowflex T16 is the pick for runners who want a big screen on a full-size deck. Its Amazon listing, read on 7 December 2026, describes a 16-inch HD touchscreen that runs JRNY adaptive workouts and streams Netflix, Prime Video and Spotify directly from the console, a MaxReact drive with a 3.5 HP motor, speeds of 0.5 to 12 mph, up to 15% motorized incline, a 22 by 60-inch running deck with FlexZone XL cushioning, syncing with Apple Watch and Samsung Galaxy Watch, compatibility with JRNY, Peloton and Zwift on a phone or tablet, a folding SoftDrop frame, Bluetooth speakers, dual cooling fans, a media shelf and a bottle holder, a 375 lb maximum user weight and a lifetime frame and motor warranty. It does not state what JRNY costs or whether it is needed for the adaptive workouts. Amazon showed $2,150.00.",
     },
     {
       id: 'sole-f89-24',
@@ -567,7 +568,7 @@ export default {
       ],
       cons: [
         'The most expensive pick by $750',
-        'Amazon lists -3% decline; Sole describes 15 levels of incline and no decline',
+        'Amazon lists a -3% decline; Sole describes 15 levels of incline and does not mention decline',
         'Ships by freight, curbside only',
       ],
       bottomLine:

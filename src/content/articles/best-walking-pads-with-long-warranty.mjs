@@ -429,7 +429,7 @@ export default {
     },
     {
       id: 'merach-w50-trekpad',
-      name: 'MERACH NovaWalk W50 TrekPad',
+      name: 'MERACH W50 Walking Pad',
       category: 'Best Warranty on an Incline Walking Pad',
       badge: 'Best With Incline',
       priceRange: 'About $300 (Amazon, 7 Dec 2026)',
@@ -475,7 +475,7 @@ export default {
     },
     {
       id: 'sunny-wifi-treadpad',
-      name: 'Sunny Health & Fitness Wi-Fi Treadpad Walking Treadmill',
+      name: 'Sunny Health & Fitness Treadpad 100 SF-T724064',
       category: 'Longest Frame Warranty Under $300',
       badge: 'Longest Frame Under $300',
       priceRange: 'About $300 (Amazon, 7 Dec 2026)',

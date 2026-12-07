@@ -524,7 +524,7 @@ export default {
     },
     {
       id: 'therun-15-auto-incline',
-      name: 'THERUN 15% Auto Incline Treadmill',
+      name: 'THERUN 15% Auto Incline Folding Treadmill',
       category: 'Best Budget Auto-Incline Treadmill for 12-3-30',
       badge: 'Budget Pick',
       priceRange: 'About $530 (Amazon, 7 Dec 2026)',

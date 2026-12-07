@@ -488,7 +488,7 @@ export default {
     },
     {
       id: 'wellfit-15-auto-incline',
-      name: 'WELLFIT 15% Auto Incline Treadmill',
+      name: 'WELLFIT Auto Incline Treadmill, 15% Heavy Duty',
       category: 'Highest-Capacity 20-Inch Wide Treadmill',
       badge: 'Highest Capacity',
       priceRange: 'About $750 (Amazon, 7 Dec 2026)',
@@ -534,7 +534,7 @@ export default {
     },
     {
       id: 'sunny-fully-assembled-auto-incline',
-      name: 'Sunny Health & Fitness Fully Assembled Auto Incline Treadmill',
+      name: 'Sunny Health & Fitness Auto Incline Treadmill',
       category: 'Best 20-Inch Treadmill With No Assembly',
       badge: 'No Assembly',
       priceRange: 'About $700 (Amazon, 7 Dec 2026)',
@@ -557,7 +557,7 @@ export default {
     },
     {
       id: 'borgusi-20-wide-400lb',
-      name: 'BORGUSI 20" Wide Treadmill 400 lb',
+      name: 'BORGUSI 20 Inch Wide Folding Treadmill',
       category: 'Best Budget 20-Inch Wide Treadmill',
       badge: 'Budget Pick',
       priceRange: 'About $640 (Amazon, 7 Dec 2026)',

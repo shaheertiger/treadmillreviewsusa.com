@@ -518,7 +518,7 @@ export default {
     },
     {
       id: 'urevo-cyber-mega',
-      name: 'UREVO Cyber Mega 4.0 HP Brushless Treadmill',
+      name: 'UREVO CyberMega',
       category: 'Best 4 HP Treadmill for Running Under $1,000',
       badge: 'Best Under $1,000',
       priceRange: 'About $900 (Amazon, 7 Dec 2026)',
@@ -587,7 +587,7 @@ export default {
     },
     {
       id: 'therun-16-auto-incline',
-      name: 'THERUN 16% Auto Incline Treadmill',
+      name: 'THERUN 16% Folding Incline Treadmill',
       category: 'Best Budget 4 HP Treadmill With Auto Incline',
       badge: 'Best Budget Incline',
       priceRange: 'About $450 (Amazon, 7 Dec 2026)',

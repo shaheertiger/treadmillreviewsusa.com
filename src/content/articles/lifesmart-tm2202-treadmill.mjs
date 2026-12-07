@@ -88,7 +88,7 @@ export default {
     },
     {
       id: 'wellfit-auto-incline',
-      name: 'WELLFIT Auto Incline Walking Pad',
+      name: 'WELLFIT 12% Auto Incline Walking Pad',
       category: 'Walking Pad With 12% Powered Incline',
       badge: 'If You Want Incline',
       priceRange: 'About $300 (Amazon, 7 Dec 2026)',

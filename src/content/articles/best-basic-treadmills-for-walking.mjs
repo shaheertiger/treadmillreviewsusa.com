@@ -477,7 +477,7 @@ export default {
     },
     {
       id: 'xterra-trx1000',
-      name: 'XTERRA TRX1000',
+      name: 'Xterra Fitness TRX1000 Compact Series Treadmill',
       category: 'Best Budget Basic Walking Treadmill',
       badge: 'Best Budget',
       priceRange: 'About $368 (Amazon, 7 Dec 2026); $499.99 (XTERRA, 7 Dec 2026)',

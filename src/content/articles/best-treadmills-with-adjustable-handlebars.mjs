@@ -457,7 +457,7 @@ export default {
     },
     {
       id: 'umay-20-auto-incline',
-      name: 'UMAY Fitness 20% Auto Incline Treadmill',
+      name: 'UMAY Fitness 20% Auto Incline Treadmill With Adjustable Handle',
       category: 'Best Treadmill With Adjustable Handlebars for Tall Users',
       badge: 'Best for Tall Users',
       priceRange: 'About $254 (Amazon, 7 Dec 2026)',
@@ -480,7 +480,7 @@ export default {
     },
     {
       id: 'toputure-12-incline-adjustable-handlebar',
-      name: 'TOPUTURE 12% Incline Walking Pad With Adjustable Handlebar',
+      name: 'TOPUTURE 12% Incline Walking Pad, Height-Adjustable Handlebar',
       category: 'Best Height- and Angle-Adjustable Handlebar',
       badge: 'Best Adjustment',
       priceRange: 'About $243 (Amazon, 7 Dec 2026)',
@@ -549,7 +549,7 @@ export default {
     },
     {
       id: 'hadmax-walking-pad-incline',
-      name: 'HADMAX Walking Pad Treadmill With Incline',
+      name: 'HADMAX Walking Pad Treadmill with Incline and Height Adjustable Handle Bar',
       category: 'Best Adjustable-Handlebar Walking Pad for Under-Desk Use',
       badge: 'Best Under Desk',
       priceRange: 'About $144 (Amazon, 7 Dec 2026)',
