@@ -36,9 +36,8 @@ export default {
           listing gives a 22-inch HD pivoting touchscreen with casting, a 4.0 HP brushless motor, a top speed of 14 mph, a
           20 by 60-inch two-ply belt, 30 programs and a 325 lb maximum user weight, with LifeSmart&rsquo;s PowerTouch
           automatic fold. The same Costco page gives two incline figures, 10% with a -3% decline and 15%, so treat incline as
-          unconfirmed. Search-engine copies of Costco&rsquo;s page on 7 December 2026 showed a $1,549.99 regular price, with
-          promotional prices of $1,199.99 and $1,249.99 at other, undated times; Costco&rsquo;s live page refused our requests
-          that day. We have not tested the TM6500 hands-on. Every figure here comes from Costco&rsquo;s listing, the TM6500
+          unconfirmed. We could not check Costco&rsquo;s price: its page did not show us one on 5 or 30 November 2026,
+          and refused our requests on 7 December 2026, so check the current Costco price before you buy. We have not tested the TM6500 hands-on. Every figure here comes from Costco&rsquo;s listing, the TM6500
           operating manual, LifeSmart&rsquo;s own pages as our LifeSmart guide recorded them, or Amazon, with the date given.`,
   products: [
     {
@@ -46,7 +45,7 @@ export default {
       name: 'LifeSmart TM6500',
       category: 'Big-Screen Self-Folding Treadmill (Costco Only)',
       badge: 'The Model Reviewed',
-      priceRange: '$1,549.99 regular at Costco (search copy, 7 Dec 2026); promotions seen at $1,199.99 to $1,249.99',
+      priceRange: 'Check Costco: price could not be checked on 7 Dec 2026',
       specs: '22 in. pivoting touchscreen · 4.0 HP brushless · up to 14 mph · 20 x 60 in. belt · 325 lb · 30 programs · PowerTouch auto-fold · 1 yr warranty',
       pros: [
         'The largest screen in LifeSmart’s range we found, 22 inches, and it pivots, per Costco',
@@ -63,7 +62,7 @@ export default {
       bottomLine:
         'Worth it for a Costco member who wants a big screen and a self-folding deck and values Costco’s returns more than a long warranty.',
       description:
-        'The TM6500 is the Costco version of LifeSmart’s top PowerTouch treadmill. Costco’s listing gives a 22-inch HD pivoting touchscreen with casting technology, a 4.0 HP quiet brushless motor, a 14 mph top speed, a 20 by 60-inch two-ply commercial-grade belt, 30 programs, a 325 lb maximum user weight and a 231 lb machine weight. Its highlights give 10% incline and -3% decline; its specification table gives a 15% maximum incline. The TM6500 manual describes the PowerTouch automatic folding system and carries a one-year limited warranty. It is a Costco Direct item delivered to the door or a ground-floor room. Search-engine copies of the Costco page on 7 December 2026 showed a $1,549.99 regular price.',
+        'The TM6500 is the Costco version of LifeSmart’s top PowerTouch treadmill. Costco’s listing gives a 22-inch HD pivoting touchscreen with casting technology, a 4.0 HP quiet brushless motor, a 14 mph top speed, a 20 by 60-inch two-ply commercial-grade belt, 30 programs, a 325 lb maximum user weight and a 231 lb machine weight. Its highlights give 10% incline and -3% decline; its specification table gives a 15% maximum incline. The TM6500 manual describes the PowerTouch automatic folding system and carries a one-year limited warranty. It is a Costco Direct item delivered to the door or a ground-floor room. Costco’s page could not be checked for a price on 7 December 2026.',
     },
     {
       id: 'lifesmart-tm5000',
@@ -102,8 +101,8 @@ export default {
             page gives two ways.
           </p>
           <ul>
-            <li><strong>Price:</strong> $1,549.99 regular on Costco&rsquo;s page as search engines held it on 7 December 2026;
-            promotions at $1,199.99 and $1,249.99 have appeared at undated times.</li>
+            <li><strong>Price:</strong> Costco&rsquo;s page could not be checked on 7 December 2026; check the current Costco
+            price. For comparison, the TM5000 was $1,699 on Amazon that day.</li>
             <li><strong>Key figures (Costco):</strong> 22 in. pivoting touchscreen, 4.0 HP brushless, 14 mph, 20 x 60 in. belt, 325 lb, 30 programs, 231 lb.</li>
             <li><strong>Warranty:</strong> one-year limited, per the TM6500 manual and LifeSmart&rsquo;s warranty page.</li>
             <li><strong>Where to buy:</strong> Costco.com only (Costco Direct). Not on Amazon or LifeSmart&rsquo;s store.</li>
@@ -190,32 +189,33 @@ export default {
       heading: 'LifeSmart TM6500 Price at Costco',
       html: `          <p>
             Costco is the only seller of a new TM6500 we found, and its page has been hard to read. On 5 and 30 November
-            2026 it did not show us a price, as our LifeSmart guide and cost guide record. On 7 December 2026 Costco&rsquo;s
-            servers refused our requests (&ldquo;too many requests&rdquo;), but the copies of the page held by search engines
-            that day carried prices, set out below with exactly what each one is.
+            2026 it loaded without a price, as our LifeSmart guide and cost guide record, and on 7 December 2026 Costco&rsquo;s
+            servers refused our requests (&ldquo;too many requests&rdquo;). <strong>We therefore have no TM6500 price we can
+            stand behind; check the current price on Costco.com.</strong> The table sets out the dated prices we do hold for
+            the TM6500 and the LifeSmarts nearest to it, so you can judge a Costco price when you see one.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
-            <thead><tr><th class="${th}">Where</th><th class="${th}">Price shown</th><th class="${th}">What it is</th></tr></thead>
+            <thead><tr><th class="${th}">Model and seller</th><th class="${th}">Price</th><th class="${th}">Source and date</th></tr></thead>
             <tbody>
-              <tr><td class="${td}">Costco product page (search copy, 7 Dec 2026)</td><td class="${td}">$1,549.99</td><td class="${td}">Regular price; the page&rsquo;s structured data also gives $1,549.99</td></tr>
-              <tr><td class="${td}">Costco product page (earlier copy, undated)</td><td class="${td}">$1,249.99</td><td class="${td}">&ldquo;$300 off&rdquo; promotion from $1,549.99</td></tr>
-              <tr><td class="${td}">Costco treadmills category (copy, undated)</td><td class="${td}">$1,199.99</td><td class="${td}">&ldquo;After $350 off&rdquo; promotion</td></tr>
-              <tr><td class="${td}">Costco, 5 and 30 Nov 2026 (our visits)</td><td class="${td}">Not shown</td><td class="${td}">Page loaded without a price</td></tr>
-              <tr><td class="${td}">Open-box reseller (7 Dec 2026)</td><td class="${td}">$900, sold out</td><td class="${td}">&ldquo;Like new&rdquo;, no return policy, delivery quoted separately</td></tr>
+              <tr><td class="${td}">TM6500, Costco</td><td class="${td}">Not shown to us</td><td class="${td}">Costco, 5 and 30 Nov 2026; page unavailable 7 Dec 2026</td></tr>
+              <tr><td class="${td}">TM6500, open-box reseller</td><td class="${td}">$900, sold out</td><td class="${td}">Reseller page, 7 Dec 2026: &ldquo;like new&rdquo;, no return policy, delivery quoted separately</td></tr>
+              <tr><td class="${td}">TM5000, Amazon</td><td class="${td}">$1,699</td><td class="${td}">Amazon, 7 Dec 2026</td></tr>
+              <tr><td class="${td}">TM22X, Costco</td><td class="${td}">$1,599.99 delivered</td><td class="${td}">Slickdeals post, January 2026, as recorded in our LifeSmart guide</td></tr>
+              <tr><td class="${td}">TM4000C, LifeSmart / Amazon</td><td class="${td}">$1,199</td><td class="${td}">LifeSmart, 5 Nov 2026; Amazon, 30 Nov 2026 (our cost guide)</td></tr>
             </tbody>
           </table></div>
           <p>
-            Two conclusions are safe. First, <strong>the TM6500&rsquo;s regular Costco price is $1,549.99</strong>, and
-            Costco has cut it by $300 to $350 in past promotions, so it is worth waiting for one if you are not in a hurry.
-            Second, at $1,549.99 it is <strong>$149 cheaper than the TM5000 on Amazon</strong> ($1,699 on 7 December 2026)
-            despite the larger screen and higher capacity, and Costco&rsquo;s online price normally includes delivery. Costco
-            members also get Costco&rsquo;s returns policy.
+            The useful benchmarks are the TM5000 and TM22X. The TM5000 has the same motor rating, speed and belt with a
+            smaller 16-inch screen, at $1,699 on Amazon on 7 December 2026; the TM22X has the same 22-inch screen and 325 lb
+            rating. A Costco price well below those figures is good value for the TM6500&rsquo;s specification; one above
+            them buys you mainly Costco&rsquo;s returns policy and delivery. Costco runs member promotions on fitness
+            equipment, so if you are not in a hurry it can pay to check its page over a few weeks.
           </p>
           <p>
             Check Costco before you rely on any of these figures. Our
             ${A('/how-much-does-a-lifesmart-treadmill-cost/', 'LifeSmart price guide')} keeps the rest of the range
             priced by seller and date, and our ${A('/best-treadmills-under-2000/', 'best treadmills under $2,000')} shows what
-            else $1,200 to $1,550 buys.
+            else that money buys.
           </p>`,
     },
     {
@@ -231,7 +231,7 @@ export default {
             <tbody>
               <tr><td class="${td}">Status</td><td class="${td}">Listed at Costco</td><td class="${td}">Discontinued (LifeSmart)</td><td class="${td}">Current</td><td class="${td}">Listed at Costco</td><td class="${td}">Current</td></tr>
               <tr><td class="${td}">Where sold</td><td class="${td}">Costco online</td><td class="${td}">Formerly Costco, LifeSmart</td><td class="${td}">Amazon, LifeSmart</td><td class="${td}">Costco online</td><td class="${td}">LifeSmart, retailers, Amazon</td></tr>
-              <tr><td class="${td}">Price</td><td class="${td}">$1,549.99 regular (Costco, search copy, 7 Dec 2026)</td><td class="${td}">Was $999.99 at Costco (Sole&rsquo;s blog); $1,699 last at LifeSmart</td><td class="${td}">$1,699 (Amazon, 7 Dec 2026)</td><td class="${td}">$1,599.99 delivered (Costco, January 2026, via Slickdeals)</td><td class="${td}">$1,199 (LifeSmart, 5 Nov; Amazon, 30 Nov 2026)</td></tr>
+              <tr><td class="${td}">Price</td><td class="${td}">Check Costco (not shown to us 5 and 30 Nov; page unavailable 7 Dec 2026)</td><td class="${td}">Was $999.99 at Costco (Sole&rsquo;s blog); $1,699 last at LifeSmart</td><td class="${td}">$1,699 (Amazon, 7 Dec 2026)</td><td class="${td}">$1,599.99 delivered (Costco, January 2026, via Slickdeals)</td><td class="${td}">$1,199 (LifeSmart, 5 Nov; Amazon, 30 Nov 2026)</td></tr>
               <tr><td class="${td}">Screen</td><td class="${td}">22 in. pivoting touchscreen</td><td class="${td}">LED console</td><td class="${td}">16 in. touchscreen</td><td class="${td}">22 in. pivoting touchscreen</td><td class="${td}">LED console</td></tr>
               <tr><td class="${td}">Motor</td><td class="${td}">4.0 HP brushless</td><td class="${td}">3.5 HP brushless</td><td class="${td}">4.0 HP brushless</td><td class="${td}">4.5 HP brushless</td><td class="${td}">3.5 HP brushless</td></tr>
               <tr><td class="${td}">Speed</td><td class="${td}">14 mph</td><td class="${td}">14 mph</td><td class="${td}">0.6&ndash;14 mph</td><td class="${td}">14 mph</td><td class="${td}">14 mph</td></tr>
@@ -267,8 +267,9 @@ export default {
             figures. Neither is stated as continuous, so the gap is indicative rather than exact.</li>
             <li><strong>The capacity.</strong> The TM6500 has one clear 325 lb figure. The TM4500&rsquo;s was quoted as 300, 325
             and 350 lb in different places, and LifeSmart&rsquo;s page did not state one.</li>
-            <li><strong>The price.</strong> Costco sold the TM4500 for $999.99, according to Sole&rsquo;s blog; the TM6500&rsquo;s
-            regular price is $1,549.99, so the big screen costs roughly $550 more at regular prices.</li>
+            <li><strong>The price.</strong> Costco sold the TM4500 for $999.99, according to Sole&rsquo;s blog. We could not
+            check the TM6500&rsquo;s Costco price on 7 December 2026, but expect the big screen to cost noticeably more; the
+            TM5000, its nearest relative, was $1,699 on Amazon that day.</li>
           </ul>
           <p>
             What stays the same: a 20 by 60-inch belt, 14 mph, the -3% decline (if Costco&rsquo;s 10% figure is the right one),
@@ -478,8 +479,8 @@ export default {
           <p><strong>Choose something else if:</strong></p>
           <ul>
             <li>You want warranty cover beyond a year: most mid-range rivals give far more.</li>
-            <li>You do not need a big screen: the TM4000C at $1,199 has the same deck and speed for about $350 less than the
-            TM6500&rsquo;s regular price.</li>
+            <li>You do not need a big screen: the TM4000C at $1,199 has the same deck and speed with an LED console
+            instead of a touchscreen.</li>
             <li>You are not a Costco member: the TM5000 on Amazon is the nearest LifeSmart.</li>
             <li>You want a wider deck: Costco&rsquo;s TM22X has a 22-inch belt and a 4.5 HP motor, though no listed decline.</li>
             <li>You need a rating above 325 lb.</li>
@@ -497,7 +498,7 @@ export default {
     },
     {
       q: 'How much is the LifeSmart TM6500 at Costco?',
-      a: `Search-engine copies of Costco's page on 7 December 2026 showed a $1,549.99 regular price, and earlier copies showed promotions at $1,249.99 ($300 off) and $1,199.99 ($350 off). Costco's live page refused our requests that day, so check it before you rely on any figure.`,
+      a: `We could not confirm it. Costco's page showed us no price on 5 or 30 November 2026 and refused our requests on 7 December 2026, so check Costco.com for the current price. For comparison, the TM5000 was $1,699 on Amazon on 7 December 2026, and Costco's TM22X was recorded at $1,599.99 delivered in January 2026.`,
     },
     {
       q: 'Is the LifeSmart TM6500 a good treadmill?',
@@ -532,8 +533,8 @@ export default {
       body: 'The TM6500 manual warns that raising or lowering the deck manually can damage the motor and void the warranty. Use the PowerTouch button, and contact Costco if the fold stops.',
     },
     {
-      title: 'Paying the regular price in a hurry',
-      body: 'Costco has shown $300 and $350 promotions on the TM6500’s $1,549.99 regular price. If you can wait, check Costco’s page over a few weeks.',
+      title: 'Not checking the price against the TM5000',
+      body: 'The TM5000 on Amazon ($1,699 on 7 Dec 2026) has the same motor rating, speed and belt. Compare the Costco price with it, and with the TM22X, before ordering.',
     },
     {
       title: 'Buying open-box without a return',
@@ -574,8 +575,8 @@ export default {
     },
   ],
   bottomLine: [
-    `<strong class="text-white">The LifeSmart TM6500 is LifeSmart&rsquo;s biggest-screen PowerTouch treadmill, and at a
-            $1,549.99 regular Costco price it undercuts the smaller-screened TM5000 on Amazon</strong>: a 22-inch pivoting
+    `<strong class="text-white">The LifeSmart TM6500 is LifeSmart&rsquo;s biggest-screen PowerTouch treadmill, sold only
+            through Costco</strong>: a 22-inch pivoting
             touchscreen, 4.0 HP brushless motor, 14 mph, a 20 by 60-inch belt, a 325 lb rating and a deck that folds itself.`,
     `Its weak points are the one-year warranty and an incline figure Costco gives two ways, so buy it through Costco,
             confirm the incline, and lean on Costco&rsquo;s returns. If you do not need the screen, the TM4000C is cheaper; for

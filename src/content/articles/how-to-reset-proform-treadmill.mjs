@@ -33,7 +33,7 @@ export default {
   lead: `ProForm has sold treadmills with simple LCD consoles, consoles with a small iFIT screen,
           and full touchscreen tablets, and the menus differ between them. The hardware at the
           front of the base differs far less. Every ProForm user's manual we read for this page,
-          from older models to the 2024 Carbon Pro 9000, puts the same part in the same place: a
+          from older models to a 2024 revision of the Carbon Pro 9000 manual, puts the same part in the same place: a
           power switch on the frame near the power cord that doubles as the machine's circuit
           breaker. Most ProForm "reset" questions start and end there, so this guide does too.`,
   sections: [
@@ -139,8 +139,8 @@ export default {
             Insert the key. If the display lights, the trip was the whole problem.
           </p>
           <p>
-            <strong>Why the five minutes matters.</strong> Every manual repeats it, so it is not a
-            throwaway line. A thermal breaker that has just tripped is still warm, and pressing it
+            <strong>Why the five minutes matters.</strong> Every manual we checked repeats it, so it is
+            not a throwaway line. A thermal breaker that has just tripped is still warm, and pressing it
             straight back in is the habit that turns a single trip into a run of them. Wait, then
             reset once.
           </p>
@@ -246,8 +246,9 @@ export default {
           <p>
             <strong>Reset the displays on an LCD console.</strong> The ProForm Trainer 8.0 manual
             gives this: "To reset the displays, press the Stop button twice, remove the key, and then
-            reinsert the key." On the Carbon TLS and TLX, ending a workout and pressing Stop again
-            resets the display to zero; the exact presses are in each manual's manual-mode section.
+            reinsert the key." On the Carbon TLS, the manual says to step onto the foot rails, press Stop
+            twice (DONE appears, then your results) and press Stop a third time to reset the display
+            to zero.
             None of this affects saved settings.
           </p>
           <p>
@@ -272,8 +273,8 @@ export default {
       heading: 'ProForm Incline Reset: Calibrating the Incline',
       html: `          <p>
             An incline that goes to the wrong level, stops short, climbs to maximum on its own or
-            disagrees with the console is usually fixed by calibration, not by a power reset. Every
-            ProForm manual we read lists "the incline of the treadmill does not change correctly" as
+            disagrees with the console is usually fixed by calibration, not by a power reset. Each of
+            the newer ProForm manuals we read lists "the incline of the treadmill does not change correctly" as
             a symptom and points to calibration as the fix. The newer manuals also say you must
             calibrate the incline the first time you use the treadmill, and that the incline system
             may occasionally calibrate automatically when you turn the power on. If the deck moves
@@ -407,7 +408,7 @@ export default {
             from ProForm's manuals cover most of it.
           </p>
           <ul>
-            <li><strong>Let it warm up.</strong> Every ProForm manual we read says that if the
+            <li><strong>Let it warm up.</strong> The newer ProForm manuals we read say that if the
             treadmill has been exposed to cold temperatures, let it warm to room temperature before
             you turn on the power, or you may damage the console display or other electrical
             components. A machine carried in from a garage or a van in winter should sit for a while
@@ -437,8 +438,8 @@ export default {
           </p>
           <p>
             ProForm model numbers start with PFTL followed by digits, such as PFTL16925.1 for the
-            Carbon Pro 9000 manual we used here. The manuals show a serial number decal on the
-            frame, and ask you to note the model and serial numbers before contacting support.
+            Carbon Pro 9000 manual we used here. The manuals show where the serial number decal is on
+            the machine, and ask you to note the model and serial numbers before contacting support.
             Photograph the decal and keep the picture with the manual. With the model number you can
             download the right manual and get a specific answer from support instead of a generic
             one.
