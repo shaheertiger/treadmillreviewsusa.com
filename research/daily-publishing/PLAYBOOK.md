@@ -25,6 +25,29 @@ Every other page may be improved. The focus of each run is **new pages** (six a 
    Description and first sentences: the answer with a number.
 6. Never copy "we tested" claims; use a true method line.
 
+## 0-SUPPORT. Supporting articles for pages that already earn clicks (owner, 7 Dec 2026). Wins over the queues.
+
+Owner: "focus on supporting articles for all blogs that exist, especially the ones that get clicks and impressions."
+
+1. After the data step, run `node scripts/support-targets.mjs`. It ranks existing pages per engine (Bing: 28-day
+   clicks, Bing visitors and page-one impressions; DuckDuckGo: 7-day visitors), pulls each parent's own Bing queries
+   (GetPageQueryStats) and writes `research/daily-publishing/SUPPORT.md`, marking each query as the parent's own,
+   owned by another page, or **open**.
+2. **The six daily pages are supporting articles**: 3 for Bing parents, 3 for DuckDuckGo parents, taken from the top
+   of SUPPORT.md down. Each one answers one open sub-question of a parent in full (a model the parent names, a
+   symptom, a setting, a "how much / which / can I" follow-up), and different parents beat a second page for the
+   same parent. Merge near-duplicate queries into one page. Skip junk (typos-only, other languages unless the
+   intent is clear in English, queries that only repeat the parent). If an open query is fully answered by an
+   existing page, link it instead and take the next.
+3. Queues (queue.md, roundup-queue.md) are now the fallback: use them only when SUPPORT.md has no fitting open query
+   for an engine, and prefer items whose pillar is a SUPPORT.md parent.
+4. **Links:** every supporting article links **up** to its parent in the first section with the parent's exact head
+   query as anchor, and the parent links **down** to it from the paragraph closest to that sub-question. A frozen
+   parent is never edited: link up to it only, and give the new page its down-links from the parent's non-frozen
+   siblings instead. The §0b inbound line (21+ cost/fix/brand, 11+ roundups) still applies.
+5. Expansion and CTR fixes (non-frozen only) should also favour SUPPORT.md parents and their non-frozen siblings.
+6. Record in the PR and log.md which parent each page supports and the query it answers.
+
 ## 0. Data step: every run starts here (added 21 Nov 2026)
 
 **Volume (from 22 Nov 2026): six articles a day, three for Bing and three for DuckDuckGo.** The owner asked for
