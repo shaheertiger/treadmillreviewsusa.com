@@ -553,10 +553,11 @@ export default {
           </ul>
           <p>
             The older manuals also say that servicing other than the procedures they describe should
-            be done by an authorised service representative, and the C2300 manual for model NTL12944 says never
-            to remove the motor hood unless instructed to by one; it is the later manuals that
-            describe taking the hood off to reach the speed sensor. Follow the version of the
-            manual for your model number.
+            be done by an authorised service representative, and the C2300 manual for model NTL12944
+            says never to remove the motor hood unless instructed to by one, even though its own
+            troubleshooting section then describes taking the hood off to check the speed sensor.
+            Treat the hood procedure as the limit of owner work, do it unplugged, and leave
+            anything further under the hood to a technician.
           </p>`,
     },
     {

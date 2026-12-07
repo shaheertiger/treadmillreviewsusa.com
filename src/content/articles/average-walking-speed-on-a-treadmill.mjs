@@ -5,7 +5,7 @@ export default {
   slug: 'average-walking-speed-on-a-treadmill',
   title: 'Average Walking Speed on a Treadmill: mph and km/h by Age and Sex',
   description:
-    'The average adult walks at about 2.5 to 3 mph (4 to 4.8 km/h), and a brisk treadmill walk is 3 to 3.5 mph. Normal speeds by age and for women, from gait research.',
+    'The average adult walks at about 2.5 to 3 mph (4 to 4.8 km/h), and a brisk treadmill walk is 3 to 3.5 mph. Speeds by age and for women, from gait research.',
   crumbLabel: 'Average Walking Speed',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',

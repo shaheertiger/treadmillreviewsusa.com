@@ -5,7 +5,7 @@ export default {
   slug: 'treadmill-gfci-outlet',
   title: 'Treadmill GFCI Outlet: Why It Trips and What 9 Makers Say',
   description:
-    'Most treadmill manuals say not to plug into a GFCI outlet, which cuts power at about 4 to 6 mA of leakage. How to tell a nuisance trip from a real fault, safely.',
+    'Most treadmill manuals say not to plug into a GFCI outlet, which cuts power at about 4 to 6 mA of leakage. How to tell a nuisance trip from a real fault.',
   crumbLabel: 'Treadmill GFCI Outlet',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',

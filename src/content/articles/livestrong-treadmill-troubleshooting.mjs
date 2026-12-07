@@ -422,9 +422,8 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Part status</h3>
           <p>
-            Belt parts are the good news on an old LIVESTRONG. FitnessRepairParts.com listed a LIVESTRONG-logo
-            walking belt for the LS10.0T (TM406) as in stock when we checked in December 2026, and in October it
-            was priced at $125.13, with the deck at $129.98.
+            Belt parts are the good news on an old LIVESTRONG. In October 2026 FitnessRepairParts.com listed the
+            LS10.0T walking belt at $125.13 and the deck at $129.98.
           </p>`,
     },
     {
@@ -520,9 +519,7 @@ export default {
             The LS10.0T manual works from the cheapest fix up. If the speakers are silent but headphones work,
             check the wires from the speakers to the speaker power board, from there to the amplifier board and
             on to the console, before replacing boards or speakers. If headphones are silent, check the music
-            player’s connection and the audio adapter cable at the console, then the headphone jack. The iPod
-            dock on these consoles uses Apple’s old 30-pin plug, so a modern phone will need the audio input
-            instead.
+            player’s connection and the audio adapter cable at the console, then the headphone jack.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Static shocks</h3>
           <p>
