@@ -6,7 +6,7 @@ export default {
   slug: 'livestrong-ls10-0t-treadmill',
   title: 'LiveStrong LS10.0T Treadmill (2026): Specs, Size, Warranty',
   description:
-    'The LiveStrong LS10.0T has a 2.75 CHP motor, a 325 lb limit and folds to 35 x 43 in. Warranty was lifetime frame and motor, 3 yr parts, 1 yr labour. Discontinued.',
+    'The LiveStrong LS10.0T has a 2.75 CHP motor, a 325 lb limit and folds to 35 x 43 in. Warranty: lifetime frame and motor, 3 yr parts, 1 yr labour. Discontinued.',
   crumbLabel: 'LiveStrong LS10.0T Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
