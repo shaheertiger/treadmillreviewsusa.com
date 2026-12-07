@@ -514,7 +514,7 @@ export default {
               <tr><td class="${td}">Reed switch or safety key</td><td class="${td}">Fix it</td><td class="${td}">Inexpensive compatible parts, simple fitting</td></tr>
               <tr><td class="${td}">Incline recalibration fails, incline motor still sold</td><td class="${td}">Probably fix it</td><td class="${td}">The treadmill still runs flat in the meantime</td></tr>
               <tr><td class="${td}">Incline motor no longer available</td><td class="${td}">Use it flat, or retire it</td><td class="${td}">A flat treadmill still works; a used part is a gamble</td></tr>
-              <tr><td class="${td}">Controller only, belt and deck healthy</td><td class="${td}">Borderline; owner fit only</td><td class="${td}">A board alone is the price of a budget treadmill&rsquo;s deposit; paying for fitting tips the balance</td></tr>
+              <tr><td class="${td}">Controller only, belt and deck healthy</td><td class="${td}">Borderline; owner fit only</td><td class="${td}">Roughly $130 to $240 for a compatible board; paying a technician to fit it tips the balance</td></tr>
               <tr><td class="${td}">Controller plus worn belt and deck, or a drive motor</td><td class="${td}">Usually replace</td><td class="${td}">Several hundred dollars into a machine with no warranty and unknown remaining life</td></tr>
             </tbody>
           </table></div>

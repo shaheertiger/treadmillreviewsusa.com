@@ -1,0 +1,1003 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Yesoul T5 Plus Treadmill Review (2026): 30% Incline, $1,399.99";
+const description =
+  "The Yesoul T5 Plus is $1,399.99 at Yesoul (7 Dec 2026): 20 x 60 in. deck, 12.4 mph, 30% incline, 2.0 HP continuous, 5-year frame. Not sold on Amazon.";
+
+const PRODUCTS = [
+  {
+    id: "yesoul-t3s-plus",
+    name: "Yesoul T3S Plus",
+    brand: "Yesoul",
+    category: "The Cheaper Yesoul on Amazon: Walking and Jogging",
+    badge: "Cheaper Yesoul Sibling",
+    amazonUrl: "https://www.amazon.com/dp/B0GN9BXJG1?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/413KgWQ9RnL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $800 (Amazon, 7 Dec 2026); $799.99 at Yesoul",
+    priceBounds: {"low":799.99,"high":800},
+    specs: "21.5 in. rotating screen · 0–10% auto incline · 0.62–8.7 mph · 45.3 x 17.7 in. belt · 300 lb · 3.0 HP peak brushless · folds",
+    pros: [
+      "The same 21.5-inch 1080p screen idea as the T5 Plus, with free wired phone mirroring",
+      "Powered incline to 10% in 1% steps, per Yesoul",
+      "Pairs with the YESOUL Fitness app, Zwift and Kinomap over Bluetooth, per Yesoul’s spec table",
+      "$600 less than the T5 Plus and about 98 lb lighter",
+    ],
+    cons: [
+      "A 45.3-inch belt and 8.7 mph top speed: a walking and jogging machine, not a running one",
+      "A 12-month limited warranty, against the T5’s five-year frame and three-year motor cover",
+      "A 14-day trial, with return shipping and a $100 restocking fee on a change-of-mind return",
+    ],
+    bottomLine: "Choose it over the T5 Plus if you walk, want the big screen and have less space or budget; do not choose it to run.",
+    description: "The T3S Plus is the Yesoul treadmill that is sold on Amazon, and the one most often compared with the T5 Plus. Yesoul’s 7 December 2026 specification table lists a 21.5-inch Full HD swivel display, a 0 to 10% motorized incline adjustable in 1% steps, 0.62 to 8.7 mph, a 3.0 HP peak brushless motor, a 45.3 by 17.7-inch running surface, a 300 lb maximum user weight, a 123.9 lb net weight, a recommended user height of 5 ft 1 in to 6 ft 3 in, and a manual upright fold with gas-spring-assisted lowering. Its screen mirrors a compatible phone by cable; Android phones need DisplayPort output. The Amazon listing describes the same 21.5-inch rotating screen, a quiet brushless motor and a folding frame. Amazon and Yesoul both listed it at $799.99 on 7 December 2026. It carries a 12-month limited warranty.",
+  },
+  {
+    id: "therun-20-auto-incline",
+    name: "THERUN 20% Auto Incline Treadmill",
+    brand: "THERUN",
+    category: "Closest on Amazon: Steep Incline on a Running Deck",
+    badge: "Amazon Alternative",
+    amazonUrl: "https://www.amazon.com/dp/B0G1RP7NG3?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41YnGG85+YL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $800 (Amazon, 7 Dec 2026)",
+    priceBounds: {"low":800,"high":800},
+    specs: "0–20% auto incline · 55 x 20 in. belt · up to 12 mph · 3.5 HP · 300 lb · folds (listing)",
+    pros: [
+      "A 20% automatic incline, steeper than most folding treadmills, per the listing",
+      "A 55 by 20-inch belt and 12 mph, so it also takes running",
+      "Works with Zwift, FitShow and Kinomap, per the listing",
+      "About $600 less than the T5 Plus at Yesoul",
+    ],
+    cons: [
+      "20% against the T5 Plus’s 30%, and a 55-inch belt against its 60",
+      "The listing does not say whether its 3.5 HP is continuous or peak",
+      "The listing does not state the warranty; check it before you buy",
+    ],
+    bottomLine: "The nearest Amazon machine to the T5 Plus for steep walking on a running-length deck, for much less money and with more to check.",
+    description: "The T5 Plus is sold through Yesoul’s own store, not on Amazon, so this card shows the closest machine we found on Amazon for the job most T5 Plus buyers want: steep incline walking on a deck long enough to run on. The Amazon listing gives a 0 to 20% automatic incline, a 55 by 20-inch running belt, a top speed of 12 mph, a 3.5 HP motor, dual-layer shock absorption, a 300 lb maximum user weight, a folding frame, and a console with an LCD, a cooling fan, wireless charging and Bluetooth speakers. It names Zwift, FitShow and Kinomap as compatible apps. Against the T5 Plus you give up ten points of incline, five inches of belt, the 350 lb rating, the 21.5-inch screen and Yesoul’s published five-year frame and three-year motor warranty. The listing does not say whether the 3.5 HP is continuous or peak, and does not state a warranty. Amazon listed it at $799.99 on 7 December 2026.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Reviews", item: "https://www.treadmillreviewsusa.com/reviews/" },
+        { "@type": "ListItem", position: 3, name: "Yesoul T5 Plus Treadmill", item: "https://www.treadmillreviewsusa.com/yesoul-t5-plus-treadmill/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is there a Yesoul T5, or only the T5 Plus?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "In Yesoul's US store on 7 December 2026, T5 was the series name. The three models were the T5 Plus ($1,399.99), T5 Max ($1,599.99) and T5 Ultra ($1,799.99). There was no model sold simply as the T5.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Has Consumer Reports reviewed the Yesoul T5 Plus?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Not as of 7 December 2026: a search of Consumer Reports for \"Yesoul T5\" returned no results. CR's ratings include the cheaper Yesoul T3S Plus under budget folding treadmills, but its score is for members only.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the Yesoul T5 Plus use paid programming or a subscription?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No subscription is required; Yesoul advertises \"No Forced Subscription\" and wired mirroring is free. An optional YESOUL app membership adds live and on-demand classes and scenic sessions, at $12.99 a month or $69.99 a year for one person, or $18.99 a month or $109.99 a year for a family.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What motor does the Yesoul T5 Plus have?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A brushless motor rated 4.5 HP peak and 2.0 HP continuous, per Yesoul's product page, with a rated power of 1500 W in the manual. The motor has a three-year warranty.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can you run on the Yesoul T5 Plus at 30% incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. The T5 Plus manual caps speed at 12.4 mph from 0 to 15%, 6 mph from 16 to 25%, and 3.7 mph from 26 to 30%. Steep grades are for walking; running is limited to 15% or less.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much does the Yesoul T5 Plus weigh, and does it fold?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It weighs 221.6 lb (261.2 lb boxed) and folds vertically with a hydraulic soft-drop, to 40.75 x 33.46 x 70.71 inches. Yesoul's manual says not to move it alone.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the difference between the Yesoul T5 Plus and T5 Max?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The treadmill is the same: motor, deck, 30% incline, 12.4 mph, 350 lb and warranty. The T5 Max adds a touchscreen with built-in streaming apps, wireless mirroring and AirPlay, and a camera with a privacy shutter, for $200 more.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 2,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/yesoul-t5-plus-treadmill/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/yesoul-t5-plus-treadmill/";
+const HUB = SECTIONS.find((s) => s.slug === "reviews");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "yesoul t5 plus treadmill review",
+      "yesoul t5 plus",
+      "yesoul t5",
+      "yesoul t5 treadmill",
+      "yesoul t5 plus motor",
+      "yesoul t5 plus vs t3s plus",
+      "yesoul treadmill reviews consumer reports",
+      "yesoul membership fee",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Cheaper Yesoul Sibling: Yesoul T3S Plus", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/reviews/">Reviews</a>
+        <span aria-hidden="true">›</span>
+        <span>Model Review</span>
+      </nav>
+      <h1 class="ed-title">Yesoul T5 Plus Treadmill Review</h1>
+      <p class="ed-dek">
+        The T5 Plus is the cheapest of Yesoul’s three full-size T5 treadmills: a 20 by 60-inch deck, a 30% incline, 12.4 mph and a 21.5-inch screen that shows what your phone sends it. Here is what Yesoul’s product page, specification sheet and user manual say, what it costs today, what the optional membership costs, and whether Consumer Reports has rated it.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on the maker’s specification sheet and manual, retailer listings and owner reports. Not tested hands-on.</span>
+        </div>
+        <a href="#yesoul-t3s-plus" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Nobody pays to be reviewed here. If you buy through our links we may earn a commission, at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#yesoul-t3s-plus"><img src="https://m.media-amazon.com/images/I/413KgWQ9RnL._SL500_.jpg" alt="Yesoul T3S Plus" width="500" height="500" decoding="async" /></a>
+          <a href="#therun-20-auto-incline"><img src="https://m.media-amazon.com/images/I/41YnGG85+YL._SL500_.jpg" alt="THERUN 20% Auto Incline Treadmill" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>Yesoul T3S Plus · THERUN 20% Auto Incline Treadmill</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          The Yesoul T5 Plus is a folding treadmill with a 20 by 60-inch running surface, speeds from 0.5 to
+          12.4 mph, a powered incline to 30% and a 350 lb user limit. Yesoul&rsquo;s US store listed it at $1,399.99,
+          against a stated $1,899.99, on 7 December 2026, with a free heart-rate chest strap, and it was not for sale on
+          Amazon that day. Its case rests on two things few treadmills at the price offer: a 30% grade and heart-rate
+          features (ZoneFinder and ZoneSync) that set and hold a Zone 2 effort without a compulsory subscription. The
+          catch is that its user manual caps speed at 6 mph above 15% and at 3.7 mph above 25%, and independent reviews
+          are still scarce. We have not tested the T5 Plus hands-on. Every figure here comes from Yesoul&rsquo;s product
+          page, help-centre specification sheet, policy pages and user manual, or an Amazon listing, checked on
+          7 December 2026.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this review">
+          <h2>In this review</h2>
+          <ol>
+            <li><a href="#short-answer">Yesoul T5 Plus: The Short Answer</a></li>
+            <li><a href="#t5-vs-t5-plus">Yesoul T5 or T5 Plus: Is There a Plain T5?</a></li>
+            <li><a href="#specifications">Yesoul T5 Plus Specifications</a></li>
+            <li><a href="#incline-speed">30% Incline: What the Manual Says About Speed at Steep Grades</a></li>
+            <li><a href="#motor">Yesoul T5 Plus Motor: 4.5 HP Peak and 2.0 HP Continuous</a></li>
+            <li><a href="#screen">The Screen: Wired Mirroring, Phone Compatibility and HDMI</a></li>
+            <li><a href="#zone-2">ZoneFinder, ZoneSync and Heart-Rate Devices</a></li>
+            <li><a href="#membership">Does the Yesoul T5 Plus Need a Subscription? Membership Prices</a></li>
+            <li><a href="#price">Yesoul T5 Plus Price, Offers and Where to Buy</a></li>
+            <li><a href="#warranty-returns">Warranty, 30-Day Returns and Delivery</a></li>
+            <li><a href="#space-power">Space, Ceiling Height, Power and Assembly</a></li>
+            <li><a href="#vs-t3s-plus">Yesoul T5 Plus vs T3S Plus</a></li>
+            <li><a href="#vs-others">T5 Plus vs T5 Max, Sole F80 and NordicTrack X24</a></li>
+            <li><a href="#reviews-consumer-reports">Yesoul T5 Plus Reviews: Has Consumer Reports Rated It?</a></li>
+            <li><a href="#maintenance">Maintenance and Error Codes From the T5 Plus Manual</a></li>
+            <li><a href="#who-should-buy">Who Should Buy the Yesoul T5 Plus</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>Yesoul T5 Plus: The Short Answer</h2>
+<p>
+            <strong>The Yesoul T5 Plus is worth a look if you mainly want steep incline walking on a full-size deck,
+            you already have a phone or tablet whose screen you are happy to plug in, and you do not want a subscription
+            tied to the treadmill.</strong> At $1,399.99 it costs $200 less than the T5 Max for the same motor, deck,
+            incline and warranty; what it lacks is a touchscreen with its own apps. It is a weaker buy for runners who want
+            to sprint uphill, because Yesoul&rsquo;s manual limits speed at steep grades, and for anyone who needs years of
+            independent reviews before spending this much.
+          </p>
+          <ul>
+            <li><strong>Price:</strong> $1,399.99 at Yesoul, 7 December 2026, with a free heart-rate chest strap and a $50 gift card offer to 31 December. Not on Amazon that day.</li>
+            <li><strong>Key figures:</strong> 20 x 60 in. deck, 0.5–12.4 mph, 0–30% incline in 1% steps, 4.5 HP peak and 2.0 HP continuous, 350 lb, 221.6 lb.</li>
+            <li><strong>Warranty and trial:</strong> 5 years frame, 3 years motor, 12 months parts and labour; 30-day change-of-mind return for a $300 fee.</li>
+            <li><strong>For:</strong> incline walkers, Zone 2 trainers and heavier users up to 350 lb who will stream from their own device.</li>
+            <li><strong>Not for:</strong> uphill runners, buyers on Amazon or a marketplace (the warranty excludes them), or rooms without a suitable dedicated outlet.</li>
+          </ul>
+          <p>
+            This page goes deeper on the T5 Plus alone. For the whole range, the T3S Plus and the trial terms side by side,
+            see our full <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul treadmill</a> review; for
+            fixes and error codes, our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul troubleshooting guide</a>.
+          </p>
+        </div>
+
+        <div id="t5-vs-t5-plus" class="scroll-mt-24">
+          <h2>Yesoul T5 or T5 Plus: Is There a Plain T5?</h2>
+<p>
+            <strong>No. In Yesoul&rsquo;s US store on 7 December 2026, &ldquo;T5&rdquo; is the name of the series, not a
+            model.</strong> The store listed three T5 treadmills, the T5 Plus, T5 Max and T5 Ultra, and no machine called
+            simply the T5. When Yesoul&rsquo;s own pages say &ldquo;T5&rdquo;, as in &ldquo;Does the T5 Series fold?&rdquo;
+            or &ldquo;T5 is rated for 2.0 HP continuous power&rdquo;, they mean all three. So a search for the
+            &ldquo;Yesoul T5 treadmill&rdquo; is, in practice, a search for one of these three, and the T5 Plus is the
+            entry point.
+          </p>
+          <p>
+            All three went on sale in Yesoul&rsquo;s US store in June 2026. They share the same frame, deck, motor, speed
+            range, 30% maximum incline, 350 lb limit and warranty. The differences are the screen and two extras:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model (Yesoul, 7 Dec 2026)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price (stated price)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it adds</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5 Plus</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,399.99 ($1,899.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The base model: 21.5 in. swivel screen with wired phone mirroring, 0–30% incline</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5 Max</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,599.99 ($2,099.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Touchscreen, built-in streaming apps, wireless mirroring and AirPlay, a 4MP camera with a privacy shutter</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5 Ultra</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,799.99 ($2,299.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">As the Max, plus a -3% decline and an adjustable built-in fan</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Yesoul&rsquo;s own help-centre comparison, updated 26 November 2026, calls the T5 Plus the &ldquo;best value
+            choice&rdquo; and lists its considerations plainly: wired mirroring only, no camera and no built-in streaming apps.
+            The same comparison notes one thing the Plus has that the others do not: external device connectivity. The
+            manual shows an HDMI port on the back of the T5 Plus display, which is how the phone cable connects.
+          </p>
+        </div>
+
+        <div id="specifications" class="scroll-mt-24">
+          <h2>Yesoul T5 Plus Specifications</h2>
+<p>
+            From Yesoul&rsquo;s T5 Plus product page, its help-centre specification sheet (updated 3 December 2026) and the
+            T5 Plus user manual, all read on 7 December 2026. Where two Yesoul sources differ slightly, both figures are given.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Specification</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Yesoul T5 Plus</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running surface</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in. (spec sheet: 20.1 x 60 in., 510 x 1524 mm)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–12.4 mph (0.8–20 km/h); 0.1 mph steps on the knob</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–30% automatic, in 1% steps; no decline</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Quick keys</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed 3, 6, 9 mph; incline 10, 20, 30%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brushless; 4.5 HP peak, 2.0 HP continuous (product page FAQ)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rated power</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1500 W; 110 V AC, 60 Hz (US)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cushioning</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&ldquo;Zero-Gravity&rdquo; deck: 4 layers, 8 cushioning points, silicone-column shock absorption</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Deck (step-up) height</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.02 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Size in use (L x W x H)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">72.05 x 33.46 x 70.71 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Size folded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40.75 x 33.46 x 70.71 in.; manual vertical fold with hydraulic soft-drop</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">221.6 lb net; 261.2 lb boxed; box 71.26 x 36.61 x 16.14 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Display</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.5 in. 1080p swivel screen (&plusmn;180&deg;), not touch; wired phone mirroring</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Audio</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.1-channel audio with built-in subwoofer (product page)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Connectivity</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth 5.0 for headphones and heart-rate straps; NFC tag for the app</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">App sync</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">YESOUL FITNESS app; data sync with Apple Health, WHOOP and Strava (spec sheet)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Other</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bottle holder, tablet holder, removable side handrails, transport wheels, 5 user profiles, 6.6 ft power cord</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frame 5 years, motor 3 years, parts 12 months, labour 12 months</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The 60-inch length is the figure that separates the T5 Plus from Yesoul&rsquo;s compact T3S line: it is the
+            length most running guides recommend, as our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a> explains.
+            The 20-inch width is standard for home treadmills, not wide. The 11.02-inch deck height is high, which matters for
+            anyone who finds stepping up hard and for low ceilings, covered below.
+          </p>
+        </div>
+
+        <div id="incline-speed" class="scroll-mt-24">
+          <h2>30% Incline: What the Manual Says About Speed at Steep Grades</h2>
+<p>
+            <strong>You cannot run at 30% on the T5 Plus.</strong> This is the most useful detail in the T5 Plus user manual
+            and it is not on the product page. The manual sets a maximum speed for each band of incline:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline (T5 Plus manual)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Maximum speed</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pace at that speed</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Angle</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.4 mph (20 km/h)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 4:50 per mile</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 8.5&deg;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16–25%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6 mph (9.7 km/h)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:00 per mile</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 14.0&deg;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">26–30%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.7 mph (6 km/h)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 16:13 per mile</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 16.7&deg;</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Pace and angle are our arithmetic from Yesoul&rsquo;s figures; our guide to <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">treadmill incline percent vs degrees</a> shows the conversion. In practice the limits matter less than they first seem. A 30% grade at 3.7 mph is a very
+            hard walk for most people, and the T5 Plus is marketed around exactly that: raising your heart rate with grade
+            rather than speed. Up to 15% you have the full speed range, which covers ordinary hill running and the <a href="/12-3-30-treadmill-workout/" class="text-[#0F62FE] font-medium">12-3-30 workout</a> with room to spare.
+            Where the cap bites is steep running intervals: a 20% hill repeat cannot go faster than 6 mph.
+          </p>
+          <p>
+            Two more manual notes about the incline system. After the treadmill is switched off and on again, the deck
+            returns to 0%. And moving repeatedly between minimum and maximum incline may trigger the incline motor&rsquo;s
+            over-temperature protection; the manual says to switch off and let it cool for 20 minutes. Set your grade and
+            hold it, rather than running the deck from 0 to 30% and back again and again.
+          </p>
+          <p>
+            For context, most home treadmills stop at 12 to 15%, so 30% is rare. Our list of <a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium">treadmills with the highest incline</a> shows where it sits, and our <a href="/incline-trainer-vs-treadmill/" class="text-[#0F62FE] font-medium">incline trainer vs treadmill</a> guide explains how a 30% machine differs from both.
+          </p>
+        </div>
+
+        <div id="motor" class="scroll-mt-24">
+          <h2>Yesoul T5 Plus Motor: 4.5 HP Peak and 2.0 HP Continuous</h2>
+<p>
+            Yesoul&rsquo;s spec tables give the T5 Plus motor as &ldquo;4.5 HP peak brushless&rdquo;. The figure that tells
+            you more is lower down the product page, in the FAQ: &ldquo;T5 is rated for 2.0 HP continuous power&rdquo;, with
+            4.5 HP peak &ldquo;for when your training calls for faster work.&rdquo; The manual adds a rated power of 1500 W.
+          </p>
+          <ul>
+            <li><strong>Continuous horsepower (CHP)</strong> is what a motor can sustain, and it is the comparable number.
+            Peak figures are higher and less meaningful. Many budget treadmills print only a peak figure, so Yesoul
+            publishing both is a point in its favour.</li>
+            <li><strong>2.0 CHP is modest for a 60-inch running treadmill.</strong> Mainstream running treadmills at
+            $1,000 to $2,000 typically quote 3 CHP or more. The Sole F80, for example, lists a 3.25 HP motor on Sole&rsquo;s
+            site. For walking at steep grades, which is the T5 Plus&rsquo;s main job, 2.0 CHP is more relevant than it would
+            be for sustained fast running, because walking speeds put less demand on the motor than running at 10 mph.</li>
+            <li><strong>Brushless</strong> motors have no brushes to wear and tend to run quieter, which Yesoul highlights.
+            The motor carries a three-year warranty, shorter than the lifetime motor cover some established brands give.</li>
+          </ul>
+          <p>
+            Our <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a> sets out how much continuous power different users need. If you are heavy and plan to run often, the 2.0 CHP
+            rating and three-year motor cover are the two figures to weigh against a 3 CHP machine with longer cover.
+          </p>
+        </div>
+
+        <div id="screen" class="scroll-mt-24">
+          <h2>The Screen: Wired Mirroring, Phone Compatibility and HDMI</h2>
+<p>
+            The T5 Plus screen is a 21.5-inch, 1080p display that swivels up to 180 degrees either way, so you can turn it
+            for floor workouts. It is <strong>not a touchscreen and runs no apps itself</strong>. It shows what a connected
+            device sends it. That is the whole difference from the $200-dearer T5 Max.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How you get content on it</h3>
+          <ul>
+            <li><strong>Phone by cable.</strong> The manual describes plugging the treadmill&rsquo;s screen-casting cable
+            into your phone; mirroring starts immediately. You first register the treadmill in the free YESOUL FITNESS app
+            (by QR code or by tapping the NFC tag on the treadmill), which Yesoul&rsquo;s screen calls &ldquo;activate and
+            unlock screen casting&rdquo;.</li>
+            <li><strong>Which phones work.</strong> The phone must output video over USB-C (DisplayPort). Yesoul&rsquo;s
+            product page says direct wired mirroring is not supported on the iPhone Air, iPhone 16e or iPhone 17e, or on
+            Android phones without DisplayPort output. Its help-centre sheet lists USB-C iPhone 15 and later and Android
+            devices with USB-C as compatible. Older Lightning iPhones are not on that list.</li>
+            <li><strong>Some apps block it.</strong> Yesoul warns that some apps restrict video playback over a wired
+            connection because of their content protection, even when the connection works.</li>
+            <li><strong>Other devices.</strong> The manual&rsquo;s FAQ covers iPads with USB-C and a Google TV device
+            connected through an HDMI to USB-C adapter, and the display lists an HDMI 1.4 audio and video input. Yesoul
+            says a third-party streaming device is a separate setup with its own requirements.</li>
+          </ul>
+          <p>
+            Check your phone before you order. A buyer with an incompatible phone gets a large screen that stays dark, and
+            the fix is a different phone, a tablet or the T5 Max. If you want to watch streaming services without a cable,
+            our <a href="/best-treadmills-with-netflix/" class="text-[#0F62FE] font-medium">treadmills with Netflix</a> and <a href="/best-treadmills-with-screens/" class="text-[#0F62FE] font-medium">treadmills with screens</a> guides
+            cover machines with built-in apps.
+          </p>
+        </div>
+
+        <div id="zone-2" class="scroll-mt-24">
+          <h2>ZoneFinder, ZoneSync and Heart-Rate Devices</h2>
+<p>
+            Yesoul sells the T5 series on Zone 2 training, and the two named features are standard on the T5 Plus:
+          </p>
+          <ul>
+            <li><strong>ZoneFinder</strong> estimates a personal Zone 2 heart-rate range. Yesoul says it starts from your
+            profile (age, weight, fitness level, resting heart rate) and refines the range from your heart rate, effort and
+            performance as you train, rather than relying on an age formula. You can also import an existing range from
+            Apple Health or Health Connect, enter one yourself, or take an on-treadmill Cardio Fitness Test.</li>
+            <li><strong>ZoneSync</strong> adjusts the belt speed from your live heart rate to keep you inside that range.
+            Yesoul is explicit that it <em>adjusts speed only</em>: you choose the incline yourself. It is optional; you
+            can turn it off and control speed and incline by hand.</li>
+          </ul>
+          <p>
+            Both need a live heart-rate source. Yesoul lists Apple Watch, compatible Garmin, Polar, Wahoo, COROS and WHOOP
+            devices, and its own chest strap, which was included free with every T5 on 7 December 2026 (Yesoul values it at
+            $99.99). A chest strap is generally steadier than a wrist sensor for this kind of control, as our guide to <a href="/chest-strap-vs-wrist-heart-rate/" class="text-[#0F62FE] font-medium">chest straps vs wrist heart rate</a> explains. Every T5 supports five separate user profiles, each with its own Zone 2 baseline and history.
+          </p>
+          <p>
+            A caution worth keeping in mind: Yesoul describes ZoneFinder as a fitness reference, not a medical assessment,
+            and the T5 Plus manual says on-screen heart-rate readings are for reference only. If you have a heart condition,
+            take medication that affects heart rate, or are returning to exercise after illness, ask your doctor what range
+            to train in rather than relying on any treadmill&rsquo;s estimate. Our guide to <a href="/zone-2-training-on-a-treadmill/" class="text-[#0F62FE] font-medium">Zone 2 training on a treadmill</a> explains the method, and our <a href="/treadmill-heart-rate-zones/" class="text-[#0F62FE] font-medium">heart-rate zones guide</a> how the zones are set.
+          </p>
+        </div>
+
+        <div id="membership" class="scroll-mt-24">
+          <h2>Does the Yesoul T5 Plus Need a Subscription? Membership Prices</h2>
+<p>
+            <strong>No membership is required to use the T5 Plus.</strong> Yesoul&rsquo;s product page advertises
+            &ldquo;No Forced Subscription&rdquo;, the YESOUL FITNESS app account you register is free, and wired mirroring
+            costs nothing. Yesoul does sell an optional app membership. Its help centre (&ldquo;YESOUL App Membership &ndash;
+            Complete Guide&rdquo;, updated 23 October 2026) gives these prices:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">YESOUL App membership</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Monthly</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Annual</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Who it covers</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Individual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$12.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$69.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The account owner only</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Family</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$18.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$109.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 main account + up to 4 sub-accounts</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Yesoul says membership unlocks live classes, on-demand classes and scenic &ldquo;world view&rdquo; sessions,
+            and can be bought as a one-off period or as an auto-renewing subscription; cancel before the renewal date if you
+            do not want it to roll over. Yesoul&rsquo;s pages do not say that ZoneFinder or ZoneSync sit behind the
+            membership, but they do not spell out exactly which T5 features are free either, so if a particular class or
+            program matters to you, ask Yesoul before buying. We did not find a lifetime plan listed in Yesoul&rsquo;s help
+            centre on 7 December 2026.
+          </p>
+          <p>
+            Compared with the brands built around a subscription, the annual figure is low: our analysis of <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">whether iFIT is worth it</a> covers the cost of
+            that model over several years, and our list of <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">treadmills without subscriptions</a> shows the alternatives.
+          </p>
+        </div>
+
+        <div id="price" class="scroll-mt-24">
+          <h2>Yesoul T5 Plus Price, Offers and Where to Buy</h2>
+<p>
+            <strong>On 7 December 2026 Yesoul&rsquo;s US store listed the T5 Plus at $1,399.99 against a stated
+            $1,899.99.</strong> That is the same price we recorded there on 5 and 29 November, so the &ldquo;$500 off&rdquo;
+            is the gap to a stated price, not a new cut. What changes month to month is the extras.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Date (Yesoul US store)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">T5 Plus price</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Extras shown</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 Nov 2026</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&ndash;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">29 Nov 2026</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free heart-rate chest strap</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7 Dec 2026</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,399.99 ($1,899.99 stated)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free chest strap; $50 gift card with code GIFT50 (4&ndash;31 Dec)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Yesoul&rsquo;s holiday offer terms say the $50 gift card applies to any individual T5 treadmill, one per order,
+            and cannot be combined with its other holiday offers; the $100-off code on the T3S Plus and bikes excludes T5
+            products. Two price-protection policies also apply to direct orders: a 60-day price protection on the T5 (if
+            Yesoul&rsquo;s price drops within 60 days of your order, you can claim the difference), and a Black Friday policy
+            covering yesoulfitness.com purchases from 5 November 2026 to 3 January 2027. Neither covers other retailers.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Is the Yesoul T5 Plus on Amazon?</h3>
+          <p>
+            Not on 7 December 2026. Amazon searches for the Yesoul T5 Plus and Yesoul treadmills returned the T3S Plus and
+            other brands, but no T5. That matters for more than convenience: Yesoul&rsquo;s T5 warranty policy says products
+            bought through third-party marketplaces, unauthorised resellers or second-hand sellers are not covered. If you
+            see a T5 Plus offered on a marketplace, assume it carries no Yesoul warranty unless Yesoul confirms otherwise.
+            The product cards on this page are the closest machines that are sold on Amazon.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Bundles</h3>
+          <p>
+            Yesoul&rsquo;s store listed T5 Plus bundles on 7 December: with the T3S Plus treadmill for $2,099.98, with the
+            G1M Plus bike or the R1M Plus rower for $1,799.98, and with the G1M Max bike or J1M Plus recumbent bike for
+            $1,899.98. The T5 Plus and T3S Plus pair costs $100 less than the two bought separately ($1,399.99 + $799.99).
+            Bundles only make sense if you were going to buy the second machine anyway. For how this price compares with the
+            market, see our <a href="/treadmills-under-1500/" class="text-[#0F62FE] font-medium">treadmills under $1,500</a>.
+          </p>
+        </div>
+
+        <div id="warranty-returns" class="scroll-mt-24">
+          <h2>Warranty, 30-Day Returns and Delivery</h2>
+<div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Term (Yesoul T5 policy, 7 Dec 2026)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it says</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frame / motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 years / 3 years</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Parts (console, belt, deck, display, electronics) / labour</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 months / 12 months</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Who is covered</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Residential indoor use, with proof of purchase and serial number; not marketplace, unauthorised reseller or second-hand purchases. The manual&rsquo;s warranty card adds that cover is for the original purchaser and is not transferable.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Change-of-mind return</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Request within 30 days of delivery; $300 return shipping fee; original box, internal packaging and all parts; normal use allowed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not refunded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Paid shipping, delivery and installation fees</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cancel within 24 hours of ordering</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free, even if already shipped</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Quality fault</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Return shipping covered, no restocking fee, once Yesoul&rsquo;s technical team confirms</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free standard delivery to the first sheltered place, no stairs, no assembly; white glove $299.99 per machine</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Missed delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$195 redelivery fee</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Damaged on arrival</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Report within 2 days with photos or video</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The five-year frame and three-year motor terms are long for a $1,400 treadmill from a young line, and far longer
+            than the T3S Plus&rsquo;s 12 months. Parts and labour at 12 months are ordinary; Horizon, for example, gives five years
+            of parts and two of labour on its 7.4 AT. Service starts with Yesoul&rsquo;s remote diagnosis and approval; on-site
+            repair is available across the United States excluding remote areas and islands. The online policy says Yesoul
+            covers approved parts and shipping for a confirmed defect, while the warranty card in the September 2026 manual
+            mentions a minimum handling charge for replacement parts and a possible on-site call-out charge. Save a copy of
+            the online policy with your order in case the two are ever read differently.
+          </p>
+          <p>
+            <strong>Keep the box.</strong> Yesoul requires the original packaging for every approved return, including a
+            quality-related one, because carriers will not take the treadmill without it. At 71 by 37 by 16 inches it is
+            bulky, but it is your return ticket for 30 days. Our guides to <a href="/treadmill-return-policies/" class="text-[#0F62FE] font-medium">treadmill return policies</a> and the <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> explain how
+            these terms compare.
+          </p>
+        </div>
+
+        <div id="space-power" class="scroll-mt-24">
+          <h2>Space, Ceiling Height, Power and Assembly</h2>
+<p>
+            <strong>Floor space.</strong> In use the T5 Plus is 72.05 inches long and 33.46 inches wide, about 16.7 square
+            feet; folded upright it shrinks to 40.75 by 33.46 inches, about 9.5 square feet, which matches Yesoul&rsquo;s
+            &ldquo;folds to about 10 sq ft&rdquo;. It stands 70.71 inches tall either way. The manual asks for a minimum
+            exercise area of 79 by 39 inches, at least 79 inches (2 m) clear behind the deck and 24 inches (60 cm) on each
+            side.
+          </p>
+          <p>
+            <strong>Ceiling.</strong> The 11.02-inch deck height adds to your own height, and the front of the deck rises
+            further at 30%. A 6 ft user standing on the deck at 0% has the top of their head about 83 inches off the floor
+            before any bounce in their stride. Measure first; our list of <a href="/best-treadmills-for-low-ceilings/" class="text-[#0F62FE] font-medium">treadmills for low ceilings</a> and our <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">treadmill space guide</a> show how to work it out.
+          </p>
+          <p>
+            <strong>Power.</strong> The manual gives a rated power of 1500 W on 110 V and asks for a dedicated, properly
+            grounded outlet that is not shared with other appliances, with no extension cord or plug adapter. Its installation
+            section also states that the 110 V version requires a circuit breaker and outlet circuit rated at least 32 A. That
+            is higher than a typical 15 or 20 A household circuit, so before delivery ask Yesoul to confirm the requirement
+            for your home and have an electrician check the circuit. Yesoul&rsquo;s help centre has a T5 article on tripped
+            breakers, and our guide to a <a href="/treadmill-trips-breaker/" class="text-[#0F62FE] font-medium">treadmill tripping the breaker</a> covers circuits and GFCI outlets generally.
+          </p>
+          <p>
+            <strong>Assembly and moving.</strong> Yesoul says the T5 arrives about 80% assembled, with tools and a video, and
+            takes about 60 minutes; white-glove assembly is $299.99. One hands-on review of the T5 Max reported about an hour
+            and a half. The manual says the treadmill should be unplugged and the incline at its lowest before folding, and
+            that it should not be moved by one person: at 221.6 lb, get a second adult. Our <a href="/how-to-move-a-treadmill/" class="text-[#0F62FE] font-medium">how to move a treadmill</a> guide covers
+            the rest. The manual also says the T5 Plus is not for anyone under 16.
+          </p>
+        </div>
+
+        <div id="vs-t3s-plus" class="scroll-mt-24">
+          <h2>Yesoul T5 Plus vs T3S Plus</h2>
+<p>
+            The T3S Plus is the Yesoul most people find first, because it is sold on Amazon and costs $600 less. It is a
+            different class of machine. Both figures columns come from Yesoul&rsquo;s own specification tables, read on
+            7 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4"></th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">T5 Plus</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">T3S Plus</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price, 7 Dec 2026</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,399.99 at Yesoul; not on Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.99 at Yesoul and on Amazon</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running surface</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.7 x 45.3 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–12.4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.62–8.7 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–30%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–10%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.5 HP peak, 2.0 HP continuous</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP peak; no continuous figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Net weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">221.6 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">123.9 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folded (L x W x H)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40.75 x 33.46 x 70.71 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">34.45 x 29.33 x 56.73 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Screen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.5 in. 1080p swivel, wired mirroring</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.5 in. 1080p swivel, wired mirroring</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heart-rate features</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ZoneFinder, ZoneSync; chest strap free</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Third-party apps listed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apple Health, WHOOP, Strava data sync</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Zwift and Kinomap over Bluetooth</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 yr frame, 3 yr motor, 12 mo parts and labour</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12-month limited</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Trial</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 days; $300 change-of-mind fee</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14 days; return shipping plus $100 restocking fee</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Pick the T5 Plus</strong> if you will run at all, are over 300 lb, want more than 10% incline, or value a
+            longer warranty. <strong>Pick the T3S Plus</strong> if you walk, want the same size screen for less, have less
+            room or a lower ceiling, and want to buy on Amazon. One point in the T3S Plus&rsquo;s favour: Yesoul lists Zwift
+            and Kinomap pairing for it, and does not list either for the T5 Plus. The cards below show the T3S Plus and the
+            closest steep-incline treadmill we found on Amazon, since the T5 Plus itself is not sold there.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="vs-others" class="scroll-mt-24">
+          <h2>T5 Plus vs T5 Max, Sole F80 and NordicTrack X24</h2>
+<p>
+            Three comparisons come up most often in searches for this treadmill.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">T5 Plus vs T5 Max</h3>
+          <p>
+            Same treadmill, different screen. The Max&rsquo;s extra $200 buys a touchscreen with built-in streaming apps
+            (Yesoul names Netflix, Prime Video, Disney+, HBO Max, Spotify and YouTube), wireless mirroring and AirPlay, and a
+            4MP camera with a physical shutter. Motor, deck, incline, speed limits, weight and warranty are identical. Buy the
+            Plus if you already watch on a compatible phone or tablet; buy the Max if your phone cannot mirror by cable, if an
+            app you use blocks wired playback, or if you simply want to walk up and tap the screen.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">T5 Plus vs Sole F80</h3>
+          <p>
+            Sole&rsquo;s own site listed the F80 at $1,499.99 on 7 December 2026, with a 20 x 60-inch deck, a 3.25 HP motor,
+            0.5 to 12 mph, 15 incline levels, a 350 lb limit, a 10.1-inch touchscreen, a crossflow fan and a lifetime frame
+            warranty. The choice is clear-cut: the Sole is the conventional running treadmill with a stronger motor rating and
+            a long-established brand behind it; the T5 Plus doubles the incline, adds a much larger screen and the Zone 2
+            features, for about $100 less. Runners should lean Sole; steep walkers, Yesoul. Our <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium">Sole F80 review</a> has the detail.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">T5 vs NordicTrack X24</h3>
+          <p>
+            Yesoul&rsquo;s own comparison on the T5 page sets the T5 Ultra against the NordicTrack X24, listing the X24 at
+            $2,999 with a 40% incline, -6% decline and a 24-inch touchscreen, and noting that NordicTrack&rsquo;s heart-rate
+            adjustment needs iFIT. Treat a maker&rsquo;s comparison with care, but the broad picture holds: the X24 is the
+            steeper, dearer, subscription-led incline trainer; the T5 Plus is the cheaper, folding, subscription-optional
+            route to steep walking. Our <a href="/nordictrack-x24-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack X24 review</a> and <a href="/best-incline-trainers/" class="text-[#0F62FE] font-medium">best incline trainers</a> cover the
+            alternatives.
+          </p>
+        </div>
+
+        <div id="reviews-consumer-reports" class="scroll-mt-24">
+          <h2>Yesoul T5 Plus Reviews: Has Consumer Reports Rated It?</h2>
+<p>
+            <strong>Not as of 7 December 2026.</strong> A search of Consumer Reports&rsquo; site for &ldquo;Yesoul T5&rdquo;
+            that day returned no results, and the only Yesoul treadmill in CR&rsquo;s treadmill ratings was the T3S Plus,
+            filed under budget folding treadmills, with its overall score shown to members only. We have not seen that score
+            and will not guess at it. So anyone searching for &ldquo;Yesoul treadmill reviews Consumer Reports&rdquo; should
+            know that the CR page is for the cheaper T3S Plus, not the T5 Plus.
+          </p>
+          <p>Here is what else exists, and how independent each source is:</p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it is</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">How independent</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Consumer Reports</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No T5 page found, 7 Dec 2026; T3S Plus rated (members only)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Independent lab testing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yesoul&rsquo;s T5 Plus page</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">426 customer reviews, plus &ldquo;early access&rdquo; testimonials</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Collected and displayed by Yesoul</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Creator videos linked by Yesoul</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unbox Therapy (T5), Live Lean TV (T5 Max, two weeks), and others</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Featured by Yesoul; Live Lean TV says Yesoul supplied the machine free</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rival brands&rsquo; blogs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spec and price comparisons</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Written by competitors</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            We found no lab test or long-term owner study of the T5 Plus from an independent outlet. That is normal for a line
+            launched in June 2026, and it does not make the machine bad; it means the 30-day trial and the five-year frame and
+            three-year motor warranty are doing the job independent reviews usually do. The most practical points from the
+            hands-on account of the closely related T5 Max, summarised in our <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul treadmill review</a>, were that the
+            handrail speed and incline controls can be knocked by accident and that assembly took longer than Yesoul&rsquo;s
+            estimate. For a steep-incline treadmill with years of independent reviews behind it, look at our <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium">best incline treadmills</a>.
+          </p>
+        </div>
+
+        <div id="maintenance" class="scroll-mt-24">
+          <h2>Maintenance and Error Codes From the T5 Plus Manual</h2>
+<p>
+            Yesoul&rsquo;s manual sets a lubrication schedule by weekly use, with silicone lubricant supplied in the box, and
+            warns that more lubricant is not better:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Weekly use</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Lubricate the deck</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Under 3 hours</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every 5 months</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 to 7 hours</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every 2 months</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Over 7 hours</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every month</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Check first: lift the belt and touch the deck under its centre; if lubricant transfers to your fingers, it does
+            not need more. Yesoul&rsquo;s maintenance guide also covers removing dust from the T5 Plus motor compartment and
+            looking after the incline (elevation) rod. Belt tension and tracking are adjusted with the supplied 6 mm hex key
+            in half-turn steps, and the manual notes that belt-tracking adjustment is not covered by the warranty, so check the
+            belt is centred regularly. Our <a href="/treadmill-belt-lubrication/" class="text-[#0F62FE] font-medium">belt lubrication guide</a> covers the technique.
+          </p>
+          <p>The manual lists these drive-system codes, among others; the general advice is to disconnect power, restart, and call Yesoul if the code stays:</p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Code</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Meaning (manual)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">First step in the manual</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E02 / E03</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Overvoltage / undervoltage</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check the supply voltage and that the plug and cord are not loose</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E11</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Overload</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Restart; check nothing is stuck and the deck is lubricated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E14</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Over temperature</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Resume once the motor has cooled</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E18 / E19</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline calibration / adjustment error</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check the incline wire, restart and recalibrate</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E98</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Safety lock abnormality</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check the safety key is fully inserted</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Communication abnormality</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lower control signal lost; contact support</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Do not open the motor cover or electrics yourself: Yesoul&rsquo;s warranty is void after unauthorised repair or
+            disassembly. Our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul troubleshooting guide</a> covers the T3S Plus and walking-pad codes.
+          </p>
+        </div>
+
+        <div id="who-should-buy" class="scroll-mt-24">
+          <h2>Who Should Buy the Yesoul T5 Plus</h2>
+<p><strong>Buy it if:</strong></p>
+          <ul>
+            <li>Your main workout is incline walking and you want more than the usual 15%.</li>
+            <li>You like the idea of a treadmill that holds you in Zone 2 by adjusting speed from your heart rate.</li>
+            <li>You already watch or train on a USB-C phone or tablet that can output video by cable.</li>
+            <li>You weigh up to 350 lb, or share the machine, and want a 60-inch deck that also takes running on the flat.</li>
+            <li>You will buy direct from Yesoul and use the 30-day trial properly.</li>
+          </ul>
+          <p><strong>Choose something else if:</strong></p>
+          <ul>
+            <li>You want to run hard up steep hills: the manual caps speed at 6 mph above 15%.</li>
+            <li>You want apps on the screen itself: the <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">T5 Max</a> does that for $200 more.</li>
+            <li>You mostly run on the flat and want the strongest motor and longest cover for the money: see our <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium">best treadmill brands</a>.</li>
+            <li>You want to buy on Amazon, or second-hand: the T5 warranty excludes both.</li>
+            <li>You only walk and have limited space: the T3S Plus, or a machine from our <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium">auto-incline treadmills</a> guide, will cost less.</li>
+          </ul>
+          <p>
+            Heavier users should also read our <a href="/best-treadmills-for-heavy-people/" class="text-[#0F62FE] font-medium">treadmills for heavy people</a>:
+            the T5 Plus&rsquo;s 350 lb limit is good, but its 2.0 HP continuous motor is less than many machines rated for
+            the same weight.
+          </p>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Buying a Yesoul T5 Plus? Avoid These 4 Mistakes</h2>
+          <p>Most of these come from treating the T5 Plus like an ordinary running treadmill or an ordinary online purchase.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Buying it from a marketplace</h3>
+              <p>Yesoul’s T5 warranty excludes third-party marketplace, unauthorised reseller and second-hand purchases, and the trial and price protection apply only to yesoulfitness.com orders. Buy direct.</p>
+            </li>
+            <li>
+              <h3>Planning to run up 30% hills</h3>
+              <p>The manual limits speed to 6 mph above 15% and 3.7 mph above 25%. If steep running intervals are the point, the T5 Plus is the wrong machine.</p>
+            </li>
+            <li>
+              <h3>Not checking the phone</h3>
+              <p>The screen needs a cable connection from a phone that outputs video over USB-C. Yesoul lists the iPhone Air, 16e and 17e and Android phones without DisplayPort as unsupported. Check yours, or buy the T5 Max.</p>
+            </li>
+            <li>
+              <h3>Ignoring the outlet</h3>
+              <p>The manual asks for a dedicated, grounded outlet with no extension cord, and states a 32 A circuit rating for the 110 V version. Confirm the requirement with Yesoul and an electrician before delivery day.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Our verdict</h2>
+          <p>
+            <strong class="text-white">The Yesoul T5 Plus is a strong-value steep-incline walking treadmill</strong>: a
+            60-inch deck, a 30% grade, heart-rate speed control and a five-year frame warranty for $1,399.99 at Yesoul on
+            7 December 2026, with no subscription required. The cheapest T5 does everything the dearer ones do on the belt;
+            it only lacks their touchscreen.
+          </p>
+          <p>
+            Know its limits before you order: speed is capped at 6 mph above 15% incline, the motor is 2.0 HP continuous,
+            the screen needs a compatible phone and a cable, and Consumer Reports had not rated it by 7 December. Buy direct,
+            keep the box for 30 days, and read our <a href="/yesoul-treadmills/" class="text-[#5AA9FF] font-bold no-underline">Yesoul treadmill review</a> for the rest of the range.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/yesoul-treadmills/">Yesoul Treadmill Review: T3S Plus and T5</a></li>
+            <li><a href="/yesoul-treadmill-troubleshooting/">Yesoul Treadmill Troubleshooting</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Is there a Yesoul T5, or only the T5 Plus?</h3></summary>
+            <p class="faq-a">
+              In Yesoul's US store on 7 December 2026, T5 was the series name. The three models were the T5 Plus ($1,399.99), T5 Max ($1,599.99) and T5 Ultra ($1,799.99). There was no model sold simply as the T5.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Has Consumer Reports reviewed the Yesoul T5 Plus?</h3></summary>
+            <p class="faq-a">
+              Not as of 7 December 2026: a search of Consumer Reports for "Yesoul T5" returned no results. CR's ratings include the cheaper Yesoul T3S Plus under budget folding treadmills, but its score is for members only.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the Yesoul T5 Plus use paid programming or a subscription?</h3></summary>
+            <p class="faq-a">
+              No subscription is required; Yesoul advertises "No Forced Subscription" and wired mirroring is free. An optional YESOUL app membership adds live and on-demand classes and scenic sessions, at $12.99 a month or $69.99 a year for one person, or $18.99 a month or $109.99 a year for a family.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What motor does the Yesoul T5 Plus have?</h3></summary>
+            <p class="faq-a">
+              A brushless motor rated 4.5 HP peak and 2.0 HP continuous, per Yesoul's product page, with a rated power of 1500 W in the manual. The motor has a three-year warranty.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can you run on the Yesoul T5 Plus at 30% incline?</h3></summary>
+            <p class="faq-a">
+              No. The T5 Plus manual caps speed at 12.4 mph from 0 to 15%, 6 mph from 16 to 25%, and 3.7 mph from 26 to 30%. Steep grades are for walking; running is limited to 15% or less.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much does the Yesoul T5 Plus weigh, and does it fold?</h3></summary>
+            <p class="faq-a">
+              It weighs 221.6 lb (261.2 lb boxed) and folds vertically with a hydraulic soft-drop, to 40.75 x 33.46 x 70.71 inches. Yesoul's manual says not to move it alone.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the difference between the Yesoul T5 Plus and T5 Max?</h3></summary>
+            <p class="faq-a">
+              The treadmill is the same: motor, deck, 30% incline, 12.4 mph, 350 lb and warranty. The T5 Max adds a touchscreen with built-in streaming apps, wireless mirroring and AirPlay, and a camera with a privacy shutter, for $200 more.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Reviews">
+          <h2 class="section-title">More in Reviews</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/reviews/" class="btn-ghost">See all Reviews</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Reviews &amp; Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/yesoul-treadmills/" class="card">
+            <div class="c-kicker">Brand review</div>
+            <div class="c-title">Yesoul Treadmill Review: T3S Plus and T5</div>
+            <p class="c-blurb">The whole Yesoul range, trial terms and Black Friday prices.</p>
+          </a>
+          <a href="/yesoul-treadmill-troubleshooting/" class="card">
+            <div class="c-kicker">Fixes</div>
+            <div class="c-title">Yesoul Treadmill Troubleshooting</div>
+            <p class="c-blurb">Error codes, mirroring problems and belt fixes for Yesoul machines.</p>
+          </a>
+          <a href="/zone-2-training-on-a-treadmill/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">Zone 2 Training on a Treadmill</div>
+            <p class="c-blurb">How to find and hold Zone 2, with or without ZoneSync.</p>
+          </a>
+          <a href="/treadmills-with-the-highest-incline/" class="card">
+            <div class="c-kicker">Incline</div>
+            <div class="c-title">Treadmills With the Highest Incline</div>
+            <p class="c-blurb">Where a 30% grade sits against incline trainers and mainstream models.</p>
+          </a>
+          <a href="/best-incline-trainers/" class="card">
+            <div class="c-kicker">Incline trainers</div>
+            <div class="c-title">Best Incline Trainers</div>
+            <p class="c-blurb">Steep-incline machines with a longer track record.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

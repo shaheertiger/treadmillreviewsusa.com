@@ -360,7 +360,7 @@ export default {
           <p>
             The second thing the table shows is where your money goes. The gap between the F63
             and the F89 is $1,600 on Sole’s sale prices, and all of it buys hardware: a
-            brushless motor rated 3.75 HP rather than 3.0 HP, a 22-inch deck rather than 20 inches,
+            3.75 HP motor rather than 3.0 HP, a 22-inch deck rather than 20 inches,
             a 375 lb rating rather than 325 lb, and a 24-inch touchscreen rather than an LED
             console, per Sole’s pages. None of it buys access you would otherwise rent.
           </p>`,
