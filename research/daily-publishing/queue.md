@@ -29,9 +29,9 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 
 - [x] 2026-11-21 · `life-fitness-f3-treadmill` — Life Fitness F3 Folding Treadmill Review (2026) — "life fitness f3 folding treadmill" 3,600/mo — pillar /life-fitness/
 - [x] 2026-11-21 · `horizon-7-4-at-treadmill` — Horizon 7.4 AT Treadmill Review (2026) — "horizon 7.4 at treadmill" 1,900/mo — siblings /horizon-7-0-at-treadmill/, /horizon-7-8-at-treadmill/
-- [ ] `xterra-tr95h-treadmill` — XTERRA TR95H Hiker Treadmill Review (2026) — "xterra tr95h hiker treadmill" 2,400/mo — pillar /xterra-treadmills/
-- [ ] `what-does-incline-mean-on-a-treadmill` — What Does Incline Mean on a Treadmill? — 4 variants at 140/mo each — sibling /what-is-12-incline-on-a-treadmill/ (check it does not already answer this)
-- [ ] `what-incline-should-i-run-on-a-treadmill` — What Incline Should I Run on a Treadmill? — 140/mo — sibling /what-incline-should-i-walk-on-a-treadmill/
+- [x] `xterra-tr95h-treadmill` — XTERRA TR95H Hiker Treadmill Review (2026) — "xterra tr95h hiker treadmill" 2,400/mo — pillar /xterra-treadmills/
+- [x] `what-does-incline-mean-on-a-treadmill` — What Does Incline Mean on a Treadmill? — 4 variants at 140/mo each — sibling /what-is-12-incline-on-a-treadmill/ (check it does not already answer this)
+- [x] `what-incline-should-i-run-on-a-treadmill` — What Incline Should I Run on a Treadmill? — 140/mo — sibling /what-incline-should-i-walk-on-a-treadmill/
 
 - [x] 2026-11-21 · `how-much-does-a-walking-pad-cost` — How Much Does a Walking Pad Cost? (2026): Prices by Type — /price/ — pillar /how-much-does-a-treadmill-cost/ (live Amazon prices via search.mjs)
 - [x] 2026-11-22 · `walking-pad-not-working` — Walking Pad Not Working? Belt, Remote and Power Fixes (builds on /how-to-lubricate-a-walking-pad/, a top-10 page)
@@ -58,8 +58,8 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 - [x] 2026-11-25 · `treadmill-motor-replacement-cost` — Treadmill Motor Replacement Cost: Parts, Labor, Worth It? — /problems/ — pillar /treadmill-repair-guide/ (check the repair guide does not already answer this search)
 - [x] 2026-11-23 · `weslo-treadmill-troubleshooting` — Weslo Treadmill Troubleshooting: Won't Start, Belt and Speed (picked over Schwinn: Bing shows ~15 Weslo impressions incl. "treadmill weslo cadence older model" 4 imp/1 click vs 3 for Schwinn; steps from a Weslo owner's manual)
 - [x] 2026-11-25 · `schwinn-treadmill-troubleshooting` — Schwinn Treadmill Troubleshooting: Common Faults and Fixes
-- [ ] `what-speed-should-i-run-on-a-treadmill` — What Speed Should I Run on a Treadmill? Beginner to Fast — /training/ — pillar /what-speed-should-i-walk-on-a-treadmill/ (speed pages convert at 21% CTR)
-- [ ] `how-to-clean-a-walking-pad` — How to Clean a Walking Pad: Belt, Deck and Under the Belt
+- [x] `what-speed-should-i-run-on-a-treadmill` — What Speed Should I Run on a Treadmill? Beginner to Fast — /training/ — pillar /what-speed-should-i-walk-on-a-treadmill/ (speed pages convert at 21% CTR)
+- [x] `how-to-clean-a-walking-pad` — How to Clean a Walking Pad: Belt, Deck and Under the Belt
 - [~] skipped 2026-11-26: covered by /treadmill-belt-jerking/ (tagged 'treadmill speed fluctuates') · `treadmill-speed-fluctuating` — Treadmill Speeds Up or Slows Down on Its Own: Causes
 - [~] skipped 2026-11-26: covered by /treadmill-belt-slows-down-when-i-step-on-it/ and /treadmill-belt-jerking/ · `treadmill-belt-sticking` — Treadmill Belt Sticking or Hesitating: Lube, Deck or Motor
 - [x] 2026-11-26 · `treadmill-keeps-beeping` — Why Does My Treadmill Keep Beeping? Causes and Fixes
@@ -128,66 +128,66 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 ### Added 2026-12-03 (refill at 13 open: cost/price and fix pages win, guide/compare WORK; each slug checked unused today against src/pages, article titles/tags/headings/FAQs, frozen-pages.json, queue.md and roundup-queue.md; brand ideas skipped where the brand page already has a cost or troubleshooting H2/FAQ (Yesoul, LIVESTRONG cost, Assault, Star Trac, speed sensor, control board, repair cost); Bing from data/bing-keywords/2026-12-03_bing-api_22acb9.csv unless noted, Vercel from vercel-top-pages/2026-12-02_6d_search-all)
 
 - [x] 2026-12-04 · `treadmill-roller-replacement-cost`
-- [ ] `how-to-reset-a-treadmill` — How to Reset a Treadmill: Breaker, Console and Factory Reset by Brand — /problems/ — link /how-to-reset-nordictrack-treadmill/ (NordicTrack only), the brand troubleshooting pages and frozen /proform-treadmill-troubleshooting/ (link to it, do not edit it) (Bing "where is the manufactures reset button on the nordic track cross trainer" 3, "treadmill is jammed and wont reset and belt.wont run" 2, "how to reset pro form treadmill 430i" 2/1, "nordictrack treadmill reset pin" 1/1; no cross-brand reset page, /treadmill-console-not-working/ has only a short reset H2)
-- [ ] `treadmill-drive-belt-replacement-cost` — Treadmill Drive Belt Replacement Cost (2026): Part and Labor — /price/ — pillar /treadmill-drive-belt/ (no cost H2) and /treadmill-belt-replacement-cost/ (running belt only) (Bing "cost to.replace treadmill drive belt" 1/1, "what happens when your treadmill drive belt worn out" 1/1, "motor drive belt vs running belt treadmilk" 1)
-- [ ] `deerrun-walking-pad-troubleshooting` — DeerRun Walking Pad Troubleshooting: Error Codes, Belt and PitPat App — /problems/ — pillar /deer-run-treadmill/ (Bing keyword research 1 Dec: "deer run walking pad" 360, "deerrun walking pad pros and cons" 160, neither covered; /deer-run-treadmill/ 3 search visitors and has a complaints H2 but no troubleshooting; DeerRun manuals and help pages only)
-- [ ] `how-much-does-a-wellfit-treadmill-cost` — How Much Does a WELLFIT Treadmill Cost? (2026): Pads and Treadmills — /price/ — pillar /wellfit-tm037-treadmill/ (24 distinct WELLFIT queries across the Bing files, incl. "wellfit walking pad scam" 5 imp and "wellfi tm037 reviews" 4 today; the page had 7 search visitors and has no price H2 or FAQ; Amazon today: TM037 Christmas Edition $160, 12% auto-incline pad $300, heavy-duty treadmills $399-$519; pairs with the open /wellfit-walking-pad-troubleshooting/)
-- [ ] `walking-pad-incline-not-working` — Walking Pad Incline Not Working: Lift Motor, Calibration and Fixes — /problems/ — pillar /walking-pad-not-working/ (no incline H2); link frozen /best-walking-pads-with-incline/ (the #1 search landing, 55 visitors) (Bing "40% incline walking pad treadmill actual incline degrees review" 2, "best walking pad with 4 level incline" 1/1; maker manuals only)
-- [ ] `how-much-does-a-deerrun-walking-pad-cost` — How Much Does a DeerRun Walking Pad Cost? (2026): Every Model — /price/ — pillar /deer-run-treadmill/ (Bing keyword research 1 Dec "deer run walking pad" 360 uncovered; no price H2 on the brand page; Amazon today: DeerRun A1 $240, 6% manual-incline pad $119, foldable treadmill $240; add deerruntreadmill.com prices, dated)
-- [ ] `livestrong-treadmill-troubleshooting` — LIVESTRONG Treadmill Troubleshooting: LUBE, Error Codes and Belt — /problems/ — pillar /livestrong-treadmill/ (Bing "livestrong treadmill ls10.0t" 586 imp at pos 3 and "livestrong treadmill" 195, both 0 clicks; the page covers specs, parts and repair-or-replace with a LUBE FAQ but no fault-by-fault section; Johnson Health Tech made them, so link /horizon-treadmill-troubleshooting/; LIVESTRONG manuals only, say where parts have run out)
-- [ ] `walking-pad-belt-replacement-cost` — Walking Pad Belt Replacement Cost (2026): New Belt, Labor or a New Pad — /price/ — pillar /how-long-do-walking-pads-last/; link /treadmill-belt-replacement-cost/ (treadmill belts only) (walking pad belt/lube cluster: Bing "how to lubricate walking pad" 3, "wellfit treadmill running belt squeaky every time the seam passes under the end caps" 3 in earlier files; /how-to-lubricate-a-walking-pad/ 2 search visitors)
-- [ ] `sole-f63-vs-f65` — Sole F63 vs F65 (2026): Motor, Deck and Price Compared — /compare/ — siblings /sole-f63-treadmill/ (compares only with the NordicTrack T 10), /sole-f65-treadmill/, /best-sole-treadmills/ (Bing "sole f65" 3, "sole f63 treadmill reviews" 2, "sole f63 reviews and complaints" 2, "sole f65 treadmill review" 1/1, "2026 sole f63 treadmill review" 1/1; compare pages land visitors: /nordictrack-commercial-1250-vs-1750/ 4, /nordictrack-vs-proform/ 3)
-- [ ] `how-much-does-a-smart-treadmill-cost` — How Much Does a Smart Treadmill Cost? (2026): Screen Plus Membership — /price/ — pillar /smart-treadmill-vs-regular/ (a touchscreen H2, no price answer) and /how-much-does-a-treadmill-cost/ (cost by type is the #1 cluster: "how much does a treadmill cost" 244 imp/27 clicks today; curved, folding, manual, incline and commercial cost pages are done; Bing "what os do smart treadmills with screen have?" 2, "treadmill that folds with bluetooth screen review" 1/1)
-- [ ] `proform-carbon-pro-9000-vs-carbon-tls` — ProForm Carbon Pro 9000 vs Carbon TLS (2026): Run or Walk? — /compare/ — siblings /proform-carbon-pro-9000-treadmill/, /proform-carbon-tls-treadmill/ (neither compares the two) (Bing "compare proform carbon pro 9000 and tls treadmills" 2/1, "does proform carbon pro 9000 treadmill have decline" 1/2, "proform pro 9000 weight limit" 1/1)
-- [ ] `how-much-does-a-umay-treadmill-cost` — How Much Does a UMAY Treadmill Cost? (2026): Pads to 20% Incline — /price/ — pillar /umay-treadmills/ (5 search visitors, no price H2 or FAQ; Amazon today: UMAY pads $127-$190, 20% auto-incline treadmills $286-$400, rehab treadmill $330-$500)
-- [ ] `bosch-treadmill-motor` — Bosch Treadmill Motors: Which Walking Pads Use One, How Long They Last — /guides/ — link /cybergoing-walking-pad/ (has a "Powered by Bosch" H2), /how-long-do-treadmill-motors-last/ (no Bosch mention), /wellfit-tm037-treadmill/ (Bing "how long do bosch treadmill motors last?" 2/1, "tm037 treadmill with bosch reddit" 1/1; Amazon lists Cybergoing T10/T16 "Powered by Bosch"; maker statements only, no lifespan figure without a source)
+- [x] `how-to-reset-a-treadmill` — How to Reset a Treadmill: Breaker, Console and Factory Reset by Brand — /problems/ — link /how-to-reset-nordictrack-treadmill/ (NordicTrack only), the brand troubleshooting pages and frozen /proform-treadmill-troubleshooting/ (link to it, do not edit it) (Bing "where is the manufactures reset button on the nordic track cross trainer" 3, "treadmill is jammed and wont reset and belt.wont run" 2, "how to reset pro form treadmill 430i" 2/1, "nordictrack treadmill reset pin" 1/1; no cross-brand reset page, /treadmill-console-not-working/ has only a short reset H2)
+- [x] `treadmill-drive-belt-replacement-cost` — Treadmill Drive Belt Replacement Cost (2026): Part and Labor — /price/ — pillar /treadmill-drive-belt/ (no cost H2) and /treadmill-belt-replacement-cost/ (running belt only) (Bing "cost to.replace treadmill drive belt" 1/1, "what happens when your treadmill drive belt worn out" 1/1, "motor drive belt vs running belt treadmilk" 1)
+- [x] `deerrun-walking-pad-troubleshooting` — DeerRun Walking Pad Troubleshooting: Error Codes, Belt and PitPat App — /problems/ — pillar /deer-run-treadmill/ (Bing keyword research 1 Dec: "deer run walking pad" 360, "deerrun walking pad pros and cons" 160, neither covered; /deer-run-treadmill/ 3 search visitors and has a complaints H2 but no troubleshooting; DeerRun manuals and help pages only)
+- [x] `how-much-does-a-wellfit-treadmill-cost` — How Much Does a WELLFIT Treadmill Cost? (2026): Pads and Treadmills — /price/ — pillar /wellfit-tm037-treadmill/ (24 distinct WELLFIT queries across the Bing files, incl. "wellfit walking pad scam" 5 imp and "wellfi tm037 reviews" 4 today; the page had 7 search visitors and has no price H2 or FAQ; Amazon today: TM037 Christmas Edition $160, 12% auto-incline pad $300, heavy-duty treadmills $399-$519; pairs with the open /wellfit-walking-pad-troubleshooting/)
+- [x] `walking-pad-incline-not-working` — Walking Pad Incline Not Working: Lift Motor, Calibration and Fixes — /problems/ — pillar /walking-pad-not-working/ (no incline H2); link frozen /best-walking-pads-with-incline/ (the #1 search landing, 55 visitors) (Bing "40% incline walking pad treadmill actual incline degrees review" 2, "best walking pad with 4 level incline" 1/1; maker manuals only)
+- [x] `how-much-does-a-deerrun-walking-pad-cost` — How Much Does a DeerRun Walking Pad Cost? (2026): Every Model — /price/ — pillar /deer-run-treadmill/ (Bing keyword research 1 Dec "deer run walking pad" 360 uncovered; no price H2 on the brand page; Amazon today: DeerRun A1 $240, 6% manual-incline pad $119, foldable treadmill $240; add deerruntreadmill.com prices, dated)
+- [x] `livestrong-treadmill-troubleshooting` — LIVESTRONG Treadmill Troubleshooting: LUBE, Error Codes and Belt — /problems/ — pillar /livestrong-treadmill/ (Bing "livestrong treadmill ls10.0t" 586 imp at pos 3 and "livestrong treadmill" 195, both 0 clicks; the page covers specs, parts and repair-or-replace with a LUBE FAQ but no fault-by-fault section; Johnson Health Tech made them, so link /horizon-treadmill-troubleshooting/; LIVESTRONG manuals only, say where parts have run out)
+- [x] `walking-pad-belt-replacement-cost` — Walking Pad Belt Replacement Cost (2026): New Belt, Labor or a New Pad — /price/ — pillar /how-long-do-walking-pads-last/; link /treadmill-belt-replacement-cost/ (treadmill belts only) (walking pad belt/lube cluster: Bing "how to lubricate walking pad" 3, "wellfit treadmill running belt squeaky every time the seam passes under the end caps" 3 in earlier files; /how-to-lubricate-a-walking-pad/ 2 search visitors)
+- [x] `sole-f63-vs-f65` — Sole F63 vs F65 (2026): Motor, Deck and Price Compared — /compare/ — siblings /sole-f63-treadmill/ (compares only with the NordicTrack T 10), /sole-f65-treadmill/, /best-sole-treadmills/ (Bing "sole f65" 3, "sole f63 treadmill reviews" 2, "sole f63 reviews and complaints" 2, "sole f65 treadmill review" 1/1, "2026 sole f63 treadmill review" 1/1; compare pages land visitors: /nordictrack-commercial-1250-vs-1750/ 4, /nordictrack-vs-proform/ 3)
+- [x] `how-much-does-a-smart-treadmill-cost` — How Much Does a Smart Treadmill Cost? (2026): Screen Plus Membership — /price/ — pillar /smart-treadmill-vs-regular/ (a touchscreen H2, no price answer) and /how-much-does-a-treadmill-cost/ (cost by type is the #1 cluster: "how much does a treadmill cost" 244 imp/27 clicks today; curved, folding, manual, incline and commercial cost pages are done; Bing "what os do smart treadmills with screen have?" 2, "treadmill that folds with bluetooth screen review" 1/1)
+- [x] `proform-carbon-pro-9000-vs-carbon-tls` — ProForm Carbon Pro 9000 vs Carbon TLS (2026): Run or Walk? — /compare/ — siblings /proform-carbon-pro-9000-treadmill/, /proform-carbon-tls-treadmill/ (neither compares the two) (Bing "compare proform carbon pro 9000 and tls treadmills" 2/1, "does proform carbon pro 9000 treadmill have decline" 1/2, "proform pro 9000 weight limit" 1/1)
+- [x] `how-much-does-a-umay-treadmill-cost` — How Much Does a UMAY Treadmill Cost? (2026): Pads to 20% Incline — /price/ — pillar /umay-treadmills/ (5 search visitors, no price H2 or FAQ; Amazon today: UMAY pads $127-$190, 20% auto-incline treadmills $286-$400, rehab treadmill $330-$500)
+- [x] `bosch-treadmill-motor` — Bosch Treadmill Motors: Which Walking Pads Use One, How Long They Last — /guides/ — link /cybergoing-walking-pad/ (has a "Powered by Bosch" H2), /how-long-do-treadmill-motors-last/ (no Bosch mention), /wellfit-tm037-treadmill/ (Bing "how long do bosch treadmill motors last?" 2/1, "tm037 treadmill with bosch reddit" 1/1; Amazon lists Cybergoing T10/T16 "Powered by Bosch"; maker statements only, no lifespan figure without a source)
 - [ ] `how-much-does-a-famistar-treadmill-cost` — How Much Does a Famistar Treadmill Cost? (2026): Every Model — /price/ — pillar /famistar-treadmill/ (Bing "famistar f70 treadmill reviews" 1/1, "famistar treadmill" 3 in earlier files; the page had 3 search visitors and has no price H2 or FAQ; skip if fewer than 4 current models can be priced)
-- [ ] `how-much-electricity-does-a-walking-pad-use` — How Much Electricity Does a Walking Pad Use? Watts and Cost per Month — /price/ — pillar /treadmill-electricity-usage/ (one walking pad row only) (Bing "how much power does a treadmill use" 2 at pos 1 today, ~20 electricity variants in earlier files incl. "how much energy do treadmill displays use when idle" with clicks; /treadmill-electricity-usage/ 3 search visitors)
+- [x] `how-much-electricity-does-a-walking-pad-use` — How Much Electricity Does a Walking Pad Use? Watts and Cost per Month — /price/ — pillar /treadmill-electricity-usage/ (one walking pad row only) (Bing "how much power does a treadmill use" 2 at pos 1 today, ~20 electricity variants in earlier files incl. "how much energy do treadmill displays use when idle" with clicks; /treadmill-electricity-usage/ 3 search visitors)
 
 ## Parked: do not write unless a future export shows this type winning
 
 Health, walking pad how-to, running plans, weight loss and home ownership questions drew almost no clicks
 (health: 18 impressions all week; walking pad how-to: 3.6% CTR). Kept for reference only.
 
-- [ ] `treadmill-motor-control-board` — Treadmill Motor Control Board: Signs It Has Failed
-- [ ] `treadmill-belt-fraying` — Treadmill Belt Fraying or Curling at the Edges: Fixes
-- [ ] `how-to-tell-if-treadmill-motor-is-bad` — How to Tell If a Treadmill Motor Is Bad: 6 Signs
-- [ ] `treadmill-error-codes` — Treadmill Error Codes: What E1, E2, E5 and E7 Usually Mean
-- [ ] `walking-on-treadmill-after-eating` — Walking on a Treadmill After Eating: How Soon, How Long
-- [ ] `treadmill-walking-for-high-blood-pressure` — Is Treadmill Walking Good for High Blood Pressure?
-- [ ] `treadmill-walking-for-back-pain` — Is Treadmill Walking Good for Lower Back Pain?
-- [ ] `treadmill-with-plantar-fasciitis` — Treadmill With Plantar Fasciitis: Walk, Run or Rest?
+- [x] `treadmill-motor-control-board` — Treadmill Motor Control Board: Signs It Has Failed
+- [x] `treadmill-belt-fraying` — Treadmill Belt Fraying or Curling at the Edges: Fixes
+- [x] `how-to-tell-if-treadmill-motor-is-bad` — How to Tell If a Treadmill Motor Is Bad: 6 Signs
+- [x] `treadmill-error-codes` — Treadmill Error Codes: What E1, E2, E5 and E7 Usually Mean
+- [x] `walking-on-treadmill-after-eating` — Walking on a Treadmill After Eating: How Soon, How Long
+- [x] `treadmill-walking-for-high-blood-pressure` — Is Treadmill Walking Good for High Blood Pressure?
+- [x] `treadmill-walking-for-back-pain` — Is Treadmill Walking Good for Lower Back Pain?
+- [x] `treadmill-with-plantar-fasciitis` — Treadmill With Plantar Fasciitis: Walk, Run or Rest?
 - [ ] `treadmill-walking-during-pregnancy` — Treadmill Walking During Pregnancy: Speed, Incline, Limits
 - [ ] `treadmill-walking-for-osteoporosis` — Treadmill Walking for Osteoporosis: Bone, Balance, Safety
 - [ ] `treadmill-after-heart-attack` — Treadmill After a Heart Attack: Walking in Cardiac Rehab
 - [ ] `treadmill-walking-with-sciatica` — Is Walking on a Treadmill Good for Sciatica?
 - [ ] `treadmill-walking-for-parkinsons` — Treadmill Walking for Parkinson's: What the Research Says
 - [ ] `why-do-my-legs-itch-when-i-walk-on-a-treadmill` — Why Do My Legs Itch When I Walk on a Treadmill?
-- [ ] `dizzy-after-treadmill` — Why Do I Feel Dizzy After Getting Off a Treadmill?
-- [ ] `shin-splints-from-treadmill` — Shin Splints From the Treadmill: Causes and Fixes
-- [ ] `numb-feet-on-treadmill` — Why Do My Feet Go Numb on the Treadmill?
-- [ ] `calf-pain-after-incline-walking` — Calf Pain After Incline Walking: Why and What to Change
-- [ ] `nausea-after-treadmill` — Why Do I Feel Sick After Running on a Treadmill?
+- [x] `dizzy-after-treadmill` — Why Do I Feel Dizzy After Getting Off a Treadmill?
+- [x] `shin-splints-from-treadmill` — Shin Splints From the Treadmill: Causes and Fixes
+- [x] `numb-feet-on-treadmill` — Why Do My Feet Go Numb on the Treadmill?
+- [x] `calf-pain-after-incline-walking` — Calf Pain After Incline Walking: Why and What to Change
+- [x] `nausea-after-treadmill` — Why Do I Feel Sick After Running on a Treadmill?
 - [ ] `heart-rate-too-high-on-treadmill` — Why Is My Heart Rate So High on the Treadmill?
 - [ ] `out-of-breath-walking-on-treadmill` — Out of Breath Walking on a Treadmill? Why, and Fixes
 - [ ] `hip-pain-after-treadmill` — Hip Pain After Walking on a Treadmill: Causes and Fixes
 - [ ] `how-to-breathe-while-running-on-a-treadmill` — How to Breathe While Running on a Treadmill
-- [ ] `how-to-use-a-walking-pad` — How to Use a Walking Pad: Setup, Speed and First Week
+- [x] `how-to-use-a-walking-pad` — How to Use a Walking Pad: Setup, Speed and First Week
 - [ ] `walking-pad-workouts` — Walking Pad Workouts: 6 Sessions You Can Do at a Desk
-- [ ] `what-speed-to-walk-on-a-walking-pad` — What Speed Should You Walk on a Walking Pad?
-- [ ] `how-long-to-walk-on-a-walking-pad` — How Long Should You Walk on a Walking Pad Each Day?
+- [x] `what-speed-to-walk-on-a-walking-pad` — What Speed Should You Walk on a Walking Pad?
+- [x] `how-long-to-walk-on-a-walking-pad` — How Long Should You Walk on a Walking Pad Each Day?
 - [ ] `how-to-adjust-a-walking-pad-belt` — How to Adjust a Walking Pad Belt: Center and Tighten
-- [ ] `walking-pad-on-hardwood-floor` — Can You Use a Walking Pad on Hardwood Floors?
-- [ ] `walking-pad-vs-walking-outside` — Walking Pad vs Walking Outside: Steps, Calories, Effort
-- [ ] `should-you-run-at-1-percent-incline` — Should You Run at 1% Incline on a Treadmill?
-- [ ] `good-mile-time-on-a-treadmill` — What Is a Good Mile Time on a Treadmill? By Age and Level
+- [x] `walking-pad-on-hardwood-floor` — Can You Use a Walking Pad on Hardwood Floors?
+- [x] `walking-pad-vs-walking-outside` — Walking Pad vs Walking Outside: Steps, Calories, Effort
+- [x] `should-you-run-at-1-percent-incline` — Should You Run at 1% Incline on a Treadmill?
+- [x] `good-mile-time-on-a-treadmill` — What Is a Good Mile Time on a Treadmill? By Age and Level
 - [ ] `treadmill-10k-training-plan` — Treadmill 10K Training Plan: 8 Weeks, Paces and Inclines
 - [ ] `treadmill-half-marathon-training-plan` — Treadmill Half Marathon Training Plan: 12 Weeks
 - [ ] `how-to-run-faster-on-a-treadmill` — How to Run Faster on a Treadmill: 6 Changes That Work
 - [ ] `treadmill-tempo-run` — Treadmill Tempo Run: Pace, Length and How to Progress
 - [ ] `treadmill-fartlek-workout` — Treadmill Fartlek Workout: 4 Sessions With Speeds
 - [ ] `treadmill-pyramid-workout` — Treadmill Pyramid Workout: Speed and Incline Versions
-- [ ] `japanese-interval-walking-on-a-treadmill` — Japanese Interval Walking on a Treadmill: 3-Minute Method
+- [x] `japanese-interval-walking-on-a-treadmill` — Japanese Interval Walking on a Treadmill: 3-Minute Method
 - [ ] `is-30-minutes-on-a-treadmill-enough` — Is 30 Minutes on a Treadmill Enough? By Goal
 - [ ] `how-many-miles-should-i-walk-on-a-treadmill-a-day` — How Many Miles Should I Walk on a Treadmill a Day?
 - [ ] `fasted-cardio-on-a-treadmill` — Fasted Cardio on a Treadmill: Does It Burn More Fat?
@@ -195,8 +195,8 @@ Health, walking pad how-to, running plans, weight loss and home ownership questi
 - [ ] `walking-on-a-treadmill-with-a-weighted-vest` — Walking on a Treadmill With a Weighted Vest: How Heavy?
 - [ ] `treadmill-walking-when-overweight` — Treadmill Walking When You're Overweight: Where to Start
 - [ ] `hot-girl-walk-on-a-treadmill` — Hot Girl Walk on a Treadmill: The 4-Mile Version
-- [ ] `can-you-put-a-treadmill-upstairs` — Can You Put a Treadmill Upstairs? Floor Load and Noise
-- [ ] `how-to-make-a-treadmill-quieter` — How to Make a Treadmill Quieter: 8 Fixes for Neighbors
-- [ ] `can-you-have-a-treadmill-in-an-apartment` — Can You Have a Treadmill in an Apartment? Lease and Noise
-- [ ] `treadmill-outlet-requirements` — Treadmill Outlet Requirements: 15 vs 20 Amp Circuits
+- [x] `can-you-put-a-treadmill-upstairs` — Can You Put a Treadmill Upstairs? Floor Load and Noise
+- [x] `how-to-make-a-treadmill-quieter` — How to Make a Treadmill Quieter: 8 Fixes for Neighbors
+- [x] `can-you-have-a-treadmill-in-an-apartment` — Can You Have a Treadmill in an Apartment? Lease and Noise
+- [x] `treadmill-outlet-requirements` — Treadmill Outlet Requirements: 15 vs 20 Amp Circuits
 - [ ] `how-to-sell-a-used-treadmill` — How to Sell a Used Treadmill: Price, Listing and Pickup
