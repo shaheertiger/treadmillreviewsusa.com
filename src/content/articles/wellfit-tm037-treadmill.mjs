@@ -578,6 +578,12 @@ export default {
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a WELLFIT Treadmill Cost?',
+      blurb: 'WELLFIT treadmills cost $159.99 to $849.99 on its store on 7 Dec 2026: the TM037 pad $159.99, the TM007 $429.99.',
+      url: '/how-much-does-a-wellfit-treadmill-cost/',
+    },
+    {
       kicker: 'Fix',
       title: 'WELLFIT Walking Pad Troubleshooting',
       blurb: 'Error codes from the TM037 manuals, remote and belt fixes.',

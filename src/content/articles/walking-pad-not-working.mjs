@@ -303,6 +303,18 @@ export default {
   related: [
     {
       kicker: 'Fix',
+      title: 'DeerRun Walking Pad Troubleshooting: Won’t Start, Belt, Remote',
+      blurb: 'DeerRun walking pad stopped or won’t start? Check 4 things first: power, the safety key, heat and belt friction.',
+      url: '/deerrun-walking-pad-troubleshooting/',
+    },
+    {
+      kicker: 'Fix',
+      title: 'Walking Pad Incline Not Working?',
+      blurb: 'Most walking pad incline faults are 1 of 4 things: a remote or mode that can’t send incline, a pad that lost calibration, a blocked deck…',
+      url: '/walking-pad-incline-not-working/',
+    },
+    {
+      kicker: 'Fix',
       title: 'WELLFIT Walking Pad Troubleshooting',
       blurb: 'Error codes from the TM037 manuals, remote and belt fixes.',
       url: '/wellfit-walking-pad-troubleshooting/',

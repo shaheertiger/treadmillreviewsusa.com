@@ -411,6 +411,12 @@ export default {
   related: [
     {
       kicker: 'Training',
+      title: 'Positive Treadmill Stress Test: What It Means and What Comes Next',
+      blurb: 'A positive treadmill stress test usually means 1 mm or more of flat or downsloping ST depression during exercise: what it shows, its…',
+      url: '/positive-treadmill-stress-test/',
+    },
+    {
+      kicker: 'Training',
       title: 'Treadmill Heart Rate Zones',
       blurb: 'What the zones mean, and why 220-minus-age misses so many people.',
       url: '/treadmill-heart-rate-zones/',

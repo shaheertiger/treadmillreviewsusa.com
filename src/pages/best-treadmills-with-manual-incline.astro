@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "MERACH",
     category: "Best Treadmill With Manual Incline Overall",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=MERACH%20T16%20Incline%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HJ2P9LY4?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41uYcRu2EAL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $333 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":333,"high":333},
@@ -63,13 +63,13 @@ const PRODUCTS = [
   },
   {
     id: "sunny-smart-manual-incline-wifi",
-    name: "Sunny Health & Fitness Smart Manual Incline Wi-Fi Treadmill",
+    name: "Sunny Health & Fitness Active 300 Smart Incline Treadmill (SF-T724011)",
     brand: "Sunny Health & Fitness",
     category: "Longest-Belt Treadmill With Manual Incline",
     badge: "Longest Belt",
-    amazonUrl: "https://www.amazon.com/s?k=Sunny%20Health%20%26%20Fitness%20Smart%20Manual%20Incline%20Wi-Fi%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DMTPTP91?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41kxpgUMVZL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $600 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":600,"high":600},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "ApexNexus",
     category: "Steepest Manual Incline With Side Handrails",
     badge: "Steep With Handrails",
-    amazonUrl: "https://www.amazon.com/s?k=ApexNexus%2015%25%20Incline%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HG4M5S68?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41GEsVwLLML._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $350 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":350,"high":350},
@@ -117,13 +117,13 @@ const PRODUCTS = [
   },
   {
     id: "lontek-32-manual-incline",
-    name: "LONTEK 15%/32% Incline Walking Pad with Handle Bar",
+    name: "LONTEK 15%/32% Incline Walking Pad",
     brand: "LONTEK",
     category: "Steepest Manual Incline Walking Pad",
     badge: "Steepest Incline",
-    amazonUrl: "https://www.amazon.com/s?k=LONTEK%2015%25%2F32%25%20Incline%20Walking%20Pad%20with%20Handle%20Bar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HHDJCFT3?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41mCR43WPVL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $198 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":198,"high":198},
@@ -148,9 +148,9 @@ const PRODUCTS = [
     brand: "DeerRun",
     category: "Best Manual Incline Walking Pad With Handlebar",
     badge: "Best Pad With Handlebar",
-    amazonUrl: "https://www.amazon.com/s?k=DeerRun%20Foldable%20Walking%20Pad%20Treadmill%20with%209%25%20Manual%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H2HVXBHC?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41-OB5lxOKL._SL500_.jpg","width":400,"height":500},
     reviewUrl: null,
     priceRange: "About $200 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":200,"high":200},
@@ -175,9 +175,9 @@ const PRODUCTS = [
     brand: "UREVO",
     category: "Best Under-Desk Walking Pad With Manual Incline",
     badge: "Best Under Desk",
-    amazonUrl: "https://www.amazon.com/s?k=UREVO%20Smart%20Walking%20Pad%20with%206%25%20Manual%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HQC41S6K?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41sK8lthGzL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $140 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":140,"high":140},
@@ -373,9 +373,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 
       <figure class="ed-hero">
         <div class="ed-hero-collage">
+          <a href="#merach-t16"><img src="https://m.media-amazon.com/images/I/41uYcRu2EAL._SL500_.jpg" alt="MERACH T16 Incline Treadmill" width="500" height="500" decoding="async" /></a>
           <a href="#therun-manual-incline"><img src="https://m.media-amazon.com/images/I/41PtlhCNibL._SL500_.jpg" alt="THERUN Manual Incline Treadmill" width="500" height="500" decoding="async" /></a>
+          <a href="#sunny-smart-manual-incline-wifi"><img src="https://m.media-amazon.com/images/I/41kxpgUMVZL._SL500_.jpg" alt="Sunny Health &amp; Fitness Active 300 Smart Incline Treadmill (SF-T724011)" width="500" height="500" decoding="async" /></a>
         </div>
-        <figcaption>THERUN Manual Incline Treadmill</figcaption>
+        <figcaption>MERACH T16 Incline Treadmill · THERUN Manual Incline Treadmill · Sunny Health &amp; Fitness Active 300 Smart Incline Treadmill (SF-T724011)</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -401,7 +403,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
-              <span class="tp-label"><span class="tp-award">Longest Belt:</span> <a href="#sunny-smart-manual-incline-wifi">Sunny Health & Fitness Smart Manual Incline Wi-Fi Treadmill</a></span>
+              <span class="tp-label"><span class="tp-award">Longest Belt:</span> <a href="#sunny-smart-manual-incline-wifi">Sunny Health & Fitness Active 300 Smart Incline Treadmill (SF-T724011)</a></span>
               <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
@@ -409,7 +411,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <a href={PRODUCTS[3].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
-              <span class="tp-label"><span class="tp-award">Steepest Incline:</span> <a href="#lontek-32-manual-incline">LONTEK 15%/32% Incline Walking Pad with Handle Bar</a></span>
+              <span class="tp-label"><span class="tp-award">Steepest Incline:</span> <a href="#lontek-32-manual-incline">LONTEK 15%/32% Incline Walking Pad</a></span>
               <a href={PRODUCTS[4].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>

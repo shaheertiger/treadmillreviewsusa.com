@@ -9,13 +9,13 @@ const description =
 const PRODUCTS = [
   {
     id: "lifesmart-tm3000",
-    name: "LifeSmart TM3000 PowerTouch Treadmill",
+    name: "LifeSmart TM3000",
     brand: "LifeSmart",
     category: "Self-Folding Walking and Jogging Treadmill",
     badge: "Mid-Range LifeSmart PowerTouch",
-    amazonUrl: "https://www.amazon.com/s?k=LifeSmart%20TM3000%20PowerTouch%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FFVYX9F9?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/316uNl7L96L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $1,199 (Amazon, 7 Dec 2026); $999 at LifeSmart (5 Nov 2026)",
     priceBounds: {"low":999,"high":1199},
@@ -181,7 +181,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
     ],
   }}
   jsonLd={schema}
-  stickyCta={{ text: "Mid-Range LifeSmart PowerTouch: LifeSmart TM3000 PowerTouch Treadmill", link: PRODUCTS[0].amazonUrl }}
+  stickyCta={{ text: "Mid-Range LifeSmart PowerTouch: LifeSmart TM3000", link: PRODUCTS[0].amazonUrl }}
 >
   <article class="ed-article" data-template="editorial">
     <div class="ed-col">
@@ -208,6 +208,13 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <p class="ed-disclosure">
         Nobody pays to be reviewed here. If you buy through our links we may earn a commission, at no cost to you. <a href="/editorial-standards/">How we review.</a>
       </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#lifesmart-tm3000"><img src="https://m.media-amazon.com/images/I/316uNl7L96L._SL500_.jpg" alt="LifeSmart TM3000" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>LifeSmart TM3000</figcaption>
+      </figure>
 
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">

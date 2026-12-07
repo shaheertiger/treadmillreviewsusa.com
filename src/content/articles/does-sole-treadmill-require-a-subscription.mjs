@@ -507,6 +507,12 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Compare',
+      title: 'Sole F63 vs F65',
+      blurb: 'Sole F63 vs F65: same 20 x 60 in.',
+      url: '/sole-f63-vs-f65/',
+    },
+    {
       kicker: 'The Parent Guide',
       title: 'Best Treadmills Without Subscriptions',
       blurb: 'Six treadmills that work with nothing paid, and what the memberships they replace cost.',

@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "Lifesmart",
     category: "3-in-1 Walking Pad With Tabletop",
     badge: "Reviewed Model",
-    amazonUrl: "https://www.amazon.com/s?k=Lifesmart%20TM2202+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FDBPT1J1?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41eVgfhxY-L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $599 (Amazon, 7 Dec 2026); $599 at LifeSmart (5 Nov 2026)",
     priceBounds: {"low":599,"high":599},
@@ -41,9 +41,9 @@ const PRODUCTS = [
     brand: "Hccsport",
     category: "Cheaper 3-in-1 With Removable Desk",
     badge: "Budget Alternative",
-    amazonUrl: "https://www.amazon.com/s?k=Hccsport%203-in-1%20Walking%20Pad+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CGLYKX93?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41LnHXzhzGL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $300 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":300,"high":300},
@@ -63,13 +63,13 @@ const PRODUCTS = [
   },
   {
     id: "wellfit-auto-incline",
-    name: "WELLFIT Auto Incline Walking Pad",
+    name: "WELLFIT 12% Auto Incline Walking Pad",
     brand: "WELLFIT",
     category: "Walking Pad With 12% Powered Incline",
     badge: "If You Want Incline",
-    amazonUrl: "https://www.amazon.com/s?k=WELLFIT%20Auto%20Incline%20Walking%20Pad+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H6WZD58J?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41nAvEOL19L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $300 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":300,"high":300},
@@ -260,6 +260,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         Nobody pays to be reviewed here. If you buy through our links we may earn a commission, at no cost to you. <a href="/editorial-standards/">How we review.</a>
       </p>
 
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#lifesmart-tm2202"><img src="https://m.media-amazon.com/images/I/41eVgfhxY-L._SL500_.jpg" alt="Lifesmart TM2202" width="500" height="500" decoding="async" /></a>
+          <a href="#hccsport-3-in-1"><img src="https://m.media-amazon.com/images/I/41LnHXzhzGL._SL500_.jpg" alt="Hccsport 3-in-1 Walking Pad" width="500" height="500" decoding="async" /></a>
+          <a href="#wellfit-auto-incline"><img src="https://m.media-amazon.com/images/I/41nAvEOL19L._SL500_.jpg" alt="WELLFIT 12% Auto Incline Walking Pad" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>Lifesmart TM2202 · Hccsport 3-in-1 Walking Pad · WELLFIT 12% Auto Incline Walking Pad</figcaption>
+      </figure>
+
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">
           The LifeSmart TM2202 is a folding walking pad with a built-in tabletop, sold on Amazon as a &ldquo;3-in-1 Walking
@@ -284,7 +293,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
-              <span class="tp-label"><span class="tp-award">If You Want Incline:</span> <a href="#wellfit-auto-incline">WELLFIT Auto Incline Walking Pad</a></span>
+              <span class="tp-label"><span class="tp-award">If You Want Incline:</span> <a href="#wellfit-auto-incline">WELLFIT 12% Auto Incline Walking Pad</a></span>
               <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
           </ul>

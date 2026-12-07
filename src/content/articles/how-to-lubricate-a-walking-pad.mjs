@@ -418,6 +418,12 @@ export default {
   relatedHeading: 'Related Maintenance Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'How to Clean a Walking Pad: Belt, Deck and Under the Belt',
+      blurb: 'Unplug it, wipe the belt top with a barely damp microfiber cloth, lift the belt edge to wipe the deck, vacuum the vents.',
+      url: '/how-to-clean-a-walking-pad/',
+    },
+    {
       kicker: 'Method',
       title: 'Treadmill Belt Lubrication',
       blurb: 'The full method for full-size treadmills, plus pre-waxed decks and what to expect.',

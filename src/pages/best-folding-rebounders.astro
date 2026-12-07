@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "BCAN",
     category: "One-step folding bungee rebounder with T-bar",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=BCAN+BT8+51+One-Step+Foldable+Bungee+Rebounder&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H8SFFYD1?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41SnC-KzUOL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $240 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":240,"high":240},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "MXL",
     category: "Half-fold bungee rebounder with carry bag",
     badge: "Best Half-Fold",
-    amazonUrl: "https://www.amazon.com/s?k=MXL+FIT+Bounce+Pro+Foldable+Bungee+Rebounder&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B072F4D2CX?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/418RZmofMrL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $449 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":449,"high":449},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "bellicon",
     category: "Premium bungee rebounder, folding legs, fixed frame",
     badge: "Best Premium",
-    amazonUrl: "https://www.amazon.com/s?k=bellicon+Mini+Trampoline+44+Folding+Legs&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CZ7GLTSD?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/412HYzO2dmL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $849 (Amazon and bellicon, 7 Dec 2026)",
     priceBounds: {"low":849,"high":849},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "Soozier",
     category: "Budget one-step folding bungee rebounder",
     badge: "Smallest Fold",
-    amazonUrl: "https://www.amazon.com/s?k=Soozier+42+Rebounder+Trampoline+One-Step+Fold&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HG6259C2?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41L788qtTQL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $95 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":95,"high":95},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "Zupapa",
     category: "Large folding bungee rebounder, legs stay on",
     badge: "Best Large Folding",
-    amazonUrl: "https://www.amazon.com/s?k=Zupapa+Foldable+Rebounder+Trampoline+48in&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GSV8WQWD?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41sCH5kezXL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $110 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":110,"high":110},
@@ -148,9 +148,9 @@ const PRODUCTS = [
     brand: "ACWARM",
     category: "Cheapest folding bungee rebounder with handle",
     badge: "Best Budget",
-    amazonUrl: "https://www.amazon.com/s?k=ACWARM+HOME+40+Rebounder+Trampoline+Foldable&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FT2LL9P3?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41z60O9x97L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $70 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":70,"high":70},
@@ -175,9 +175,9 @@ const PRODUCTS = [
     brand: "Marcy",
     category: "Square spring rebounder, fold-flat storage",
     badge: "Flattest Fold",
-    amazonUrl: "https://www.amazon.com/s?k=Marcy+40+Inch+Foldable+Square+Rebounder+TPL-42SQ&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HJK8P9FC?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31MIBwhc+tL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $100 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":100,"high":100},
@@ -361,6 +361,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <p class="ed-disclosure">
         We may earn a commission when you buy through the links below. It costs you nothing and never decides a ranking. <a href="/editorial-standards/">How we review.</a>
       </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#bcan-bt8-51"><img src="https://m.media-amazon.com/images/I/41SnC-KzUOL._SL500_.jpg" alt="BCAN BT8 51&quot; One-Step Foldable Bungee Rebounder" width="500" height="500" decoding="async" /></a>
+          <a href="#mxl-fit-bounce-pro"><img src="https://m.media-amazon.com/images/I/418RZmofMrL._SL500_.jpg" alt="MXL FIT Bounce Pro 40&quot; Half-Fold Bungee Rebounder" width="500" height="500" decoding="async" /></a>
+          <a href="#bellicon-44-folding-legs"><img src="https://m.media-amazon.com/images/I/412HYzO2dmL._SL500_.jpg" alt="bellicon 44&quot; Mini Trampoline with Folding Legs" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>BCAN BT8 51" One-Step Foldable Bungee Rebounder · MXL FIT Bounce Pro 40" Half-Fold Bungee Rebounder · bellicon 44" Mini Trampoline with Folding Legs</figcaption>
+      </figure>
 
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">

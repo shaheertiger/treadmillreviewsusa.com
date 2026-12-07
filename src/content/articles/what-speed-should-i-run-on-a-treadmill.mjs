@@ -571,6 +571,12 @@ export default {
   related: [
     {
       kicker: 'Training',
+      title: 'What Is a Good Mile Time on a Treadmill?',
+      blurb: 'A good treadmill mile for a 20 to 30 year old is about 7:35 for men and 8:26 for women (50% age grade).',
+      url: '/good-mile-time-on-a-treadmill/',
+    },
+    {
+      kicker: 'Training',
       title: 'What Speed Should I Walk on a Treadmill?',
       blurb: 'Easy, brisk and fast walking speeds, and where walking turns into a jog.',
       url: '/what-speed-should-i-walk-on-a-treadmill/',

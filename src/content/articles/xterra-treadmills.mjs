@@ -434,6 +434,12 @@ export default {
   relatedHeading: 'Related Treadmill Guides',
   related: [
     {
+      kicker: 'Review',
+      title: 'XTERRA TR95H Hiker Treadmill Review',
+      blurb: 'The XTERRA TR95H Hiker is $2,199.99 (7 Dec 2026): 3.0 HP, a 20 x 52 in.',
+      url: '/xterra-tr95h-treadmill/',
+    },
+    {
       kicker: 'Sister brand',
       title: 'Spirit Fitness Treadmills',
       blurb: 'Dyaco’s heavier-built line, for buyers who outgrow an XTERRA.',

@@ -448,6 +448,12 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a DeerRun Walking Pad Cost?',
+      blurb: 'DeerRun walking pads cost $119 to $319 on DeerRun’s store on 7 Dec 2026, about $239 typical; Amazon had them from $119.',
+      url: '/how-much-does-a-deerrun-walking-pad-cost/',
+    },
+    {
       kicker: 'Cost Guide',
       title: 'How Much Does a Goplus Treadmill Cost?',
       blurb: 'Every Goplus treadmill and walking pad priced on Amazon and Costway, 4 Dec 2026.',

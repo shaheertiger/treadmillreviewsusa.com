@@ -423,6 +423,18 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'LIVESTRONG Treadmill Troubleshooting: LUBE, E1, Belt, Incline',
+      blurb: 'LIVESTRONG treadmill stuck on LUBE? Lubricate, then hold STOP and SPEED + for 5 seconds.',
+      url: '/livestrong-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Review',
+      title: 'LiveStrong LS10.0T Treadmill',
+      blurb: 'The LiveStrong LS10.0T has a 2.75 CHP motor, a 325 lb limit and folds to 35 x 43 in.',
+      url: '/livestrong-ls10-0t-treadmill/',
+    },
+    {
       kicker: 'Brand Roundup',
       title: 'Best Horizon Treadmills',
       blurb: 'Current machines from the company that built LIVESTRONG treadmills.',

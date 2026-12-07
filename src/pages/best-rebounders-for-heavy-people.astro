@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "BCAN",
     category: "Best Rebounder for Heavy People Overall",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=BCAN%20BT4%20Soft%20Land%20Pro%20Bungee%20Rebounder+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FPPQQHSJ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41RHkyOVsKL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $300 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":300,"high":300},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "bellicon",
     category: "Best Premium Rebounder for Heavy People",
     badge: "Best Premium",
-    amazonUrl: "https://www.amazon.com/s?k=bellicon%2044%22%20Mini%20Trampoline%2C%20Screw-on%20Legs%20(up%20to%20440%20lb)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CNWF7V31?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/314kdqG1k+L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $750 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":750,"high":750},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "BCAN",
     category: "Highest Weight Rating",
     badge: "Highest Capacity",
-    amazonUrl: "https://www.amazon.com/s?k=BCAN%20BT2%2048%22%20Bungee%20Rebounder+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BQWK492F?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41+6oVSZnFL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $150 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":150,"high":150},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "ANCHEER",
     category: "Biggest Frame on a Budget",
     badge: "Best Budget",
-    amazonUrl: "https://www.amazon.com/s?k=ANCHEER%2050%22%20Hexagonal%20Bungee%20Rebounder+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GWHPV8QB?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41lWhDVabHL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $113 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":113,"high":113},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "JumpSport",
     category: "Steadiest Premium Frame",
     badge: "Most Stable",
-    amazonUrl: "https://www.amazon.com/s?k=JumpSport%2044%22%20PRO%20Fitness%20Trampoline%20(Model%20550)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H3J4JQLJ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41LxyLEjSHL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $650 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":650,"high":650},
@@ -148,9 +148,9 @@ const PRODUCTS = [
     brand: "MXL",
     category: "Big Mat That Folds",
     badge: "Best Folding",
-    amazonUrl: "https://www.amazon.com/s?k=MXL%20FIT%20Bounce%20PRO%20XL%2048%22%20Bungee%20Rebounder+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B087XCZVXL?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31cB6WygrjL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $450 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":450,"high":450},
@@ -175,9 +175,9 @@ const PRODUCTS = [
     brand: "MXL",
     category: "Best Spring Rebounder for Heavy People",
     badge: "Best Spring",
-    amazonUrl: "https://www.amazon.com/s?k=MXL%20Maximus%20Pro%20Spring%20Folding%20Rebounder+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B00J06V4EG?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41Xr4AJplsL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $300 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":300,"high":300},
@@ -370,6 +370,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <p class="ed-disclosure">
         We may earn a commission when you buy through the links below. It costs you nothing and never decides a ranking. <a href="/editorial-standards/">How we review.</a>
       </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#bcan-bt4-soft-land-pro"><img src="https://m.media-amazon.com/images/I/41RHkyOVsKL._SL500_.jpg" alt="BCAN BT4 Soft Land Pro Bungee Rebounder" width="500" height="500" decoding="async" /></a>
+          <a href="#bellicon-44-440"><img src="https://m.media-amazon.com/images/I/314kdqG1k+L._SL500_.jpg" alt="bellicon 44&quot; Mini Trampoline, Screw-on Legs (up to 440 lb)" width="500" height="500" decoding="async" /></a>
+          <a href="#bcan-bt2-48"><img src="https://m.media-amazon.com/images/I/41+6oVSZnFL._SL500_.jpg" alt="BCAN BT2 48&quot; Bungee Rebounder" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>BCAN BT4 Soft Land Pro Bungee Rebounder · bellicon 44" Mini Trampoline, Screw-on Legs (up to 440 lb) · BCAN BT2 48" Bungee Rebounder</figcaption>
+      </figure>
 
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">

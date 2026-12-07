@@ -384,6 +384,12 @@ export default {
   relatedHeading: 'Related Brand &amp; Buying Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a UMAY Treadmill Cost?',
+      blurb: 'A UMAY treadmill costs $129.49 to $499.99 on Amazon and $159.99 to $599.99 on UMAY’s store (7 Dec 2026); most models sell for about $240…',
+      url: '/how-much-does-a-umay-treadmill-cost/',
+    },
+    {
       kicker: 'Brand Guide',
       title: 'ANCHEER Treadmills',
       blurb: 'The Amazon walking-pad brand that at least one UMAY pad appears to share hardware with.',

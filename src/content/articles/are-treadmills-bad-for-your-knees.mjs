@@ -413,6 +413,12 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Training',
+      title: 'Shin Splints From the Treadmill: 6 Causes and How to Recover',
+      blurb: 'Treadmill shin splints usually come from doing too much too soon, not the belt.',
+      url: '/shin-splints-from-treadmill/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Treadmills for Bad Knees',
       blurb: 'Firm, well-supported decks and incline, not maximum softness.',

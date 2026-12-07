@@ -499,6 +499,12 @@ export default {
   relatedHeading: 'Related Training Guides',
   related: [
     {
+      kicker: 'Training',
+      title: 'Japanese Interval Walking on a Treadmill: The 3-Minute Method',
+      blurb: 'Japanese interval walking alternates 3 minutes fast and 3 minutes slow, 5 or more times, 4 days a week.',
+      url: '/japanese-interval-walking-on-a-treadmill/',
+    },
+    {
       kicker: 'Incline',
       title: 'What Incline Should I Walk On?',
       blurb: 'The grade-by-goal guide, from warm-up to steep hill work.',

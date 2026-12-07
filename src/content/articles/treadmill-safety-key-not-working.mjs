@@ -440,6 +440,12 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Lost Treadmill Safety Key?',
+      blurb: 'Lost your treadmill safety key? It will not run without one.',
+      url: '/lost-treadmill-safety-key/',
+    },
+    {
       kicker: 'Diagnosis',
       title: "Treadmill Won't Turn On",
       blurb: 'The safety key is check one of six for a dead machine.',

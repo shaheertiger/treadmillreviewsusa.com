@@ -407,6 +407,18 @@ export default {
   relatedHeading: 'Related Walking for Health Guides',
   related: [
     {
+      kicker: 'Training',
+      title: 'Treadmill Walking for High Blood Pressure: Pace, Time, Safety',
+      blurb: 'Yes: regular walking lowers systolic blood pressure by about 4 mm Hg on average.',
+      url: '/treadmill-walking-for-high-blood-pressure/',
+    },
+    {
+      kicker: 'Training',
+      title: 'Walking on a Treadmill After Eating: How Soon, How Long',
+      blurb: 'An easy 10 to 15-minute treadmill walk can start soon after a meal and lowers the blood sugar rise.',
+      url: '/walking-on-treadmill-after-eating/',
+    },
+    {
       kicker: 'Speed',
       title: 'What Speed Should I Walk on a Treadmill?',
       blurb: 'How to find a moderate pace by feel, with typical speeds for brisk walking.',

@@ -439,6 +439,12 @@ export default {
   relatedHeading: 'Related Buying Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does a Smart Treadmill Cost?',
+      blurb: 'Most smart treadmills with a touchscreen cost $999 to $2,900 (7 Dec 2026), about $2,000 typical, plus $0 to $49.99 a month for classes.',
+      url: '/how-much-does-a-smart-treadmill-cost/',
+    },
+    {
       kicker: 'Ownership Cost',
       title: 'Is iFIT Worth It?',
       blurb: 'Membership cost, life without it and the ten-year arithmetic.',

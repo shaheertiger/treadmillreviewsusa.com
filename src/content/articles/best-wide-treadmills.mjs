@@ -568,6 +568,12 @@ export default {
   relatedHeading: 'Related Buying Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best 20-Inch Wide Treadmills',
+      blurb: 'The Horizon 7.0 AT is the best 20-inch wide treadmill: a 20 x 60 in.',
+      url: '/best-20-inch-wide-treadmills/',
+    },
+    {
       kicker: 'Belt Size',
       title: 'Treadmill Belt Size Guide',
       blurb: 'The belt lengths and widths that suit walking, jogging and running, by height and pace.',

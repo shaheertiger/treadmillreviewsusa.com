@@ -500,6 +500,12 @@ export default {
   relatedHeading: 'Related Treadmill Walking Guides',
   related: [
     {
+      kicker: 'Training',
+      title: 'Treadmill With Plantar Fasciitis: Walk, Run or Rest?',
+      blurb: 'Short, flat, easy treadmill walks are often tolerated with plantar fasciitis; pause running and steep incline, and see a doctor if pain…',
+      url: '/treadmill-with-plantar-fasciitis/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Running Shoes for Treadmill',
       blurb: 'Running-first shoes for the belt, including the Bondi 9 for long incline walks.',

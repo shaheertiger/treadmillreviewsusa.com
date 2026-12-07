@@ -368,6 +368,12 @@ export default {
   relatedHeading: 'Related Ownership Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'Bosch Treadmill Motor: 3 Brands That Use It, How Long It Lasts',
+      blurb: 'A Bosch treadmill motor is named on 8 Amazon listings from 3 brands (Cybergoing, WELLFIT, CARDIRUN) from $152.99.',
+      url: '/bosch-treadmill-motor/',
+    },
+    {
       kicker: 'Whole Machine',
       title: 'How Long Do Treadmills Last?',
       blurb: 'Lifespans by tier, what fails first, and repair-or-replace.',

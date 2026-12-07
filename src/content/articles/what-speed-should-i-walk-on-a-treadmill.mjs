@@ -425,6 +425,18 @@ export default {
   relatedHeading: 'Related Training Guides',
   related: [
     {
+      kicker: 'Training',
+      title: 'Average Walking Speed on a Treadmill: mph and km/h by Age and Sex',
+      blurb: 'The average adult walks at about 2.5 to 3 mph (4 to 4.8 km/h), and a brisk treadmill walk is 3 to 3.5 mph.',
+      url: '/average-walking-speed-on-a-treadmill/',
+    },
+    {
+      kicker: 'Training',
+      title: 'What Speed Should I Run on a Treadmill?',
+      blurb: 'Most beginners run 4 to 5.5 mph, regular runners do easy runs at 5 to 6.5 mph and fast runners 7 mph plus.',
+      url: '/what-speed-should-i-run-on-a-treadmill/',
+    },
+    {
       kicker: 'Steps',
       title: 'Steps on a Treadmill in 30 Minutes',
       blurb: 'About 2,900 at 2 mph to 3,900 at 4 mph, by speed and height.',

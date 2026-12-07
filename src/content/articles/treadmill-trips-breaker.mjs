@@ -461,6 +461,18 @@ export default {
   relatedHeading: 'Related Fault Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Treadmill Outlet Requirements: 15 vs 20 Amp Circuits Explained',
+      blurb: 'Most home treadmills need a grounded 120-volt outlet on a dedicated 15-amp circuit; 20 amps is for heavy or commercial machines.',
+      url: '/treadmill-outlet-requirements/',
+    },
+    {
+      kicker: 'Fix',
+      title: 'Treadmill GFCI Outlet: Why It Trips and What 9 Makers Say',
+      blurb: 'Most treadmill manuals say not to plug into a GFCI outlet, which cuts power at about 4 to 6 mA of leakage.',
+      url: '/treadmill-gfci-outlet/',
+    },
+    {
       kicker: 'Diagnosis',
       title: 'Treadmill Shuts Off by Itself',
       blurb: 'Stops with no tripped breaker — diagnosed by when it happens.',

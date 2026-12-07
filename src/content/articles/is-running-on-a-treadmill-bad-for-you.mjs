@@ -527,6 +527,30 @@ export default {
   relatedHeading: 'Related Training Guides',
   related: [
     {
+      kicker: 'Training',
+      title: 'Why Do My Feet Go Numb on the Treadmill?',
+      blurb: 'Feet going numb on a treadmill is most often tight laces or snug shoes pressing on a nerve.',
+      url: '/numb-feet-on-treadmill/',
+    },
+    {
+      kicker: 'Training',
+      title: 'Why Do I Feel Sick After Running on a Treadmill?',
+      blurb: 'Feeling sick after a treadmill run usually comes from stopping too fast, hard efforts, food timing, heat, fluids or low sugar.',
+      url: '/nausea-after-treadmill/',
+    },
+    {
+      kicker: 'Training',
+      title: 'Dizzy After Getting Off a Treadmill?',
+      blurb: 'Usually one of 6 causes: a harmless "floor is moving" after-effect, or a blood pressure dip from stopping suddenly, heat, dehydration,…',
+      url: '/dizzy-after-treadmill/',
+    },
+    {
+      kicker: 'Training',
+      title: 'Shin Splints From the Treadmill: 6 Causes and How to Recover',
+      blurb: 'Treadmill shin splints usually come from doing too much too soon, not the belt.',
+      url: '/shin-splints-from-treadmill/',
+    },
+    {
       kicker: 'Comparison',
       title: 'Treadmill vs. Running Outside',
       blurb: 'Air resistance, the 1% incline convention, heat, pacing and how runners blend the two.',

@@ -481,6 +481,12 @@ export default {
   relatedHeading: 'Related Joint-Friendly Walking Guides',
   related: [
     {
+      kicker: 'Training',
+      title: 'Treadmill Walking for Back Pain: Does It Help, and How Much?',
+      blurb: 'Usually yes: trials find walking works about as well as other exercise for chronic low back pain, and a 2024 trial delayed relapse from…',
+      url: '/treadmill-walking-for-back-pain/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Treadmills for Bad Knees',
       blurb: 'Cushioned decks, low step-ups and sturdy rails compared.',

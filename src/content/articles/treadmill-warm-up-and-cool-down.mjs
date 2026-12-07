@@ -476,6 +476,18 @@ export default {
   relatedHeading: 'Related Training Guides',
   related: [
     {
+      kicker: 'Training',
+      title: 'Why Do I Feel Sick After Running on a Treadmill?',
+      blurb: 'Feeling sick after a treadmill run usually comes from stopping too fast, hard efforts, food timing, heat, fluids or low sugar.',
+      url: '/nausea-after-treadmill/',
+    },
+    {
+      kicker: 'Training',
+      title: 'Dizzy After Getting Off a Treadmill?',
+      blurb: 'Usually one of 6 causes: a harmless "floor is moving" after-effect, or a blood pressure dip from stopping suddenly, heat, dehydration,…',
+      url: '/dizzy-after-treadmill/',
+    },
+    {
       kicker: 'Basics',
       title: 'How to Use a Treadmill',
       blurb: 'The safe first session: safety key, stepping on and off, and stopping.',

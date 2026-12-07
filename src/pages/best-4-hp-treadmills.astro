@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "Niceday",
     category: "Best 4 HP Treadmill With a 20 x 60 Deck Under $3,000",
     badge: "Best Full-Length Deck",
-    amazonUrl: "https://www.amazon.com/s?k=Niceday%20TM3%20Commercial%20Series%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GZ399ZMV?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41usFiz6yyL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $2,600 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":2600,"high":2600},
@@ -63,13 +63,13 @@ const PRODUCTS = [
   },
   {
     id: "urevo-cyber-mega",
-    name: "UREVO Cyber Mega 4.0 HP Brushless Treadmill",
+    name: "UREVO CyberMega",
     brand: "UREVO",
     category: "Best 4 HP Treadmill for Running Under $1,000",
     badge: "Best Under $1,000",
-    amazonUrl: "https://www.amazon.com/s?k=UREVO%20Cyber%20Mega%204.0%20HP%20Brushless%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GJRK165Y?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41ENKZ3LzYL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $900 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":900,"high":900},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "Body-Solid",
     category: "Only Pick That States Its Continuous Rating",
     badge: "Most Honest Rating",
-    amazonUrl: "https://www.amazon.com/s?k=Body-Solid%20Endurance%20T25%20Folding%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B08N8LWRTL?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41V1+UerDuL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $1,965 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":1965,"high":1965},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "WELLFIT",
     category: "Best Budget 4 HP Treadmill for Heavier Walkers",
     badge: "Best Budget Capacity",
-    amazonUrl: "https://www.amazon.com/s?k=WELLFIT%204.0%20HP%20Heavy%20Duty%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DHV7RDF4?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41x79BbxjvL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $450 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":450,"high":450},
@@ -144,13 +144,13 @@ const PRODUCTS = [
   },
   {
     id: "therun-16-auto-incline",
-    name: "THERUN 16% Auto Incline Treadmill",
+    name: "THERUN 16% Folding Incline Treadmill",
     brand: "THERUN",
     category: "Best Budget 4 HP Treadmill With Auto Incline",
     badge: "Best Budget Incline",
-    amazonUrl: "https://www.amazon.com/s?k=THERUN%2016%25%20Auto%20Incline%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DNJVTQ2J?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41HAdIkHr8L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $450 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":450,"high":450},
@@ -374,9 +374,10 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <figure class="ed-hero">
         <div class="ed-hero-collage">
           <a href="#3g-cardio-elite-runner-x"><img src="https://m.media-amazon.com/images/I/41KcqkKo0oL._SL500_.jpg" alt="3G Cardio Elite Runner X" width="500" height="500" decoding="async" /></a>
-          <a href="#umay-20-auto-incline"><img src="https://m.media-amazon.com/images/I/51kGC5IqQjL._SL500_.jpg" alt="UMAY Fitness 20% Auto Incline Treadmill" width="500" height="500" decoding="async" /></a>
+          <a href="#niceday-tm3"><img src="https://m.media-amazon.com/images/I/41usFiz6yyL._SL500_.jpg" alt="Niceday TM3 Commercial Series Treadmill" width="500" height="500" decoding="async" /></a>
+          <a href="#urevo-cyber-mega"><img src="https://m.media-amazon.com/images/I/41ENKZ3LzYL._SL500_.jpg" alt="UREVO CyberMega" width="500" height="500" decoding="async" /></a>
         </div>
-        <figcaption>3G Cardio Elite Runner X · UMAY Fitness 20% Auto Incline Treadmill</figcaption>
+        <figcaption>3G Cardio Elite Runner X · Niceday TM3 Commercial Series Treadmill · UREVO CyberMega</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -404,7 +405,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
-              <span class="tp-label"><span class="tp-award">Best Under $1,000:</span> <a href="#urevo-cyber-mega">UREVO Cyber Mega 4.0 HP Brushless Treadmill</a></span>
+              <span class="tp-label"><span class="tp-award">Best Under $1,000:</span> <a href="#urevo-cyber-mega">UREVO CyberMega</a></span>
               <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
@@ -416,7 +417,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <a href={PRODUCTS[4].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
-              <span class="tp-label"><span class="tp-award">Best Budget Incline:</span> <a href="#therun-16-auto-incline">THERUN 16% Auto Incline Treadmill</a></span>
+              <span class="tp-label"><span class="tp-award">Best Budget Incline:</span> <a href="#therun-16-auto-incline">THERUN 16% Folding Incline Treadmill</a></span>
               <a href={PRODUCTS[5].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>

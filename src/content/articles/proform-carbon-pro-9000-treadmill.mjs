@@ -477,6 +477,12 @@ export default {
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
     {
+      kicker: 'Compare',
+      title: 'ProForm Carbon Pro 9000 vs Carbon TLS',
+      blurb: 'ProForm Carbon Pro 9000 vs Carbon TLS: $1,599 vs $754.97 on Amazon (7 Dec 2026).',
+      url: '/proform-carbon-pro-9000-vs-carbon-tls/',
+    },
+    {
       kicker: 'Roundup',
       title: 'Best ProForm Treadmills',
       blurb: 'All four treadmills ProForm sells, ranked, with the older models to skip.',

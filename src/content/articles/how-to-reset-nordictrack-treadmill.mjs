@@ -494,6 +494,12 @@ export default {
   relatedHeading: 'Related Troubleshooting Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Old NordicTrack Treadmill Problems: Reset Button and 7 Fixes',
+      blurb: 'On an old NordicTrack, the reset button is a breaker by the power cord: wait 5 minutes, press it in, then reset the console with Stop,…',
+      url: '/old-nordictrack-treadmill-problems/',
+    },
+    {
       kicker: 'Diagnosis',
       title: "Treadmill Won't Turn On",
       blurb: 'The safety key, reset switch, outlet and fuse, in order.',

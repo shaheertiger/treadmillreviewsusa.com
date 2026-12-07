@@ -438,6 +438,18 @@ export default {
   relatedHeading: 'Related Low-Impact Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'How Much Does an AlterG Treadmill Cost?',
+      blurb: 'An AlterG treadmill costs about $32,000 to $45,000 to buy (median $40,620 across 22 federal orders); sessions run $12.50 to $75 each in…',
+      url: '/how-much-does-an-alterg-treadmill-cost/',
+    },
+    {
+      kicker: 'Review',
+      title: 'AlterG Anti-Gravity Treadmill',
+      blurb: 'The AlterG anti-gravity treadmill unweights you to as little as 20% of body weight in 1% steps.',
+      url: '/alterg-anti-gravity-treadmill/',
+    },
+    {
       kicker: 'Joints',
       title: 'Best Treadmills for Bad Knees',
       blurb: 'Machines suited to joint-conscious walkers, and what really matters.',

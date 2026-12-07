@@ -436,6 +436,12 @@ export default {
   relatedHeading: 'Related Ownership Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'Can You Put a Treadmill Upstairs?',
+      blurb: 'Yes, on a sound floor.',
+      url: '/can-you-put-a-treadmill-upstairs/',
+    },
+    {
       kicker: 'Planning',
       title: 'Treadmill Dimensions and Space Requirements',
       blurb: 'Footprints, folded sizes, ceiling height and clearance before you choose a spot.',

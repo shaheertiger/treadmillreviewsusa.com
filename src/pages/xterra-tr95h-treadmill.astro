@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "XTERRA",
     category: "Closest on Amazon: the Cheaper Hiker Without the Desk",
     badge: "Closest on Amazon",
-    amazonUrl: "https://www.amazon.com/s?k=XTERRA%20Fitness%20TR75H%20Hiker%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0G6N6XKXX?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41hoW4r9OIL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $1,300 (Amazon, 7 Dec 2026); $1,099.99 at XTERRA",
     priceBounds: {"low":1099.99,"high":1300},
@@ -207,6 +207,13 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <p class="ed-disclosure">
         Nobody pays to be reviewed here. If you buy through our links we may earn a commission, at no cost to you. <a href="/editorial-standards/">How we review.</a>
       </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#xterra-tr75h"><img src="https://m.media-amazon.com/images/I/41hoW4r9OIL._SL500_.jpg" alt="XTERRA Fitness TR75H Hiker Treadmill" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>XTERRA Fitness TR75H Hiker Treadmill</figcaption>
+      </figure>
 
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">

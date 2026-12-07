@@ -454,6 +454,12 @@ export default {
   relatedHeading: 'Related Buying Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'Treadmill Weight Limit by Brand: 17 Brands, From 220 to 500 lb',
+      blurb: 'Treadmill weight limits by brand: most walking pads 220-265 lb, Sole, Horizon and Bowflex 300-375 lb, commercial Life Fitness and True…',
+      url: '/treadmill-weight-limit-by-brand/',
+    },
+    {
       kicker: 'Cost',
       title: 'How Much Does a Heavy Duty Treadmill Cost?',
       blurb: '$250 to $4,250 by capacity tier (Dec 2026).',

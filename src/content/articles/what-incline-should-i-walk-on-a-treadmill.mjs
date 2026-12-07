@@ -435,6 +435,12 @@ export default {
   relatedHeading: 'Related Training Guides',
   related: [
     {
+      kicker: 'Training',
+      title: 'Calf Pain After Incline Walking: Causes and What to Change',
+      blurb: 'Calf pain after incline walking is usually overload: one study found calf activity up 175% at a 9 degree grade.',
+      url: '/calf-pain-after-incline-walking/',
+    },
+    {
       kicker: 'Workout',
       title: 'The 12-3-30 Treadmill Workout',
       blurb: 'The viral incline walk, and modified versions to build up to it.',

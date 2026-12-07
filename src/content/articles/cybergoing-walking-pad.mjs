@@ -664,6 +664,12 @@ export default {
   relatedHeading: 'Related Walking Pad and Brand Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'Bosch Treadmill Motor: 3 Brands That Use It, How Long It Lasts',
+      blurb: 'A Bosch treadmill motor is named on 8 Amazon listings from 3 brands (Cybergoing, WELLFIT, CARDIRUN) from $152.99.',
+      url: '/bosch-treadmill-motor/',
+    },
+    {
       kicker: 'Roundup',
       title: 'Best Walking Pads',
       blurb: 'Where Cybergoing sits against the whole walking pad field.',

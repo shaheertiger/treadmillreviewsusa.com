@@ -598,6 +598,18 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'DeerRun Walking Pad Troubleshooting: Won’t Start, Belt, Remote',
+      blurb: 'DeerRun walking pad stopped or won’t start? Check 4 things first: power, the safety key, heat and belt friction.',
+      url: '/deerrun-walking-pad-troubleshooting/',
+    },
+    {
+      kicker: 'Cost',
+      title: 'How Much Does a DeerRun Walking Pad Cost?',
+      blurb: 'DeerRun walking pads cost $119 to $319 on DeerRun’s store on 7 Dec 2026, about $239 typical; Amazon had them from $119.',
+      url: '/how-much-does-a-deerrun-walking-pad-cost/',
+    },
+    {
       kicker: 'Best List',
       title: 'Best Walking Pads',
       blurb: 'Six pads whose figures we could cross-check.',

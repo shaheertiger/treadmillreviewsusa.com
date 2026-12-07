@@ -446,6 +446,12 @@ export default {
   relatedHeading: 'Related Treadmill Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Folding Treadmills With Touchscreen',
+      blurb: 'The Sole F83 ($1,799.99) is the best folding treadmill with a touchscreen and no subscription.',
+      url: '/best-folding-treadmills-with-touchscreen/',
+    },
+    {
       kicker: 'Features',
       title: 'Best Treadmills With USB Charging Ports',
       blurb: 'Eight picks with a stated USB charging port.',

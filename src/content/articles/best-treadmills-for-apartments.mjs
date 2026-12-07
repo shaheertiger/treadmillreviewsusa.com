@@ -439,6 +439,12 @@ export default {
   relatedHeading: 'Related Apartment &amp; Space Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'Can You Have a Treadmill in an Apartment?',
+      blurb: 'Yes, in most apartments: a treadmill and user load the floor at about 25 psf, under the 40 psf design load.',
+      url: '/can-you-have-a-treadmill-in-an-apartment/',
+    },
+    {
       kicker: 'Noise',
       title: 'Quiet Treadmills',
       blurb: 'The acoustics in detail, beside the deck and in the room below.',

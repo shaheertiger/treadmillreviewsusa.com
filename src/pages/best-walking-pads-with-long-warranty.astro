@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "LifeSpan",
     category: "Cheapest 10-Year Frame Warranty",
     badge: "Best Value LifeSpan",
-    amazonUrl: "https://www.amazon.com/s?k=LifeSpan%20TR1200B%20Pro%20Under%20Desk%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BMM58PM1?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31UMHqL+woL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $1,199 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":1199,"high":1199},
@@ -89,13 +89,13 @@ const PRODUCTS = [
   },
   {
     id: "merach-w50-trekpad",
-    name: "MERACH NovaWalk W50 TrekPad",
+    name: "MERACH W50 Walking Pad",
     brand: "MERACH",
     category: "Best Warranty on an Incline Walking Pad",
     badge: "Best With Incline",
-    amazonUrl: "https://www.amazon.com/dp/B0HJTT2S6R?tag=sktiger-20&linkCode=ll1",
+    amazonUrl: "https://www.amazon.com/dp/B0F6NHNQK9?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: {"url":"https://m.media-amazon.com/images/I/41N86eQUrbL._SL500_.jpg","width":500,"height":500},
+    image: {"url":"https://m.media-amazon.com/images/I/41LxzDBxUsL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $300 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":300,"high":300},
@@ -120,9 +120,9 @@ const PRODUCTS = [
     brand: "HADMAX",
     category: "Cheapest Two-Year Walking Pad Warranty",
     badge: "Best Budget",
-    amazonUrl: "https://www.amazon.com/s?k=HADMAX%20Walking%20Pad%20Treadmill%20with%20Incline%20and%20Height%20Adjustable%20Handle%20Bar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H2W4GDTB?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41m1RZRVZxL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $144 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":144,"high":144},
@@ -143,13 +143,13 @@ const PRODUCTS = [
   },
   {
     id: "sunny-wifi-treadpad",
-    name: "Sunny Health & Fitness Wi-Fi Treadpad Walking Treadmill",
+    name: "Sunny Health & Fitness Treadpad 100 SF-T724064",
     brand: "Sunny Health & Fitness",
     category: "Longest Frame Warranty Under $300",
     badge: "Longest Frame Under $300",
-    amazonUrl: "https://www.amazon.com/s?k=Sunny%20Health%20%26%20Fitness%20Wi-Fi%20Treadpad%20Walking%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DMGF2DSC?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/3155KeWMX5L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $300 (Amazon, 7 Dec 2026)",
     priceBounds: {"low":300,"high":300},
@@ -338,9 +338,9 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <div class="ed-hero-collage">
           <a href="#lifespan-tx6"><img src="https://m.media-amazon.com/images/I/31wESmkNoZL._SL500_.jpg" alt="LifeSpan TX6 Under Desk Treadmill" width="500" height="500" decoding="async" /></a>
           <a href="#lifespan-tr5000b-pro-plus"><img src="https://m.media-amazon.com/images/I/314eClzr28L._SL500_.jpg" alt="LifeSpan TR5000B Pro+ GlowUp Under Desk Treadmill" width="500" height="500" decoding="async" /></a>
-          <a href="#merach-w50-trekpad"><img src="https://m.media-amazon.com/images/I/41N86eQUrbL._SL500_.jpg" alt="MERACH NovaWalk W50 TrekPad" width="500" height="500" decoding="async" /></a>
+          <a href="#lifespan-tr1200b-pro"><img src="https://m.media-amazon.com/images/I/31UMHqL+woL._SL500_.jpg" alt="LifeSpan TR1200B Pro Under Desk Treadmill" width="500" height="500" decoding="async" /></a>
         </div>
-        <figcaption>LifeSpan TX6 Under Desk Treadmill · LifeSpan TR5000B Pro+ GlowUp Under Desk Treadmill · MERACH NovaWalk W50 TrekPad</figcaption>
+        <figcaption>LifeSpan TX6 Under Desk Treadmill · LifeSpan TR5000B Pro+ GlowUp Under Desk Treadmill · LifeSpan TR1200B Pro Under Desk Treadmill</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -370,7 +370,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
-              <span class="tp-label"><span class="tp-award">Best With Incline:</span> <a href="#merach-w50-trekpad">MERACH NovaWalk W50 TrekPad</a></span>
+              <span class="tp-label"><span class="tp-award">Best With Incline:</span> <a href="#merach-w50-trekpad">MERACH W50 Walking Pad</a></span>
               <a href={PRODUCTS[3].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
@@ -378,7 +378,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <a href={PRODUCTS[4].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
-              <span class="tp-label"><span class="tp-award">Longest Frame Under $300:</span> <a href="#sunny-wifi-treadpad">Sunny Health & Fitness Wi-Fi Treadpad Walking Treadmill</a></span>
+              <span class="tp-label"><span class="tp-award">Longest Frame Under $300:</span> <a href="#sunny-wifi-treadpad">Sunny Health & Fitness Treadpad 100 SF-T724064</a></span>
               <a href={PRODUCTS[5].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
           </ul>

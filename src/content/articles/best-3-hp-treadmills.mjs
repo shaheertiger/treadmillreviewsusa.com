@@ -561,6 +561,12 @@ export default {
   relatedHeading: 'Related Treadmill Motor Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best 4 HP Treadmills',
+      blurb: 'Only 1 of 7 "4 HP" treadmills states its continuous rating: 2 HP.',
+      url: '/best-4-hp-treadmills/',
+    },
+    {
       kicker: 'Motors',
       title: 'Treadmill Horsepower Guide',
       blurb: 'CHP, peak HP and treadmill duty, and the continuous rating to buy for your weight and pace.',

@@ -437,6 +437,12 @@ export default {
   relatedHeading: 'Related Training Guides',
   related: [
     {
+      kicker: 'Training',
+      title: 'Walking on a Treadmill After Eating: How Soon, How Long',
+      blurb: 'An easy 10 to 15-minute treadmill walk can start soon after a meal and lowers the blood sugar rise.',
+      url: '/walking-on-treadmill-after-eating/',
+    },
+    {
       kicker: 'Programme',
       title: 'Treadmill Workouts for Weight Loss',
       blurb: 'Sessions built around consistency rather than punishment.',
