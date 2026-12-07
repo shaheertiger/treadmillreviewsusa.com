@@ -51,7 +51,7 @@ export default {
             Horizon 7.4 AT-04, 7.8 AT-04, Bowflex T9 and T16 share a $14.99 belt; the Schwinn 810's was $7.19.</li>
             <li><strong>Treadmill Doctor</strong> listed 4,800 drive belt products; across 398 distinct treadmill drive
             belt part numbers the median was $24.99 and the middle half sat between $19.99 and $29.99. NordicTrack and
-            ProForm belts were mostly $19.99; gym-grade Precor, Matrix and Cybex belts ran up to $100.55.</li>
+            ProForm belts were mostly $19.99; gym-grade Precor, Matrix and <a href="/cybex-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Cybex</a> belts ran up to $100.55.</li>
             <li><strong>Amazon</strong> drive belts ran from $8.99 to $29.99, with a median of $18.27 across 14
             listings, most of them aftermarket belts matched to an original part number.</li>
             <li><strong>Labor:</strong> Treadmill Doctor's certified-technician service was $269.99 for the first
@@ -109,7 +109,7 @@ export default {
             that many machines is cheap and is unlikely to disappear.
           </p>
           <p>
-            Second, <strong>the store you buy from can matter</strong>. The Bowflex Treadmill 10 and 22 belt, part
+            Second, <strong>the store you buy from can matter</strong>. The <a href="/bowflex-treadmill-10/" class="text-[#0F62FE] font-medium" data-autolink>Bowflex Treadmill 10</a> and 22 belt, part
             1000513081, was $15.59 on the Bowflex store and $22.99 when the same model's parts list was opened on the
             Johnson Fitness store that day. The gap is small in dollars, but the lesson is the same one we found with
             rollers: look your model up on its own brand's store first.
