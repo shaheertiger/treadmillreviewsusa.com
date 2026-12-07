@@ -1,0 +1,800 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "What Is a Good Mile Time on a Treadmill? By Age and Level";
+const description =
+  "A good treadmill mile for a 20 to 30 year old is about 7:35 for men and 8:26 for women (50% age grade). Mile times and mph settings by age from 20 to 80.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Workouts & Training", item: "https://www.treadmillreviewsusa.com/training/" },
+        { "@type": "ListItem", position: 3, name: "Good Mile Time on a Treadmill", item: "https://www.treadmillreviewsusa.com/good-mile-time-on-a-treadmill/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is a good mile time on a treadmill for a beginner?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Running the whole mile without stopping is the first milestone, at whatever speed. After that, a solid first goal is the 40% age-grade mark: about 9:30 (6.3 mph) for a man of 20 to 30 and 10:32 (5.7 mph) for a woman, and about 12:00 and 13:10 at 60. Run it at 1% incline to compare with an outdoor mile.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is a good mile time by age?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Using the USATF 2025 road standards, a good recreational mile (50% age grade) is about 7:35 for men and 8:26 for women at 20 to 30, 8:08 and 8:40 at 40, 8:48 and 9:24 at 50, 9:34 and 10:32 at 60, and 10:30 and 11:58 at 70. The full tables above give every five years from 20 to 80.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is a 10 minute mile on a treadmill good?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For most adults who are not regular racers, yes. A 10:00 mile is 6.0 mph. It is just slower than the 40% age-grade mark for a man in his 20s (9:28) and faster than that mark for a woman of the same age (10:32) and for men from about 40. For men from 65 and women from 60, it is a 50% performance or better.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it easier to run a mile on a treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Slightly, at 0% incline, because there is no air resistance. Jones and Doust (Journal of Sports Sciences, 1996) found a 1% grade made treadmill running cost the same energy as level road running at about 6.5 to 11 mph. Console speed errors can also flatter or penalise your time.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What speed is an 8 minute mile on a treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "7.5 mph. Divide 60 by the mile time in minutes: 60 &divide; 8 = 7.5. On the age tables, an 8:00 mile is better than a 50% performance for a man from about 40 and for a woman of any adult age.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the average mile time on a treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "There is no official national average, and any average depends heavily on who was measured. Rather than an average, the age-grading tables on this page compare your time with the best performances for your age and sex, which is a fairer way to judge whether a time is good.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/good-mile-time-on-a-treadmill/";
+const HUB = SECTIONS.find((s) => s.slug === "training");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "good mile time treadmill",
+      "average mile time by age",
+      "treadmill mile pace chart",
+      "mile time by age and sex",
+      "age graded mile",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See Mile Times by Age", link: "#by-age" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/training/">Workouts & Training</a>
+        <span aria-hidden="true">›</span>
+        <span>Training</span>
+      </nav>
+      <h1 class="ed-title">What Is a Good Mile Time on a Treadmill?</h1>
+      <p class="ed-dek">
+        For a man aged 20 to 30, a mile in about 7:35 (7.9 mph) is a good recreational time and 9:30 (6.3 mph) is a solid first goal; for a woman the same marks are about 8:26 (7.1 mph) and 10:32 (5.7 mph). The targets get slower with age, and the tables below give them for every five years from 20 to 80.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on published exercise guidance. General information, not medical advice.</span>
+        </div>
+        <a href="#by-age" class="btn-ghost">Mile Times by Age</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          "Good" is the hard word in this question. A 9-minute mile is a fine achievement for a
+          55-year-old woman in her first year of running and an easy jog for a 25-year-old who
+          races. So this page does not give one number. It uses the age-grading standards that USA
+          Track &amp; Field's masters long-distance council publishes for the road mile, turns them
+          into target times for each age and sex, and then converts every time into the speed to
+          set on a treadmill.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#by-age">Good Mile Times by Age: Men</a></li>
+            <li><a href="#by-age-women">Good Mile Times by Age: Women</a></li>
+            <li><a href="#age-grading">How These Numbers Work (and What They Are Not)</a></li>
+            <li><a href="#by-level">Mile Times by Level, With Treadmill Speeds</a></li>
+            <li><a href="#treadmill-vs-road">Is a Treadmill Mile the Same as a Road Mile?</a></li>
+            <li><a href="#set-the-speed">What Speed to Set for a Target Mile Time</a></li>
+            <li><a href="#mile-test">How to Run a Fair Mile Test on a Treadmill</a></li>
+            <li><a href="#improve">How to Get a Faster Mile on the Treadmill</a></li>
+            <li><a href="#walking-mile">What Is a Good Walking Mile Time?</a></li>
+            <li><a href="#calories-per-mile">Does a Faster Mile Burn More Calories?</a></li>
+            <li><a href="#mile-and-beyond">What Your Mile Time Says About Longer Runs</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>A good mile time on a treadmill for a recreational adult runner is roughly 7:35
+            to 9:30 for men and 8:30 to 10:30 for women in their 20s and 30s, which is a treadmill
+            setting of about 6.3 to 7.9 mph for men and 5.7 to 7.1 mph for women.</strong> Those
+            ranges are the 40% and 50% marks on the USATF 2025 road age-grading standards for the
+            mile, and they get slower as you age.
+          </p>
+          <ul>
+            <li><strong>A solid first goal (40% age grade):</strong> about 9:28 for a man of 20 to
+            30 and 10:32 for a woman; about 10:10 and 10:50 at 40; about 12:00 and 13:10 at 60.</li>
+            <li><strong>A good recreational time (50%):</strong> about 7:35 for men and 8:26 for
+            women of 20 to 30; 8:08 and 8:40 at 40; 9:34 and 10:32 at 60.</li>
+            <li><strong>A strong club-runner time (60%):</strong> about 6:18 for men and 7:02 for
+            women of 20 to 30; 7:58 and 8:47 at 60.</li>
+            <li><strong>Brand new to running?</strong> Finishing a mile without walking is the first
+            milestone. At 30% of the standard, a 20-year-old man runs about 12:37 (4.8 mph) and a
+            woman about 14:03 (4.3 mph), and both are perfectly respectable starts.</li>
+            <li><strong>Set the treadmill to 1% incline</strong> if you want the time to match what
+            you would run outdoors on flat ground. A study in the Journal of Sports Sciences found
+            1% best matched the energy cost of road running.</li>
+          </ul>
+          <p>
+            To turn any mile time into a treadmill setting, or the reverse, use our <a href="/treadmill-pace-and-speed-chart/" class="text-[#0F62FE] font-medium">treadmill pace chart</a>.
+            This page answers the next question: which of those times counts as good for you. The
+            site reviews equipment and does not give medical advice. If you have a heart, lung or
+            joint condition, or have not exercised in a long time, talk to your doctor before
+            running a timed mile.
+          </p>
+        </div>
+
+        <div id="by-age" class="scroll-mt-24">
+          <h2>Good Mile Times by Age: Men</h2>
+<p>
+            The table below takes the USATF Masters Long Distance Running Council's 2025 road
+            standard for the 1 mile at each age (the "100% standard" column, roughly the best time
+            anyone of that age and sex has been expected to run) and shows the time that equals
+            40%, 50%, 60% and 70% of it. The figure in brackets is the treadmill speed in mph that
+            produces that mile time. Speeds are rounded to one decimal place, the step most
+            treadmill consoles use; round up rather than down if you want to be sure of the time.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Age</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">100% standard</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">40% (solid start)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">50% (good)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">60% (strong)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">70% (very strong)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">20</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3:47</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:28 <span class="text-gray-400">(6.3 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:34 <span class="text-gray-400">(7.9 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:18 <span class="text-gray-400">(9.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:24 <span class="text-gray-400">(11.1 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">25</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3:47</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:28 <span class="text-gray-400">(6.3 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:34 <span class="text-gray-400">(7.9 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:18 <span class="text-gray-400">(9.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:24 <span class="text-gray-400">(11.1 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">30</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3:48</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:30 <span class="text-gray-400">(6.3 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:36 <span class="text-gray-400">(7.9 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:20 <span class="text-gray-400">(9.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:26 <span class="text-gray-400">(11.1 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">35</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3:56</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:50 <span class="text-gray-400">(6.1 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:52 <span class="text-gray-400">(7.6 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:33 <span class="text-gray-400">(9.2 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:37 <span class="text-gray-400">(10.7 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">40</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:04</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:10 <span class="text-gray-400">(5.9 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:08 <span class="text-gray-400">(7.4 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:47 <span class="text-gray-400">(8.9 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:49 <span class="text-gray-400">(10.3 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">45</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:14</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:35 <span class="text-gray-400">(5.7 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:28 <span class="text-gray-400">(7.1 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:03 <span class="text-gray-400">(8.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:03 <span class="text-gray-400">(9.9 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">50</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:24</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11:00 <span class="text-gray-400">(5.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:48 <span class="text-gray-400">(6.8 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:20 <span class="text-gray-400">(8.2 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:17 <span class="text-gray-400">(9.5 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">55</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:35</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11:28 <span class="text-gray-400">(5.2 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:10 <span class="text-gray-400">(6.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:38 <span class="text-gray-400">(7.9 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:33 <span class="text-gray-400">(9.2 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">60</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:47</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11:58 <span class="text-gray-400">(5.0 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:34 <span class="text-gray-400">(6.3 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:58 <span class="text-gray-400">(7.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:50 <span class="text-gray-400">(8.8 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">65</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:01</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12:33 <span class="text-gray-400">(4.8 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:02 <span class="text-gray-400">(6.0 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:22 <span class="text-gray-400">(7.2 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:10 <span class="text-gray-400">(8.4 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">70</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:15</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13:08 <span class="text-gray-400">(4.6 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:30 <span class="text-gray-400">(5.7 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:45 <span class="text-gray-400">(6.9 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:30 <span class="text-gray-400">(8.0 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">75</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:39</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14:08 <span class="text-gray-400">(4.2 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11:18 <span class="text-gray-400">(5.3 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:25 <span class="text-gray-400">(6.4 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:04 <span class="text-gray-400">(7.4 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">80</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:16</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15:40 <span class="text-gray-400">(3.8 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12:32 <span class="text-gray-400">(4.8 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:27 <span class="text-gray-400">(5.7 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:57 <span class="text-gray-400">(6.7 mph)</span></td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read across a row to see the spread at one age, and down a column to see how a fixed
+            level of fitness relative to your age slows by the decade. A man who runs a 7:34 mile
+            at 25 and an 8:48 mile at 50 has, on this scale, kept exactly the same standing: both
+            are 50% performances. That is the point of age-grading. It removes the unfair
+            comparison between your current self and your younger self, or between you and a
+            runner 30 years younger.
+          </p>
+          <p>
+            The standards barely move between 20 and 30 and then slow at an increasing rate: about
+            8 seconds per five years in the late 30s, 10 to 14 seconds in the 40s and 50s, and more
+            than 20 seconds per five years after 70. The 100% times at the youngest ages (3:47) sit
+            at the very top of the sport; nobody needs to compare themselves with that column, it is
+            only there to show where the percentages come from.
+          </p>
+        </div>
+
+        <div id="by-age-women" class="scroll-mt-24">
+          <h2>Good Mile Times by Age: Women</h2>
+<p>
+            The women's table works the same way, from the USATF 2025 women's road standard for
+            the mile. The standard holds at 4:13 from 20 to 30, then slows more gently than the
+            men's through the 30s and more steeply from the 50s on.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Age</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">100% standard</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">40% (solid start)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">50% (good)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">60% (strong)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">70% (very strong)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">20</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:13</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:33 <span class="text-gray-400">(5.7 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:26 <span class="text-gray-400">(7.1 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:02 <span class="text-gray-400">(8.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:01 <span class="text-gray-400">(10.0 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">25</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:13</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:33 <span class="text-gray-400">(5.7 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:26 <span class="text-gray-400">(7.1 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:02 <span class="text-gray-400">(8.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:01 <span class="text-gray-400">(10.0 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">30</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:13</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:33 <span class="text-gray-400">(5.7 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:26 <span class="text-gray-400">(7.1 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:02 <span class="text-gray-400">(8.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:01 <span class="text-gray-400">(10.0 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">35</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:15</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:38 <span class="text-gray-400">(5.6 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:30 <span class="text-gray-400">(7.1 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:05 <span class="text-gray-400">(8.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:04 <span class="text-gray-400">(9.9 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">40</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:20</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:50 <span class="text-gray-400">(5.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:40 <span class="text-gray-400">(6.9 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:13 <span class="text-gray-400">(8.3 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:11 <span class="text-gray-400">(9.7 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">45</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:28</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11:10 <span class="text-gray-400">(5.4 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:56 <span class="text-gray-400">(6.7 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:27 <span class="text-gray-400">(8.1 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:23 <span class="text-gray-400">(9.4 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">50</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:42</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11:45 <span class="text-gray-400">(5.1 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:24 <span class="text-gray-400">(6.4 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:50 <span class="text-gray-400">(7.7 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:43 <span class="text-gray-400">(8.9 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">55</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:58</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12:25 <span class="text-gray-400">(4.8 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:56 <span class="text-gray-400">(6.0 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:17 <span class="text-gray-400">(7.2 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:06 <span class="text-gray-400">(8.5 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">60</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:16</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13:10 <span class="text-gray-400">(4.6 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:32 <span class="text-gray-400">(5.7 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:47 <span class="text-gray-400">(6.8 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:31 <span class="text-gray-400">(8.0 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">65</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:36</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14:00 <span class="text-gray-400">(4.3 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11:12 <span class="text-gray-400">(5.4 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:20 <span class="text-gray-400">(6.4 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:00 <span class="text-gray-400">(7.5 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">70</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:59</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14:58 <span class="text-gray-400">(4.0 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11:58 <span class="text-gray-400">(5.0 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:58 <span class="text-gray-400">(6.0 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:33 <span class="text-gray-400">(7.0 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">75</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:26</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16:05 <span class="text-gray-400">(3.7 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12:52 <span class="text-gray-400">(4.7 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:43 <span class="text-gray-400">(5.6 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:11 <span class="text-gray-400">(6.5 mph)</span></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">80</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:57</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17:23 <span class="text-gray-400">(3.5 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13:54 <span class="text-gray-400">(4.3 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11:35 <span class="text-gray-400">(5.2 mph)</span></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:56 <span class="text-gray-400">(6.0 mph)</span></td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            One useful consequence: because the women's standard slows more slowly in the late 30s
+            and 40s, the gap between the men's and women's tables narrows in middle age. At 25 the
+            50% times are 7:34 and 8:26, a 52-second gap. At 45 they are 8:28 and 8:56, a 28-second
+            gap. From the 50s onward the women's standard slows faster and the gap widens again.
+          </p>
+          <p>
+            If you are between the ages shown, the real standard changes a little every year; the
+            calculator linked in the sources at the end of this page, maintained by Howard Grubb,
+            gives the exact figure for your age. The five-year rows above are close enough for
+            setting a goal.
+          </p>
+        </div>
+
+        <div id="age-grading" class="scroll-mt-24">
+          <h2>How These Numbers Work (and What They Are Not)</h2>
+<p>
+            Age-grading started with tables compiled for masters athletes in 1989 by National
+            Masters News and the World Association of Veteran Athletes. The current road tables
+            were developed by Alan Jones and Rex Harvey from 2002 onward, refreshed in 2010, 2015
+            and 2020, and the 2025 version was approved by USATF's Masters Long Distance Running
+            Council on 10 January 2025. For each distance and each single year of age they give a
+            standard time built from the best performances on record.
+          </p>
+          <p>
+            Your age-grade percentage is simply the standard divided by your time. If the standard
+            for your age is 4:24 (264 seconds, a 50-year-old man) and you run 8:48 (528 seconds),
+            you score 264 &divide; 528 = 50%. Work it backwards and you get the target times in the
+            tables: time = standard &divide; percentage.
+          </p>
+          <p>
+            Three things to keep in mind:
+          </p>
+          <ul>
+            <li><strong>The labels are ours.</strong> "Solid start", "good", "strong" and "very
+            strong" are this site's plain-English descriptions of the percentages, chosen for
+            recreational runners. They are not official USATF categories.</li>
+            <li><strong>It is not a population average.</strong> There is no official survey of how
+            fast American adults run a mile, and plenty of healthy adults do not run at all. The
+            tables tell you how your time compares with the best performances for your age, which
+            is a fairer yardstick than an average of whoever happened to be measured.</li>
+            <li><strong>It is built on road racing.</strong> The standards are for a flat, measured
+            road mile. A treadmill mile is close, but not identical, for reasons covered further
+            down.</li>
+          </ul>
+          <p>
+            Age-grading is also how you compare different distances. A 50% mile and a 50% 5K are
+            equivalent efforts on the same scale, so if your mile grades much higher than your 5K,
+            your speed is ahead of your endurance, and the reverse means you have more endurance
+            than top-end speed.
+          </p>
+        </div>
+
+        <div id="by-level" class="scroll-mt-24">
+          <h2>Mile Times by Level, With Treadmill Speeds</h2>
+<p>
+            If age tables feel abstract, here is the same scale described by where a runner usually
+            is in their training, using a 30-year-old as the example. Shift the times slower using
+            the age tables above if you are older.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Level (age grade)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Man, 30</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Woman, 30</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it usually looks like</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">First continuous mile (about 30%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12:40 &middot; 4.7 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14:03 &middot; 4.3 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Weeks into a run-walk plan; the goal is not stopping</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">Solid start (40%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:30 &middot; 6.3 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:32 &middot; 5.7 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A few months of regular running, two or three times a week</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">Good (50%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:36 &middot; 7.9 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:26 &middot; 7.1 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A consistent recreational runner who does some faster work</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">Strong (60%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:20 &middot; 9.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:02 &middot; 8.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A committed club runner with structured speed sessions</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">Very strong (70%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:26 &middot; 11.1 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:01 &middot; 10.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wins age-group awards at local races</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">Elite (80% and above)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4:45 &middot; 12.6 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:16 &middot; 11.4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Competitive at a high level; beyond most home treadmills</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The "what it usually looks like" column is a rough editorial guide, not data. Two
+            people with identical training can land a whole level apart because of body weight,
+            build and running history. Treat the levels as the next rung to aim for, not a verdict
+            on you.
+          </p>
+          <p>
+            Notice the speeds in the top rows. Many home treadmills top out at 10 or 12 mph, so a
+            70% mile for a young man (11.1 mph) is near the limit of the belt, and an 80% mile is
+            beyond most of them. If you are chasing those times, check your machine's maximum speed
+            before you plan a session around it. For the slower end, our guide to <a href="/what-speed-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">what speed to run on a treadmill</a> sets out easy, steady and hard speeds for each level of runner.
+          </p>
+        </div>
+
+        <div id="treadmill-vs-road" class="scroll-mt-24">
+          <h2>Is a Treadmill Mile the Same as a Road Mile?</h2>
+<p>
+            Close, but a flat treadmill mile is a little easier. Outdoors you push air out of the
+            way; on a treadmill you are standing still in the room and there is no headwind from
+            your own movement. Andrew Jones and Jonathan Doust measured this in a 1996 study in the <em>Journal of Sports Sciences</em> ("A 1% treadmill grade most accurately reflects the
+            energetic cost of outdoor running"). Nine trained male runners ran six-minute bouts at
+            speeds from 2.92 to 5.0 metres per second, about 6.5 to 11.2 mph, on a treadmill at 0%,
+            1%, 2% and 3% grade and on a level road.
+          </p>
+          <p>
+            The authors concluded that a 1% grade made the oxygen cost of treadmill running equal
+            to road running across that speed range, over runs of about five minutes. At the slower
+            speeds tested, 0% and 1% were both statistically indistinguishable from the road; at
+            4.17 and 4.58 m/s (about 9.3 and 10.2 mph), 0% was measurably easier than running
+            outside.
+          </p>
+          <p>
+            For a mile time, that leads to a simple rule:
+          </p>
+          <ul>
+            <li><strong>To compare with a road or track mile,</strong> run your treadmill mile at
+            1% incline. That is the closest match the research supports.</li>
+            <li><strong>At 0%,</strong> expect your treadmill mile to be slightly flattering,
+            especially if you are fast. The gap is small at jogging speed and grows as speed
+            rises, because air resistance grows with speed.</li>
+            <li><strong>Above 1%,</strong> you are running uphill. Any time you record is harder
+            than the equivalent road mile, which is good training but not a fair comparison.</li>
+          </ul>
+          <p>
+            The other variable is the treadmill itself. Console speed depends on the belt and
+            roller calibration, and a machine that reads 7.0 mph while really running at 6.8 mph
+            will hand you a mile time that is about 3% too fast. If your treadmill mile and your
+            track mile disagree by more than you would expect, our guide to <a href="/is-my-treadmill-speed-accurate/" class="text-[#0F62FE] font-medium">checking treadmill speed accuracy</a> shows how to count belt revolutions and work out the real speed. The research behind
+            the 1% setting is covered in more depth in <a href="/should-you-run-at-1-percent-incline/" class="text-[#0F62FE] font-medium">should you run at 1% incline</a>.
+          </p>
+        </div>
+
+        <div id="set-the-speed" class="scroll-mt-24">
+          <h2>What Speed to Set for a Target Mile Time</h2>
+<p>
+            Once you have a target from the tables, you need the speed. The formula is mph = 60
+            &divide; minutes per mile. Below are the speeds for common goal times, rounded to the
+            0.1 mph steps most consoles use, with the actual mile time that setting produces.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Goal mile</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Exact speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Set the treadmill to</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Mile time at that setting</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">15:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.00 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15:00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">13:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.62 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.7</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12:46</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">12:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.00 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12:00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">11:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.45 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:55</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">10:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.00 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">9:30</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.32 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.4</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:23</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">9:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.67 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.7</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:57</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">8:30</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.06 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:27</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">8:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.50 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">7:30</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.00 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:30</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">7:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.57 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.6</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:59</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">6:30</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.23 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:27</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">6:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.00 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">5:30</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.91 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:27</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Where the exact speed falls between two settings, the table rounds up so you finish
+            at or just under the goal. At walking and jogging speeds a single 0.1 mph step changes
+            the mile by roughly 15 to 40 seconds; above 8 mph it changes it by only 4 to 6 seconds, which is
+            why fast runners can fine-tune their pace far more precisely than beginners. For a
+            fuller table from 2 to 12 mph in both miles and kilometres, see the <a href="/treadmill-pace-and-speed-chart/" class="text-[#0F62FE] font-medium">treadmill speed chart</a>,
+            and for one popular target in detail, our page on <a href="/what-speed-is-a-10-minute-mile-on-a-treadmill/" class="text-[#0F62FE] font-medium">what speed a 10-minute mile is</a>.
+          </p>
+        </div>
+
+        <div id="mile-test" class="scroll-mt-24">
+          <h2>How to Run a Fair Mile Test on a Treadmill</h2>
+<p>
+            The tables are only useful if your own time is honest. A treadmill makes a timed mile
+            easy to repeat, which is its great advantage over the road, as long as you run it the
+            same way each time. A simple protocol:
+          </p>
+          <ol>
+            <li><strong>Pick the day.</strong> Test after an easy or rest day, not the day after a
+            long run or a hard session. Eat as you would before any run.</li>
+            <li><strong>Set 1% incline</strong> before you start, so the result compares with an
+            outdoor mile, and leave it there for the whole test.</li>
+            <li><strong>Warm up for 10 minutes.</strong> Walk for 3 to 4 minutes, jog easily for 5,
+            then add two or three 20-second pick-ups to near your goal speed with a minute of easy
+            jogging between them.</li>
+            <li><strong>Start the mile from a jog,</strong> not a standing start. Reset the distance
+            readout or note the current distance, then raise the speed to your planned pace in one
+            go.</li>
+            <li><strong>Pace the first half conservatively.</strong> Run the first half mile at the
+            speed for your goal time, or 0.1 to 0.2 mph slower. If you feel good at the halfway
+            mark, raise the speed in small steps.</li>
+            <li><strong>Hands off the rails.</strong> Holding on changes your stride and your effort,
+            and the time stops meaning anything.</li>
+            <li><strong>Record the time and the settings</strong> (speed changes and incline) when
+            the console reaches one mile, then cool down for 5 to 10 minutes at a walk or very easy
+            jog.</li>
+          </ol>
+          <p>
+            Because you control the speed, a treadmill mile is really a series of decisions about
+            when to speed up. The most common failure is setting the goal speed in the first minute
+            and then hanging on. Even pacing, or a slightly faster second half, almost always gives
+            the best time.
+          </p>
+          <p>
+            Repeat the test every four to eight weeks, not every week. Fitness changes slowly, and
+            a weekly all-out mile mostly measures how tired you are. If you have a heart condition,
+            high blood pressure or another condition that affects exercise, ask your doctor whether
+            an all-out effort is appropriate before you try one.
+          </p>
+        </div>
+
+        <div id="improve" class="scroll-mt-24">
+          <h2>How to Get a Faster Mile on the Treadmill</h2>
+<p>
+            Most runners improve their mile simply by running more often and more consistently.
+            Specific speed work speeds that up once you have a base. The CDC recommends that adults
+            get 150 minutes a week of moderate-intensity activity or 75 minutes of vigorous activity
+            such as jogging or running, plus at least two days of muscle-strengthening activity;
+            that is a sensible frame for a mile-focused week too.
+          </p>
+          <p>
+            A simple structure for a runner who already runs three times a week:
+          </p>
+          <ul>
+            <li><strong>One interval session.</strong> After a warm-up, run 6 to 8 repeats of 400
+            metres (about a quarter mile, or 0.25 on the console) at 0.3 to 0.5 mph faster than your
+            goal mile speed, with 1 to 2 minutes of walking or easy jogging between. As the
+            repeats get easier, add one, then raise the speed by 0.1 mph.</li>
+            <li><strong>One steady run.</strong> 20 to 30 minutes at a speed where you can talk in
+            short sentences, typically 1 to 1.5 mph slower than your mile pace.</li>
+            <li><strong>One easy or longer run.</strong> Conversational pace, gradually extending
+            the time. Endurance is what lets you hold your pace through the third quarter of the
+            mile, where most tests fall apart.</li>
+            <li><strong>Strength twice a week.</strong> Squats, lunges, calf raises and core work.
+            They will not show up as seconds in the first month, but they help you tolerate more
+            running.</li>
+          </ul>
+          <p>
+            Increase one thing at a time: more repeats, slightly faster repeats, or a longer easy
+            run, never all three in the same week. If you are starting from scratch, follow a
+            run-walk plan first; our guide to <a href="/how-to-start-running-on-a-treadmill/" class="text-[#0F62FE] font-medium">starting running on a treadmill</a> lays out the first eight weeks. Your first goal is the continuous mile; the 40% time
+            comes after that.
+          </p>
+        </div>
+
+        <div id="walking-mile" class="scroll-mt-24">
+          <h2>What Is a Good Walking Mile Time?</h2>
+<p>
+            Not everyone searching this is a runner. If you walk on a treadmill, the same 60
+            &divide; mph arithmetic gives your mile time, and the useful benchmarks are about speed
+            rather than age-grading, because the running tables above do not apply to walking.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Mile time</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pace description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">2.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Slow, recovery walk</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">2.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">24:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Comfortable stroll</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">3.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ordinary walking pace</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">3.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17:09</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brisk walk</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">4.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fast walk</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">4.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13:20</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power walk; many people jog here</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            A walking mile in 15 to 20 minutes (3 to 4 mph) is a reasonable target for most healthy
+            adults. Under 15 minutes is a fast walk that many people find more comfortable as a slow
+            jog. If walking is your exercise, adding incline raises the effort without raising the
+            speed, which is easier on the joints than pushing toward a jog. Older walkers and anyone
+            with balance concerns will find suitable starting speeds in our guide to <a href="/treadmill-speed-for-seniors/" class="text-[#0F62FE] font-medium">treadmill speed for seniors</a>.
+          </p>
+        </div>
+
+        <div id="calories-per-mile" class="scroll-mt-24">
+          <h2>Does a Faster Mile Burn More Calories?</h2>
+<p>
+            Less than you might expect. Running faster burns calories faster per minute, but you
+            also finish the mile sooner. The 2024 Adult Compendium of Physical Activities lists
+            MET values (multiples of resting energy use) for running at set speeds. Multiplying METs
+            by body weight in kilograms and by hours gives an estimate of calories, and the result
+            per mile is surprisingly flat across speeds.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Mile time</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">METs (Compendium)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Calories per mile, 154 lb (70 kg)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Calories per mile, 200 lb (91 kg)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">5.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">119</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">155</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">6.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">109</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">141</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">110</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">143</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">9.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:40</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">101</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">131</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">10.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">104</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">135</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            These are estimates from standard MET values, not measurements of any individual, and
+            your real burn depends on your weight, efficiency and fitness. The practical point
+            holds, though: for a given distance, calories change little with pace, so if burning
+            energy is your aim, covering more miles matters more than covering them faster. Speed
+            work earns its place by making you fitter, not by burning much more per mile.
+          </p>
+        </div>
+
+        <div id="mile-and-beyond" class="scroll-mt-24">
+          <h2>What Your Mile Time Says About Longer Runs</h2>
+<p>
+            Because the age-grading tables cover every road distance on one scale, your mile time
+            gives a rough idea of what a matching 5K or 10K would be, although most runners grade
+            lower at longer distances unless they train specifically for endurance. A runner whose
+            mile grades at 50% but whose 5K grades at 40% has speed to spare and should spend more
+            time on longer, steady runs. One whose 5K grades higher than the mile is the opposite:
+            plenty of endurance, little top speed, and the interval session above will pay off
+            fastest.
+          </p>
+          <p>
+            On the treadmill this is easy to put into practice. Your mile test speed becomes the
+            anchor for every other session: easy runs well below it, steady runs about 1 to 1.5
+            mph below, and intervals just above. For converting a mile pace into 5K and 10K
+            durations, see <a href="/how-long-is-a-mile-on-a-treadmill/" class="text-[#0F62FE] font-medium">how long a mile takes on a treadmill</a>,
+            which also covers how far you get in 20, 30 or 60 minutes at each speed.
+          </p>
+          <p>
+            Finally, keep the comparison fair to yourself. Your first timed mile is a baseline, not
+            a grade. Most runners who keep at it improve noticeably over the first months, and the
+            age tables mean you can keep setting meaningful targets for decades: a 60-year-old man
+            who runs 9:34 has matched, in age-graded terms, a 25-year-old running 7:34.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Where People Go Wrong When Judging Your Mile Time</h2>
+          <p>Two of these make the number look better or worse than it is. The other two are why most first mile tests come out slower than they should.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Comparing yourself with a young runner's time</h3>
+              <p>A 9:34 mile at 60 is the same age-graded performance as 7:34 at 25. Judging a 50-year-old's mile against a 25-year-old's target makes a good result look poor. Use the row for your age in the tables, and compare percentages, not raw times.</p>
+            </li>
+            <li>
+              <h3>Running the test at 0% and calling it a road mile</h3>
+              <p>At 0% incline there is no air resistance, so a treadmill mile is slightly easier than one outdoors, more so at faster speeds. Set 1% for the whole test if you want a time that compares with the track or road, and use the same setting every time you retest.</p>
+            </li>
+            <li>
+              <h3>Setting the goal speed in the first minute and hanging on</h3>
+              <p>Starting at full goal pace, or faster, is how most treadmill mile tests fall apart in the third quarter. Run the first half at goal speed or 0.1 to 0.2 mph slower and raise the speed in small steps once you are past halfway.</p>
+            </li>
+            <li>
+              <h3>Testing every week</h3>
+              <p>An all-out mile is tiring and fitness changes slowly. Weekly tests mostly measure fatigue and tempt you to skip the easy running that actually makes you faster. Retest every four to eight weeks, after an easy day, with the same warm-up.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The takeaway</h2>
+          <p>
+            <strong class="text-white">A good treadmill mile depends on your age and sex: for a
+            recreational runner of 20 to 30 it is about 7:35 (7.9 mph) for men and 8:26 (7.1 mph)
+            for women, with 9:30 and 10:32 as solid first goals.</strong> Those are the 50% and 40%
+            marks on USATF's 2025 road age-grading standards, and they slow steadily with age, to
+            about 9:34 and 10:32 at the 50% level at 60.
+          </p>
+          <p>
+            Run your test at 1% incline so it matches an outdoor mile, pace the first half
+            conservatively, and retest every month or two rather than every week. Use the <a href="/treadmill-pace-and-speed-chart/" class="text-[#5AA9FF] font-bold no-underline">treadmill speed chart</a> to turn your next target into a setting, and judge progress by your age-graded
+            percentage, not by the clock alone.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/treadmill-pace-and-speed-chart/">Treadmill Speed Chart</a></li>
+            <li><a href="/what-speed-should-i-run-on-a-treadmill/">What Speed Should I Run On?</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>What is a good mile time on a treadmill for a beginner?</h3></summary>
+            <p class="faq-a">
+              Running the whole mile without stopping is the first milestone, at whatever speed. After that, a solid first goal is the 40% age-grade mark: about 9:30 (6.3 mph) for a man of 20 to 30 and 10:32 (5.7 mph) for a woman, and about 12:00 and 13:10 at 60. Run it at 1% incline to compare with an outdoor mile.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is a good mile time by age?</h3></summary>
+            <p class="faq-a">
+              Using the USATF 2025 road standards, a good recreational mile (50% age grade) is about 7:35 for men and 8:26 for women at 20 to 30, 8:08 and 8:40 at 40, 8:48 and 9:24 at 50, 9:34 and 10:32 at 60, and 10:30 and 11:58 at 70. The full tables above give every five years from 20 to 80.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is a 10 minute mile on a treadmill good?</h3></summary>
+            <p class="faq-a">
+              For most adults who are not regular racers, yes. A 10:00 mile is 6.0 mph. It is just slower than the 40% age-grade mark for a man in his 20s (9:28) and faster than that mark for a woman of the same age (10:32) and for men from about 40. For men from 65 and women from 60, it is a 50% performance or better.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is it easier to run a mile on a treadmill?</h3></summary>
+            <p class="faq-a">
+              Slightly, at 0% incline, because there is no air resistance. Jones and Doust (Journal of Sports Sciences, 1996) found a 1% grade made treadmill running cost the same energy as level road running at about 6.5 to 11 mph. Console speed errors can also flatter or penalise your time.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What speed is an 8 minute mile on a treadmill?</h3></summary>
+            <p class="faq-a">
+              7.5 mph. Divide 60 by the mile time in minutes: 60 &divide; 8 = 7.5. On the age tables, an 8:00 mile is better than a 50% performance for a man from about 40 and for a woman of any adult age.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the average mile time on a treadmill?</h3></summary>
+            <p class="faq-a">
+              There is no official national average, and any average depends heavily on who was measured. Rather than an average, the age-grading tables on this page compare your time with the best performances for your age and sex, which is a fairer way to judge whether a time is good.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Workouts & Training">
+          <h2 class="section-title">More in Workouts & Training</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/training/" class="btn-ghost">See all Workouts & Training</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Pace and Speed Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/treadmill-pace-and-speed-chart/" class="card">
+            <div class="c-kicker">Reference</div>
+            <div class="c-title">Treadmill Speed Chart</div>
+            <p class="c-blurb">Every speed from 2 to 12 mph as pace per mile and km/h.</p>
+          </a>
+          <a href="/what-speed-should-i-run-on-a-treadmill/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">What Speed Should I Run On?</div>
+            <p class="c-blurb">Easy, steady and hard treadmill speeds by level, 4 to 10 mph.</p>
+          </a>
+          <a href="/how-long-is-a-mile-on-a-treadmill/" class="card">
+            <div class="c-kicker">Reference</div>
+            <div class="c-title">How Long Is a Mile on a Treadmill?</div>
+            <p class="c-blurb">Time per mile at each speed, plus 5K, 10K and 10,000 steps.</p>
+          </a>
+          <a href="/should-you-run-at-1-percent-incline/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">Should You Run at 1% Incline?</div>
+            <p class="c-blurb">The research behind the 1% setting and when it matters.</p>
+          </a>
+          <a href="/what-speed-is-a-10-minute-mile-on-a-treadmill/" class="card">
+            <div class="c-kicker">Reference</div>
+            <div class="c-title">What Speed Is a 10-Minute Mile?</div>
+            <p class="c-blurb">6.0 mph, and how it feels for different runners.</p>
+          </a>
+          <a href="/how-to-start-running-on-a-treadmill/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">How to Start Running on a Treadmill</div>
+            <p class="c-blurb">An eight-week run-walk plan to your first continuous mile and beyond.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

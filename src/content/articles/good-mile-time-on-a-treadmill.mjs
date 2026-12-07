@@ -257,7 +257,8 @@ export default {
             The authors concluded that a 1% grade made the oxygen cost of treadmill running equal
             to road running across that speed range, over runs of about five minutes. At the slower
             speeds tested, 0% and 1% were both statistically indistinguishable from the road; at
-            the faster speeds, 0% was measurably easier than running outside.
+            4.17 and 4.58 m/s (about 9.3 and 10.2 mph), 0% was measurably easier than running
+            outside.
           </p>
           <p>
             For a mile time, that leads to a simple rule:
@@ -319,7 +320,7 @@ export default {
           <p>
             Where the exact speed falls between two settings, the table rounds up so you finish
             at or just under the goal. At walking and jogging speeds a single 0.1 mph step changes
-            the mile by 15 to 30 seconds; above 8 mph it changes it by 5 to 10 seconds, which is
+            the mile by roughly 15 to 40 seconds; above 8 mph it changes it by only 4 to 6 seconds, which is
             why fast runners can fine-tune their pace far more precisely than beginners. For a
             fuller table from 2 to 12 mph in both miles and kilometres, see the
             <a href="/treadmill-pace-and-speed-chart/" class="text-[#0F62FE] font-medium">treadmill speed chart</a>,
@@ -513,7 +514,7 @@ export default {
     },
     {
       q: 'Is a 10 minute mile on a treadmill good?',
-      a: `For most adults who are not regular racers, yes. A 10:00 mile is 6.0 mph. It is just slower than the 40% age-grade mark for a man in his 20s (9:28) and faster than that mark for a woman of the same age (10:32) and for men over about 45. For anyone over 60 it is above the 50% level.`,
+      a: `For most adults who are not regular racers, yes. A 10:00 mile is 6.0 mph. It is just slower than the 40% age-grade mark for a man in his 20s (9:28) and faster than that mark for a woman of the same age (10:32) and for men from about 40. For men from 65 and women from 60, it is a 50% performance or better.`,
     },
     {
       q: 'Is it easier to run a mile on a treadmill?',
@@ -521,7 +522,7 @@ export default {
     },
     {
       q: 'What speed is an 8 minute mile on a treadmill?',
-      a: `7.5 mph. Divide 60 by the mile time in minutes: 60 &divide; 8 = 7.5. On the age tables, an 8:00 mile is better than a 50% performance for a man over about 40 and for a woman over about 35.`,
+      a: `7.5 mph. Divide 60 by the mile time in minutes: 60 &divide; 8 = 7.5. On the age tables, an 8:00 mile is better than a 50% performance for a man from about 40 and for a woman of any adult age.`,
     },
     {
       q: 'What is the average mile time on a treadmill?',
