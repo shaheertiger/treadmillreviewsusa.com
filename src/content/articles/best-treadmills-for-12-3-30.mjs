@@ -227,7 +227,7 @@ export default {
           </p>
           <ul>
             <li><strong>A top grade of at least 12%,</strong> and ideally a little more, so you are not running the incline motor at its limit every session. That is why the 7.4 AT, at 15%, is the pick for anyone planning to do this for years.</li>
-            <li><strong>A deck long enough for an uphill stride.</strong> The parent workout page recommends 60 inches as the safe choice, because a deck that feels fine on the flat can feel short at 12%.</li>
+            <li><strong>A deck long enough for an uphill stride.</strong> Our 12-3-30 workout page recommends 60 inches as the safe choice, because a deck that feels fine on the flat can feel short at 12%.</li>
             <li><strong>A weight rating with margin.</strong> Your full weight is on a tilted deck for 30 minutes. A rating well above your weight is the simplest sign of a frame built for it.</li>
             <li><strong>Controls you can reach.</strong> If you build up through the grades in a session, incline keys or a handgrip dial save you leaning forward on a steep deck.</li>
           </ul>
@@ -247,7 +247,7 @@ export default {
             without watching your feet.
           </p>
           <ul>
-            <li><strong>60 inches (Horizon T202, Horizon 7.4 AT):</strong> the full-size standard. Comfortable for nearly everyone at a walk, and the length the parent workout page recommends.</li>
+            <li><strong>60 inches (Horizon T202, Horizon 7.4 AT):</strong> the full-size standard. Comfortable for nearly everyone at a walk, and the length our workout page recommends.</li>
             <li><strong>53 inches (Sunny Auto Incline):</strong> a 20-inch width with a slightly shorter belt. Workable for most walkers at 3 mph; taller walkers with a long stride should measure first.</li>
             <li><strong>47.2 inches (THERUN 15%):</strong> short, and only 17 inches wide. Fine for a short, steady uphill walk; cramped if you are tall.</li>
             <li><strong>40 inches (WELLFIT walking pad):</strong> walking-pad length with a 16-inch width. Its listing adds extended dual handrails, which matter more on a short belt at 12%.</li>
@@ -324,7 +324,7 @@ export default {
           <p>
             <strong>Controls matter more than horsepower for this workout.</strong> You will touch the incline
             either once, if you go straight to 12%, or several times, if you build up through 6%, 8% and 10%, as the
-            parent page's four-week plan suggests.
+            workout page's four-week plan suggests.
           </p>
           <ul>
             <li><strong>Horizon T202:</strong> EasyDial controls on the handgrips. Roll the left dial forward to raise the incline without letting go.</li>
@@ -375,7 +375,7 @@ export default {
       heading: 'Using the Machine to Build Up to 12%',
       navLabel: 'Building up to 12%',
       html: `          <p>
-            The parent workout page sets out a four-week build-up: 6% for 20 minutes in week 1, 8% for 25 minutes in
+            Our 12-3-30 workout page sets out a four-week build-up: 6% for 20 minutes in week 1, 8% for 25 minutes in
             week 2, 10% for 25 minutes in week 3 and the full 12% for 30 minutes in week 4, three or four times a
             week, all at 3.0 mph. Any treadmill here can follow it; how easily depends on the incline control.
           </p>
@@ -405,7 +405,7 @@ export default {
           <p>
             A scope note: we review treadmills; we are not clinicians. Walking at 12% for 30 minutes is a hard
             session. If you have a heart condition, joint or back problems, are pregnant or are returning to exercise
-            after a long gap, talk to your doctor before starting it. The parent page covers form, handrail use and
+            after a long gap, talk to your doctor before starting it. The workout page covers form, handrail use and
             how often to do it, and our guide to
             <a href="/what-incline-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline to walk at</a>
             covers gentler starting grades.
