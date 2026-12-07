@@ -103,7 +103,7 @@ export default {
           </p>
           <p>
             Put those findings together with the arithmetic of a treadmill session and the soreness
-            makes sense. Thirty minutes at 3 mph is about 3,000 to 3,500 steps for many people.
+            makes sense. Thirty minutes at 3 mph is 1.5 miles, which is several thousand steps.
             Multiply a large jump in calf workload by thousands of steps, with no downhill sections
             to give the muscle a different job, and you have a session that is easy on your joints
             but very demanding for your lower legs. Our explainer on
