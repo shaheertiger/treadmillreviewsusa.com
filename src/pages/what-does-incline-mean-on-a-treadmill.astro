@@ -1,0 +1,758 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "What Does Incline Mean on a Treadmill? Percent, Levels, Effort";
+const description =
+  "Treadmill incline is the deck's uphill tilt, shown as percent grade: 5 means 5 feet of rise per 100 feet, or 2.9 degrees. Levels, decline and effort explained.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Workouts & Training", item: "https://www.treadmillreviewsusa.com/training/" },
+        { "@type": "ListItem", position: 3, name: "What Does Incline Mean?", item: "https://www.treadmillreviewsusa.com/what-does-incline-mean-on-a-treadmill/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What does incline mean on a treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It means the deck is tilted upward so you walk or run uphill. The number is usually percent grade: feet of rise per 100 feet of travel. A 5 incline is a 5% grade, about 2.9 degrees, and 0 is flat.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Are treadmill incline numbers percent or degrees?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Almost always percent grade, not degrees. The percent figure is bigger than the angle: 10% is 5.7 degrees and 15% is 8.5 degrees. Some machines show levels instead, which are positions in a range and not either unit.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "If a treadmill has a max 12% incline with 15 settings, what setting is 6%?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "If the settings are evenly spaced from 0%, each one is about 0.8%, so 6% falls between setting 7 (5.6%) and setting 8 (6.4%). Levels are not always evenly spaced, so check the manual for your model if you need the exact figure.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What does a 15% incline on a treadmill mean?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The belt rises 15 feet for every 100 feet you travel, an angle of about 8.5 degrees. Walking a mile at 15% is about 783 feet of climbing. It is the maximum on many home treadmills and a very hard grade to hold without the rails.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What setting on a treadmill is 1% incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On a percent-display treadmill it is simply 1 or 1.0. On a level-based machine, divide the maximum percent by the number of levels: on 15 levels up to 15% it is level 1; on 15 levels up to 12%, it is between level 1 and 2.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What does a negative incline mean on a treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A negative number is decline: the front of the deck is lower than the back, so you are going downhill. Home treadmills that offer it usually go to about -3%. Downhill walking loads the quadriceps more and the hip extensors less than uphill walking.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does treadmill incline burn more calories?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. By the ACSM walking equation, walking 3 mph at 10% costs about 7.4 METs against 3.3 METs on the flat, a bit over twice the energy. That only holds if you are not leaning on the handrails, which cuts the real workload.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/what-does-incline-mean-on-a-treadmill/";
+const HUB = SECTIONS.find((s) => s.slug === "training");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "what does incline mean on a treadmill",
+      "treadmill incline meaning",
+      "treadmill incline levels",
+      "incline percent",
+      "treadmill grade",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Levels vs Percent Explained", link: "#levels" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/training/">Workouts & Training</a>
+        <span aria-hidden="true">›</span>
+        <span>Training</span>
+      </nav>
+      <h1 class="ed-title">What Does Incline Mean on a Treadmill?</h1>
+      <p class="ed-dek">
+        Incline means the treadmill tilts its deck so you walk or run uphill. The number on the console is usually a percent grade: 5 means the belt rises 5 feet for every 100 feet you travel, an angle of only 2.9 degrees. On some machines it is a level number instead, and that is not the same thing.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on published exercise guidance. General information, not medical advice.</span>
+        </div>
+        <a href="#levels" class="btn-ghost">Percent vs Levels</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          Press the incline button on a treadmill and the front of the deck rises, turning a flat belt
+          into an endless hill. That part is easy to see. What is less obvious is what the number on
+          the screen means, why a "15" is nothing like 15 degrees, why one machine's level 6 is
+          another machine's 4.8%, and how much harder each step of incline really makes the work.
+          This page answers all of that in plain terms, with the arithmetic shown and the machine
+          examples taken from the makers' own listings.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#what-it-is">What Incline Actually Is: Rise Over Run</a></li>
+            <li><a href="#numbers-table">Common Incline Settings and What They Mean</a></li>
+            <li><a href="#levels">Incline Levels vs Percent: What Does the Number Equal?</a></li>
+            <li><a href="#how-it-works">How a Treadmill Creates Incline</a></li>
+            <li><a href="#effort">What Incline Does to Effort and Calories</a></li>
+            <li><a href="#muscles">What Incline Does to Your Muscles and Joints</a></li>
+            <li><a href="#one-percent">What Does 1% Incline Mean, and Do You Need It?</a></li>
+            <li><a href="#using-it">How to Use Incline Well</a></li>
+            <li><a href="#handrails">Why Holding the Handrails Changes What Incline Means</a></li>
+            <li><a href="#buying">What Incline Range Means When You Buy</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>Incline on a treadmill means the deck is tilted upward so you climb as you walk
+            or run, and the number shown is normally percent grade: feet of rise per 100 feet of
+            travel.</strong> A 5 incline is a 5% grade, about 2.9 degrees; a 15 incline is 15%,
+            about 8.5 degrees.
+          </p>
+          <ul>
+            <li><strong>0</strong> is flat. <strong>1%</strong> is the small tilt many runners use to
+            mimic outdoor effort (about 0.6 degrees).</li>
+            <li><strong>3 to 6%</strong> is a gentle-to-moderate hill (1.7 to 3.4 degrees), the
+            everyday walking range.</li>
+            <li><strong>10 to 15%</strong> is a steep hill (5.7 to 8.5 degrees), where most home
+            treadmills top out.</li>
+            <li><strong>Levels are not always percent.</strong> A machine sold with "15 incline levels
+            up to 12%" moves about 0.8% per level, so level 6 is near 4.8%, not 6%.</li>
+            <li><strong>Effort climbs fast.</strong> At 3 mph, each 1% of grade adds roughly as much
+            work as walking about half a mile an hour faster on the flat, by the ACSM walking
+            equation.</li>
+          </ul>
+          <p>
+            For the full conversion between grade and angle, see our guide to <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">treadmill incline percent vs degrees</a>.
+            This page stays on what the setting means in practice: what the machine is doing, how to
+            read your console, and what the tilt does to your body. If you have a heart, lung,
+            balance or Achilles problem, talk to your doctor or physical therapist before training on
+            steep grades.
+          </p>
+        </div>
+
+        <div id="what-it-is" class="scroll-mt-24">
+          <h2>What Incline Actually Is: Rise Over Run</h2>
+<p>
+            Treadmill incline borrows the language of roads and trails. A grade is a ratio: vertical
+            rise divided by horizontal distance, times 100. Climb 5 feet while moving 100 feet
+            forward and you are on a 5% grade. Climb 12 feet over the same distance and it is 12%.
+            That is all the number means on a percent-display treadmill.
+          </p>
+          <p>
+            The belt never actually climbs anywhere, of course. What the machine does is tilt the
+            running surface so that every step lands on a slope, and because the belt keeps carrying
+            that slope back underneath you, the hill never ends. You do the same work against
+            gravity you would do walking up a real hill of that grade, minus the wind and the
+            uneven ground.
+          </p>
+          <p>
+            Three things follow from the rise-over-run definition, and they clear up most confusion:
+          </p>
+          <ul>
+            <li><strong>Percent is not degrees.</strong> A 100% grade is 45 degrees, because rise
+            equals run. At treadmill grades the percent figure is always the bigger number:
+            10% is 5.7 degrees and 15% is 8.5 degrees.</li>
+            <li><strong>It describes the slope, not the height of the machine.</strong> At 10% the
+            front of a 60-inch running surface sits only about 6 inches higher than at 0%. The
+            effort comes from the climbing, not the height.</li>
+            <li><strong>It adds up quickly.</strong> One mile of belt at 10% is about 525 feet of
+            climbing. Thirty minutes at 3 mph on that grade is close to 800 feet of vertical gain,
+            the height of a 70- to 80-storey building.</li>
+          </ul>
+          <p>
+            Why percent and not degrees? Partly convention: road signs, cycling route profiles and
+            trail guides quote grades in percent, so a runner can read a race course's steepest
+            section and set the same number on the console. Partly maths: the equations used to
+            estimate the energy cost of walking and running take grade as a fraction, which is what
+            the console uses to calculate its calorie readout.
+          </p>
+        </div>
+
+        <div id="numbers-table" class="scroll-mt-24">
+          <h2>Common Incline Settings and What They Mean</h2>
+<p>
+            Here is what the most common settings work out to. The angle, deck rise and climb per
+            mile are arithmetic from the grade, not measurements of any particular treadmill. The
+            "feels like" column is a general guide for walking; your own response depends on
+            fitness, speed and leg length.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Setting</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Angle</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Front of 60 in belt raised</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Climb per mile of belt</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it means in practice</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Flat. Easiest setting at any speed.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">53 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Barely visible. The runner's "outdoor" setting.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">158 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A gentle rise; breathing picks up a little.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.9&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">264 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A clear hill. A popular walking setting.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">421 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Steep street. Calves start to work hard.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.0 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">525 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Steep hill; top of many entry-level machines.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.8&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.1 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">629 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The 12-3-30 grade. Vigorous even at 3 mph.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.5&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.9 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">783 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maximum on many home treadmills. Very hard to hold.</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            For every whole number from 0 to 40%, including inches of deck rise and the reverse
+            degrees-to-percent conversion, use our <a href="/treadmill-incline-chart/" class="text-[#0F62FE] font-medium">treadmill incline chart</a>.
+            Two individual settings people ask about most have their own pages: <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 12 incline means</a> and <a href="/what-is-15-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 15 incline means</a>.
+          </p>
+          <p>
+            A note on precision. Treadmills do not measure the slope while you walk; they move the
+            deck to a position the lift system has been calibrated to call, say, 8%. Two machines at
+            the same reading can sit at slightly different angles, and an out-of-calibration machine
+            can be off by more. Use the number to repeat and progress workouts on your own treadmill
+            rather than to compare precisely with another one.
+          </p>
+        </div>
+
+        <div id="levels" class="scroll-mt-24">
+          <h2>Incline Levels vs Percent: What Does the Number Equal?</h2>
+<p>
+            This is where most of the confusion lives. Treadmill makers use the word "incline" for
+            three different kinds of number, and the same console digit can mean quite different
+            slopes depending on which kind you have. Here are real examples from the makers'
+            Amazon listings, checked 7 December 2026.
+          </p>
+          <p>
+            <strong>1. Percent grade.</strong> The console shows a percent figure, often in 0.5%
+            steps, and 6 means 6%. NordicTrack lists its Commercial 1750 with a "-3% decline to 12%
+            incline range". On machines like this, the table above applies directly.
+          </p>
+          <p>
+            <strong>2. Numbered levels spread across a percent range.</strong> Many budget and
+            mid-price machines count in levels and quote the maximum in percent. Sunny Health &amp;
+            Fitness describes one of its folding treadmills as having "15 incline levels up to 12%".
+            A Rayspace walking pad is listed with "12 automatic incline settings from 0% to 15%".
+            Same idea, opposite ratios: on the Sunny, the top level is 12%; on the Rayspace, the top
+            level is 15%, reached in only 12 steps.
+          </p>
+          <p>
+            <strong>3. Manual positions.</strong> Some machines have a few fixed positions you set
+            by hand before you start. Sunny lists its Smart Manual Incline treadmill with "3 manual
+            incline levels (0.4%, 3%, 4.7%)". Level 3 on that machine is 4.7%, its steepest
+            position.
+          </p>
+          <p>
+            Listings can even disagree with themselves. One MEE GOO treadmill's Amazon title says
+            "15% Auto Incline ... 12-Level" while its feature bullets describe "15 levels, reaching up
+            to a 15% incline". When that happens, the manual for your exact model is the only
+            reliable answer.
+          </p>
+          <h3>How to convert levels to percent</h3>
+          <p>
+            If your manual does not give a level-by-level table, a rough estimate is: <strong>percent
+            per level = maximum percent &divide; number of levels</strong>, then multiply by your level.
+            This assumes the levels are evenly spaced and start from 0%, which is common but not
+            guaranteed, so treat the result as approximate.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Machine type (example)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Per level (approx.)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Level 3</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Level 6</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Level 10</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">To get about 6%</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 levels up to 12% (Sunny listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.4%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Level 7 to 8</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 levels up to 15% (Rayspace listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.25%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.75%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Level 5</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 levels up to 15% (Garvee listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Level 6</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Percent display (e.g. NordicTrack 1750)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">n/a</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 manual positions (Sunny manual listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">uneven</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.7%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">n/a</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">n/a</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not reachable</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            That answers a question people search almost word for word: "if a treadmill has a max
+            12% incline with 15 settings, what setting is 6%?" At an even 0.8% per setting, 6% falls
+            between setting 7 (5.6%) and setting 8 (6.4%). And the other common one, "what setting is
+            1% incline": on a 15-level, 15% machine it is level 1; on a 15-level, 12% machine it is
+            between level 1 and 2.
+          </p>
+          <p>
+            Gym machines add a fourth meaning. On some commercial consoles, "level" inside a hill
+            program is a difficulty band that moves the grade up and down, not a fixed slope. Our <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">12 incline guide</a> walks through one manufacturer's program table. If your console shows a level and you
+            cannot find what it equals, the practical approach is to set the maximum level, look
+            up the maximum percent on the spec sheet, and work down from there.
+          </p>
+        </div>
+
+        <div id="how-it-works" class="scroll-mt-24">
+          <h2>How a Treadmill Creates Incline</h2>
+<p>
+            Knowing what the machine is physically doing helps you use it well and spot when
+            something is wrong.
+          </p>
+          <ul>
+            <li><strong>Powered (auto) incline.</strong> A small lift motor, usually under the front
+            of the deck, drives a screw or rack that raises the front of the frame. The rear stays
+            on the floor and acts as the pivot. You change the grade with arrow buttons, quick keys
+            or a lever on the handlebar, while you keep walking. The deck takes a few seconds to
+            travel, and the console counts up as it goes.</li>
+            <li><strong>Manual incline.</strong> You stop, step off and move a pin, knob or set of
+            fold-out legs to a fixed position. You cannot change it mid-session, and the positions
+            are usually few and shallow.</li>
+            <li><strong>Decline.</strong> Some powered machines can also lower the front below level,
+            typically to about -3% on home treadmills, by sitting the frame higher at rest so the
+            front has room to drop. A negative number on the console means you are walking or
+            running downhill.</li>
+            <li><strong>Incline trainers.</strong> A separate category with a different frame,
+            reaching 30 to 40% or more. They are built around steep walking rather than running.</li>
+          </ul>
+          <p>
+            Because the lift system works by position rather than live measurement, it needs
+            calibrating. Most powered machines run a calibration routine that drives the deck to the
+            bottom and top limits so the console knows where 0% and the maximum sit. If the readout
+            changes but the deck does not move, or the machine sticks at one setting, see our guide
+            to a <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">treadmill incline that is not working</a>.
+          </p>
+          <p>
+            One practical consequence of the deck rising: you rise with it. At 15% the front of a
+            60-inch belt sits nearly 9 inches higher than at 0%, and you stand near the front. On a
+            machine that already has a tall step-up height, that is worth checking against your
+            ceiling, especially for tall users. Our <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">treadmill space requirements guide</a> covers the headroom calculation.
+          </p>
+        </div>
+
+        <div id="effort" class="scroll-mt-24">
+          <h2>What Incline Does to Effort and Calories</h2>
+<p>
+            Incline makes you lift your body weight with every step, and that is expensive work. The
+            American College of Sports Medicine's metabolic equation for walking, the widely used
+            formula that predicts walking intensity from speed and grade, puts numbers on it. Here
+            is what it gives, in <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium">METs</a> (multiples of resting energy use).
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">0% grade</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">5% grade</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">10% grade</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">15% grade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.9 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.3 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.7 METs</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.9 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.6 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.4 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.1 METs</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.3 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.4 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.4 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.5 METs</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.7 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.1 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.5 METs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.9 METs</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The CDC defines activity at 3 to 5.9 METs as moderate intensity and 6 METs or more as
+            vigorous. Read across the 3 mph row and the meaning of incline becomes concrete: the
+            same easy walking speed goes from light-moderate on the flat, to solidly moderate at 5%,
+            to vigorous at 10% and above. You never break into a run.
+          </p>
+          <p>
+            A useful rule of thumb from the same equation: at 3 mph, each extra 1% of grade adds
+            about as much work as walking roughly half a mile per hour faster on the flat. That is
+            why a small number on the incline display feels much bigger than the same small number
+            on the speed display.
+          </p>
+          <p>
+            Calories follow the METs. As an estimate, 30 minutes at 3 mph burns roughly twice the
+            energy at 10% that it does at 0%. The exact figure depends on your weight and the
+            equation is only an estimate; a 2021 study in <em>Medicine &amp; Science in Sports &amp;
+            Exercise</em> that tested it against measured oxygen use found its speed-based
+            predictions for level walking were less accurate than a newer cadence-based equation.
+            Our page on <a href="/treadmill-calories-burned/" class="text-[#0F62FE] font-medium">treadmill calories burned</a> compares console figures with these estimates.
+          </p>
+          <p>
+            How it feels: the CDC's talk test is a practical guide. At moderate intensity you can
+            talk but not sing; at vigorous intensity you cannot say more than a few words without
+            pausing for breath. If you raise the incline and can still chat freely, you have room to
+            go higher; if you are gasping, lower the speed first.
+          </p>
+        </div>
+
+        <div id="muscles" class="scroll-mt-24">
+          <h2>What Incline Does to Your Muscles and Joints</h2>
+<p>
+            Walking uphill is not just harder flat walking; it shifts which muscles do the work.
+            Researchers at the University of Colorado (Franz and Kram, <em>Gait &amp; Posture</em>,
+            2012) recorded leg muscle activity in young adults walking on a treadmill at grades up to
+            9 degrees, about a 16% grade. Compared with level walking, activity in the hip, knee and
+            ankle extensors rose sharply going uphill, by amounts the abstract reports ranging from
+            136% for the soleus (calf) to 345% for the gluteus maximus and 635% for the biceps
+            femoris (hamstring). The increases grew larger at faster walking speeds.
+          </p>
+          <ul>
+            <li><strong>Glutes and hamstrings</strong> do much more of the work as the grade rises,
+            which is why incline walking is popular for the backs of the legs. See <a href="/does-incline-walking-build-glutes/" class="text-[#0F62FE] font-medium">does incline walking build glutes</a> for what that can and cannot do.</li>
+            <li><strong>Calves and Achilles tendons</strong> work through a longer stretch on every
+            step, because your foot lands on a slope. This is the most common source of soreness for
+            people who jump to steep grades.</li>
+            <li><strong>Downhill (decline) is different:</strong> the same study found that walking
+            down 9 degrees mainly increased knee extensor (quadriceps) activity. Our guide to <a href="/what-is-treadmill-decline-good-for/" class="text-[#0F62FE] font-medium">what treadmill decline is good for</a> covers when that is useful.</li>
+          </ul>
+          <p>
+            Incline is also why walking can replace some running. Uphill walking reaches higher
+            effort without the impact of a running stride, because one foot is always on the belt.
+            That trade-off is laid out in <a href="/incline-walking-vs-running/" class="text-[#0F62FE] font-medium">incline walking vs running</a>.
+            If you have knee, hip, back or Achilles problems, talk to your doctor or a physical
+            therapist about which grades suit you before building up.
+          </p>
+        </div>
+
+        <div id="one-percent" class="scroll-mt-24">
+          <h2>What Does 1% Incline Mean, and Do You Need It?</h2>
+<p>
+            The most common incline advice is to set 1% "to make it like running outside". It comes
+            from a real study: Jones and Doust (<em>Journal of Sports Sciences</em>, 1996) measured
+            oxygen use in nine trained male runners outdoors and on a treadmill at several grades.
+            They concluded that a 1% treadmill grade most accurately matched the energy cost of
+            outdoor running, because indoors there is no air resistance to push through.
+          </p>
+          <p>
+            Two details matter. The study tested running speeds of about 6.5 to 11 mph (2.92 to 5.0
+            metres per second), not walking; at the two slowest speeds, 0% and 1% were both
+            statistically similar to road running. So for walkers, 1% is not needed to make the
+            session "count"; air resistance at walking pace is tiny. For runners matching outdoor
+            paces, 1% is a sensible default.
+          </p>
+          <p>
+            So what does 1% incline mean? About 0.6 degrees, 53 feet of climb per mile, and a deck
+            front raised just over half an inch on a 60-inch belt. You will barely see it, but at
+            running speeds you will feel it in your breathing over a long session.
+          </p>
+        </div>
+
+        <div id="using-it" class="scroll-mt-24">
+          <h2>How to Use Incline Well</h2>
+<p>
+            Knowing what incline means is half the job. Using it in a way that actually raises the
+            workload, without sore calves, takes a few habits.
+          </p>
+          <ul>
+            <li><strong>Warm up flat.</strong> Three to five minutes at 0 to 1% before raising the
+            grade gives the calves and Achilles a chance to loosen.</li>
+            <li><strong>Change one thing at a time.</strong> Raise incline or speed, not both. When
+            you add 2% of grade, hold the speed or lower it slightly for the first sessions.</li>
+            <li><strong>Build in steps.</strong> Most people do well starting at 3 to 5% and adding
+            1 to 2% a week. Our guide on <a href="/what-incline-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline to walk on</a> has a four-week progression by goal.</li>
+            <li><strong>Let go of the rails.</strong> Holding on changes the meaning of the number
+            on the screen; see the next section.</li>
+            <li><strong>Lean from the ankles, not the waist.</strong> A slight forward lean with the
+            chest up is normal uphill posture. Folding at the hips means the grade is too steep or
+            too fast for now.</li>
+            <li><strong>Bring it down before you stop.</strong> Lower the grade and walk a few
+            minutes flat to cool down, then stop the belt.</li>
+          </ul>
+          <p>
+            Clip on the safety key every time. On a slope, a stumble carries you backward down the
+            deck rather than forward, and the key is what stops the belt.
+          </p>
+          <p>
+            Want a structured session? The <a href="/12-3-30-treadmill-workout/" class="text-[#0F62FE] font-medium">12-3-30 workout</a> (12% incline, 3 mph, 30 minutes) is the best-known incline routine. It is a destination,
+            not a starting point: at 3 mph and 12% the ACSM equation puts it around 8.3 METs, firmly
+            vigorous.
+          </p>
+        </div>
+
+        <div id="handrails" class="scroll-mt-24">
+          <h2>Why Holding the Handrails Changes What Incline Means</h2>
+<p>
+            The incline number assumes your legs carry your whole body up the slope. Grip the rails
+            and that is no longer true. A study from the University of Wisconsin-La Crosse (Berling
+            and colleagues, <em>Journal of Cardiopulmonary Rehabilitation</em>, 2006) had healthy
+            adults aged 38 to 60 walk steady-state treadmill bouts with free arm swing, hands resting
+            on the rails, and hands gripping the rails.
+          </p>
+          <p>
+            Gripping clearly blunted the workload. At the hardest stage, oxygen uptake was 20.6 mL
+            per kg per minute when gripping against 26.1 with free arm swing, about a fifth lower,
+            and heart rate was 121 against 142 beats per minute. Even resting the hands on the rails
+            lowered both. The authors concluded that gripping and, to a lesser degree, resting the
+            hands on the rails blunts exercise responses and makes a program less predictable.
+          </p>
+          <p>
+            Put simply: a "10%" walked while hanging on is not a 10% workout, and the console's
+            calorie figure will not know the difference. Light fingertip contact for balance is fine,
+            and anyone with balance concerns should keep a hand near the rail. If you need to bear
+            weight to hold the grade, lower the grade. Our guide on whether you <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium">should hold the handrails on a treadmill</a> covers when holding on is sensible.
+          </p>
+        </div>
+
+        <div id="buying" class="scroll-mt-24">
+          <h2>What Incline Range Means When You Buy</h2>
+<p>
+            On a spec sheet, "incline" tells you how far up the deck goes and how you get there.
+            The details that matter:
+          </p>
+          <ul>
+            <li><strong>Maximum percent, not levels.</strong> "15 levels" says nothing about how
+            steep the top is. Look for the percent: as the listings above show, 15 levels can mean
+            12% on one machine and 15% on another.</li>
+            <li><strong>Powered vs manual.</strong> Powered incline lets you change grade mid-walk and
+            run hill programs. Manual positions are cheap but few, shallow and fixed for the whole
+            session.</li>
+            <li><strong>Decline.</strong> Useful for downhill race training; most buyers do not need
+            it.</li>
+            <li><strong>Headroom.</strong> The steeper the maximum, the higher you stand at the top.
+            Check your ceiling for 15% machines and especially for incline trainers.</li>
+          </ul>
+          <p>
+            If you plan to walk at 10 to 12% regularly, a machine that reaches 15% leaves room to
+            progress. Our roundup of <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium">best auto incline treadmills</a> covers powered machines, and <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with incline</a> covers the compact end, where incline is often shallower than the headline suggests.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>What Goes Wrong With Treadmill Incline</h2>
+          <p>Two of these come from misreading the number. The other two quietly change what the number means.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Reading the incline as degrees</h3>
+              <p>A 15 on the console is 15% grade, about 8.5 degrees, not 15 degrees; 15 degrees would be about a 27% grade. Treat the number as feet of rise per 100 feet, and use a conversion chart if you need the angle.</p>
+            </li>
+            <li>
+              <h3>Assuming level 6 means 6%</h3>
+              <p>On a machine with 15 levels up to 12%, level 6 is near 4.8%; on 12 levels up to 15%, it is near 7.5%. Check whether your console shows a percent sign, and look up the level table in your manual before copying a workout written in percent.</p>
+            </li>
+            <li>
+              <h3>Holding the rails at a steep grade</h3>
+              <p>Gripping the rails takes weight off your legs; in one study it cut oxygen uptake by about a fifth at the hardest stage, while the console kept counting full calories. If you cannot hold the grade hands-free, lower the grade or the speed.</p>
+            </li>
+            <li>
+              <h3>Raising incline and speed together</h3>
+              <p>At 3 mph, each 1% of grade adds about as much work as half a mile an hour of speed. Adding both at once multiplies the jump and is the fastest route to sore calves. Change one, settle for a week, then change the other.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The takeaway</h2>
+          <p>
+            <strong class="text-white">Incline on a treadmill means the deck tilts so you climb, and the
+            number is normally percent grade: feet of rise per 100 feet.</strong> A 5 is 2.9
+            degrees, a 10 is 5.7 degrees and a 15 is 8.5 degrees. If your console counts in levels,
+            divide the maximum percent by the number of levels to estimate what each step is worth,
+            and check the manual for the exact table.
+          </p>
+          <p>
+            The meaning that matters most is the effort: at 3 mph, 10% roughly doubles the work of
+            flat walking and moves it into vigorous intensity, as long as you walk it hands-free.
+            Start lower than you think, change one setting at a time, and when you want a target,
+            build toward the <a href="/12-3-30-treadmill-workout/" class="text-[#5AA9FF] font-bold no-underline">12-3-30 workout</a>.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/treadmill-incline-percent-vs-degrees/">Treadmill Incline: Percent vs Degrees</a></li>
+            <li><a href="/treadmill-incline-chart/">Treadmill Incline Chart: 0 to 40%</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>What does incline mean on a treadmill?</h3></summary>
+            <p class="faq-a">
+              It means the deck is tilted upward so you walk or run uphill. The number is usually percent grade: feet of rise per 100 feet of travel. A 5 incline is a 5% grade, about 2.9 degrees, and 0 is flat.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Are treadmill incline numbers percent or degrees?</h3></summary>
+            <p class="faq-a">
+              Almost always percent grade, not degrees. The percent figure is bigger than the angle: 10% is 5.7 degrees and 15% is 8.5 degrees. Some machines show levels instead, which are positions in a range and not either unit.
+            </p>
+          </details>
+          <details>
+            <summary><h3>If a treadmill has a max 12% incline with 15 settings, what setting is 6%?</h3></summary>
+            <p class="faq-a">
+              If the settings are evenly spaced from 0%, each one is about 0.8%, so 6% falls between setting 7 (5.6%) and setting 8 (6.4%). Levels are not always evenly spaced, so check the manual for your model if you need the exact figure.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What does a 15% incline on a treadmill mean?</h3></summary>
+            <p class="faq-a">
+              The belt rises 15 feet for every 100 feet you travel, an angle of about 8.5 degrees. Walking a mile at 15% is about 783 feet of climbing. It is the maximum on many home treadmills and a very hard grade to hold without the rails.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What setting on a treadmill is 1% incline?</h3></summary>
+            <p class="faq-a">
+              On a percent-display treadmill it is simply 1 or 1.0. On a level-based machine, divide the maximum percent by the number of levels: on 15 levels up to 15% it is level 1; on 15 levels up to 12%, it is between level 1 and 2.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What does a negative incline mean on a treadmill?</h3></summary>
+            <p class="faq-a">
+              A negative number is decline: the front of the deck is lower than the back, so you are going downhill. Home treadmills that offer it usually go to about -3%. Downhill walking loads the quadriceps more and the hip extensors less than uphill walking.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does treadmill incline burn more calories?</h3></summary>
+            <p class="faq-a">
+              Yes. By the ACSM walking equation, walking 3 mph at 10% costs about 7.4 METs against 3.3 METs on the flat, a bit over twice the energy. That only holds if you are not leaning on the handrails, which cuts the real workload.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Workouts & Training">
+          <h2 class="section-title">More in Workouts & Training</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/training/" class="btn-ghost">See all Workouts & Training</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Incline Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/treadmill-incline-percent-vs-degrees/" class="card">
+            <div class="c-kicker">Reference</div>
+            <div class="c-title">Treadmill Incline: Percent vs Degrees</div>
+            <p class="c-blurb">The conversion maths, the 1% rule and why consoles use percent.</p>
+          </a>
+          <a href="/treadmill-incline-chart/" class="card">
+            <div class="c-kicker">Chart</div>
+            <div class="c-title">Treadmill Incline Chart: 0 to 40%</div>
+            <p class="c-blurb">Every grade in degrees, inches of deck rise and feet climbed.</p>
+          </a>
+          <a href="/what-is-12-incline-on-a-treadmill/" class="card">
+            <div class="c-kicker">Explainer</div>
+            <div class="c-title">What Is 12 Incline on a Treadmill?</div>
+            <p class="c-blurb">12% in degrees, climb per mile and how hard it is.</p>
+          </a>
+          <a href="/what-incline-should-i-walk-on-a-treadmill/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">What Incline Should I Walk On?</div>
+            <p class="c-blurb">Which grade suits your goal, and a four-week progression.</p>
+          </a>
+          <a href="/what-is-treadmill-decline-good-for/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">What Is Treadmill Decline Good For?</div>
+            <p class="c-blurb">What negative incline does and who should use it.</p>
+          </a>
+          <a href="/best-auto-incline-treadmills/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Auto Incline Treadmills</div>
+            <p class="c-blurb">Powered-incline machines compared by range and price.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
