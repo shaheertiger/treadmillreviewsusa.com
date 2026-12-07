@@ -172,7 +172,7 @@ export default {
             that if you do not, the treadmill's electrical components may wear prematurely.
           </p>
           <p>
-            On the 2014-era Commercial 2450 and Commercial 2950 manuals, the same part is simply
+            On the touchscreen Commercial 2450 and Commercial 2950 manuals, the same part is simply
             called the <strong>power switch</strong>, but it still trips and resets the same way: if
             it protrudes, wait five minutes and press it back in. There is no separate reset button
             to hunt for on those machines.
@@ -192,7 +192,7 @@ export default {
             owners who have moved a machine to a basement or garage. In the C2300 and C2400 manuals,
             the first troubleshooting step for "the power does not turn on" is the outlet, and it
             includes a line that matters a lot today: <strong>the treadmill is not compatible with
-            GFCI-equipped outlets.</strong> The 2014 Commercial 2450 and 2950 manuals repeat this and
+            GFCI-equipped outlets.</strong> The touchscreen Commercial 2450 and 2950 manuals repeat this and
             add that the treadmill may not be compatible with AFCI-equipped outlets either.
           </p>
           <p>
@@ -219,7 +219,7 @@ export default {
             guide has the full checklist for a machine that stays dark.
           </p>
           <p>
-            The C2400 and 2014 Commercial manuals add one more power-on rule: if the treadmill has
+            The C2400 and touchscreen Commercial manuals add one more power-on rule: if the treadmill has
             been exposed to cold temperatures, let it warm to room temperature before turning on the
             power, or the console displays and other electrical components may be damaged. A machine
             brought in from an unheated garage in winter should sit indoors for a while before you
@@ -251,7 +251,7 @@ export default {
           <p>
             Five minutes is the figure in every one of these manuals, so use it rather than a quick
             off-and-on. A key that is only partly inserted can also leave the console lit but the
-            belt dead; the 2004 C2300 manual (NTL12944) specifically says to make sure the key is
+            belt dead; the C2300 manual for model NTL12944 specifically says to make sure the key is
             <em>fully</em> inserted. If the key is worn or lost, our guide to a
             <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium">safety key that is not working</a>
             covers what to check, and the
@@ -321,7 +321,7 @@ export default {
             The C2400 manual says that if the displays light as soon as you plug in the cord and
             switch the breaker to reset, the demo mode is on. To turn it off, hold down the Stop
             button for a few seconds; if the displays stay lit, turn the demo mode off in the
-            settings mode. The 2014 Commercial 2450 and 2950 manuals give the same Stop-button
+            settings mode. The touchscreen Commercial 2450 and 2950 manuals give the same Stop-button
             shortcut under the symptom "the console displays remain lit when you remove the key",
             with the touchscreen's equipment settings mode as the fallback.
           </p>
@@ -352,7 +352,7 @@ export default {
             minimum level. This recalibrates the incline system.</li>
           </ol>
           <p>
-            <strong>On the 2014 Commercial 2450 and 2950</strong>, calibration moved into the
+            <strong>On the touchscreen Commercial 2450 and 2950</strong>, calibration moved into the
             touchscreen. Open the settings main menu (the gears button near the lower right corner of
             the screen, or the console's settings button), touch Maintenance, then Calibrate Incline
             and Begin. The treadmill rises to its maximum incline, lowers to its minimum, then returns
@@ -426,7 +426,7 @@ export default {
             the fix for slowing is often to <em>loosen</em> it, not tighten it.
           </p>
           <p>
-            On the 2014 Commercial 2950, the manual adds that the belt is coated with a
+            On the touchscreen Commercial 2950, the manual adds that the belt is coated with a
             high-performance lubricant and says never to apply silicone spray or other substances to
             the belt or deck unless an authorised service representative tells you to. If you think
             it needs lubricant, it says to contact customer service. Do not assume that applies to
@@ -468,7 +468,7 @@ export default {
             <strong>The paperclip reset does not apply.</strong> NordicTrack's iFIT help article on
             factory resets (updated 13 July 2022) says the pinhole reset works only on firmware
             version 7.1 or later and that a machine with a USB or HDMI port is not compatible with it.
-            The 2014 Commercial manuals describe USB and video connections on the console, so treat
+            The touchscreen Commercial manuals describe USB and video connections on the console, so treat
             the pinhole reset as not available on these machines and contact NordicTrack or iFIT
             support instead. Source: <a href="https://blog.nordictrack.com/learn/ifit-help-factory-reset-on-machine/" rel="noopener" target="_blank" class="text-[#0F62FE] font-medium">NordicTrack, iFIT Help: Performing a Factory Reset on Your Machine</a>.
           </p>`,
@@ -553,7 +553,7 @@ export default {
           </ul>
           <p>
             The older manuals also say that servicing other than the procedures they describe should
-            be done by an authorised service representative, and the 2004 C2300 manual says never
+            be done by an authorised service representative, and the C2300 manual for model NTL12944 says never
             to remove the motor hood unless instructed to by one; it is the later manuals that
             describe taking the hood off to reach the speed sensor. Follow the version of the
             manual for your model number.
@@ -602,7 +602,7 @@ export default {
     },
     {
       q: 'How long should I unplug a NordicTrack treadmill to reset it?',
-      a: `The older NordicTrack manuals say five minutes, both for unplugging the cord and for waiting before you reset a tripped breaker. On the 2014 touchscreen Commercial models, after a firmware update that does not restart on its own, the manual says to switch off, wait several seconds and switch back to reset.`,
+      a: `The older NordicTrack manuals say five minutes, both for unplugging the cord and for waiting before you reset a tripped breaker. On the touchscreen Commercial models, after a firmware update that does not restart on its own, the manual says to switch off, wait several seconds and switch back to reset.`,
     },
   ],
   mistakesHeading: 'Common Mistakes With Old NordicTrack Treadmills',

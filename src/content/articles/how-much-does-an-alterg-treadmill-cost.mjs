@@ -228,8 +228,8 @@ export default {
               <tr><td class="${td}">Ogden Clinic, Utah</td><td class="${td}">$25</td><td class="${td}">3 for $60; 5 for $90; 10-punch pass $160 ($16 each); $150 a month for 3 sessions a week ($12.50 each)</td><td class="${td}">Cash pay; supervised by a physical therapist or staff member</td></tr>
               <tr><td class="${td}">University of Washington, Seattle</td><td class="${td}">$30 plus tax</td><td class="${td}">Not listed</td><td class="${td}">UW's patient handout says health insurance does not cover it</td></tr>
               <tr><td class="${td}">Shirley Ryan AbilityLab, Chicago</td><td class="${td}">$75</td><td class="${td}">10 sessions for $700 ($70 each)</td><td class="${td}">Adaptive Sports and Fitness Center programme</td></tr>
-              <tr><td class="${td}">Kims, Kent, UK</td><td class="${td}">£45 independent; £65 supervised follow-up</td><td class="${td}">Induction plus 10 sessions £350; 15 sessions £475</td><td class="${td}">Induction with a physio £78</td></tr>
-              <tr><td class="${td}">Hartpury University clinics, UK</td><td class="${td}">£10 unsupervised</td><td class="${td}">Supervised 1-2-1 £30</td><td class="${td}">Supervised introductory session £10 required first</td></tr>
+              <tr><td class="${td}">Kims, UK</td><td class="${td}">£45 independent; £65 supervised follow-up</td><td class="${td}">Induction plus 10 sessions £350; 15 sessions £475</td><td class="${td}">Induction with a physio £78</td></tr>
+              <tr><td class="${td}">Health Sciences University clinics, UK</td><td class="${td}">£10 unsupervised</td><td class="${td}">Supervised 1-2-1 £30</td><td class="${td}">Supervised introductory session £10 required first</td></tr>
             </tbody>
           </table></div>
           <p>
@@ -473,8 +473,8 @@ export default {
             <li><strong>Compare buy and lease.</strong> Leases run 12 to 42 months with a
             cancellation fee for ending early.</li>
             <li><strong>Get a competing quote.</strong> Boost sells the Boost 2 and Boost 3 to
-            clinics and teams; Lifeward's annual report notes international distributors as
-            well.</li>
+            clinics and teams, and AlterG's site lists international distributors for buyers
+            outside the US.</li>
           </ol>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">If you are booking sessions</h3>
           <ol>
@@ -512,7 +512,7 @@ export default {
     },
     {
       q: 'Why is an AlterG treadmill so expensive?',
-      a: `It is a treadmill inside a sealed, pressure-controlled chamber with a calibrated scale, a blower, software and, on the PRO, a slat-belt base. It is built and supported for clinical use, with technician installation, a dedicated 220-volt circuit and service contracts. Lifeward's annual report also shows it is a low-volume product, with over 6,000 units installed worldwide since 2005.`,
+      a: `It is a treadmill inside a sealed, pressure-controlled chamber with a calibrated scale, a blower, software and, on the PRO, a slat-belt base. It is built and supported for clinical use, with technician installation, a dedicated 220-volt circuit and service contracts. It is also a specialist product: Lifeward's annual report estimates the installed base at just over 6,000 units worldwide at the end of 2025.`,
     },
   ],
   mistakesHeading: 'Common Mistakes When Pricing an AlterG',

@@ -1,0 +1,809 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "What Incline Should I Run on a Treadmill? 1% to 8% by Run Type";
+const description =
+  "Most runs belong at 1% incline (0 to 1% is fine for easy jogs); save 4 to 8% for hill repeats. Each 1% of grade adds about 4.5% to the effort of a run.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Workouts & Training", item: "https://www.treadmillreviewsusa.com/training/" },
+        { "@type": "ListItem", position: 3, name: "What Incline to Run On?", item: "https://www.treadmillreviewsusa.com/what-incline-should-i-run-on-a-treadmill/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What incline should I run on a treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For most runs, 1%. It matches the effort of flat road running at typical running paces by making up for the missing air resistance. Easy and recovery jogs can sit at 0 to 1%, and hill sessions use roughly 4 to 8% with the speed lowered.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is a 1 percent incline on a treadmill necessary?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No, but it is a sensible default for pace work. Jones and Doust (1996) found a 1% grade best matched outdoor running cost at about 6.5 to 11.2 mph. At slower jogging speeds 0% and 1% were both close to road running, so easy runs at 0% are fine.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is 1 degree on a treadmill the same as 1 percent?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. Treadmills show percent grade, the rise per 100 units of distance. One percent is about 0.6 degrees, and 1 degree is about a 1.75% grade. The 1% rule refers to 1% grade, the setting most consoles show as 1.0.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it bad to run on a treadmill with no incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. Running at 0% is not harmful and does not put you on a downhill slope. It is slightly easier than the same pace on a road, mainly because there is no air resistance, so use 1% if you want treadmill paces to carry over to outdoor races.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is running on an incline better than running flat?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Neither is better; they do different jobs. Incline adds effort and strength work for the hips and calves and changes your stride toward quicker steps and a forefoot strike. Flat running at 0 to 1% is better for pace work. Most runners benefit from mostly flat running plus one hill session a week.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What incline is good for running for weight loss?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Keep most runs at 0 to 1% and add one hill or steady incline session a week at 2 to 8%. Incline burns more per minute than flat running at the same speed, but total weekly activity and diet matter far more than the grade of any one run.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Should beginners run on an incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Not at first. Use 0 or 1% for the first several weeks while you build running time, then add short stretches at 2 to 3%, and only later hill repeats at 4 to 5%. If you have a medical condition or past injury, ask your doctor before starting.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/what-incline-should-i-run-on-a-treadmill/";
+const HUB = SECTIONS.find((s) => s.slug === "training");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "what incline should i run on a treadmill",
+      "treadmill running incline",
+      "1 percent incline",
+      "incline running",
+      "treadmill hill running",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See Incline by Run Type", link: "#by-run-type" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/training/">Workouts & Training</a>
+        <span aria-hidden="true">›</span>
+        <span>Training</span>
+      </nav>
+      <h1 class="ed-title">What Incline Should I Run on a Treadmill?</h1>
+      <p class="ed-dek">
+        For most runs, set the treadmill to 1%. That small grade makes up for the air resistance you do not meet indoors, so the effort matches flat road running at typical running paces. Easy jogs can sit at 0 to 1%, and steeper grades of about 4 to 8% belong to planned hill sessions, with the speed turned down to match.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on published exercise guidance. General information, not medical advice.</span>
+        </div>
+        <a href="#by-run-type" class="btn-ghost">Incline by Run Type</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          Ask ten runners what incline they use and you will hear 0%, 1%, 2% and "whatever the
+          last person left it on". The honest answer depends on what the run is for. A small grade
+          puts back the work that air resistance adds outdoors; a bigger grade turns the same run
+          into hill training; and too much grade, every day, quietly changes your stride and
+          overloads your calves. This page sets out which incline belongs to which kind of run,
+          what each percent actually adds, and how far to slow down when you raise it.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#by-run-type">What Incline to Run On, by Type of Run</a></li>
+            <li><a href="#one-percent-rule">The 1% Rule: What the Study Actually Found</a></li>
+            <li><a href="#zero-percent">Is It Bad to Run at 0% Incline?</a></li>
+            <li><a href="#effort-chart">How Much Harder Each 1% of Incline Makes a Run</a></li>
+            <li><a href="#slow-down">How Much to Slow Down When You Raise the Incline</a></li>
+            <li><a href="#what-changes">What Incline Changes in Your Running Stride</a></li>
+            <li><a href="#beginners">What Incline Should Beginners Run On?</a></li>
+            <li><a href="#hill-sessions">Incline for Hill Repeats, Rolling Hills and Steady Climbs</a></li>
+            <li><a href="#outdoor-grades">What Treadmill Incline Is Like Running Outside?</a></li>
+            <li><a href="#weight-loss">Is Running on an Incline Better for Weight Loss?</a></li>
+            <li><a href="#race-training">Matching Incline to Your Race</a></li>
+            <li><a href="#your-treadmill">Check What Your Treadmill Actually Shows</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>Run most of your treadmill miles at 1% incline, keep easy and recovery runs at 0
+            to 1%, and use roughly 4 to 8% only for planned hill sessions, slowing the belt as you
+            raise the grade.</strong> The 1% figure comes from a 1996 study that found it matched
+            the oxygen cost of running on a flat road at paces from about 9:11 down to 5:22 per mile.
+          </p>
+          <ul>
+            <li><strong>Easy, long and recovery runs:</strong> 0 to 1%. At slow jogging speeds air
+            resistance is small, so 0% is not cheating.</li>
+            <li><strong>Tempo, threshold and race-pace runs:</strong> 1%, so your treadmill pace
+            transfers to the road.</li>
+            <li><strong>Fast intervals:</strong> 1%, or 1 to 2% at very fast paces; keep it constant
+            so you can compare sessions.</li>
+            <li><strong>Hill repeats:</strong> about 4 to 8% for 60 to 90 seconds, with the speed
+            lowered, then back to near flat to recover.</li>
+            <li><strong>Steady incline runs:</strong> 2 to 4% at an easy pace, once a week at most,
+            if you want hill strength without hill repeats.</li>
+          </ul>
+          <p>
+            Incline is a percent grade, not degrees: 1% is about 0.6 degrees and 8% about 4.6
+            degrees. For the conversion maths behind those figures, see our <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">treadmill incline percent vs degrees</a> guide; for the walking side of the question, see <a href="/what-incline-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline should I walk on a treadmill</a>.
+            If you have a heart, lung or joint condition, or are new to running, talk to your
+            doctor before adding hard hill work.
+          </p>
+        </div>
+
+        <div id="by-run-type" class="scroll-mt-24">
+          <h2>What Incline to Run On, by Type of Run</h2>
+<p>
+            The right incline is a property of the session, not of the runner. The same person
+            might run at 0% on Monday, 1% on Wednesday and 6% on Friday, and each of those is the
+            correct setting for that day. The table sets out a sensible default for every common
+            run type. The ranges are general training guidance, not rules, and they assume a
+            powered treadmill that displays percent grade.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Run type</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Warm-up and cool-down</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0 to 1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walk to easy jog</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Gentle start; no extra calf load</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Easy / recovery run</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0 to 1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Conversational</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Air resistance is small at slow speeds</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Long run</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Easy, steady</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matches road effort; low enough for long durations</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Tempo / threshold</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Comfortably hard</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Keeps treadmill pace honest for road racing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Fast intervals</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1% (1 to 2% if very fast)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hard repeats</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Air resistance grows with speed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Hill repeats</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 to 8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lowered to hold the effort</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Strength and power; short efforts</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Rolling hills</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 to 6%, changing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Steady easy-moderate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mimics an undulating outdoor route</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Steady incline run</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 to 4%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Easy</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Builds climbing strength at low speed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Race-course rehearsal</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matched to the course</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Goal effort</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Practise the climbs you will meet</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two principles sit behind every row. First, <strong>the flatter the run, the more the
+            pace matters</strong>, so pace-based sessions (tempo, intervals, race pace) want a fixed,
+            low grade that you can repeat and that transfers to the road. Second, <strong>the steeper
+            the run, the more the effort matters</strong>, so hill sessions are set by how hard they
+            feel or by heart rate, and the speed is whatever lets you hold that effort with good
+            form. If you are unsure which zone a session belongs in, our <a href="/treadmill-heart-rate-zones/" class="text-[#0F62FE] font-medium">treadmill heart rate zones</a> guide maps the common zones onto treadmill sessions.
+          </p>
+          <p>
+            Notice what the table does not say: there is no row for "every run at 5%". Running
+            every session at a noticeable grade turns all of your running into mild hill work,
+            which loads the calves and Achilles tendons day after day and makes your flat pace
+            harder to judge. Incline is a training tool you pick up and put down, not a setting you
+            leave on.
+          </p>
+        </div>
+
+        <div id="one-percent-rule" class="scroll-mt-24">
+          <h2>The 1% Rule: What the Study Actually Found</h2>
+<p>
+            The advice to "always run at 1%" traces back to one paper: Andrew Jones and Jonathan
+            Doust, "A 1% treadmill grade most accurately reflects the energetic cost of outdoor
+            running", published in the <em>Journal of Sports Sciences</em> in 1996. It is worth
+            knowing what they did, because the details explain both why the rule works and where
+            it stops working.
+          </p>
+          <p>
+            Nine trained male runners, all used to treadmills, ran six-minute bouts at six speeds
+            on a treadmill set to 0%, 1%, 2% and 3%, and once along a level road. The researchers
+            measured oxygen uptake in the final two minutes of each bout. The logic is simple:
+            outdoors you push through still air, and that costs energy; on a treadmill the air
+            moves with you, so that cost disappears. A slight grade adds the missing work back.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed tested</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">In mph</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pace per mile</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill grade that matched the road</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.92 and 3.33 m/s</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.5 and 7.4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9:11 and 8:03</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0% or 1% (both close; 2% and 3% too hard)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.75 m/s</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:09</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1% only</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.17 and 4.58 m/s</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.3 and 10.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6:26 and 5:51</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1% or 2% (0% too easy, 3% too hard)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.0 m/s</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5:22</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Between 1% and 2%</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read the rows from top to bottom and the pattern is clear. At the slowest speeds
+            tested, 0% and 1% were both statistically indistinguishable from the road. In the
+            middle, 1% was the only grade that matched. At the fastest speeds the road fell
+            between 1% and 2%. The authors concluded that a 1% grade equalised treadmill and
+            outdoor energy cost over about five minutes at speeds from 2.92 to 5.0 m/s.
+          </p>
+          <p>
+            Three practical points follow. <strong>First</strong>, the slowest speed in the study
+            was a 9:11 mile. Many recreational runners do their easy running slower than that, and
+            at those speeds air resistance is smaller still, so 0% is a perfectly reasonable choice
+            for easy jogging. <strong>Second</strong>, at very fast paces, 1% may slightly
+            understate the outdoor effort, which is why some runners use 1.5 to 2% for fast
+            repeats. <strong>Third</strong>, the study was about energy cost on a calm day and a
+            level road. Wind, hills, heat and surface outdoors change the picture far more than
+            the difference between 0% and 1% on a treadmill. We go through the other indoor versus
+            outdoor differences in <a href="/treadmill-vs-running-outside/" class="text-[#0F62FE] font-medium">treadmill vs running outside</a>.
+          </p>
+          <p>
+            One phrase from the parent question deserves a direct answer: 1 degree is not the same
+            as 1 percent. One degree of slope is about a 1.75% grade. The 1% rule is about 1%
+            grade, roughly 0.6 degrees, which is the setting most consoles show as "1.0".
+          </p>
+        </div>
+
+        <div id="zero-percent" class="scroll-mt-24">
+          <h2>Is It Bad to Run at 0% Incline?</h2>
+<p>
+            No. Running at 0% is not harmful, and the belt does not tilt you downhill. The concern
+            people have about 0% is really two separate ideas, and only one of them holds up.
+          </p>
+          <p>
+            <strong>The idea that holds up:</strong> at the same displayed speed, 0% is slightly
+            easier than running the same pace on a flat road, mainly because there is no air to
+            push through. If you train for a road race purely from treadmill paces at 0%, the race
+            may feel a touch harder than your training suggested. The fix is either to use 1% for
+            pace work, or to accept the small gap and judge your outdoor races by effort.
+          </p>
+          <p>
+            <strong>The idea that does not:</strong> you will sometimes read that 0% "feels like
+            running downhill". It does not put you on a downhill slope. What some runners feel is
+            the belt pulling the foot back after landing, which can encourage a longer, reaching
+            stride. That is a form issue rather than a grade issue, and a short, quick stride
+            fixes it at any incline. Our <a href="/treadmill-running-form/" class="text-[#0F62FE] font-medium">treadmill running form</a> guide covers cadence and foot placement on a moving belt.
+          </p>
+          <p>
+            So 0% is a legitimate setting. It suits easy runs at slow paces, recovery jogs, beginners
+            learning to run on a belt, and any session where you simply want to run without thinking
+            about the numbers. The only time it matters is when you are using the treadmill to set
+            or check pace for an outdoor race.
+          </p>
+        </div>
+
+        <div id="effort-chart" class="scroll-mt-24">
+          <h2>How Much Harder Each 1% of Incline Makes a Run</h2>
+<p>
+            The standard way to estimate the cost of treadmill running at a given speed and grade
+            is the American College of Sports Medicine (ACSM) running equation. It treats oxygen
+            cost as the sum of a horizontal part (0.2 mL per kg per metre per minute), a vertical
+            part (0.9 times speed times grade) and resting oxygen use (3.5 mL/kg/min). Worked
+            through, it says that <strong>each 1% of grade costs about as much as running 4.5%
+            faster on the flat</strong>, at any running speed.
+          </p>
+          <p>
+            The table turns that into numbers you can use. Each cell shows the estimated METs
+            (multiples of resting energy use) and, in brackets, the flat-ground pace that costs the
+            same. These are equation estimates for an average runner, not measurements, and
+            individual economy varies, but they are good enough to plan sessions with.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">0%</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">1%</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">2%</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">4%</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">6%</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">8%</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>5 mph (12:00)</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.7 (12:00)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.0 (11:29)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.4 (11:01)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.0 (10:10)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.7 (9:27)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.4 (8:49)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>6 mph (10:00)</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.2 (10:00)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.6 (9:34)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.0 (9:10)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.9 (8:28)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.7 (7:52)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13.5 (7:21)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>7 mph (8:34)</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.7 (8:34)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.2 (8:12)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.7 (7:52)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13.7 (7:16)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.6 (6:45)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.6 (6:18)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>8 mph (7:30)</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13.3 (7:30)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13.8 (7:11)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.4 (6:53)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.5 (6:21)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.6 (5:54)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.7 (5:31)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>9 mph (6:40)</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.8 (6:40)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.4 (6:23)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.0 (6:07)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.3 (5:39)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18.5 (5:15)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19.8 (4:54)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things stand out. Low grades are cheap: going from 0% to 1% at 6 mph makes the run
+            feel like a 9:34 mile instead of a 10:00 mile, a modest bump. Steeper grades add up
+            quickly: the same 6 mph at 6% is as costly as a 7:52 mile on the flat, which for many
+            runners is a hard tempo or faster. That is why hill sessions need the speed turned
+            down. Our <a href="/treadmill-pace-chart-with-incline/" class="text-[#0F62FE] font-medium">treadmill pace chart with incline</a> extends this to every speed from 3 to 10 mph and every grade to 15%.
+          </p>
+          <p>
+            One note on the "4.5%" shortcut. It describes the extra cost of moving forward, not
+            your total energy use, which also includes the resting component. Treat it as a quick
+            mental rule ("one percent of grade is worth about half a mile per hour at 10 to 11 mph,
+            or about a quarter of a mile per hour at 5 to 6 mph") rather than a precise
+            prescription.
+          </p>
+        </div>
+
+        <div id="slow-down" class="scroll-mt-24">
+          <h2>How Much to Slow Down When You Raise the Incline</h2>
+<p>
+            The most common incline mistake is raising the grade and leaving the speed where it
+            was. If you want a hill session at the same effort as a known flat run, the ACSM
+            equation gives a simple scaling factor: divide the flat speed by (1 + 0.045 &times;
+            grade). The table does that for three common flat speeds.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Flat-run speed to match</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">At 2%</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">At 4%</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">At 6%</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">At 8%</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>6.0 mph (10:00)</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.1 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.7 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.4 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>7.0 mph (8:34)</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.9 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.1 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>8.0 mph (7:30)</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.3 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.8 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.3 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.9 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed as share of flat speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">92%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">85%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">79%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">74%</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            In practice, the rule of thumb is: <strong>about 1 mph slower for every 4% of grade at
+            typical running speeds</strong> if you want the effort to stay the same. If you want
+            the hill to be harder than your flat run, which is the point of hill repeats, slow down
+            a little less than the table says. If you are using a steady incline run as an easy
+            day, slow down a little more, and let your breathing be the guide: you should still be
+            able to speak in full sentences.
+          </p>
+          <p>
+            At the steep end of the table, the matched speed drops toward 4.5 to 5 mph. Many
+            people find that is the zone where running and fast walking cost similar effort, and
+            switching to a brisk uphill walk is a perfectly good choice. We compare the two in <a href="/incline-walking-vs-running/" class="text-[#0F62FE] font-medium">incline walking vs running</a>.
+          </p>
+        </div>
+
+        <div id="what-changes" class="scroll-mt-24">
+          <h2>What Incline Changes in Your Running Stride</h2>
+<p>
+            Incline does not just make a run harder; it makes it different. A 2017 review in <em>Sports Medicine</em> by Vernillo and colleagues, which pulled together research on
+            uphill and downhill running, describes the main changes as the slope rises:
+          </p>
+          <ul>
+            <li><strong>Higher step frequency and shorter flight time.</strong> You take quicker
+            steps and spend less time in the air, with your feet on the ground for a larger share
+            of each stride.</li>
+            <li><strong>A shift toward the midfoot and forefoot.</strong> Uphill running
+            progressively moves foot strike forward, away from the heel.</li>
+            <li><strong>More work at every joint, especially the hip.</strong> The muscles have to
+            lift your body as well as move it forward, so net mechanical work and muscular
+            activity rise.</li>
+            <li><strong>Energy cost that climbs in a straight line with slope.</strong> The
+            steeper the grade, the higher the cost, which matches what the ACSM table above
+            predicts.</li>
+          </ul>
+          <p>
+            Each of those has a training consequence. The shift toward the forefoot and the extra
+            push-off are why calves and Achilles tendons are the first places runners feel a sudden
+            jump in incline. The extra hip work is why hill running is a useful strength stimulus
+            for runners who do little else. And the change in stride is why running every session
+            on a grade makes your flat-ground running feel slightly unfamiliar: you are practising
+            a different movement.
+          </p>
+          <p>
+            The review also notes that downhill running is mechanically very different again,
+            dominated by braking rather than lifting. Most home treadmills have no decline at all,
+            so if your race includes long descents, you will need some outdoor downhill practice
+            that the treadmill cannot provide.
+          </p>
+        </div>
+
+        <div id="beginners" class="scroll-mt-24">
+          <h2>What Incline Should Beginners Run On?</h2>
+<p>
+            If you are new to running, set the treadmill to <strong>0 or 1% and leave it
+            there</strong> for the first several weeks. At beginner paces, which are often 4.5 to
+            6 mph, the difference between 0% and 1% is small, and your energy is better spent
+            getting used to the moving belt, finding an easy rhythm and building up time on your
+            feet.
+          </p>
+          <ul>
+            <li><strong>Weeks 1 to 4:</strong> walk-run intervals at 0 to 1%. Change one variable
+            at a time: first the length of the running segments, then the number of them.</li>
+            <li><strong>Weeks 5 to 8:</strong> continuous easy running at 1%. If you want variety,
+            add one session a week with two or three short stretches at 2 to 3%, slowing the belt
+            as you raise it.</li>
+            <li><strong>After 8 weeks:</strong> introduce a short hill session, such as six repeats
+            of 60 seconds at 4 to 5% with two minutes of easy flat jogging between.</li>
+          </ul>
+          <p>
+            The reason to hold back on incline early is not that hills are dangerous, but that new
+            runners are already asking a lot of their calves, shins and tendons. Adding grade on top
+            of new running volume stacks two loads at once. Our <a href="/how-to-start-running-on-a-treadmill/" class="text-[#0F62FE] font-medium">how to start running on a treadmill</a> guide sets out a full walk-run progression, and <a href="/couch-to-5k-treadmill/" class="text-[#0F62FE] font-medium">Couch to 5K on a treadmill</a> adapts the classic nine-week plan to the belt. If you have a medical condition, a past
+            injury or have not exercised for a long time, talk to your doctor before you start.
+          </p>
+        </div>
+
+        <div id="hill-sessions" class="scroll-mt-24">
+          <h2>Incline for Hill Repeats, Rolling Hills and Steady Climbs</h2>
+<p>
+            Once your running is established, incline earns its place in three distinct sessions.
+            Each uses a different grade, so it helps to keep them separate.
+          </p>
+          <p>
+            <strong>Hill repeats (4 to 8%).</strong> After a 10-minute easy warm-up at 1%, run 60
+            to 90 seconds at 4 to 8% at a hard but controlled effort, then drop to 0 to 1% and jog
+            or walk for about two minutes. Start with six repeats and build toward eight to ten
+            over several weeks. Raise the grade 20 to 30 seconds before each repeat, because many
+            treadmill lift motors take a while to climb several percent. This is the classic
+            strength-and-power session for runners.
+          </p>
+          <p>
+            <strong>Rolling hills (1 to 6%, changing).</strong> At a steady easy-to-moderate speed,
+            cycle the grade every couple of minutes, for example 2%, 4%, 6%, 3%, 1%, and repeat.
+            It is the closest a treadmill gets to an undulating outdoor route, and the steady speed
+            makes it a good aerobic session that never feels monotonous.
+          </p>
+          <p>
+            <strong>Steady incline run (2 to 4%).</strong> Run easily for 20 to 40 minutes at a
+            modest grade with the speed lowered. It builds climbing strength without the intensity
+            of repeats and is useful in the weeks before a hilly race. Keep it to once a week, and
+            keep the effort conversational.
+          </p>
+          <p>
+            Full session plans, including a progressive climb and a long incline walk, are in our <a href="/treadmill-hill-workout/" class="text-[#0F62FE] font-medium">treadmill hill workout</a> guide. For faster flat work, our <a href="/treadmill-interval-workouts/" class="text-[#0F62FE] font-medium">treadmill interval workouts</a> page keeps the grade at 1% so the paces mean something.
+          </p>
+        </div>
+
+        <div id="outdoor-grades" class="scroll-mt-24">
+          <h2>What Treadmill Incline Is Like Running Outside?</h2>
+<p>
+            Two different questions hide inside this one. The first is "what incline makes a
+            treadmill feel like flat outdoor running?" The answer is about 1%, from the Jones and
+            Doust study above. The second is "what treadmill setting matches a real hill?" and
+            there the answer is simpler: the same number. Treadmills and road signs both use
+            percent grade, so a 6% hill on a course map is 6% on the console.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Grade</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Angle</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Climb per mile run</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it is like outdoors</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">53 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Looks flat; you would barely notice it</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.1&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">106 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A gentle drag on a long road</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.3&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">211 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A noticeable road hill</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.4&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">316 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About the steepest grade normally built into an interstate</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">421 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A steep street; hard to run for long</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">525 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Very steep; most runners slow to a hike on long climbs</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The difference is in the details. An outdoor hill marked 6% averages that grade; it
+            usually has steeper and gentler stretches. A treadmill hill is perfectly even and
+            never ends until you press the button, which makes a few minutes at 6% feel harder
+            than you might expect from an outdoor run. Treadmill incline readings also depend on
+            each maker's calibration of the lift motor, so 6% on one machine may not feel quite
+            like 6% on another. Use the number to repeat your own sessions on your own
+            treadmill rather than to compare machines. Our <a href="/treadmill-incline-chart/" class="text-[#0F62FE] font-medium">treadmill incline chart</a> covers every grade from 0 to 15%.
+          </p>
+        </div>
+
+        <div id="weight-loss" class="scroll-mt-24">
+          <h2>Is Running on an Incline Better for Weight Loss?</h2>
+<p>
+            Running on an incline burns more energy per minute than running the same speed on the
+            flat, as the effort table shows. That does not make incline a shortcut, for two
+            reasons. First, the extra cost is the same extra cost you would get from running
+            faster on the flat; there is nothing special about calories burned going uphill.
+            Second, a harder session is harder to sustain and recover from, so piling on grade can
+            shorten your runs or your week.
+          </p>
+          <p>
+            For weight loss, the variable that matters most is the total amount of running and
+            walking you do consistently over weeks, alongside diet. The CDC's adult guidance is at
+            least 150 minutes a week of moderate activity such as brisk walking, or 75 minutes of
+            vigorous activity such as jogging or running, or an equal mix. A sensible way to use
+            incline within that is to keep most runs at 0 to 1% and add one hill session or one
+            steady incline run a week. That raises the weekly workload without turning every run
+            into a grind.
+          </p>
+          <p>
+            If you find running uncomfortable on your joints, a steep walk can reach similar effort
+            with less impact. Our <a href="/treadmill-workout-for-weight-loss/" class="text-[#0F62FE] font-medium">treadmill workout for weight loss</a> guide sets out weekly plans for both. Console calorie counts are estimates, and they
+            are inflated further if you hold the handrails, so judge progress by consistency rather
+            than by the number on the screen.
+          </p>
+        </div>
+
+        <div id="race-training" class="scroll-mt-24">
+          <h2>Matching Incline to Your Race</h2>
+<p>
+            If you train on a treadmill for a specific race, the incline should reflect the course.
+            Most race websites publish an elevation profile, and many list the steepest grades.
+            Translate those into treadmill sessions:
+          </p>
+          <ul>
+            <li><strong>Flat road races (5K to marathon):</strong> do your pace work at 1%. Add a
+            weekly hill session for strength, but keep race-pace runs low and constant.</li>
+            <li><strong>Rolling courses:</strong> use rolling-hill sessions with the grades you will
+            meet, typically 2 to 5%, at goal effort rather than goal pace.</li>
+            <li><strong>One big climb:</strong> rehearse it. If the climb is a mile at 5%, run a
+            mile at 5% late in a long run, at the effort you plan to race it.</li>
+            <li><strong>Trail and mountain races:</strong> long steady climbs at 8 to 15%, often
+            as power-hiking. Look at machines with high maximum incline, and practise descents
+            outdoors, since most treadmills have no decline.</li>
+          </ul>
+          <p>
+            For marathon builds specifically, our <a href="/treadmill-marathon-training/" class="text-[#0F62FE] font-medium">treadmill marathon training</a> guide covers how to split long runs and pace sessions between the belt and the road.
+          </p>
+        </div>
+
+        <div id="your-treadmill" class="scroll-mt-24">
+          <h2>Check What Your Treadmill Actually Shows</h2>
+<p>
+            Everything on this page assumes your console shows percent grade. Most powered home
+            treadmills do, but not all. Some consoles count incline in levels, and some budget
+            machines have only a few manual positions rather than a motorised incline. Before you
+            follow any of the numbers above, check your manual or the maker's spec sheet:
+          </p>
+          <ul>
+            <li><strong>Percent display (1.0, 1.5, 2.0...):</strong> use the numbers on this page
+            directly.</li>
+            <li><strong>Levels (1, 2, 3...):</strong> find the maximum grade in the manual and work
+            out what each level represents; level 1 is not necessarily 1%.</li>
+            <li><strong>Manual incline positions:</strong> you will usually be choosing between flat
+            and one or two fixed grades, so pick the lowest for everyday running and use the higher
+            ones for hill-style sessions.</li>
+            <li><strong>Walking pads:</strong> many have no incline, or only a small fixed tilt, and
+            low top speeds. They are better suited to walking than to the sessions above.</li>
+          </ul>
+          <p>
+            For regular hill work, a machine with a quick, motorised incline to at least 10% and a
+            belt long enough for a full running stride makes the sessions above much easier to run.
+            Our <a href="/best-treadmills-for-running/" class="text-[#0F62FE] font-medium">best treadmills for running</a> and <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium">best incline treadmills</a> guides compare current options.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>What Goes Wrong With Running Incline</h2>
+          <p>Most incline problems come from leaving a setting on out of habit or changing two things at once. These four are the ones that cost runners the most.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Running every session at a noticeable grade</h3>
+              <p>Leaving the treadmill at 3 to 5% for every run turns all of your training into mild hill work, which loads the calves and Achilles tendons daily and makes your flat pace hard to judge. Keep everyday runs at 0 to 1% and save steeper grades for one or two planned sessions a week.</p>
+            </li>
+            <li>
+              <h3>Raising the incline without lowering the speed</h3>
+              <p>Each 1% of grade costs about as much as running 4.5% faster on the flat, so 6 mph at 6% feels like a 7:52 mile. If you raise the grade and keep the speed, an easy run becomes a hard one. Drop roughly 1 mph for every 4% if you want the effort to stay the same.</p>
+            </li>
+            <li>
+              <h3>Holding the handrails on hills</h3>
+              <p>Gripping the rails takes weight off your legs, flattens the effective slope and inflates the calorie readout. If you cannot run a grade hands-free, lower the speed or the incline, or switch to a brisk walk. A light touch for balance when changing settings is fine.</p>
+            </li>
+            <li>
+              <h3>Treating 1% as degrees or as a rule</h3>
+              <p>The 1% rule is 1% grade, about 0.6 degrees, and it was found for running at roughly 9:11 to 5:22 per mile. It is a good default for pace work, not a law: 0% is fine for slow easy runs, and very fast repeats may need 1.5 to 2%. Check that your console shows percent, not levels.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The takeaway</h2>
+          <p>
+            <strong class="text-white">Run most of your treadmill miles at 1% incline, keep easy and
+            recovery runs at 0 to 1%, and use about 4 to 8% for planned hill sessions.</strong> The
+            1% figure comes from Jones and Doust (1996), who found it matched flat road running at
+            paces from about 9:11 to 5:22 per mile. Each extra 1% costs about as much as running
+            4.5% faster on the flat, so slow down roughly 1 mph for every 4% of grade.
+          </p>
+          <p>
+            Pick the incline to suit the session, not out of habit, change speed or grade rather than
+            both, and run hills hands-free. When you are ready for structured climbs, the <a href="/treadmill-hill-workout/" class="text-[#5AA9FF] font-bold no-underline">treadmill hill workout</a> guide has four sessions to start with.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/treadmill-incline-percent-vs-degrees/">Treadmill Incline: Percent vs Degrees</a></li>
+            <li><a href="/what-incline-should-i-walk-on-a-treadmill/">What Incline Should I Walk On?</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>What incline should I run on a treadmill?</h3></summary>
+            <p class="faq-a">
+              For most runs, 1%. It matches the effort of flat road running at typical running paces by making up for the missing air resistance. Easy and recovery jogs can sit at 0 to 1%, and hill sessions use roughly 4 to 8% with the speed lowered.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is a 1 percent incline on a treadmill necessary?</h3></summary>
+            <p class="faq-a">
+              No, but it is a sensible default for pace work. Jones and Doust (1996) found a 1% grade best matched outdoor running cost at about 6.5 to 11.2 mph. At slower jogging speeds 0% and 1% were both close to road running, so easy runs at 0% are fine.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is 1 degree on a treadmill the same as 1 percent?</h3></summary>
+            <p class="faq-a">
+              No. Treadmills show percent grade, the rise per 100 units of distance. One percent is about 0.6 degrees, and 1 degree is about a 1.75% grade. The 1% rule refers to 1% grade, the setting most consoles show as 1.0.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is it bad to run on a treadmill with no incline?</h3></summary>
+            <p class="faq-a">
+              No. Running at 0% is not harmful and does not put you on a downhill slope. It is slightly easier than the same pace on a road, mainly because there is no air resistance, so use 1% if you want treadmill paces to carry over to outdoor races.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is running on an incline better than running flat?</h3></summary>
+            <p class="faq-a">
+              Neither is better; they do different jobs. Incline adds effort and strength work for the hips and calves and changes your stride toward quicker steps and a forefoot strike. Flat running at 0 to 1% is better for pace work. Most runners benefit from mostly flat running plus one hill session a week.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What incline is good for running for weight loss?</h3></summary>
+            <p class="faq-a">
+              Keep most runs at 0 to 1% and add one hill or steady incline session a week at 2 to 8%. Incline burns more per minute than flat running at the same speed, but total weekly activity and diet matter far more than the grade of any one run.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Should beginners run on an incline?</h3></summary>
+            <p class="faq-a">
+              Not at first. Use 0 or 1% for the first several weeks while you build running time, then add short stretches at 2 to 3%, and only later hill repeats at 4 to 5%. If you have a medical condition or past injury, ask your doctor before starting.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Workouts & Training">
+          <h2 class="section-title">More in Workouts & Training</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/training/" class="btn-ghost">See all Workouts & Training</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Incline and Running Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/treadmill-incline-percent-vs-degrees/" class="card">
+            <div class="c-kicker">Reference</div>
+            <div class="c-title">Treadmill Incline: Percent vs Degrees</div>
+            <p class="c-blurb">The conversion maths, the 1% rule and why consoles use percent.</p>
+          </a>
+          <a href="/what-incline-should-i-walk-on-a-treadmill/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">What Incline Should I Walk On?</div>
+            <p class="c-blurb">The walking side of the question, with a four-week progression.</p>
+          </a>
+          <a href="/treadmill-pace-chart-with-incline/" class="card">
+            <div class="c-kicker">Chart</div>
+            <div class="c-title">Treadmill Pace Chart With Incline</div>
+            <p class="c-blurb">Flat-pace equivalents for every speed from 3 to 10 mph at 0 to 15%.</p>
+          </a>
+          <a href="/treadmill-hill-workout/" class="card">
+            <div class="c-kicker">Workout</div>
+            <div class="c-title">Treadmill Hill Workout</div>
+            <p class="c-blurb">Hill repeats, rolling hills, a progressive climb and a long incline walk.</p>
+          </a>
+          <a href="/treadmill-vs-running-outside/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">Treadmill vs Running Outside</div>
+            <p class="c-blurb">Why treadmill running is slightly easier and how to mix both.</p>
+          </a>
+          <a href="/incline-walking-vs-running/" class="card">
+            <div class="c-kicker">Comparison</div>
+            <div class="c-title">Incline Walking vs Running</div>
+            <p class="c-blurb">Energy cost, impact and muscle emphasis compared honestly.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

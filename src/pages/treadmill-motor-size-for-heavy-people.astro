@@ -1,0 +1,767 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Treadmill Motor Size for Heavy People: CHP for 250 to 400 lb";
+const description =
+  "At 300 lb, buy 2.5 to 3.0 CHP to walk and 3.25 to 3.5 CHP to jog: add 0.25 CHP per 50 lb over 200 lb, and halve any peak HP figure first.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Buying Guides", item: "https://www.treadmillreviewsusa.com/guides/" },
+        { "@type": "ListItem", position: 3, name: "Motor Size for Heavy People", item: "https://www.treadmillreviewsusa.com/treadmill-motor-size-for-heavy-people/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is a 2.75 HP treadmill good for a 300 lb person?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For walking, yes, if the 2.75 is continuous horsepower (CHP) and the machine is rated to 350 lb or more: it sits inside the 2.5 to 3.0 CHP walking range for 300 lb. For regular jogging it is about half a horsepower short. If the 2.75 is a peak or unlabelled figure, treat it as roughly 1.4 to 1.8 CHP, which is too small for a 300 lb user.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What size motor should I get on a treadmill if I weigh 285 and want to do walking only?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "About 2.75 to 3.0 CHP. The walking base of 2.0 to 2.5 CHP plus 0.25 CHP for every 50 lb above 200 lb gives about 2.4 to 2.9 CHP at 285 lb, and rounding up to a real motor rating gives 2.75 to 3.0. Pair it with a weight rating of at least 335 lb, which in practice means a 350 lb machine.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How fast can you walk with a 3.0 CHP motor on a treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "As fast as the machine's speed range goes; top speed is a separate specification, often 10 to 12 mph on mid-range home treadmills and 8 to 10 mph on compact folders. Walking speeds of 2 to 4.5 mph are well within a 3.0 CHP motor's range for users up to about 300 lb. Horsepower governs how easily the motor holds speed under load, not how fast it can go.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is a 3.5 HP treadmill motor enough for 300 lbs?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A 3.5 CHP continuous motor is enough for a 300 lb user to walk and to jog regularly, since it sits at the top of the 3.25 to 3.5 CHP jogging band. A 3.5 HP motor that does not say continuous should be treated as about 1.75 CHP, which is short even for walking at 300 lb. Check the wording before you compare.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much continuous horsepower and deck width do you need for 300 lbs?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "About 2.5 to 3.0 CHP to walk and 3.25 to 3.5 CHP to jog, with a 20-inch belt as the minimum and 22 inches if you run or have a wide stance. Look for a weight rating of 350 lb to walk and 375 to 400 lb to run, and a 60-inch belt if you will jog.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does a bigger motor make a treadmill safe for a heavier person?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. The motor rating and the weight rating are set by different parts of the machine. A large motor on a frame rated to 300 lb is still a 300 lb machine, and a 400 lb frame with a small motor will hold you up but work its motor hard. You need both numbers to have margin above your weight.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What horsepower treadmill do I need at 400 lb?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "About 3.0 to 3.5 CHP to walk, and 3.75 to 4.0 CHP or a commercial AC machine to jog or run regularly. The weight rating should be 450 lb or more, which narrows the choice to heavy-duty and commercial machines. Few compact folding treadmills are a good match for a 400 lb user, whatever their listing claims.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/treadmill-motor-size-for-heavy-people/";
+const HUB = SECTIONS.find((s) => s.slug === "guides");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "treadmill motor size for heavy people",
+      "treadmill hp for 300 lb person",
+      "treadmill motor 300 lbs",
+      "chp for heavy users",
+      "treadmill horsepower by weight",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See the Motor Size by Weight Table", link: "#by-weight" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/guides/">Buying Guides</a>
+        <span aria-hidden="true">›</span>
+        <span>Buying Guide</span>
+      </nav>
+      <h1 class="ed-title">Treadmill Motor Size for Heavy People</h1>
+      <p class="ed-dek">
+        A 300 lb walker needs about 2.5 to 3.0 continuous horsepower (CHP), and a 300 lb jogger about 3.25 to 3.5 CHP. The rule underneath every number on this page is simple: start from the figure for a 200 lb user, add a quarter of a horsepower for every 50 lb above that, and only count continuous horsepower.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on manufacturer specifications and manuals, and independent sources.</span>
+        </div>
+        <a href="#by-weight" class="btn-ghost">Motor Size by Weight</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          Most treadmill advice sizes the motor by pace: walk, jog or run. That works for a
+          170 lb user and quietly fails a 300 lb one, because body weight loads a treadmill motor at
+          least as much as speed does. A heavy walker can work a motor harder than a light jogger.
+          This page takes the horsepower rules from our main guide and works them through at 250,
+          285, 300, 350 and 400 lb, answers the questions heavier buyers actually type into a search
+          box, and shows what real heavy-capacity listings put on their spec sheets as of
+          7 December 2026.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this guide">
+          <h2>In this guide</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#by-weight">Treadmill Motor Size by Body Weight</a></li>
+            <li><a href="#2-75-hp-300-lb">Is a 2.75 HP Treadmill Good for a 300 lb Person?</a></li>
+            <li><a href="#285-lb-walking">What Size Motor if You Weigh 285 lb and Only Walk?</a></li>
+            <li><a href="#peak-vs-continuous">Peak HP vs CHP: Why Heavy Buyers Get Caught Out</a></li>
+            <li><a href="#real-listings">What Heavy-Capacity Treadmills Actually List</a></li>
+            <li><a href="#how-fast-3-chp">How Fast Can You Walk on a 3.0 CHP Motor?</a></li>
+            <li><a href="#why-weight-matters">Why Body Weight Loads the Motor More Than Speed</a></li>
+            <li><a href="#beyond-the-motor">The Other Specs That Matter as Much as the Motor</a></li>
+            <li><a href="#walking-pads">Walking Pads and Under-Desk Treadmills at a Higher Weight</a></li>
+            <li><a href="#ac-or-dc">When a Heavy User Should Consider an AC Motor</a></li>
+            <li><a href="#keep-it-alive">How to Make a Treadmill Motor Last at a Higher Body Weight</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>For a heavy user, buy at least 2.5 to 3.0 CHP to walk and 3.25 to 3.5 CHP to jog
+            at 300 lb, and add about 0.25 CHP for every further 50 lb.</strong> Continuous
+            horsepower is the only motor figure worth comparing; a peak or unlabelled HP number
+            should be roughly halved first.
+          </p>
+          <ul>
+            <li><strong>250 lb:</strong> about 2.25 to 2.75 CHP for walking, 3.0 to 3.25 CHP for
+            regular jogging.</li>
+            <li><strong>300 lb:</strong> about 2.5 to 3.0 CHP for walking, 3.25 to 3.5 CHP for
+            regular jogging.</li>
+            <li><strong>350 lb:</strong> about 2.75 to 3.25 CHP for walking, 3.5 to 3.75 CHP for
+            regular jogging.</li>
+            <li><strong>400 lb:</strong> about 3.0 to 3.5 CHP for walking; for regular jogging or
+            daily running, 4.0 CHP or a commercial AC machine.</li>
+            <li><strong>Capacity goes with it:</strong> buy a weight rating at least 50 lb above
+            your weight to walk, and 75 to 100 lb above it to run.</li>
+          </ul>
+          <p>
+            These figures come straight from the rule in our <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a>:
+            2.0 to 2.5 CHP for walking and 2.75 to 3.0 CHP for jogging at 200 lb, plus a quarter
+            horsepower per 50 lb above 200. This page goes deeper on the heavy end of that range.
+            If you are starting to exercise at a high body weight, or have heart, blood pressure,
+            joint or balance problems, talk to your doctor about how hard and how long to work
+            before you choose a machine.
+          </p>
+        </div>
+
+        <div id="by-weight" class="scroll-mt-24">
+          <h2>Treadmill Motor Size by Body Weight</h2>
+<p>
+            The table below applies the same two rules at each weight. The motor column adds 0.25
+            CHP per 50 lb above 200 lb to the base figure for each kind of use. The capacity column
+            applies the margins from our <a href="/treadmill-weight-capacity-guide/" class="text-[#0F62FE] font-medium">treadmill weight capacity guide</a>:
+            50 lb over your weight for walking and 75 to 100 lb over for running. Read across the
+            row for your heaviest regular user, not the average of the household.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">User weight</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Walking only</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Jogging 3 to 5 times a week</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Running most days</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Weight rating to look for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">200 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.0 to 2.5 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.75 to 3.0 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 to 4.0 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">250 lb (walk), 275 to 300 lb (run)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">250 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.25 to 2.75 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 to 3.25 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 to 4.0 CHP, upper end</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb (walk), 325 to 350 lb (run)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>300 lb</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>2.5 to 3.0 CHP</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>3.25 to 3.5 CHP</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>4.0 CHP or AC</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>350 lb (walk), 375 to 400 lb (run)</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.75 to 3.25 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 to 3.75 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 CHP+ or AC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb (walk), 425 to 450 lb (run)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 to 3.5 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.75 to 4.0 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Commercial AC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">450 lb and up</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three things about the table are worth spelling out. First, the walking column moves
+            much less than people expect. Walking at 300 lb still only asks for about 3.0 CHP, which
+            is an ordinary mid-range rating. The constraint for heavy walkers is more often the frame,
+            deck and weight rating than the motor.
+          </p>
+          <p>
+            Second, the jogging column climbs fast. Every stride at a jog lands with a spike of force
+            that the motor has to absorb without letting the belt slow, and a heavier body makes each
+            spike bigger. At 350 lb and above, regular jogging pushes you into the motor ratings
+            found on the more expensive home machines.
+          </p>
+          <p>
+            Third, the top-right corner is commercial territory. Daily running at 350 to 400 lb is the
+            kind of load that club treadmills with AC drives are built for, and the honest advice is
+            that a heavy daily runner should look at those rather than stretching a folding home
+            machine. When in doubt between two rows, the main guide's advice holds: buy the higher
+            one. Motor headroom is cheap insurance, and it is the one part you cannot upgrade later.
+          </p>
+        </div>
+
+        <div id="2-75-hp-300-lb" class="scroll-mt-24">
+          <h2>Is a 2.75 HP Treadmill Good for a 300 lb Person?</h2>
+<p>
+            This is the single most common version of the question, and the answer depends on two
+            words the listing may or may not print: <em>continuous</em> and <em>walking</em>.
+          </p>
+          <ul>
+            <li><strong>2.75 CHP (continuous), walking only:</strong> yes, it is inside the 2.5 to
+            3.0 CHP walking range for 300 lb. It sits in the lower half of that range, so it suits
+            moderate daily walks better than two-hour incline sessions. Pair it with a weight rating
+            of 350 lb or more.</li>
+            <li><strong>2.75 CHP, regular jogging:</strong> no. A 300 lb jogger is in the 3.25 to 3.5
+            CHP band, so 2.75 is roughly half a horsepower short. It will work, but it will work hot,
+            and heat is what wears DC motors out.</li>
+            <li><strong>2.75 HP peak, or 2.75 HP with no qualifier:</strong> no, for anything beyond
+            light walking. Peak ratings run about 1.5 to 2 times the continuous figure, so a
+            2.75 HP peak motor may only sustain about 1.4 to 1.8 CHP. That is a light walking motor,
+            not a 300 lb motor.</li>
+          </ul>
+          <p>
+            Put simply, 2.75 is a borderline number at 300 lb even in the best case. It is a
+            reasonable buy for a walker who sees the word "continuous" on the spec sheet and a weight
+            rating with real margin above 300 lb. If either of those is missing, step up to a 3.0
+            CHP machine, which removes the doubt for walking and gives a little room for the
+            occasional slow jog.
+          </p>
+          <p>
+            The same logic answers the related question about a 3.5 HP motor at 300 lb. A 3.5 CHP
+            continuous motor covers walking with room to spare and covers regular jogging at 300 lb.
+            A 3.5 HP motor of unstated type covers walking at best, because the honest continuous
+            figure behind it could be under 2.0.
+          </p>
+        </div>
+
+        <div id="285-lb-walking" class="scroll-mt-24">
+          <h2>What Size Motor if You Weigh 285 lb and Only Walk?</h2>
+<p>
+            Working the rule through at a specific weight shows how it is meant to be used. Take a
+            285 lb user who will only walk.
+          </p>
+          <ol>
+            <li><strong>Start from the walking base:</strong> 2.0 to 2.5 CHP for a user up to
+            200 lb.</li>
+            <li><strong>Find the weight above 200:</strong> 285 minus 200 is 85 lb.</li>
+            <li><strong>Convert it to horsepower:</strong> 85 lb is 1.7 lots of 50 lb, and 1.7 times
+            0.25 is about 0.43 CHP.</li>
+            <li><strong>Add it to the base:</strong> about 2.4 to 2.9 CHP.</li>
+            <li><strong>Round up to a real rating:</strong> buy 2.75 to 3.0 CHP. Treadmill motors
+            are sold in quarter and half steps, and rounding down defeats the point of the
+            margin.</li>
+            <li><strong>Check the weight rating:</strong> 285 plus 50 is 335 lb, so look for a
+            machine rated 350 lb rather than 325 lb.</li>
+          </ol>
+          <p>
+            Two adjustments can move that answer. If the household includes a second, lighter user
+            who jogs, size for whichever of the two needs more motor; in this case the 285 lb walker
+            and a 180 lb jogger land in about the same place, so 3.0 CHP covers both. If the walker
+            plans long sessions, an hour or more at a time, or uses steep incline most days, treat
+            the top of the range (3.0 CHP) as the floor, because session length is what heats a
+            motor.
+          </p>
+          <p>
+            What you do not need at 285 lb for walking is a 4.0 CHP running machine. The extra
+            horsepower costs money that would do more good as a wider belt, a heavier frame or a
+            higher weight rating, all of which a heavier walker will feel every session.
+          </p>
+        </div>
+
+        <div id="peak-vs-continuous" class="scroll-mt-24">
+          <h2>Peak HP vs CHP: Why Heavy Buyers Get Caught Out</h2>
+<p>
+            Heavier buyers are the people most hurt by the peak-horsepower habit, because the
+            listings aimed at them often combine a large weight rating with a large, unqualified HP
+            number and a low price. Before comparing any figure with the table above, convert it.
+            The conversion factors below are the ones our horsepower guide uses.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Listing says</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">How to treat it</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Example: "4.0 HP"</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fit for 300 lb?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"CHP" or "continuous duty"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Take at face value</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking and regular jogging</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"Treadmill duty" HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About two thirds of the figure</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 2.7 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking, lower end</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"Peak" or "max" HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About half the figure</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 2.0 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Short of the 300 lb walking range</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"HP" with no qualifier</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Assume peak until shown otherwise</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 2.0 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Short of the 300 lb walking range</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            That last row is the one that matters most in practice. A listing that does not say
+            "continuous" is almost never quoting a continuous figure, because a brand with a good
+            continuous rating has every reason to advertise it. Horizon's Amazon listing for the
+            7.4 AT, for example, spells out "RapidSync 3.5 CHP drive system" and "continuous-duty
+            horsepower motor". The budget 400 lb listings in the next section give a bare "4.0HP"
+            or "4.5HP" and nothing else.
+          </p>
+          <p>
+            If a seller will not tell you the continuous rating, you can still ask. Email the
+            brand or the seller and ask for the motor's continuous-duty horsepower in writing. An
+            answer with a number is useful; no answer is also an answer.
+          </p>
+        </div>
+
+        <div id="real-listings" class="scroll-mt-24">
+          <h2>What Heavy-Capacity Treadmills Actually List</h2>
+<p>
+            To show how the rule meets the market, here is what a range of current listings state
+            about their motor and weight rating. Figures are from the Amazon listings and, for
+            Horizon, from horizonfitness.com, read on 7 December 2026. Prices change often; treat
+            them as a snapshot. Where a listing does not state a figure, the table says so rather
+            than guessing.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Motor as listed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user weight</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price (7 Dec 2026)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.4 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 CHP, continuous duty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,799.99 (Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.8 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated on maker spec table</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">375 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,999 (horizonfitness.com)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.0 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated on maker spec table</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,099 (horizonfitness.com)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F83</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 HP (type not stated)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699.99 (Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F63</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brushless, HP not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,099.99 (Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F50</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brushless, HP not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899.99 (Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">BORGUSI 20 in Wide Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP (type not stated)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 50 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$639.99 (Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ANCHEER Heavy Duty Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.5 HP (type not stated)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99 (Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY 20% Auto Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP brushless (type not stated)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 44.1 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$288.99 (Amazon)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">CURSOR FITNESS Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 HP brushless (type not stated)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.2 x 42.5 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$254.99 (Amazon)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read the table as a pattern rather than a shopping list. At the top, the machines that
+            state a continuous rating pair it with a 325 to 375 lb weight rating and a full
+            60-inch deck. At the bottom, four listings claim a 400 lb weight rating with 3.5 to
+            4.5 HP for $255 to $640, on belts as short as 42.5 inches, and none of them says whether
+            that horsepower is peak or continuous. By the conversion above, a 4.0 HP figure of
+            unknown type is worth about 2.0 CHP for planning purposes, which is short of what a 300
+            lb walker needs and well short of what a 400 lb user needs.
+          </p>
+          <p>
+            None of this proves the cheaper machines will fail. It means the listing does not give
+            you enough information to know, and that a 400 lb rating on a compact folding frame
+            should be read as a frame claim rather than evidence of a big motor. Our <a href="/best-treadmills-for-heavy-people/" class="text-[#0F62FE] font-medium">best treadmills for heavy people</a> roundup looks at machines where the motor, rollers, deck and weight rating tell a
+            consistent story.
+          </p>
+        </div>
+
+        <div id="how-fast-3-chp" class="scroll-mt-24">
+          <h2>How Fast Can You Walk on a 3.0 CHP Motor?</h2>
+<p>
+            As fast as the treadmill's speed range allows. Horsepower does not set the top speed;
+            the machine's controller and drive gearing do, and the top speed is printed as its own
+            specification. Many mid-range home treadmills list 0.5 to 12 mph, as the Horizon 7.0,
+            7.4 and 7.8 AT spec table does, while compact folding machines often stop at 8 to
+            10 mph, like several of the budget listings above.
+          </p>
+          <p>
+            What horsepower sets is how comfortably the motor holds a given speed under a given
+            load, and for how long. Walking speeds, roughly 2 to 4.5 mph for most adults, sit at the
+            bottom of any powered treadmill's range. A 3.0 CHP motor carrying a 300 lb walker at
+            3.5 mph is inside its walking envelope, so walking pace is not the limiting factor. The
+            things that do push it are:
+          </p>
+          <ul>
+            <li><strong>Moving up to a jog.</strong> At 300 lb, 3.0 CHP is below the 3.25 to 3.5
+            CHP jogging band. Occasional short jogs are fine; jogging most sessions is where a
+            bigger motor pays off.</li>
+            <li><strong>Long sessions.</strong> An hour or more without a break keeps the motor
+            under load long enough for heat to build.</li>
+            <li><strong>A dry or worn deck.</strong> More friction between belt and deck means more
+            current for the same speed, and the effect is larger under a heavier user.</li>
+          </ul>
+          <p>
+            So a 3.0 CHP machine is a sound walking treadmill up to roughly 300 lb, by the rule in
+            this guide, and a sound walking-plus-occasional-jog treadmill for lighter users. If you
+            are close to 300 lb and expect your walking to turn into jogging as your fitness grows,
+            buying 3.5 CHP now saves buying a second machine later.
+          </p>
+        </div>
+
+        <div id="why-weight-matters" class="scroll-mt-24">
+          <h2>Why Body Weight Loads the Motor More Than Speed</h2>
+<p>
+            A treadmill motor's main job is to keep the belt turning at the set speed while you
+            stand on it. Your weight presses the belt down onto the deck, and the friction between
+            belt and deck is what the motor fights all the time. Double the weight on the deck and
+            you raise that friction substantially, at any speed.
+          </p>
+          <p>
+            On top of that steady load, every footstrike briefly drags the belt. The controller
+            notices the belt slowing and sends more current to bring it back up to speed. A heavier
+            footstrike means a bigger drag and a bigger current spike, many times a minute. Our
+            horsepower guide calls this the landing spike, and it is why walking at a higher body
+            weight can work a motor harder than jogging at a lower one: a 260 lb walker can load a
+            motor more than a 150 lb jogger.
+          </p>
+          <p>
+            Heat is what turns that extra load into wear. Current through the motor's windings
+            produces heat, and most home DC motors can shed it at a moderate load. Under a heavy
+            load for a long session they cannot shed it quickly enough, so the windings, brushes
+            and controller all run hotter. That is why the same motor can last for years under a
+            light walker and fail in two or three under a heavy one, and why our guide to <a href="/how-long-do-treadmill-motors-last/" class="text-[#0F62FE] font-medium">how long treadmill motors last</a> puts usage and load near the top of the list.
+          </p>
+          <p>
+            Incline is a separate motor on most powered treadmills. The Horizon 7.4 AT listing, for
+            example, pairs its 3.5 CHP drive with a 500 lb-thrust incline motor. That lift motor
+            raises the front of the deck with you standing on it, so a heavy user should check it is
+            rated for real loads too, and should change grade while walking steadily rather than
+            mid-stride on a jog.
+          </p>
+        </div>
+
+        <div id="beyond-the-motor" class="scroll-mt-24">
+          <h2>The Other Specs That Matter as Much as the Motor</h2>
+<p>
+            Getting the motor right is necessary but not enough. A heavier user leans on every part
+            of the machine, and a big motor in a light frame is the classic mismatch. Check these
+            alongside the CHP figure:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Spec</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What to look for at 275 lb and up</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why it matters</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">At least 50 lb over your weight to walk, 75 to 100 lb to run</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Keeps the frame and deck inside their design range and you inside the warranty</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt width</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 in minimum; 22 in if you have a wide stance or run</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A narrow belt means constant small corrections to avoid the side rails</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt length</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">55 in to walk, 60 in to jog or run</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Longer strides at higher weight need room front and back</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rollers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The largest diameter in the price band</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Larger rollers spin slower and spread the belt load over more bearing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Machine weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heavier is usually sturdier</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A light frame with a high weight rating is a warning sign</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long, ideally lifetime, with the weight rating above yours</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A long motor warranty is the maker putting money behind the rating</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The Horizon spec table is a useful reference for how these line up on one family: the
+            7.0 AT pairs a 20 by 60-inch running area with a 325 lb rating and a 277 lb machine
+            weight, while the 7.4 AT and 7.8 AT step up to 22 by 60 inches, 350 and 375 lb
+            ratings, and 318 and 330 lb machine weights. All three list a lifetime motor warranty
+            and 60 mm/46 mm tapered rollers. That is the shape of a consistent heavy-user machine:
+            motor, deck, rating and frame mass rising together.
+          </p>
+          <p>
+            Weight rating and motor size are set by different parts of the machine. A frame can be
+            certified to 300 lb or more while the motor is working at its limit under that load,
+            and the reverse is also possible. Read the two numbers separately and buy for whichever
+            one is weaker. If you are already close to a machine's limit, our page on <a href="/what-happens-if-you-exceed-treadmill-weight-limit/" class="text-[#0F62FE] font-medium">what happens if you exceed a treadmill's weight limit</a> covers the warranty and safety side.
+          </p>
+        </div>
+
+        <div id="walking-pads" class="scroll-mt-24">
+          <h2>Walking Pads and Under-Desk Treadmills at a Higher Weight</h2>
+<p>
+            Walking pads are where the motor question gets hardest to answer, because their listings
+            are the least likely to state a continuous rating. Many list somewhere between 1.0 and
+            2.5 HP, often as a peak figure, which is usually enough for desk walking at 1.5 to 3 mph
+            for an average-weight user.
+          </p>
+          <p>
+            At 250 lb and above, the walking column in the table above calls for about 2.25 CHP or
+            more. A walking pad that quotes 2.5 HP peak may sustain little more than half of that.
+            The heavier the user, and the longer the daily walk at the desk, the more the small
+            motor runs near its limit. If you want a pad, look for one that states a continuous
+            rating, a weight rating well above yours and the widest belt you can fit; our <a href="/best-walking-pads-for-heavy-people/" class="text-[#0F62FE] font-medium">best walking pads for heavy people</a> page applies those filters. If you will walk for hours a day, a full treadmill with a
+            stated CHP figure is the safer buy.
+          </p>
+          <p>
+            Several of the 400 lb listings above are effectively walking pads with a handrail and an
+            incline: belts 42.5 to 44.1 inches long, 16 to 16.2 inches wide, top speeds of 8 to
+            8.7 mph, and horsepower of unstated type. They may suit short, slow walks; they are not
+            the machines the 400 lb row of the motor table describes.
+          </p>
+        </div>
+
+        <div id="ac-or-dc" class="scroll-mt-24">
+          <h2>When a Heavy User Should Consider an AC Motor</h2>
+<p>
+            Almost every home treadmill uses a DC motor. DC motors are quieter, run on an ordinary
+            household outlet and are cheaper, and at walking and moderate jogging loads they are the
+            sensible choice for most heavy users. Commercial gym treadmills use AC drives because
+            they are built for continuous heavy use for hours a day.
+          </p>
+          <p>
+            A heavy user should start to consider an AC machine in three situations: daily running
+            at 300 lb or more; a household where two or more heavy users each use the machine for
+            long sessions every day; or regular long sessions at 350 to 400 lb where the CHP needed
+            is at or beyond what folding home machines offer. AC machines are larger, louder,
+            heavier and more expensive, and often need a dedicated circuit, so they are the right
+            answer for a minority of buyers rather than the default. Our <a href="/ac-vs-dc-treadmill-motor/" class="text-[#0F62FE] font-medium">AC vs DC treadmill motor</a> guide sets out the trade-offs in full.
+          </p>
+        </div>
+
+        <div id="keep-it-alive" class="scroll-mt-24">
+          <h2>How to Make a Treadmill Motor Last at a Higher Body Weight</h2>
+<p>
+            Buying the right size is most of the job. The rest is keeping the motor's working
+            conditions easy, which matters more the heavier the user.
+          </p>
+          <ul>
+            <li><strong>Keep the deck lubricated on schedule.</strong> A dry deck raises friction
+            under every step, and that extra friction scales with weight. Follow the interval in
+            your manual and lean towards the shorter end; our guide to <a href="/how-often-to-lubricate-treadmill/" class="text-[#0F62FE] font-medium">how often to lubricate a treadmill</a> covers the usual intervals.</li>
+            <li><strong>Check belt tension and tracking.</strong> A belt that slips under a heavy
+            footstrike makes the controller chase speed, and an over-tight belt loads the rollers
+            and motor bearings.</li>
+            <li><strong>Break up very long sessions.</strong> Two 40-minute walks give a motor time
+            to cool that one 80-minute walk does not.</li>
+            <li><strong>Use the outlet the manual specifies.</strong> Horizon's spec table, for
+            example, lists 60 Hz, 120 V and says its machines are not compatible with GFCI outlets.
+            Extension cords and shared circuits starve the motor of current under load.</li>
+            <li><strong>Keep the motor compartment clean.</strong> Dust and carpet fibre insulate
+            the motor and trap heat.</li>
+            <li><strong>Step on after the belt is moving at a slow speed, not before.</strong> Starting the belt from rest with full body weight on it is the hardest moment of any
+            session for the motor and controller.</li>
+          </ul>
+          <p>
+            Watch for warning signs that a motor is undersized or struggling: the belt hesitating
+            on each footstrike, speed sagging at a steady setting, a hot or burning smell from the
+            motor hood, the machine tripping its breaker or showing overload errors, or the motor
+            surging after a stride. Any of these at your normal workout means the machine is
+            running beyond comfort. Stop, check lubrication and belt tension first, and if the
+            symptoms persist, contact the maker before the motor or the control board fails.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Where People Go Wrong When Sizing a Motor at a Higher Weight</h2>
+          <p>Each of these comes from reading one number in isolation. The fix in every case is to read the motor wording, the weight rating and the way you will use the machine together.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Sizing the motor on pace alone</h3>
+              <p>Advice written around walk, jog and run assumes an average-weight user. A 300 lb walker can load a motor more than a 150 lb jogger, so a "walking machine" chosen by pace alone can be undersized. Start from the pace figure, then add 0.25 CHP for every 50 lb above 200 lb before you shop.</p>
+            </li>
+            <li>
+              <h3>Comparing a peak HP figure with a CHP figure</h3>
+              <p>A 4.0 HP figure of unstated type and a 3.5 CHP figure are not comparable; the first may sustain about 2.0 CHP. Halve any peak or unlabelled figure before comparing it with the table, and if a listing will not say "continuous", ask the seller in writing or assume the worst.</p>
+            </li>
+            <li>
+              <h3>Trusting a 400 lb rating on a compact folding frame</h3>
+              <p>Several sub-$650 listings claim 400 lb on belts 16 inches wide and 42 to 50 inches long, with horsepower of unstated type. Treat the rating as a frame claim, not proof of a capable motor. Check belt size, machine weight, rollers and motor wording, and believe the weakest of them.</p>
+            </li>
+            <li>
+              <h3>Buying for today instead of next year</h3>
+              <p>Many heavier users start by walking and move to jogging as fitness improves. A 2.75 CHP walking machine bought at 300 lb has no room for that. If jogging is a realistic next step, buy into the jogging band now; a motor is the one part you cannot upgrade later.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The bottom line</h2>
+          <p>
+            <strong class="text-white">For a heavy user, the right treadmill motor is the pace figure
+            plus a quarter of a continuous horsepower for every 50 lb above 200 lb.</strong> At 300 lb
+            that means about 2.5 to 3.0 CHP to walk and 3.25 to 3.5 CHP to jog; at 400 lb, about 3.0
+            to 3.5 CHP to walk and 4.0 CHP or a commercial AC machine to run. A 2.75 CHP motor is a
+            borderline walking motor at 300 lb, and a 2.75 HP peak motor is not a 300 lb motor at all.
+          </p>
+          <p>
+            Convert every horsepower figure to continuous before you compare it, buy a weight rating
+            with 50 to 100 lb of margin, and check the belt, rollers and frame weight tell the same
+            story as the motor. For the full picture of how ratings work at every weight and pace,
+            start with the <a href="/treadmill-horsepower-guide/" class="text-[#5AA9FF] font-bold no-underline">treadmill horsepower guide</a>.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/treadmill-horsepower-guide/">What Horsepower Do I Need in a Treadmill?</a></li>
+            <li><a href="/treadmill-weight-capacity-guide/">Treadmill Weight Capacity Guide</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Is a 2.75 HP treadmill good for a 300 lb person?</h3></summary>
+            <p class="faq-a">
+              For walking, yes, if the 2.75 is continuous horsepower (CHP) and the machine is rated to 350 lb or more: it sits inside the 2.5 to 3.0 CHP walking range for 300 lb. For regular jogging it is about half a horsepower short. If the 2.75 is a peak or unlabelled figure, treat it as roughly 1.4 to 1.8 CHP, which is too small for a 300 lb user.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What size motor should I get on a treadmill if I weigh 285 and want to do walking only?</h3></summary>
+            <p class="faq-a">
+              About 2.75 to 3.0 CHP. The walking base of 2.0 to 2.5 CHP plus 0.25 CHP for every 50 lb above 200 lb gives about 2.4 to 2.9 CHP at 285 lb, and rounding up to a real motor rating gives 2.75 to 3.0. Pair it with a weight rating of at least 335 lb, which in practice means a 350 lb machine.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How fast can you walk with a 3.0 CHP motor on a treadmill?</h3></summary>
+            <p class="faq-a">
+              As fast as the machine's speed range goes; top speed is a separate specification, often 10 to 12 mph on mid-range home treadmills and 8 to 10 mph on compact folders. Walking speeds of 2 to 4.5 mph are well within a 3.0 CHP motor's range for users up to about 300 lb. Horsepower governs how easily the motor holds speed under load, not how fast it can go.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is a 3.5 HP treadmill motor enough for 300 lbs?</h3></summary>
+            <p class="faq-a">
+              A 3.5 CHP continuous motor is enough for a 300 lb user to walk and to jog regularly, since it sits at the top of the 3.25 to 3.5 CHP jogging band. A 3.5 HP motor that does not say continuous should be treated as about 1.75 CHP, which is short even for walking at 300 lb. Check the wording before you compare.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much continuous horsepower and deck width do you need for 300 lbs?</h3></summary>
+            <p class="faq-a">
+              About 2.5 to 3.0 CHP to walk and 3.25 to 3.5 CHP to jog, with a 20-inch belt as the minimum and 22 inches if you run or have a wide stance. Look for a weight rating of 350 lb to walk and 375 to 400 lb to run, and a 60-inch belt if you will jog.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does a bigger motor make a treadmill safe for a heavier person?</h3></summary>
+            <p class="faq-a">
+              No. The motor rating and the weight rating are set by different parts of the machine. A large motor on a frame rated to 300 lb is still a 300 lb machine, and a 400 lb frame with a small motor will hold you up but work its motor hard. You need both numbers to have margin above your weight.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What horsepower treadmill do I need at 400 lb?</h3></summary>
+            <p class="faq-a">
+              About 3.0 to 3.5 CHP to walk, and 3.75 to 4.0 CHP or a commercial AC machine to jog or run regularly. The weight rating should be 450 lb or more, which narrows the choice to heavy-duty and commercial machines. Few compact folding treadmills are a good match for a 400 lb user, whatever their listing claims.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Buying Guides">
+          <h2 class="section-title">More in Buying Guides</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/guides/" class="btn-ghost">See all Buying Guides</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Motor and Heavy-User Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/treadmill-horsepower-guide/" class="card">
+            <div class="c-kicker">Buyer's Guide</div>
+            <div class="c-title">What Horsepower Do I Need in a Treadmill?</div>
+            <p class="c-blurb">CHP vs peak HP, the figure for every pace, duty cycle and AC vs DC.</p>
+          </a>
+          <a href="/treadmill-weight-capacity-guide/" class="card">
+            <div class="c-kicker">Guide</div>
+            <div class="c-title">Treadmill Weight Capacity Guide</div>
+            <p class="c-blurb">How much margin to buy over your weight, for walking and for running.</p>
+          </a>
+          <a href="/best-treadmills-for-heavy-people/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Treadmills for Heavy People</div>
+            <p class="c-blurb">Machines where motor, rollers, deck and weight rating agree.</p>
+          </a>
+          <a href="/best-treadmills-for-heavy-runners/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Treadmills for Heavy Runners</div>
+            <p class="c-blurb">350 lb and up at running speeds, with the deck to match.</p>
+          </a>
+          <a href="/ac-vs-dc-treadmill-motor/" class="card">
+            <div class="c-kicker">Explainer</div>
+            <div class="c-title">AC vs DC Treadmill Motor</div>
+            <p class="c-blurb">When a commercial AC drive is worth the size, noise and cost.</p>
+          </a>
+          <a href="/what-happens-if-you-exceed-treadmill-weight-limit/" class="card">
+            <div class="c-kicker">Guide</div>
+            <div class="c-title">Exceeding a Treadmill Weight Limit</div>
+            <p class="c-blurb">What happens to the frame, motor and warranty above the rating.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

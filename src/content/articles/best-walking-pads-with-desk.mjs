@@ -263,7 +263,7 @@ export default {
           </p>
           <p>
             For how long to walk and how to build up, see our guide on
-            <a href="/how-long-should-you-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long you should walk on a walking pad</a>.
+            <a href="/how-long-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">how long you should walk on a treadmill</a>.
             If you have a heart, joint or balance condition, talk to your doctor before walking for long periods at a
             desk; this site reviews equipment and does not give medical advice.
           </p>`,
@@ -460,7 +460,7 @@ export default {
       bottomLine:
         'The pick for desk walkers who want to change the incline without stopping. Confirm the weight rating and the incline range with UREVO before you buy.',
       description:
-        "The UREVO 10% Auto Incline Walking Pad with Adjustable Laptop Desk is the only pick that raises its incline at the touch of a button, which matters at a desk because you can add a hill without stepping off or stopping the belt. Its listing describes a height-adjustable laptop desk that moves with the handlebar to suit different users, and calls the machine a 4-in-1 folding treadmill for working, walking, incline training and running at 0.6 to 7.6 mph. It uses a dual brushless motor system that UREVO says runs with less noise and needs less maintenance than brushed motors, and cushions the deck with eight silicone absorbers, a suspended running deck and four support points. Stats show on a hidden LED display or in the UREVO app. The listing is less complete than its brand suggests: its title says both \"10% Auto Incline\" and \"12% Automatic Incline\", while the bullets say 10%, and it gives no weight rating, belt size, desk size, motor horsepower or warranty term. If you have a UREVO pad already, our <a href=\"/urevo-walking-pad-troubleshooting/\">UREVO troubleshooting</a> page covers common faults. Amazon showed $323.99 on 7 December 2026.",
+        "The UREVO 10% Auto Incline Walking Pad with Adjustable Laptop Desk is the only pick that raises its incline at the touch of a button, which matters at a desk because you can add a hill without stepping off or stopping the belt. Its listing describes a height-adjustable laptop desk that moves with the handlebar to suit different users, and calls the machine a 4-in-1 folding treadmill for working, walking, incline training and running at 0.6 to 7.6 mph. It uses a dual brushless motor system that UREVO says runs with less noise and needs less maintenance than brushed motors, and cushions the deck with eight silicone absorbers, a suspended running deck and four support points. Stats show on a hidden LED display or in the UREVO app. The listing is less complete than its brand suggests: its title says both \"10% Auto Incline\" and \"12% Automatic Incline\", while the bullets say 10%, and it gives no weight rating, belt size, desk size, motor horsepower or warranty term. If you have a UREVO pad already, our <a href=\"/urevo-walking-pad-troubleshooting/\" class=\"text-[#0F62FE] font-medium\">UREVO troubleshooting</a> page covers common faults. Amazon showed $323.99 on 7 December 2026.",
     },
     {
       id: 'gymax-treadmill-with-desk',
