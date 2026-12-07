@@ -1,0 +1,775 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Treadmill Belt Fraying or Curling at the Edges: 6 Causes, Fixes";
+const description =
+  "A fraying treadmill belt edge almost always means the belt is rubbing the frame. Stop the rub with 1/4-turn tracking adjustments at 3 mph, then trim or replace.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Fault Diagnosis", item: "https://www.treadmillreviewsusa.com/problems/" },
+        { "@type": "ListItem", position: 3, name: "Treadmill Belt Fraying", item: "https://www.treadmillreviewsusa.com/treadmill-belt-fraying/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Why is my treadmill belt fraying on the edges?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Because it is rubbing on something, almost always the side rail, frame or motor hood after drifting off centre. Unevenly turned tension bolts, an unlevel frame, a one-sided stride or debris in the belt path are the usual reasons for the drift. Find the contact point, re-centre the belt in quarter turns at 3 mph, and level the treadmill.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it safe to use a treadmill with a frayed belt?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Light fraying on a belt that is centred and sits flat is generally fine to run on once the rub is fixed, as long as you trim loose threads and watch that it does not spread. Stop using it if there is a tear running inward, a lifting seam, or an edge that curls up enough to catch your shoe.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can you fix a frayed treadmill belt?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "You can stop light fraying from getting worse, but you cannot rebuild a worn edge. Fix the tracking first, then trim loose threads flush with sharp scissors rather than pulling them. Do not tape or glue the edge. A torn, split or badly curled belt needs replacing.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Why is my treadmill belt curling at the edges?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually long rubbing against a rail, friction heat from a dry deck, or an old belt whose materials have stiffened. A slight curl can relax once the belt is centred; a pronounced or hardened curl does not reliably flatten. If the edge lifts in use, replace the belt.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the warranty cover a frayed treadmill belt?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Often not. Sole and Spirit manuals say damage from improper tracking or tension adjustments is not covered, and Precor and True say fraying from a misaligned belt is not, or may not be, covered. It is still worth contacting the maker if the damage appeared soon after delivery or professional assembly.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do I stop my treadmill belt rubbing on the side?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Run the belt empty at about 3 mph and turn the tracking bolt a quarter turn at a time, waiting a few minutes between turns. Sole and Spirit use the left rear bolt; Precor and True use the right. Without a manual, tighten the bolt on the side the belt has drifted towards.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/treadmill-belt-fraying/";
+const HUB = SECTIONS.find((s) => s.slug === "problems");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "treadmill belt fraying",
+      "treadmill belt fraying on edges",
+      "treadmill belt curling at edges",
+      "treadmill belt rubbing side rail",
+      "frayed treadmill belt",
+      "treadmill belt edge damage",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Find the Cause", link: "#causes" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/problems/">Fault Diagnosis</a>
+        <span aria-hidden="true">›</span>
+        <span>Troubleshooting</span>
+      </nav>
+      <h1 class="ed-title">Treadmill Belt Fraying or Curling at the Edges: Causes and Fixes</h1>
+      <p class="ed-dek">
+        A treadmill belt that is fraying or curling at the edges is almost always rubbing on something: the side rail, the frame or the motor hood, because it has drifted off centre. Stop the rub first by re-tracking the belt in quarter turns, then decide whether the edge can be tidied or the belt has to be replaced.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on manufacturer manuals and service guidance, and the faults owners report most.</span>
+        </div>
+        <a href="#short-answer" class="btn-ghost">The Short Answer</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          A running belt is a woven fabric carcass with a rubber or PVC top layer, and its edges are
+          the part with the least protection. As long as the belt runs in the middle of the deck, the
+          edges never touch anything and they last for years. The moment the belt drifts far enough to
+          touch the side rail, the frame or the plastic motor hood, the edge starts to wear on every
+          rotation, and a belt turns hundreds of times in a single workout. That is why edge damage can
+          appear quickly and why it keeps getting worse until the rub stops. This guide explains what
+          the different kinds of edge damage mean, the six things that cause them, the tracking fix in
+          the order the treadmill makers describe it, and how to tell whether you can keep running on
+          the belt or need a new one. Where we quote a manufacturer, the wording comes from that
+          maker&rsquo;s owner&rsquo;s manual, checked on 7 December 2026.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="Jump to">
+          <h2>Jump to</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#what-it-means">Fuzz, Fraying, Curling or Tearing: What Your Edge Is Telling You</a></li>
+            <li><a href="#causes">The 6 Causes of a Fraying Treadmill Belt</a></li>
+            <li><a href="#inspect">How to Find What the Belt Is Rubbing On (10 Minutes)</a></li>
+            <li><a href="#fix-tracking">Stop the Rub: Re-Track the Belt the Way the Makers Describe</a></li>
+            <li><a href="#tidy-edge">Can You Repair a Frayed Treadmill Belt Edge?</a></li>
+            <li><a href="#curling">Why Treadmill Belt Edges Curl (and Whether They Flatten Again)</a></li>
+            <li><a href="#warranty">Is a Frayed Belt Covered by the Warranty?</a></li>
+            <li><a href="#repair-or-replace">Keep Running or Replace the Belt? A Decision Table</a></li>
+            <li><a href="#prevent">How to Stop the Belt Fraying Again</a></li>
+            <li><a href="#when-to-stop">When to Stop Using the Treadmill</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>A treadmill belt frays or curls at the edges because it is rubbing against the frame,
+            side rail or motor hood, nearly always after drifting off centre, so the fix is to centre the
+            belt with quarter-turn adjustments of the rear roller bolt while it runs at about 3 mph, then
+            tidy or replace the damaged edge.</strong> Light fuzz can be trimmed and lived with; a torn,
+            split or badly curled edge means a new belt.
+          </p>
+          <ul>
+            <li><strong>Stop using it and look first.</strong> Precor and True both tell owners to stop the
+            belt immediately if they hear chafing or the belt appears to be getting damaged.</li>
+            <li><strong>Find the contact point.</strong> Unplug, then look for a polished or scuffed
+            patch on the side rail, the end caps or the underside of the motor hood on the same side as
+            the frayed edge.</li>
+            <li><strong>Re-centre the belt</strong> with no one on it, at 3 mph, turning the correct rear
+            bolt no more than a quarter turn at a time and waiting a few minutes between turns.</li>
+            <li><strong>Check the floor and the tension.</strong> An unlevel machine or rear bolts turned
+            unequally will pull the belt back to the same side.</li>
+            <li><strong>Trim loose threads, do not pull them,</strong> and replace the belt if the edge is
+            torn, the seam is lifting or the curl stops the belt sitting flat.</li>
+          </ul>
+          <p>
+            Edge fraying is one of the end-of-life signs our parent guide to a <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">treadmill belt slipping</a> lists, because the same drift that wears an edge often comes with slipping and tension
+            problems. This page goes deeper on the edge itself: what caused it, how to stop it getting
+            worse, and when it is safe to keep running. If the belt is drifting but not yet damaged, our
+            step-by-step guide on <a href="/how-to-center-treadmill-belt/" class="text-[#0F62FE] font-medium">how to center a treadmill belt</a> is the place to start.
+          </p>
+        </div>
+
+        <div id="what-it-means" class="scroll-mt-24">
+          <h2>Fuzz, Fraying, Curling or Tearing: What Your Edge Is Telling You</h2>
+<p>
+            Not every rough edge is a problem. A belt that has run for several years usually shows a
+            little fuzz along its edges, the same way the hem of a pair of jeans softens over time. What
+            matters is how much damage there is, whether it is spreading, and whether it changes the way
+            the belt sits on the deck. Check with the treadmill unplugged and the safety key out, and
+            move the belt by hand so you can see the whole length of both edges, including the seam where
+            the two ends of the belt are joined.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What you see</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it usually means</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What to do</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Light fuzz along both edges, belt sits flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Normal age-related wear</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Trim loose fibres; check tracking monthly</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fraying on one edge only</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt is drifting to that side and rubbing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Find the contact point; re-track the belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Loose threads or strings hanging from the edge</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The fabric carcass is exposed and unravelling</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Trim flush with scissors; fix the cause; watch for spread</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Edge curling upward or rolling over</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long rubbing against a rail, heat or an old belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Re-track; replace if the curl lifts the edge in use</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hardened, shiny or melted-looking edge</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Friction heat from sustained rubbing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Find the rub; plan a replacement belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nick, tear or split running inward</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Structural damage to the belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stop using it and replace the belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Seam lifting, or damage at the join</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The join is failing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stop using it and replace the belt</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The pattern of the damage is as useful as the damage itself. <strong>Wear on one edge</strong> points to drift towards that side. <strong>Wear on both edges</strong> points to a belt that is
+            too wide for the gap between the rails, a frame that is pinched, or simply a very old belt. <strong>Wear in one spot</strong> along the length, rather than all the way round, can mean
+            the belt was damaged once (by a foreign object, or during assembly) rather than by continuous
+            rubbing. And a belt that is fine at the edges but polished, thin or glazed down the middle has
+            a different problem: that is surface and underside wear, covered in our guide to <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="text-[#0F62FE] font-medium">how often a treadmill belt should be replaced</a>.
+          </p>
+          <p>
+            Take a photo of the edge before you change anything. It gives you something to compare
+            against after a week of use, so you can tell whether the fraying has stopped or is still
+            spreading, and it is useful if you contact the manufacturer or a technician.
+          </p>
+        </div>
+
+        <div id="causes" class="scroll-mt-24">
+          <h2>The 6 Causes of a Fraying Treadmill Belt</h2>
+<p>
+            The belt does not fray on its own. Something is touching it, or it is being forced against
+            something. These are the six causes, roughly in the order you are likely to find them.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cause</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Tell-tale sign</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fix</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1. Belt tracking off centre</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Gap between belt and rail is much smaller on one side</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Quarter-turn tracking adjustment at 3 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2. Rear bolts turned unequally</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drift started after someone tightened the belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Re-balance tension, then re-track</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3. Treadmill not level</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt re-centres, then drifts back within a day</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Level the frame; firm, flat floor or mat</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4. Gait or one-sided footstrike</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt centred when empty, drifts with one user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Track slightly to the opposite side</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5. Something in the belt path</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wear in one spot; scratch marks on a rail or hood</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Remove debris; refit loose trim and screws</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6. Worn rollers, wrong or old belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Will not hold centre whatever you do; both edges worn</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Inspect rollers and belt size; replace parts</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">1. The belt has drifted off centre</h3>
+          <p>
+            This is the cause in most cases. A belt is steered by the angle of the rear roller: if one
+            end of the roller sits slightly further back than the other, the belt walks towards one side.
+            On a new machine the roller is set at the factory, but shipping, assembly, use and time move
+            it. Sole&rsquo;s F80 manual puts it plainly: proper belt tracking is an owner responsibility
+            common with all treadmills. Check the gap between each edge of the belt and the side rail. If
+            one side has noticeably less room, and that is the frayed side, you have found the cause.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">2. Tension was adjusted unevenly</h3>
+          <p>
+            The two rear bolts do both jobs: turned equally, they set tension; turned unequally, they
+            steer. A common story is a belt that slipped, an owner who tightened it, and a belt that has
+            drifted ever since because one bolt got more turns than the other. Over-tightening adds a
+            second problem. Sole&rsquo;s manual says to tighten the rear roller only enough to prevent
+            slippage at the front roller and warns that over-tightening will cause belt damage and
+            premature bearing failure. Our guide to <a href="/how-to-adjust-treadmill-belt/" class="text-[#0F62FE] font-medium">how to adjust a treadmill belt</a> explains how to set tension without changing the tracking.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">3. The treadmill is not level</h3>
+          <p>
+            A frame that is lower on one side, or twisted because one foot sits on a thicker part of a
+            rug, pulls the belt downhill. You can track it back to the centre, but it drifts again within
+            a day or two. Level the machine first, using any adjustable feet and a spirit level across the
+            deck, and make sure all the feet sit on a firm surface. A dense, flat mat helps on carpet;
+            our guide to the <a href="/best-treadmill-mats/" class="text-[#0F62FE] font-medium">best treadmill mats</a> covers which ones stay flat.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">4. Your gait pushes the belt to one side</h3>
+          <p>
+            A runner who lands harder on one foot, or a walker who drifts to one side of the deck, pushes
+            the belt that way. The Spirit XT285 manual notes that it is normal for some belts to drift
+            near one side while in use. If the belt is perfectly centred when you watch it run empty but
+            ends up against a rail after a workout, the usual answer is to track it very slightly towards
+            the opposite side so it settles in the middle under your feet. Do it in the smallest steps
+            the bolt allows.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">5. Something is in the belt&rsquo;s path</h3>
+          <p>
+            Not every frayed edge comes from drift. A side-rail screw that has backed out, a loose end
+            cap, a motor hood that was refitted slightly low after a clean, a cable tie, or a sock or
+            toy pulled under the belt can each nick or rub the edge. The clue is wear in one place
+            rather than all the way round, or a fresh scratch on the part that did it. Unplug, run your
+            hand (carefully) along the rails and under the hood edge, and refit anything that sits out of
+            line.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">6. Worn rollers, the wrong belt, or an old belt</h3>
+          <p>
+            If you have levelled the frame, balanced the bolts and tracked the belt carefully and it still
+            will not hold the centre, look at the parts. A roller with a worn bearing or a damaged surface
+            can steer the belt unpredictably; our guide to <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> covers the signs and prices. A replacement belt that is slightly too wide for the frame will
+            rub on both edges, which is why the size has to match the original exactly (see our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a>).
+            And a belt at the end of its life can lose its shape and wander. At that point no amount of
+            adjustment will save the edge.
+          </p>
+        </div>
+
+        <div id="inspect" class="scroll-mt-24">
+          <h2>How to Find What the Belt Is Rubbing On (10 Minutes)</h2>
+<p>
+            Before you adjust anything, find the contact point. It tells you which cause you are dealing
+            with and confirms that your fix has worked.
+          </p>
+          <ol>
+            <li><strong>Unplug the treadmill and remove the safety key.</strong> Never put your hands
+            near the belt, rollers or rails with the machine plugged in.</li>
+            <li><strong>Note which edge is damaged</strong> and how far along the belt the damage goes:
+            all the way round, or in one area.</li>
+            <li><strong>Measure the gap</strong> between each belt edge and the side rail or frame at
+            the front, middle and rear of the deck. A tape measure is enough; you are looking for a gap
+            that is clearly smaller on one side, or that closes towards the back.</li>
+            <li><strong>Look for witness marks.</strong> A polished strip, black rubber transfer, fibre
+            dust or a scuff on the side rail, end cap, frame or underside of the motor hood shows exactly
+            where the edge has been touching.</li>
+            <li><strong>Check the floor.</strong> Put a spirit level across the deck at the rear. If it
+            is noticeably off, level it before tracking.</li>
+            <li><strong>Check the rear bolts.</strong> Without turning them, compare how far each bolt
+            head sits into its end cap. A visible difference is a clue that tension was adjusted
+            unequally.</li>
+            <li><strong>Look under the belt edges</strong> with a torch for debris, loose screws or
+            anything sharp. Vacuum out what you find.</li>
+          </ol>
+          <p>
+            If the witness marks are on the motor hood rather than the rails, the belt may be riding up at
+            the front. That is still a tracking problem, but check that the hood is seated correctly
+            before blaming the roller. If you have the hood off anyway, our guide on <a href="/how-to-clean-under-treadmill-belt/" class="text-[#0F62FE] font-medium">how to clean under a treadmill belt</a> shows how to clear the debris that collects there.
+          </p>
+        </div>
+
+        <div id="fix-tracking" class="scroll-mt-24">
+          <h2>Stop the Rub: Re-Track the Belt the Way the Makers Describe</h2>
+<p>
+            Every manual we checked uses the same basic method: run the belt empty at around 3 mph, turn
+            one rear bolt a quarter turn, wait, and repeat. Where they differ is <em>which</em> bolt they
+            tell you to turn. Follow your own manual if you have it. The table shows what four
+            makers&rsquo; manuals say.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Manual (checked 7 Dec 2026)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Bolt to turn</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Turn size</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F80</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Left rear bolt only (6 mm Allen wrench)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1/4 turn, then wait a few minutes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit XT285</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Left rear bolt only (6 mm Allen wrench)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 mph (5 kph)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1/4 turn, then wait a few minutes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Precor 954i</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Right rear corner bolt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 mph (5 kph)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No more than 1/4 turn at a time</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">True Z5.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Right adjustment bolt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 mph, no one on the belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No more than 1/4 turn; allow 2 minutes</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Single-bolt method (Sole and Spirit)</h3>
+          <ul>
+            <li>Belt too close to the <strong>left</strong>: turn the left bolt a quarter turn <strong>clockwise</strong> and wait a few minutes.</li>
+            <li>Belt too close to the <strong>right</strong>: turn the left bolt <strong>counter-clockwise</strong>.</li>
+            <li>Continue in quarter turns until the belt stabilises in the centre. Both manuals warn that
+            a small adjustment can make a dramatic difference that may not be apparent right away.</li>
+          </ul>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Right-bolt method (Precor)</h3>
+          <ul>
+            <li>Belt off centre to the <strong>left</strong>: turn the right rear bolt a quarter turn <strong>counter-clockwise</strong>, which moves the belt to the right.</li>
+            <li>Belt off centre to the <strong>right</strong>: turn it a quarter turn <strong>clockwise</strong>, which moves the belt to the left.</li>
+          </ul>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">If you have no manual</h3>
+          <p>
+            Most other treadmills use the common rule: tighten (clockwise) the bolt on the side the belt
+            has drifted towards, or loosen the bolt on the other side, a quarter turn at a time. Pick one
+            bolt and stick with it, so you do not end up changing the overall tension. Watch the belt for
+            a couple of minutes between turns; a belt reacts slowly, and impatience is how people
+            overshoot and push it into the opposite rail.
+          </p>
+          <p>
+            <strong>Safety while the belt runs:</strong> stand beside the treadmill, not on it; keep
+            fingers, loose clothing, hair and the wrench clear of the rear roller; and remove the wrench
+            before you let go. True&rsquo;s manual also warns that over-tightening the bolt can damage the
+            treadmill. If the belt still drifts after several careful corrections, go back to the floor,
+            the tension balance and the rollers rather than continuing to turn the same bolt.
+          </p>
+          <p>
+            For a deeper explanation of why a belt moves the way it does, and how to stop chasing it from
+            one side to the other, see our step-by-step guide on <a href="/how-to-center-treadmill-belt/" class="text-[#0F62FE] font-medium">how to center a treadmill belt</a>.
+            Brand pages with their own procedures include <a href="/sole-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sole treadmill troubleshooting</a> and <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor treadmill troubleshooting</a>.
+          </p>
+        </div>
+
+        <div id="tidy-edge" class="scroll-mt-24">
+          <h2>Can You Repair a Frayed Treadmill Belt Edge?</h2>
+<p>
+            You cannot rebuild a worn edge, but you can stop light fraying from getting worse once the
+            cause is fixed. None of the manufacturer manuals we checked describes a belt-edge repair, so
+            treat the following as general good practice rather than a maker-approved procedure, and
+            check with your manufacturer first if the treadmill is under warranty.
+          </p>
+          <ul>
+            <li><strong>Trim, do not pull.</strong> With the treadmill unplugged and the key out, cut
+            loose threads flush with the edge using sharp scissors. Pulling a thread can unravel more of
+            the weave, which is how a small fray becomes a long one.</li>
+            <li><strong>Leave the top surface alone.</strong> Do not cut into the belt itself to
+            &ldquo;square up&rdquo; a damaged edge. A narrower belt changes how it tracks and leaves more
+            exposed fabric.</li>
+            <li><strong>Avoid tape and stick-on patches.</strong> Anything added to the edge adds
+            thickness, catches on the rail or roller, and can peel into the deck or the roller.</li>
+            <li><strong>Keep lubricant off the edges.</strong> Silicone that spreads onto the top surface
+            or the edges makes the belt slippery underfoot and collects dirt. Wipe the edges after
+            lubricating; Sole&rsquo;s manual asks owners to wipe the edge of the belt with a soft, damp
+            cloth as part of monthly cleaning.</li>
+            <li><strong>Watch it.</strong> Compare the edge with your photo after a week of use. If the
+            fraying has stopped spreading and the belt sits flat, it can keep running. If new threads
+            keep appearing, the belt is still rubbing or is near the end of its life.</li>
+          </ul>
+          <p>
+            What you can never repair safely is a tear that runs inward from the edge, a split, or a seam
+            that has started to lift. Those can catch and tear further under load, and a belt that fails
+            at speed is a fall risk. Replace the belt.
+          </p>
+        </div>
+
+        <div id="curling" class="scroll-mt-24">
+          <h2>Why Treadmill Belt Edges Curl (and Whether They Flatten Again)</h2>
+<p>
+            Curling is the slower cousin of fraying. Instead of threads breaking, the edge itself lifts or
+            rolls. It usually shows up on belts that have rubbed a rail for a long time, on belts that
+            have run hot because the deck was dry, and on old belts whose top layer has hardened.
+          </p>
+          <ul>
+            <li><strong>Rubbing against a rail</strong> pushes the edge up and over a little on every
+            rotation, and friction heat helps it set in that shape. The fix is the same as for fraying:
+            stop the rub.</li>
+            <li><strong>Heat from a dry deck</strong> builds up across the whole belt. If the underside
+            feels rough or looks glazed as well, lubricate according to your manual; our guide to <a href="/treadmill-belt-lubrication/" class="text-[#0F62FE] font-medium">treadmill belt lubrication</a> covers the type and amount.</li>
+            <li><strong>Age</strong> stiffens the materials. A slightly curled edge on an old belt that
+            is otherwise sound is often the first sign that a replacement is coming.</li>
+          </ul>
+          <p>
+            A slight curl that has formed from rubbing sometimes relaxes once the belt is centred and has
+            run for a while, because it is no longer being pushed up. A pronounced curl, or one that has
+            hardened, does not reliably flatten. Do not try to heat or iron the edge flat; that can damage
+            the top layer and the bond to the fabric. The practical test is whether the edge lies flat on
+            the deck when you walk on it. If it lifts, catches your shoe, or touches the rail as it passes,
+            replace the belt.
+          </p>
+          <p>
+            Curling can also come with a belt that feels uneven or surges, because a distorted belt no
+            longer runs smoothly over the rollers. If that sounds familiar, our guide to a <a href="/treadmill-belt-jerking/" class="text-[#0F62FE] font-medium">treadmill belt jerking</a> covers the other causes to rule out.
+          </p>
+        </div>
+
+        <div id="warranty" class="scroll-mt-24">
+          <h2>Is a Frayed Belt Covered by the Warranty?</h2>
+<p>
+            Often not, which is a good reason to stop the rub early. The manuals we checked all place
+            tracking with the owner, and several say plainly that edge damage from misalignment is
+            excluded:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Manual</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it says about belt damage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F80</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Damage to the running belt from improper tracking or tension adjustments is not covered under the warranty</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit XT285</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same exclusion: damage from improper tracking or tension adjustments is not covered</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Precor 954i</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Failure to align the belt may cause it to tear or fray, which is not covered by the Precor Limited Warranty</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">True Z5.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Failure to align the belt may cause it to tear or fray, which may not be covered under the True warranty</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            That does not mean you should not ask. If the belt frayed within weeks of delivery, or the
+            treadmill was assembled by the retailer or the maker&rsquo;s technician, explain that, and send
+            photos of the edge and of the contact point. A roller that was out of square from the factory,
+            or a part that was fitted wrongly during professional assembly, is a different question from
+            owner maintenance. Read the warranty terms for your own model, because coverage and exclusions
+            differ between makers and change over time.
+          </p>
+        </div>
+
+        <div id="repair-or-replace" class="scroll-mt-24">
+          <h2>Keep Running or Replace the Belt? A Decision Table</h2>
+<p>
+            Once the cause is fixed, the remaining question is whether the belt you have is still safe and
+            worth keeping. Use the condition of the edge and of the rest of the belt together.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Condition</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Keep running?</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Next step</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Light fuzz, belt centred, sits flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Trim threads; check monthly</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fraying on one edge, stopped spreading after re-tracking</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, with checks</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Photo and compare weekly</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fraying still spreading after the rub is fixed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Short term only</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Order a replacement belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Edge curled and lifting in use</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Replace the belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Tear, split or nick running inward</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Replace the belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Seam lifting or damaged</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Replace the belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frayed edges plus glazed underside or thin centre</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Replace belt; inspect the deck</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            When you replace the belt, fix the cause first and check the deck and rollers at the same
+            time. A new belt on a machine that is still out of level, or with a roller that will not hold
+            the belt straight, will fray in exactly the same place. A belt that ran dry for a long time may
+            also have worn the deck; our guide to <a href="/treadmill-deck-replacement/" class="text-[#0F62FE] font-medium">treadmill deck replacement</a> explains how to check it.
+          </p>
+          <p>
+            For what a new belt costs, generic against original parts and with or without a technician, see
+            our guide to <a href="/treadmill-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill belt replacement cost</a>.
+            To fit it yourself, our <a href="/how-to-replace-treadmill-belt/" class="text-[#0F62FE] font-medium">how to replace a treadmill belt</a> guide walks through removing the rear roller and side rails, and our list of the <a href="/best-treadmill-replacement-belts/" class="text-[#0F62FE] font-medium">best treadmill replacement belts</a> covers what to look for. Measure the old belt, or better, use the part number from your
+            manual: a belt even slightly too wide will rub both edges from day one.
+          </p>
+          <p>
+            On an older machine that needs a belt plus a deck, rollers or a controller, the numbers can
+            favour a replacement treadmill. Our guide to <a href="/how-long-do-treadmills-last/" class="text-[#0F62FE] font-medium">how long treadmills last</a> sets out how to weigh that.
+          </p>
+        </div>
+
+        <div id="prevent" class="scroll-mt-24">
+          <h2>How to Stop the Belt Fraying Again</h2>
+<p>
+            Edge wear is one of the most preventable kinds of treadmill damage, because it only happens
+            while the belt is touching something. A few minutes a month is enough.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Task</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">How often</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why it protects the edges</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Glance at the gap on both sides of the belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every few workouts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Catches drift before it rubs</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Inspect and adjust tracking</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Monthly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Corrects small drift before the edge touches</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wipe the belt edges with a damp cloth</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Monthly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole lists this monthly; removes grit and stray lube</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Vacuum under and around the treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Monthly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Less debris drawn under the belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lubricate the deck as your manual specifies</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Per manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Less friction heat in the belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Re-check level after moving or folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Each move</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">An unlevel frame pulls the belt sideways</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            A few habits matter as much as the schedule. Adjust tension with equal turns on both bolts so
+            you do not steer the belt by accident. Re-check tracking after anyone tightens the belt, after
+            the treadmill is moved, and after a new user with a different stride starts using it. Keep
+            socks, toys, pet hair and cables away from the rear of the deck. And if you hear a new rubbing,
+            chafing or scraping sound, stop and look straight away; Precor and True both tell owners to
+            stop the belt immediately if they hear chafing or the belt appears to be getting damaged. If
+            the sound is a squeak rather than a rub, our guide to a <a href="/treadmill-squeaking-noise/" class="text-[#0F62FE] font-medium">treadmill squeaking noise</a> separates the likely sources.
+          </p>
+          <p>
+            For how often to lubricate, which matters for curling and heat, see our guide on <a href="/how-often-to-lubricate-treadmill/" class="text-[#0F62FE] font-medium">how often to lubricate a treadmill</a>.
+          </p>
+        </div>
+
+        <div id="when-to-stop" class="scroll-mt-24">
+          <h2>When to Stop Using the Treadmill</h2>
+<p>
+            A frayed edge on its own rarely makes a treadmill unsafe, but some kinds of belt damage do.
+            Stop using the machine, unplug it and remove the safety key if you see any of the following:
+          </p>
+          <ul>
+            <li>A tear, split or cut that runs inward from the edge, however short.</li>
+            <li>The seam lifting, separating or showing damage.</li>
+            <li>An edge that curls up enough to catch a shoe or the rail.</li>
+            <li>Loose threads long enough to wrap around the rear roller.</li>
+            <li>A burning smell, smoke or a hot rubber smell during use.</li>
+            <li>A belt that drifts so fast it touches the rail within a single workout, even after
+            tracking.</li>
+          </ul>
+          <p>
+            In those cases the belt, the roller or the frame needs attention before anyone walks on it
+            again. If the treadmill is under warranty, contact the maker before opening anything up. If
+            several symptoms appear together, such as fraying, slipping and new noises, our general <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting</a> guide helps work out which part is failing first.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Mistakes to Avoid With a Fraying Treadmill Belt</h2>
+          <p>These four turn a small, fixable edge problem into a new belt or worse.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Trimming the threads but not fixing the rub</h3>
+              <p>Cutting off the loose fibres makes the edge look better for a week, then it frays again because the belt is still touching the rail. Find the contact point and re-track the belt before you tidy the edge.</p>
+            </li>
+            <li>
+              <h3>Turning the bolts in big steps</h3>
+              <p>Precor and True both say no more than a quarter turn at a time, and Sole warns a small adjustment can make a dramatic difference that is not apparent right away. Big turns push the belt into the opposite rail and damage the other edge.</p>
+            </li>
+            <li>
+              <h3>Tightening the belt to stop it drifting</h3>
+              <p>Tension and tracking are different adjustments. Cranking both bolts rarely centres a belt, and Sole warns over-tightening causes belt damage and premature bearing failure. Set tension evenly, then steer with one bolt.</p>
+            </li>
+            <li>
+              <h3>Fitting a new belt without fixing the cause</h3>
+              <p>A replacement belt on an unlevel frame, with a worn roller, or in a slightly wrong width will fray in the same place. Level the machine, check the rollers and match the exact belt size before fitting it.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The fix, in short</h2>
+          <p>
+            <strong class="text-white">A fraying or curling treadmill belt edge is a symptom, not the
+            problem.</strong> The belt is touching something, nearly always because it has drifted off
+            centre, and it will keep wearing until that stops. Find the contact point with the treadmill
+            unplugged, level the frame, balance the tension and re-track the belt in quarter turns at about
+            3 mph, using the bolt your manual names.
+          </p>
+          <p>
+            Then judge the belt honestly. Light fuzz that has stopped spreading can be trimmed and lived
+            with; a tear, a lifting seam or an edge that curls up in use means a new belt, fitted only after
+            the cause is fixed. If the belt is slipping as well, our guide to a <a href="/treadmill-belt-slipping/" class="text-[#5AA9FF] font-bold no-underline">treadmill belt slipping</a> covers tension and lubrication, and our <a href="/how-to-replace-treadmill-belt/" class="text-[#5AA9FF] font-bold no-underline">belt replacement guide</a> covers fitting a new one.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/treadmill-belt-slipping/">Treadmill Belt Slipping</a></li>
+            <li><a href="/how-to-center-treadmill-belt/">How to Center a Treadmill Belt</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Why is my treadmill belt fraying on the edges?</h3></summary>
+            <p class="faq-a">
+              Because it is rubbing on something, almost always the side rail, frame or motor hood after drifting off centre. Unevenly turned tension bolts, an unlevel frame, a one-sided stride or debris in the belt path are the usual reasons for the drift. Find the contact point, re-centre the belt in quarter turns at 3 mph, and level the treadmill.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is it safe to use a treadmill with a frayed belt?</h3></summary>
+            <p class="faq-a">
+              Light fraying on a belt that is centred and sits flat is generally fine to run on once the rub is fixed, as long as you trim loose threads and watch that it does not spread. Stop using it if there is a tear running inward, a lifting seam, or an edge that curls up enough to catch your shoe.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can you fix a frayed treadmill belt?</h3></summary>
+            <p class="faq-a">
+              You can stop light fraying from getting worse, but you cannot rebuild a worn edge. Fix the tracking first, then trim loose threads flush with sharp scissors rather than pulling them. Do not tape or glue the edge. A torn, split or badly curled belt needs replacing.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Why is my treadmill belt curling at the edges?</h3></summary>
+            <p class="faq-a">
+              Usually long rubbing against a rail, friction heat from a dry deck, or an old belt whose materials have stiffened. A slight curl can relax once the belt is centred; a pronounced or hardened curl does not reliably flatten. If the edge lifts in use, replace the belt.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the warranty cover a frayed treadmill belt?</h3></summary>
+            <p class="faq-a">
+              Often not. Sole and Spirit manuals say damage from improper tracking or tension adjustments is not covered, and Precor and True say fraying from a misaligned belt is not, or may not be, covered. It is still worth contacting the maker if the damage appeared soon after delivery or professional assembly.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How do I stop my treadmill belt rubbing on the side?</h3></summary>
+            <p class="faq-a">
+              Run the belt empty at about 3 mph and turn the tracking bolt a quarter turn at a time, waiting a few minutes between turns. Sole and Spirit use the left rear bolt; Precor and True use the right. Without a manual, tighten the bolt on the side the belt has drifted towards.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Fault Diagnosis">
+          <h2 class="section-title">More in Fault Diagnosis</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/problems/" class="btn-ghost">See all Fault Diagnosis</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Belt Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/treadmill-belt-slipping/" class="card">
+            <div class="c-kicker">Parent guide</div>
+            <div class="c-title">Treadmill Belt Slipping</div>
+            <p class="c-blurb">Lubricate first, then tension in quarter turns: the full slipping fix.</p>
+          </a>
+          <a href="/how-to-center-treadmill-belt/" class="card">
+            <div class="c-kicker">Tracking</div>
+            <div class="c-title">How to Center a Treadmill Belt</div>
+            <p class="c-blurb">Why a belt drifts and how to centre it without chasing it side to side.</p>
+          </a>
+          <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="card">
+            <div class="c-kicker">Replace</div>
+            <div class="c-title">How Often Should a Treadmill Belt Be Replaced?</div>
+            <p class="c-blurb">The wear signs that mean a belt is finished, and how long belts last.</p>
+          </a>
+          <a href="/treadmill-belt-replacement-cost/" class="card">
+            <div class="c-kicker">Cost</div>
+            <div class="c-title">Treadmill Belt Replacement Cost</div>
+            <p class="c-blurb">Generic and original belts, and what a technician adds.</p>
+          </a>
+          <a href="/how-to-replace-treadmill-belt/" class="card">
+            <div class="c-kicker">How-to</div>
+            <div class="c-title">How to Replace a Treadmill Belt</div>
+            <p class="c-blurb">Removing the rear roller and rails, fitting and tracking a new belt.</p>
+          </a>
+          <a href="/how-to-adjust-treadmill-belt/" class="card">
+            <div class="c-kicker">Adjust</div>
+            <div class="c-title">How to Adjust a Treadmill Belt</div>
+            <p class="c-blurb">Setting tension and tracking without undoing one with the other.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
