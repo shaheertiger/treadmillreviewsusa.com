@@ -436,8 +436,9 @@ export default {
           </p>
           <ul>
             <li><strong>Do not change your medicines yourself.</strong> If your home readings fall as your
-            walking builds up, tell your doctor; they may adjust the dose. The AHA says home monitoring
-            does not replace doctor visits and warns against stopping medicines on your own.</li>
+            walking builds up, tell your doctor; they may adjust the dose. The AHA says not to stop
+            taking blood pressure medication without checking with your healthcare professional,
+            whatever your home readings show.</li>
             <li><strong>Beta blockers slow your heart rate</strong> (Cleveland Clinic), so heart-rate
             targets and treadmill heart rate readings are less useful. The talk test still works.</li>
             <li><strong>Diuretics remove extra water and sodium</strong> from the body (NHLBI). If you take
@@ -556,8 +557,8 @@ export default {
             off, and if you feel light-headed at the end of a walk.</li>
             <li><strong>A safety key you actually clip on.</strong> Every treadmill has one; the habit is
             what matters.</li>
-            <li><strong>Heart rate connection.</strong> A chest strap pairing is more reliable than
-            hand-grip sensors, but remember the medicine caveat above.</li>
+            <li><strong>Heart rate connection.</strong> Pairing a chest strap or watch lets you watch your
+            heart rate without holding the grips, but remember the medicine caveat above.</li>
             <li><strong>Workout memory or app logging.</strong> Seeing your weekly minutes next to your
             blood pressure log keeps you honest about the 150-minute target.</li>
           </ul>
