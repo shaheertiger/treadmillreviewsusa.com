@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-03',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['Freemotion Treadmill Troubleshooting:', 'Power, Key, Belt, Incline, iFIT and Error Fixes'],
   standfirst:
@@ -523,7 +523,7 @@ export default {
             console, and other small components&rdquo;. Freemotion also recommends an isolated ground to give
             a noise-free ground reference and avoid ground loops that cause electromagnetic interference, and
             says not to share TV power supplies with treadmill 20-amp circuits. It recommends meeting a
-            qualified electrician, and warns that modifying the plug voids the warranty.
+            qualified electrician, and warns that modifying the plug voids the warranty. For how to tell a grounding fault from ordinary static, see our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a>.
           </p>
           <p>
             At home, the practical reading is simple: a Freemotion is not a plug-into-any-socket machine.

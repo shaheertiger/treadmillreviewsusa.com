@@ -98,7 +98,7 @@ export default {
             tied to the treadmill.</strong> At $1,399.99 it costs $200 less than the T5 Max for the same motor, deck,
             incline and warranty; what it lacks is a touchscreen with its own apps. It is a weaker buy for runners who want
             to sprint uphill, because Yesoul&rsquo;s manual limits speed at steep grades, and for anyone who needs years of
-            independent reviews before spending this much.
+            independent reviews before spending this much. For Yesoul’s smaller folding model, read our <a href="/yesoul-t3s-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S Plus review</a>.
           </p>
           <ul>
             <li><strong>Price:</strong> $1,399.99 at Yesoul, 7 December 2026, with a free heart-rate chest strap and a $50 gift card offer to 31 December. Not on Amazon that day.</li>

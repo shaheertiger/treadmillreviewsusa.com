@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Incline Walking vs Running',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['Incline Walking vs Running:', 'Which Is Better on a Treadmill?'],
   standfirst:
@@ -167,7 +167,7 @@ export default {
             dangerous for knees in itself; our page on
             <a href="/are-treadmills-bad-for-your-knees/" class="text-[#0F62FE] font-medium">treadmills and knees</a>
             covers the evidence. But the margin for error is smaller than with walking, because the
-            forces are higher and the build-up needs to be slower.
+            forces are higher and the build-up needs to be slower. If shin pain is the problem, see our guide to <a href="/shin-splints-from-treadmill/" class="text-[#0F62FE] font-medium">shin splints from treadmill running</a>.
           </p>
           <p>
             So: for anyone with a history of impact-related pain, for heavier people, and for
@@ -246,7 +246,7 @@ export default {
             people who lean forward from the waist to cope with the grade. The correct posture is a
             slight forward lean from the ankles with the chest up — the same as running uphill. If
             your lower back is tight after incline sessions, the grade is too steep for your
-            current posture control, or you are holding the rails and pulling yourself forward.
+            current posture control, or you are holding the rails and pulling yourself forward. Our guide to <a href="/treadmill-walking-for-back-pain/" class="text-[#0F62FE] font-medium">treadmill walking for back pain</a> looks at the question from the back’s point of view.
           </p>`,
     },
     {

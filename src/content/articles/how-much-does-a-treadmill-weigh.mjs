@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['How Much Does', 'a Treadmill Weigh?'],
   standfirst:
@@ -46,7 +46,7 @@ export default {
             floor can take it, or whether it will fit up the stairs, the sections below take each
             question in turn. If you are asking because you want to know how heavy a
             <em>user</em> the treadmill can take, that is a different number entirely, and we
-            cover the difference further down.
+            cover the difference further down. For the floor question in an upstairs room, see <a href="/can-you-put-a-treadmill-upstairs/" class="text-[#0F62FE] font-medium">can you put a treadmill upstairs</a>.
           </p>`,
     },
     {
@@ -221,7 +221,7 @@ export default {
             can reduce bounce. A dense rubber mat helps with floor protection and some
             higher-frequency vibration, though it will not cancel the <a href="/treadmill-thumping-noise/" class="text-[#0F62FE] font-medium" data-autolink>thud</a> of footstrikes. Walking
             transmits far less than running, which is one reason walking pads and walking-focused
-            machines are popular in apartments.
+            machines are popular in apartments. For the lease, floor and noise questions, see <a href="/can-you-have-a-treadmill-in-an-apartment/" class="text-[#0F62FE] font-medium">can you have a treadmill in an apartment</a>.
           </p>
           <p>
             If the machine is going above the ground floor, plan the route before delivery: the

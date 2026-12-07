@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   h1: ['Sole Treadmill Troubleshooting:', 'Console, Belt, Speed and Error Codes'],
   standfirst: `Most Sole faults come down to five things: a safety key that is not in, a tripped breaker on the front of the frame, a deck that is due its 90-hour lube, a belt that needs a quarter-turn of tension or tracking, or a circuit shared with something else. Here is the order to check them in, what Sole's own manuals say to do, and what to have ready before you call Sole on 866-780-7653.`,
   ctas: [
@@ -45,7 +45,7 @@ export default {
             in its 2026 <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F80</a> owner's manual (checked November 2026) lists exactly those causes for
             a display that will not light, and lists high belt-to-deck friction, meaning a dry
             deck, as the cause of a belt that stops abruptly or a machine that trips its own
-            breaker.
+            breaker. For the reset steps themselves, our guide to <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">resetting a treadmill</a> covers them in order.
           </p>
           <ul>
             <li><strong>Safety key in and seated.</strong> Sole's manual says the treadmill will
@@ -113,7 +113,7 @@ export default {
             coast, depending on speed. On touchscreen consoles a message saying the safety key has
             been removed and the machine stopped appears, and putting the key back lets you carry
             on. On the simpler LED consoles, Sole's 2026 <a href="/sole-f63-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F63</a> manual notes that removing the key is
-            similar to entering sleep mode, so a missing key can look exactly like a dead machine. Replacement keys that fit Sole machines are covered in our <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">best treadmill safety keys</a>, along with a two-minute test that the key really stops the belt.
+            similar to entering sleep mode, so a missing key can look exactly like a dead machine. Replacement keys that fit Sole machines are covered in our <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">best treadmill safety keys</a>, along with a two-minute test that the key really stops the belt. If the key has gone missing, our guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a> covers getting running again safely.
           </p>
           <p>
             Check the key is in, push it fully home, and make sure it is the key that came with the
@@ -216,7 +216,7 @@ export default {
             (run calibration if the belt moved first, contact service if it never moved), while
             the 2026 manuals use a numbered set from E01 upward. Look the code up in the manual for
             your model and year before acting on it. Sole publishes current manuals on its website
-            under Support.
+            under Support. Our guide to <a href="/treadmill-error-codes/" class="text-[#0F62FE] font-medium">treadmill error codes</a> compares how other brands number theirs.
           </p>
           <p>
             For reference, this is the table in Sole's 2026 F80 owner's manual (checked November
@@ -442,7 +442,7 @@ export default {
             console can crash the computer if the treadmill is not grounded. The fix is a properly
             grounded outlet, as described in the grounding instructions at the front of the
             manual, not a new console. In very dry winter air an anti-static mat under the
-            treadmill can also help.
+            treadmill can also help. If what you feel is more than a static snap, see our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a>. Our guide on <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a> explains how to confirm the grounding.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Incline stuck or wrong</h3>
           <p>
@@ -469,7 +469,7 @@ export default {
           <p>
             The manuals say SOLE+ can sync workout data to Apple Health, Google Health Connect,
             Strava and MapMyFitness. If workouts are not appearing in one of those, check the link
-            inside the SOLE+ app before suspecting the treadmill.
+            inside the SOLE+ app before suspecting the treadmill. If you are unsure what the app costs, our page on <a href="/does-sole-treadmill-require-a-subscription/" class="text-[#0F62FE] font-medium">whether a Sole treadmill requires a subscription</a> answers it.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Linking a touchscreen profile</h3>
           <p>

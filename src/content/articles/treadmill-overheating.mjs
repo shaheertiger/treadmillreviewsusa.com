@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Overheating',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Treadmill Overheating:', 'Why the Motor Runs Hot and What to Do'],
   standfirst:
@@ -41,7 +41,7 @@ export default {
             brushes are worn</strong>; the machine is being used by a <strong>heavy user at a
             steep incline for long sessions</strong> on a motor that is not rated for it; the
             <strong>motor controller is failing</strong>; or the machine is being <strong>starved
-            of voltage</strong> through an extension cord or an overloaded circuit.
+            of voltage</strong> through an extension cord or an overloaded circuit. ProForm owners can follow our guide to <a href="/proform-treadmill-stops-after-a-few-minutes/" class="text-[#0F62FE] font-medium">a ProForm treadmill that stops after a few minutes</a>.
           </p>
           <p>
             The first three account for the large majority of cases, and they are also the
@@ -56,7 +56,7 @@ export default {
             overheating or just warm, which the next section covers. Second, if there is any
             smell of burning, stop using the machine now and go to the burning smell rule further
             down this page before anything else; identifying the smell is the quickest route to
-            the cause.
+            the cause. If the heat seems to come from the motor itself, see <a href="/how-to-tell-if-treadmill-motor-is-bad/" class="text-[#0F62FE] font-medium">how to tell if a treadmill motor is bad</a>.
           </p>`,
     },
     {
@@ -319,7 +319,7 @@ export default {
             breaking down, a relay with pitted contacts — it can deliver power unevenly or at the
             wrong level. The motor then runs rough, hunts in speed or draws more current than it
             should, and both the motor and the board heat up. The board itself can get hot enough
-            to produce the hot-electrics smell, and in the worst cases to scorch.
+            to produce the hot-electrics smell, and in the worst cases to scorch. For the other signs of a failing board and how it is diagnosed, see our <a href="/treadmill-motor-control-board/" class="text-[#0F62FE] font-medium">treadmill motor control board</a> guide.
           </p>
           <p>
             Signs that point at the controller: heat is accompanied by a belt that surges or

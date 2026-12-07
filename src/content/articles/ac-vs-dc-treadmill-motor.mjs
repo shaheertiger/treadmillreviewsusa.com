@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'AC vs DC Treadmill Motor',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['AC vs DC', 'Treadmill Motor'],
   standfirst:
@@ -182,7 +182,7 @@ export default {
             machines are more likely to call for a dedicated 20-amp circuit, and some ship with a
             20-amp plug, recognisable by one blade turned sideways, which will not fit a standard
             15-amp receptacle. Some commercial equipment has other electrical requirements
-            entirely. Never modify a plug or use an adapter to make it fit. Every machine in our <a href="/best-treadmills-with-ac-motor/" class="text-[#0F62FE] font-medium">best treadmills with an AC motor</a> expects a 20-amp circuit, so check your wiring before you order one.
+            entirely. Never modify a plug or use an adapter to make it fit. Every machine in our <a href="/best-treadmills-with-ac-motor/" class="text-[#0F62FE] font-medium">best treadmills with an AC motor</a> expects a 20-amp circuit, so check your wiring before you order one. Our guide to <a href="/treadmill-outlet-requirements/" class="text-[#0F62FE] font-medium">treadmill outlet requirements</a> explains how to check it.
           </p>
           <p>
             If a machine you are considering lists a dedicated circuit, budget for an electrician
@@ -216,7 +216,7 @@ export default {
             where the rotor is. The result keeps the DC motor's advantages — fine speed control,
             compact size, quiet running — while removing the main wear part. Brushless motors also
             tend to be efficient, and the lack of brush friction removes one source of noise and
-            heat.
+            heat. For how motor choice fits into overall upkeep, see our picks of the <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">best low-maintenance treadmills</a>.
           </p>
           <p>
             The trade-off is that the controller does more of the work and is more sophisticated,
@@ -314,7 +314,7 @@ export default {
             meaningfully lower. As a broad guide, roughly 2.5 CHP suits walking, 3.0 suits regular
             jogging, and 3.5 or more suits daily running, with more needed as user weight rises; the
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
-            has the full table.
+            has the full table. If you want headroom above that, our list of the <a href="/best-4-hp-treadmills/" class="text-[#0F62FE] font-medium">best 4 HP treadmills</a> sorts peak from continuous ratings.
           </p>
           <p>
             <strong>A duty or continuous-use rating.</strong> Some manufacturers state how the

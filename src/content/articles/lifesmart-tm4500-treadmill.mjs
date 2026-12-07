@@ -98,7 +98,7 @@ export default {
             and its replacement, the TM4000C, which matches it on belt, speed, incline and motor.</strong> On the figures
             LifeSmart publishes, the TM4000C is the same treadmill in practice, sold new with a one-year warranty and a
             stated 300 lb capacity. Buy a used TM4500 only at a clear discount to that, and only after checking that the
-            PowerTouch fold works.
+            PowerTouch fold works. For another current PowerTouch model, see our <a href="/lifesmart-tm3000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM3000 treadmill review</a>.
           </p>
           <ul>
             <li><strong>Status:</strong> discontinued; LifeSmart&rsquo;s product page said it &ldquo;has been discontinued and will not be restocked&rdquo; (recorded 5 Nov 2026). Not listed on Amazon US on 7 Dec 2026.</li>
@@ -271,14 +271,14 @@ export default {
           <p>
             <strong>TM4500 to TM5000</strong> is the upgrade. It adds 5% more incline, a 4.0 HP motor, heavier uprights,
             aluminium side rails and a 16-inch screen. If you walked at the TM4500&rsquo;s 10% maximum and wanted more, this
-            is the LifeSmart that gives it.
+            is the LifeSmart that gives it. Our <a href="/lifesmart-tm5000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 review</a> covers that machine in detail.
           </p>
           <p>
             <strong>TM4500 to TM3000</strong> is a step down: a 55-inch belt and 12.5 mph top speed. On 7 December 2026 it
             was the same $1,199 on Amazon that the TM4000C was on 30 November, so it makes sense only on a Prime or sale
             price; our ${A('/how-much-does-a-lifesmart-treadmill-cost/', 'LifeSmart price guide')} tracks that gap.
             <strong>The TM6500</strong> is Costco&rsquo;s touchscreen model; Costco&rsquo;s page gives it a 22-inch pivoting
-            screen and a 325 lb capacity, but two different incline figures.
+            screen and a 325 lb capacity, but two different incline figures. Our <a href="/lifesmart-tm6500-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM6500 review</a> looks at those figures.
           </p>`,
     },
     {

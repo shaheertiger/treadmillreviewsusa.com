@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Delivery Guide',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-29',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Treadmill Delivery:', 'Curbside to White Glove'],
   standfirst:
@@ -223,7 +223,7 @@ export default {
       html: `          <p>
             Apartment and condo buildings add a layer of rules that the seller does not control and
             often does not know about. Find out what your building requires before you choose a
-            delivery date.
+            delivery date. Our page on <a href="/can-you-have-a-treadmill-in-an-apartment/" class="text-[#0F62FE] font-medium">treadmills in apartments</a> covers the other checks worth making before the machine arrives.
           </p>
           <p>
             <strong>Elevator booking.</strong> Many buildings require large deliveries to use a

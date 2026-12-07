@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Budget Treadmills for Running',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   h1: ['Best Budget Treadmills', 'for Running'],
   standfirst:
     'The best low-cost treadmill for running is the Horizon T101 Connect: a 20 by 55-inch running area, 10 mph and a lifetime motor warranty for about $777 on Amazon. Under $800 there are only a handful of machines you can genuinely run on; here are six, and why most cheap treadmills are walking machines.',
@@ -176,7 +176,7 @@ export default {
             running. An 18-inch belt is fine for walking, but at speed your foot placement drifts, and two inches
             is the difference between a comfortable margin and clipping the side rail. Five of the six picks here
             have a 20-inch belt; the ATEEDGE has 18.5 inches and is on the list as the cheapest machine that still
-            reaches 10 mph, with that caveat attached.
+            reaches 10 mph, with that caveat attached. For more machines at that width, see our guide to the <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch wide treadmills</a>.
           </p>
           <p>
             <strong>2. Belt length.</strong> This is where every budget machine compromises. The longest belts
@@ -297,7 +297,7 @@ export default {
             enough to 55 to suit most joggers. BORGUSI’s 50 inches is long enough for shorter runners and for
             jogging, and short for a <a href="/best-treadmills-for-tall-runners/" class="text-[#0F62FE] font-medium" data-autolink>tall runner</a> or a fast pace; the case for it is its 20-inch width and 400 lb
             rating, not its length. ATEEDGE’s 45.5 inches is a jogging belt by any measure, and we include it only
-            because it is the cheapest machine here that reaches 10 mph.
+            because it is the cheapest machine here that reaches 10 mph. For how fast you are likely to need, see our guide to <a href="/what-speed-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">what speed to run on a treadmill</a>.
           </p>
           <p>
             If you are over about 5 foot 10, plan to run at 8 mph or faster, or plan long runs, our advice is to

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Do Walking Pads Help You Lose Weight',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Do Walking Pads Help', 'You Lose Weight?'],
   standfirst:
@@ -36,7 +36,7 @@ export default {
             rise to match.</strong> Slow walking at 2 mph burns, by standard estimates, roughly 75
             to 110 more calories an hour than sitting at a desk for most adults, so two hours a
             day on a <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> adds up to something real over months — but diet remains the
-            bigger lever, and a walking pad on its own is a weak tool for losing weight quickly.
+            bigger lever, and a walking pad on its own is a weak tool for losing weight quickly. Our guide to a <a href="/walking-pad-vs-walking-outside/" class="text-[#0F62FE] font-medium">walking pad vs walking outside</a> compares steps, calories and effort. For how to build up to sessions of that length, see our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a>.
           </p>
           <p>
             The useful way to think about a walking pad is as a way of adding low-intensity
@@ -250,7 +250,7 @@ export default {
             somewhere around 4 mph, which is a brisk walk rather than a run. And at a desk, you
             cannot walk much faster than about 2 to 2.5 mph and still type or think clearly, so
             the speed you can use for hours is lower still. The result is that a walking pad is
-            almost always a low-intensity tool, whichever way you use it.
+            almost always a low-intensity tool, whichever way you use it. For the speeds that suit each use, see <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a>.
           </p>
           <p>
             Some walking pads do offer a small fixed or adjustable incline, and a few are sold as

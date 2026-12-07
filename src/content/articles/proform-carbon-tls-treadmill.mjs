@@ -5,10 +5,10 @@ export default {
     'The ProForm Carbon TLS is a compact walking treadmill, not a runner: 18 x 55 in. belt, 12% incline, 10 mph, 300 lb. The older Carbon TL is a different model.',
   crumbLabel: 'ProForm Carbon TLS Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['ProForm Carbon TLS', 'Treadmill Review'],
   standfirst:
@@ -187,7 +187,7 @@ export default {
             22 inches on wider decks, which matters to broad users, to anyone whose gait drifts sideways,
             and to anyone who swings their arms at speed. The independent review site we checked makes the
             same point, describing the deck as suited to walking and light jogging and potentially too
-            short for longer strides.
+            short for longer strides. Our comparison of the <a href="/proform-carbon-pro-9000-vs-carbon-tls/" class="text-[#0F62FE] font-medium">ProForm Carbon Pro 9000 vs Carbon TLS</a> looks at what the bigger machine adds.
           </p>
           <p>
             A 10 mph top speed is a six-minute mile, which almost no walker or jogger will approach, so the
@@ -227,7 +227,7 @@ export default {
             is about six feet of clear floor behind the belt and two feet on each side. For the ceiling, take
             the tallest user’s height, add the 7.75-inch step-up height and at least 12 inches of head
             clearance, and allow more for the rise of the deck at 12% incline. Folded, it stands 65.7 inches
-            tall, so check under any shelf or sloped ceiling where you plan to store it.
+            tall, so check under any shelf or sloped ceiling where you plan to store it. If the deck stops rising, our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline not working</a> explains what to check.
           </p>
           <p>
             It ships in a box of about 77.8 by 32.3 by 11.3 inches weighing about 205 lb, so measure doorways

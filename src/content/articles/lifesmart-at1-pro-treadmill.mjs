@@ -86,7 +86,7 @@ export default {
             This page goes deeper on one model. For the whole range, Costco&rsquo;s models and the discontinued TM4500, see
             our guide to <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmills</a>;
             for every model&rsquo;s price side by side, see
-            <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a LifeSmart treadmill costs</a>.
+            <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a LifeSmart treadmill costs</a>. The discontinued model has its own page too: our <a href="/lifesmart-tm4500-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM4500 review</a>.
           </p>`,
     },
     {
@@ -253,7 +253,7 @@ export default {
             desk surface; the AT1 Pro has powered incline and decline, handlebar controls, heart-rate programs, app support and
             the self-folding deck. If you want to walk at a desk, the TM2202 is built for that; if you want workouts, the
             AT1 Pro is. Our <a href="/walking-pad-vs-treadmill/" class="text-[#0F62FE] font-medium">walking pad vs treadmill</a>
-            guide explains the trade-off in general.
+            guide explains the trade-off in general. Our <a href="/lifesmart-tm2202-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM2202 review</a> looks at the desk model in detail.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">AT1 Pro vs TM2305: $100 less, no powered incline</h3>
           <p>
@@ -305,7 +305,7 @@ export default {
       html: `          <p>
             Powered incline is the AT1 Pro&rsquo;s most useful training feature. Walking uphill raises effort without raising
             speed, which is how a walking-only treadmill gets harder. A 10% maximum is a steep sustained hill, the same top
-            figure as LifeSmart&rsquo;s TM2000C, TM3000 and TM4000C; only the TM5000 goes higher, to 15%.
+            figure as LifeSmart&rsquo;s TM2000C, TM3000 and TM4000C; only the TM5000 goes higher, to 15%. Our <a href="/lifesmart-tm5000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 review</a> covers that model.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Quick key</th><th class="${th}">What it is for</th></tr></thead>

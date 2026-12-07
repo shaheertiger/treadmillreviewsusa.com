@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-02',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Best Pink', 'Walking Pads'],
   standfirst:
@@ -40,7 +40,7 @@ export default {
       html: `          <p>
             <strong>The best pink walking pad for most people is the WELLFIT Pink Walking Pad: a 10% manual incline, a
             handlebar that takes it from 3.8 to 6.2 mph, a 350 lb rating, a 36 by 16-inch belt and an app that works with
-            Zwift and Kinomap, for $199.99 on Amazon on 2 December 2026.</strong> If you already own a WELLFIT pad, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide covers its error codes, remote pairing, belt and lubrication.
+            Zwift and Kinomap, for $199.99 on Amazon on 2 December 2026.</strong> If you already own a WELLFIT pad, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide covers its error codes, remote pairing, belt and lubrication. For the brand’s other models and prices, see <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a WELLFIT treadmill costs</a>.
           </p>
           <ul>
             <li><strong>Best overall:</strong> WELLFIT Pink Walking Pad With 10% Incline and Handle Bar, $199.99, 36 x 16 in. belt, 350 lb, 0.6&ndash;6.2 mph, app, 42.2 lb.</li>
@@ -303,7 +303,7 @@ export default {
             Belt care is the same as on any walking pad. Check that the belt runs centred after the first few sessions, and
             follow the manual on lubrication; our guide to
             <a href="/how-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">lubricating a walking pad</a>
-            covers the general method.
+            covers the general method. For routine cleaning, see <a href="/how-to-clean-a-walking-pad/" class="text-[#0F62FE] font-medium">how to clean a walking pad</a>.
           </p>`,
     },
     {

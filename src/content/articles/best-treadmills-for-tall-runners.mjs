@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Tall Runners',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '2.9k',
   h1: ['Best Treadmills for', 'Tall Runners'],
   standfirst:
@@ -64,7 +64,7 @@ export default {
             point where the deck stops being flat and safe. It is always shorter than the
             advertised belt length, it is rarely published, and the gap need not be the same
             between brands — two machines quoting the same <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch belt</a> can give a tall runner
-            meaningfully different running surfaces.
+            meaningfully different running surfaces. Our guide to <a href="/commercial-treadmill-belt-size/" class="text-[#0F62FE] font-medium">commercial treadmill belt size</a> explains the difference between belt and running surface in detail.
           </p>
           <p>
             The second number worth having is deck width. Twenty inches is standard; 22 is
@@ -238,7 +238,7 @@ export default {
           <p>
             If you want the same deck without an ecosystem attached, the <strong>Sole F65</strong>
             is the machine, with the caveat that its 20-inch belt leaves less margin for a tall
-            runner's foot placement than the 22-inch decks do. Above 6'4", we would pay for the width.
+            runner's foot placement than the 22-inch decks do. Above 6'4", we would pay for the width. Below that height, our list of the <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch wide treadmills</a> covers the narrower option.
           </p>
           <p>
             For a runner over 6'4" doing high mileage, the <strong>Life Fitness T3</strong> and

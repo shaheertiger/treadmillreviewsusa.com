@@ -6,9 +6,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.7k',
   h1: ['Folding vs', 'Non-Folding Treadmill'],
   standfirst:
@@ -119,7 +119,7 @@ export default {
             to fold. They are larger when folded, heavier to lift, and usually more expensive than a
             compact folder — which is the trade in miniature. If you are choosing between a compact
             folding treadmill with a short deck and a non-folding machine with a full one at a similar
-            price, and you run, the deck should usually win. A used <a href="/nordictrack-exp-7i-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack EXP 7i</a> shows the compact end of that trade: a 20 by 55-inch belt and a 10 mph top speed in a folding frame.
+            price, and you run, the deck should usually win. A used <a href="/nordictrack-exp-7i-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack EXP 7i</a> shows the compact end of that trade: a 20 by 55-inch belt and a 10 mph top speed in a folding frame. If you want a built-in screen as well as a fold, our guide to the <a href="/best-folding-treadmills-with-touchscreen/" class="text-[#0F62FE] font-medium">best folding treadmills with a touchscreen</a> compares those machines.
           </p>`,
     },
     {

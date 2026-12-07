@@ -5,10 +5,10 @@ export default {
     'The Saucony Ride 19 (about 8.9 oz, 8 mm drop) is the best men\'s treadmill running shoe for most runs. Five more picks, including 2E and 4E widths.',
   crumbLabel: "Best Men's Running Shoes for Treadmill",
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ["Best Men's Running Shoes for Treadmill", 'Six Current Picks'],
   standfirst:
@@ -123,7 +123,7 @@ export default {
             feel squeezed, try the same length in 2E before you try a half size up. Of the picks, the New
             Balance 880 v15 has the widest range (narrow, standard, 2E and 4E, according to RTINGS), and
             the ASICS GT-2000 15 comes in 2E and 4E, though RunRepeat notes that the wider versions are
-            usually limited to a few colours.
+            usually limited to a few colours. If a shoe that is too narrow leaves your feet tingling, read <a href="/numb-feet-on-treadmill/" class="text-[#0F62FE] font-medium">why feet go numb on the treadmill</a>.
           </p>
           <p>
             <strong>Weight and stack are quoted for men.</strong> Most published weights and stack heights

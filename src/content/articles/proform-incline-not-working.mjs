@@ -94,7 +94,7 @@ export default {
             and back to the bottom, so it learns where the two ends are. The console tells you where the deck is from a
             position it keeps track of. If it loses track, for example when the power is cut while the incline is
             moving, the console and the deck no longer agree. The way you start calibration depends on the
-            console, and the manuals we read fall into three groups.
+            console, and the manuals we read fall into three groups. Calibration is one of the resets in our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">resetting a ProForm treadmill</a>, which puts it beside the power cycle and the console resets.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -273,7 +273,7 @@ export default {
       html: `          <p>
             Two opposite complaints come from iFIT owners. One is the incline &ldquo;auto activating&rdquo;, as a search about
             a ProForm 4318 put it. The other is &ldquo;why won&rsquo;t the <a href="/best-ifit-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>iFIT treadmill</a> control my speed or incline
-            automatically&rdquo;. Both usually come down to how iFIT workouts work.
+            automatically&rdquo;. Both usually come down to how iFIT workouts work. For other iFIT console faults, see our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> guide.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Incline moving on its own</h3>
           <p>

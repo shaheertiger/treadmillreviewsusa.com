@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmills With Decline',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'November 2026',
-  updatedLong: 'November 21, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-11-21',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Best Treadmills With Decline', 'Machines That Really Go Downhill'],
   standfirst:
@@ -280,7 +280,7 @@ export default {
       heading: 'How Much Decline: -3% vs -6%',
       html: `          <p>
             Every powered-decline machine we found offers either -3% or -6%. The difference sounds
-            small on paper and is not small on the legs.
+            small on paper and is not small on the legs. If you were hoping for decline on something smaller, our answer to <a href="/do-walking-pads-have-decline/" class="text-[#0F62FE] font-medium">whether walking pads have decline</a> covers the few that do.
           </p>
           <p>
             <strong>What the numbers mean.</strong> Treadmill grade is a percentage: rise or fall

@@ -5,10 +5,10 @@ export default {
     'The best shoes for walking on a treadmill: six current walking and hybrid shoes for flat walks, incline sessions, desk walking and wide feet, picked from published specs and independent reviews.',
   crumbLabel: 'Best Shoes for Walking on Treadmill',
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 15, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-15',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Best Shoes for Walking on Treadmill', 'Six Current Picks'],
   standfirst:
@@ -84,7 +84,7 @@ export default {
             and the gym, a supportive walking shoe for people who want structure, and a budget pick.
             For each job we looked at the current version of long-running models from Brooks, HOKA,
             Altra, On and ASICS, and favoured shoes that independent walking-shoe tests or
-            multi-reviewer running reviews had actually looked at for walking use.
+            multi-reviewer running reviews had actually looked at for walking use. If your feet go numb partway through a walk, see <a href="/numb-feet-on-treadmill/" class="text-[#0F62FE] font-medium">numb feet on the treadmill</a>.
           </p>
           <p>
             Each model's current version, published stack, drop and weight, and its list price were

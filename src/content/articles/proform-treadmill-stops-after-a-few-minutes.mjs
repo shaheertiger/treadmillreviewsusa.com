@@ -145,7 +145,7 @@ export default {
             frame where the power cord enters. On the current manuals it is simply the &ldquo;<a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power
             switch</a>&rdquo;; on older ones it is the &ldquo;reset/off circuit breaker&rdquo;. Either way it is
             more than an on/off control: it trips to cut the power when something is wrong, and the
-            treadmill will not restart until it has been reset.
+            treadmill will not restart until it has been reset. Our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">how to reset a ProForm treadmill</a> sets that breaker alongside the other resets a ProForm uses.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How to tell it has tripped</h3>
           <p>
@@ -255,7 +255,7 @@ export default {
             explains the general risk, and our guide to a
             <a href="/treadmill-trips-breaker/" class="text-[#0F62FE] font-medium">treadmill that trips the breaker</a>
             covers the house-panel side. Changing a breaker or adding a circuit is a job for a qualified
-            electrician, which is also what ProForm says if you are unsure the treadmill is properly grounded.
+            electrician, which is also what ProForm says if you are unsure the treadmill is properly grounded. If you also feel shocks from the frame, our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">electric shock vs static</a> explains what they may mean.
           </p>`,
     },
     {
@@ -331,7 +331,7 @@ export default {
             ends, the treadmill adjusts to the next one&rsquo;s settings anyway. If the speed or incline is
             changing on you rather than stopping, the
             <a href="/nordictrack-treadmill-troubleshooting/#changes-by-itself" class="text-[#0F62FE] font-medium">section on speed and incline changing by itself</a>
-            in our NordicTrack guide applies to ProForm&rsquo;s iFIT consoles too.
+            in our NordicTrack guide applies to ProForm&rsquo;s iFIT consoles too. If the incline is stuck rather than changing, see our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline not working</a>.
           </p>
           <p>
             The test is simple: start a manual-mode session and walk past the point where it usually stops.

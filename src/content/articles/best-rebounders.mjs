@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-19',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Best Rebounders', 'for Home Cardio, Checked Against the Recalls'],
   standfirst:
@@ -36,7 +36,7 @@ export default {
             Six rebounders, chosen to cover both suspension types, the common frame sizes, a range of
             weight ratings and a handlebar option at every budget. Most people will be well served by
             the first one; the others exist because budget, body weight, balance or a wish for the
-            softest possible bounce changes the answer.
+            softest possible bounce changes the answer. If body weight is your main concern, see our <a href="/best-rebounders-for-heavy-people/" class="text-[#0F62FE] font-medium">best rebounders for heavy people</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead><tr>
@@ -295,7 +295,7 @@ export default {
             exactly, keep your face and hands out of the line of the frame, never fold one alone if
             the manual says not to, and do not improvise with a hinge that feels stiff. BCAN's SP3
             folds only after you remove the handle and legs, which an independent owner-review
-            summary calls a serious task; that is slower, but it is not a spring-loaded snap.
+            summary calls a serious task; that is slower, but it is not a spring-loaded snap. If storage is the deciding factor, our guide to the <a href="/best-folding-rebounders/" class="text-[#0F62FE] font-medium">best folding rebounders</a> compares folded size and setup.
           </p>
           <p>
             <strong>Everyday safety habits:</strong>

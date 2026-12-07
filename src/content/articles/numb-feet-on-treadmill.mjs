@@ -372,7 +372,7 @@ export default {
             pins and needles, numbness and weakness, and the pain may be worse when moving,
             sneezing or coughing. The NHS page on pain in the top of the foot (reviewed 24 October
             2025) also lists tingling, numbness or pain in the upper foot that may stretch up the
-            back of the leg to the buttock as a sign of sciatica.
+            back of the leg to the buttock as a sign of sciatica. Our page on <a href="/treadmill-walking-for-back-pain/" class="text-[#0F62FE] font-medium">walking on a treadmill with back pain</a> covers the back side of the picture.
           </p>
           <p>
             The clues that point to the back rather than the shoe are: symptoms on one side only,

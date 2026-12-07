@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmills for HIIT',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Best Treadmills', 'for HIIT and Sprinting'],
   standfirst:
@@ -398,7 +398,7 @@ export default {
             <strong>If your HIIT is mostly walking intervals</strong> — fast walks alternating with
             steep ones — you do not need 12 mph or a 22-inch deck. A good incline treadmill does the
             job; see the <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium">best incline treadmills</a>.
-            A walking pad does not: its speed ceiling and controls are not built for intervals.
+            A walking pad does not: its speed ceiling and controls are not built for intervals. For a structured walking version, see our guide to <a href="/japanese-interval-walking-on-a-treadmill/" class="text-[#0F62FE] font-medium">Japanese interval walking on a treadmill</a>.
           </p>
           <p>
             <strong>If you have joint problems,</strong> all-out sprints may not be the right

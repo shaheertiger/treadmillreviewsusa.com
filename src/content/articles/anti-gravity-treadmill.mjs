@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Anti-Gravity Treadmill',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Explainer',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ["Anti-Gravity Treadmill:", "How the AlterG Works and What It Costs"],
   standfirst: "An anti-gravity treadmill such as the AlterG seals you into an air chamber from the waist down and raises the pressure to lift up to 80% of your body weight, so you walk or run with near-normal mechanics on less load. Sessions at US clinics run about $12.50 to $75. Here is how it works, who uses one, how to get a session and what a home user can do instead.",
@@ -40,7 +40,7 @@ export default {
             the waist down; raising the air pressure in the chamber lifts the user, so they walk or
             run carrying only a set percentage of their body weight.</strong> The best-known make
             is the AlterG Anti-Gravity Treadmill, whose current models can unweight a user by up to
-            80 percent of body weight in one-percent steps, according to the manufacturer.
+            80 percent of body weight in one-percent steps, according to the manufacturer. Our guide to the <a href="/alterg-anti-gravity-treadmill/" class="text-[#0F62FE] font-medium">AlterG Anti-Gravity Treadmill</a> sets out each model’s specifications. What these machines and their sessions cost is set out in our guide to <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">how much an AlterG treadmill costs</a>.
           </p>
           <p>
             The technique is called differential air pressure. You wear a pair of special shorts

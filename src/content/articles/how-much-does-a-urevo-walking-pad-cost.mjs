@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-27',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'UREVO Walking Pad Cost?'],
   standfirst:
@@ -44,7 +44,7 @@ export default {
       html: `          <p>
             <strong>A UREVO walking pad cost $149.99 to $429.99 on UREVO’s store on 27 November 2026, and most buyers
             will pay $150 to $350.</strong> The “compare at” prices beside them were $169.99 to $549.99, but our earlier
-            checks show several pads have sold near today’s price for weeks.
+            checks show several pads have sold near today’s price for weeks. For a similar brand’s store and Amazon prices, see <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a UMAY treadmill costs</a>.
           </p>
           <ul>
             <li><strong>Flat or manual-incline pads:</strong> $149.99 to $179.99 (SpaceWalk Air, SpaceWalk E1L Pro,

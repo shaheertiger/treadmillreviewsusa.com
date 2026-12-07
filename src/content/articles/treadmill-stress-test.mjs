@@ -7,9 +7,9 @@ export default {
   kicker: 'Explainer',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['What Does a Treadmill', 'Stress Test Show?'],
   standfirst:

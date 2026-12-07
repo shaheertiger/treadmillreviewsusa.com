@@ -314,7 +314,7 @@ export default {
             return warehouse in El Monte, California, can eat into a $119 saving. Test the pad thoroughly in the first few days, keep every piece
             of packaging, and screenshot the return window on the exact page you buy from. Our
             ${A('/treadmill-return-policies/', 'treadmill return policies')} and
-            ${A('/treadmill-warranty-guide/', 'treadmill warranty guide')} explain what to ask before you rely on either.
+            ${A('/treadmill-warranty-guide/', 'treadmill warranty guide')} explain what to ask before you rely on either. If a DeerRun pad misbehaves in those first days, our <a href="/deerrun-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">DeerRun walking pad troubleshooting</a> guide helps you work out what is wrong.
           </p>`,
     },
     {

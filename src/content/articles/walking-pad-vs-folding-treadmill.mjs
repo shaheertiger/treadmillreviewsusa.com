@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Walking Pad vs', 'Folding Treadmill'],
   standfirst:
@@ -232,7 +232,7 @@ export default {
             anyone with a balance concern, that difference outweighs everything else on this page.
             Our guide to the
             <a href="/best-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best treadmills for seniors</a>
-            covers machines with full rails, low step-up heights and slow starting speeds.
+            covers machines with full rails, low step-up heights and slow starting speeds. Our guide on <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a> goes through the routine step by step.
           </p>
           <p>
             <strong>A 2-in-1 pad sits between them.</strong> Its rail is a single folding upright
@@ -345,7 +345,7 @@ export default {
             pair of short handles, not side rails along the deck. There is also a catch that many
             buyers miss: on several models the walking speed with the rail folded is capped low —
             one budget pad in our roundup stops at about 2.5 mph rail-down — so brisk desk walking
-            means raising the rail, and then the pad is no longer under the desk.
+            means raising the rail, and then the pad is no longer under the desk. Our guide to <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a> covers desk and brisk walking speeds.
           </p>
           <p>
             Used for what it is, a 2-in-1 is a good answer for someone who walks most days, jogs

@@ -5,10 +5,10 @@ export default {
     'The ProForm Carbon Pro 9000 treadmill (PFTL16925): 16 in. screen, 3.6 CHP, 20 x 60 in. belt, 0-12% incline, 350 lb. How it differs from the older 22 in. Pro 9000, and who should buy it.',
   crumbLabel: 'ProForm Carbon Pro 9000',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['ProForm Carbon Pro 9000', 'Treadmill Review'],
   standfirst:
@@ -230,7 +230,7 @@ export default {
             at full setting and most hill intervals. There is no decline. Treadmill Review Guru timed a full
             incline change at about 46 seconds and calls it slow, which matters most in short hill intervals where
             the incline spends a good part of each rep getting to where it should be. If you plan workouts around
-            quick incline changes, pick sessions with longer intervals or a machine with a faster incline motor.
+            quick incline changes, pick sessions with longer intervals or a machine with a faster incline motor. If the incline stops responding altogether, our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline that is not working</a> explains how to calibrate it.
           </p>
           <p>
             The 0 to 12 mph range is a five-minute mile at the top, which is beyond what most home runners need.
@@ -265,7 +265,7 @@ export default {
             reviewers describe it as stable. The limits are the 20-inch width, the lack of decline for downhill
             practice, the slow incline changes for short <a href="/treadmill-hill-workout/" class="text-[#0F62FE] font-medium" data-autolink>hill repeats</a>, and the two-year motor term for anyone
             logging high weekly mileage. A runner doing three or four easy sessions a week will be well served; a
-            runner training hard most days should weigh a machine with a wider belt and longer motor cover.
+            runner training hard most days should weigh a machine with a wider belt and longer motor cover. If you are weighing it against the cheaper model, see our <a href="/proform-carbon-pro-9000-vs-carbon-tls/" class="text-[#0F62FE] font-medium">Carbon Pro 9000 vs Carbon TLS</a> comparison.
           </p>`,
     },
     {
@@ -398,7 +398,7 @@ export default {
             covers lubrication and belt adjustment, and our
             <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm troubleshooting guide</a>
             covers resets and the common faults. Before servicing anything, unplug the machine and remove the safety
-            key; if you notice a burning smell, sparking or a tripping breaker, stop using it.
+            key; if you notice a burning smell, sparking or a tripping breaker, stop using it. For a frozen console or a machine that will not start, see our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">resetting a ProForm treadmill</a>.
           </p>`,
     },
     {

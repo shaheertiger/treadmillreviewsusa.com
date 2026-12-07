@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Small Spaces',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '4.4k',
   h1: ['Best Treadmills for', 'Small Spaces'],
   standfirst:
@@ -242,7 +242,7 @@ export default {
       html: `          <p>
             The <strong>Sole F63</strong> is our pick, and it wins on the fold rather than on the
             dimensions. Its hydraulic assist makes the fold a one-person job with no strain, and that
-            is the kind of fold that keeps being done after every session. A machine that gets folded is smaller than a machine that folds.
+            is the kind of fold that keeps being done after every session. A machine that gets folded is smaller than a machine that folds. If you want classes or streaming on a machine that folds away, our picks of the <a href="/best-folding-treadmills-with-touchscreen/" class="text-[#0F62FE] font-medium">best folding treadmills with touchscreens</a> are the place to look.
           </p>
           <p>
             If the absolute smallest footprint is the requirement, the

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Running Form',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.7k',
   h1: ['Treadmill Running Form:', 'How to Run Properly on a Belt'],
   standfirst:
@@ -71,7 +71,7 @@ export default {
             The common alternative on a treadmill is bending at the waist — hips back, shoulders
             forward, head down toward the console. It usually comes from watching the display or
             the belt, or from being nervous about the front of the deck. It shortens the stride
-            awkwardly, makes breathing harder and often leaves the lower back tired.
+            awkwardly, makes breathing harder and often leaves the lower back tired. For walkers dealing with an existing problem, see <a href="/treadmill-walking-for-back-pain/" class="text-[#0F62FE] font-medium">treadmill walking for back pain</a>.
           </p>
           <p>
             <strong>Look ahead.</strong> The single most effective posture fix on a treadmill is
@@ -90,7 +90,7 @@ export default {
             from the ankles. If you find yourself folding at the hips on a grade, it is often too
             steep for the speed. Our
             <a href="/treadmill-hill-workout/" class="text-[#0F62FE] font-medium">hill workout guide</a>
-            covers form on climbs.
+            covers form on climbs. If you are unsure which grade suits a given session, our guide to <a href="/what-incline-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline you should run on</a> breaks it down by run type.
           </p>`,
     },
     {

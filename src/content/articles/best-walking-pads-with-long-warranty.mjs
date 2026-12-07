@@ -329,7 +329,7 @@ export default {
             up to 12%, and two years of cover after registration. The HADMAX has a 10% manual incline you set with
             a fold-down stand, and two years of cover as standard. The Sunny Treadpad we picked is flat; Sunny also
             sells a Treadpad with a 7% auto incline at $429.00 on Amazon, and Sunny's treadmill warranty, with three
-            years on the frame, would apply to it too.
+            years on the frame, would apply to it too. Our guide to <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline problems</a> covers what to check before a claim.
           </p>
           <p>
             Incline also adds work for the motor and the lift mechanism, which are exactly the parts a short

@@ -196,7 +196,7 @@ export default {
             the day rather than all of it, you have no room for a second desk, or you want to jog sometimes with the
             desk off. It is also the cheaper route by a wide margin: our guide to
             <a href="/how-much-does-a-treadmill-desk-cost/" class="text-[#0F62FE] font-medium">how much a treadmill desk costs</a>
-            sets out what a separate desk adds.
+            sets out what a separate desk adds. Our <a href="/lifesmart-tm2202-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM2202 review</a> covers one more pad sold with a tabletop.
           </p>
           <p>
             <strong>Choose a standing desk over a pad</strong> if you use an external monitor or two, you type for hours

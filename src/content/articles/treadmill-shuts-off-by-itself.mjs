@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['Treadmill Shuts Off', 'by Itself?'],
   standfirst:
@@ -30,7 +30,7 @@ export default {
       html: `          <p>
             Before you touch anything, run the machine through a normal session and pay attention
             to two things: what the console does when the belt stops, and how long into the
-            session it happens. Those two observations do most of the diagnostic work for you.
+            session it happens. Those two observations do most of the diagnostic work for you. If yours is a ProForm that cuts out a few minutes in, our guide to <a href="/proform-treadmill-stops-after-a-few-minutes/" class="text-[#0F62FE] font-medium">a ProForm treadmill that stops after a few minutes</a> goes through the fixes.
           </p>
           <p>
             <strong>What the console does.</strong> There are three distinct patterns, and they
@@ -40,7 +40,7 @@ export default {
             cord. If the belt stops but the console stays lit, usually with an error code or a
             message, the controller has decided to stop the motor, which means it detected
             something it did not like. If the console resets itself and comes back to its start
-            screen, the supply voltage dipped far enough for the electronics to reboot.
+            screen, the supply voltage dipped far enough for the electronics to reboot. To bring a machine back after that kind of shutdown, see <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a>.
           </p>
           <p>
             <strong>When it happens.</strong> Then match the timing:
@@ -62,7 +62,7 @@ export default {
           <p>
             Write the pattern down, including any error code, before you unplug anything — many
             codes clear on a power cycle and you will want them later. Then work through the
-            sections below in order, because they run from free to expensive.
+            sections below in order, because they run from free to expensive. If the console showed a code, our guide to <a href="/treadmill-error-codes/" class="text-[#0F62FE] font-medium">treadmill error codes</a> explains what the common ones mean.
           </p>`,
     },
     {
@@ -390,7 +390,7 @@ export default {
       html: `          <p>
             The motor controller board — the electronics under the motor hood that turn the
             console's instructions into motor power — is the most expensive common answer, and it
-            should be the last one you reach. It earns that place by elimination.
+            should be the last one you reach. It earns that place by elimination. When you do reach it, our guide to the <a href="/treadmill-motor-control-board/" class="text-[#0F62FE] font-medium">treadmill motor control board</a> covers the warning signs and what you can safely check.
           </p>
           <p>
             It becomes the likely suspect when the machine is on a clean, direct supply, the safety

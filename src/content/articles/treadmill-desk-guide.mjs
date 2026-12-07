@@ -7,9 +7,9 @@ export default {
   kicker: 'Training',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['How to Use a', 'Treadmill Desk'],
   standfirst:
@@ -138,7 +138,7 @@ export default {
       html: `          <p>
             The most common way people abandon a treadmill desk is by walking for four hours on
             day one. Calves, arches and the soles of the feet are not used to hours of continuous
-            walking, and a week of soreness ends the habit before it forms.
+            walking, and a week of soreness ends the habit before it forms. Our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a> covers how to build up instead.
           </p>
           <p>
             <strong>A sensible progression, as a starting point:</strong>
@@ -270,7 +270,7 @@ export default {
       html: `          <p>
             Most treadmill desks are a walking pad under an electric sit-stand desk. Before
             pairing them, check four things; our
-            <a href="/best-treadmill-desks/" class="text-[#0F62FE] font-medium">best treadmill desks</a> applies them to current desks.
+            <a href="/best-treadmill-desks/" class="text-[#0F62FE] font-medium">best treadmill desks</a> applies them to current desks. For machines that combine the pad and the desk in one, see our guide to the <a href="/best-walking-pads-with-desk/" class="text-[#0F62FE] font-medium">best walking pads with desk</a>.
           </p>
           <ul>
             <li><strong>Height range.</strong> The desk must reach your standing elbow height plus

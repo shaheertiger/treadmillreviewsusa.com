@@ -69,7 +69,7 @@ export default {
             If you own a ProForm, start with our
             <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm treadmill troubleshooting</a>
             guide, which covers the safety key, the reset switch and the console faults that come before any
-            motor test. Stop using any treadmill that smells of hot plastic, sparks, or keeps tripping a breaker.
+            motor test. Stop using any treadmill that smells of hot plastic, sparks, or keeps tripping a breaker. Our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">resetting a ProForm treadmill</a> covers the reset steps worth ruling out on a ProForm before blaming the motor.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

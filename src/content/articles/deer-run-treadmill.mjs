@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-20',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Deer Run Walking Pad and Treadmill', 'Reviews: Is DeerRun Legit?'],
   standfirst:
@@ -36,7 +36,7 @@ export default {
             with no breakdown by part, and its “60-day risk-free trial” is narrower than it sounds.</strong>
             Buy one only if the price is low enough that you would not mind if the claims turn out
             optimistic, and only after you have read the return terms for the exact product page you
-            are buying from.
+            are buying from. For current model prices, see our guide to <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">how much a DeerRun walking pad costs</a>.
           </p>
           <p>
             The range is wide. At one end are under-desk pads such as the Q2 Urban, which DeerRun lists
@@ -296,7 +296,7 @@ export default {
             does not explain how to make a claim, whether parts or labour are included, or who pays to
             ship a faulty machine. One sentence also says the warranty “includes quality defects found
             after receiving the product without use”, which can be read as limiting cover to faults found
-            before you use it. We doubt that is the intent, but it is what the page says.
+            before you use it. We doubt that is the intent, but it is what the page says. If your pad has a fault, our <a href="/deerrun-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">DeerRun walking pad troubleshooting</a> guide covers the checks to try before you claim.
           </p>
           <p>
             DeerRun’s warranty used to be longer. A 2023 press release promised a two-year warranty, and

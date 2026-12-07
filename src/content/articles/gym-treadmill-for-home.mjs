@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['A Gym Treadmill', 'for Your Home'],
   standfirst:
@@ -230,7 +230,7 @@ export default {
             Many commercial consoles record hours or distance in a service menu; ask the seller for
             the figure and how it was obtained. Our
             <a href="/used-treadmill-buying-checklist/" class="text-[#0F62FE] font-medium">used treadmill checklist</a>
-            covers the inspection to do in person.
+            covers the inspection to do in person. For what the belt dimensions on a club machine mean, see our guide to <a href="/commercial-treadmill-belt-size/" class="text-[#0F62FE] font-medium">commercial treadmill belt size</a>.
           </p>
           <p>
             <strong>No warranty, usually.</strong> Manufacturer warranties are typically

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-05',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Treadmill Parts:', 'Where to Buy the Right One'],
   standfirst:
@@ -101,7 +101,7 @@ export default {
             and glazes over time. A slipping drive belt feels like the walking belt hesitating under each
             footstrike. It is cheap and, on most machines, reachable under the motor hood; our
             <a href="/treadmill-drive-belt/" class="text-[#0F62FE] font-medium">drive belt guide</a>
-            explains how to tell the two belts’ faults apart.
+            explains how to tell the two belts’ faults apart. For prices, see our guide to <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill drive belt replacement cost</a>.
           </p>
           <p>
             <strong>Motor brushes.</strong> Brushed DC motors, common in home treadmills, have carbon brushes
@@ -113,7 +113,7 @@ export default {
           <p>
             <strong>The motor control board.</strong> The board that drives the motor is the most common
             expensive failure. It is often a casualty of a strained motor, a power surge or a belt left
-            unlubricated, so replacing the board without fixing the cause can mean buying another.
+            unlubricated, so replacing the board without fixing the cause can mean buying another. Before you order one, our <a href="/treadmill-motor-control-board/" class="text-[#0F62FE] font-medium">motor control board guide</a> sets out how to tell whether the board is really the fault.
           </p>
           <p>
             <strong>The drive motor.</strong> Motors usually outlast the rest of a home treadmill, but not
@@ -128,7 +128,7 @@ export default {
             <a href="/treadmill-speed-sensor/" class="text-[#0F62FE] font-medium">speed sensor</a>, the
             <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium">safety key</a>
             and the <a href="/treadmill-console-not-working/" class="text-[#0F62FE] font-medium">console</a>
-            help you rule out the cheap fixes first.
+            help you rule out the cheap fixes first. ProForm owners can also try the steps in our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">how to reset a ProForm treadmill</a> before ordering anything.
           </p>
           <p>
             Also on the list: rollers and their bearings (a rhythmic noise that rises with speed), incline

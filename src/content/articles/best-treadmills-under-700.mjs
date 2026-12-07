@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Treadmills by Budget', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-24',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Best Treadmills Under $700', '12% Incline or More, and 12 mph'],
   standfirst:
@@ -44,7 +44,7 @@ export default {
             55-inch deck for about $627; buy the WELLFIT 15% heavy-duty treadmill if anyone in the house
             weighs more than 300 lb.</strong> The ORASANT 18-inch model is the cheapest way to get 12 mph and
             20% incline in one machine, at about $510, and the <a href="/schwinn-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Schwinn 810</a> is the pick for the longest motor
-            warranty, at the cost of a 10 mph top speed.
+            warranty, at the cost of a 10 mph top speed. For the rest of the brand’s range, see <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a WELLFIT treadmill costs</a>.
           </p>
           <ul>
             <li><strong>12% incline or more at 12 mph:</strong> Sunny SF-T723016 (12%), Aeriflo X-T510A (20%) and ORASANT (20%), per each listing.</li>
@@ -149,7 +149,7 @@ export default {
             more: the Sunny SF-T723016 at 12%, and the Aeriflo X-T510A and ORASANT at 20%. That combination was
             hard to find under $700 even a couple of years ago, and it is still uncommon among established brands
             at this price. Most of the big-name treadmills under $700, including the ProForm and NordicTrack models
-            on our other budget pages, stop at 10 mph and 10 or 12% incline.
+            on our other budget pages, stop at 10 mph and 10 or 12% incline. If you are unsure what that top setting feels like, our guide to <a href="/what-is-10-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">10 incline on a treadmill</a> explains it.
           </p>
           <h3>What 12% incline means in practice</h3>
           <p>
@@ -202,7 +202,7 @@ export default {
             jump from $600 to $700 rarely buys a heavier deck or a longer warranty from the same brand. What it buys
             on Amazon is speed and incline range: 12 mph instead of 10, and 15 or 20% incline instead of 10 or 12.
             It also widens the choice of 20-inch belts and 55-inch decks, which at $600 are found mainly on the
-            better-known brands.
+            better-known brands. Our roundup of the <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch wide treadmills</a> compares machines with that belt width.
           </p>
           <p>
             Where $700 still falls short is the deck and motor for serious running. The usual guidance for
@@ -272,7 +272,7 @@ export default {
             when you tire. The ORASANT is narrower at 18 inches, still enough for most walkers. Length runs from
             51 inches on the ORASANT to 55 inches on the Aeriflo, WELLFIT and Schwinn, with the Sunny in between at
             53 inches. For brisk walking and easy jogging, 51 to 55 inches suits most adults. Taller users and anyone
-            planning faster running should favour the 55-inch decks.
+            planning faster running should favour the 55-inch decks. For the typical figures across all types, see <a href="/average-treadmill-belt-size/" class="text-[#0F62FE] font-medium">average treadmill belt size</a>.
           </p>
           <p>
             Incline adds a twist. On a steep grade most people shorten their stride and lean forward, so deck length

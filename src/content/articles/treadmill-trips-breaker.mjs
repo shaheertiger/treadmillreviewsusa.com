@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Treadmill Tripping', 'the Breaker?'],
   standfirst:
@@ -51,7 +51,7 @@ export default {
             drawing too much current, which usually traces back to friction rather than to your
             house wiring. Our guide to a
             <a href="/treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">treadmill that won't turn on</a>
-            shows where that reset usually lives.
+            shows where that reset usually lives. Our guide on <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a> covers breaker resets alongside the other kinds.
           </p>
           <p>
             If none of them tripped and the machine simply stopped, you are looking at a different
@@ -134,7 +134,7 @@ export default {
             fine and the original circuit is the issue: it is shared with too much, or the outlet
             or wiring has a problem. Find out what else is on it. Turning breakers off one at a
             time and seeing which outlets and lights go dead is a reasonable way for a homeowner to
-            map circuits; working inside the panel is not.
+            map circuits; working inside the panel is not. Our guide to <a href="/treadmill-outlet-requirements/" class="text-[#0F62FE] font-medium">treadmill outlet requirements</a> explains what circuit a treadmill should be on.
           </p>
           <p>
             <strong>If it trips on the other circuit too</strong>, the fault travels with the
@@ -235,7 +235,7 @@ export default {
             certain older AFCI breakers have been known to react to motor loads. Newer designs are
             generally better at distinguishing the two. But a loose outlet, a cord crushed under the
             frame or a burned inlet produces real arcing, and an AFCI trip is your cue to inspect
-            the cord and outlet first. Persistent AFCI trips are a question for an electrician.
+            the cord and outlet first. Persistent AFCI trips are a question for an electrician. If a trip comes with a shock, our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a> sets out the warning signs.
           </p>`,
     },
     {

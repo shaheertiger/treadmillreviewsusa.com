@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Recumbent Bikes',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['Best Recumbent Bikes', 'for Home'],
   standfirst:
@@ -368,7 +368,7 @@ export default {
             <strong>Backs.</strong> The backrest takes load off the lower back, which is why people with
             back pain often prefer a recumbent to an upright. A backrest that is too upright or too
             reclined for you can still be uncomfortable, and nothing about a bike treats back pain. A
-            physiotherapist is the right person to ask which position suits you.
+            physiotherapist is the right person to ask which position suits you. If walking is the option you are considering instead, see <a href="/treadmill-walking-for-back-pain/" class="text-[#0F62FE] font-medium">treadmill walking for back pain</a>.
           </p>
           <p>
             <strong>What a recumbent does not do.</strong> It provides little of the weight-bearing load

@@ -132,7 +132,7 @@ export default {
             The table puts the five figures that decide a basic walking treadmill side by side. Motor figures are as
             the listing or maker states them; most are peak or "max" ratings rather than continuous-duty ratings,
             which the next section explains. Incline is shown as the maker gives it: some state a percentage, some
-            only a number of levels.
+            only a number of levels. For what those settings mean, see our guide to <a href="/what-does-incline-mean-on-a-treadmill/" class="text-[#0F62FE] font-medium">treadmill incline</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -227,7 +227,7 @@ export default {
       html: `          <p>
             Belt size is where basic treadmills differ most, and where a cheap machine is most likely to disappoint.
             The picks run from 16 by 50 inches (the two XTERRAs and the Sunny 12%) to 20 by 55 inches (the WELLFIT
-            and the SOLE F50).
+            and the SOLE F50). Our guide to <a href="/average-treadmill-belt-size/" class="text-[#0F62FE] font-medium">the average treadmill belt size</a> puts these figures in context.
           </p>
           <p>
             Our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a>

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills With Kinomap',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-20',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['Best Treadmills', 'With Kinomap'],
   standfirst:
@@ -42,7 +42,7 @@ export default {
             treadmill if you want powered incline for under $450; buy the WELLFIT 12% walking pad if you
             mainly walk and want something that slides under a bed.</strong> The other three answer
             narrower needs: decline and a deck that folds itself, long handrails for balance, and a
-            compact walker with a full-length rail.
+            compact walker with a full-length rail. Our breakdown of <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">WELLFIT treadmill prices</a> puts that pad alongside the brand’s other models.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
@@ -160,7 +160,7 @@ export default {
             most modern training apps read. Among our picks, the <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>LifeSmart</a>, Ksports 16.5-inch, Aeriflo and
             WELLFIT have powered incline, so they are the ones where automatic incline is possible; the
             Ksports Rehab and SereneLife have manual incline, so the app can only follow your pace. Our guide to
-            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers both Ksports models and the rest of the brand's range. <a href="/serenelife-treadmills/" class="text-[#0F62FE] font-medium">SereneLife’s treadmills</a> are compact walkers rather than running machines, and most are rated to about 265 lb. Our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> sets the AT1 Pro against the rest of LifeSmart’s range.
+            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers both Ksports models and the rest of the brand's range. <a href="/serenelife-treadmills/" class="text-[#0F62FE] font-medium">SereneLife’s treadmills</a> are compact walkers rather than running machines, and most are rated to about 265 lb. Our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> sets the AT1 Pro against the rest of LifeSmart’s range. For the machine itself, see our <a href="/lifesmart-at1-pro-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart AT1 Pro treadmill review</a>.
           </p>
           <p>
             A connection that drops during a workout is usually a phone or tablet problem rather than a

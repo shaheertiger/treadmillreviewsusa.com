@@ -366,7 +366,7 @@ export default {
             Repeat the test every four to eight weeks, not every week. Fitness changes slowly, and
             a weekly all-out mile mostly measures how tired you are. If you have a heart condition,
             high blood pressure or another condition that affects exercise, ask your doctor whether
-            an all-out effort is appropriate before you try one.
+            an all-out effort is appropriate before you try one. Our guide to <a href="/treadmill-walking-for-high-blood-pressure/" class="text-[#0F62FE] font-medium">treadmill walking for high blood pressure</a> covers walking pace and session length for that situation.
           </p>`,
     },
     {

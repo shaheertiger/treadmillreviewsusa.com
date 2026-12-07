@@ -305,7 +305,7 @@ export default {
             resistance for electric current, reducing the risk of electric shock", and that the
             plug "must be plugged into an appropriate outlet that is properly installed and
             grounded in accordance with all local codes and ordinances." Peloton's spec page
-            warns that "if the circuit is not properly grounded there is a risk of electric shock."
+            warns that "if the circuit is not properly grounded there is a risk of electric shock." If you have already felt a shock, our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">electric shock vs static on a treadmill</a> explains how to tell which it was. Our guide on <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a> explains how to check that it is.
           </p>
           <p>
             A treadmill is a large metal frame that you stand on, often barefoot or sweating,

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.5k',
   h1: ['Treadmill', 'Drive Belt'],
   standfirst:
@@ -34,7 +34,7 @@ export default {
             from a pulley on the motor to a pulley on the end of the front roller.</strong> When the
             motor turns, the drive belt turns the front roller, and the front roller drives the
             running belt by friction. On most home treadmills it is a ribbed belt with several small
-            V-shaped ribs along its inner face; some machines use a toothed belt instead. The front roller is a separate part, and our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide explains why it usually costs more than the rear one.
+            V-shaped ribs along its inner face; some machines use a toothed belt instead. The front roller is a separate part, and our <a href="/treadmill-roller-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill roller replacement cost</a> guide explains why it usually costs more than the rear one. For what the drive belt itself costs, see <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill drive belt replacement cost</a>.
           </p>
           <p>
             A slipping drive belt typically shows up as <strong>a running belt that hesitates, jerks

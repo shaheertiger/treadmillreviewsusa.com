@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['Buying a Wayfair Treadmill:', 'What You Are Actually Buying'],
   standfirst:
@@ -122,7 +122,7 @@ export default {
             brands that also sell on Amazon and elsewhere, mostly walking pads and budget folding
             treadmills. These are the most useful Wayfair listings for comparison shopping, because
             you can search the same name and model on other sites and on the brand’s own website.
-            Whether the figures agree across those places is the main test of whether to trust them.
+            Whether the figures agree across those places is the main test of whether to trust them. For one of those names, our guide to <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">UMAY treadmill prices</a> compares the brand’s store with Amazon.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Established fitness brands</h3>
           <p>

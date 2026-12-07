@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   h1: ['How Much Does', 'a Walking Pad Cost?'],
   standfirst: `Most walking pads cost between about $130 and $450, and pads with incline, a handrail or a fold-up running mode stretch the range to roughly $800. Here is what each type costs today, what the extra money buys, and what you will spend after checkout.`,
   ctas: [
@@ -64,7 +64,7 @@ export default {
             for every number on this page. If you are still deciding between a pad and a full-size
             machine, our guide to
             <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a treadmill costs</a>
-            covers every tier above this one, from budget folding treadmills to gym machines.
+            covers every tier above this one, from budget folding treadmills to gym machines. For one budget brand’s prices in detail, see <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a UMAY treadmill costs</a>.
           </p>`,
     },
     {
@@ -75,7 +75,7 @@ export default {
             original, but most brands also sell pads with a powered incline, pads with a removable
             or folding handrail, and 2-in-1 pads that raise a front bar to unlock a faster running
             mode. Each type has its own price band, and the bands overlap more than you might
-            expect: a pad with incline can cost less than a premium flat pad.
+            expect: a pad with incline can cost less than a premium flat pad. If you own one, our guide to a <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a> covers common faults.
           </p>
           <p>
             The table gives typical US ranges for new pads, with example listings from the makers'
@@ -185,7 +185,7 @@ export default {
             <strong>Warranty.</strong> This is where walking pads differ least. WalkingPad's US
             store advertises a one-year warranty with an optional extension, and UREVO's Strol 2E page
             describes a one-year warranty (checked November 2026). Spending more rarely buys longer
-            cover, which is one reason the cost-per-year arithmetic below matters.
+            cover, which is one reason the cost-per-year arithmetic below matters. Where longer cover is offered, our guide to the <a href="/best-walking-pads-with-long-warranty/" class="text-[#0F62FE] font-medium">best walking pads with a long warranty</a> lists the pads that state it.
           </p>`,
     },
     {
@@ -216,7 +216,7 @@ export default {
             to walk while you work, the desk is the hidden cost that can outweigh the pad. WalkingPad's
             own bundles show the scale: the C2 alone was $399, while the C2 with a four-leg standing
             desk was $528 and with its Pro standing desk $568 (checked November 2026). That puts the
-            desk at roughly $130 to $170 in a bundle; standalone electric desks often cost more.
+            desk at roughly $130 to $170 in a bundle; standalone electric desks often cost more. Our list of the <a href="/best-walking-pads-with-desk/" class="text-[#0F62FE] font-medium">best walking pads with a desk</a> compares the all-in-one options.
           </p>
           <p>
             <strong>A handrail, if you add one later.</strong> Some brands sell handrails as an
@@ -230,12 +230,12 @@ export default {
             remote at $49.99 and a safety key at $9.99 (checked November 2026). Extended warranties are
             offered by some stores at checkout; on a pad with a one-year warranty they can be worth
             reading, but check what they exclude, since motor and <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="text-[#0F62FE] font-medium" data-autolink>belt wear</a> from heavy daily use is
-            the failure you most want covered.
+            the failure you most want covered. For the cost of one common repair, see <a href="/walking-pad-belt-replacement-cost/" class="text-[#0F62FE] font-medium">walking pad belt replacement cost</a>.
           </p>
           <p>
             <strong>Electricity: a few dollars a month.</strong> A walking pad draws a few hundred
             watts while running. Even at several hours a day, that comes to a few dollars a month for
-            most households, and less for occasional walkers.
+            most households, and less for occasional walkers. Our guide to <a href="/how-much-electricity-does-a-walking-pad-use/" class="text-[#0F62FE] font-medium">how much electricity a walking pad uses</a> works through the figures.
           </p>
           <p>
             Added up, a mat and a bottle of lubricant come to roughly $55 to $90 in the first year. With a standing desk, the total can double the price of a budget pad.

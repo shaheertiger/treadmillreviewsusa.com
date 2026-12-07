@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmill Desks',
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Best Treadmill Desks', 'Sets and Desks for a Pad'],
   standfirst:
@@ -142,7 +142,7 @@ export default {
             integrated set is simpler, and a separate desk and pad is more flexible. Either way, do
             not plan on a full-size running treadmill under a desk. Its deck sits much higher than a
             pad's, its console and handrails get in the way of the desktop, and most standing desks
-            cannot rise far enough to clear it.
+            cannot rise far enough to clear it. If you would rather have the pad and a work surface in one product, our pick of the <a href="/best-walking-pads-with-desk/" class="text-[#0F62FE] font-medium">best walking pads with a desk</a> compares 3-in-1 options.
           </p>`,
     },
     {
@@ -259,7 +259,7 @@ export default {
             is why office treadmills such as the Unsit top out at 2 mph and why the top speed of a
             walking pad matters less than its <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium" data-autolink>belt length</a> and quietness at low speed. If you want
             brisk walking or incline sessions outside work hours as well, a pad that reaches 4 mph,
-            like the one in the UPLIFT set, gives you both.
+            like the one in the UPLIFT set, gives you both. Our guide to <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a> covers choosing a working pace.
           </p>`,
     },
     {

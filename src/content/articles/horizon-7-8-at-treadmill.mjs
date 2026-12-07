@@ -5,10 +5,10 @@ export default {
     'The Horizon Fitness 7.8 AT Studio Series treadmill checked against Horizon’s listing and two independent reviews: 22 x 60 in. deck, 15% incline, 375 lb, 5-year parts. Plus 7.8 AT vs 7.4 AT.',
   crumbLabel: 'Horizon 7.8 AT Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Horizon Fitness 7.8 AT', 'Treadmill Review'],
   standfirst:
@@ -195,7 +195,7 @@ export default {
             4.0 CHP. BarBend says outright that Horizon does not list the motor size and that its
             4.0 CHP comes from its own research, alongside 3.0 CHP for the 7.0 AT and 3.5 CHP for the
             7.4 AT. A figure nobody can trace to the manufacturer is not one we print as a
-            specification.
+            specification. For other machines in this motor class, see our list of the <a href="/best-4-hp-treadmills/" class="text-[#0F62FE] font-medium">best 4 HP treadmills</a>.
           </p>
           <p>
             That matters less than it sounds. A horsepower figure is only comparable between brands

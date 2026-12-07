@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '2.6k',
   h1: ['Treadmill Safety Key', 'Not Working or Lost?'],
   standfirst:
@@ -47,7 +47,7 @@ export default {
             If you have lost the key altogether, the answer is to order the correct replacement for
             your model, not to improvise one. And whatever the cause, the one shortcut to avoid is
             bypassing the switch. The treadmill is refusing to run because it cannot confirm that
-            its emergency stop is in place, and that is a refusal worth respecting.
+            its emergency stop is in place, and that is a refusal worth respecting. If the key is missing rather than faulty, our guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a> sets out what to do next.
           </p>`,
     },
     {
@@ -183,7 +183,7 @@ export default {
           <p>
             The best test is a known-good key for the same model. If that works and yours does not,
             you have your answer, and a replacement key is inexpensive and usually available for
-            mainstream models for years after they are discontinued. Even a long-discontinued model such as the <a href="/livestrong-treadmill/" class="text-[#0F62FE] font-medium">LIVESTRONG LS10.0T</a> still has parts listed, from a $125 walking belt to a $534 motor.
+            mainstream models for years after they are discontinued. Even a long-discontinued model such as the <a href="/livestrong-treadmill/" class="text-[#0F62FE] font-medium">LIVESTRONG LS10.0T</a> still has parts listed, from a $125 walking belt to a $534 motor. For that model’s other faults, see our <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill troubleshooting</a> guide. Our <a href="/livestrong-ls10-0t-treadmill/" class="text-[#0F62FE] font-medium">LIVESTRONG LS10.0T guide</a> covers that machine in more detail.
           </p>`,
     },
     {

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills for Short People',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-24',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Best Treadmills for Short People', 'Low Step-Up, Easy Reach'],
   standfirst:
@@ -177,7 +177,7 @@ export default {
             <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a>
             puts the lines at about 48 by 18 inches for walking if you are under 5 foot 3, 50 to 55 by 18
             inches for walking up to 5 foot 10, and 55 by 20 inches for jogging under 5 foot 10. Only
-            runners, at speed, need 60 inches regardless of height.
+            runners, at speed, need 60 inches regardless of height. Our guide to <a href="/average-treadmill-belt-size/" class="text-[#0F62FE] font-medium">the average treadmill belt size</a> shows what most machines offer.
           </p>
           <p>
             That has two practical consequences. First, you can save money: a 55-inch deck is usually
@@ -190,7 +190,7 @@ export default {
             Width is a separate question. A 20-inch belt gives room for arm swing and a little drift; 18 inches
             is enough for most smaller adults at walking pace. None of the picks with a stated width is under
             20 inches. If you run fast intervals, the Horizon T202’s <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch deck</a> gives the most room for a
-            lengthened stride at speed.
+            lengthened stride at speed. Our list of <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">20-inch wide treadmills</a> widens the choice at that belt size.
           </p>`,
     },
     {

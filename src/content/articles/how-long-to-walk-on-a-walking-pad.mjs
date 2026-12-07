@@ -305,7 +305,7 @@ export default {
             30-minute walk, so keep a rough log of hours and follow the schedule in our
             <a href="/how-to-lubricate-a-walking-pad/" class="${a}">walking pad lubrication guide</a>.
             A dry belt makes the motor work harder and run hotter, which is one of the commonest
-            reasons a pad starts stopping early.
+            reasons a pad starts stopping early. Regular cleaning helps too; see <a href="/how-to-clean-a-walking-pad/" class="text-[#0F62FE] font-medium">how to clean a walking pad</a>.
           </p>`,
     },
     {

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-06',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Best Treadmill Replacement Belts', 'and How to Match One'],
   standfirst:
@@ -46,7 +46,7 @@ export default {
             find and check the right one. If you have not yet decided whether the belt is the
             problem, our guide to
             <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="text-[#0F62FE] font-medium">how often a treadmill belt should be replaced</a>
-            covers the signs that one is worn out.
+            covers the signs that one is worn out. Walking pad owners can turn to our guide to <a href="/walking-pad-belt-replacement-cost/" class="text-[#0F62FE] font-medium">walking pad belt replacement cost</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead><tr>
@@ -314,7 +314,7 @@ export default {
           <p>
             If the belt is frayed at the edges, torn at the seam, glazed and slippery on top, or
             worn through to the fabric underneath, it is due. If it is merely off-centre or loose,
-            it is probably not, and an adjustment will do.
+            it is probably not, and an adjustment will do. To judge damaged edges before buying, read our guide to <a href="/treadmill-belt-fraying/" class="text-[#0F62FE] font-medium">treadmill belt fraying</a>.
           </p>`,
     },
     {

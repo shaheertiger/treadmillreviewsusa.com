@@ -6,9 +6,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['The Treadmill With the Highest Incline', 'Every Grade From 40% Down to 15%'],
   standfirst:
@@ -189,7 +189,7 @@ export default {
           <p>
             One more thing to settle before you compare numbers: treadmill incline is a percentage,
             not an angle. A machine sold as "15 incline" is 15 per cent, which is 8.5 degrees. A true
-            15 degree incline treadmill needs about 26.8 per cent, which only incline trainers reach.
+            15 degree incline treadmill needs about 26.8 per cent, which only incline trainers reach. For every percentage converted to degrees, see our <a href="/treadmill-incline-chart/" class="text-[#0F62FE] font-medium">treadmill incline chart</a>.
           </p>`,
     },
     {
@@ -306,7 +306,7 @@ export default {
             check whether a listing says per cent before you compare it with anything else. Our guide
             to <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">treadmill incline percent vs degrees</a>
             has the full chart, the shortcut (divide by 1.75 below about 20%) and why treadmills use
-            percent in the first place.
+            percent in the first place. Our guide to <a href="/what-is-15-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 15 incline is on a treadmill</a> explains the most common maximum. For one common setting in depth, read <a href="/what-is-10-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 10 incline on a treadmill means</a>.
           </p>`,
     },
     {

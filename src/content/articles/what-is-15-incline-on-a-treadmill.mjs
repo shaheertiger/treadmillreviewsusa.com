@@ -38,7 +38,7 @@ export default {
       html: `          <p>
             <strong>A 15 incline on a treadmill is a 15% grade: 15 feet of rise for every 100 feet
             of horizontal distance, which is an angle of 8.53 degrees.</strong> It is the maximum
-            setting on many home treadmills and a hard, sustained hill for walking.
+            setting on many home treadmills and a hard, sustained hill for walking. For other settings, see the <a href="/treadmill-incline-chart/" class="text-[#0F62FE] font-medium">treadmill incline chart</a>.
           </p>
           <ul>
             <li><strong>In degrees:</strong> 15% is 8.53 degrees (the inverse tangent of 0.15). A

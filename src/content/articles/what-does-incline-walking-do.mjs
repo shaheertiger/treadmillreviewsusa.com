@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['What Does Incline', 'Walking Do?'],
   standfirst:
@@ -319,7 +319,7 @@ export default {
           <p>
             Finally, because incline walking can raise heart rate considerably, anyone with a heart
             or lung condition, high blood pressure or other medical concern should ask a doctor
-            what intensity is appropriate before attempting steep grades.
+            what intensity is appropriate before attempting steep grades. Our page on <a href="/treadmill-walking-for-high-blood-pressure/" class="text-[#0F62FE] font-medium">treadmill walking with high blood pressure</a> looks at that question in more detail.
           </p>`,
     },
     {

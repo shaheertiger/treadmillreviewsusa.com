@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Marathon Training on a Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Marathon Training', 'on a Treadmill'],
   standfirst:
@@ -105,7 +105,7 @@ export default {
             are not. Give each block a slightly different setting — a small change in incline
             between 0 and 2%, or a short stretch at marathon pace — so that something changes every
             few miles. Many runners find a long run passes faster with a small variation every mile
-            than as one unchanging effort.
+            than as one unchanging effort. Our guide to <a href="/what-incline-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline to run at on a treadmill</a> sets out typical grades by run type.
           </p>
           <p>
             <strong>Plan the entertainment.</strong> A film or a long series of episodes is the
@@ -298,7 +298,7 @@ export default {
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
             suggests roughly 3.5 to 4.0 CHP for daily running, with more headroom for <a href="/best-treadmills-for-heavy-runners/" class="text-[#0F62FE] font-medium" data-autolink>heavier
             runners</a>. A machine that is adequate for three 30-minute jogs a week can be working at
-            the edge of its rating for two hours straight. Our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> shows how few listings say which rating they quote.
+            the edge of its rating for two hours straight. Our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> shows how few listings say which rating they quote. For long sessions, our picks of the <a href="/best-4-hp-treadmills/" class="text-[#0F62FE] font-medium">best 4 HP treadmills</a> check which rating each listing quotes.
           </p>
           <p>
             <strong>Heat builds with duration.</strong> Most home motors shed heat comfortably for

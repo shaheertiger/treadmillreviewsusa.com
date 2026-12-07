@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Treadmill Belt Jerking,', 'Stuttering or Surging?'],
   standfirst:
@@ -242,7 +242,7 @@ export default {
             roller. When it is worn, glazed or loose, it slips under the extra load of acceleration
             and then grips again, which you feel as a jerk and often hear as a brief squeal from the
             front of the machine. A damaged section on the drive belt can also produce a pulse once
-            per drive-belt revolution.
+            per drive-belt revolution. For what a replacement costs, read <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill drive belt replacement cost</a>.
           </p>
           <p>
             The important point is that the rear adjustment bolts do not touch the drive belt at

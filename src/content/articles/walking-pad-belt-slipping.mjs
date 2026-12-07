@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-23',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Walking Pad Belt Slipping or Off-Center?', 'How to Fix It'],
   standfirst:
@@ -112,7 +112,7 @@ export default {
             When the lubricant between them wears thin, friction rises. Under a foot, that friction holds the belt back while
             the rear roller keeps turning, which feels exactly like a loose belt. Tightening it at this point increases the
             pressure on the rollers and their bearings and adds more load for a small motor that was already struggling.
-            That is why the order is always lubrication first.
+            That is why the order is always lubrication first. If the belt itself turns out to be worn, see our guide to <a href="/walking-pad-belt-replacement-cost/" class="text-[#0F62FE] font-medium">walking pad belt replacement cost</a>.
           </p>
           <p>
             Signs that dryness is the cause rather than tension:
@@ -250,7 +250,7 @@ export default {
       html: `          <p>
             Some walking pads are marketed with an auto-centering, self-aligning or anti-deviation belt, and some with a
             maintenance-free or pre-lubricated deck. These are real design features, but read them as &ldquo;needs
-            adjusting less often&rdquo;, not &ldquo;never needs adjusting&rdquo;.
+            adjusting less often&rdquo;, not &ldquo;never needs adjusting&rdquo;. Cleaning is part of the same routine; see <a href="/how-to-clean-a-walking-pad/" class="text-[#0F62FE] font-medium">how to clean a walking pad</a>.
           </p>
           <ul>
             <li><strong>Auto-centering</strong> generally relies on the shape of the rollers or guides at the belt edges to

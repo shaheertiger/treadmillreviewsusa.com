@@ -40,7 +40,7 @@ export default {
             <strong>A walking pad at a given speed is roughly the same exercise as a flat outdoor
             walk at that speed, but most pad walking happens at 1 to 2 mph, which is light
             activity, while most outdoor walking for exercise happens at 3 mph or faster, which is
-            moderate.</strong> The machine is not the problem; the speed people choose on it is.
+            moderate.</strong> The machine is not the problem; the speed people choose on it is. Our guide on <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a> suggests how to build up.
           </p>
           <ul>
             <li><strong>Calories:</strong> the 2024 Compendium of Physical Activities lists
@@ -110,7 +110,7 @@ export default {
             30 minutes outside at the same average speed usually includes short harder spells. The
             Compendium reflects this in its outdoor entries: walking on a grass track is listed at
             4.8 METs, and climbing hills with no load at a 1 to 5% grade and a moderate-to-brisk
-            pace at 5.3 METs, both well above the 3.8 METs of a level walk at about 3 mph.
+            pace at 5.3 METs, both well above the 3.8 METs of a level walk at about 3 mph. For how that pace compares with typical walkers, see our guide to <a href="/average-walking-speed-on-a-treadmill/" class="text-[#0F62FE] font-medium">average walking speed on a treadmill</a>.
           </p>
           <p>
             The other way a pad walk becomes easier is speed. A walking pad is built for slow,

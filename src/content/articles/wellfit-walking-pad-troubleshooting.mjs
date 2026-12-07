@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-03',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['WELLFIT Walking Pad Troubleshooting:', 'Safety Key, Remote, Error Codes and Belt'],
   standfirst:
@@ -51,7 +51,7 @@ export default {
             <strong>Press the safety key fully onto the yellow magnetic area under the console, switch the pad on
             at its power switch, put two fresh AAA batteries in the remote and re-pair it with the key out, and
             plug the pad into a grounded wall outlet on its own circuit.</strong> That clears most WELLFIT <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking
-            pads</a> that will not start. If it does not, match your symptom below.
+            pads</a> that will not start. If it does not, match your symptom below. If you are weighing repair against replacement, our guide to <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">what a WELLFIT treadmill costs</a> lists the current prices.
           </p>
           <ul>
             <li><strong>E07 on the display:</strong> the safety key is not in place. Reseat it; if E07 stays with the key seated, the key or its sensor may be faulty.</li>
@@ -191,7 +191,7 @@ export default {
             2026, with versions for the TM007, TM029 Pro, TM029 FOLD, TM015 and TM032. Our guide to a
             ${A('/treadmill-safety-key-not-working/', 'treadmill safety key that is not working')} explains how to tell a
             dead key from a dead sensor, and our ${A('/best-treadmill-safety-keys/', 'safety key guide')} covers
-            universal magnetic keys if you lose the original.
+            universal magnetic keys if you lose the original. For the steps to take once a key has gone missing, see <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a>.
           </p>
           <p>
             One habit worth adopting: at a standing desk, the key cord can catch on a chair arm or drawer and pull
@@ -345,7 +345,7 @@ export default {
             press and hold the controller button until the incline motor starts, then release it and wait for a full
             incline cycle. If the incline is stuck, it says to check the incline motor VR wire, and, if still stuck,
             to remove the motor, complete calibration and reset it manually. That last step is one to do with WELLFIT
-            on the phone, not alone.
+            on the phone, not alone. For other brands, see our guide to a <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a>.
           </p>
           <h3 class="${h3}">The codes that need WELLFIT</h3>
           <p>
@@ -469,7 +469,7 @@ export default {
           <p>
             Keep an eye on the belt edges. WELLFIT&rsquo;s warranty policy lists belts under normal wear and tear,
             which it does not cover, and puts the running deck under &ldquo;other parts and components&rdquo;, so a belt
-            frayed by weeks of drifting is likely to be your cost. A quick weekly look is cheaper.
+            frayed by weeks of drifting is likely to be your cost. A quick weekly look is cheaper. If it does come to a new belt, our guide to <a href="/walking-pad-belt-replacement-cost/" class="text-[#0F62FE] font-medium">walking pad belt replacement cost</a> explains the options.
           </p>`,
     },
     {
@@ -499,7 +499,7 @@ export default {
             again (every 1 month for light and heavy users, every 3 months for medium). Where the numbers disagree, use
             the manual&rsquo;s own hand check below to decide, and err towards the smaller amount: both manuals say
             excessive lubrication is not recommended. Desk walkers rack up hours fast; an hour every weekday is 5
-            hours a week, which puts you in the medium-to-heavy band.
+            hours a week, which puts you in the medium-to-heavy band. For how long to walk in the first place, see <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a>.
           </p>
           <h3 class="${h3}">How to tell whether it needs oil</h3>
           <p>

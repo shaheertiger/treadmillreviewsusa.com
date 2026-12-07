@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Treadmill Calibration:', 'The Machine, the Watch and Which to Trust'],
   standfirst:
@@ -236,7 +236,7 @@ export default {
             knowing. Then check at a middle setting and at the top. A console that reads correctly
             at zero and increasingly wrong higher up usually has a learned-limits problem; one that
             is offset by the same amount everywhere may just have a floor that is not level under
-            the treadmill.
+            the treadmill. If you own a ProForm, our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline that will not calibrate</a> goes through its consoles one by one.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Correcting it</h3>
           <p>

@@ -46,7 +46,7 @@ export default {
             position, and reinsert the key.</strong> If the machine is dead and the power switch is
             sticking out, it has tripped: ProForm's manuals say to wait five minutes and then press it
             back in. That switch is the reset button on current <a href="/proform-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>ProForm treadmills</a>, which is why many
-            owners go looking for a separate button and cannot find one.
+            owners go looking for a separate button and cannot find one. If yours is an older XP, Crosswalk or 500-series machine, our guide to <a href="/old-proform-treadmill-problems/" class="text-[#0F62FE] font-medium">old ProForm treadmill problems</a> collects the fixes from those manuals.
           </p>
           <ul>
             <li><strong>Dead machine:</strong> check the frame power switch near the cord. Sticking out means tripped. Wait 5 minutes, press it back in.</li>
@@ -303,7 +303,7 @@ export default {
             calibrating, press Stop and then the Incline button again, and remove the key when the
             calibration is complete. That sequence belongs to that console. Do not try it on a
             different ProForm because a video showed it; on another model the same keys may do
-            nothing or open a different menu.
+            nothing or open a different menu. Our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline that is not working</a> sets out the calibration methods console by console.
           </p>
           <p>
             <strong>Safety during calibration.</strong> The deck moves on its own through its full

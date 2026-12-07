@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Treadmill After Knee Replacement',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Recovery',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-17',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Treadmill After', 'Knee Replacement'],
   standfirst:
@@ -149,7 +149,7 @@ export default {
             Ask most physical therapists which machine to use early in knee replacement recovery and
             the answer is a bike. The AAOS's exercise guide calls riding an <a href="/best-exercise-bikes/" class="text-[#0F62FE] font-medium" data-autolink>exercise bike</a> an excellent
             activity to help you regain muscle strength and knee mobility, and its activities page
-            mentions that your doctor may have you riding a stationary bicycle at physical therapy.
+            mentions that your doctor may have you riding a stationary bicycle at physical therapy. If an anti-gravity treadmill comes up in your rehab, see our guide to <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">what an AlterG treadmill costs</a>.
           </p>
           <p>
             The reason is mechanical. Pedalling takes the knee through a large, repeated bend while

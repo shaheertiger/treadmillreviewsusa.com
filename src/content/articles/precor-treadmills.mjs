@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer\'s Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-20',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['Precor Treadmill:', 'A Buyer’s Guide for Home Use'],
   standfirst:
@@ -234,7 +234,7 @@ ${row('TRM 500 (581, 531)', 'Not published', '0.5–12 mph', '0% to 15%', '350 l
             the outlet with a T-shaped slot that accepts a 20-amp plug. A US remanufacturer's listing
             for the TRM 885 and 781 says the same: a dedicated 120 V, 20 A circuit with a NEMA 5-20R
             outlet. In plain terms, the treadmill should be the only thing on that circuit, and the
-            circuit should be rated and wired for 20 amps.
+            circuit should be rated and wired for 20 amps. Our guide to <a href="/treadmill-outlet-requirements/" class="text-[#0F62FE] font-medium">treadmill outlet requirements</a> covers 15 and 20 amp circuits for home machines too.
           </p>
           <p>
             Many US homes have 20-amp circuits in kitchens, laundry rooms and garages, and 15-amp

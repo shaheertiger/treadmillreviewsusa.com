@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-01',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Best Incline Treadmills', 'Under $1000'],
   standfirst:
@@ -108,7 +108,7 @@ export default {
             The table sets the figures each listing or maker states side by side. A dash means neither the
             Amazon listing nor the maker page we could read gives the figure; it does not mean the machine
             lacks it. Incline is shown the way the maker states it: a percentage is a grade, while "levels"
-            without a percentage tells you how many steps there are, not how steep the top one is.
+            without a percentage tells you how many steps there are, not how steep the top one is. Our explainer on <a href="/what-does-incline-mean-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline means on a treadmill</a> covers how levels and percentages relate.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -159,7 +159,7 @@ export default {
             frame and motor warranty, the two Horizons and the SOLE, stop at 10% to 12% incline. The three that
             go further or carry more weight, the THERUN, Sunny and WELLFIT, quote bigger motor figures but no
             warranty term on their listings. If incline above 12% is not essential, the warranty is the better
-            bet over five or ten years of use.
+            bet over five or ten years of use. Our breakdown of <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">WELLFIT treadmill prices</a> covers that brand’s models in more detail.
           </p>`,
     },
     {
@@ -195,7 +195,7 @@ export default {
             5.7 degrees; 12% is about 6.8 degrees; 15% is about 8.5 degrees; and 20% is about 11.3 degrees.
             Our guide to
             <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">treadmill incline percent vs degrees</a>
-            has the full conversion chart.
+            has the full conversion chart. For the 10% setting on its own, see <a href="/what-is-10-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 10 incline on a treadmill is</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -243,7 +243,7 @@ export default {
       html: `          <p>
             Deck length decides whether a treadmill fits your stride, and under $1,000 it is the clearest
             difference between machines that look alike in photos. The decks here run from 50 to 60 inches long,
-            and every one is 20 inches wide.
+            and every one is 20 inches wide. Our list of the <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch wide treadmills</a> covers more machines at that width.
           </p>
           <ul>
             <li><strong>50 inches (WELLFIT):</strong> comfortable for walking and incline walking for most adults; short for running.</li>
@@ -282,7 +282,7 @@ export default {
             Sunny (4 HP peak) and WELLFIT (5.0 HP peak) quote bigger numbers but no motor warranty on their
             listings. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a>
-            explains peak and continuous ratings in detail.
+            explains peak and continuous ratings in detail. Our roundup of the <a href="/best-4-hp-treadmills/" class="text-[#0F62FE] font-medium">best 4 HP treadmills</a> puts that distinction to work on bigger motors.
           </p>
           <p>
             <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>Brushless motors</a>, named on the SOLE F50 and the WELLFIT, have fewer wearing parts than the older

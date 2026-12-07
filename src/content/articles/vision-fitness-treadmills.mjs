@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-05',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['Vision Fitness Treadmills:', 'The T600 Today, and the Home Models Before It'],
   standfirst:
@@ -162,7 +162,7 @@ export default {
       html: `          <p>
             Vision Fitness is a brand of Johnson Health Tech, the Taiwanese group that also owns Horizon, Matrix,
             <a href="/bowflex/" class="text-[#0F62FE] font-medium" data-autolink>Bowflex</a> and Schwinn Fitness. Vision's site is built on Johnson Health Tech's asset servers, and the January
-            2026 recall names Johnson Health Tech North America as the firm responsible for Vision treadmills. The same group built <a href="/livestrong-treadmill/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmills</a> such as the LS10.0T under a licence that began in 2009. For the group’s best-known home brand, our <a href="/horizon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Horizon treadmill troubleshooting</a> guide covers the safety key, belt and LUBE fixes.
+            2026 recall names Johnson Health Tech North America as the firm responsible for Vision treadmills. The same group built <a href="/livestrong-treadmill/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmills</a> such as the LS10.0T under a licence that began in 2009. For the group’s best-known home brand, our <a href="/horizon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Horizon treadmill troubleshooting</a> guide covers the safety key, belt and LUBE fixes. For the licensed brand, our <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill troubleshooting</a> guide does the same. For that LIVESTRONG model itself, see our <a href="/livestrong-ls10-0t-treadmill/" class="text-[#0F62FE] font-medium">LS10.0T guide</a>.
           </p>
           <p>
             Historically, the brands had distinct jobs. Horizon sold to general retail, Matrix covered commercial clubs

@@ -127,7 +127,7 @@ export default {
             a handlebar go faster. Knowing which you have saves a support call about a speed limit that is the
             specification. Every figure here is DeerRun&rsquo;s own claim; our
             ${A('/deer-run-treadmill/', 'DeerRun brand guide')} explains which of its figures independent sources have
-            disputed.
+            disputed. On a pad with powered incline, see <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a>.
           </p>`,
     },
     {
@@ -216,7 +216,7 @@ export default {
             to overcome more resistance, it says, the load rises and in severe cases the speed becomes abnormal or the
             machine stops. Check whether the belt is visibly off-centre, check lubrication as the manual for your model
             describes, and adjust tension only according to the manual, without turning the adjustment bolts at random.
-            The belt and lubrication sections below go into this.
+            The belt and lubrication sections below go into this. For cleaning, see our guide on <a href="/how-to-clean-a-walking-pad/" class="text-[#0F62FE] font-medium">how to clean a walking pad</a>.
           </p>
           <h3 class="${h3}">When it is no longer a home fix</h3>
           <p>DeerRun recommends stopping and contacting after-sales support if:</p>

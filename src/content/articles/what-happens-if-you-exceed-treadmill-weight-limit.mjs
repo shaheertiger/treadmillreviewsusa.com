@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '2.2k',
   h1: ['What Happens If You Exceed', 'a Treadmill Weight Limit?'],
   standfirst:
@@ -61,7 +61,7 @@ export default {
             is no single industry test behind the maximum user weight printed on a treadmill. Each
             manufacturer sets its own figure, based on its own design and testing, and most do not
             publish how they arrived at it. What the number reliably means is that the manufacturer has
-            designed the machine for users up to that weight and will honour the warranty for them.
+            designed the machine for users up to that weight and will honour the warranty for them. For each maker’s range, see our guide to <a href="/treadmill-weight-limit-by-brand/" class="text-[#0F62FE] font-medium">treadmill weight limits by brand</a>.
           </p>
           <p>
             Three things follow from that. First, a competent design builds in a safety factor, so the

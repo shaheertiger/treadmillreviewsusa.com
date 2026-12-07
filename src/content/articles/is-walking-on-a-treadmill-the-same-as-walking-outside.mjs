@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Is Walking on a Treadmill the Same as Walking Outside',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Is Walking on a Treadmill the Same', 'as Walking Outside?'],
   standfirst:
@@ -36,7 +36,7 @@ export default {
             very similar exercise to a flat outdoor walk at the same speed.</strong> The main
             differences are the absence of terrain, a belt that moves under you, slightly
             different balance demands, and how your steps and distance get counted, not the
-            amount of work your body does.
+            amount of work your body does. For desk walking specifically, see our comparison of a <a href="/walking-pad-vs-walking-outside/" class="text-[#0F62FE] font-medium">walking pad vs walking outside</a>.
           </p>
           <p>
             That makes the treadmill a fair substitute for walking outside, and in some ways a

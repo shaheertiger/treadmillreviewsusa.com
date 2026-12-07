@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['What Is a', 'Walking Pad?'],
   standfirst:
@@ -143,7 +143,7 @@ export default {
             listing uses but whether the machine in front of you can do what you want: run, incline,
             or simply walk for hours. Listings sometimes call a walking pad a treadmill and
             occasionally call a compact folding treadmill a walking pad, so read the speed range,
-            belt length and incline before relying on the name.
+            belt length and incline before relying on the name. For how long a typical session should run, see our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a>.
           </p>
           <p>
             There is also a middle category worth knowing about. Compact <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>folding treadmills</a> keep a
@@ -192,7 +192,7 @@ export default {
             walk outdoors, and it is deliberate: below about 2 mph, most people can type, read and
             hold a conversation without the walking interfering. Above that, the work starts to
             suffer. The value of a walking pad comes from hours at a slow pace, not minutes at a
-            fast one.
+            fast one. Our guide to <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a> goes into the right setting for desk work and exercise.
           </p>
           <p>
             Two further details are worth knowing. Speed steps on a remote are usually in
@@ -218,7 +218,7 @@ export default {
             for the pad's deck height on top of your standing height, which is a measurement worth
             taking before buying either. Our guide to
             <a href="/under-desk-treadmills/" class="text-[#0F62FE] font-medium">under-desk treadmills</a>
-            covers desk height, walking speed while working, and how the setup holds up over time.
+            covers desk height, walking speed while working, and how the setup holds up over time. For the practical side, see <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">In the living room</h3>
           <p>
@@ -227,7 +227,7 @@ export default {
             for itself: there is no machine taking up a corner of the room for the 22 hours a day
             it is not being used. Sessions tend to be shorter and slightly faster than at a desk,
             often 2.5 to 3.5 mph, and the owner treats it as a substitute for an evening walk
-            outside when the weather, the dark or childcare make going out awkward.
+            outside when the weather, the dark or childcare make going out awkward. For how the two compare, see <a href="/walking-pad-vs-walking-outside/" class="text-[#0F62FE] font-medium">walking pad vs walking outside</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Short walks between other things</h3>
           <p>
@@ -370,7 +370,7 @@ export default {
             step-by-step guide to
             <a href="/how-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">lubricating a walking pad</a>
             covers the method. Some pads use a pre-waxed deck and say not to lubricate at all; the
-            manual decides.
+            manual decides. Keeping it clean matters too; our guide on <a href="/how-to-clean-a-walking-pad/" class="text-[#0F62FE] font-medium">how to clean a walking pad</a> covers it.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Lifespan and support vary widely</h3>
           <p>

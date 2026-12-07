@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Should You Hold the Handrails on a Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Should You Hold the Handrails', 'on a Treadmill?'],
   standfirst:
@@ -191,7 +191,7 @@ export default {
             body forward from the hips. Your back rounds, your shoulders creep up, and your head
             juts towards the display. It feels supportive, but it is not how you would ever walk
             on the ground, and many people find it leaves their shoulders, neck or lower back
-            uncomfortable after a long session.
+            uncomfortable after a long session. Our guide to <a href="/treadmill-walking-for-back-pain/" class="text-[#0F62FE] font-medium">treadmill walking and back pain</a> covers this in more depth.
           </p>
           <p>
             <strong>Leaning back.</strong> On an incline, the common pattern is to grip the front

@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Walking Pad vs Treadmill for Seniors',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-23',
-  modified: '2026-11-29',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Walking Pad vs Treadmill', 'for Seniors: Which Is Safer?'],
   standfirst:
@@ -180,7 +180,7 @@ export default {
             Older walkers often start slower than younger ones and need fine control at the bottom of
             the range: most begin at about 1 to 1.5 mph and build toward 2 to 3 mph. Typical walking speeds for older adults and a sensible starting point are covered
             in our guide to ${A('/treadmill-speed-for-seniors/', 'treadmill speed for seniors')}; the
-            machine question is whether it can actually run that slowly and change speed in small steps.
+            machine question is whether it can actually run that slowly and change speed in small steps. For walking pads specifically, see our guide to <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a>.
           </p>
           <ul>
             <li><strong>Starting speed.</strong> The Exerpeutic Senior Fitness Treadmill starts at 0.3 mph

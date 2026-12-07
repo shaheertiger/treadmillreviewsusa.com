@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Treadmill Thumping,', 'Knocking or Clunking?'],
   standfirst:
@@ -221,7 +221,7 @@ export default {
             once per revolution. That is a tracking problem first; our guide to
             <a href="/how-to-center-treadmill-belt/" class="text-[#0F62FE] font-medium">centring a treadmill belt</a>
             covers the adjustment, and a badly damaged edge usually means the belt is on borrowed
-            time.
+            time. For the causes of edge damage and how to stop it spreading, see <a href="/treadmill-belt-fraying/" class="text-[#0F62FE] font-medium">treadmill belt fraying</a>.
           </p>`,
     },
     {
@@ -371,7 +371,7 @@ export default {
             the front roller slowly by hand with the machine unplugged and look along the full
             length of the drive belt. Cracks across the ribs are age; a missing section is a
             replacement. A drive belt that is too slack can also slap against the motor housing
-            under load.
+            under load. Our guide to <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">drive belt replacement cost</a> covers the price of a new one.
           </p>
           <p>
             <strong>Motor mounting.</strong> Motors sit on brackets with bolts that can loosen, and

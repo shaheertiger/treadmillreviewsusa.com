@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Is a Treadmill Good for Seniors?',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-17',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Is a Treadmill Good', 'for Seniors?'],
   standfirst:
@@ -63,7 +63,7 @@ export default {
       heading: 'What a Treadmill Does Well for Older Adults',
       html: `          <p>
             Most of a treadmill's value for an older walker comes from removing the things that
-            stop people walking, rather than from anything special about the machine.
+            stop people walking, rather than from anything special about the machine. Our guide to the <a href="/best-basic-treadmills-for-walking/" class="text-[#0F62FE] font-medium">best basic treadmills for walking</a> picks machines with that in mind.
           </p>
           <p>
             <strong>A controlled surface.</strong> The belt is flat, dry and even. There are no

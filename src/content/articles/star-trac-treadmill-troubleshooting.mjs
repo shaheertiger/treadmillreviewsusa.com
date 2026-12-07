@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-04',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['Star Trac Treadmill Troubleshooting:', 'Power, Stop Switch, Belt, Incline and Error Code Fixes'],
   standfirst:
@@ -50,7 +50,7 @@ export default {
             the base is on, and check the treadmill is on its own dedicated circuit with no adapter; then
             switch it off for 2 seconds and back on.</strong> Star Trac&rsquo;s own troubleshooting chapters
             give that power cycle as the first step for almost every message. If the problem survives it,
-            match your symptom below.
+            match your symptom below. Our page on <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a> explains how a power cycle differs from a console or factory reset.
           </p>
           <ul>
             <li><strong>Dead or tripping:</strong> the ON/OFF switch is a breaker; an over-tight or <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="text-[#0F62FE] font-medium" data-autolink>worn

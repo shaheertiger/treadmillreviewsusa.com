@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Best Treadmills for Heavy People',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '3.4k',
   h1: ['Best Treadmills for', 'Heavy People'],
   standfirst:
@@ -32,7 +32,7 @@ export default {
             number actually is: a warranty boundary chosen by the manufacturer's legal and
             engineering teams together, above which they will not honour a claim. It is not a
             point at which the machine fails, and it is not a promise that the machine performs
-            well anywhere below it.
+            well anywhere below it. To see how ratings vary across makers, read our <a href="/treadmill-weight-limit-by-brand/" class="text-[#0F62FE] font-medium">treadmill weight limit by brand</a> guide.
           </p>
           <p>
             In practice, a machine rated to 300 lbs is engineered around a user meaningfully

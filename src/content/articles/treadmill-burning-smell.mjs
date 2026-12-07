@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Burning Smell',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '2.2k',
   h1: ['Treadmill', 'Burning Smell?'],
   standfirst:
@@ -30,7 +30,7 @@ export default {
       html: `          <p>
             Every burning smell from a treadmill earns a stop, a switch-off and a cool-down. That
             part is not optional, because you cannot reliably tell a harmless smell from a
-            dangerous one in the first few seconds while running on the belt.
+            dangerous one in the first few seconds while running on the belt. If you suspect the motor, our guide on <a href="/how-to-tell-if-treadmill-motor-is-bad/" class="text-[#0F62FE] font-medium">how to tell if a treadmill motor is bad</a> explains how to check.
           </p>
           <p>
             Some smells then earn a second, firmer rule: <strong>do not run the machine again until
@@ -105,7 +105,7 @@ export default {
             It is also worth checking assembly. A belt that was never tensioned or centered after
             delivery can rub the side of the frame or drag on the deck from the first session. Some
             machines are shipped with the belt deliberately loose, and the manual asks the owner to
-            set it — a step that is easy to miss.
+            set it — a step that is easy to miss. A belt rubbing the frame also shows at its edges, which our guide to <a href="/treadmill-belt-fraying/" class="text-[#0F62FE] font-medium">treadmill belt fraying</a> explains.
           </p>`,
     },
     {
@@ -173,7 +173,7 @@ export default {
             On most treadmills the motor does not turn the running belt directly. It drives the
             front roller through a short, ribbed drive belt inside the motor hood, running from a
             pulley on the motor to a pulley on the roller. If that drive belt slips, it heats and
-            produces a rubber smell concentrated at the front of the machine.
+            produces a rubber smell concentrated at the front of the machine. If that belt turns out to be the cause, see <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill drive belt replacement cost</a>.
           </p>
           <p>
             Drive-belt slip typically shows as a squeal or chirp at start-up or when the speed

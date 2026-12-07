@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How Long Is a Mile on a Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['How Long Is a Mile', 'on a Treadmill?'],
   standfirst:
@@ -34,7 +34,7 @@ export default {
             <strong>A treadmill mile takes 60 divided by your speed in mph.</strong> At 3 mph, a
             comfortable walking pace, that is 20 minutes. At 4 mph, a brisk walk for most people,
             15 minutes. At 6 mph, an easy jog, 10 minutes. At 8 mph, a quick run, 7 minutes 30
-            seconds. The full table from 2 to 10 mph is below, in minutes and seconds.
+            seconds. The full table from 2 to 10 mph is below, in minutes and seconds. If you are not sure which row is yours, our guide to <a href="/average-walking-speed-on-a-treadmill/" class="text-[#0F62FE] font-medium">average walking speed on a treadmill</a> shows typical speeds by age.
           </p>
           <p>
             The distance itself does not change. A treadmill measures how far the belt has moved,
@@ -52,7 +52,7 @@ export default {
             <a href="/is-my-treadmill-speed-accurate/" class="text-[#0F62FE] font-medium">treadmill speed accuracy</a>
             covers why. And for running, a belt mile is commonly held to be slightly easier than a
             road mile, which is why a small incline is often suggested to compensate — a convention
-            discussed further down, not a measured fact.
+            discussed further down, not a measured fact. Our guide to <a href="/what-incline-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline to run on</a> covers the setting by run type.
           </p>`,
     },
     {
@@ -171,7 +171,7 @@ export default {
             divided by the km/h figure: at 8 km/h a mile takes about 12 minutes, at 10 km/h about
             9:40, at 12 km/h about 8 minutes. The conversions catch people out most often on a
             machine in a hotel or a gym abroad, where a familiar "6" on the display turns out to be
-            6 km/h rather than 6 mph — a brisk walk, not a run.
+            6 km/h rather than 6 mph — a brisk walk, not a run. For the full set of conversions, see our <a href="/treadmill-speed-chart-km-h/" class="text-[#0F62FE] font-medium">treadmill speed chart in km/h</a>.
           </p>
           <p>
             Two practical notes. First, check which unit the console is in before trusting any of

@@ -46,7 +46,7 @@ export default {
             <strong>A WELLFIT treadmill cost $159.99 to $849.99 on WELLFIT’s US store on 7 December 2026, and most buyers
             pay about $160 for a TM037 walking pad or $330 to $450 for a folding treadmill with powered incline.</strong>
             The “regular” prices printed beside them ran from $399.99 to $1,399.99, and no one should treat those as the
-            real price.
+            real price. Our guide to <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">UMAY treadmill prices</a> looks at another budget brand in the same way.
           </p>
           <ul>
             <li><strong>TM037 walking pads:</strong> $159.99 (standard, Christmas Edition and White Pink), with two other

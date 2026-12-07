@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-22',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['How Much Does a', 'ProForm Treadmill Cost?'],
   standfirst:
@@ -236,7 +236,7 @@ export default {
       html: `          <p>
             The biggest price jump in ProForm&rsquo;s range, $350 from the Carbon TLX to the Carbon Pro 2000, buys a screen
             rather than a better treadmill: the two share 12 mph and 12% incline on their listings. So the question is
-            whether a built-in screen is worth it to you.
+            whether a built-in screen is worth it to you. Our <a href="/proform-carbon-pro-9000-vs-carbon-tls/" class="text-[#0F62FE] font-medium">Carbon Pro 9000 vs Carbon TLS</a> comparison works through the same question at the two ends of the Carbon range.
           </p>
           <ul>
             <li><strong>A device shelf</strong> (Carbon TL, TLS, TLX) holds your own tablet or phone. You get iFIT Train

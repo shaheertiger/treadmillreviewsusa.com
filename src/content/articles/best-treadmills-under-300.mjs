@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '3.1k',
   h1: ['Best Treadmills', 'Under $300'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             where a figure is the listing's own. Motor horsepower
             is missing from all five spec lines for the same reason: on every pad where an independent
             source has checked, the advertised figure did
-            not match the manual, the motor label or both.
+            not match the manual, the motor label or both. For the rest of that brand’s range, see <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">how much a DeerRun walking pad costs</a>.
           </p>`,
     },
     {
@@ -134,7 +134,7 @@ export default {
             where the money goes. A pad puts nearly all of it into the belt and motor, which is why
             a $250 pad is often a better walking machine than a $300 "folding treadmill" that has
             spent the same money on an upright and a frame. If you need long handrails rather than a pad, our guide to
-            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers a budget rehab walking treadmill.
+            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers a budget rehab walking treadmill. Our list of the <a href="/best-basic-treadmills-for-walking/" class="text-[#0F62FE] font-medium">best basic treadmills for walking</a> covers simple full-size machines.
           </p>
           <p>
             <strong>You are not buying a running deck.</strong> The belts here run from about 35 to

@@ -349,7 +349,7 @@ export default {
             ${fmt(C.minW)} inches wide; ${byCat('Commercial').filter((r) => r[2] === 22).length} of the
             ${C.n} are exactly 22 inches and two oversized models reach 24 and 24.4 inches. If you are
             asked "what belt width does a commercial treadmill have", 22 inches (56 cm) is the honest
-            one-number answer.
+            one-number answer. Our guide to <a href="/commercial-treadmill-belt-size/" class="text-[#0F62FE] font-medium">commercial treadmill belt sizes</a> breaks that down by brand.
           </p>`,
     },
     {

@@ -248,7 +248,7 @@ export default {
           </p>
           <p>
             Whatever the brand, calibrate with nobody on the deck, nothing under it, and the pad on a hard, level floor.
-            Do not interrupt it part way: a calibration cut short can leave the stored limits worse than before.
+            Do not interrupt it part way: a calibration cut short can leave the stored limits worse than before. DeerRun owners will find the brand’s own steps in our <a href="/deerrun-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">DeerRun walking pad troubleshooting</a> guide.
           </p>`,
     },
     {

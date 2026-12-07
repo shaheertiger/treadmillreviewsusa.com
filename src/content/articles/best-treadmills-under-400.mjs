@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-26',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'Under $400'],
   standfirst:
@@ -135,7 +135,7 @@ export default {
             incline. The two highest weight ratings, on the WELLFIT and the MERACH, come with belts
             of 43 and 47 inches, which suit walking and jogging better than running. Nothing here
             combines a 55-inch belt, a powered incline and a published rating above 300 lb at this
-            price, and a listing that claims all three under $400 deserves a careful second read. At the other end of the trade, <a href="/serenelife-treadmills/" class="text-[#0F62FE] font-medium">SereneLife’s folding treadmills</a> cost $237.89 to $314.91 and claim little, with most rated to about 265 lb.
+            price, and a listing that claims all three under $400 deserves a careful second read. At the other end of the trade, <a href="/serenelife-treadmills/" class="text-[#0F62FE] font-medium">SereneLife’s folding treadmills</a> cost $237.89 to $314.91 and claim little, with most rated to about 265 lb. For WELLFIT’s pricing across its range, see <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a WELLFIT treadmill costs</a>.
           </p>`,
     },
     {
@@ -268,7 +268,7 @@ export default {
             adults are comfortable on a belt of 45 to 50 inches; jogging lengthens the stride and
             pushes that toward 50 to 55 inches, and regular running toward 55 to 60. Our
             <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a>
-            sets out the ranges by height and use.
+            sets out the ranges by height and use. To see where these belts sit against the typical machine, read <a href="/average-treadmill-belt-size/" class="text-[#0F62FE] font-medium">average treadmill belt size</a>.
           </p>
           <p>
             On that basis, the Goplus (51 by 18 inches, per its listing) and the XTERRA (16 by 50

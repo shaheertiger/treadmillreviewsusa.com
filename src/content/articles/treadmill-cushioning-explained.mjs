@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Cushioning Explained',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['Treadmill Cushioning', 'Explained'],
   standfirst:
@@ -101,7 +101,7 @@ export default {
             speed, stride and technique, and a deck that moves a fraction of an inch can only
             soften so much of that. It does not compensate for <a href="/how-often-to-replace-running-shoes/" class="text-[#0F62FE] font-medium" data-autolink>worn-out shoes</a>, a sudden jump in
             training volume or a pre-existing injury. And it does not, on its own, make a
-            treadmill quiet for the people below you — more on that later.
+            treadmill quiet for the people below you — more on that later. Our guide on <a href="/how-to-make-a-treadmill-quieter/" class="text-[#0F62FE] font-medium">making a treadmill quieter</a> deals with that side directly.
           </p>
           <p>
             <strong>About the percentages.</strong> Brochures commonly claim a deck reduces impact

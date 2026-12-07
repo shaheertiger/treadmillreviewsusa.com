@@ -415,10 +415,10 @@ export default {
   crumbLabel: 'Treadmill Workout Plan',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training Plan',
-  updated: 'November 2026',
-  updatedLong: 'November 15, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-20',
-  modified: '2026-11-15',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['A 12-Week', 'Treadmill Workout Plan'],
   standfirst:
@@ -579,7 +579,7 @@ ${simpleTable(600, ['RPE (0–10)', 'Talk test', 'Zone (% of max heart rate)', '
             <a href="/treadmill-pace-and-speed-chart/" class="text-[#0F62FE] font-medium">treadmill pace and speed chart</a>.
             The ranges in this plan are taken from it: 2.8 to 3.5 mph is a comfortable-to-brisk
             walk, 4.5 to 5.5 mph the walk-jog transition and easy jog, 5 to 6 mph easy running,
-            and 7 to 8 mph the interval range it gives for someone training toward a 5K.
+            and 7 to 8 mph the interval range it gives for someone training toward a 5K. Our guide to <a href="/what-speed-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">what speed you should run on a treadmill</a> explains how to find your own starting point.
           </p>`,
     },
     {

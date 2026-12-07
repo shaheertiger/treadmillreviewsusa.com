@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills for Walking and Running',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-24',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['Best Treadmills for Walking and Running', 'One Machine for Both'],
   standfirst:
@@ -40,7 +40,7 @@ export default {
             well; buy the Schwinn 815 if you want the same deck size for a little less; buy the Horizon 7.4 AT
             if the runner is heavier, faster or wants a wider belt.</strong> The NordicTrack T Series 10 is
             the one with a touchscreen and guided classes, Sunny’s 15% auto-incline model stores three user
-            profiles, and <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a>’s 55-inch-deck machine is the budget choice with a 500 lb limit.
+            profiles, and <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a>’s 55-inch-deck machine is the budget choice with a 500 lb limit. Our guide to <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">WELLFIT treadmill prices</a> sets out what each model costs.
           </p>
           <ul>
             <li><strong>Deck:</strong> 55 to 60 inches long and 20 to 22 inches wide on every pick.</li>
@@ -53,7 +53,7 @@ export default {
             Prices are what Amazon showed on 24 November 2026, the week of Black Friday, and they move. If
             nobody in your house runs, our
             <a href="/best-walking-treadmills/" class="text-[#0F62FE] font-medium">best walking treadmills</a>
-            guide puts the money into walking comfort instead.
+            guide puts the money into walking comfort instead. For the simplest machines, see our <a href="/best-basic-treadmills-for-walking/" class="text-[#0F62FE] font-medium">best basic treadmills for walking</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

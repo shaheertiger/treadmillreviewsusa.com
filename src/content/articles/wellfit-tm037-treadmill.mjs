@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Wellfit TM037',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Wellfit Treadmill Reviews:', 'The TM037 Walking Pad'],
   standfirst:
@@ -64,7 +64,7 @@ export default {
             It is cheap, light, folds flat and is listed with a handrail that lets you use it either
             under a desk or as a small standalone walker. For someone who wants to walk slowly for an
             hour or two a day while working, in a small flat, on a budget of a couple of hundred
-            dollars, it does roughly what that buyer needs. Paired with a standing desk you already own, a setup like this costs about $150 to $350, per our <a href="/how-much-does-a-treadmill-desk-cost/" class="text-[#0F62FE] font-medium">treadmill desk cost breakdown</a>.
+            dollars, it does roughly what that buyer needs. Paired with a standing desk you already own, a setup like this costs about $150 to $350, per our <a href="/how-much-does-a-treadmill-desk-cost/" class="text-[#0F62FE] font-medium">treadmill desk cost breakdown</a>. For the cost of the rest of the range, see <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a WELLFIT treadmill costs</a>.
           </p>
           <p>
             The caveats are specific. The motor is advertised as 3.0 HP peak and brushless, and one
@@ -449,7 +449,7 @@ export default {
             of early motor and belt problems. Follow the manual for the lubricant type and interval;
             our <a href="/treadmill-belt-lubrication/" class="text-[#0F62FE] font-medium">belt lubrication walkthrough</a>
             covers the method, which on a low-profile pad usually means lifting the belt edge and
-            applying lubricant under it.
+            applying lubricant under it. Clean the belt and deck first; our guide on <a href="/how-to-clean-a-walking-pad/" class="text-[#0F62FE] font-medium">how to clean a walking pad</a> explains how.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Watch belt tracking</h3>
           <p>
@@ -479,7 +479,7 @@ export default {
             while working for an hour or two a day, the TM037's format, weight and size fit that well,
             and its price makes the experiment cheap. Our
             <a href="/treadmill-desk-guide/" class="text-[#0F62FE] font-medium">treadmill desk guide</a>
-            covers desk height and setup.
+            covers desk height and setup. Our guide on <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a> covers the steps from first switch-on.
           </p>
           <p>
             <strong>It suits small spaces.</strong> A machine listed at about 42 lb and roughly 5

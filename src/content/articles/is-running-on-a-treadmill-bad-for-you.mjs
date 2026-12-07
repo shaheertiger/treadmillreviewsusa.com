@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Is Running on a Treadmill Bad for You',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['Is Running on a Treadmill', 'Bad for You?'],
   standfirst:
@@ -171,7 +171,7 @@ export default {
             warm room, not drinking enough, an illness, or a medication or condition that affects
             how you handle heat. The signs to stop are the usual ones — dizziness, nausea, a
             headache that builds during the run, confusion, or feeling cold and clammy despite the
-            effort. Stop the belt properly, straddle the side rails, and sit down somewhere cool.
+            effort. Stop the belt properly, straddle the side rails, and sit down somewhere cool. If you feel queasy after a session, our guide to <a href="/nausea-after-treadmill/" class="text-[#0F62FE] font-medium">nausea after the treadmill</a> covers the common causes.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Keeping it under control</h3>
           <ul>
@@ -408,7 +408,7 @@ export default {
             Most healthy adults can start a sensible walking-then-running programme without a
             medical check. But "most" is not "all", and some groups should talk to a doctor first.
             This is general guidance rather than a diagnosis; if you are unsure whether you are in
-            one of these groups, that uncertainty is itself a good reason to ask.
+            one of these groups, that uncertainty is itself a good reason to ask. If high blood pressure is what brings you here, our guide to <a href="/treadmill-walking-for-high-blood-pressure/" class="text-[#0F62FE] font-medium">treadmill walking for high blood pressure</a> covers walking with it.
           </p>
           <ul>
             <li><strong>Heart conditions or symptoms.</strong> Anyone with a known heart

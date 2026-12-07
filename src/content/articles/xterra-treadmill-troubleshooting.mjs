@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-24',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['XTERRA Treadmill Troubleshooting:', 'Power, Belt, Error Codes and Console'],
   standfirst:
@@ -47,7 +47,7 @@ export default {
             <strong>Seat the safety key, check the power switch and the circuit breaker on the front of the
             base, and make sure the treadmill is plugged straight into a grounded 120-volt, 15-amp outlet
             with nothing else on that circuit. Then do a clean power cycle.</strong> That clears most
-            XTERRA problems. If it does not, match your symptom below.
+            XTERRA problems. If it does not, match your symptom below. For a step-by-step power cycle and the other resets, see <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a>.
           </p>
           <ul>
             <li><strong>Dead console:</strong> safety key, <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a>, front breaker, wall outlet, then the breaker panel.</li>
@@ -99,7 +99,7 @@ export default {
             by the cord looks like a dead machine. Press it firmly onto the round metal pad on the console.
             If it still is not recognised, our guide to a
             <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium">treadmill safety key that is not working</a>
-            covers the switch behind it. If yours is lost, our <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">safety key replacement guide</a> treats a 1-inch universal magnetic key as the fallback when you cannot match the part number.
+            covers the switch behind it. If yours is lost, our <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">safety key replacement guide</a> treats a 1-inch universal magnetic key as the fallback when you cannot match the part number. Our step-by-step guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a> covers the rest.
           </p>
           <h3 class="${h3}">2. The power switch and front breaker</h3>
           <p>
@@ -225,7 +225,7 @@ export default {
             between the computer and the control box, and E6 as the computer not reading the incline
             motor&rsquo;s position signal for 6 seconds. So an E6 on a TR95H is an incline problem, while
             on a TRX1000 it is a controller fault. This is exactly why a generic error-code table can send
-            you after the wrong part.
+            you after the wrong part. Our brand-by-brand guide to <a href="/treadmill-error-codes/" class="text-[#0F62FE] font-medium">treadmill error codes</a> is built around that same point.
           </p>
           <h3 class="${h3}">What you can do and what you should not</h3>
           <p>
@@ -270,7 +270,7 @@ export default {
             <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">treadmill belt slipping</a>
             and the
             <a href="/treadmill-drive-belt/" class="text-[#0F62FE] font-medium">treadmill drive belt</a>
-            explain how to tell the two apart.
+            explain how to tell the two apart. If it is the drive belt, our guide to <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">drive belt replacement cost</a> has the prices.
           </p>
           <h3 class="${h3}">A belt that stops too abruptly</h3>
           <p>

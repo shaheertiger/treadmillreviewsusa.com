@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-02',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ["Treadmill Won't Speed Up:", 'Speed Caps, Power, Belt Drag and Electronics'],
   standfirst:
@@ -308,7 +308,7 @@ export default {
             regular intervals may void the warranty. Its schedule is every 90 hours of use or every 90 days, whichever
             comes first, with 2 to 3 ounces of 100% food-grade silicone each time, and a check between belt and deck
             every other month. Sole&rsquo;s checklist adds a useful clue: a belt that stops quickly or suddenly when the
-            safety tether is pulled indicates high belt and deck friction.
+            safety tether is pulled indicates high belt and deck friction. If the belt and deck check out, see <a href="/how-to-tell-if-treadmill-motor-is-bad/" class="text-[#0F62FE] font-medium">how to tell if a treadmill motor is bad</a>.
           </p>
           <p>
             Not every maker wants you lubricating. As the ProForm section above explains, the iFIT manual for the Carbon

@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Smart Treadmill vs Regular',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Smart Treadmill vs', 'Regular Treadmill'],
   standfirst:
@@ -60,7 +60,7 @@ export default {
           <p>
             <strong>A built-in touchscreen.</strong> A tablet-like display in the console, running
             the manufacturer's software, typically for streamed classes, scenic routes and workout
-            history.
+            history. A regular treadmill can still show scenery; see <a href="/scenic-treadmill-routes-without-subscription/" class="text-[#0F62FE] font-medium">scenic routes without a subscription</a>.
           </p>
           <p>
             <strong>Automatic control.</strong> The machine changes speed and incline itself to
@@ -149,7 +149,7 @@ export default {
             The purchase price of a smart treadmill is only part of what you pay for it. Most smart
             platforms run on a monthly or annual membership, and over the life of a machine the
             membership can add up to a sum comparable to the treadmill itself. Prices change, so
-            check the current figure rather than relying on a number from a review.
+            check the current figure rather than relying on a number from a review. Our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a smart treadmill costs</a> sets out the machine and membership figures together.
           </p>
           <p>
             The right way to compare is total cost over the period you expect to own the machine:

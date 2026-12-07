@@ -5,10 +5,10 @@ export default {
     'The honest version: a treadmill is a strong tool for health and consistency and a weaker one for weight change than most content implies. Here is how to use it well.',
   crumbLabel: 'Treadmill Workouts for Weight Loss',
   kicker: 'Training Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '7.9k',
   h1: ['Treadmill Workouts', 'for Weight Loss'],
   standfirst:
@@ -226,7 +226,7 @@ export default {
             <strong>What helps:</strong> add a small amount of duration or incline rather than
             reaching for a harder session type; keep incidental movement up deliberately; and
             resist judging a plateau by the scale alone, since body composition, fitness, sleep
-            and blood pressure can all be improving while weight is flat.
+            and blood pressure can all be improving while weight is flat. If blood pressure is one of the numbers you are watching, our guide to <a href="/treadmill-walking-for-high-blood-pressure/" class="text-[#0F62FE] font-medium">treadmill walking for high blood pressure</a> explains how to approach it.
           </p>`,
     },
     {

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How to Move a Treadmill',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Ownership',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['How to Move', 'a Treadmill'],
   standfirst:
@@ -226,7 +226,7 @@ export default {
             guide and steady — never support — the load, standing to the side rather than directly
             beneath it. Going upstairs, the dolly operator leads from above and pulls the dolly up
             step by step, with helpers below steadying it. If anyone loses grip, the plan is that
-            the machine stops on the stairs, not that someone catches it.
+            the machine stops on the stairs, not that someone catches it. If the treadmill is going to live up there, see <a href="/can-you-put-a-treadmill-upstairs/" class="text-[#0F62FE] font-medium">can you put a treadmill upstairs</a>.
           </p>
           <p>
             <strong>Carrying without a dolly</strong> is possible for a light folding machine, but

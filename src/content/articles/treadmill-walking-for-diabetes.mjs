@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Treadmill Walking for Diabetes',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-19',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Treadmill Walking', 'for Diabetes'],
   standfirst:
@@ -40,7 +40,7 @@ export default {
             10 to 15-minute walk starting within about half an hour of finishing a meal, at a brisk
             pace of around 3 mph, building to at least 150 minutes of walking spread across the
             week.</strong> Walking after meals blunts the rise in blood sugar that follows eating, and
-            regular walking improves how your body handles glucose for a day or more afterwards.
+            regular walking improves how your body handles glucose for a day or more afterwards. For how soon to start and how long to go, see our guide to <a href="/walking-on-treadmill-after-eating/" class="text-[#0F62FE] font-medium">walking on a treadmill after eating</a>.
           </p>
           <ul>
             <li><strong>When:</strong> after meals, especially the largest one, which for many people

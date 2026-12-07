@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-04',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Best Walking Pads', 'for Jogging'],
   standfirst:
@@ -134,7 +134,7 @@ export default {
             the more comfortable gait; above it, a slow jog takes over. That is exactly where flat walking pads stop, and
             why they are not on this page. Every pick here goes to at least 6 mph, and most to 7.5 or 7.6 mph. The table
             converts those speeds to time per mile, which is plain arithmetic (60 divided by the speed in mph), so you can
-            see what the top speeds mean in running terms.
+            see what the top speeds mean in running terms. Our guide to <a href="/what-speed-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">what speed to run on a treadmill</a> explains which of those speeds suits your level.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
             <thead>
@@ -279,7 +279,7 @@ export default {
             on the rail or deck, a remote, a dial or an app. At jogging speed, a clip that stops the belt if you fall back
             is worth more than any other feature; the
             <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">treadmill safety keys</a> guide
-            explains how they work. If your pad has a rail-mounted stop button, keep a hand within reach of it.
+            explains how they work. If your pad has a rail-mounted stop button, keep a hand within reach of it. Our step-by-step guide on <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a> covers stopping and starting safely.
           </p>`,
     },
     {

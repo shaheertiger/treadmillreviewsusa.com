@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Treadmill Hill Workouts', 'That Use the Incline Properly'],
   standfirst:
@@ -91,7 +91,7 @@ export default {
             your stride and drop your pace on a climb — that is what running uphill is. On a
             treadmill, the speed stays where you left it unless you change it. Hold your flat-road
             pace on a 6% grade and you are doing a much harder session than you intended. For most
-            hill sessions, lower the speed when you raise the grade.
+            hill sessions, lower the speed when you raise the grade. Our <a href="/treadmill-pace-chart-with-incline/" class="text-[#0F62FE] font-medium">treadmill pace chart with incline</a> shows how pace and grade relate.
           </p>
           <p>
             <strong>There is no downhill.</strong> Most home treadmills do not decline at all, and
@@ -315,7 +315,7 @@ export default {
             further than flat running or walking does, which stretches the calf and Achilles
             tendon more and asks the calf to produce more force on each push-off. That is part of
             why hills make you stronger, and it is why they are the commonest source of calf and
-            Achilles soreness in people who add them too quickly.
+            Achilles soreness in people who add them too quickly. Our page on <a href="/calf-pain-after-incline-walking/" class="text-[#0F62FE] font-medium">calf pain after incline walking</a> covers the causes and what to adjust.
           </p>
           <p>
             The awkward part is timing. Cardiovascular fitness adapts quickly, so the session can
@@ -372,7 +372,7 @@ export default {
             <a href="/best-treadmills-with-decline/" class="text-[#0F62FE] font-medium">best treadmills with decline</a>.) Otherwise, the honest answer is to include some outdoor downhill running
             or walking in the weeks before an event. Our
             <a href="/treadmill-vs-running-outside/" class="text-[#0F62FE] font-medium">treadmill vs running outside</a>
-            page covers this and the other race-specific gaps — turns, camber and self-pacing.
+            page covers this and the other race-specific gaps — turns, camber and self-pacing. If you train on a pad rather than a full treadmill, our page on <a href="/do-walking-pads-have-decline/" class="text-[#0F62FE] font-medium">whether walking pads have decline</a> explains what to expect.
           </p>`,
     },
     {

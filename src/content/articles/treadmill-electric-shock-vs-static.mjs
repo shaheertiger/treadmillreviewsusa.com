@@ -391,7 +391,7 @@ export default {
       html: `          <p>
             Grounding connects the treadmill's metal frame, through the third pin on the plug, to the
             earth wire in your home's wiring. It does two jobs, and they explain why grounding comes up
-            both on static pages and on electrical-fault pages.
+            both on static pages and on electrical-fault pages. For the practical steps, see <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a>.
           </p>
           <p>
             The everyday job is bleeding off static. A grounded frame gives charge a path away, which

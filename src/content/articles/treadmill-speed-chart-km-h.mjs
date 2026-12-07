@@ -196,7 +196,7 @@ export default {
       html: `          <p>
             <strong>On a treadmill set to km/h, 6 km/h is simply 6.0. On a treadmill set to mph, 6
             km/h is 3.73 mph, so set 3.7.</strong> That is a brisk walk for most adults: a
-            10-minute kilometre, a 16:06 mile, 3 km in 30 minutes and 6 km in an hour.
+            10-minute kilometre, a 16:06 mile, 3 km in 30 minutes and 6 km in an hour. For how that compares with everyday walking, see our guide to <a href="/average-walking-speed-on-a-treadmill/" class="text-[#0F62FE] font-medium">average walking speed on a treadmill</a> in mph and km/h.
           </p>
           <p>
             The question comes up because a lot of walking advice, physiotherapy plans and

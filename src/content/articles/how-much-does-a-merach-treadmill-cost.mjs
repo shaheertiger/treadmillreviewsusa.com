@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-28',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'MERACH Treadmill Cost?'],
   standfirst:
@@ -46,7 +46,7 @@ export default {
       html: `          <p>
             <strong>A MERACH treadmill costs $199.99 to $552.49 on Amazon on 28 November 2026: about $200 to $280 for a
             walking pad, $230 to $340 for a basic folding treadmill and $340 to $550 for one with powered incline.</strong>
-            MERACH’s own store charged $279.99 to $499.99 for the six machines it sells.
+            MERACH’s own store charged $279.99 to $499.99 for the six machines it sells. Our guide to <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">UMAY treadmill prices</a> compares a similar brand’s store and Amazon listings.
           </p>
           <ul>
             <li><strong>Walking pads:</strong> W50 Lite $199.99, W50 TrekPad $256.49, UltraWalk W60 $269.99 (7% manual
@@ -380,7 +380,7 @@ export default {
             350 to 400 lb ratings where UREVO’s cheapest pads are flat or manual. In the $340 to $450 band, a T12 or T16
             gives handrails, 15% powered incline and a folding frame for less than UREVO’s 14% CyberPad, which is still a
             pad. Our ${A('/how-much-does-a-urevo-walking-pad-cost/', 'UREVO price guide')} and
-            ${A('/how-much-does-a-sunny-treadmill-cost/', 'Sunny price guide')} give those brands’ full ranges, and our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> covers LifeSmart from its $599 AT1 Pro up.
+            ${A('/how-much-does-a-sunny-treadmill-cost/', 'Sunny price guide')} give those brands’ full ranges, and our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> covers LifeSmart from its $599 AT1 Pro up. That model has its own <a href="/lifesmart-at1-pro-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart AT1 Pro review</a>.
           </p>
           <p>
             Where MERACH loses is the top row. For about $700 Horizon’s T101 gives a 20 by 55-inch deck, 10 mph, 10%

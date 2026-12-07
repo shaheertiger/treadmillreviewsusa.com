@@ -135,7 +135,7 @@ export default {
             your footsteps; WalkingPad's FAQ suggests a mat for both vibration and impact noise.
             Our explainer on <a href="/what-is-a-walking-pad/" class="${a}">what a walking pad is</a>
             covers carpet in more detail, and our pick of the
-            <a href="/best-treadmill-mats/" class="${a}">best treadmill mats</a> lists mats by size.
+            <a href="/best-treadmill-mats/" class="${a}">best treadmill mats</a> lists mats by size. If your floor is wood, our guide to a <a href="/walking-pad-on-hardwood-floor/" class="text-[#0F62FE] font-medium">walking pad on a hardwood floor</a> covers setup and protection.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Near an outlet, with the cord out of the way</h3>
           <p>

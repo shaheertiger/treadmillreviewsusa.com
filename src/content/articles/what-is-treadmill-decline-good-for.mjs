@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'What Is Treadmill Decline Good For',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['What Is Treadmill Decline', 'Actually Good For?'],
   standfirst:
@@ -144,7 +144,7 @@ export default {
             a widely used pattern rather than a rule, and fit them to your own plan; our guide to
             <a href="/treadmill-marathon-training/" class="text-[#0F62FE] font-medium">treadmill marathon training</a>
             covers the same downhill gap for long races, and how to blend treadmill and outdoor
-            running around it. Used machines can be a cheap route to decline: the discontinued <a href="/bowflex-treadmill-10/" class="text-[#0F62FE] font-medium">Bowflex Treadmill 10</a> went down to -5%, though its warranty does not pass to a second owner.
+            running around it. Used machines can be a cheap route to decline: the discontinued <a href="/bowflex-treadmill-10/" class="text-[#0F62FE] font-medium">Bowflex Treadmill 10</a> went down to -5%, though its warranty does not pass to a second owner. Walking pads are a separate question; see <a href="/do-walking-pads-have-decline/" class="text-[#0F62FE] font-medium">do walking pads have decline</a>.
           </p>
           <p>
             <strong>What it will not do.</strong> A treadmill decline is smooth, straight and constant.

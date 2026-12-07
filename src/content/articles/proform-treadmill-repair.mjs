@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair and Service',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['ProForm Treadmill Repair:', 'Warranty Service, Technicians, Parts and Cost'],
   standfirst: `A ProForm still inside its warranty is repaired through iFIT, ProForm's parent company, after a pre-authorised claim, usually for no more than a small handling or trip charge. Out of warranty, you pay for parts and labour: tens of dollars for the jobs an owner can do, and commonly $350 to $700 when a technician replaces a motor control board or drive motor.`,
@@ -45,7 +45,7 @@ export default {
             guide, because a large share of &ldquo;broken&rdquo; ProForms need a seated safety key, a
             proper power cycle or a recalibrated incline rather than a repair; if the fault survives
             that, a machine in warranty goes to iFIT and one out of warranty goes to whichever of iFIT,
-            a local technician or your own toolbox is cheapest for that part.</strong>
+            a local technician or your own toolbox is cheapest for that part.</strong> If the fault is a machine that cuts out mid-workout, start with our guide to <a href="/proform-treadmill-stops-after-a-few-minutes/" class="text-[#0F62FE] font-medium">a ProForm treadmill that stops after a few minutes</a>.
           </p>
           <ul>
             <li><strong>In warranty:</strong> contact ProForm/<a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium" data-autolink>iFIT</a> support with the model and serial
@@ -96,7 +96,7 @@ export default {
             failed motor control board, incline motor or console is free to fix, and on current machines
             it is an option of one, three or five years rather than a fixed figure. Owners who bought the
             shortest option and are now in year two often find the motor still covered and everything
-            around it not.
+            around it not. For machines long out of warranty, see our guide to <a href="/old-proform-treadmill-problems/" class="text-[#0F62FE] font-medium">old ProForm treadmill problems</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The conditions in the small print</h3>
           <p>
@@ -300,7 +300,7 @@ export default {
             <strong>The incline motor</strong> is worth suspecting only after a recalibration has failed
             and the connectors under the deck have been checked with the power off. If it does need replacing, our guide to <a href="/treadmill-incline-motor-replacement-cost/" class="text-[#0F62FE] font-medium">incline motor replacement cost</a> has part prices by brand and what a technician charges to fit one. <strong>The
             console</strong> is the most model-specific part on the machine; on iFIT touchscreens a
-            replacement is ordered by model number and may need activating afterwards.
+            replacement is ordered by model number and may need activating afterwards. Before booking a repair, it is worth working through our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">how to reset a ProForm treadmill</a>.
           </p>`,
     },
     {

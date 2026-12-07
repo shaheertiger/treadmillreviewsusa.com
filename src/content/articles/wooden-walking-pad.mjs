@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Wooden Walking Pad Guide',
   kicker: 'Buyer\'s Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-20',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Wooden Walking Pad', 'Buyer’s Guide'],
   standfirst:
@@ -337,7 +337,7 @@ export default {
             read. Our
             <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a>
             explains what to look for and why the company behind the warranty matters more than the number of
-            years.
+            years. When the number of years is still part of your shortlist, our roundup of <a href="/best-walking-pads-with-long-warranty/" class="text-[#0F62FE] font-medium">walking pads with long warranties</a> compares the terms.
           </p>`,
     },
     {

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-18',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['What Is the Best', 'Walking Pad?'],
   standfirst:
@@ -229,7 +229,7 @@ export default {
             <strong>Speed range.</strong> Nearly every flat and folding pad tops out around 3.75 to 4
             mph, which is a brisk walk. That is fine for a desk, where most people settle between
             about 1.5 and 2.5 mph, and for an evening walk. If you want more, you need incline or a
-            2-in-1 design, not a faster flat pad.
+            2-in-1 design, not a faster flat pad. Our guide to <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a> covers desk and workout speeds.
           </p>
           <p>
             <strong>Folding and storage.</strong> A pad that has to come out from under the sofa every
@@ -242,7 +242,7 @@ export default {
             raises it further. Your standing desk has to rise by your normal desk height plus that
             amount. Our guide to
             <a href="/standing-desk-height-for-walking-pad/" class="text-[#0F62FE] font-medium">standing desk height for a walking pad</a>
-            shows how to work it out.
+            shows how to work it out. Once it is set up, our guide on <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a> covers the first sessions.
           </p>
           <p>
             <strong>Warranty and support.</strong> One year is the norm for pads, sometimes with an
@@ -304,7 +304,7 @@ export default {
             <strong>DeerRun pads</strong> are not here because too few of their figures could be
             cross-checked; our <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium">Deer Run treadmill guide</a> reads its
             listings claim by claim. If you want a pad that looks like furniture, our
-            <a href="/wooden-walking-pad/" class="text-[#0F62FE] font-medium">wooden walking pad guide</a> explains which ones are actually wood. If you would rather have one in pink, our roundup of <a href="/best-pink-walking-pads/" class="text-[#0F62FE] font-medium">pink walking pads</a> compares eight from $59.90.
+            <a href="/wooden-walking-pad/" class="text-[#0F62FE] font-medium">wooden walking pad guide</a> explains which ones are actually wood. If you would rather have one in pink, our roundup of <a href="/best-pink-walking-pads/" class="text-[#0F62FE] font-medium">pink walking pads</a> compares eight from $59.90. If you are still considering DeerRun, our guide to <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">DeerRun walking pad prices</a> sets out the range.
           </p>
           <p>
             <strong>The WalkingPad R3 Hybrid+</strong> has the longest deck of any 2-in-1 pad we

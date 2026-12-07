@@ -230,7 +230,7 @@ export default {
             it the <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a>). If it protrudes, it has tripped. The instruction in every manual is the
             same: wait five minutes, then press it back in. If the treadmill switches off during a workout,
             check the breaker, then unplug the cord, wait five minutes and plug it back in, then reseat the
-            key. If it still will not run, the manuals&rsquo; last step is to call service.
+            key. If it still will not run, the manuals&rsquo; last step is to call service. For the full sequence, see our step-by-step guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">resetting a ProForm treadmill</a>.
           </p>
           <p>
             A breaker that trips once after a long, heavy session is doing its job. One that trips on
@@ -363,7 +363,7 @@ export default {
             Because the calibration runs the treadmill all the way to its maximum incline first, a machine
             that heads straight for maximum when switched on may simply be calibrating. Let it finish. If
             it climbs and never comes down, or the incline motor hums without moving, the manuals have no
-            further owner step; at that point the incline motor, its wiring or the controller is suspect.
+            further owner step; at that point the incline motor, its wiring or the controller is suspect. For current consoles, our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline not working</a> covers calibration and what to do if it fails.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Fold it flat</h3>
           <p>

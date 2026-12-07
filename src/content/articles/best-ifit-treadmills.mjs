@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-06',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['The Best Treadmills', 'With iFIT'],
   standfirst:
@@ -141,7 +141,7 @@ export default {
             listings name the Train membership. Machines with a built-in touchscreen — the T Series 10,
             both Commercial models and the Pro 2000 — are sold with the Pro membership in mind, and it
             is Pro that unlocks the full touchscreen experience, including streaming your own
-            services on the screen.
+            services on the screen. For touchscreen machines that also fold, from iFIT and other platforms, see our <a href="/best-folding-treadmills-with-touchscreen/" class="text-[#0F62FE] font-medium">folding treadmills with touchscreens</a> roundup.
           </p>
           <p>
             The practical result is that a <a href="/best-treadmills-with-screens/" class="text-[#0F62FE] font-medium" data-autolink>touchscreen treadmill</a> tends to cost more to run as well as
@@ -162,7 +162,7 @@ export default {
             console offers. What you lose is the automatic control and the library. Our page on
             <a href="/can-you-use-nordictrack-without-ifit/" class="text-[#0F62FE] font-medium">using a NordicTrack without iFIT</a>
             covers what manual mode looks like on the touchscreen models and what changes when a
-            trial ends.
+            trial ends. Our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">what a smart treadmill costs</a> sets out the price of the machines and their plans together.
           </p>`,
     },
     {
@@ -183,7 +183,7 @@ export default {
             drift that happen as you tire, and it matters more for larger runners and for anyone doing
             long sessions. Within NordicTrack, the step from the T Series 10 to the Commercial 1750 is
             mainly a step from a 20-inch to a 22-inch belt, a 325 lb to a 400 lb rating, a larger screen
-            and a decline. That is the upgrade we think is worth paying for if you will run regularly.
+            and a decline. That is the upgrade we think is worth paying for if you will run regularly. If you decide 20 inches is enough, see our pick of the <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch wide treadmills</a>.
           </p>
           <p>
             Decline is the other difference worth knowing about. iFIT's outdoor workouts follow real
@@ -191,7 +191,7 @@ export default {
             downhill sections of a route are simply flat. The Commercial 1750, the <a href="/nordictrack-commercial-2450-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 2450</a> and
             the Pro 2000 reach -3%, which makes route workouts closer to the terrain on screen. If most
             of your iFIT use will be studio intervals rather than outdoor routes, decline matters much
-            less.
+            less. Route-style workouts are also possible without iFIT; our guide to <a href="/scenic-treadmill-routes-without-subscription/" class="text-[#0F62FE] font-medium">subscription-free scenic treadmill routes</a> explains how.
           </p>
           <p>
             Warranty terms vary by model and by retailer, and they are the figures that change most
@@ -263,7 +263,7 @@ export default {
             <strong>Updates.</strong> Touchscreen consoles download software updates, sometimes large
             ones, and an update in progress can make the treadmill look stuck. Let a first update finish
             before you start a workout, and leave the treadmill on its network after that so later
-            updates are small.
+            updates are small. If an update or the screen does get stuck, our guide to <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> explains what to try.
           </p>
           <p>
             <strong>Repairs.</strong> A fault that survives a reset — a belt that will not move, an

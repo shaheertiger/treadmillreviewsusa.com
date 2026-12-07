@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Does Incline Walking Build Glutes',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.3k',
   h1: ['Does Incline Walking', 'Build Glutes?'],
   standfirst:
@@ -168,7 +168,7 @@ export default {
             <strong>Steeper is not automatically better.</strong> Above about 12% many people
             start to lean forward or grab the rails, both of which take load off the hips, and the
             calves and Achilles take an increasing share of the strain. A 10% walk with good form
-            usually does more for the glutes than a 15% walk done hunched over the console.
+            usually does more for the glutes than a 15% walk done hunched over the console. If that strain shows up as soreness, our guide to <a href="/calf-pain-after-incline-walking/" class="text-[#0F62FE] font-medium">calf pain after incline walking</a> explains what to change.
           </p>
           <p>
             <strong>Speed matters less than posture.</strong> Slowing down to hold a steeper grade

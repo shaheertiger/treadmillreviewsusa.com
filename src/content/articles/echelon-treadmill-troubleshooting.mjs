@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-28',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Echelon Treadmill Troubleshooting:', 'Power, Error Codes, Belt, Heart Rate and App'],
   standfirst:
@@ -101,7 +101,7 @@ export default {
             ${A('/treadmill-safety-key-not-working/', 'treadmill safety key that is not working')}
             covers the switch and wiring behind it, and E00 in the code table below is the same fault reported
             by the console. A lost key can be replaced; our ${A('/best-treadmill-safety-keys/', 'safety key replacement guide')}
-            explains how to match one.
+            explains how to match one. Our guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a> covers the steps around that.
           </p>
           <h3 class="${h3}">2. The power switch</h3>
           <p>

@@ -190,7 +190,7 @@ export default {
       html: `          <p>
             <strong>Every AlterG model on AlterG&rsquo;s current FAQ unweights from 100% of body weight down to as
             little as 20%</strong>, which means the machine can take up to 80% of your weight off your legs. The
-            newer models move in 1% steps; the older M320 and F320 stop at 35% for users above 320 lb.
+            newer models move in 1% steps; the older M320 and F320 stop at 35% for users above 320 lb. For purchase and session prices, see <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">how much an AlterG treadmill costs</a>.
           </p>
           <p>
             The number on the screen is the percentage you still carry, not the percentage removed. At 60% body

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['Treadmill', 'Motor Brushes'],
   standfirst:
@@ -34,7 +34,7 @@ export default {
             spinning part of a brushed DC motor, and they wear down with use.</strong> The common
             signs of worn treadmill motor brushes are a belt that surges or hesitates under load,
             loss of power when you step on, the motor stopping mid-session while the console stays
-            on, a change in motor sound, and in bad cases sparking or a sharp electrical smell.
+            on, a change in motor sound, and in bad cases sparking or a sharp electrical smell. To work out whether the motor itself is the problem, see <a href="/how-to-tell-if-treadmill-motor-is-bad/" class="text-[#0F62FE] font-medium">how to tell if a treadmill motor is bad</a>.
           </p>
           <p>
             Replacement, on motors that allow it, is a short job: unplug and wait, remove the motor
@@ -68,7 +68,7 @@ export default {
           </p>
           <p>
             <strong>Brushless DC motors do not either.</strong> Some newer machines use brushless
-            motors, which switch current electronically rather than through brushes.
+            motors, which switch current electronically rather than through brushes. Our guide to the <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">best low-maintenance treadmills</a> looks at motor type alongside the other upkeep each machine needs.
           </p>
           <p>
             <strong>How to tell which you have:</strong> the manual or parts diagram is the reliable

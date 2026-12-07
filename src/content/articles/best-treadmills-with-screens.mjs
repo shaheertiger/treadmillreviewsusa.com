@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-05',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Best Treadmills', 'With Screens'],
   standfirst:
@@ -71,7 +71,7 @@ export default {
             Ordered from the smallest screen to the largest. Every specification line carries only figures
             that the maker and at least one other source agree on for the current model number, and every
             price is dated with its source. "Without a subscription" on each card means what the treadmill
-            does if you never pay, or stop paying, for the platform behind the screen.
+            does if you never pay, or stop paying, for the platform behind the screen. For a large-screen machine outside the big platforms, see our <a href="/yesoul-t3s-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S Plus review</a>.
           </p>`,
     },
     {
@@ -242,7 +242,7 @@ export default {
             <a href="/best-smart-treadmills/" class="text-[#0F62FE] font-medium">best smart treadmills</a>
             guide covers the platforms in more depth, and
             <a href="/best-treadmills-for-zwift/" class="text-[#0F62FE] font-medium">our Zwift treadmill picks</a>
-            suit runners who bring their own screen.
+            suit runners who bring their own screen. If the machine also has to fold away, see our guide to <a href="/best-folding-treadmills-with-touchscreen/" class="text-[#0F62FE] font-medium">folding treadmills with a touchscreen</a>.
           </p>
           <p>
             Choose a screen if you will follow classes several times a week, if you need on-screen guidance

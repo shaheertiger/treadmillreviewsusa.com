@@ -8,10 +8,10 @@ export default {
     'Start with 6 rounds of 1 minute hard and 2 easy, once a week. Five treadmill interval workouts in one table, how to set a pace you can finish, and safety.',
   crumbLabel: 'Treadmill Interval Workouts',
   kicker: 'Training Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '5.2k',
   h1: ['Interval Training', 'on a Treadmill'],
   standfirst:

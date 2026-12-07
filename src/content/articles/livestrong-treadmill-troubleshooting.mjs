@@ -97,7 +97,7 @@ export default {
             LIVESTRONG model names hide several hardware versions. The LS10.0T alone exists as TM406, TM406B,
             TM438 (sold as the LS10.T-02) and TM438C (the Canadian LS10.0T-C2), and <a href="/treadmill-parts/" class="text-[#0F62FE] font-medium" data-autolink>parts suppliers</a> list them
             separately. The owner’s manual puts the serial number on a white barcode sticker near the power
-            switch and cord. Photograph it before you order anything or search for a manual.
+            switch and cord. Photograph it before you order anything or search for a manual. Our <a href="/livestrong-ls10-0t-treadmill/" class="text-[#0F62FE] font-medium">LIVESTRONG LS10.0T guide</a> covers the model’s specs and versions.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Which manual covers what</h3>
           <p>
@@ -402,7 +402,7 @@ export default {
             LS9.9T manual checks that it is still on both pulleys and re-aligns or replaces it if not; the LS10.0T
             drive belt was listed at $29.10 in October 2026. Our guide to
             <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">treadmill belt slipping</a>
-            covers when a running belt is past adjusting.
+            covers when a running belt is past adjusting. Should the drive belt need replacing, our guide to <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">drive belt replacement cost</a> covers the bill.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Drifting to one side</h3>
           <p>

@@ -9,9 +9,10 @@ export default {
   crumbLabel: 'What Speed Is a 10-Minute Mile?',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 21, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['What Speed Is a 10-Minute Mile', 'On a Treadmill?'],
   standfirst:
@@ -171,7 +172,7 @@ export default {
           </p>
           <p>
             <strong>11-minute mile: 5.45 mph.</strong> Set 5.5 mph for a 10:55 mile or 5.4 mph for
-            about 11:07. Either is close enough for a training run.
+            about 11:07. Either is close enough for a training run. To work out which pace suits you, see our guide to <a href="/what-speed-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">what speed to run on a treadmill</a>.
           </p>
           <p>
             <strong>12-minute mile: 5.0 mph.</strong> Another exact one. A 12-minute mile is a
@@ -362,7 +363,7 @@ export default {
             <strong>5. Keep most runs easy.</strong> Bones, tendons and joints adapt to running
             more slowly than the heart and lungs do. Aches that build from run to run are a sign to
             back off for a few days. If pain persists, or you have a medical condition, ask a doctor
-            or physical therapist before pushing on.
+            or physical therapist before pushing on. Our guide to <a href="/shin-splints-from-treadmill/" class="text-[#0F62FE] font-medium">shin splints from the treadmill</a> covers one of the most common of those aches.
           </p>`,
     },
     {

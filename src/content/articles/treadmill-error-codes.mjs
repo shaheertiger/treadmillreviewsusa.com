@@ -99,7 +99,7 @@ export default {
             and TR65 manuals both run from E0 to E7, but they describe E1 differently: the TR65 manual calls it a missing
             speed signal and points at the speed sensor, while the TRX1000 manual describes the symptom (E1 appearing eight
             to ten seconds after you press Start) and lists the motor, a loose connector and the console cable as the things
-            to check.
+            to check. For E1 and LUBE on a LIVESTRONG, see our <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill troubleshooting</a> guide.
           </p>
           <p>
             Budget brands add another layer. Many walking pads and folding treadmills sold under different names use

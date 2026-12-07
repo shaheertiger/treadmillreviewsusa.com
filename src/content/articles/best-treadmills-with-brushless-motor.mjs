@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills With Brushless Motors',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-24',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['Best Treadmills With Brushless Motors', 'What the Label Buys, and the Picks Worth It'],
   standfirst:
@@ -43,7 +43,7 @@ export default {
             a brushless machine for running at up to 12.5 mph; buy the Sole F85 if you want a brushless motor in a
             full-size treadmill from an established brand.</strong> For tighter budgets, Sunny’s Smart Wi-Fi model
             and <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a>’s 20% incline treadmill come in under $500, and MERACH’s W50 and LONTEK’s 32% pad are the
-            brushless walking pads to look at.
+            brushless walking pads to look at. For the full UMAY price range, see our guide to <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">UMAY treadmill prices</a>.
           </p>
           <ul>
             <li><strong>What brushless buys:</strong> no brushes to wear or replace, and less motor noise. It does not add power.</li>
@@ -145,7 +145,7 @@ export default {
             feedback to know where the rotor is. The result keeps the DC motor’s fine speed control and compact size while
             removing the main mechanical wear part. As our
             <a href="/ac-vs-dc-treadmill-motor/" class="text-[#0F62FE] font-medium">AC vs DC motor guide</a>
-            puts it, brushless is a genuine feature but not a rating.
+            puts it, brushless is a genuine feature but not a rating. For the wider picture of upkeep, including belts and decks, see our guide to the <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">best low-maintenance treadmills</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

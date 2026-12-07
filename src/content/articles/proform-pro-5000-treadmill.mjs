@@ -5,10 +5,10 @@ export default {
     "The ProForm Pro 5000 has running specs at a mid-market price: a 3.75 CHP motor, a 22 x 60-inch deck and decline to -3%. The catch is the iFIT console's cost.",
   crumbLabel: 'ProForm Pro 5000',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-15',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['ProForm Pro 5000', 'Treadmill Review'],
   standfirst:
@@ -104,7 +104,7 @@ export default {
           <p>
             If you do not race, decline is a novelty you will use twice. It should not drive the
             purchase, and it is not a reason to choose this machine over one with a better
-            warranty or a longer parts term.
+            warranty or a longer parts term. If the incline or decline stops working, our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline not working</a> covers the fixes.
           </p>
           <p>
             The 15% incline ceiling is the more broadly useful end of the same mechanism, and it is

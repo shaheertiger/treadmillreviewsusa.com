@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-04',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Treadmill Roller Replacement Cost:', 'Front and Rear Rollers, Bearings, Belts and Labor'],
   standfirst: `A replacement treadmill roller cost $80 to $140 in nine of every ten listings we collected on 4 December 2026, with a median of $116.99 across 1,665 complete front (drive) and rear (idler) rollers. Maker parts stores asked $34.99 to $184.99. A technician adds roughly $185 to $270 per visit, so a fitted roller usually lands between about $300 and $420, and a roller clean or a belt adjustment fixes many &ldquo;roller&rdquo; noises for nothing.`,
@@ -511,7 +511,7 @@ export default {
             an alignment jig to under 1.5 mm and its tension with a tension meter (275 to 330 Hz). Most owners do not
             have those two tools, which is why Schwinn rates the same job on the 810 as advanced. If you do it at home,
             fit a new drive belt with the roller if the old one is worn, line the pulleys up by eye as closely as you
-            can, and stop if the drive belt squeals or walks off the pulley.
+            can, and stop if the drive belt squeals or walks off the pulley. If the drive belt needs replacing too, our guide to <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">drive belt replacement cost</a> has the figures.
           </p>
           <p>
             Practical cautions: unplug the treadmill and wait before you open it; a treadmill is heavy and awkward, and

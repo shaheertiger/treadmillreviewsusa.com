@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-24',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Peloton Tread Troubleshooting:', 'Power, Safety Key, Screen, Knobs and Belt'],
   standfirst:
@@ -170,7 +170,7 @@ export default {
             Tread down mid-run. If yours stops at random and is on a GFCI outlet, Peloton&rsquo;s fix is to
             move it to a different outlet, not to keep resetting the GFCI. This is the single most
             Peloton-specific step on this page, and it surprises owners who have run other treadmills on
-            the same outlet without trouble.
+            the same outlet without trouble. Our guide to the <a href="/treadmill-gfci-outlet/" class="text-[#0F62FE] font-medium">treadmill GFCI outlet</a> explains why some machines trip one and others do not.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -203,7 +203,7 @@ export default {
             poorly grounded outlet can also show up as shocks from the rails or screen, especially in dry
             winter air on carpet. Our guide to
             <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>
-            covers mats and humidity; the outlet comes first.
+            covers mats and humidity; the outlet comes first. Our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">electric shock vs static</a> explains when a shock points to a fault instead. To check the outlet, see <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a>.
           </p>`,
     },
     {

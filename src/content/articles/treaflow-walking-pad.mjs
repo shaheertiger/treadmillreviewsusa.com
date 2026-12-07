@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treaflow Walking Pad',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['Treaflow Walking Pad', 'Review: The 3100W'],
   standfirst:
@@ -386,7 +386,7 @@ export default {
             and the
             <a href="/east-urban-home-treadmill/" class="text-[#0F62FE] font-medium">East Urban Home treadmill</a>
             show what it looks like when a product cannot be pinned down — which, to its credit, the
-            Treaflow can.
+            Treaflow can. Our guide to <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">DeerRun walking pad prices</a> lists what the DeerRun range costs.
           </p>`,
     },
   ],

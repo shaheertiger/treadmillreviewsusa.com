@@ -104,7 +104,7 @@ export default {
             bellicon, from the maker's US store, all read on 7 December 2026. Where a listing does not state a
             figure, the card says so rather than filling the gap. We have not tested these rebounders; they were
             picked on the folding design, the stated folded size, the stated weight rating, the setup steps and
-            the price.
+            the price. If a high weight rating matters more than folding, see the <a href="/best-rebounders-for-heavy-people/" class="text-[#0F62FE] font-medium">best rebounders for heavy people</a>.
           </p>`,
     },
     {

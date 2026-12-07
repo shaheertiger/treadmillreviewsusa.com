@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Can You Run on', 'a Walking Pad?'],
   standfirst:
@@ -66,7 +66,7 @@ export default {
       html: `          <p>
             For most adults, the natural switch from walking to jogging happens somewhere between
             about 4 and 5 mph; below that, walking is the more comfortable gait, and above it,
-            running is. That transition point is exactly where most walking pads stop.
+            running is. That transition point is exactly where most walking pads stop. For the speeds that suit desk work and workouts, see <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a>.
           </p>
           <p>
             The table below shows common speeds as time per mile — arithmetic, 60 divided by mph —

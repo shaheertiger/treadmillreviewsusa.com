@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Weslo Treadmill Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-23',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['Weslo Treadmill Troubleshooting:', 'Won’t Start, Belt and Speed Problems'],
   standfirst: `Most Weslo faults are the safety key, a tripped power switch on the frame beside the cord, an outlet Weslo’s manuals say the treadmill cannot use (GFCI), or a walking belt that needs a quarter-turn of tension or a half-turn of centring. Here is the order to check them in, taken from Weslo’s own owner’s manuals, and what to have ready if you need parts for a machine that is no longer made.`,
@@ -83,7 +83,7 @@ export default {
             Weslo was a sister brand of ProForm and NordicTrack, and their manuals follow the same pattern;
             our ${A('/proform-treadmill-troubleshooting/', 'ProForm treadmill troubleshooting')} guide covers
             the same reset switch, key and belt steps on a current machine, and is worth reading alongside
-            this one. The same family resemblance applies to <a href="/golds-gym-treadmill/" class="text-[#0F62FE] font-medium">Gold’s Gym treadmills</a>, which ICON also made under licence until 2019.
+            this one. The same family resemblance applies to <a href="/golds-gym-treadmill/" class="text-[#0F62FE] font-medium">Gold’s Gym treadmills</a>, which ICON also made under licence until 2019. Owners of older ICON machines may also find our guide to <a href="/old-proform-treadmill-problems/" class="text-[#0F62FE] font-medium">old ProForm treadmill problems</a> useful.
           </p>`,
     },
     {

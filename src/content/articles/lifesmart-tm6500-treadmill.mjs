@@ -257,7 +257,7 @@ export default {
             The TM4500 PowerTouch was the LifeSmart most people knew from Costco. LifeSmart&rsquo;s own product page now says
             it &ldquo;has been discontinued and will not be restocked&rdquo; and names the TM4000C as its replacement, as our
             ${A('/lifesmart-treadmills/', 'LifeSmart treadmills guide')} records. The TM6500 is not that replacement; it is a
-            larger machine sold in the same Costco slot. Against the TM4500, it changes four things.
+            larger machine sold in the same Costco slot. Against the TM4500, it changes four things. Our <a href="/lifesmart-tm4500-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM4500 review</a> covers the older machine in full.
           </p>
           <ul>
             <li><strong>The console.</strong> The TM4500 had a conventional LED console. The TM6500 has a 22-inch HD

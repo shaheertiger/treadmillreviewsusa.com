@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'New Year 2027',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-30',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['New Year', 'Walking Pad Deals 2027'],
   standfirst:
@@ -311,7 +311,7 @@ export default {
             Most walking pads bought in January are bought to walk while working. The advice below is general guidance on
             using a pad at a desk, not a training plan and not measured findings. If you have a heart, joint or balance
             condition, or have been inactive for a long time, ask your doctor or a physical therapist before starting. This
-            site reviews equipment and does not give medical advice.
+            site reviews equipment and does not give medical advice. For a step-by-step start, see our guide on <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a>.
           </p>
           <ul>
             <li><strong>Start slow and short.</strong> Walking and typing at the same time takes practice. Begin at the bottom of the speed range for short spells, and add time before you add speed. Most people find a slower pace works for typing and a faster one for calls or reading.</li>

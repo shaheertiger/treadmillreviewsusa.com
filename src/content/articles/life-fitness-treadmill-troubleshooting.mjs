@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-02',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['Life Fitness Treadmill Troubleshooting:', 'Power, E-Stop, Belt, Incline and Console Fixes'],
   standfirst:
@@ -47,7 +47,7 @@ export default {
             <strong>Check that the red E-Stop magnet is seated, that the power switch at the front of the
             base is on, and that the treadmill is on its own grounded circuit, then press the Energy Saver
             button in case the console is just asleep.</strong> That covers most &ldquo;dead&rdquo; Life
-            Fitness treadmills. If the problem survives a power cycle, match your symptom below.
+            Fitness treadmills. If the problem survives a power cycle, match your symptom below. For how to do a clean power cycle, see our guide on <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a>.
           </p>
           <ul>
             <li><strong>Blank console:</strong> Energy Saver mode, the ON/OFF switch, the outlet, then the
@@ -316,7 +316,7 @@ export default {
             tracking; then reset the reminder. On the T3, the reset is in the Settings menu: scroll to
             &ldquo;HOURS SINCE BELT LUBRICATION&rdquo; and hold the down arrow for 10 seconds (the console
             manuals say five seconds on the Belt Lube Timer). The T3 table lists this as a yearly task
-            prompted by the message.
+            prompted by the message. For the LUBE message on a LIVESTRONG, see our <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill troubleshooting</a> guide.
           </p>
           <p>
             For the Run CX, Club Series+ and the commercial frames, the maintenance schedules have no

@@ -39,7 +39,7 @@ export default {
             Start, and that if you do not renew you keep access to a limited number of iFIT
             workouts. What needs the paid membership is everything automatic: trainer-led classes,
             Follow Trainer speed and incline changes, SmartAdjust, heart-rate control, app syncing
-            and, on touchscreen models, streaming.
+            and, on touchscreen models, streaming. If those features stop working on a machine that has them, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT troubleshooting guide</a> covers the usual causes.
           </p>
           <ul>
             <li><strong>Works unpaid:</strong> the motor, belt, speed and incline keys, the full
@@ -111,7 +111,7 @@ export default {
             Carbon TLX, Carbon Pro 2000 and <a href="/proform-carbon-pro-9000-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Carbon Pro 9000</a>. If your machine stops short of its
             listed range in manual mode, that is a fault to report, not a membership lock; our
             <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm troubleshooting guide</a>
-            covers incline and speed problems.
+            covers incline and speed problems. For incline faults alone, see our <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline calibration guide</a>.
           </p>`,
     },
     {
@@ -147,7 +147,7 @@ export default {
             If the console freezes on a sign-in screen, refuses to start the belt or loops through
             updates, the cause is usually software or power rather than the membership. Our
             <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm treadmill troubleshooting</a>
-            page walks through the power cycle and reset checks to try first.
+            page walks through the power cycle and reset checks to try first. Our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">how to reset a ProForm treadmill</a> explains each of those resets in turn.
           </p>`,
     },
     {
@@ -218,7 +218,7 @@ export default {
             required with the purchase and to access content and features, includes one month for
             new members, and says the plan auto-renews at $15 a month plus tax unless cancelled.
             Target's City L6 listing adds that iFIT membership activation requires a credit or debit
-            card and auto-renews for a fee.
+            card and auto-renews for a fee. Our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a smart treadmill costs</a> adds those fees to the machine price across brands.
           </p>
           <p>
             <strong>What owners and reviewers report.</strong> Our

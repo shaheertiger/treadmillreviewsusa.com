@@ -86,7 +86,7 @@ export default {
             This page goes deeper on one model from our guide to
             <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmills</a>, which covers the whole
             range, Costco&rsquo;s models and the discontinued TM4500. For every model&rsquo;s price side by side, see our
-            <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a>.
+            <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a>. If you are weighing a used TM4500, our <a href="/lifesmart-tm4500-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM4500 review</a> covers its specs and status.
           </p>`,
     },
     {
@@ -337,7 +337,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">TM3000 vs TM5000: +$500</h3>
           <p>
             The TM5000 adds 15% incline, 14 mph, a 60-inch belt, a 16-inch touchscreen and a 4.0 HP motor for $1,699 on
-            7 December. Pay it if you walk steep inclines or want a screen; otherwise the TM4000C sits between the two.
+            7 December. Pay it if you walk steep inclines or want a screen; otherwise the TM4000C sits between the two. Our <a href="/lifesmart-tm5000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 review</a> looks at the larger model in full.
           </p>`,
     },
     {

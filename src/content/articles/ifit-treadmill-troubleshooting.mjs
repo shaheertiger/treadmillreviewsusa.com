@@ -345,7 +345,7 @@ export default {
             is a common reason owners think the deck is &ldquo;moving on its own&rdquo; at start-up. If the
             incline still misbehaves after a calibration, our
             <a href="/treadmill-incline-not-working/" class="${a}">treadmill incline not working</a> guide
-            covers the motor and wiring checks.
+            covers the motor and wiring checks. For ProForm machines specifically, see our <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline not working</a> guide.
           </p>
           <p>
             The 2018 and 2013 manuals put these options in a separate maintenance mode reached through the

@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Treadmills for Garage',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.2k',
   h1: ['Best Treadmills', 'for a Garage'],
   standfirst:
@@ -195,7 +195,7 @@ export default {
             table also links a console that shuts off when touched "on a cold day" to static and
             grounding; our guide to
             <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>
-            covers why dry winter air makes it worse.
+            covers why dry winter air makes it worse. Our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a> explains when a shock is something more serious.
           </p>
           <p>
             <strong>In summer,</strong> a closed garage can get very hot. The motor and controller shed

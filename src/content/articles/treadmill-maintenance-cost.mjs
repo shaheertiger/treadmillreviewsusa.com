@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treadmill Maintenance Cost',
   kicker: 'Ownership',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '3.2k',
   h1: ['Treadmill', 'Maintenance Cost'],
   standfirst:
@@ -48,7 +48,7 @@ export default {
           <p>
             That is the whole routine cost. There is no annual service requirement on a home
             treadmill, no filter to replace and no fluid to change. The entire discipline is
-            lubricate, clean, and check tension and tracking.
+            lubricate, clean, and check tension and tracking. If you want that list as short as possible, our guide to <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">low-maintenance treadmills</a> compares the machines that ask the least of you.
           </p>`,
     },
     {

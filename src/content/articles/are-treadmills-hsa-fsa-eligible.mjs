@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Are Treadmills HSA or FSA Eligible',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Are Treadmills', 'HSA or FSA Eligible?'],
   standfirst:
@@ -38,7 +38,7 @@ export default {
             HSA expense. It can be eligible when it is bought primarily to treat a specific
             medical condition a clinician has diagnosed, which in practice usually means a Letter
             of Medical Necessity from that clinician.</strong> The same rule applies to <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking
-            pads</a> and other home exercise equipment.
+            pads</a> and other home exercise equipment. If an anti-gravity treadmill is what your clinician has in mind, our guide to <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">how much an AlterG treadmill costs</a> covers buying one and paying per session.
           </p>
           <p>
             The test comes from the federal definition of medical care that IRS Publication 502

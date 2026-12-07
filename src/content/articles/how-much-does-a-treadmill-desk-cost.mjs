@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-24',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   h1: ['How Much Does a', 'Treadmill Desk Cost?'],
   standfirst:
     'A treadmill desk costs about $150 to $350 if you slide a walking pad under a standing desk you already own, about $215 to $1,000 if you buy a pad and a new desk together, and $2,048 to $3,840 for an integrated office treadmill desk from LifeSpan, InMovement or iMovR. Every price below is from Amazon or the maker on 24 November 2026, with the totals for each setup, what the extra money buys and what it costs to run.',
@@ -216,7 +216,7 @@ export default {
             has no figure here. LifeSpan&rsquo;s TR1000 desks were listed but shown unavailable. On Amazon, searches for
             &ldquo;treadmill desk&rdquo; mostly return &ldquo;3-in-1&rdquo; walking pads with a clip-on tray, such as
             Hccsport&rsquo;s at $284.99 (3.5 HP, 8 mph, 300 lb, per the listing). A tray on handlebars is not a desk:
-            it is fine for a phone or tablet, but there is no height adjustment worth the name for a keyboard and monitor.
+            it is fine for a phone or tablet, but there is no height adjustment worth the name for a keyboard and monitor. For one 3-in-1 pad that comes with its own tabletop, see our <a href="/lifesmart-tm2202-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM2202 review</a>. Our roundup of <a href="/best-walking-pads-with-desk/" class="text-[#0F62FE] font-medium">walking pads with a desk</a> compares the 3-in-1 machines in this category.
           </p>`,
     },
     {
@@ -293,14 +293,14 @@ export default {
           <p>
             At 30 cents per kWh, as in parts of California and New England, multiply by about 1.8. The desk itself barely
             registers: UPLIFT&rsquo;s V3 frame listing gives 0.1 watts on standby. Electricity is the smallest cost of a
-            treadmill desk by a long way.
+            treadmill desk by a long way. For the pad on its own, read <a href="/how-much-electricity-does-a-walking-pad-use/" class="text-[#0F62FE] font-medium">how much electricity a walking pad uses</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Upkeep</h3>
           <p>
             Most walking pads need occasional <a href="/treadmill-belt-lubrication/" class="text-[#0F62FE] font-medium" data-autolink>belt lubrication</a> and tension checks; LifeSpan sells its silicone lubricant
             at $17 and a mat-plus-lubricant starter kit at $79 or $89, and our walking pad price guide puts a bottle at
             about $15 to $25. LifeSpan&rsquo;s Fit Desk lists a self-lubricating, lubrication-free belt, which removes that
-            job. Budget $15 to $25 a year if your pad needs it.
+            job. Budget $15 to $25 a year if your pad needs it. Cleaning costs little beyond a cloth; our guide on <a href="/how-to-clean-a-walking-pad/" class="text-[#0F62FE] font-medium">how to clean a walking pad</a> covers it.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Five-year cost</h3>
           <p>

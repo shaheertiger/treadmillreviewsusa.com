@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Home Cardio Equipment Guide',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Home Exercise Equipment:', 'Which Cardio Machine?'],
   standfirst:
@@ -180,7 +180,7 @@ export default {
             corner, a fitness rebounder fits in about four feet of floor but needs headroom; our
             <a href="/best-rebounders/" class="text-[#0F62FE] font-medium">rebounder guide</a>
             works out the ceiling height for your height. For any machine, check the
-            route into the room as well as the room itself.
+            route into the room as well as the room itself. If a rebounder has to be put away between sessions, see our picks of the <a href="/best-folding-rebounders/" class="text-[#0F62FE] font-medium">best folding rebounders</a>.
           </p>`,
     },
     {

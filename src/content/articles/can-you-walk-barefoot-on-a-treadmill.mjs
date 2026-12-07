@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Can You Walk Barefoot on a Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['Can You Walk Barefoot', 'on a Treadmill?'],
   standfirst:
@@ -315,7 +315,7 @@ export default {
       html: `          <p>
             Wear a well-fitting walking or running shoe with a flat, flexible rubber sole, a secure
             fit and laces tied — that covers the vast majority of treadmill users, and you probably
-            already own a suitable pair.
+            already own a suitable pair. If your feet go numb in them, see <a href="/numb-feet-on-treadmill/" class="text-[#0F62FE] font-medium">numb feet on the treadmill</a>.
           </p>
           <p>
             You do not need special treadmill shoes. The belt is a flat, even surface, so trail

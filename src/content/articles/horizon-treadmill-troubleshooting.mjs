@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Horizon Treadmill Troubleshooting:', 'Won’t Start, Belt and Console Problems'],
   standfirst: `Most Horizon faults come down to the safety key, a power supply Horizon does not allow (a GFCI outlet, a power strip or a shared circuit), a running belt that needs a quarter-turn of tension or centring, or a LUBE message that stops the belt until it is cleared. Here is the order to check them in, using Horizon’s own help-centre procedures, and what to have ready when you call Horizon support.`,
@@ -184,7 +184,7 @@ export default {
       heading: 'Resetting the Console and Updating the Software',
       html: `          <p>
             “Reset” means three different things on a Horizon, and they do very different amounts of
-            work.
+            work. Our brand-neutral guide on <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a> sorts the same kinds of reset by how much they do.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The console reset</h3>
           <p>
@@ -240,7 +240,7 @@ export default {
           </ol>
           <p>
             Before any of that, check the display. A LUBE or LUBE BELT message stops the belt by design,
-            and is covered in the lubrication section below.
+            and is covered in the lubrication section below. On a LIVESTRONG machine, see our <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill troubleshooting</a> guide.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Stops and resets, or speed is erratic</h3>
           <p>
@@ -331,7 +331,7 @@ export default {
             drive belt or a <a href="/treadmill-deck-replacement/" class="text-[#0F62FE] font-medium" data-autolink>worn deck</a>. Horizon’s advice is to inspect the belt for curling, fraying, rips and
             seam problems each time you lubricate. Our guide to a
             <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">treadmill belt that slips</a>
-            explains why tightening is so often the wrong first move and when a belt is past adjusting.
+            explains why tightening is so often the wrong first move and when a belt is past adjusting. If the edges are what caught your eye, our page on <a href="/treadmill-belt-fraying/" class="text-[#0F62FE] font-medium">a fraying treadmill belt</a> goes through the causes.
           </p>`,
     },
     {

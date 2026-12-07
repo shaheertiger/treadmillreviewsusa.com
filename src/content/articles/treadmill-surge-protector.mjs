@@ -5,10 +5,10 @@ export default {
     'Whether to plug a treadmill into a surge protector, why ordinary power strips trip or overheat, what joule and UL 1449 ratings mean, and why extension cords are a bad idea.',
   crumbLabel: 'Treadmill Surge Protector',
   kicker: 'Setup',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Do You Need a Surge', 'Protector for a Treadmill?'],
   standfirst:
@@ -195,7 +195,7 @@ export default {
             Treadmill motors are fairly robust against brief electrical disturbances. The part that
             is not is the electronics — and above all the motor controller board, sometimes called
             the lower board or motor control board, which sits in the <a href="/how-to-vacuum-treadmill-motor-compartment/" class="text-[#0F62FE] font-medium" data-autolink>motor compartment</a> and turns
-            mains power into the regulated supply that drives the motor.
+            mains power into the regulated supply that drives the motor. Our page on the <a href="/treadmill-motor-control-board/" class="text-[#0F62FE] font-medium">treadmill motor control board</a> explains what that part does and how to tell when it has failed.
           </p>
           <p>
             The controller is typically the most expensive electronic component to replace, and on
@@ -316,13 +316,13 @@ export default {
             outlets and breakers that cuts power within a fraction of a second if it detects current
             leaking to ground, such as through a person. US electrical code requires GFCI
             protection in many locations, including bathrooms, kitchens, garages, outdoors and many
-            basements, and the specific requirements depend on the code edition your area follows.
+            basements, and the specific requirements depend on the code edition your area follows. If you have felt a shock on the machine, our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a> explains what to do next.
           </p>
           <p>
             Treadmills raise a wrinkle here. Motor controllers can produce small leakage currents in
             normal operation, and some treadmills are known to trip GFCI protection occasionally as a
             result — the machine cuts out and the outlet needs resetting. Some manuals mention this;
-            a few advise against connecting to a GFCI-protected circuit.
+            a few advise against connecting to a GFCI-protected circuit. Our guide to the <a href="/treadmill-gfci-outlet/" class="text-[#0F62FE] font-medium">treadmill GFCI outlet</a> sets out what each maker says.
           </p>
           <p>
             Do not resolve this by removing or bypassing GFCI protection. It exists to stop

@@ -9,9 +9,9 @@ export default {
   kicker: 'History',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ["When Was the Treadmill Invented,", "and Who Invented It?"],
   standfirst: "The treadmill was invented in 1818, when English engineer William Cubitt (1785–1861) introduced his treadwheel to British prisons. Walking-powered wheels are far older, and the exercise treadmill came later: a US patent in 1913, the medical treadmill in the 1950s and the first home treadmill in the late 1960s.",
@@ -338,7 +338,7 @@ export default {
             treadmill to 1952, so "the early 1950s" is the safe summary. University of Washington
             Magazine calls the lightweight cardiac treadmill "arguably" Quinton's most influential
             invention and says that "before Quinton, treadmills were too cumbersome to fit into a
-            medical setting."
+            medical setting." For one of today’s clinical machines, our guide to <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">what an AlterG treadmill costs</a> sets out the prices.
           </p>
           <p>
             When the university declined to license some of his devices, Quinton launched his own
@@ -373,7 +373,7 @@ export default {
             Bruce himself explained the idea simply: "You would never buy a used car without taking
             it out for a drive." Our
             <a href="/treadmill-stress-test/" class="text-[#0F62FE] font-medium">treadmill stress test explainer</a>
-            describes how the test runs today, and our page on <a href="/average-time-on-treadmill-stress-test-by-age/" class="text-[#0F62FE] font-medium">average time on a treadmill stress test by age</a> explains what finishing stage 2, 3 or 4 means for someone your age.
+            describes how the test runs today, and our page on <a href="/average-time-on-treadmill-stress-test-by-age/" class="text-[#0F62FE] font-medium">average time on a treadmill stress test by age</a> explains what finishing stage 2, 3 or 4 means for someone your age. And when the outcome is abnormal, our guide to <a href="/positive-treadmill-stress-test/" class="text-[#0F62FE] font-medium">a positive treadmill stress test</a> explains what the label does and does not mean.
           </p>
           <p>
             In hindsight this period did more for the modern treadmill than any earlier patent: it

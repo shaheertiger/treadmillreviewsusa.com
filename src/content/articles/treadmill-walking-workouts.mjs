@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Walking Workouts',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Treadmill Walking', 'Workouts'],
   standfirst:
@@ -53,7 +53,7 @@ export default {
           <p>
             Do three to five sessions a week, keep most of them steady or easy, and make no more
             than one or two of them genuinely hard. That is the shape almost every sensible
-            walking plan comes back to. If you have diabetes, our guide to <a href="/treadmill-walking-for-diabetes/" class="text-[#0F62FE] font-medium">treadmill walking for diabetes</a> suggests timing some of those walks for 10 to 15 minutes after meals.
+            walking plan comes back to. If you have diabetes, our guide to <a href="/treadmill-walking-for-diabetes/" class="text-[#0F62FE] font-medium">treadmill walking for diabetes</a> suggests timing some of those walks for 10 to 15 minutes after meals. Our page on <a href="/walking-on-treadmill-after-eating/" class="text-[#0F62FE] font-medium">walking on a treadmill after a meal</a> goes into how soon and how long.
           </p>`,
     },
     {
@@ -71,7 +71,7 @@ export default {
           <p>
             <strong>Your brisk pace.</strong> Purposeful walking where you can still talk, but would
             rather not deliver a speech. Breathing is noticeably quicker. For many adults this is
-            around 3 to 3.5 mph. This is the pace most of the sessions below are built on.
+            around 3 to 3.5 mph. This is the pace most of the sessions below are built on. To see how your own pace compares, our guide to <a href="/average-walking-speed-on-a-treadmill/" class="text-[#0F62FE] font-medium">average walking speed on a treadmill</a> sets out the figures by age and sex.
           </p>
           <p>
             <strong>Your fast pace.</strong> The quickest you can walk without your stride turning
@@ -290,7 +290,7 @@ export default {
             working glutes and calves, and a heart rate well above a flat brisk walk. Your calves
             and Achilles tendons are the limiting factor for most people, and they adapt more
             slowly than your fitness — so a session can feel fine on the day and leave you sore
-            for several days afterwards.
+            for several days afterwards. For what that soreness means and how to ease off, see <a href="/calf-pain-after-incline-walking/" class="text-[#0F62FE] font-medium">calf pain after incline walking</a>.
           </p>
           <p>
             <strong>Get there gradually.</strong> Reach this session by way of incline intervals
@@ -393,7 +393,7 @@ export default {
           <p>
             <strong>Lean from the ankles on an incline.</strong> A slight forward lean with the chest
             up, as on a real hill. Folding at the waist or leaning back against the rails both load
-            the lower back.
+            the lower back. If your back is already the issue, read <a href="/treadmill-walking-for-back-pain/" class="text-[#0F62FE] font-medium">treadmill walking for back pain</a> before you start.
           </p>
           <p>
             <strong>Always warm up and cool down.</strong> Three to five minutes of easy flat walking
@@ -419,7 +419,7 @@ export default {
             intervals work well, as long as the machine reaches your fast pace — check the top
             speed, as some <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pads</a> are limited to around 4 mph. Incline intervals, the
             pyramid and the hill climb need a grade; substitute extra speed-walk sessions, or build
-            those days around time and distance instead.
+            those days around time and distance instead. If you use a pad, our guide to <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a> helps you set your paces.
           </p>
           <p>
             A no-incline machine is a reasonable choice for steady walking and desk use, and a

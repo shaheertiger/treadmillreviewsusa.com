@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Getting On and Off Safely',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Safety',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-17',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['How to Get On and Off', 'a Treadmill Safely'],
   standfirst:
@@ -35,7 +35,7 @@ export default {
             waistband, start the belt at its lowest speed, then step on while holding the
             handrails and walk in the centre of the belt.</strong> To get off, return the incline
             to zero, slow to the lowest speed, press stop, keep walking as the belt slows, and
-            step off to the side only once the belt has completely stopped.
+            step off to the side only once the belt has completely stopped. If you feel light-headed when you step off, see <a href="/dizzy-after-treadmill/" class="text-[#0F62FE] font-medium">dizziness after the treadmill</a>.
           </p>
           <ul>
             <li><strong>Never step onto a belt already moving at walking pace</strong> from the

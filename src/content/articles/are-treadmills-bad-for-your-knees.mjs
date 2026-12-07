@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Are Treadmills Bad for Your Knees?',
   kicker: 'Training',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Are Treadmills Bad', 'for Your Knees?'],
   standfirst:

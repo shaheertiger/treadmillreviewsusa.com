@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-22',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['Walking Pad Not Working?', 'Belt, Remote and Power Fixes'],
   standfirst:
@@ -37,7 +37,7 @@ export default {
             <strong>Check, in order: the power switch and outlet, the safety key or magnet, the remote&rsquo;s battery and
             pairing, then the belt. Then do a clean restart: switch off, unplug for a minute, plug back in.</strong> That
             clears most pads that will not start or respond. If the belt slips or drifts, lubricate and adjust it as the
-            manual says. If the pad stops on its own after a while, suspect heat or overload.
+            manual says. If the pad stops on its own after a while, suspect heat or overload. If you are new to pads, our guide on <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a> covers normal operation.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Symptom</th><th class="${th}">Most likely cause</th><th class="${th}">First fix</th></tr></thead>

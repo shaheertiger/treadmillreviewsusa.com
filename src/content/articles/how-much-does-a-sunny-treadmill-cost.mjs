@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-27',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Sunny Treadmill Cost?'],
   standfirst:
@@ -44,7 +44,7 @@ export default {
       html: `          <p>
             <strong>A Sunny Health & Fitness treadmill cost $199.99 to $2,999.99 on Sunny’s store on 27 November 2026,
             and most of its in-stock motorised folding treadmills were $399.99 to $799.99.</strong> Amazon was cheaper on
-            most of the models we could match, by about $20 to $500.
+            most of the models we could match, by about $20 to $500. For another brand checked the same way, see <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a UMAY treadmill costs</a>.
           </p>
           <ul>
             <li><strong>Manual (no motor):</strong> $199.99 for the SF-T1407SMART on Sunny’s store; $179.88 on Amazon.</li>

@@ -74,7 +74,7 @@ export default {
             $500 more than LifeSmart&rsquo;s TM3000 and TM4000C; the extra buys 5% more incline, a 16-inch colour screen in
             place of an LED display, a stronger motor rating and heavier uprights. Belt size, top speed and decline are the
             same as the TM4000C. If warranty matters more than the automatic fold, a Horizon 7.4 AT at about the same price
-            covers its frame and motor for life.
+            covers its frame and motor for life. Further down the same range, our <a href="/lifesmart-tm3000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM3000 review</a> covers the middle model.
           </p>
           <ul>
             <li><strong>Price:</strong> $1,699.00 on Amazon (7 Dec 2026); $1,699 on LifeSmart&rsquo;s store, from $2,299 (5 Nov 2026).</li>
@@ -194,7 +194,7 @@ export default {
             clear about what it means. Treadmill incline is a percentage grade: 15% is 15 feet of rise for every 100 feet of
             travel, about 8.5 degrees. Our guide to ${A('/what-is-15-incline-on-a-treadmill/', '15% incline on a treadmill')}
             sets out how steep that feels and how it compares with real hills, and the
-            ${A('/treadmill-incline-chart/', 'treadmill incline chart')} converts every setting to degrees.
+            ${A('/treadmill-incline-chart/', 'treadmill incline chart')} converts every setting to degrees. Our guide to <a href="/what-is-15-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 15 incline means</a> looks at the top setting in detail.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Setting</th><th class="${th}">Approx. angle</th><th class="${th}">Which LifeSmarts reach it</th><th class="${th}">Typical use</th></tr></thead>

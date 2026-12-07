@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Inversion Tables',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Best Inversion Tables', 'and Who Should Not Use One'],
   standfirst:
@@ -219,7 +219,7 @@ export default {
             in 24 people awaiting surgery for a single-level lumbar disc problem: more of those who added
             intermittent inversion to physiotherapy ended up not having surgery, but the trial found no
             significant difference between the groups in pain, disability or MRI scores, and its authors
-            presented it as a feasibility study for a larger trial.
+            presented it as a feasibility study for a larger trial. If you are weighing gentler options, our guide to <a href="/treadmill-walking-for-back-pain/" class="text-[#0F62FE] font-medium">treadmill walking for back pain</a> looks at what walking can and cannot do.
           </p>
           <p>
             <strong>So what can you reasonably expect?</strong> Some people find a few minutes at a

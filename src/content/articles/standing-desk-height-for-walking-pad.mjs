@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Standing Desk Height', 'for a Walking Pad'],
   standfirst:
@@ -74,7 +74,7 @@ export default {
             straight and your shoulders relaxed. Slightly more open than 90 degrees — the keyboard
             a touch lower — is fine and many people prefer it. A keyboard set noticeably higher
             than elbow height pushes the shoulders up, which is the posture behind most "my neck
-            hurts after an hour on the treadmill desk" complaints.
+            hurts after an hour on the treadmill desk" complaints. Our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a> covers session length and breaks.
           </p>
           <p>
             For the chart below we estimate barefoot standing elbow height as <strong>0.63 times
@@ -263,7 +263,7 @@ export default {
             against a real machine, one hands-on reviewer of the <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>DeerRun</a> Z10 covered in our
             <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">incline walking pad roundup</a>
             recorded about 6 inches of height level and about 7 inches at full incline, which sits
-            comfortably inside these figures.
+            comfortably inside these figures. For what that pad and its siblings cost, see <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">how much a DeerRun walking pad costs</a>.
           </p>
           <p>
             The practical consequence is that incline and typing pull in different directions.

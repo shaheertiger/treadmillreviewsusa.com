@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['What Is 12 Incline', 'on a Treadmill?'],
   standfirst:
@@ -36,7 +36,7 @@ export default {
       html: `          <p>
             <strong>A 12 incline on a treadmill is a 12% grade, which means 12 feet of rise for
             every 100 feet of horizontal distance, or an angle of about 6.8 degrees.</strong> It
-            sounds gentle as an angle, but it is a steep, sustained hill for walking.
+            sounds gentle as an angle, but it is a steep, sustained hill for walking. For the basics behind any incline figure, see <a href="/what-does-incline-mean-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline means on a treadmill</a>. Our <a href="/treadmill-incline-chart/" class="text-[#0F62FE] font-medium">treadmill incline chart</a> lists the neighbouring settings in degrees and inches.
           </p>
           <ul>
             <li><strong>In degrees:</strong> 12% is 6.84 degrees. 10% is 5.7 degrees and 15% is
@@ -106,7 +106,7 @@ export default {
             Here is every whole-number grade a typical home treadmill offers, with the angle, the
             height gained per mile of belt and the deck tilt on a 60-inch belt. These are pure
             arithmetic, not measurements of any particular machine. The 30-minute column assumes
-            3 mph, the speed used in the 12-3-30 workout.
+            3 mph, the speed used in the 12-3-30 workout. For machines that hold that grade comfortably, see the <a href="/best-treadmills-for-12-3-30/" class="text-[#0F62FE] font-medium">best treadmills for 12-3-30</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -197,7 +197,7 @@ export default {
             and about 525 feet of climb per mile walked. It is the maximum on a lot of entry-level
             powered treadmills and the point at which most walkers feel they are genuinely climbing
             rather than walking briskly. A useful mental anchor: 10% is the grade at which a road
-            sign warning of a steep hill would not look out of place.
+            sign warning of a steep hill would not look out of place. That setting gets its own page: <a href="/what-is-10-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 10 incline on a treadmill means</a>.
           </p>
           <p>
             <strong>12% incline</strong> is 6.8 degrees and about 629 feet per mile. Compared with
@@ -210,7 +210,7 @@ export default {
             <strong>15% incline</strong> is 8.5 degrees and about 783 feet per mile. It is the
             maximum on many mid-range home treadmills and a hard grade to hold for long at a
             walking pace. Many people find 15% is where they either shorten their stride a lot or
-            reach for the rails, which is a sign to slow down rather than to hang on.
+            reach for the rails, which is a sign to slow down rather than to hang on. Our guide to <a href="/what-is-15-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">15 incline on a treadmill</a> covers that setting in full.
           </p>
           <p>
             Beyond 15% you are in incline-trainer territory. Machines in that category go to 30 or

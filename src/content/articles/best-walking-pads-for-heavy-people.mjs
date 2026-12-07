@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '2.3k',
   h1: ['Best Walking Pads', 'for Heavy People'],
   standfirst:
@@ -58,7 +58,7 @@ export default {
             <a href="#capacity-margin" class="text-[#0F62FE] font-medium">why capacity margin matters</a>.
             A pad rated exactly at your weight is a pad running at its limit every time you step on
             it, and on a machine this light that shows up quickly in the belt, the deck and the
-            motor. That is worth remembering with budget brands such as <a href="/akluer-treadmills/" class="text-[#0F62FE] font-medium">AKLUER</a>, which gives every current pad the same 330 lb rating whatever its size or price.
+            motor. That is worth remembering with budget brands such as <a href="/akluer-treadmills/" class="text-[#0F62FE] font-medium">AKLUER</a>, which gives every current pad the same 330 lb rating whatever its size or price. Our list of <a href="/treadmill-weight-limit-by-brand/" class="text-[#0F62FE] font-medium">treadmill weight limits by brand</a> shows how other makers rate their ranges.
           </p>`,
     },
     {

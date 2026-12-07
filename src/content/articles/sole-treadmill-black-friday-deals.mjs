@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Sole Treadmill Black Friday Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-23',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Sole Treadmill', 'Black Friday Deals 2026'],
   standfirst:
@@ -250,7 +250,7 @@ export default {
             No subscription is needed for any Sole treadmill; the SOLE+ app is free, which keeps the
             five-year cost close to the purchase price. Our
             ${A('/best-treadmills-without-subscriptions/', 'treadmills without subscriptions')} guide
-            explains why that matters when comparing Sole with iFIT-based brands at Black Friday.
+            explains why that matters when comparing Sole with iFIT-based brands at Black Friday. Our answer to <a href="/does-sole-treadmill-require-a-subscription/" class="text-[#0F62FE] font-medium">whether a Sole treadmill needs a subscription</a> covers each current model.
           </p>`,
     },
   ],

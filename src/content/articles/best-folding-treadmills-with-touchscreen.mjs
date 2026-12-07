@@ -204,7 +204,7 @@ export default {
             words like Wi-Fi, streaming, apps or video classes; an LED panel is rarely sold on its diagonal. Second,
             check the photos: a real touchscreen shows a picture or a menu, while an LED panel shows segmented digits.
             Third, read where the content comes from. If the workouts, routes or videos run "via the app" on your
-            phone, the treadmill's own screen is a readout, and you will be watching your phone in a holder.
+            phone, the treadmill's own screen is a readout, and you will be watching your phone in a holder. Our <a href="/yesoul-t3s-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S Plus review</a> looks at one folding treadmill built around a large screen.
           </p>
           <p>
             An LED touch panel plus a phone or tablet is a perfectly good way to train, and it costs far less. If that

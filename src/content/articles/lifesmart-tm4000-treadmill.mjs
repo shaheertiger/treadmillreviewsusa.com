@@ -142,7 +142,7 @@ export default {
             <strong>The LifeSmart TM4000C is a well-specified $1,199 self-folding treadmill with a 60-inch belt, 14 mph and
             -3% decline, held back by a one-year warranty.</strong> It is the right LifeSmart for most buyers and the one to
             buy if the PowerTouch fold is the reason you want a LifeSmart. If you do not need the deck to fold itself, the
-            same money buys a treadmill with a 10-year frame warranty.
+            same money buys a treadmill with a 10-year frame warranty. At the other end of the brand’s range, see our <a href="/lifesmart-at1-pro-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart AT1 Pro review</a>.
           </p>
           <ul>
             <li><strong>Price:</strong> $1,199 at LifeSmart (5 Nov 2026) and on Amazon (21, 27 and 30 Nov 2026). Amazon showed no price or stock on 7 Dec 2026.</li>
@@ -193,7 +193,7 @@ export default {
             Three of those figures deserve a closer look. <strong>The 20 by 60-inch belt</strong> is the length most guides
             give for running rather than walking: long enough for a full stride at speed, which is the main reason to choose
             the TM4000C over the 55-inch TM3000. Our ${A('/treadmill-belt-size-guide/', 'belt size guide')} explains when the
-            extra five inches matter, and for whom 20 inches of width is enough.
+            extra five inches matter, and for whom 20 inches of width is enough. For the shorter-deck model, see our <a href="/lifesmart-tm3000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM3000 review</a>.
           </p>
           <p>
             <strong>The 3.5 HP figure</strong> is given without saying whether it is continuous or peak. LifeSmart&rsquo;s
