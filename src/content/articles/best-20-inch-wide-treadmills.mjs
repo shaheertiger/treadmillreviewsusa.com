@@ -258,7 +258,7 @@ export default {
           <ul>
             <li><strong>Horizon 7.0 AT and T202:</strong> Horizon's tables say "Running Area" 20 by 60 inches, the most useful kind of figure.</li>
             <li><strong>Sunny Fully Assembled:</strong> the listing says a 20 by 53-inch "running surface", while the title says "20" Belt".</li>
-            <li><strong>WELLFIT 15% and THERUN 20%:</strong> both say "running belt" or "running belt" size, 55 by 20 inches.</li>
+            <li><strong>WELLFIT 15% and THERUN 20%:</strong> WELLFIT says a 55 by 20-inch "running belt" and THERUN a 55 by 20-inch "Running Belt".</li>
             <li><strong>Aeriflo X-T510A:</strong> the title says "20" Wide Belt" and "55" x 20" Deck", and a bullet says "55" x 20" multi-layer anti-slip belt".</li>
             <li><strong>BORGUSI 20" Wide:</strong> "50"L x 20"W anti-slip belt", described in the same bullet as a 20-inch deck.</li>
           </ul>
@@ -542,7 +542,7 @@ export default {
       pros: [
         'Arrives fully assembled; raise and lock the handlebar to start, per the listing',
         'Folds flat to 63.8 by 30.9 by 11.4 inches for horizontal storage',
-        'Stated assembled footprint of 63.8 by 30.9 inches, the smallest here',
+        'Stated in-use footprint of 63.8 by 30.9 inches, the smallest of the picks that give one',
         'SunnyFit app and built-in pulse sensors',
       ],
       cons: [
@@ -621,7 +621,7 @@ export default {
     },
     {
       q: 'What\'s a good width treadmill belt for seniors?',
-      a: `Many older walkers prefer at least 20 inches, because a wider belt gives more room to step off sideways and a little more confidence on a moving surface. Look for full-length handrails and a low step-on height too; Horizon gives 7 1/4 inches for the T202, for example. If you have balance, joint or heart concerns, talk to your doctor or a physical therapist before you start. Our best treadmills for seniors guide covers features beyond width.`,
+      a: `A 20-inch belt is a sensible choice for many older walkers, because it gives more room to step off sideways and a little more confidence on a moving surface. Look for full-length handrails and a low step-on height too; Horizon gives 7 1/4 inches for the T202, for example. If you have balance, joint or heart concerns, talk to your doctor or a physical therapist before you start. Our best treadmills for seniors guide covers features beyond width.`,
     },
     {
       q: 'What is the right length and width for a walking treadmill?',

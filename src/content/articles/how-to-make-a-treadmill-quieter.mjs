@@ -246,7 +246,7 @@ export default {
           <p>
             This is where the room below starts to benefit. A mat decouples the frame from the floor
             a little, spreads the load of the feet, stops the machine creeping on hard floors and
-            protects carpet from the motor's dust. Several manuals tell owners to use one: the Asuna
+            protects carpet from the motor's dust. Some makers tell owners to use one: the Asuna
             7750 manual says to place a mat under the treadmill to protect the floor or carpet.
           </p>
           <ul>
@@ -377,7 +377,7 @@ export default {
           <ul>
             <li><strong>WD-40 and household oils.</strong> SOLE says WD-40 is a water displacer and
             light solvent, not a belt lubricant, and to keep it, silicone caulking and spray or foam
-            formulas away from the deck. Petroleum products can damage the belt and deck.</li>
+            formulas away from the deck, and its squeak guide rules out petroleum-based products too.</li>
             <li><strong>More tension to stop a squeak.</strong> TRUE warns that over-tightening can
             damage the treadmill, and the Asuna manual says an over-tight belt reduces motor
             performance and adds friction between roller and belt. A squeak from a dry deck needs
@@ -405,7 +405,7 @@ export default {
             at the sides. Our
             <a href="/treadmill-dimensions-space-requirements/" class="${a}">treadmill dimensions and
             space requirements</a> page uses 6 feet behind and 2 feet on each side as its planning
-            rule, so a typical folding treadmill needs a clear area of roughly 12 by 6 feet. Within
+            rule, so a compact folding treadmill of about 62 by 28 inches needs a clear area of roughly 11 by 6 feet. Within
             that constraint, these choices make the biggest difference to noise.
           </p>
           <ul>
@@ -445,8 +445,9 @@ export default {
             <li><strong>A frayed or glazed belt.</strong> SOLE says a frayed motor belt also needs
             replacing. A running belt that has worn shiny underneath grips the deck harder and gets
             louder however much you lubricate it.</li>
-            <li><strong>A worn deck.</strong> Both TRUE and the Sunny manual ask owners to inspect the
-            deck; Sunny asks owners to contact support if they see wear on the running board.</li>
+            <li><strong>A worn deck.</strong> The Sunny manual asks owners to inspect the running board
+            and contact support if they see wear; TRUE's preventive maintenance list includes
+            inspecting all components for abnormal or premature wear.</li>
             <li><strong>Noise that started after a move.</strong> Rough handling can bend a roller or
             knock the belt off track. Check tracking and levelling first, then the rollers.</li>
           </ul>
