@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Is ProForm a Good Brand?',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['Is ProForm', 'a Good Brand?'],
   standfirst:
@@ -77,7 +77,7 @@ export default {
             decisions about software support. When iFIT ended support for older-generation
             machines that used an external iFIT Wi-Fi module in April 2023, its announcement said
             owners would keep manual mode and any preloaded workouts but lose updates and iFIT
-            workouts. That applied across the group, not to one badge. Weslo, the group’s discontinued budget badge, has no current models at all, which is why our <a href="/weslo-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Weslo treadmill troubleshooting</a> page focuses on fixes owners can do at home.
+            workouts. That applied across the group, not to one badge. Weslo, the group’s discontinued budget badge, has no current models at all, which is why our <a href="/weslo-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Weslo treadmill troubleshooting</a> page focuses on fixes owners can do at home. For older ProForm models, see our guide to <a href="/old-proform-treadmill-problems/" class="text-[#0F62FE] font-medium">old ProForm treadmill problems and fixes</a>.
           </p>
           <p>
             One thing ownership does not tell you is how a particular ProForm model is built. The
@@ -132,7 +132,7 @@ export default {
             one year in another. Either way, that is short. Sole covers the motor for life on its
             folding treadmills, and NordicTrack does on its Commercial 1750, 2450 and X Series. A
             warranty term is a manufacturer's own statement of how long it expects a component to
-            last, and ProForm's statement is modest.
+            last, and ProForm's statement is modest. If your ProForm already cuts out partway through a session, see <a href="/proform-treadmill-stops-after-a-few-minutes/" class="text-[#0F62FE] font-medium">ProForm treadmill stops after a few minutes</a>.
           </p>
           <p>
             <strong>A ceiling on incline and no decline.</strong> Every current ProForm stops at 12%
@@ -221,7 +221,7 @@ export default {
             fee. Use it properly: run the machine at the speeds and inclines you plan to use, listen
             for motor or roller noise, watch whether the belt drifts, and time the incline changes
             that reviewers describe as slow. A fault found in the first month is a return; the same
-            fault found later is a warranty claim.
+            fault found later is a warranty claim. If the incline does stop moving, start with our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline not working</a>.
           </p>
           <p>
             <strong>Labour after year one.</strong> With a year of labour cover, a technician's
@@ -234,7 +234,7 @@ export default {
             power cycle, a reset or a <a href="/how-to-adjust-treadmill-belt/" class="text-[#0F62FE] font-medium" data-autolink>belt adjustment</a>. Our
             <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm troubleshooting guide</a>
             covers the checks to try before booking a visit. Unplug the machine before any check
-            beyond the console, and follow the manual for your model.
+            beyond the console, and follow the manual for your model. If the console freezes or the machine will not start, our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">resetting a ProForm treadmill</a> covers the resets to try first.
           </p>`,
     },
     {

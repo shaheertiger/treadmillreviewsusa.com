@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-03',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Treadmill Incline Motor Replacement Cost:', 'Lift Motors, Boards, Calibration and Labor'],
   standfirst: `A replacement incline (lift) motor for a home treadmill cost $100 to $250 in almost nine of every ten listings we checked on 3 December 2026, with a median of about $135 across 415 complete-motor listings. Maker parts stores asked $116.39 to $222.99. A technician adds roughly $185 to $270 per visit, so a fitted incline motor usually lands between about $300 and $500, and a free calibration run fixes some &ldquo;dead&rdquo; inclines before you spend anything.`,
@@ -62,7 +62,7 @@ export default {
           <p>
             If the incline has only just stopped, start with the free checks in our
             <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">treadmill incline not working</a>
-            guide: a calibration run, a power cycle and the cable connectors fix a share of incline faults for nothing.
+            guide: a calibration run, a power cycle and the cable connectors fix a share of incline faults for nothing. ProForm owners can start with our <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline calibration guide</a>.
           </p>`,
     },
     {
@@ -104,7 +104,7 @@ export default {
           <p>
             Two older Horizon machines we checked, the Adventure 3-02 and the Elite T9, showed no incline motor price
             on their Johnson Fitness parts lists that day, although both lists priced the elevation rack and motor
-            control board. Older models are where the retailers below earn their keep.
+            control board. Older models are where the retailers below earn their keep. If you are buying new and want an incline machine that asks for less upkeep, see our <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">best low-maintenance treadmills</a>. If your machine is an older ProForm, our guide to <a href="/old-proform-treadmill-problems/" class="text-[#0F62FE] font-medium">old ProForm treadmill problems</a> covers the checks to make first.
           </p>
           <p>
             Treadmill Doctor sold some of the same Johnson part numbers for less. Its listing for the Horizon

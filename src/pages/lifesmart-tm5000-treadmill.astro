@@ -1,0 +1,789 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "LifeSmart TM5000 Treadmill Review (2026): Specs, Price, Verdict";
+const description =
+  "The LifeSmart TM5000 is $1,699 on Amazon: 15% incline, -3% decline, 14 mph, a 20 x 60 in. belt, a 16 in. screen and auto-fold, with a 1-year warranty.";
+
+const PRODUCTS = [
+  {
+    id: "lifesmart-tm5000",
+    name: "LifeSmart TM5000",
+    brand: "LifeSmart",
+    category: "Top PowerTouch Model on Amazon",
+    badge: "Most Incline in the Range",
+    amazonUrl: "https://www.amazon.com/dp/B0GP7L3Z99?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/4105NgoIU0L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $1,699 (Amazon, 7 Dec 2026)",
+    priceBounds: {"low":1699,"high":1699},
+    specs: "20 x 60 in. belt · 0.6–14 mph · 15% incline / -3% decline · 4.0 HP brushless (listing) · 16 in. colour TFT screen · PowerTouch auto-fold · 1-yr warranty",
+    pros: [
+      "A 15% power incline, the most of any LifeSmart, plus a -3% power decline",
+      "PowerTouch: the deck folds and unfolds itself at the touch of a button",
+      "A 16-inch full-colour screen with smart-device mirroring, per the listing",
+      "Bluetooth for Kinomap and Zwift, Bluetooth speakers, USB, USB-C and a wireless charging pad",
+    ],
+    cons: [
+      "A one-year limited warranty, where Horizon covers its similarly priced 7.4 AT for life on the frame and motor",
+      "The Amazon listing does not state a user weight limit; LifeSmart’s store gave 310 lb",
+      "At 211.6 lb (LifeSmart’s figure), it needs two people and a clear path to move",
+    ],
+    bottomLine: "The LifeSmart to buy for steep incline walking and a self-folding deck; buyers who care more about warranty should look at a Horizon first.",
+    description: "The TM5000 is LifeSmart’s top PowerTouch model on Amazon. Its listing, read on 7 December 2026, gives a 4.0 HP brushless motor, 0.6 to 14 mph, a 15% power incline and -3% power decline, a 20 by 60-inch embossed two-ply orthopaedic belt on a full-length cushioned deck, a commercial-grade base frame with 40 by 158 mm uprights and aluminium side rails, a 16-inch full-colour TFT screen with device mirroring, a multi-colour speed dial and LED intensity meter, Bluetooth for Kinomap and Zwift, Bluetooth speakers, dual fans, USB, USB-C and wireless charging, and PowerTouch automatic folding. The listing does not state a user capacity; LifeSmart’s store gave 310 lb, 30 programs, 76.4 by 34.9 by 59.1 inches and 211.6 lb on 5 November 2026. Amazon showed it at $1,699.00 on 7 December 2026.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Reviews", item: "https://www.treadmillreviewsusa.com/reviews/" },
+        { "@type": "ListItem", position: 3, name: "LifeSmart TM5000 Treadmill", item: "https://www.treadmillreviewsusa.com/lifesmart-tm5000-treadmill/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is the LifeSmart TM5000 a good treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On paper it is LifeSmart's best-equipped Amazon model: 15% incline, -3% decline, 14 mph, a 20 by 60-inch belt, a 16-inch screen and a self-folding deck for $1,699. Its weakness is a one-year warranty, which is short at that price. We have not tested it.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much is the LifeSmart TM5000?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "$1,699.00 on Amazon on 7 December 2026, sold by LifeSmart Global. LifeSmart's store showed $1,699 against a $2,299 regular price on 5 November 2026, and the price did not change over Black Friday or Cyber Monday.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the weight capacity of the LifeSmart TM5000?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "310 lb, according to LifeSmart's store on 5 November 2026. The Amazon listing does not state a weight limit, so confirm with the seller if you are close to it.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the difference between the LifeSmart TM5000 and TM4000C?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The TM5000 adds a 15% incline (against 10%), a 16-inch colour screen with device mirroring in place of LED windows, a 4.0 HP motor figure against 3.5 HP, and larger uprights. Both have a 20 by 60-inch belt, 14 mph, -3% decline and PowerTouch folding. The TM5000 cost about $500 more on Amazon in late 2026.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the LifeSmart TM5000 work with Zwift?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. The Amazon listing names Bluetooth compatibility with Kinomap and Zwift. The apps run on your own phone or tablet and have their own subscriptions; the treadmill itself needs none.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the LifeSmart TM5000 fold?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. It uses LifeSmart's PowerTouch system, which folds and unfolds the deck at the touch of a button. LifeSmart gives a weight of 211.6 lb, so the automatic fold is a real advantage, but neither source we read gives a folded size.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What warranty does the LifeSmart TM5000 have?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "One year. LifeSmart's warranty page states a 1-year limited warranty on all products, covering functional parts for personal use, with claims made through the retailer. Extended plans were sold at checkout, up to $99.99 for five years.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 1,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/lifesmart-tm5000-treadmill/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/lifesmart-tm5000-treadmill/";
+const HUB = SECTIONS.find((s) => s.slug === "reviews");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "lifesmart tm5000",
+      "lifesmart tm5000 treadmill",
+      "lifesmart tm5000 review",
+      "lifesmart tm5000 powertouch treadmill",
+      "lifesmart tm5000 weight capacity",
+      "lifesmart tm5000 vs tm4000c",
+      "tm5000 treadmill",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Most Incline in the Range: LifeSmart TM5000", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/reviews/">Reviews</a>
+        <span aria-hidden="true">›</span>
+        <span>Model Review</span>
+      </nav>
+      <h1 class="ed-title">LifeSmart TM5000 PowerTouch Treadmill Review</h1>
+      <p class="ed-dek">
+        The TM5000 is the top PowerTouch treadmill LifeSmart sells on Amazon and on its own store: $1,699, with the steepest incline in the range (15%), a -3% decline, 14 mph, a 20 by 60-inch belt, a 16-inch colour screen and a deck that folds and unfolds itself. Its weak point is the one every LifeSmart shares, a one-year warranty. Here is what the listing says, what is missing from it, how it compares with the TM4000C, TM3000, Costco’s TM6500 and a Horizon at the same price, and who should buy it.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on the maker’s specification sheet and manual, retailer listings and owner reports. Not tested hands-on.</span>
+        </div>
+        <a href="#lifesmart-tm5000" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Nobody pays to be reviewed here. If you buy through our links we may earn a commission, at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#lifesmart-tm5000"><img src="https://m.media-amazon.com/images/I/4105NgoIU0L._SL500_.jpg" alt="LifeSmart TM5000" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>LifeSmart TM5000</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          The LifeSmart TM5000 PowerTouch is a motorised folding treadmill sold by LifeSmart Global on Amazon
+          (ASIN B0GP7L3Z99) and on LifeSmart&rsquo;s own store. Amazon listed it at $1,699.00 on 7 December 2026, the same
+          price LifeSmart&rsquo;s store showed on 5 November against a $2,299 regular price. It is the most expensive
+          LifeSmart you can buy outside Costco, and the only one in the range with a 15% incline. We have not tested the
+          TM5000 hands-on. Every figure on this page comes from the Amazon listing as it read on 7 December 2026 or from
+          LifeSmart&rsquo;s own store and warranty page, and we say which.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this review">
+          <h2>In this review</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#specifications">LifeSmart TM5000 Specifications</a></li>
+            <li><a href="#compare">TM5000 vs Other LifeSmarts</a></li>
+            <li><a href="#incline-decline">Incline and Decline: What 15% and -3% Give You</a></li>
+            <li><a href="#motor-deck">Motor, Deck and Frame</a></li>
+            <li><a href="#console-apps">Console, Screen and Apps</a></li>
+            <li><a href="#powertouch">PowerTouch Folding, Size and Delivery</a></li>
+            <li><a href="#warranty">The Warranty: The TM5000’s Biggest Weakness</a></li>
+            <li><a href="#price">LifeSmart TM5000 Price and Where to Buy</a></li>
+            <li><a href="#complaints">Common Concerns and What to Check</a></li>
+            <li><a href="#who-should-buy">Who Should Buy the LifeSmart TM5000</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>The LifeSmart TM5000 is worth buying if you want steep incline walking (up to 15%) on a treadmill that
+            folds itself away, and you accept a one-year warranty.</strong> At $1,699 on Amazon on 7 December 2026 it costs
+            $500 more than LifeSmart&rsquo;s TM3000 and TM4000C; the extra buys 5% more incline, a 16-inch colour screen in
+            place of an LED display, a stronger motor rating and heavier uprights. Belt size, top speed and decline are the
+            same as the TM4000C. If warranty matters more than the automatic fold, a Horizon 7.4 AT at about the same price
+            covers its frame and motor for life. Further down the same range, our <a href="/lifesmart-tm3000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM3000 review</a> covers the middle model.
+          </p>
+          <ul>
+            <li><strong>Price:</strong> $1,699.00 on Amazon (7 Dec 2026); $1,699 on LifeSmart&rsquo;s store, from $2,299 (5 Nov 2026).</li>
+            <li><strong>Key figures:</strong> 0.6&ndash;14 mph, -3% to 15% powered, 20 x 60 in. belt, 4.0 HP brushless motor, 16 in. TFT screen.</li>
+            <li><strong>Weight limit:</strong> 310 lb on LifeSmart&rsquo;s store; the Amazon listing does not state one.</li>
+            <li><strong>Warranty:</strong> one year, limited, on functional parts, the same as every LifeSmart.</li>
+            <li><strong>For:</strong> incline walkers, short-space homes and anyone who cannot lift a deck. <strong>Not for:</strong> heavy daily runners who want long motor cover.</li>
+          </ul>
+          <p>
+            For the whole range, from the $599 AT1 Pro to Costco&rsquo;s models, see our guide to <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmills</a>. For the Costco-only big-screen sibling, see our <a href="/lifesmart-tm6500-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM6500 review</a>.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="specifications" class="scroll-mt-24">
+          <h2>LifeSmart TM5000 Specifications</h2>
+<p>
+            From the Amazon listing on 7 December 2026 unless marked. Rows marked &ldquo;LifeSmart store&rdquo; are figures
+            LifeSmart&rsquo;s own product page gave on 5 November 2026, as recorded in our <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart guide</a>; LifeSmart&rsquo;s site was not reachable from our tools on 7 December.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Specification</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">LifeSmart TM5000</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699.00 (Amazon, 7 Dec 2026); $1,699 from $2,299 (LifeSmart store, 5 Nov 2026)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP brushless (no continuous or peak label given)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;14 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline / decline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% power incline; -3% power decline</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in., embossed 2-ply orthopaedic belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Deck</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Full-length cushioned deck</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frame</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&ldquo;Commercial-grade&rdquo; base frame; 40 x 158 mm uprights; aluminium side rails</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Display</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 in. full-colour TFT screen with smart-device mirroring</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Controls</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Multi-colour speed dial; LED intensity meter</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth; Kinomap and Zwift named</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Charging and audio</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">USB, USB-C, wireless charging pad; Bluetooth speakers</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Comfort extras</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dual cooling fans, device shelf, oversized bottle holders</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PowerTouch automatic folding and unfolding</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 (LifeSmart store)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">310 lb (LifeSmart store); not stated on the Amazon listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Size in use (L x W x H)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">76.4 x 34.9 x 59.1 in. (LifeSmart store)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folded size</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated in either source we read</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Product weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">211.6 lb (LifeSmart store)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1-year limited on functional parts (LifeSmart warranty page)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three gaps are worth knowing before you buy. <strong>The motor figure has no label.</strong> The listing says
+            4.0 HP brushless but not whether that is a continuous or a peak rating; LifeSmart&rsquo;s own TM3000 listing, by
+            contrast, splits its figure into 1.5 HP continuous and 3.0 HP peak. Our <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a> explains why the continuous number is the one to
+            compare. <strong>The weight limit is not on the Amazon page.</strong> LifeSmart&rsquo;s store gave 310 lb, which is
+            the figure we use, but if you are near it, ask the seller to confirm in writing. <strong>The folded size is not
+            published</strong> in what we read, so measure ceiling height and the space behind the deck before you order.
+          </p>
+        </div>
+
+        <div id="compare" class="scroll-mt-24">
+          <h2>LifeSmart TM5000 vs TM4000C, TM3000, AT1 Pro and TM6500</h2>
+<p>
+            The TM5000 sits at the top of what LifeSmart sells on Amazon. Prices and figures below are from each Amazon
+            listing on 7 December 2026, except the TM4000C, whose listing showed no price that day (its price is the
+            30 November reading in our <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart price guide</a>), and the
+            Costco-only TM6500, from our review of Costco&rsquo;s listing.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4"></th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">AT1 Pro</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM3000</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM4000C</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM5000</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM6500 (Costco)</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599 (Amazon, 7 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199 (Amazon, 7 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199 (Amazon, 30 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>$1,699 (Amazon, 7 Dec)</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,549.99 (Costco)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 47 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;12.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;14 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;14 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 14 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline / decline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% / -1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% / -3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% / -3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>15% / -3%</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco gives two figures</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor (listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 HP brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.5 HP cont. / 3.0 HP peak</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 HP brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP brushless</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3-window LED</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 LED + matrix</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4-window LED + matrix</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 in. colour TFT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 in. pivoting touchscreen</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Uprights</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40 x 120 mm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40 x 158 mm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">250 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">310 lb (LifeSmart store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PowerTouch fold</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">TM5000 vs TM4000C: is the extra $500 worth it?</h3>
+          <p>
+            This is the comparison most TM5000 buyers are really making. The two share a 20 by <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch belt</a>, a 14 mph top
+            speed, a -3% decline, PowerTouch folding, Kinomap and Zwift over Bluetooth, Bluetooth speakers and wireless
+            charging. The TM5000 adds four things: <strong>15% incline instead of 10%</strong>, <strong>a 16-inch colour
+            screen with device mirroring</strong> in place of the TM4000C&rsquo;s LED windows, a 4.0 HP motor figure against
+            3.5 HP, and taller 40 by 158 mm uprights (the TM4000C&rsquo;s are 40 by 120 mm) with aluminium side rails. Both
+            figures are from each machine&rsquo;s Amazon listing.
+          </p>
+          <p>
+            Pay the $500 if you walk at steep inclines, because the 10% ceiling is the one limit you cannot work around on
+            the TM4000C, or if you want a screen to mirror a phone or tablet onto. If you mainly jog or run on the flat, the
+            TM4000C gives you the same deck and speed for less. Neither carries a longer warranty.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">TM5000 vs TM3000</h3>
+          <p>
+            On 7 December 2026 the TM3000 was $1,199 on Amazon, the same as the TM4000C&rsquo;s last price. It has a shorter
+            55-inch belt, a 12.5 mph top speed and a 1.5 HP continuous motor. Against the TM5000, it is the walking-only
+            option; at full price the TM4000C is the better step down. Our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">belt size guide</a> explains why the extra five inches matter once you jog.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">TM5000 vs TM6500</h3>
+          <p>
+            The TM6500 is <a href="/buying-a-treadmill-at-costco/" class="text-[#0F62FE] font-medium" data-autolink>Costco</a>&rsquo;s touchscreen LifeSmart and is not sold on Amazon or LifeSmart&rsquo;s store. It matches
+            the TM5000 on motor rating, belt and top speed, and adds a larger 22-inch pivoting touchscreen and a 325 lb rating
+            at a lower price. Costco&rsquo;s page gives two different incline figures for it, so if 15% is the reason you are
+            shopping, the TM5000 is the model whose 15% is stated without contradiction. Non-members cannot buy the TM6500
+            online, which makes the TM5000 the nearest LifeSmart for most shoppers.
+          </p>
+        </div>
+
+        <div id="incline-decline" class="scroll-mt-24">
+          <h2>Incline and Decline: What 15% and -3% Give You</h2>
+<p>
+            The 15% incline is the headline difference between the TM5000 and every other LifeSmart, so it is worth being
+            clear about what it means. Treadmill incline is a percentage grade: 15% is 15 feet of rise for every 100 feet of
+            travel, about 8.5 degrees. Our guide to <a href="/what-is-15-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">15% incline on a treadmill</a> sets out how steep that feels and how it compares with real hills, and the <a href="/treadmill-incline-chart/" class="text-[#0F62FE] font-medium">treadmill incline chart</a> converts every setting to degrees. Our guide to <a href="/what-is-15-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 15 incline means</a> looks at the top setting in detail.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Setting</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Approx. angle</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Which LifeSmarts reach it</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Typical use</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-1.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM3000, TM4000C, TM5000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Gentle downhill</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;1.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">All</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Flat walking and running</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AT1 Pro, TM3000, TM4000C, TM5000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brisk hill walking</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.8&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM5000 only (of Amazon LifeSmarts)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The &ldquo;12-3-30&rdquo; setting</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.5&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM5000 only (of Amazon LifeSmarts)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Steep incline walking, hiking prep</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two practical consequences follow. First, if you want to do the popular 12% incline, 3 mph, 30-minute walk, the
+            TM5000 is the only LifeSmart on Amazon that reaches 12%; the TM3000 and TM4000C stop at 10%. Our page on <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">12% incline on a treadmill</a> covers that workout. Second, the -3%
+            decline is the same as the cheaper models, so it is not a reason to choose the TM5000 by itself. Decline is less
+            common than incline on home treadmills; our <a href="/best-treadmills-with-decline/" class="text-[#0F62FE] font-medium">treadmills with decline</a> roundup lists others that offer it.
+          </p>
+          <p>
+            Both incline and decline are powered and set from the console, so you change grade without stepping off. If you
+            are new to steep walking, build up over weeks rather than starting at 15%, hold the rails only for balance, and if
+            you have heart, joint or balance problems, talk to your doctor before training on steep grades.
+          </p>
+        </div>
+
+        <div id="motor-deck" class="scroll-mt-24">
+          <h2>Motor, Deck and Frame</h2>
+<p>
+            <strong>The motor.</strong> The listing gives a 4.0 HP brushless motor and claims brushless motors last &ldquo;up to
+            20x&rdquo; longer than brushed ones and run quieter. We cannot verify that multiplier, and the listing gives no
+            continuous-duty figure, which is the one that tells you how a motor copes with long sessions. For context, the
+            Horizon 7.4 AT&rsquo;s Amazon listing states 3.5 CHP, a continuous rating, so a straight comparison of the two
+            numbers is not like for like. A brushless design does mean no motor brushes to wear out. Our <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium">treadmills with brushless motors</a> roundup explains the trade-offs.
+          </p>
+          <p>
+            <strong>The deck and belt.</strong> The 20 by 60-inch belt is the usual running size: 60 inches gives room for
+            a running stride for most adults, and 20 inches is standard width (22 inches is the wide option). The listing
+            describes an embossed two-ply orthopaedic belt on a full-length cushioned deck. It does not describe the <a href="/treadmill-cushioning-explained/" class="text-[#0F62FE] font-medium" data-autolink>cushioning system</a>, its adjustability or the deck thickness, so we cannot compare it with named systems such as
+            Horizon&rsquo;s Variable Response or NordicTrack&rsquo;s RunFlex.
+          </p>
+          <p>
+            <strong>The frame.</strong> The listing calls it a commercial-grade base frame with oversized 40 by 158 mm uprights
+            and aluminium side rails, &ldquo;for maximum stability during high-intensity sprints&rdquo;. The uprights are
+            taller in section than the TM4000C&rsquo;s 40 by 120 mm, which is one of the few physical upgrades in the step from
+            one to the other. &ldquo;Commercial-grade&rdquo; is LifeSmart&rsquo;s wording; it is not a certification, and the
+            treadmill is covered for personal use only.
+          </p>
+          <p>
+            <strong>Top speed.</strong> 14 mph is a 4:17-per-mile pace, faster than almost any home runner will hold. The
+            practical value is headroom for sprint intervals. The lowest speed, 0.6 mph, suits slow incline walking and
+            rehab-pace warm-ups.
+          </p>
+        </div>
+
+        <div id="console-apps" class="scroll-mt-24">
+          <h2>Console, Screen and Apps</h2>
+<p>
+            The 16-inch full-colour TFT screen is the TM5000&rsquo;s second big upgrade over the TM4000C. The listing says it
+            &ldquo;supports smart device mirroring so you can stream your favorite content directly onto the
+            treadmill&rdquo;. In other words, the screen shows what your phone or tablet shows; the listing does not describe
+            built-in streaming apps or a subscription service of LifeSmart&rsquo;s own.
+          </p>
+          <ul>
+            <li><strong>Apps:</strong> Bluetooth connection to Kinomap and Zwift, named on the listing. Both run on your own
+              device and have their own subscriptions. See our <a href="/best-treadmills-for-zwift/" class="text-[#0F62FE] font-medium">treadmills for Zwift</a> and <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium">treadmills with Kinomap</a> roundups.</li>
+            <li><strong>Feedback:</strong> a multi-colour speed dial and an LED intensity meter whose colours change with
+              effort, per the listing.</li>
+            <li><strong>Programs:</strong> 30, per LifeSmart&rsquo;s store on 5 November 2026. The Amazon listing does not
+              list them.</li>
+            <li><strong>Power and audio:</strong> USB, USB-C and a wireless charging pad; Bluetooth speakers.</li>
+            <li><strong>Comfort:</strong> dual cooling fans, a smart-device shelf and oversized bottle holders.</li>
+          </ul>
+          <p>
+            What the listing does not mention is as useful. It names no heart-rate chest strap, no Apple Watch or <a href="/how-to-connect-apple-watch-to-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>GymKit</a> link and no heart-rate-controlled programs, and while the listing title calls the screen a &ldquo;Full-Color Touchscreen&rdquo;, the
+            bullets describe a TFT screen and do not say which functions are controlled by touch. No subscription is required to use the treadmill: you
+            set speed and incline yourself, or let Zwift or Kinomap run your session on your device. That makes the running
+            cost lower than an iFIT-based NordicTrack, whose Commercial 1750 listing describes many headline features as
+            requiring a $39-a-month iFIT Pro membership.
+          </p>
+        </div>
+
+        <div id="powertouch" class="scroll-mt-24">
+          <h2>PowerTouch Folding, Size and Delivery</h2>
+<p>
+            PowerTouch is the reason most people choose a LifeSmart. The listing says the system &ldquo;handles all folding and
+            unfolding at the touch of a button&rdquo;, so you never lift the deck. Our LifeSmart guide notes that LifeSmart
+            describes sensors that stop the deck lowering if something is underneath or close by; if it stops, clear the area
+            and try again rather than forcing it, because the mechanism is motorised.
+          </p>
+          <p>
+            That matters on the TM5000 more than on the cheaper models, because it is heavy. LifeSmart&rsquo;s store gave
+            211.6 lb and an in-use size of 76.4 by 34.9 by 59.1 inches on 5 November 2026. Neither source we read gives a
+            folded footprint, so plan for the full length while unfolded and the full height while folded, and leave space
+            behind the deck as our <a href="/how-to-fold-a-treadmill/" class="text-[#0F62FE] font-medium">folding guide</a> recommends.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Check before ordering</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why it matters for the TM5000</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Floor space: about 77 x 35 in. plus clearance</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The in-use footprint per LifeSmart&rsquo;s store</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ceiling height</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folded height is not published; at 15% incline the deck also rises at the front</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Two people for delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">211.6 lb before packaging; our price guide found the TM3000 and TM4000C Amazon listings offered curbside delivery only</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A dedicated wall outlet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Plug straight into the wall, not a power strip, as for any motorised treadmill</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Clear floor under the deck</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PowerTouch stops if its sensors detect an obstruction</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            If you have no room to leave a treadmill flat, compare it with the options in our <a href="/best-folding-treadmills-with-incline/" class="text-[#0F62FE] font-medium">folding treadmills with incline</a> roundup; most fold by hand with
+            gas-assisted lowering instead of a motor.
+          </p>
+        </div>
+
+        <div id="warranty" class="scroll-mt-24">
+          <h2>The Warranty: The TM5000’s Biggest Weakness</h2>
+<p>
+            LifeSmart&rsquo;s warranty page states &ldquo;a 1 year limited warranty on all products&rdquo;. As summarised in our <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmill guide</a>, it covers defects in materials and workmanship on
+            functional parts for one year from purchase, for personal use only; cosmetic issues are excluded, and claims go
+            through the place of purchase rather than LifeSmart. LifeSmart sold extended plans at checkout from $49.99 for a
+            year to $99.99 for five, as recorded on 5 November 2026.
+          </p>
+          <p>
+            That is the same one year LifeSmart gives its $599 AT1 Pro, and at $1,699 it stands out. Horizon&rsquo;s 7.4 AT,
+            which Amazon listed at $1,799.99 on 7 December 2026, carried lifetime frame and motor cover, five years on parts
+            and two years of labour on Horizon&rsquo;s comparison table on 21 November 2026. A TM5000 has more moving parts
+            than most rivals, too: a lift motor for the decline and 15% incline, a fold motor and sensors for PowerTouch,
+            and a colour console. If any of them fails after a year, the repair is yours unless you bought a plan.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Option</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Up-front cost</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cover</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM5000, no plan</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699 (Amazon, 7 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year, functional parts</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM5000 + LifeSmart 5-year plan</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,798.99 (plan $99.99, recorded 5 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Read the plan&rsquo;s terms for labour and lift motor</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.4 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,799.99 (Amazon, 7 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame and motor, 5 yr parts, 2 yr labour (Horizon, 21 Nov)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            If you buy the TM5000, the five-year plan is the cheapest way to close part of the gap; check who services it and
+            whether the fold and lift motors are included. Our <a href="/best-treadmills-with-long-warranty/" class="text-[#0F62FE] font-medium">longest-warranty treadmills</a> roundup lists the alternatives if cover is your priority.
+          </p>
+        </div>
+
+        <div id="price" class="scroll-mt-24">
+          <h2>LifeSmart TM5000 Price and Where to Buy</h2>
+<p>
+            The TM5000 has held at $1,699 on both of LifeSmart&rsquo;s channels through our checks: $1,699 on LifeSmart&rsquo;s
+            store on 5 November 2026 (against a $2,299 regular price), $1,699 on Amazon on 30 November (<a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium" data-autolink>Cyber Monday</a>) and
+            $1,699.00 on Amazon on 7 December 2026, sold by LifeSmart Global. On Black Friday, 27 November, our LifeSmart
+            guide recorded a labelled Amazon discount only on the TM3000, not the TM5000.
+          </p>
+          <ul>
+            <li><strong>Amazon:</strong> $1,699.00, 7 December 2026, ASIN B0GP7L3Z99.</li>
+            <li><strong>LifeSmart&rsquo;s store:</strong> $1,699, from $2,299, 5 November 2026.</li>
+            <li><strong>Costco:</strong> does not list the TM5000; its LifeSmart models are the TM6500 and others of its own.</li>
+          </ul>
+          <p>
+            Because the price has not moved across Black Friday and Cyber Monday, there is little reason to wait for a sale,
+            but do check both sellers on the day: the regular price on LifeSmart&rsquo;s store is $600 higher, so a listing
+            showing the &ldquo;from&rdquo; price is not a discount. Warranty claims go through the place of purchase, so buying
+            from LifeSmart Global directly, on Amazon or its own store, is simpler than a third-party seller. Our <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill price guide</a> tracks every model.
+          </p>
+        </div>
+
+        <div id="complaints" class="scroll-mt-24">
+          <h2>Common Concerns and What to Check</h2>
+<p>
+            We have not found independent long-term reports for the TM5000, which is newer than the TM4500 and TM6500 that
+            most LifeSmart owners discuss, so we do not quote owner complaints here. What we can do is set out the questions
+            the published figures leave open and how to answer them before you buy.
+          </p>
+          <ol>
+            <li><strong>Is the weight limit 310 lb?</strong> LifeSmart&rsquo;s store said so on 5 November; the Amazon listing
+              is silent. If you are within 30 lb of it, our <a href="/treadmill-weight-capacity-guide/" class="text-[#0F62FE] font-medium">weight capacity guide</a> explains why a margin is wise, and <a href="/best-treadmills-for-heavy-people/" class="text-[#0F62FE] font-medium">treadmills for heavier users</a> lists higher-rated machines.</li>
+            <li><strong>Is 4.0 HP continuous?</strong> Not stated. Ask the seller, or treat it as an unlabelled figure.</li>
+            <li><strong>What does the incline do to the frame?</strong> Owners of other LifeSmarts search for the rear of the
+              treadmill lifting when the incline rises. Set the machine on a level, firm floor, check the <a href="/treadmill-shaking-or-wobbling/" class="text-[#0F62FE] font-medium" data-autolink>levelling feet</a> after
+              assembly, and contact the seller if the frame rocks.</li>
+            <li><strong>Who fixes it after a year?</strong> You, unless you bought a plan. Keep the receipt, model and serial
+              number together; LifeSmart routes claims through the retailer.</li>
+          </ol>
+          <p>
+            For faults on any LifeSmart, start with the steps in our <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">incline not working</a> guide and the troubleshooting section of our LifeSmart guide; LifeSmart does not publish a public error-code list
+            that we could find.
+          </p>
+        </div>
+
+        <div id="who-should-buy" class="scroll-mt-24">
+          <h2>Who Should Buy the LifeSmart TM5000</h2>
+<p><strong>Buy the TM5000 if:</strong></p>
+          <ul>
+            <li>You walk at steep grades and want 12% to 15%, which no other LifeSmart on Amazon reaches.</li>
+            <li>You cannot or do not want to lift a treadmill deck; PowerTouch does it for you.</li>
+            <li>You want a large colour screen to mirror a phone or tablet, without paying for a treadmill subscription.</li>
+            <li>You are under the 310 lb figure LifeSmart gives, with a margin.</li>
+          </ul>
+          <p><strong>Choose something else if:</strong></p>
+          <ul>
+            <li>You only walk or jog on the flat: the <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">TM4000C</a> gives the same deck and speed for about $500 less.</li>
+            <li>You value warranty: the <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium">Horizon 7.4 AT</a> adds a 22-inch deck, 15% incline, a 350 lb rating and lifetime frame and motor cover for about $100 more, but folds by hand and has no decline.</li>
+            <li>You are a Costco member who wants the biggest screen: the <a href="/lifesmart-tm6500-treadmill/" class="text-[#0F62FE] font-medium">TM6500</a> has a 22-inch touchscreen and a 325 lb rating.</li>
+            <li>You want a compact walking machine: the <a href="/lifesmart-at1-pro-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart AT1 Pro</a> is $599 with the same automatic fold.</li>
+          </ul>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>4 Mistakes People Make Buying a LifeSmart TM5000</h2>
+          <p>Most come from assuming the most expensive LifeSmart is better in every way than the cheaper ones.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Paying $500 extra for features you will not use</h3>
+              <p>The TM5000’s upgrades over the TM4000C are incline above 10%, the colour screen and a stronger motor figure. If you walk or run on the flat and use your own tablet, the TM4000C gives the same belt and speed for less.</p>
+            </li>
+            <li>
+              <h3>Assuming the warranty grows with the price</h3>
+              <p>Every LifeSmart, from $599 to $1,699, carries a one-year limited warranty. Decide on the five-year plan at checkout, or compare a Horizon with lifetime frame and motor cover.</p>
+            </li>
+            <li>
+              <h3>Reading the regular price as a discount</h3>
+              <p>LifeSmart shows $1,699 against a $2,299 regular price, but $1,699 is what it sold for on every check from November to December 2026. Do not rush for a “sale”.</p>
+            </li>
+            <li>
+              <h3>Not measuring for a heavy, tall machine</h3>
+              <p>LifeSmart gives 211.6 lb and 76.4 by 34.9 by 59.1 inches in use, and no folded size. Measure the room, ceiling and doorways, and line up two people for the curbside box.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Our verdict</h2>
+          <p>
+            <strong class="text-white">The LifeSmart TM5000 is the LifeSmart to buy if you want 15% incline on a treadmill
+            that folds itself away</strong>: $1,699 on Amazon on 7 December 2026, with a -3% decline, 14 mph, a 20 by 60-inch
+            belt, a 16-inch colour screen and Zwift and Kinomap over Bluetooth, and no subscription needed.
+          </p>
+          <p>
+            Its weak point is the one-year warranty, unchanged from LifeSmart&rsquo;s cheapest models. If you do not need
+            incline above 10%, the TM4000C saves about $500; if warranty matters more than the automatic fold, read our <a href="/horizon-7-4-at-treadmill/" class="text-[#5AA9FF] font-bold no-underline">Horizon 7.4 AT review</a> first.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/lifesmart-treadmills/">LifeSmart Treadmills</a></li>
+            <li><a href="/lifesmart-tm6500-treadmill/">LifeSmart TM6500 Review</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Is the LifeSmart TM5000 a good treadmill?</h3></summary>
+            <p class="faq-a">
+              On paper it is LifeSmart's best-equipped Amazon model: 15% incline, -3% decline, 14 mph, a 20 by 60-inch belt, a 16-inch screen and a self-folding deck for $1,699. Its weakness is a one-year warranty, which is short at that price. We have not tested it.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much is the LifeSmart TM5000?</h3></summary>
+            <p class="faq-a">
+              $1,699.00 on Amazon on 7 December 2026, sold by LifeSmart Global. LifeSmart's store showed $1,699 against a $2,299 regular price on 5 November 2026, and the price did not change over Black Friday or Cyber Monday.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the weight capacity of the LifeSmart TM5000?</h3></summary>
+            <p class="faq-a">
+              310 lb, according to LifeSmart's store on 5 November 2026. The Amazon listing does not state a weight limit, so confirm with the seller if you are close to it.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the difference between the LifeSmart TM5000 and TM4000C?</h3></summary>
+            <p class="faq-a">
+              The TM5000 adds a 15% incline (against 10%), a 16-inch colour screen with device mirroring in place of LED windows, a 4.0 HP motor figure against 3.5 HP, and larger uprights. Both have a 20 by 60-inch belt, 14 mph, -3% decline and PowerTouch folding. The TM5000 cost about $500 more on Amazon in late 2026.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the LifeSmart TM5000 work with Zwift?</h3></summary>
+            <p class="faq-a">
+              Yes. The Amazon listing names Bluetooth compatibility with Kinomap and Zwift. The apps run on your own phone or tablet and have their own subscriptions; the treadmill itself needs none.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the LifeSmart TM5000 fold?</h3></summary>
+            <p class="faq-a">
+              Yes. It uses LifeSmart's PowerTouch system, which folds and unfolds the deck at the touch of a button. LifeSmart gives a weight of 211.6 lb, so the automatic fold is a real advantage, but neither source we read gives a folded size.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What warranty does the LifeSmart TM5000 have?</h3></summary>
+            <p class="faq-a">
+              One year. LifeSmart's warranty page states a 1-year limited warranty on all products, covering functional parts for personal use, with claims made through the retailer. Extended plans were sold at checkout, up to $99.99 for five years.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Reviews">
+          <h2 class="section-title">More in Reviews</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/reviews/" class="btn-ghost">See all Reviews</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Reviews &amp; Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/lifesmart-treadmills/" class="card">
+            <div class="c-kicker">Brand Guide</div>
+            <div class="c-title">LifeSmart Treadmills</div>
+            <p class="c-blurb">Every LifeSmart model, where it is sold, and the one-year warranty explained.</p>
+          </a>
+          <a href="/lifesmart-tm6500-treadmill/" class="card">
+            <div class="c-kicker">Review</div>
+            <div class="c-title">LifeSmart TM6500 Review</div>
+            <p class="c-blurb">Costco’s big-screen PowerTouch: 22 in. touchscreen and 325 lb.</p>
+          </a>
+          <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a LifeSmart Treadmill Cost?</div>
+            <p class="c-blurb">Every LifeSmart priced by seller, from the AT1 Pro to the TM5000.</p>
+          </a>
+          <a href="/lifesmart-tm4500-treadmill/" class="card">
+            <div class="c-kicker">Review</div>
+            <div class="c-title">LifeSmart TM4500 Review</div>
+            <p class="c-blurb">The discontinued favourite, and how it compares with the TM5000.</p>
+          </a>
+          <a href="/horizon-7-4-at-treadmill/" class="card">
+            <div class="c-kicker">Review</div>
+            <div class="c-title">Horizon 7.4 AT Review</div>
+            <p class="c-blurb">The long-warranty alternative at about the same price.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

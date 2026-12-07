@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Can You Watch Netflix on a NordicTrack?',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-20',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Can You Watch Netflix', 'on a NordicTrack?'],
   standfirst:
@@ -47,7 +47,7 @@ export default {
             And iFIT's own representatives, answering shoppers' questions on Best Buy's listings
             for the T Series 10 and the <a href="/nordictrack-commercial-2450-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 2450</a>, say that third-party apps such as
             Netflix, Prime Video and Spotify can be used with a paid iFIT Pro membership and are
-            unavailable without one.
+            unavailable without one. For the hardware and membership costs together, see our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a smart treadmill costs</a>.
           </p>
           <p>
             Independent coverage agrees. Garage Gym Reviews, updated in June 2026, says you can
@@ -179,7 +179,7 @@ export default {
             one that includes the streaming apps, on-screen tracking and multiple user profiles.
             A free iFIT account, which NordicTrack says is required to activate the equipment, does
             not include them; iFIT's answer about the Commercial 2450 says third-party apps are
-            unavailable without a paid membership.
+            unavailable without a paid membership. If the apps are missing even with a membership, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> guide covers account and loading problems.
           </p>
           <p>
             <strong>The price.</strong> On 20 October 2026 iFIT's equipment-membership page listed

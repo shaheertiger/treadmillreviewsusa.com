@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'How to Turn On a NordicTrack Treadmill',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'How-To',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['How to Turn On a', 'NordicTrack Treadmill'],
   standfirst:
@@ -39,7 +39,7 @@ export default {
             <strong>To turn on a NordicTrack treadmill, plug it in, press the power switch on the
             frame near the power cord into the reset (I) position, clip the safety key to your
             waistband and insert the key into the console.</strong> The console then lights or
-            starts to boot. There is no separate on button on the console itself.
+            starts to boot. There is no separate on button on the console itself. If the machine powers up but misbehaves, see <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a>.
           </p>
           <ul>
             <li><strong>The switch:</strong> on the treadmill frame near the power cord, at the
@@ -89,7 +89,7 @@ export default {
             its normal position. The manual's fix is to wait five minutes and press it back in. So
             if you have been looking for a separate reset button next to the switch, the switch
             itself may be the part you need. A few older or unusual models are laid out differently,
-            which is why the parts diagram in your manual is the final word on where it sits.
+            which is why the parts diagram in your manual is the final word on where it sits. Owners of those older models can also use our guide to <a href="/old-nordictrack-treadmill-problems/" class="text-[#0F62FE] font-medium">old NordicTrack treadmill problems</a>.
           </p>
           <p>
             One practical tip: once you have found it, take a photo of it with your phone. The next
@@ -175,7 +175,7 @@ export default {
             manuals advise. Keys also get swapped between machines. A key from a different brand, or
             from an older NordicTrack, may not fit or may not be read correctly by your console, so
             if you have lost the original, order the correct replacement for your model number
-            rather than trying whatever key is in the drawer.
+            rather than trying whatever key is in the drawer. Our guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a> walks through finding the right one.
           </p>
           <p>
             If the key is in and the machine still behaves as if it is not, the problem is usually
@@ -289,7 +289,7 @@ export default {
       html: `          <p>
             You do not need an iFIT membership, a Wi-Fi connection or a signed-in account to make a
             NordicTrack belt move. Every manual checked includes a manual mode, and NordicTrack's
-            own iFIT FAQ says you can always use the machine in manual mode (checked November 2026). That matters most on older models such as the <a href="/nordictrack-c950i-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack C950i</a>, whose generation lost iFIT support on 30 April 2023 but still runs in manual mode.
+            own iFIT FAQ says you can always use the machine in manual mode (checked November 2026). That matters most on older models such as the <a href="/nordictrack-c950i-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack C950i</a>, whose generation lost iFIT support on 30 April 2023 but still runs in manual mode. If the iFIT side of the console is what is misbehaving, see our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> guide.
           </p>
           <p>
             <strong>On a touchscreen:</strong> switch on, insert the key, let the home screen load,

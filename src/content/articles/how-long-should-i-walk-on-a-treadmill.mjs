@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'How Long Should I Walk on a Treadmill?',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['How Long Should I Walk', 'on a Treadmill?'],
   standfirst:
@@ -150,7 +150,7 @@ export default {
             long term tend to report high levels of regular activity, and walking is the most
             common form. It is also, independent of weight, one of the best things you can do for
             cardiovascular health, blood sugar, mood and sleep. Those benefits arrive whether or
-            not the scale moves. On timing, our page on <a href="/treadmill-walking-for-diabetes/" class="text-[#0F62FE] font-medium">treadmill walking for diabetes</a> explains why a short walk soon after a meal does more for blood sugar than the same walk at another time of day.
+            not the scale moves. On timing, our page on <a href="/treadmill-walking-for-diabetes/" class="text-[#0F62FE] font-medium">treadmill walking for diabetes</a> explains why a short walk soon after a meal does more for blood sugar than the same walk at another time of day. Our guide to <a href="/walking-on-treadmill-after-eating/" class="text-[#0F62FE] font-medium">walking on a treadmill after eating</a> covers that timing.
           </p>
           <p>
             For session ideas built specifically around this goal, see our
@@ -357,7 +357,7 @@ export default {
             A sensible approach is to treat desk walking as a bonus on top of your moderate
             minutes rather than a replacement for them, and to build up gradually: an hour spread
             across the day at first, rather than a whole working day on your first attempt. Change
-            your posture and stop for breaks, as you would with any desk setup.
+            your posture and stop for breaks, as you would with any desk setup. Our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a> goes into desk walking in more detail.
           </p>
           <p>
             If you are deciding between equipment for this, our
@@ -436,6 +436,12 @@ export default {
   ],
   relatedHeading: 'Related Training Guides',
   related: [
+    {
+      kicker: 'Training',
+      title: 'Walking on a Treadmill After Eating: How Soon, How Long',
+      blurb: 'An easy 10 to 15-minute treadmill walk can start soon after a meal and lowers the blood sugar rise.',
+      url: '/walking-on-treadmill-after-eating/',
+    },
     {
       kicker: 'Programme',
       title: 'Treadmill Workouts for Weight Loss',

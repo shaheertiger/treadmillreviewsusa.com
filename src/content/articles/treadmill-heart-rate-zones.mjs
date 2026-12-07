@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treadmill Heart Rate Zones',
   kicker: 'Training Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '3.8k',
   h1: ['Treadmill', 'Heart Rate Zones'],
   standfirst:
@@ -307,7 +307,7 @@ export default {
           </p>
           <p>
             <strong>And if you take medication affecting heart rate or have a cardiac condition,
-            none of the arithmetic here applies to you.</strong> Ask your doctor for target ranges. If those ranges come from a supervised exercise ECG, our page on <a href="/how-much-does-a-treadmill-stress-test-cost/" class="text-[#0F62FE] font-medium">how much a treadmill stress test costs</a> shows what the basic test and the stress echo and nuclear versions are priced at.
+            none of the arithmetic here applies to you.</strong> Ask your doctor for target ranges. If those ranges come from a supervised exercise ECG, our page on <a href="/how-much-does-a-treadmill-stress-test-cost/" class="text-[#0F62FE] font-medium">how much a treadmill stress test costs</a> shows what the basic test and the stress echo and nuclear versions are priced at. If the test itself flagged a problem, read our guide to <a href="/positive-treadmill-stress-test/" class="text-[#0F62FE] font-medium">a positive treadmill stress test</a> before you return to training.
           </p>`,
     },
   ],

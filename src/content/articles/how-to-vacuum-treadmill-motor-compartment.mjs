@@ -4,10 +4,10 @@ export default {
   description: "Unplug, wait 30 minutes, lift the hood and vacuum the vents and motor housing without touching the board. Ten minutes once a year keeps the motor cool.",
   crumbLabel: 'How to Vacuum a Treadmill Motor Compartment',
   kicker: 'Maintenance',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '3.1k',
   h1: ['How to Vacuum a', 'Treadmill Motor Compartment'],
   standfirst:
@@ -183,7 +183,7 @@ export default {
           <p>
             <strong>Check the drive belt</strong> — the toothed belt from motor to front roller —
             for fraying, cracking or obvious slack. You are not adjusting it, only noting its
-            condition.
+            condition. If it looks worn, see <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill drive belt replacement cost</a>.
           </p>
           <p>
             <strong>Check that wires are routed clear</strong> of the drive belt and any moving

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best NordicTrack Treadmills',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.2k',
   h1: ['Best NordicTrack Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -205,7 +205,7 @@ export default {
       html: `          <p>
             NordicTrack's current range is seven treadmills in three series. The table puts each in
             one line; the cards below carry the confirmed specifications and the caveats. If you are torn between lines, read our comparison of
-            <a href="/nordictrack-t-series-vs-commercial/" class="text-[#0F62FE] font-medium">NordicTrack T Series versus Commercial</a>.
+            <a href="/nordictrack-t-series-vs-commercial/" class="text-[#0F62FE] font-medium">NordicTrack T Series versus Commercial</a>. If you are choosing within the T Series, our <a href="/nordictrack-t10-vs-t16/" class="text-[#0F62FE] font-medium">T10 vs T16 comparison</a> covers the differences.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead><tr>
@@ -287,7 +287,7 @@ export default {
             325 lb maximum user weight, adjustable SelectFlex cushioning and the lowest step-up
             height in the range. They fold. Their motors carry two years of warranty cover. These
             are well-suited to walking, incline walking and steady running a few times a week, and
-            they are the cheapest way to get a 60-inch deck with iFIT.
+            they are the cheapest way to get a 60-inch deck with iFIT. For the smaller-screen model, see our <a href="/nordictrack-t-series-10-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack T Series 10 review</a>.
           </p>
           <p>
             <strong>Commercial series: the running tier.</strong> The 1250, 1750 and 2450 add a
@@ -400,7 +400,7 @@ export default {
             They can be fair buys at a genuine clearance price, but check how old the stock is,
             which screen and software version it runs, and who honours the warranty. Our
             <a href="/nordictrack-t-6-5-s-treadmill/" class="text-[#0F62FE] font-medium">T 6.5 S review</a>
-            covers the most common of them.
+            covers the most common of them. For faults on older models, our guide to <a href="/old-nordictrack-treadmill-problems/" class="text-[#0F62FE] font-medium">old NordicTrack treadmill problems</a> works through them by symptom.
           </p>
           <p>
             <strong>The X24, for most people.</strong> It shares everything mechanical with the

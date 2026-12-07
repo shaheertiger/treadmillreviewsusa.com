@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-15',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Best Wide Treadmills:', 'Six 22-Inch Belts'],
   standfirst:
@@ -148,7 +148,7 @@ export default {
             NordicTrack Commercial-series belt quoted at 22 inches at about 21.5. Half an inch is
             not a reason to reject a machine, but it is a reason not to treat two 22-inch listings as
             identical, and a reason to be wary of any listing that gives a width to the tenth of an
-            inch without saying what was measured.
+            inch without saying what was measured. Our guide to <a href="/commercial-treadmill-belt-size/" class="text-[#0F62FE] font-medium">commercial treadmill belt size</a> explains what the gym-standard figure does and does not describe.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How to check width before you buy</h3>
           <ul>
@@ -567,6 +567,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best 20-Inch Wide Treadmills',
+      blurb: 'The Horizon 7.0 AT is the best 20-inch wide treadmill: a 20 x 60 in.',
+      url: '/best-20-inch-wide-treadmills/',
+    },
     {
       kicker: 'Belt Size',
       title: 'Treadmill Belt Size Guide',

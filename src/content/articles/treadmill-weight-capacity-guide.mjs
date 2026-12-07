@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Treadmill Weight Capacity Guide',
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['Treadmill Weight Capacity:', 'What Limit Do You Need?'],
   standfirst:
@@ -42,7 +42,7 @@ export default {
             checking that a 300 lb machine from one brand is built to the same margin as a 300 lb
             machine from another. Reputable manufacturers rate conservatively, because a
             capacity figure that is too optimistic turns into warranty claims. Less careful sellers
-            rate optimistically, because a bigger number sells.
+            rate optimistically, because a bigger number sells. To compare makers side by side, see our <a href="/treadmill-weight-limit-by-brand/" class="text-[#0F62FE] font-medium">treadmill weight limits by brand</a>.
           </p>
           <p>
             The useful mental model is that the printed figure is the edge of the envelope, not
@@ -146,7 +146,7 @@ export default {
           <p>
             <strong>Mid-range home treadmills: typically around 300 lb.</strong> This is where most
             well-built folding and non-folding home machines sit. Rollers get larger, motors are
-            usually rated 3.0 CHP or above, and frames get noticeably heavier.
+            usually rated 3.0 CHP or above, and frames get noticeably heavier. For motor sizing by body weight, see our guide to <a href="/treadmill-motor-size-for-heavy-people/" class="text-[#0F62FE] font-medium">treadmill motor size for heavy people</a>.
           </p>
           <p>
             <strong>Heavy-duty and light-commercial: typically 350 to 400 lb and above.</strong>
@@ -180,7 +180,7 @@ export default {
             belt and deck, and the motor has to overcome it on every stride. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
             suggests adding roughly a quarter of a continuous horsepower for every 50 lb of user
-            weight above 200 lb. The figure that matters is continuous (CHP), not peak.
+            weight above 200 lb. The figure that matters is continuous (CHP), not peak. For machines at the top of that range, see our picks of the <a href="/best-4-hp-treadmills/" class="text-[#0F62FE] font-medium">best 4 HP treadmills</a>.
           </p>
           <p>
             <strong>Roller diameter.</strong> The rollers carry the belt and, through their
@@ -453,6 +453,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Guide',
+      title: 'Treadmill Weight Limit by Brand: 17 Brands, From 220 to 500 lb',
+      blurb: 'Treadmill weight limits by brand: most walking pads 220-265 lb, Sole, Horizon and Bowflex 300-375 lb, commercial Life Fitness and True…',
+      url: '/treadmill-weight-limit-by-brand/',
+    },
     {
       kicker: 'Cost',
       title: 'How Much Does a Heavy Duty Treadmill Cost?',

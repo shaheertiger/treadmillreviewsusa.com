@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-30',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'LifeSmart Treadmill Cost?'],
   standfirst:
@@ -92,7 +92,7 @@ export default {
             We tried to read LifeSmart’s store again on 30 November: the connection to lifesmart.com was reset before the
             page loaded, as it was when we tried on 27 November, so the store column is the 5 November reading. On the five
             models both sellers carried, Amazon and the store asked the same price, with the TM3000’s $999 on Amazon applying
-            to Prime members only.
+            to Prime members only. Our <a href="/lifesmart-tm3000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM3000 review</a> covers that model in detail.
           </p>`,
     },
     {
@@ -102,7 +102,7 @@ export default {
             Costco sells LifeSmart models under their own numbers, mostly online through Costco Direct, and they are the ones
             people search for by name, especially the touchscreen TM6500. Costco’s search page on 30 November returned no
             product data we could read, and its product pages did not show us prices on 5 November either. So the table gives
-            the most recent dated price we hold for each, with its source. Check Costco before you rely on any of them.
+            the most recent dated price we hold for each, with its source. Check Costco before you rely on any of them. For the older Costco model people still search for, see our <a href="/lifesmart-tm4500-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM4500 review</a>. Our <a href="/lifesmart-tm6500-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM6500 review</a> covers the Costco touchscreen model in detail.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Costco model</th><th class="${th}">Last dated price (source)</th><th class="${th}">Key figures (Costco or retailer)</th></tr></thead>
@@ -147,7 +147,7 @@ export default {
             one, from 7.5 mph to 10 mph, from -1% to -3% decline and from a 250 lb to a 300 lb rating. The TM2000C listing also
             adds 26 programs plus 5 user programs and 3 heart-rate programs (the AT1 Pro lists 15), dual Bluetooth speakers and a
             <a href="/best-treadmills-with-fan/" class="text-[#0F62FE] font-medium" data-autolink>cooling fan</a>. Both fold themselves. The AT1 Pro is a walking machine for a smaller room; if anyone in the house is tall,
-            heavier or wants to jog, the extra $200 is well spent.
+            heavier or wants to jog, the extra $200 is well spent. Our <a href="/lifesmart-at1-pro-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart AT1 Pro review</a> covers that machine in full.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">TM2000C to TM3000: +$200 with Prime, +$400 without</h3>
           <p>

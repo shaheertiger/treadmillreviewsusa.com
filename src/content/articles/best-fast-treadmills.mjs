@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Fast Treadmills',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Best Fast Treadmills', '12 mph and Up for Sprinters'],
   standfirst:
@@ -362,7 +362,7 @@ export default {
             One caution on console readings: treadmill speed displays are calibrated by the maker, and a
             belt that has stretched or a sensor that has drifted can read a little fast or slow. If your
             mile times on the machine do not match the road, that is one reason; the other is that there
-            is no air resistance indoors, which is why many runners set a 1% incline for steady running.
+            is no air resistance indoors, which is why many runners set a 1% incline for steady running. Our guide to <a href="/what-incline-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">choosing a running incline</a> explains the options session by session.
           </p>`,
     },
     {
@@ -413,7 +413,7 @@ export default {
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a>
             explains how to read the ratings. On this list, the Sunny states a peak 4 HP; the GYMOST's 6.0 HP
             does not say which kind it is; and the STEPR's 5 CHP on Amazon conflicts with Rogue Fitness's 4
-            HP. The Sole's 3.5 HP and 3G Cardio's 4.0 HP are the figures the makers' own pages repeat.
+            HP. The Sole's 3.5 HP and 3G Cardio's 4.0 HP are the figures the makers' own pages repeat. Our guide to the <a href="/best-4-hp-treadmills/" class="text-[#0F62FE] font-medium">best 4 HP treadmills</a> looks at that motor size on its own.
           </p>
           <p>
             <strong>Acceleration.</strong> Most makers do not publish how long the belt takes to change

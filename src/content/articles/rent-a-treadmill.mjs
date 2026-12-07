@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Rental',
   kicker: 'Price Guide',
   breadcrumb: { name: 'By Price', url: '/price/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Treadmill Rental and', 'Rent-to-Own'],
   standfirst:
@@ -30,7 +30,7 @@ export default {
       html: `          <p>
             <strong>Rent</strong> when the need is short and defined — a few weeks to a few months
             of rehabilitation, a trial before buying, a temporary home — and when delivery, setup
-            and collection being handled for you is worth paying for.
+            and collection being handled for you is worth paying for. If the rehab calls for an anti-gravity machine, our guide to <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">AlterG treadmill costs</a> covers paying per session instead.
           </p>
           <p>
             <strong>Buy</strong> when the need is longer than about six months or open-ended. The

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Benefits of Treadmill Exercise',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['The Benefits of', 'Treadmill Exercise'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             risk of heart disease, stroke, <a href="/treadmill-walking-for-diabetes/" class="text-[#0F62FE] font-medium" data-autolink>type 2 diabetes</a> and high blood pressure, and with better
             long-term health generally. Those associations are among the most robust findings in
             public health, which is why activity guidelines exist at all. A treadmill is not
-            special here; it is simply one of the most reliable ways to do the activity.
+            special here; it is simply one of the most reliable ways to do the activity. For the blood pressure side specifically, see <a href="/treadmill-walking-for-high-blood-pressure/" class="text-[#0F62FE] font-medium">walking on a treadmill for high blood pressure</a>.
           </p>
           <p>
             <strong>It meets the guidelines comfortably.</strong> The US Physical Activity

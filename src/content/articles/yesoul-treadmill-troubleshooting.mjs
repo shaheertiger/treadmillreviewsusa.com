@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-01',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['Yesoul Treadmill Troubleshooting:', 'Error Codes, Safety Key, Remote, App and Belt'],
   standfirst:
@@ -50,7 +50,7 @@ export default {
             <strong>Push the safety key fully home, switch on the power switch, plug the treadmill straight into a
             grounded wall outlet on its own circuit with no adapter, and do a clean power cycle. On a walking pad,
             put fresh AAA batteries in the remote and pair it again.</strong> That clears most Yesoul problems. If
-            it does not, match your symptom below.
+            it does not, match your symptom below. If you are still choosing a model, our <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus review</a> covers the brand’s high-incline machine.
           </p>
           <ul>
             <li><strong>Nothing happens:</strong> <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a>, wall outlet, then the safety key. The T3S Plus manual says the machine will not work without the key, and shows E98 (Er98 in its fault table) when the key is out. The console also sleeps after 10 minutes idle.</li>
@@ -92,7 +92,7 @@ export default {
             Yesoul&rsquo;s fixes differ by model more than most brands&rsquo;, partly because its treadmills and
             <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pads</a> use different control boards and different error-code formats. The model number is on the
             label on the frame and in the manual (the T3S Plus is YS-TT3 and the W2 walking pad is YS-TW2). This is
-            what Yesoul publishes for each, as we found it on 1 December 2026.
+            what Yesoul publishes for each, as we found it on 1 December 2026. For the machine itself, see our <a href="/yesoul-t3s-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S Plus review</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -218,7 +218,7 @@ export default {
             though it showed as sold out on 1 December 2026. Our guide to a
             ${A('/treadmill-safety-key-not-working/', 'treadmill safety key that is not working')} explains how to
             tell a faulty key from a faulty switch, and our ${A('/best-treadmill-safety-keys/', 'safety key replacement guide')}
-            covers matching a lost one.
+            covers matching a lost one. Our guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a> sets out the steps in order.
           </p>`,
     },
     {
@@ -502,7 +502,7 @@ export default {
             The manual does not publish a button sequence for owners to run the calibration, and we will not invent
             one. Its safety page is direct: if you notice any incline problem, such as jamming or failure to rise
             and lower, stop using the treadmill immediately and contact customer service. Treat any incline fault on
-            a Yesoul as a call to Yesoul rather than a home repair.
+            a Yesoul as a call to Yesoul rather than a home repair. For walking pads, our guide to <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline problems</a> covers the checks.
           </p>
           <h3 class="${h3}">Habits that protect the incline</h3>
           <p>

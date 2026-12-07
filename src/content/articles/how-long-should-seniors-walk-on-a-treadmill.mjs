@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'How Long Should Seniors Walk?',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-17',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['How Long Should Seniors Walk', 'on a Treadmill?'],
   standfirst:
@@ -227,7 +227,7 @@ export default {
             trouble. Spreading the minutes across the week is generally better than cramming
             them into two long sessions, partly because the benefits of activity on things like
             blood sugar and blood pressure are partly short-lived, and partly because shorter
-            sessions are easier to recover from.
+            sessions are easier to recover from. For how this applies to blood pressure in particular, see our guide to <a href="/treadmill-walking-for-high-blood-pressure/" class="text-[#0F62FE] font-medium">treadmill walking for high blood pressure</a>.
           </p>
           <p>
             <strong>Build in at least one or two easier days.</strong> These do not have to be

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-25',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Schwinn Treadmill Troubleshooting:', 'Power, Error Codes, Belt and Console'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
             front of the base, and plug the treadmill straight into a grounded wall outlet on a dedicated
             15-amp circuit, with no GFCI outlet, power strip or extension cord. Then unplug it for a minute
             and start again.</strong> That clears most Schwinn problems. If it does not, match your symptom
-            below.
+            below. Our guide on <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a> explains the different kinds of reset in more detail.
           </p>
           <ul>
             <li><strong>Dead console:</strong> power cord at both ends, wall outlet (test it with a lamp), power switch, then push in the breaker next to the switch.</li>
@@ -158,7 +158,7 @@ export default {
             start, or will end, a workout without it. The newer manuals list &ldquo;SAFETY KEY OFF&rdquo; or a
             display of dashes, and add that a magnetic key must still be magnetised. Pull the key out, push it
             fully back in, and if that fails, see our guide to a
-            <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium">treadmill safety key that is not working</a>. If the key is lost or its magnet has weakened, our <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">best treadmill safety keys</a> lists five replacements and a two-minute stop test.
+            <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium">treadmill safety key that is not working</a>. If the key is lost or its magnet has weakened, our <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">best treadmill safety keys</a> lists five replacements and a two-minute stop test. For the full set of steps after losing one, see <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a>.
           </p>
           <h3 class="${h3}">4. A console that is asleep, or in demo mode</h3>
           <p>

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Best Walking Pads', 'With Handrail'],
   standfirst:
@@ -159,7 +159,7 @@ export default {
             The Goplus's 2.5 mph cap matters more than it looks. It is a gentle stroll, fine for
             typing, but brisk walkers will hit it within minutes and have to raise the rail to go
             faster — which means the rail is up, and the pad is no longer under the desk. If you
-            want to walk at 3 to 4 mph at a desk, choose a pad whose rail-down mode reaches it.
+            want to walk at 3 to 4 mph at a desk, choose a pad whose rail-down mode reaches it. For typical desk and workout speeds, see <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a>.
           </p>
           <p>
             As for the higher speeds, treat them as an occasional extra. The belts here run from

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills With a 60-Inch Deck',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-22',
-  modified: '2026-11-29',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Best Treadmills With', 'a 60-Inch Deck'],
   standfirst:
@@ -109,7 +109,7 @@ export default {
             Most 60-inch home treadmills are 20 inches wide. A 22-inch belt, as on the <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.4 AT</a>, NordicTrack
             Commercial 1750 and Spirit XT485, adds room to drift sideways, which matters for broad shoulders, people who
             swing their arms wide, and anyone watching a screen while running. Horizon describes 22 by 60 inches as the
-            commercial-gym standard.
+            commercial-gym standard. Our guide to <a href="/commercial-treadmill-belt-size/" class="text-[#0F62FE] font-medium">commercial treadmill belt size</a> sets out that standard brand by brand. Our <a href="/average-treadmill-belt-size/" class="text-[#0F62FE] font-medium">average treadmill belt size</a> page compares home, pad and commercial belts.
           </p>
           <p>
             The cost of width is price and size. In our picks, the step from a 20-inch <a href="/horizon-7-0-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.0 AT</a> to the 22-inch 7.4

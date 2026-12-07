@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-05',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.5k',
   h1: ['UMAY Treadmills:', 'What the Figures Really Say'],
   standfirst:
@@ -149,7 +149,7 @@ export default {
             but their figures need checking model by model: the SF20 and L20 hold up against a second
             source, while the U20F walking pad carries three different weight limits across UMAY’s own
             pages.</strong> Buy one at the sale price, from UMAY’s store or a listing Amazon fulfils,
-            assume the lowest weight limit you see, and do not count on the one-year warranty for much.
+            assume the lowest weight limit you see, and do not count on the one-year warranty for much. For current prices model by model, see <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a UMAY treadmill costs</a>.
           </p>
           <p>
             What sets UMAY apart from most marketplace walking-pad names is that it exists outside the
@@ -383,6 +383,12 @@ export default {
   ],
   relatedHeading: 'Related Brand &amp; Buying Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'How Much Does a UMAY Treadmill Cost?',
+      blurb: 'A UMAY treadmill costs $129.49 to $499.99 on Amazon and $159.99 to $599.99 on UMAY’s store (7 Dec 2026); most models sell for about $240…',
+      url: '/how-much-does-a-umay-treadmill-cost/',
+    },
     {
       kicker: 'Brand Guide',
       title: 'ANCHEER Treadmills',

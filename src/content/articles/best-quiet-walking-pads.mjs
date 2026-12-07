@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-15',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '2.2k',
   h1: ['Best Quiet Walking Pads', 'for Apartments'],
   standfirst:
@@ -114,7 +114,7 @@ export default {
             linked to. LifeSpan's TR1200Pro Glow-Up and the iMovR Unsit, which we carded first and
             which independent reviewers found quiet, are sold mainly direct rather than on Amazon,
             so we replaced them with LifeSpan's TX6 and TR5000B Pro+; independent coverage of those
-            two is thinner, and their cards say where the sources disagree.
+            two is thinner, and their cards say where the sources disagree. If DeerRun is on your list, our guide to <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">DeerRun walking pad prices</a> shows what each model costs.
           </p>`,
     },
     {
@@ -218,7 +218,7 @@ export default {
             every speed change, a remote that chirps, a hinge that clunks when the pad is unfolded,
             or a belt that squeaks for want of lubricant. An independent reviewer noted that the A1
             Pro can make a loud tearing sound when unfolded if the belt sticks, and that the <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>DeerRun</a>
-            Z10's beeps cannot be silenced. These are small things that become big things at 7 am.
+            Z10's beeps cannot be silenced. These are small things that become big things at 7 am. Our <a href="/deerrun-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">DeerRun walking pad troubleshooting</a> guide covers noise and beeping on those pads.
           </p>
           <p>
             <strong>Condition.</strong> A dry belt, a loose bolt or a belt that has drifted off centre

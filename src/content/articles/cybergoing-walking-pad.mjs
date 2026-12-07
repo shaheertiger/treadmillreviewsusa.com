@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-25',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   h1: ['Cybergoing Walking Pad Review:', 'The Bosch-Motor T10'],
   standfirst:
     'Cybergoing is a real but very new walking pad brand, and its T10, at about $142 on Amazon, is a fair buy for slow under-desk walking if you are well under 300 lb and want a built-in incline. The Bosch motor is a listing claim with no power figure behind it, and the warranty is 12 months.',
@@ -377,7 +377,7 @@ export default {
             <a href="/what-does-incline-walking-do/" class="text-[#0F62FE] font-medium">what incline walking does</a> covers
             the effect in more detail, and our roundup of the
             <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with
-            incline</a> compares fixed and powered inclines across brands.
+            incline</a> compares fixed and powered inclines across brands. If a powered incline stops moving, see <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Can you run on a Cybergoing?</h3>
           <p>
@@ -663,6 +663,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad and Brand Guides',
   related: [
+    {
+      kicker: 'Guide',
+      title: 'Bosch Treadmill Motor: 3 Brands That Use It, How Long It Lasts',
+      blurb: 'A Bosch treadmill motor is named on 8 Amazon listings from 3 brands (Cybergoing, WELLFIT, CARDIRUN) from $152.99.',
+      url: '/bosch-treadmill-motor/',
+    },
     {
       kicker: 'Roundup',
       title: 'Best Walking Pads',

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['What Are METs', 'on a Treadmill?'],
   standfirst:
@@ -110,7 +110,7 @@ export default {
             programmes sometimes give patients a MET range to work within. If someone has been told
             by their clinical team to exercise at, say, 3 to 4 METs, a treadmill that displays METs
             makes that instruction easy to follow — with the caveat that the console figure is an
-            estimate, and the clinical team's advice on how to use it comes first.
+            estimate, and the clinical team's advice on how to use it comes first. If a recent exercise test came back abnormal, our page on <a href="/positive-treadmill-stress-test/" class="text-[#0F62FE] font-medium">positive treadmill stress test results</a> explains the terms on the report.
           </p>
           <p>
             For everyone else, the MET display is mostly a convenient intensity readout. It answers
@@ -257,7 +257,7 @@ export default {
             involves a flight phase and more vertical bounce, and the running equation's horizontal
             term is twice the walking one to reflect that. A fast walk at 4.5 mph is awkward and
             hard for many people, and the walking equation probably understates it; a slow jog at
-            the same speed is comfortable for many runners.
+            the same speed is comfortable for many runners. For choosing a running speed by level, see our guide to <a href="/what-speed-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">what speed to run on a treadmill</a>.
           </p>
           <p>
             The equations are usually described as most accurate within certain ranges: the walking

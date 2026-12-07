@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Warm Up and Cool Down',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Treadmill Warm Up', 'and Cool Down'],
   standfirst:
@@ -475,6 +475,18 @@ export default {
   ],
   relatedHeading: 'Related Training Guides',
   related: [
+    {
+      kicker: 'Training',
+      title: 'Why Do I Feel Sick After Running on a Treadmill?',
+      blurb: 'Feeling sick after a treadmill run usually comes from stopping too fast, hard efforts, food timing, heat, fluids or low sugar.',
+      url: '/nausea-after-treadmill/',
+    },
+    {
+      kicker: 'Training',
+      title: 'Dizzy After Getting Off a Treadmill?',
+      blurb: 'Usually one of 6 causes: a harmless "floor is moving" after-effect, or a blood pressure dip from stopping suddenly, heat, dehydration,…',
+      url: '/dizzy-after-treadmill/',
+    },
     {
       kicker: 'Basics',
       title: 'How to Use a Treadmill',

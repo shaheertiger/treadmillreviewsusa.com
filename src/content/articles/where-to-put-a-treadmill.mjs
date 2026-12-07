@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Where to Put a Treadmill',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Where to Put a Treadmill', 'in Your House'],
   standfirst:
@@ -39,7 +39,7 @@ export default {
             with the least compromise. A dry, warm basement is close behind it. Upstairs and
             bedrooms work but cost you something in noise and sleep; garages work with effort on
             temperature and dust; apartments need a quiet machine, a thick mat and a conversation
-            with the neighbour below.
+            with the neighbour below. If you rent, our guide on <a href="/can-you-have-a-treadmill-in-an-apartment/" class="text-[#0F62FE] font-medium">whether you can have a treadmill in an apartment</a> lists what to check first. Our guide on <a href="/can-you-put-a-treadmill-upstairs/" class="text-[#0F62FE] font-medium">putting a treadmill upstairs</a> covers the floor and noise questions. Our guide on <a href="/how-to-make-a-treadmill-quieter/" class="text-[#0F62FE] font-medium">how to make a treadmill quieter</a> covers what else helps.
           </p>
           <p>
             The measurements come first, because they rule rooms out before taste gets a say. You

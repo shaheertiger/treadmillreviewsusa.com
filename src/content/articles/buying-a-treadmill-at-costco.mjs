@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.7k',
   h1: ['Buying a Treadmill', 'at Costco'],
   standfirst:
@@ -122,7 +122,7 @@ export default {
             of mainstream models: the same manufacturer, a similar name, and a model number that
             appears nowhere else. That is common practice across retail and not a warning sign in
             itself, but it does mean you cannot assume the machine is identical to the one reviewed
-            elsewhere under a similar name.
+            elsewhere under a similar name. For one Costco treadmill in detail, see our <a href="/lifesmart-tm6500-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM6500 review</a>.
           </p>
           <p>
             <strong>Find the nearest mainstream model</strong> from the same manufacturer, then

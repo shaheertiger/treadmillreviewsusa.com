@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Workout for Beginners',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 15, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-11-15',
+  modified: '2026-12-07',
   socialProof: '2.2k',
   h1: ['Treadmill Workouts for Beginners:', 'The First Four Weeks'],
   standfirst:
@@ -306,7 +306,7 @@ export default {
             at the back of the heel first thing in the morning are the three that most often appear
             in beginners who have progressed too fast. Any of them means drop back a week, stay
             with walking, and if it persists for more than a week or two of easier sessions, see a
-            physical therapist rather than searching for a stretch.
+            physical therapist rather than searching for a stretch. For sore shins in particular, our page on <a href="/shin-splints-from-treadmill/" class="text-[#0F62FE] font-medium">shin splints from the treadmill</a> explains the usual causes and when to get help.
           </p>
           <p>
             <strong>Not normal, and a reason to stop and seek advice:</strong> chest pain or

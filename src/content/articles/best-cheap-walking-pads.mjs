@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-01',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   method:
     'How we chose: Amazon listings (titles and bullet points) read through Amazon’s product API on 1 Dec 2026, plus makers’ own pages where they loaded. Not tested hands-on.',
   h1: ['Best Cheap', 'Walking Pads'],
@@ -45,7 +45,7 @@ export default {
             36-inch running area for about half the money. If you want a hill, the <a href="/cybergoing-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>Cybergoing T10</a> ($141.77)
             sits at a fixed 7%, the UREVO Strol 2E Pro ($161.49) sets to 12% by hand, and the MERACH W50 Lite
             ($199.99) tilts to 10% on a motor. The table lists all seven from the cheapest up, with only the
-            figures each listing states.
+            figures each listing states. For one more budget brand’s range, see <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">UMAY treadmill prices</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
@@ -235,7 +235,7 @@ export default {
             with five bullet points written to sell. Of the seven picks, two state a warranty in the listing
             (Cybergoing's 12 months, and DeerRun's 1 year on a pad we mention below), and the rest leave you to
             ask. That is not proof of a bad warranty, but it does mean the burden is on you to get the term in
-            writing before you order.
+            writing before you order. Owners of a DeerRun pad can use our <a href="/deerrun-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">DeerRun walking pad troubleshooting</a> guide when something goes wrong. Our guide to <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">DeerRun walking pad prices</a> covers what that brand’s pads cost.
           </p>
           <p>
             What you mostly do <em>not</em> give up is speed. Nearly every walking pad, cheap or not, stops at
@@ -353,7 +353,7 @@ export default {
             For walking, usually yes, with two conditions. Six of the seven picks advertise 2.5 to 3.0 HP, and
             the seventh (the Cybergoing) gives no figure. On a pad that tops out at 4 mph, the motor's job is to
             keep the belt moving at a steady slow speed under a walker's weight, not to accelerate it hard. A
-            small motor does that comfortably for an average-weight walker on sessions of an hour or two.
+            small motor does that comfortably for an average-weight walker on sessions of an hour or two. Our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a> covers session length from the walker’s side.
           </p>
           <p>
             The two conditions are weight and time. A heavier walker at a slow pace is the hardest load a pad
@@ -440,7 +440,7 @@ export default {
             advertised a year plus a 180-day extension on the pad it showed on 1 December, and MERACH gives two
             years on its own page; independent coverage has reported that some brands' longer terms apply only
             to direct purchases or need registration. If the warranty matters, compare the store and the Amazon
-            listing before you buy, and register the pad the day it arrives.
+            listing before you buy, and register the pad the day it arrives. If a longer term is the priority, our list of <a href="/best-walking-pads-with-long-warranty/" class="text-[#0F62FE] font-medium">walking pads with long warranties</a> starts from that number.
           </p>
           <p>
             Second, <strong>"not stated" means ask</strong>. Use the listing's question box or the seller's
@@ -551,7 +551,7 @@ export default {
             Expect a budget pad used daily to need attention, a new belt, a lube, a controller, sooner than a
             mid-range one. Our
             <a href="/how-long-do-walking-pads-last/" class="text-[#0F62FE] font-medium">how long walking pads last</a>
-            page sets out typical lifespans and the signs a pad is near the end.
+            page sets out typical lifespans and the signs a pad is near the end. Our guide to <a href="/walking-pad-belt-replacement-cost/" class="text-[#0F62FE] font-medium">walking pad belt replacement cost</a> covers what a new belt runs to.
           </p>`,
     },
     {
@@ -576,7 +576,7 @@ export default {
           </ul>
           <p>
             For everyone else, the cheapest pad that states the figures you care about is usually the right
-            one. Spending more buys belt, motor headroom and warranty; it does not buy a better walk at 2.5 mph.
+            one. Spending more buys belt, motor headroom and warranty; it does not buy a better walk at 2.5 mph. If you are unsure what speed you will use, our guide to <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">walking pad speeds</a> covers it.
           </p>`,
     },
   ],

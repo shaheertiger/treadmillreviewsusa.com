@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['How Thick Should a', 'Treadmill Mat Be?'],
   standfirst:
@@ -121,7 +121,7 @@ export default {
             job, coverage matters much more than thickness. A properly sized 4 mm to 1/4-inch PVC
             or vinyl mat does it, and going thicker buys little except weight. The one thing to
             avoid is the very thin end: a sheet under about 1/8 inch can stop scuffs but will
-            print the shape of the feet onto a soft floor over time.
+            print the shape of the feet onto a soft floor over time. If the machine is a walking pad, our page on <a href="/walking-pad-on-hardwood-floor/" class="text-[#0F62FE] font-medium">using a walking pad on hardwood</a> covers the extra points to watch.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Carpet</h3>
           <p>
@@ -284,7 +284,7 @@ export default {
             amount under each foot as your weight moves from one side to the other with every
             stride. On a 4 mm firm mat, the difference between the most-loaded and least-loaded
             foot is a fraction of a millimetre. On 22 mm of soft foam it can be several, which is
-            enough to tilt the frame, pull the belt off centre and make the handrails feel loose.
+            enough to tilt the frame, pull the belt off centre and make the handrails feel loose. A belt that runs off centre for long enough can wear its edges, as our guide to <a href="/treadmill-belt-fraying/" class="text-[#0F62FE] font-medium">treadmill belt fraying</a> explains.
           </p>
           <p>
             There is also the slow problem. Foam under a constant point load takes a permanent

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Treadmill Speed for Seniors',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-17',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['What Speed Should a Senior', 'Walk on a Treadmill?'],
   standfirst:
@@ -220,7 +220,7 @@ export default {
             walkers particularly well because it needs no equipment and is not thrown off by
             medication. Several common heart and blood pressure medicines, beta blockers among
             them, blunt the heart-rate response to exercise, which makes heart-rate targets
-            unreliable for many people over 65. Your breathing is a more honest gauge.
+            unreliable for many people over 65. Your breathing is a more honest gauge. If you are walking to help manage blood pressure, see our guide to <a href="/treadmill-walking-for-high-blood-pressure/" class="text-[#0F62FE] font-medium">treadmill walking for high blood pressure</a>.
           </p>
           <p>
             Once you are comfortable on the belt, try this at 0 or <a href="/treadmill-vs-running-outside/" class="text-[#0F62FE] font-medium" data-autolink>1% incline</a>:

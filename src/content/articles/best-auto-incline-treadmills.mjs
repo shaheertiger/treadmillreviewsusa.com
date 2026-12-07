@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-06',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['The Best', 'Auto Incline Treadmills'],
   standfirst:
@@ -66,7 +66,7 @@ export default {
             <a href="/best-incline-trainers/" class="text-[#0F62FE] font-medium">incline trainers</a>,
             which climb to 30% or more. If you want incline mainly on a walking pad, the
             <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">walking pads with incline</a>
-            roundup compares powered and fixed designs in more depth. The <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul T5 series</a> is another route to 30%, with a 60-inch deck from $1,399.99.
+            roundup compares powered and fixed designs in more depth. The <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul T5 series</a> is another route to 30%, with a 60-inch deck from $1,399.99. Our <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus review</a> looks at that machine in full.
           </p>`,
     },
     {
@@ -124,7 +124,7 @@ export default {
       html: `          <p>
             The maximum grade on a listing is a headline, not a measure of how useful the incline is.
             Most people spend most of their time in a narrower band, and the right maximum depends on
-            what you will do.
+            what you will do. If the numbers themselves are unclear, our guide to <a href="/what-does-incline-mean-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline means on a treadmill</a> explains percent, levels and effort.
           </p>
           <p>
             <strong>For general walking</strong>, a range to 10% covers the useful grades. A few

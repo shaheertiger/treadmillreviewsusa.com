@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['How to Reset a', 'NordicTrack Treadmill'],
   standfirst:
@@ -36,7 +36,7 @@ export default {
             and insert the safety key. That power cycle clears most frozen consoles and odd
             behaviour. If the machine is completely dead, look beside the power switch for a
             <strong>reset button or circuit breaker</strong> — many NordicTrack models have one —
-            and press it firmly in. If the key has gone missing, our <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">replacement safety key guide</a> notes that TreadLife keys fit NordicTrack machines.
+            and press it firmly in. If the key has gone missing, our <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">replacement safety key guide</a> notes that TreadLife keys fit NordicTrack machines. For other brands, our general guide on <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a> sets out each kind of reset and the order to try them. For what to do while you wait for one, see our guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a>.
           </p>
           <p>
             A <strong>factory reset</strong> of the touchscreen console is a different, bigger step:
@@ -251,7 +251,7 @@ export default {
             Workout history stored in your online account is usually kept on the account rather than
             the machine, but check. The console may also need to download software updates again
             once it is back online, which can take a while; leave it powered on and connected until
-            it finishes.
+            it finishes. If it stays stuck, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> guide covers loading screens and failed updates.
           </p>
           <p>
             If a factory reset does not fix the problem, the issue is more likely hardware than
@@ -417,7 +417,7 @@ export default {
             covers the simpler alternative.
           </p>
           <p>
-            ProForm machines share the same parent company and much of the same console behaviour; owners of those should see our <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm treadmill troubleshooting</a> guide. If a reset does not fix your NordicTrack, our <a href="/nordictrack-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">NordicTrack treadmill troubleshooting</a> guide works through belt, incline, decline and iFIT faults by symptom.
+            ProForm machines share the same parent company and much of the same console behaviour; owners of those should see our <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm treadmill troubleshooting</a> guide. If a reset does not fix your NordicTrack, our <a href="/nordictrack-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">NordicTrack treadmill troubleshooting</a> guide works through belt, incline, decline and iFIT faults by symptom. For the ProForm versions of these steps, see our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">how to reset a ProForm treadmill</a>.
           </p>`,
     },
     {
@@ -493,6 +493,12 @@ export default {
   ],
   relatedHeading: 'Related Troubleshooting Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Old NordicTrack Treadmill Problems: Reset Button and 7 Fixes',
+      blurb: 'On an old NordicTrack, the reset button is a breaker by the power cord: wait 5 minutes, press it in, then reset the console with Stop,…',
+      url: '/old-nordictrack-treadmill-problems/',
+    },
     {
       kicker: 'Diagnosis',
       title: "Treadmill Won't Turn On",

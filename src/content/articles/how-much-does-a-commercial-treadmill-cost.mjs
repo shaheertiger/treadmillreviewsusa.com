@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['How Much Does a', 'Commercial Treadmill Cost?'],
   standfirst: `A new full-commercial gym treadmill listed at roughly $9,000 to $14,000 at US dealers in November 2026, and a remanufactured one from about $2,500 to $4,000. Here is what each brand charges, where the light-commercial and used prices fall, and what delivery, service and leasing add.`,
@@ -112,7 +112,7 @@ export default {
             itself as an authorised Star Trac dealer, listed the 8 Series TRx with a touchscreen at $10,099
             against a regular $11,299. <strong>True</strong> does not publish prices on its own site, but
             Schellers listed the TC900 at $10,099 to $13,399 across four console options, with a five-year
-            motor, three-year parts and three-year labour warranty. For faults on one, our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide works from Star Trac and Core Health &amp; Fitness manuals.
+            motor, three-year parts and three-year labour warranty. For faults on one, our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide works from Star Trac and Core Health &amp; Fitness manuals. For anti-gravity rehab machines, which sit outside this list, see our guide to <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">how much an AlterG treadmill costs</a>.
           </p>
           <p>
             <strong>Woodway</strong> is the outlier. Its 4Front uses a slatted belt on ball bearings rather
@@ -339,7 +339,7 @@ export default {
             commercial treadmill. Belts and decks wear with mileage, and a full-commercial machine in a
             busy gym covers far more distance in a year than any home treadmill. Ask the dealer what a
             <a href="/best-treadmill-replacement-belts/" class="text-[#0F62FE] font-medium" data-autolink>replacement belt</a> and deck cost for the model you are quoting, since those prices vary a great
-            deal by brand and you will likely pay them at least once over the machine's life.
+            deal by brand and you will likely pay them at least once over the machine's life. When you do, our guide to <a href="/commercial-treadmill-belt-size/" class="text-[#0F62FE] font-medium">commercial treadmill belt size</a> explains how to match the belt to the machine.
           </p>`,
     },
     {

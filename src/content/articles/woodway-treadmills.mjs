@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer\'s Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-20',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Woodway Treadmills:', 'Slat Belts, Prices and Who Should Buy One'],
   standfirst:
@@ -504,7 +504,7 @@ export default {
             $11,195. Those are not large discounts on a new $13,995 Quick Set. The 2025 pre-owned
             unit, listed as a standard 12.5 mph, 15% incline Quick Set, was priced at $14,950, above
             Woodway's own price for a new Quick Set in that specification. Compare the new and
-            pre-owned listings line by line before choosing.
+            pre-owned listings line by line before choosing. For clinical unweighting machines rather than running treadmills, see our guide to <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">what an AlterG treadmill costs</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">From a remanufacturer</h3>
           <p>

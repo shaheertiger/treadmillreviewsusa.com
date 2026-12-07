@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   h1: ['Superun Treadmill Reviews:', 'Walking Pads, Specs, Warranty'],
   standfirst:
     'Superun is a real, low-cost walking pad brand, not a scam, and its 6% incline pad at about $94 on Amazon is a fair buy for slow desk walking. Expect a 12-month warranty, listings that contradict each other on incline and capacity, and a brand that is cheap rather than well documented.',
@@ -202,7 +202,7 @@ export default {
             corporate link from either company's own pages, so treat it as a likely family resemblance rather than a fact.
             It is relevant because DeerRun is a better-known walking pad brand on Amazon, with the same PitPat app and a
             similar price range; our page on the
-            <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium">DeerRun treadmill</a> covers it.
+            <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium">DeerRun treadmill</a> covers it. For prices, see our guide to <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">how much a DeerRun walking pad costs</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What buyers report</h3>
           <p>
@@ -420,7 +420,7 @@ export default {
             The habits that make any budget pad last apply here: break very long sessions up, <a href="/treadmill-belt-lubrication/" class="text-[#0F62FE] font-medium" data-autolink>lubricate the belt</a> on the
             schedule in the manual, correct belt drift early at the rear roller bolts, and unplug the pad before any
             adjustment. One independent site's rule of thumb is that budget pads last about a year at heavy daily use, so
-            the twelve months of warranty and the habits above are worth taking seriously. The <a href="/treaflow-walking-pad/" class="text-[#0F62FE] font-medium">Treaflow walking pad</a>, another $110 to $160 Amazon pad, also asks you to plan around a one-year warranty.
+            the twelve months of warranty and the habits above are worth taking seriously. The <a href="/treaflow-walking-pad/" class="text-[#0F62FE] font-medium">Treaflow walking pad</a>, another $110 to $160 Amazon pad, also asks you to plan around a one-year warranty. Our guide on <a href="/how-to-clean-a-walking-pad/" class="text-[#0F62FE] font-medium">how to clean a walking pad</a> covers the cleaning part of that routine.
           </p>`,
     },
     {

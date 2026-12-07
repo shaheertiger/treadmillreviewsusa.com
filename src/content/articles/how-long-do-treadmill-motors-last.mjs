@@ -4,10 +4,10 @@ export default {
   description: "A mid-range DC treadmill motor lasts 7 to 12 years, a budget one 3 to 7 and commercial AC 15 to 25. Heat from belt friction decides it; how to stretch it.",
   crumbLabel: 'How Long Do Treadmill Motors Last?',
   kicker: 'Ownership',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '3.0k',
   h1: ['How Long Do', 'Treadmill Motors Last?'],
   standfirst:
@@ -35,7 +35,7 @@ export default {
             <strong>Mid-range DC motors (2.5-3.5 CHP): 7-12 years.</strong> The bulk of the home
             market. There is genuine headroom here — a 3.0 CHP motor moving a walker at 3 mph is
             working far inside its envelope — which is why maintenance has such a large effect on
-            where in that range you land.
+            where in that range you land. If you are still shopping, our guide to <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">low-maintenance treadmills</a> looks at the machines that make that routine easiest.
           </p>
           <p>
             <strong>Commercial AC motors: 15-25 years, often longer.</strong> Designed for eight
@@ -308,7 +308,7 @@ export default {
           <p>
             <strong>Watch for</strong> loss of power under load, a burning smell, a new noise that
             changes with speed, or intermittent cut-outs after ten to twenty minutes. Lubricate
-            first — friction mimics motor failure — and if the symptom persists, get it diagnosed.
+            first — friction mimics motor failure — and if the symptom persists, get it diagnosed. Our guide to <a href="/how-to-tell-if-treadmill-motor-is-bad/" class="text-[#0F62FE] font-medium">the signs of a bad treadmill motor</a> sets out the tests to run first.
           </p>
           <p>
             <strong>When it does fail</strong>, repair if the machine is mid-range or better, under
@@ -367,6 +367,12 @@ export default {
   ],
   relatedHeading: 'Related Ownership Guides',
   related: [
+    {
+      kicker: 'Guide',
+      title: 'Bosch Treadmill Motor: 3 Brands That Use It, How Long It Lasts',
+      blurb: 'A Bosch treadmill motor is named on 8 Amazon listings from 3 brands (Cybergoing, WELLFIT, CARDIRUN) from $152.99.',
+      url: '/bosch-treadmill-motor/',
+    },
     {
       kicker: 'Whole Machine',
       title: 'How Long Do Treadmills Last?',

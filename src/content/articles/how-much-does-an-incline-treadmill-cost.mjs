@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-01',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   h1: ['How Much Does an', 'Incline Treadmill Cost?'],
   standfirst:
     'An incline treadmill costs about $500 to $3,000 in December 2026, and the middle of the 29 branded full-size models we priced sits at about $1,100. Manual 32% to 40% walking treadmills start at about $190, and NordicTrack&rsquo;s 40% incline trainers list at $3,699 to $4,299. Every price below is from Amazon or the maker&rsquo;s own store on 1 December 2026 unless another date is given, with what each extra dollar buys and what an incline treadmill costs to run.',
@@ -165,7 +165,7 @@ export default {
             grades work out to about 21.8&deg; and 17.7&deg;. Both listings say the deck rises to about 15 inches at the
             top setting, and LONTEK says the same of its 40% model. So read the deck height and the angle, not only the
             headline percentage, and treat the percentage on a $200 manual walker as approximate. It is still a far steeper
-            walk than any 15% treadmill, which is why these machines sell.
+            walk than any 15% treadmill, which is why these machines sell. Our guide to <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a UMAY treadmill costs</a> lists those models by price.
           </p>`,
     },
     {

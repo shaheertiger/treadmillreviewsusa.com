@@ -11,9 +11,9 @@ export default {
   crumbLabel: 'WalkingPad C2',
   kicker: 'Product Review',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-01',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['WalkingPad C2', 'Review: The Narrowest Fold, the Lowest Limit'],
   standfirst:
@@ -216,7 +216,7 @@ export default {
             shows how to work it out. At 20.4 inches wide it fits inside more desk frames than wider pads. WalkingPad
             also sells the C2 in bundles with its own standing desks, from $528 with a four-leg desk and from $658
             with an L-shaped desk on 1 December 2026, against $728 and $858 compare-at prices. Price the desk and
-            the C2 separately before you assume the bundle saves money.
+            the C2 separately before you assume the bundle saves money. Our guide to the <a href="/best-walking-pads-with-desk/" class="text-[#0F62FE] font-medium">best walking pads with a desk</a> compares other pad-and-desk combinations.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Fifty-five pounds is still heavy</h3>
           <p>

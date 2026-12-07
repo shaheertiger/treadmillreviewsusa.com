@@ -6,9 +6,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Manual vs. Motorized', 'Treadmill'],
   standfirst:
@@ -33,7 +33,7 @@ export default {
             <strong>Buy a motorized treadmill if</strong> you want to walk or run at a steady,
             chosen pace, at a comfortable posture, for thirty minutes or more at a time. That
             describes the great majority of home buyers, and a motorized machine is the only one
-            that does it well at a home price.
+            that does it well at a home price. For straightforward motorized options, see the <a href="/best-basic-treadmills-for-walking/" class="text-[#0F62FE] font-medium">best basic treadmills for walking</a>.
           </p>
           <p>
             <strong>Avoid a cheap flat manual treadmill</strong> unless your needs are genuinely

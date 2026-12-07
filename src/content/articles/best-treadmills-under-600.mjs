@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Treadmills by Budget', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Best Treadmills Under $600', 'Real Treadmills, Not Walking Pads'],
   standfirst:
@@ -152,7 +152,7 @@ export default {
             than the motor. Under $400, most of what Amazon sells is a walking pad or a 16-inch-wide folder with
             a belt around 40 to 47 inches long. Between $400 and $600 the belt widens to 18 or 20 inches and,
             on the better machines, lengthens to 55 inches, the frame gets uprights and a console, and powered
-            incline becomes normal rather than a premium feature.
+            incline becomes normal rather than a premium feature. Our roundup of the <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch wide treadmills</a> covers machines at the full 20-inch width.
           </p>
           <p>
             What $600 does not buy is a deck and motor built for daily running. The usual guidance is a

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-04',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['Matrix Treadmill Troubleshooting:', 'Power, Safety Key, Belt, Incline and Error Code Fixes'],
   standfirst:
@@ -48,7 +48,7 @@ export default {
             <strong>Check that the safety key is seated, that the treadmill is plugged straight into a wall
             outlet on its own circuit with no GFCI, surge protector or extension cord, and that the console is
             not showing LUBE or LUBE BELT, which stops the belt until you clear it.</strong> That covers most
-            &ldquo;dead&rdquo; Matrix home treadmills. If the problem survives a power cycle, match your symptom below.
+            &ldquo;dead&rdquo; Matrix home treadmills. If the problem survives a power cycle, match your symptom below. LIVESTRONG owners have their own <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill troubleshooting</a> guide.
           </p>
           <ul>
             <li><strong>Console dark:</strong> the ON/OFF switch light, the cord at both ends, the outlet and breaker,

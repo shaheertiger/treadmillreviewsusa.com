@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Fitness Trackers for a Walking Pad',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Best Fitness Trackers', 'for a Walking Pad'],
   standfirst:
@@ -125,7 +125,7 @@ export default {
             each footfall travels up your body, and the software counts that rhythm reliably. When
             your hands are planted on a keyboard, a mouse or the desk edge, the swing is gone and
             only a faint jolt remains. Owners commonly report that an hour of desk walking shows up
-            on the wrist as a fraction of the steps they know they took.
+            on the wrist as a fraction of the steps they know they took. If you are planning those hours, our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a> is a useful companion.
           </p>
           <p>
             Manufacturers say a version of this themselves, though not always about walking desks.

@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-01',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   h1: ['Toputure Walking Pad Review:', 'Five Models, Checked'],
   standfirst:
     'Toputure sells five walking pads on Amazon US, listed seven times, from $164.99 to $399.99 on 1 December 2026. The $164.99 10% incline pad is the best value: a 3.0 HP brushless motor, 300 lb, 6.2 mph and a stated belt size. The $269.99 model is the one to buy for a powered 15% incline. Every listing that states a warranty says one year.',
@@ -371,7 +371,7 @@ export default {
             units for every 100 forward, which is about 5.7 degrees; 12% is about 6.8 degrees and 15% about 8.5 degrees.
             Toputure states all its figures as percentages, which is the honest way to give them. Our explainer on
             <a href="/what-is-12-incline-on-a-treadmill/" class="${a}">what 12% incline on a treadmill means</a> puts
-            these numbers in walking terms.
+            these numbers in walking terms. Our page on <a href="/what-is-10-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 10 incline on a treadmill is</a> does the same for a 10% grade.
           </p>
           <p>
             Manual or stepped incline on a walking pad usually means a pair of feet or a lever under the front of the deck:
@@ -381,7 +381,7 @@ export default {
             <a href="/best-walking-pads-with-incline/" class="${a}">best walking pads with incline</a> separates powered
             from fixed and manual designs and ranks them by the slope each maker confirms. Two Toputure listings also claim
             the incline raises “fat burning efficiency” by 60% or 70%; neither names a source, and we would not buy on
-            those numbers.
+            those numbers. For powered incline faults, see <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a>.
           </p>`,
     },
     {

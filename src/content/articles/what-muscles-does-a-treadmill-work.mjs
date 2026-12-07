@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'What Muscles Does a Treadmill Work',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 15, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-11-15',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['What Muscles Does a', 'Treadmill Work?'],
   standfirst:
@@ -44,7 +44,7 @@ export default {
             especially the calves, quadriceps and hip flexors, because each stride involves
             landing from a small jump. Walking on an incline shifts more of the work to the glutes
             and hamstrings, which drive you up the slope, and to the calves. Walking backwards
-            puts the quadriceps and the front of the shin in charge.
+            puts the quadriceps and the front of the shin in charge. When the calves end up sore from that extra work, our guide to <a href="/calf-pain-after-incline-walking/" class="text-[#0F62FE] font-medium">calf pain after incline walking</a> can help.
           </p>
           <p>
             What a treadmill does not train is equally important. The upper body does almost

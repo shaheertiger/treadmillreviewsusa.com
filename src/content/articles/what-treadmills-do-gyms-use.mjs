@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-18',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['What Treadmills', 'Do Gyms Use?'],
   standfirst:
@@ -249,7 +249,7 @@ ${row('Landice', 'Family-run, New Jersey', 'L-Series club and rehabilitation mod
             <strong>Decks and rollers.</strong> A running surface of 22 by 60 inches is the club
             norm, wider and longer than many home decks, with thicker decks, larger rollers and
             cushioning systems tuned for thousands of different users. A 400 lb user-weight rating is
-            common.
+            common. Our guide to <a href="/commercial-treadmill-belt-size/" class="text-[#0F62FE] font-medium">commercial treadmill belt size</a> compares the club brands’ figures.
           </p>
           <p>
             <strong>Electrical supply.</strong> Commercial treadmills need a dedicated circuit. Both

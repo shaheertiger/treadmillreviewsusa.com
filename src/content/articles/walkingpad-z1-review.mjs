@@ -9,9 +9,9 @@ export default {
   crumbLabel: 'WalkingPad Z1',
   kicker: 'Product Review',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-20',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['WalkingPad Z1', 'Review: Folds in Half, Walks Only'],
   standfirst:
@@ -136,7 +136,7 @@ export default {
             there. For most desk walkers it does not matter: typical working speeds are well under 3
             mph, and our guide to
             <a href="/what-speed-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what speed to walk on a treadmill</a>
-            explains where brisk walking starts.
+            explains where brisk walking starts. For pads specifically, see <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The figures that are settled</h3>
           <p>
@@ -267,7 +267,7 @@ export default {
             continuous and peak. We cannot confirm that, so we have not printed a motor figure. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
             explains why continuous power is the number that matters for heavier walkers and long
-            sessions.
+            sessions. For how long a session should actually be, see <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a>.
           </p>
           <p>
             What is consistent is that the motor is brushless. That is a genuine advantage on a pad

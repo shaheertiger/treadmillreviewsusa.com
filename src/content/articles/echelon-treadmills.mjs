@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Echelon Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-20',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Echelon Treadmills:', 'A Buyer’s Guide to the Stride Range'],
   standfirst:
@@ -253,7 +253,7 @@ export default {
             the classes, programmes and much of the screen's value should not. An earlier
             independent review also reported that Echelon required at least one month of Premier with
             a purchase; its pages now present the membership as an add-on and advertise a free
-            trial, which is one more reason to confirm the current terms in writing.
+            trial, which is one more reason to confirm the current terms in writing. For how Echelon’s total cost compares with other platforms, see <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a smart treadmill costs</a>.
           </p>
           <p>
             One further report deserves weight. Independent coverage of Echelon's bikes says a

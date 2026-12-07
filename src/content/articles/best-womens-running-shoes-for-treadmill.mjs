@@ -5,10 +5,10 @@ export default {
     'The Saucony Ride 19 is the best women\'s treadmill running shoe for most runs; the New Balance 880 v15 comes in four widths, 2A to 2E. Six picks and fit notes.',
   crumbLabel: "Best Women's Running Shoes for Treadmill",
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ["Best Women's Running Shoes for Treadmill", 'Six Current Picks'],
   standfirst:
@@ -113,7 +113,7 @@ export default {
             men's standard is D, so a women's wide (D) is roughly a men's standard width. That is
             why some women with wide forefeet end up in men's shoes, and why that does not always
             work: a men's shoe that fits the forefoot can leave a narrower heel slipping, which on a
-            treadmill shows up as rubbing at the back of the heel on every stride.
+            treadmill shows up as rubbing at the back of the heel on every stride. If the problem is numbness rather than rubbing, our guide to <a href="/numb-feet-on-treadmill/" class="text-[#0F62FE] font-medium">numb feet on the treadmill</a> covers the causes.
           </p>
           <p>
             <strong>Stack and weight.</strong> Women's versions often carry less foam and weigh less.

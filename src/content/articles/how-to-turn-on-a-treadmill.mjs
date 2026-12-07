@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['How Do You Turn On', 'a Treadmill?'],
   standfirst:
@@ -57,7 +57,7 @@ export default {
             — and our guide to a
             <a href="/treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">treadmill that will not turn on</a>
             works through them in order. If the console lights but the belt will not move, that is
-            a different problem with a different set of causes, covered further down.
+            a different problem with a different set of causes, covered further down. If it starts but then freezes or shows an error, our guide on <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a> is the next stop.
           </p>`,
     },
     {
@@ -170,7 +170,7 @@ export default {
             has been lost, our guide to a
             <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium">treadmill safety key that is not working</a>
             covers cleaning the slot, worn keys, the switch behind it and ordering the right
-            replacement. Do not bypass the switch with tape or a loose magnet.
+            replacement. Do not bypass the switch with tape or a loose magnet. Our guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a> sets out the safe way back to running.
           </p>`,
     },
     {
@@ -275,7 +275,7 @@ export default {
             covers the reset switch, power cycling and the console reset in detail, and our
             <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm treadmill troubleshooting</a>
             guide does the same for ProForm, including consoles that look dead because they are
-            asleep.
+            asleep. For ProForm consoles specifically, our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">how to reset a ProForm treadmill</a> goes through each reset in order.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Peloton</h3>
           <p>

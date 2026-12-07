@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'OMA Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['OMA Treadmills:', 'What You Are Buying'],
   standfirst:
@@ -94,7 +94,7 @@ export default {
           <p>
             <strong>What the agreed figures mean.</strong> A 10 mph top speed, three manual incline settings and
             a 300 lb capacity put the 7200EB alongside budget <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>folding treadmills</a> from better-documented brands.
-            Manual incline means you stop and change a setting by hand rather than pressing a button mid-walk.
+            Manual incline means you stop and change a setting by hand rather than pressing a button mid-walk. Our roundup of the <a href="/best-treadmills-with-manual-incline/" class="text-[#0F62FE] font-medium">best treadmills with manual incline</a> compares other machines that work this way.
           </p>
           <p>
             <strong>What the conflicts mean.</strong> The belt is the figure that matters most, and it is short.

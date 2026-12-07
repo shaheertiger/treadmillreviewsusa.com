@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-24',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Best Walking Pads With a Remote', 'and What to Do If It Goes Missing'],
   standfirst:
@@ -42,7 +42,7 @@ export default {
             C2 if the pad has to fold in half and slide under a bed.</strong> The Goplus pad is the simple
             choice for people who never want an app, the FOUSAE pad carries the highest weight limit here
             for under $150, and the Cybergoing T10 is the one whose listing explains exactly how to pair its
-            remote. If a WELLFIT remote stops responding, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide covers fresh AAA batteries and re-pairing.
+            remote. If a WELLFIT remote stops responding, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide covers fresh AAA batteries and re-pairing. If the incline is the problem, see <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a>. Our page on <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">WELLFIT treadmill prices</a> shows where that pad sits in the brand’s range.
           </p>
           <ul>
             <li><strong>Price band:</strong> about $133 to $363 on Amazon on 24 November 2026.</li>
@@ -340,7 +340,7 @@ export default {
             other budget brands, such as DeerRun and Superun, use the third-party PitPat app. Some people find that kind of motivation useful. Others never open the app after the first
             week, and that is fine, as long as the remote is in good order. Check whether any app you rely on needs
             a paid subscription for the features you want; the core speed control on these pads is described as
-            part of the app, not as an extra. For a UREVO remote that has stopped working, see our <a href="/urevo-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">UREVO troubleshooting page</a>.
+            part of the app, not as an extra. For a UREVO remote that has stopped working, see our <a href="/urevo-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">UREVO troubleshooting page</a>. For what a DeerRun pad costs, see <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">how much a DeerRun walking pad costs</a>.
           </p>
           <p>
             If you want both a remote and a hill, the incline pads here (FOUSAE, Cybergoing and WELLFIT) are a

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-27',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['WalkingPad', 'Troubleshooting'],
   standfirst:
@@ -206,7 +206,7 @@ export default {
             anything. Stop and contact support if the belt frays, curls, rubs the frame or still slips after the
             model-approved steps; continued tightening can damage it. Our
             <a href="/walking-pad-belt-slipping/" class="${a}">walking pad belt slipping</a> guide has more detail for other
-            brands.
+            brands. For DeerRun pads, see our <a href="/deerrun-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">DeerRun walking pad troubleshooting</a> guide.
           </p>`,
     },
     {

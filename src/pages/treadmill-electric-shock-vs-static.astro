@@ -1,0 +1,876 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Treadmill Electric Shock vs Static: 5 Signs of a Real Fault";
+const description =
+  "Static is 1 sharp snap after walking. A tingle with the motor running, a shock before you step on, a burning smell or a tripping GFCI is a fault: unplug it.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Fault Diagnosis", item: "https://www.treadmillreviewsusa.com/problems/" },
+        { "@type": "ListItem", position: 3, name: "Treadmill Electric Shock vs Static", item: "https://www.treadmillreviewsusa.com/treadmill-electric-shock-vs-static/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Why does my treadmill shock me?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually static: belt friction and rubber soles build a charge on your body that jumps to the metal as one sharp snap. If instead you feel a continuing tingle with the motor running, or a shock before you have walked on it, treat it as an electrical fault, unplug the treadmill and contact the maker.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How can I tell if a treadmill shock is static or electrical?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Static is one instant snap after some time on the belt, and touching the same spot again does nothing. An electrical fault feels like a tingle or buzz that continues while you touch, happens before you have walked, or comes with a smell, a trip or a hot plug. Any of those means stop using it.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can a treadmill electrocute you?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A properly grounded, undamaged treadmill is designed so that a fault trips the breaker or GFCI rather than energizing the frame. The risk rises when the ground is missing, the cord is damaged or water is involved. The CPSC recalled over 71,000 treadmills in 1998 for a motor short posing electrocution, shock and fire hazards, so it is not impossible.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it normal to feel a tingle on the treadmill handrails?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. A single static snap is normal; a continuing tingle, buzz or vibration-like sensation from the rails or frame is not. Stop the belt, unplug the treadmill, do not use it again until the maker or a technician has checked it, and have the outlet tested by an electrician if it was warm or loose.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Have treadmills been recalled for electric shock or fire?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. The CPSC recalled Pacific Scientific-motored treadmills in November 1998 for shock and fire hazards, Cybex models in 2003 and 2007 for fire, and Matrix and Vision models in 2022, 2024 and January 2026 because the power cord can come loose from its socket and overheat. Check cpsc.gov with your brand and serial number.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Should I keep using my treadmill if the GFCI keeps tripping?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Not if the trip comes with a shock, a smell or a hot plug: that is the protection catching a real fault. Some makers warn that their motors cause nuisance GFCI trips, but that is for the maker and an electrician to sort out. Never bypass a GFCI or run an extension cord to another outlet to avoid it.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it safe to use a treadmill with wet shoes?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It is a bad idea. Wet soles slip on a moving belt, and damp shoes and skin conduct current much better if there is a fault. Manuals such as Sole's say never to expose the treadmill to moisture. Dry your shoes, wipe up spills, and unplug the machine if water reaches the console or motor area.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/treadmill-electric-shock-vs-static/";
+const HUB = SECTIONS.find((s) => s.slug === "problems");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "treadmill electric shock",
+      "treadmill static vs electrical fault",
+      "why does my treadmill shock me",
+      "treadmill recall shock fire",
+      "treadmill grounding",
+      "treadmill gfci",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Static or a Fault? Check the Signs", link: "#side-by-side" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/problems/">Fault Diagnosis</a>
+        <span aria-hidden="true">›</span>
+        <span>Safety</span>
+      </nav>
+      <h1 class="ed-title">Treadmill Electric Shock or Just Static?</h1>
+      <p class="ed-dek">
+        Static is a single sharp snap that arrives after you have been walking for a while and is gone the instant it happens. A tingle or buzz that continues while the motor runs, a shock before you have taken a step, a burning smell or a tripping GFCI is not static. That is a possible electrical fault: stop, unplug and do not use the treadmill until the maker or a technician has checked it.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on manufacturer manuals and service guidance, and the faults owners report most.</span>
+        </div>
+        <a href="#side-by-side" class="btn-ghost">Static or Fault?</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          Most treadmill shocks are static, and static is a nuisance rather than a danger. But a
+          treadmill is also a mains-powered machine with a motor that draws heavy current, a power
+          cord that is walked around and folded against, and a metal frame you grip with sweaty
+          hands. When something inside goes wrong, the first sign can feel a lot like a static zap.
+          This page is about telling the two apart: how each one behaves, the handful of signs that
+          mean the machine itself is the problem, what to do in the first five minutes, and what the
+          U.S. Consumer Product Safety Commission's treadmill recalls show about where electrical
+          problems really come from. It does not cover do-it-yourself electrical repair, because
+          there is no safe version of that for a machine that has shocked someone.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="Jump to">
+          <h2>Jump to</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#side-by-side">Static vs Electrical Fault: Side by Side</a></li>
+            <li><a href="#how-static-behaves">What Harmless Static Actually Feels Like</a></li>
+            <li><a href="#fault-signs">Five Signs the Shock Is Not Static</a></li>
+            <li><a href="#what-to-do">What To Do Right Now: Stop, Unplug, Do Not Use</a></li>
+            <li><a href="#cpsc-recalls">CPSC Treadmill Recalls for Shock, Fire and Power-Cord Hazards</a></li>
+            <li><a href="#power-cord">The Power Cord and Socket: Where Recalls Cluster</a></li>
+            <li><a href="#manual-warnings">What Treadmill Manuals Say About Electric Shock</a></li>
+            <li><a href="#grounding">Grounding, Ground Faults and Why Static Gets Worse Without Them</a></li>
+            <li><a href="#wet-shoes">Wet Shoes, Sweat and Water: Electrical Safety on a Treadmill</a></li>
+            <li><a href="#who-to-call">Electrician, Technician or the Maker: Who To Call</a></li>
+            <li><a href="#check-recall">How To Check Whether Your Treadmill Is Recalled</a></li>
+            <li><a href="#prevention">Habits That Keep Electrical Problems From Starting</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>If the shock is a single snap as your hand reaches the metal, after you have been
+            walking or running for a few minutes, and touching the same spot again does nothing, it is
+            static. If it is a tingle, buzz or repeated shock while the motor runs, or it happens before
+            you have walked at all, treat it as an electrical fault: stop the belt, unplug the
+            treadmill and do not use it until it has been checked.</strong>
+          </p>
+          <ul>
+            <li><strong>Static:</strong> one instant snap, builds with time on the belt, worse in dry
+            winter air and on carpet, gone the moment it discharges.</li>
+            <li><strong>Fault:</strong> a continuing tingle or buzz on the frame or rails, a shock from a
+            machine you have not walked on, a shock in humid weather as often as dry.</li>
+            <li><strong>Fault, urgent:</strong> any shock with a burning or hot-plastic smell, smoke,
+            sparks, a warm or discolored plug, cord or outlet, or a breaker or GFCI that trips.</li>
+            <li><strong>What to do:</strong> stop, pull the safety key, unplug at the wall (only if the
+            plug and outlet are not smoking or hot), leave it unplugged and contact the maker.</li>
+            <li><strong>Check recalls:</strong> the CPSC has recalled treadmills for electrical shock and
+            for power-cord fire hazards, as recently as January 2026.</li>
+          </ul>
+          <p>
+            If what you are feeling is clearly static, our main guide answers <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">why does my treadmill shock me</a> and how to stop it with humidity, a mat and a grounded outlet. This page goes deeper on the
+            other case: the shock that is not static, and what to do about it.
+          </p>
+        </div>
+
+        <div id="side-by-side" class="scroll-mt-24">
+          <h2>Static vs Electrical Fault: Side by Side</h2>
+<p>
+            The two feel similar for a split second, which is why people mix them up. They behave very
+            differently once you look at when they happen, how long they last and what else is going on
+            around the machine. Use this table as a checklist. A single "fault" answer is enough to stop
+            using the treadmill until it has been checked.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Question</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Static</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Possible electrical fault</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">What does it feel like?</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One sharp snap or prick, sometimes a tiny visible spark</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A tingle, buzz or vibration that continues while you touch, or repeated jolts</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">When does it happen?</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">After a few minutes on the belt, as your hand nears metal</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Whenever the motor runs, or as soon as you touch the machine</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Touch the same spot again</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing; the charge has gone</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The sensation comes back or continues</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Before you have walked on it</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Very unlikely; no belt friction yet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Possible, and a strong warning sign</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Weather</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Much worse in dry, heated winter air</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The same in humid weather as in dry</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Smell</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hot plastic, burning, fishy or sharp electrical smell</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Breaker or GFCI</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unaffected</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">May trip, sometimes repeatedly</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Plug, cord and outlet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Normal temperature and appearance</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warm, discolored, melted, loose or sparking</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console behavior</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">May reset or freeze when the zap lands on it</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Flickering, odd speed changes or errors along with the shock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">What to do</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fix humidity, floor and grounding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stop, unplug, do not use, contact the maker</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The single most reliable test is the second touch. Static is a stored charge that empties in
+            one discharge, so a second touch a moment later produces nothing until you have walked long
+            enough to build up a new charge. Current from a fault keeps flowing for as long as the
+            machine is powered and you are in contact with it. If you are not sure which you felt, do
+            not experiment by touching the frame again with the motor running. Stop the belt and use the
+            other questions in the table.
+          </p>
+        </div>
+
+        <div id="how-static-behaves" class="scroll-mt-24">
+          <h2>What Harmless Static Actually Feels Like</h2>
+<p>
+            It helps to know exactly what normal looks like, because once you can recognize a static
+            zap with confidence, anything that does not match it stands out.
+          </p>
+          <p>
+            A treadmill builds static on <em>you</em>, not in the mains supply. The belt and the soles of
+            your shoes make and break contact with every step, which moves charge from one material to
+            the other, and rubber soles stop that charge draining into the floor. After a few minutes
+            you are carrying a small charge at a high voltage but with almost no energy behind it. When
+            your fingertip approaches the console, a heart-rate grip or the metal rail, that charge jumps
+            the last fraction of an inch as a spark. You feel one sharp prick, you may hear a click, and
+            in a dark room you may see a blue flash. Then it is over.
+          </p>
+          <p>
+            That pattern has four fingerprints, and genuine static nearly always shows all of them:
+          </p>
+          <ul>
+            <li><strong>Delay.</strong> It needs belt time to build. The first touch of a cold machine
+            before you step on does not produce it.</li>
+            <li><strong>One event.</strong> One snap per discharge, never a continuing sensation.</li>
+            <li><strong>Seasonality.</strong> It is a winter complaint, when heating dries indoor air,
+            and it often disappears in a humid summer.</li>
+            <li><strong>Location.</strong> It lands wherever your hand first gets close to metal: the
+            console edge, a <a href="/treadmill-heart-rate-not-working/" class="text-[#0F62FE] font-medium" data-autolink>grip sensor</a>, the end of a handrail.</li>
+          </ul>
+          <p>
+            Static can still do harm, just not to you. Repeated discharges into the console can make it
+            freeze, reset mid-workout or, over time, damage the electronics. That is a reason to fix it,
+            not a reason to worry about your safety. The fixes (humidity, a mat between the machine and
+            carpet, and a properly grounded outlet) are covered in full in the <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a> guide.
+          </p>
+        </div>
+
+        <div id="fault-signs" class="scroll-mt-24">
+          <h2>Five Signs the Shock Is Not Static</h2>
+<p>
+            These are the signs that point away from static and toward a fault in the treadmill, its
+            cord or the outlet. Treadmill makers describe the same pattern. Schwinn's troubleshooting
+            guides, for example, separate ordinary static build-up from a continuous electric shock from
+            the frame, which they list among the issues that need special handling, alongside visible
+            smoke or sparks.
+          </p>
+          <h3>1. A tingle or buzz while touching metal with the motor running</h3>
+          <p>
+            This is the classic sign. You rest a hand on the rail or the frame and feel a faint
+            vibration-like buzz, a pins-and-needles tingle, or a sensation that pulses for as long as
+            you keep contact. It may be stronger when your hands are sweaty or when you are barefoot or
+            in damp socks, and it may stop when the motor stops. Static cannot do this: it has no
+            continuous source. A continuing sensation means current is reaching a part you can touch,
+            which is exactly what grounding is supposed to prevent.
+          </p>
+          <h3>2. A shock without walking on it</h3>
+          <p>
+            If you touch the treadmill before stepping on, while it is switched on but the belt has not
+            moved, or while standing on a bare floor beside it, and you get a shock, the charge did not
+            come from belt friction. The likely sources are a fault inside the machine combined with a
+            missing or broken ground path, or a wiring problem in the outlet.
+          </p>
+          <h3>3. A burning, hot-plastic or fishy smell</h3>
+          <p>
+            Overheating electrical parts have a distinctive smell: hot plastic, a sharp ozone smell, or
+            the slightly fishy smell of overheating insulation and circuit boards. A burning smell on its
+            own is not always electrical (a dry deck and a rubbing belt smell of hot rubber), and our <a href="/treadmill-burning-smell/" class="text-[#0F62FE] font-medium">treadmill burning smell</a> guide sorts the friction smells from the electrical ones. A shock <em>plus</em> an
+            electrical smell is never a friction problem. Stop at once.
+          </p>
+          <h3>4. A breaker or GFCI that trips</h3>
+          <p>
+            A ground-fault circuit interrupter (GFCI) trips when the current going out on the hot wire
+            does not match the current coming back, because some of it is leaking to ground, possibly
+            through a person. Some treadmills trip GFCI outlets as a nuisance because of how their
+            motors draw current, which is why several makers tell you not to use one. But a GFCI or
+            breaker that trips at the same time as you feel a shock is the protection doing its job.
+            Do not reset it and carry on. The <a href="/treadmill-trips-breaker/" class="text-[#0F62FE] font-medium">treadmill tripping the breaker</a> guide explains the nuisance cases; this is not one of them.
+          </p>
+          <h3>5. Anything wrong with the plug, cord or outlet</h3>
+          <p>
+            A plug that is warm or hot to the touch, discolored or melted plastic at the plug or at the
+            point where the cord enters the treadmill, a cord that has been crushed under the frame or
+            pinched by the folding mechanism, a plug that sits loosely in the outlet, or a crackling
+            sound or spark where they meet. Several of the CPSC recalls below came down to exactly
+            this: the connection between the cord and the machine. Combined with a shock, any of these
+            means the machine stays unplugged.
+          </p>
+          <p>
+            Two weaker signs are worth noting too. Shocks that started after the treadmill was moved,
+            serviced, got wet, or had something spilled into it point toward a fault. So does a shock
+            that comes with odd behavior from the machine, such as the console flickering, the <a href="/treadmill-belt-jerking/" class="text-[#0F62FE] font-medium" data-autolink>belt
+            surging</a> or changing speed without input, or error codes that were not there before.
+          </p>
+        </div>
+
+        <div id="what-to-do" class="scroll-mt-24">
+          <h2>What To Do Right Now: Stop, Unplug, Do Not Use</h2>
+<p>
+            If any of the fault signs apply, work through these steps in order. They are deliberately
+            simple, and none of them involves opening the machine.
+          </p>
+          <ol>
+            <li><strong>Stop the belt.</strong> Press stop, or pull the safety key, which cuts the
+            belt on almost every home treadmill. Step off onto the side rails and then onto the floor.
+            Do not keep gripping the metal rails if you can feel a tingle.</li>
+            <li><strong>Switch off and unplug at the wall.</strong> Turn the treadmill's <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> off, then pull the plug by its body, not the cord. If the plug, cord or outlet is smoking,
+            sparking, melting or too hot to touch, do not reach for it: switch off that circuit at the
+            breaker panel if you can do so safely, keep people and pets away, and if there is fire or
+            heavy smoke, get out and call 911.</li>
+            <li><strong>Leave it unplugged.</strong> Not switched off: unplugged. A switch on the
+            machine does not protect you from a fault in the cord or inlet. The Vision TF40 manual,
+            for instance, tells owners to unplug the treadmill from the outlet immediately after use
+            and never to leave it unattended while plugged in.</li>
+            <li><strong>Do not "test" it.</strong> Do not plug it back in to see whether the shock comes
+            back, and do not touch the frame with the motor running to confirm what you felt.</li>
+            <li><strong>Write down what happened.</strong> When it happened, what you were touching,
+            whether the motor was running, any smell, any trip at the panel, and whether the plug or
+            outlet looked or felt wrong. Photograph the plug, cord and outlet. The maker will ask, and
+            if it turns out to be a product defect, a record helps.</li>
+            <li><strong>Find the model and serial number.</strong> Most treadmills put the serial label
+            on the frame near the power switch or cord. You need it to contact the maker and to check
+            recalls.</li>
+            <li><strong>Check for a recall</strong> on the brand and model (see below), and then <strong>contact the maker</strong> or the retailer's support line. Describe the shock in
+            plain words; "continuous tingle from the frame with the motor running" gets a different
+            response from "zap from the console".</li>
+            <li><strong>Get the outlet checked</strong> if it was warm, discolored, loose or tripping,
+            or if a plug-in outlet tester shows a wiring fault. That is a job for a licensed
+            electrician, not the treadmill maker.</li>
+          </ol>
+          <p>
+            If someone has had more than a brief tingle, for example a shock they could not let go of,
+            a shock across the chest, any burn, or if they feel unwell, dizzy or have palpitations
+            afterwards, get medical advice promptly. This site reviews equipment and is not giving
+            medical advice; a doctor, urgent care or 911 is the right call for anyone who has been hurt.
+          </p>
+        </div>
+
+        <div id="cpsc-recalls" class="scroll-mt-24">
+          <h2>CPSC Treadmill Recalls for Shock, Fire and Power-Cord Hazards</h2>
+<p>
+            Electrical faults on treadmills are not hypothetical. The table lists every treadmill
+            recall with an electrical shock, fire or power-cord hazard that the CPSC's public recall
+            database returned for treadmill searches on 7 December 2026, plus one 2026 CPSC warning.
+            Recalls for fall hazards (sudden acceleration, self-starting) are left out because they
+            are not shock or fire problems, though several of them were caused by control electronics.
+            Numbers and wording are the CPSC's.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Date and number</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmills</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Hazard (CPSC)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Reports (CPSC)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Remedy</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18 Nov 1998, recall 99024</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Over 71,000 treadmills from eight brands, including Precor, True, Tunturi and Aerobics PaceMaster models, with Pacific Scientific motors</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Electrical short in the motor: electrocution, shock and fire hazards</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No injuries known; recall to prevent them</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unplug, do not use; dealer inspection and repair at home</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8 Oct 2003, recall 04502</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cybex 400T and 410T, Trotter 510, 525 and 535, and CXT+ (33,719 units)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Overheating and ignition of dust inside the hood, which builds up without regular maintenance</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Five fires, property and smoke damage; no injuries</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unplug, stop using; free repair by a certified technician</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">23 Oct 2007, recall 08041</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The same Cybex and Trotter models, already repaired under the 2003 recall (4,700 units)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wire nuts installed improperly during the earlier repair: overheating and fire</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Five reports of overheating or fire damaging the treadmill; no injuries</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unplug, stop using; free repair</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">28 Jan 2022, recall 22718</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matrix T1X, T1xe, T3x and T3xh commercial treadmills (about 19,900)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power cord can come loose from the treadmill's power socket: fire</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">58 reports of the cord and socket sparking, smoking or melting, including seven fires</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Push the cord fully in before each use; free power cord bracket</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11 Apr 2024, recall 24743</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matrix T1xe, T3x and T3xm commercial treadmills (about 9,700 more)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same loose cord and socket: fire</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One more fire in a fitness facility</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free power cord bracket, installed or for self-installation</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 Jan 2026, recall 26203</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matrix Retail T30, TF30, T50, TF50, T75 and Vision T9800, TF20, T40, T80 home treadmills (about 47,000)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power cord can come loose from the power socket: fire</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">27 reports of overheating at the cord and socket connection; no injuries</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free replacement power cord with an automatic locking plug, no tools needed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 Apr 2026, warning 26-415 (not a recall)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sperax Pro, Q1, RM-01 and RM-02 walking pads and treadmills</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fall, burn and fire hazards</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">573 reports of overheating, fires and other thermal incidents, including four minor burns</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stop using and dispose of them; the importer refused an acceptable recall</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three things stand out. First, the only recall in the list that names <strong>electric
+            shock and electrocution</strong> directly is the 1998 Pacific Scientific motor recall, and it
+            covered machines from eight different brands, because they shared a motor supplier. A shock
+            fault is not necessarily a sign of a cheap brand; it can come from a single component.
+          </p>
+          <p>
+            Second, the most recent and largest group, the Matrix and Vision recalls of 2022, 2024 and
+            2026, is about the <strong>power cord and the socket on the treadmill</strong>. The CPSC
+            describes cords and sockets sparking, smoking, melting and overheating. These are home and
+            gym machines selling for thousands of dollars: the January 2026 notice says the retail
+            models sold for between $2,100 and $8,100.
+          </p>
+          <p>
+            Third, the <a href="/cybex-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Cybex</a> recalls show that <strong>dust and a botched repair</strong> can both cause
+            fires. The 2003 hazard was dust building up under the motor hood without regular
+            maintenance; the 2007 recall was for machines whose earlier repair had been done with
+            improperly installed wire nuts. That is a good argument for leaving electrical work to the
+            people authorized to do it. The Sperax warning has its own page: <a href="/sperax-walking-pad-recall/" class="text-[#0F62FE] font-medium">Sperax walking pad recall</a>.
+          </p>
+        </div>
+
+        <div id="power-cord" class="scroll-mt-24">
+          <h2>The Power Cord and Socket: Where Recalls Cluster</h2>
+<p>
+            Many treadmills use a detachable power cord that plugs into a socket on the frame, much
+            like a computer. It is convenient for shipping and replacement, and it is also a
+            connection that can work loose. A loose connection has less metal touching metal, which
+            means more resistance and more heat at that point, and repeated heating is how plastic
+            sockets discolor, soften and eventually melt. That is the mechanism behind the Matrix and
+            Vision recalls.
+          </p>
+          <p>
+            The CPSC's interim advice for those models is useful for any treadmill with a detachable
+            cord: make sure the power cord is <em>completely inserted</em> into the treadmill's power
+            socket before each use. Beyond that, a quick look before you use the machine costs nothing:
+          </p>
+          <ul>
+            <li><strong>At the treadmill end:</strong> the cord fully seated, no browning, melting or
+            scorch marks around the socket, no smell of hot plastic near the front of the frame.</li>
+            <li><strong>Along the cord:</strong> no cuts, flattened sections or exposed inner
+            insulation, and not trapped under the frame, the deck or a folding hinge. The Sole S77
+            manual tells owners to route the power cord away from moving parts, including the incline
+            mechanism and transport wheels.</li>
+            <li><strong>At the wall:</strong> the plug firm in the outlet rather than drooping, no
+            warmth after a session, no discoloration on the outlet face.</li>
+          </ul>
+          <p>
+            If you find damage, the answer is the same as for a shock: unplug and contact the maker for
+            a replacement cord or a service visit. Several manuals say so in plain words. The Vision
+            TF40 manual says never to operate the treadmill if it has a damaged cord or plug, or if it
+            has been dropped, damaged or immersed in water. Do not tape a damaged cord, swap in a
+            hardware-store cord, or cut and rewire a plug. Where a maker's own remedy involves fitting
+            a part, as with the tool-free replacement cord in the January 2026 Matrix recall, follow
+            the maker's instructions for that specific part and nothing beyond it.
+          </p>
+          <p>
+            Extension cords and power strips deserve a mention here because they add two more
+            connections that can heat up. Most manuals say to plug straight into a grounded wall
+            outlet. The <a href="/treadmill-extension-cord/" class="text-[#0F62FE] font-medium">treadmill extension cord</a> page goes through why, and what makers say about <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium" data-autolink>surge protectors</a>.
+          </p>
+        </div>
+
+        <div id="manual-warnings" class="scroll-mt-24">
+          <h2>What Treadmill Manuals Say About Electric Shock</h2>
+<p>
+            Treadmill owner's manuals carry an electrical safety section that is easy to skip and worth
+            reading once. The wording is similar across brands, because it follows the same safety
+            standards. These are lines from four manuals, read on 7 December 2026 from the copies
+            hosted on ManualsLib. Your own manual is the authority for your model.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Manual</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it says</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it means for you</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole S77</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"This product must be grounded"; grounding "provides a path of least resistance for electric current, reducing the risk of electric shock"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The ground pin is a safety device, not an accessory</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole S77, Nautilus T616</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"Improper connection of the equipment-grounding conductor can result in a risk of electric shock"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">An ungrounded outlet or a cheater adapter removes that protection</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nautilus T616, Landice L7</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Do not modify the plug; check with a qualified electrician if in doubt whether the product is properly grounded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Outlet questions go to an electrician</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole S77</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"NEVER use a ground fault circuit interrupt (GFCI) wall outlet with this treadmill"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Some makers expect nuisance GFCI trips; follow your own manual</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nautilus T616</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">On a GFI or AFI outlet, "machine operation can cause the circuit to trip"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A trip is not always a fault, but never ignore one with a shock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole S77</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"NEVER remove any cover without first disconnecting AC power"; "NEVER expose this treadmill to rain or moisture"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Covers off is for unplugged machines; keep water away</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Vision TF40</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Never operate it with a damaged cord or plug, or if dropped, damaged or immersed in water; "To prevent electrical shock, never drop or insert any object into any opening"; service only by an authorized technician</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Damage means do not use; repairs go to the maker's technician</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Landice L7</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"No adapter should be used with 120 VAC treadmills"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Plug straight into a properly grounded outlet</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two points from those manuals are worth drawing out. The grounding paragraph is written for
+            the moment something goes wrong: "if it should malfunction or break down", as the <a href="/landice-l7-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Landice L7</a> manual puts it. In normal use you never notice the ground wire. When a fault puts voltage
+            on the frame, the ground wire is what carries that current away (and trips the breaker or
+            GFCI) instead of letting it pass through you. That is why defeating the ground pin is
+            dangerous even if the treadmill seems to work fine without it.
+          </p>
+          <p>
+            The second point is the GFCI warning. Some makers, Sole among them, say outright not to use a
+            GFCI outlet because the motor's switching currents trip it. That is a statement about
+            nuisance trips on a healthy machine. It is not permission to ignore a GFCI trip that
+            happens together with a shock, a smell or a hot plug, and it is not a reason to remove GFCI
+            protection that your local code requires. If your manual and your outlet disagree, an
+            electrician can advise on a suitable circuit.
+          </p>
+        </div>
+
+        <div id="grounding" class="scroll-mt-24">
+          <h2>Grounding, Ground Faults and Why Static Gets Worse Without Them</h2>
+<p>
+            Grounding connects the treadmill's metal frame, through the third pin on the plug, to the
+            earth wire in your home's wiring. It does two jobs, and they explain why grounding comes up
+            both on static pages and on electrical-fault pages. For the practical steps, see <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a>.
+          </p>
+          <p>
+            The everyday job is bleeding off static. A grounded frame gives charge a path away, which
+            is one reason static is often worse on machines plugged into old two-slot outlets or
+            through a three-to-two adapter. The safety job matters far more: if a live wire inside the
+            machine touches the frame because of chafed insulation, a failed motor or a loose
+            connection, the ground wire carries the current away, usually tripping the breaker or GFCI,
+            instead of leaving the frame energized at mains voltage.
+          </p>
+          <p>
+            That is the key to reading a shock. On a properly grounded machine, a serious fault tends to
+            announce itself as a trip rather than a shock. A continuing tingle from the frame suggests
+            that the ground path is missing, broken or poor, <em>and</em> that something is putting
+            current where it should not be. Both halves need fixing, and neither is an owner's job.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Situation</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it suggests</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Who checks it</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Plug-in tester shows open ground or reversed wiring</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The outlet is not giving the treadmill a working ground</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Licensed electrician</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Two-slot outlet or a three-to-two adapter in use</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No ground at all at the frame</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Electrician to install a grounded outlet</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Outlet tests fine, frame still tingles</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A fault inside the treadmill or its cord</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The maker or its authorized technician</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GFCI trips the moment the motor starts, no shock</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Often a nuisance trip; sometimes leakage</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maker first; electrician on the circuit</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GFCI or breaker trips with a shock, smell or heat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A real fault the protection caught</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Do not reset and reuse; maker and electrician</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            A plug-in outlet tester, the kind with three lights, is a reasonable thing for an owner to
+            use: you plug it into the outlet (with the treadmill unplugged) and read the lights. It
+            tells you whether the outlet's ground and polarity look right. It does not tell you whether
+            the treadmill is safe, and a "correct" result does not clear a machine that has shocked
+            you. Anything beyond plugging in a tester, such as opening outlets, checking the panel, or
+            opening the treadmill's motor hood, is outside what this page recommends.
+          </p>
+        </div>
+
+        <div id="wet-shoes" class="scroll-mt-24">
+          <h2>Wet Shoes, Sweat and Water: Electrical Safety on a Treadmill</h2>
+<p>
+            Water changes the picture in two ways. It makes a fault more dangerous, because wet skin and
+            damp socks conduct far better than dry skin and rubber soles. And it makes the machine more
+            likely to develop a fault, because water does not belong in a motor compartment or a
+            console.
+          </p>
+          <p>
+            Sweat dripping on the deck and rails is normal and treadmills are built for it; wipe it off
+            after each session. Spilled drinks, mopping water running under the machine, a damp garage
+            or basement, and wet shoes straight in from outside are different. The Sole S77 manual tells
+            owners never to expose the treadmill to rain or moisture and says the product is not
+            designed for use outdoors, near a pool or spa, or in any other high-humidity environment.
+            The Vision TF40 manual lists a treadmill that has been immersed in water among the reasons
+            not to operate it.
+          </p>
+          <p>
+            Practical rules that follow from that:
+          </p>
+          <ul>
+            <li>Do not step on with wet shoes. Beyond the electrical point, a wet sole on a moving belt
+            is a slip hazard in its own right.</li>
+            <li>Keep drinks in a closed bottle and in the holder, never on the console.</li>
+            <li>Unplug before cleaning and use a damp cloth, not a spray aimed at the console or the
+            motor hood.</li>
+            <li>If water got into the motor area or under the console, leave the machine unplugged and
+            ask the maker before using it again, even if it seems to work.</li>
+            <li>A shock that only happens when you are sweaty or barefoot is still a shock. Wet skin
+            makes you a better path for current that should not be there; it does not create it.</li>
+          </ul>
+          <p>
+            Interestingly, slightly damp air works the other way for static. Humidity helps charge leak
+            away, so static shocks fade in humid weather. A shock that gets worse when things are damp
+            is therefore one more sign that you are not dealing with static.
+          </p>
+        </div>
+
+        <div id="who-to-call" class="scroll-mt-24">
+          <h2>Electrician, Technician or the Maker: Who To Call</h2>
+<p>
+            Electrical problems around a treadmill split into two halves, and the right person depends
+            on which side of the plug the problem is on.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Problem</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Call</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Outlet warm, discolored, loose or failing a tester</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Licensed electrician</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The home wiring is the fault</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Two-slot outlet, no ground</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Licensed electrician</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The manual requires a grounded outlet</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frame tingles with motor running on a good outlet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The maker or its authorized technician</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The fault is inside the treadmill or cord</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Damaged or melted power cord or socket on the treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The maker</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Replacement parts and possible recall</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Burning electrical smell, smoke or sparks</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The maker; 911 if there is fire</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Possible motor or controller failure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Model is on a CPSC recall</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The number in the recall notice</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The remedy is free and comes from the recalling firm</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            When you call the maker, have the model, serial number and purchase date ready, describe the
+            shock exactly, and mention any smell, trip or damage. Ask directly whether the model is
+            covered by a recall or a service bulletin. If the treadmill is under warranty, opening the
+            motor hood or replacing electrical parts yourself can complicate a claim, which is one more
+            reason to let the maker send someone. The brand pages in our <a href="/treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">treadmill troubleshooting</a> hub list support contacts for the major makers.
+          </p>
+          <p>
+            If you bought from a retailer or marketplace and the brand is hard to reach, contact the
+            retailer as well. And if you believe the product is unsafe, you can report the incident to
+            the CPSC through SaferProducts.gov, its public reporting site. Reports there are how the
+            CPSC learns about patterns such as the 58 sparking and melting reports behind the 2022 Matrix
+            recall.
+          </p>
+        </div>
+
+        <div id="check-recall" class="scroll-mt-24">
+          <h2>How To Check Whether Your Treadmill Is Recalled</h2>
+<p>
+            Checking takes a few minutes and is worth doing for any treadmill that has shocked you,
+            smelled hot, or has a cord that looks wrong. It is also worth doing for any second-hand
+            machine, because a recalled treadmill can change hands without the new owner ever hearing
+            about the notice.
+          </p>
+          <ol>
+            <li><strong>Find the brand, model and serial number.</strong> On many machines the label is
+            on the lower front of the frame near the power switch. The Matrix and Vision notices, for
+            example, say the serial number is on the lower front crossbar near the power switch and
+            includes the letters TM.</li>
+            <li><strong>Search cpsc.gov</strong> for the brand and the word treadmill. Read both recalls
+            and product safety warnings, because a warning such as the 2026 Sperax one is not listed as
+            a recall.</li>
+            <li><strong>Compare the serial range,</strong> not just the model name. Recalls often cover
+            only certain production dates. The January 2026 Matrix and Vision recall, for instance,
+            lists serial ranges per model and covers machines made from June 2007 through January 2024
+            that do not have a power cord bracket.</li>
+            <li><strong>Check the maker's own recall page</strong> if the notice gives one, and register
+            the machine with the maker so that future notices reach you.</li>
+            <li><strong>Follow the remedy exactly.</strong> If the notice says stop using it, stop. If it
+            says inspect for a bracket or push the cord fully in until the remedy arrives, do that.</li>
+          </ol>
+          <p>
+            Not being on a recall list does not make a shocking treadmill safe. Recalls cover patterns of
+            failure across many units; your machine can develop a fault that nobody else's has. The
+            steps in the "what to do" section above apply either way.
+          </p>
+        </div>
+
+        <div id="prevention" class="scroll-mt-24">
+          <h2>Habits That Keep Electrical Problems From Starting</h2>
+<p>
+            Most of what keeps a treadmill electrically safe is ordinary care, and much of it also cuts
+            static and protects the electronics.
+          </p>
+          <ul>
+            <li><strong>Plug straight into a grounded wall outlet</strong>, without a cheater adapter,
+            and ideally on a circuit the treadmill does not share with a space heater or other heavy
+            load.</li>
+            <li><strong>Seat the power cord fully</strong> at the treadmill end, and keep it clear of the
+            frame, wheels, incline mechanism and folding hinge.</li>
+            <li><strong>Unplug after use</strong> if your manual says so (many do), and always before
+            cleaning, moving or folding the machine.</li>
+            <li><strong>Keep dust down.</strong> The 2003 Cybex recall was about dust igniting under the
+            motor hood. Vacuum around and under the machine; if your manual includes an annual
+            motor-area clean, follow its instructions with the treadmill unplugged, or have it done at
+            a service visit.</li>
+            <li><strong>Keep water away</strong> from the console and motor area, and keep the treadmill
+            out of damp spaces.</li>
+            <li><strong>Lubricate on schedule.</strong> A dry deck makes the motor work harder and draw
+            more current, which shows up as heat, trips and smells.</li>
+            <li><strong>Pay attention to change.</strong> A new noise, a new smell, a plug that feels
+            warm, or a console that suddenly behaves oddly are all worth a pause before the next run.</li>
+          </ul>
+          <p>
+            For the wider picture, from clothing to the safety key, see our <a href="/treadmill-safety-tips/" class="text-[#0F62FE] font-medium">treadmill safety tips</a>.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>What Goes Wrong With Treadmill Shocks</h2>
+          <p>Each of these turns a manageable problem into a dangerous one. The fix in every case is to stop guessing and let the right person look at it.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Calling every shock static</h3>
+              <p>A mat and a humidifier fix static, not a fault. If the shock continues while you touch, happens before you have walked, or comes with a smell or a trip, the static fixes only delay the real repair. Unplug it and call the maker.</p>
+            </li>
+            <li>
+              <h3>Resetting the breaker or GFCI and carrying on</h3>
+              <p>A trip that coincides with a shock, heat or smell is the protection working. Resetting it and finishing the workout removes the one warning you got. Leave the treadmill unplugged until it has been checked.</p>
+            </li>
+            <li>
+              <h3>Opening the motor hood to look for the problem</h3>
+              <p>Manuals say never to remove covers with the power connected and to leave service to authorized technicians, and a botched repair was itself the cause of a 2007 Cybex fire recall. Note what happened, photograph the cord and outlet, and hand it over.</p>
+            </li>
+            <li>
+              <h3>Using a cheater adapter or a damaged cord</h3>
+              <p>A three-to-two adapter removes the ground that keeps a fault off the frame, and a taped or crushed cord is exactly where the recalled power-cord fires started. Plug straight into a grounded outlet and get a replacement cord from the maker.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The fix, in short</h2>
+          <p>
+            <strong class="text-white">One sharp snap after a few minutes on the belt is static</strong>,
+            and it is fixed with humidity, a mat and a grounded outlet. A tingle or buzz while the
+            motor runs, a shock before you have walked, a burning smell, a hot plug or a tripping
+            GFCI is not static: stop, unplug, and do not use the treadmill until the maker or an
+            authorized technician has checked it.
+          </p>
+          <p>
+            <strong class="text-white">Real treadmills have been recalled for this</strong>, from the
+            1998 motor recall naming shock and electrocution to the January 2026 Matrix and Vision
+            power-cord recall. Check your serial number on cpsc.gov, leave electrical repair to the
+            maker and electricians, and read our <a href="/treadmill-static-shock/" class="text-[#5AA9FF] font-bold no-underline">treadmill static shock</a> guide if what you feel is the harmless kind.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/treadmill-static-shock/">Why Does My Treadmill Shock Me?</a></li>
+            <li><a href="/treadmill-trips-breaker/">Treadmill Tripping the Breaker</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Why does my treadmill shock me?</h3></summary>
+            <p class="faq-a">
+              Usually static: belt friction and rubber soles build a charge on your body that jumps to the metal as one sharp snap. If instead you feel a continuing tingle with the motor running, or a shock before you have walked on it, treat it as an electrical fault, unplug the treadmill and contact the maker.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How can I tell if a treadmill shock is static or electrical?</h3></summary>
+            <p class="faq-a">
+              Static is one instant snap after some time on the belt, and touching the same spot again does nothing. An electrical fault feels like a tingle or buzz that continues while you touch, happens before you have walked, or comes with a smell, a trip or a hot plug. Any of those means stop using it.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can a treadmill electrocute you?</h3></summary>
+            <p class="faq-a">
+              A properly grounded, undamaged treadmill is designed so that a fault trips the breaker or GFCI rather than energizing the frame. The risk rises when the ground is missing, the cord is damaged or water is involved. The CPSC recalled over 71,000 treadmills in 1998 for a motor short posing electrocution, shock and fire hazards, so it is not impossible.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is it normal to feel a tingle on the treadmill handrails?</h3></summary>
+            <p class="faq-a">
+              No. A single static snap is normal; a continuing tingle, buzz or vibration-like sensation from the rails or frame is not. Stop the belt, unplug the treadmill, do not use it again until the maker or a technician has checked it, and have the outlet tested by an electrician if it was warm or loose.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Have treadmills been recalled for electric shock or fire?</h3></summary>
+            <p class="faq-a">
+              Yes. The CPSC recalled Pacific Scientific-motored treadmills in November 1998 for shock and fire hazards, Cybex models in 2003 and 2007 for fire, and Matrix and Vision models in 2022, 2024 and January 2026 because the power cord can come loose from its socket and overheat. Check cpsc.gov with your brand and serial number.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Should I keep using my treadmill if the GFCI keeps tripping?</h3></summary>
+            <p class="faq-a">
+              Not if the trip comes with a shock, a smell or a hot plug: that is the protection catching a real fault. Some makers warn that their motors cause nuisance GFCI trips, but that is for the maker and an electrician to sort out. Never bypass a GFCI or run an extension cord to another outlet to avoid it.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is it safe to use a treadmill with wet shoes?</h3></summary>
+            <p class="faq-a">
+              It is a bad idea. Wet soles slip on a moving belt, and damp shoes and skin conduct current much better if there is a fault. Manuals such as Sole's say never to expose the treadmill to moisture. Dry your shoes, wipe up spills, and unplug the machine if water reaches the console or motor area.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Fault Diagnosis">
+          <h2 class="section-title">More in Fault Diagnosis</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/problems/" class="btn-ghost">See all Fault Diagnosis</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Electrical and Safety Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/treadmill-static-shock/" class="card">
+            <div class="c-kicker">Parent guide</div>
+            <div class="c-title">Why Does My Treadmill Shock Me?</div>
+            <p class="c-blurb">Static shock causes and fixes: humidity, mats and grounding.</p>
+          </a>
+          <a href="/treadmill-trips-breaker/" class="card">
+            <div class="c-kicker">Electrical</div>
+            <div class="c-title">Treadmill Tripping the Breaker</div>
+            <p class="c-blurb">Circuits, GFCI outlets and when a trip is a real fault.</p>
+          </a>
+          <a href="/treadmill-burning-smell/" class="card">
+            <div class="c-kicker">Diagnosis</div>
+            <div class="c-title">Treadmill Burning Smell</div>
+            <p class="c-blurb">Friction smells versus electrical smells, and when to stop.</p>
+          </a>
+          <a href="/sperax-walking-pad-recall/" class="card">
+            <div class="c-kicker">CPSC</div>
+            <div class="c-title">Sperax Walking Pad Recall?</div>
+            <p class="c-blurb">The 2026 CPSC warning on four Sperax models, explained.</p>
+          </a>
+          <a href="/treadmill-extension-cord/" class="card">
+            <div class="c-kicker">Setup</div>
+            <div class="c-title">Treadmill Extension Cord</div>
+            <p class="c-blurb">Why makers say plug straight into a grounded wall outlet.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

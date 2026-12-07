@@ -8,10 +8,10 @@ export default {
     'Start with 6 rounds of 1 minute hard and 2 easy, once a week. Five treadmill interval workouts in one table, how to set a pace you can finish, and safety.',
   crumbLabel: 'Treadmill Interval Workouts',
   kicker: 'Training Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '5.2k',
   h1: ['Interval Training', 'on a Treadmill'],
   standfirst:
@@ -424,6 +424,12 @@ export default {
   ],
   relatedHeading: 'Related Training Guides',
   related: [
+    {
+      kicker: 'Training',
+      title: 'Japanese Interval Walking on a Treadmill: The 3-Minute Method',
+      blurb: 'Japanese interval walking alternates 3 minutes fast and 3 minutes slow, 5 or more times, 4 days a week.',
+      url: '/japanese-interval-walking-on-a-treadmill/',
+    },
     {
       kicker: 'Pillar Guide',
       title: 'Treadmill Workouts',

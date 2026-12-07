@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-06',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Best Treadmill Safety Keys', 'and How to Match One'],
   standfirst:
@@ -243,7 +243,7 @@ export default {
             treadmill cannot be used until a replacement arrives. Once you have found a key that fits
             and passes the test, buying a second of the same part, and keeping it somewhere sensible,
             costs little and saves a wait. Label it with the treadmill's model so it does not end up
-            in the wrong machine.
+            in the wrong machine. If you have already lost the original, start with our steps for a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a>.
           </p>`,
     },
     {

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmills With Handrails',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.7k',
   h1: ['The Best Treadmills', 'With Handrails'],
   standfirst:
@@ -438,6 +438,12 @@ export default {
   ],
   relatedHeading: 'Related Handrail and Senior Treadmill Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Treadmills With Adjustable Handlebars',
+      blurb: 'The CIIHI 15% is the best treadmill with adjustable handlebars: 6 heights from 26.5 to 39.5 in., 400 lb, $263.99 on 7 Dec 2026.',
+      url: '/best-treadmills-with-adjustable-handlebars/',
+    },
     {
       kicker: 'Seniors',
       title: 'Best Treadmills for Seniors',

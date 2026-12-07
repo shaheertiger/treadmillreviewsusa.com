@@ -1,0 +1,835 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "LifeSmart AT1 Pro Treadmill Review (2026): $599, Specs, Warranty";
+const description =
+  "The LifeSmart AT1 Pro is a $599 self-folding walking treadmill: 16 x 47 in. belt, 0.6-7.5 mph, 10% incline, -1% decline, 250 lb, one-year warranty.";
+
+const PRODUCTS = [
+  {
+    id: "lifesmart-at1-pro",
+    name: "LifeSmart AT1 Pro PowerTouch Treadmill",
+    brand: "LifeSmart",
+    category: "Self-Folding Walking Treadmill",
+    badge: "Cheapest LifeSmart PowerTouch",
+    amazonUrl: "https://www.amazon.com/dp/B0HRV7GBPV?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41hLnjDfp1L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $599 (Amazon, 7 Dec 2026)",
+    priceBounds: {"low":599,"high":599},
+    specs: "16 x 47 in. belt · 0.6–7.5 mph · -1% to 10% powered incline · 2.5 HP brushless · 250 lb · 15 programs · PowerTouch auto fold",
+    pros: [
+      "PowerTouch: a lift motor folds and unfolds the deck, with pause, reverse and obstruction detection, per the listing",
+      "Powered incline to 10% and a -1% decline, with one-touch keys at -1, 4 and 10%",
+      "Speed and incline controls on the handlebars, plus quick speed keys at 2, 4 and 6 mph",
+      "Works with Zwift, Kinomap and Snailcle over Bluetooth; Bluetooth speaker and wireless charging pad",
+    ],
+    cons: [
+      "A 16 by 47-inch belt and 7.5 mph top speed: a walking machine, not a running one",
+      "250 lb user limit, the lowest of LifeSmart’s PowerTouch treadmills on Amazon",
+      "LifeSmart states a one-year limited warranty on all products",
+      "The listing gives no folded size, step-up height or machine weight",
+    ],
+    bottomLine: "Buy it for walking in a small room if the self-folding deck matters to you; otherwise $200 more buys the far larger TM2000C.",
+    description: "The AT1 Pro is LifeSmart’s entry PowerTouch treadmill. The Amazon listing gives a dedicated lift motor that raises and lowers the deck with one touch, with built-in pause, reverse and obstruction detection; a 2.5 HP brushless motor; 0.6 to 7.5 mph in 0.1 mph steps; a 16 by 47-inch belt; powered incline from -1% to 10% with quick keys at -1, 4 and 10%; 15 programs, three of them heart-rate controlled; a three-window LED display; hand pulse sensors plus support for a Bluetooth chest strap or wearable sold separately; Zwift, Kinomap and Snailcle compatibility; a Bluetooth speaker, wireless charging pad and USB port; four transport wheels; six-step assembly; and a 250 lb user limit. LifeSmart’s warranty page states one year on all products. Amazon showed it at $599 on 7 December 2026.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Reviews", item: "https://www.treadmillreviewsusa.com/reviews/" },
+        { "@type": "ListItem", position: 3, name: "LifeSmart AT1 Pro Treadmill", item: "https://www.treadmillreviewsusa.com/lifesmart-at1-pro-treadmill/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "How much is the LifeSmart AT1 Pro treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Amazon showed it at $599 on 7 December 2026, the same price we recorded on 20, 27 and 30 November. It did not drop for Black Friday or Cyber Monday.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the weight limit on the LifeSmart AT1 Pro?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The listing gives a 250 lb maximum user weight. That is the lowest of LifeSmart's PowerTouch treadmills on Amazon; the TM2000C, TM3000 and TM4000C are rated to 300 lb.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can you run on the LifeSmart AT1 Pro?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Only lightly. Its top speed is 7.5 mph, an 8-minute mile, and its belt is 16 by 47 inches, shorter than the 55 inches our belt size guide gives for jogging. It is built for walking and easy jogging.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the LifeSmart AT1 Pro fold by itself?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. The listing describes PowerTouch, a dedicated lift motor that raises and lowers the deck with one touch, with pause, reverse and obstruction detection, and four wheels to move it once folded.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the difference between the LifeSmart AT1 Pro and TM2000C?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For $200 more on 30 November, the TM2000C had a 20 by 55-inch belt (47 inches on the AT1 Pro), 10 mph (7.5), a -3% decline (-1%) and a 300 lb limit (250). Both fold themselves. The AT1 Pro suits only shorter walkers and smaller rooms.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Are LifeSmart treadmills good?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "They are well-equipped for the price, and PowerTouch is genuinely unusual, but LifeSmart's warranty page gives one year on all products, which is short. Our LifeSmart treadmill guide sets the range against longer-warranted rivals.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the LifeSmart AT1 Pro work with Zwift?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The listing says it is compatible with Zwift, Kinomap and Snailcle over Bluetooth. You run the app on your own device; the treadmill has an LED console, not a screen.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 1,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/lifesmart-at1-pro-treadmill/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/lifesmart-at1-pro-treadmill/";
+const HUB = SECTIONS.find((s) => s.slug === "reviews");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "lifesmart at1 pro treadmill",
+      "lifesmart at1 pro",
+      "lifesmart at1 pro review",
+      "lifesmart at1 pro price",
+      "lifesmart at1pro powertouch treadmill",
+      "lifesmart at1 pro vs tm2000c",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Cheapest LifeSmart PowerTouch: LifeSmart AT1 Pro PowerTouch Treadmill", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/reviews/">Reviews</a>
+        <span aria-hidden="true">›</span>
+        <span>Model Review</span>
+      </nav>
+      <h1 class="ed-title">LifeSmart AT1 Pro Treadmill Review</h1>
+      <p class="ed-dek">
+        The AT1 Pro is the smallest and cheapest LifeSmart PowerTouch treadmill: a $599 walking machine whose deck raises and lowers itself at the press of a button. It suits walkers up to 250 lb with a normal stride and little space, and it does not suit runners, tall users or anyone who wants a long warranty. Here is what the listing says, what it costs, and how it compares with the rest of LifeSmart’s range.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on the maker’s specification sheet and manual, retailer listings and owner reports. Not tested hands-on.</span>
+        </div>
+        <a href="#lifesmart-at1-pro" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Nobody pays to be reviewed here. If you buy through our links we may earn a commission, at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#lifesmart-at1-pro"><img src="https://m.media-amazon.com/images/I/41hLnjDfp1L._SL500_.jpg" alt="LifeSmart AT1 Pro PowerTouch Treadmill" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>LifeSmart AT1 Pro PowerTouch Treadmill</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          The LifeSmart AT1 Pro PowerTouch is a folding walking treadmill with a 16 by 47-inch belt, speeds from 0.6 to
+          7.5 mph, a powered incline from -1% to 10% and a 250 lb user limit. Its one unusual feature at this price is
+          PowerTouch: a dedicated lift motor that folds and unfolds the deck for you. Amazon showed it at $599 on
+          7 December 2026, the same price we recorded on 20 and 30 November. We have not tested the AT1 Pro hands-on.
+          Every figure on this page comes from the Amazon listing, read through Amazon&rsquo;s product API on
+          7 December 2026, or from LifeSmart&rsquo;s own warranty statement as recorded in our guide; where the listing
+          does not state something, such as the folded size or the machine&rsquo;s weight, we say so rather than guess.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this review">
+          <h2>In this review</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#specifications">LifeSmart AT1 Pro Specifications</a></li>
+            <li><a href="#powertouch">PowerTouch: How the AT1 Pro Folds Itself</a></li>
+            <li><a href="#who-it-suits">Who the AT1 Pro Suits: Height, Weight and Speed</a></li>
+            <li><a href="#compare">AT1 Pro vs Other LifeSmart Treadmills</a></li>
+            <li><a href="#at1-pro-vs-tm2000c">AT1 Pro vs TM2000C, TM2202 and TM3000: Which to Choose</a></li>
+            <li><a href="#console-apps">Console, Programs, Heart Rate and Apps</a></li>
+            <li><a href="#incline-decline">Incline and Decline: What 10% and -1% Do for a Walker</a></li>
+            <li><a href="#warranty">AT1 Pro Warranty: One Year, Claimed Through the Seller</a></li>
+            <li><a href="#price">LifeSmart AT1 Pro Price</a></li>
+            <li><a href="#vs-rivals">AT1 Pro vs Other $599 Treadmills</a></li>
+            <li><a href="#space-setup">Space, Assembly and Moving It</a></li>
+            <li><a href="#who-should-buy">Who Should Buy the LifeSmart AT1 Pro</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>The LifeSmart AT1 Pro is a sensible $599 buy only if you walk, weigh under 250 lb, have a normal or
+            short stride, and specifically want a treadmill that folds itself.</strong> It is the cheapest way into
+            LifeSmart&rsquo;s PowerTouch range, but its 47-inch belt and 7.5 mph top speed make it a walking machine, and
+            its warranty is one year. If anyone in the house is tall, heavier or wants to jog, the TM2000C&rsquo;s 20 by
+            55-inch belt was $200 more when we last saw it on Amazon.
+          </p>
+          <ul>
+            <li><strong>Price:</strong> $599 on Amazon, 7 December 2026 (also $599 on 20 and 30 November).</li>
+            <li><strong>Key figures:</strong> 16 x 47 in. belt, 0.6&ndash;7.5 mph, -1% to 10% powered incline, 250 lb.</li>
+            <li><strong>For:</strong> walkers in apartments and small rooms who want the deck to lift and lower at a button.</li>
+            <li><strong>Not for:</strong> runners, users over about 5 foot 10, anyone over 250 lb, or anyone who wants multi-year cover.</li>
+            <li><strong>Warranty:</strong> one year limited on all products, per LifeSmart&rsquo;s warranty page, claimed through the seller.</li>
+          </ul>
+          <p>
+            This page goes deeper on one model. For the whole range, Costco&rsquo;s models and the discontinued TM4500, see
+            our guide to <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmills</a>;
+            for every model&rsquo;s price side by side, see <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a LifeSmart treadmill costs</a>. The discontinued model has its own page too: our <a href="/lifesmart-tm4500-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM4500 review</a>.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="specifications" class="scroll-mt-24">
+          <h2>LifeSmart AT1 Pro Specifications</h2>
+<p>
+            From the Amazon listing (ASIN B0FG9VM8HG, brand LifeSmart Global), read on 7 December 2026, unless marked.
+            The listing&rsquo;s title spells the model &ldquo;AT1Pro&rdquo;; an older listing spells it &ldquo;AT1 Pro&rdquo;
+            with the same bullets.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Specification</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">LifeSmart AT1 Pro</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 47 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;7.5 mph in 0.1 mph steps; quick keys at 2, 4 and 6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline / decline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Powered, -1% to 10%; quick keys at -1%, 4% and 10%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 HP brushless (continuous or peak not stated)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PowerTouch: dedicated lift motor, one-touch fold and unfold, pause, reverse and obstruction detection</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">250 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15: 12 presets and 3 heart-rate controlled; countdown by time, distance or calories</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Display</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3-window LED: time, speed, distance, calories, incline, pulse</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heart rate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hand pulse sensors; compatible Bluetooth chest strap or wearable (sold separately)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handlebar controls</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed, incline, start and stop</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Zwift, Kinomap and Snailcle over Bluetooth</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Extras</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth speaker, device holder, wireless charging pad, USB port, two bottle holders, safety key with clip</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Moving</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Four built-in transport wheels</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Assembly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Six steps with the included Allen wrench</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One year limited on all products (LifeSmart warranty page, recorded 5 Nov 2026)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Size, folded size, weight, step-up height</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated on the listing</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three figures decide whether the AT1 Pro fits you. <strong>The 47-inch belt length</strong> is short even for
+            walking: our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a> gives 48 inches as the minimum for walkers under 5 foot 3 and 50 inches for walkers up to 5 foot 10. <strong>The
+            7.5 mph top speed</strong> is an 8-minute mile, enough for brisk walking and easy jogging but not for running
+            intervals. <strong>The 250 lb limit</strong> is the lowest of LifeSmart&rsquo;s PowerTouch machines on Amazon.
+          </p>
+          <p>
+            The motor figure needs care. The listing says &ldquo;2.5 HP brushless&rdquo; without saying whether that is a
+            continuous or a peak rating. LifeSmart&rsquo;s TM3000 listing, read the same day, gives its motor as 1.5 HP
+            continuous and 3.0 HP peak, so LifeSmart does sometimes headline peak figures. For walking on a 47-inch belt the
+            motor is unlikely to be the limiting factor, but do not compare 2.5 HP here with a continuous rating elsewhere; our <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a> explains
+            the difference.
+          </p>
+        </div>
+
+        <div id="powertouch" class="scroll-mt-24">
+          <h2>PowerTouch: How the AT1 Pro Folds Itself</h2>
+<p>
+            PowerTouch is the reason to look at a LifeSmart at all. On most folding treadmills you lift the deck by hand until a
+            gas strut takes over, and lower it with a foot or a hydraulic catch. The AT1 Pro listing describes a dedicated lift
+            motor that raises and lowers the running deck &ldquo;with one touch&rdquo;, with built-in pause, reverse and
+            obstruction detection. Four transport wheels then let you roll the folded machine to where it is stored.
+          </p>
+          <p>
+            Who that helps:
+          </p>
+          <ul>
+            <li><strong>Anyone who cannot or should not lift a deck.</strong> Older users, people with back or shoulder
+            problems, and anyone sharing the treadmill with someone who struggles to lift it. Our <a href="/best-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best treadmills for seniors</a> covers other machines chosen with that in mind.</li>
+            <li><strong>Small rooms where the treadmill is put away daily.</strong> If you fold it every day, a button is a
+            daily convenience rather than a novelty.</li>
+            <li><strong>Homes with children or pets.</strong> Obstruction detection is designed to stop the deck when
+            something is in the way. The listing does not describe how it detects an obstruction, so treat it as a backstop,
+            not a reason to fold the deck with anyone near it.</li>
+          </ul>
+          <p>
+            What it costs you: a second motor, its controller and sensors are more parts to go wrong, and LifeSmart&rsquo;s
+            warranty is one year on all of them. If a manual-fold deck with a soft-drop strut is fine for you, the money and
+            the warranty usually go further elsewhere; our <a href="/best-folding-treadmills/" class="text-[#0F62FE] font-medium">best folding treadmills</a> compares
+            both kinds.
+          </p>
+        </div>
+
+        <div id="who-it-suits" class="scroll-mt-24">
+          <h2>Who the AT1 Pro Suits: Height, Weight and Speed</h2>
+<p>
+            The AT1 Pro&rsquo;s figures map onto users fairly cleanly. The table uses the listing&rsquo;s belt, speed and
+            weight limit, and the belt-length guidance from our belt size guide. It is a rule of thumb, not a fitting: stride
+            length varies with leg length and pace, so if you can, walk on a 47-inch belt in a store before you buy.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">User</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fit on the AT1 Pro</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walker under about 5 ft 6 in., under 250 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Good</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Short stride; 47 in. is close to the 48 in. our guide gives as a minimum</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walker 5 ft 6 in. to 5 ft 10 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Tight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Our guide gives 50 in. for walkers up to 5 ft 10; brisk or incline walking lengthens stride</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walker over 5 ft 10 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Poor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Likely to feel the front of the motor hood or step off the back</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Easy jogger</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Limited</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.5 mph tops out at an 8-minute mile; a 47 in. belt is short at jogging stride</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Runner</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Our guide gives 55 in. for jogging and 60 in. for running</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Over 250 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Above the listed user limit; see the 300 lb TM2000C or our heavy-user picks</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Two users of different heights</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Depends</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Buy for the taller user&rsquo;s stride</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The width matters less for walking. Sixteen inches is narrower than the 20 inches on LifeSmart&rsquo;s larger
+            machines, but at walking pace feet land in a predictable line, and our belt size guide treats 18 inches as enough for
+            most walkers. At 16 inches you have less room to drift, which is worth knowing if you read or watch a screen while
+            you walk. If you weigh more than 250 lb, the <a href="/best-treadmills-for-heavy-people/" class="text-[#0F62FE] font-medium">best treadmills for heavy people</a> lists machines rated well above it.
+          </p>
+          <p>
+            Speed tells the same story. Most adults walk at 2.5 to 4 mph, and the AT1 Pro&rsquo;s quick keys sit at 2, 4 and
+            6 mph, which matches how the machine is meant to be used: easy, brisk, and an occasional jog. Our <a href="/treadmill-speed-for-seniors/" class="text-[#0F62FE] font-medium">treadmill speed guide for seniors</a> gives typical walking speeds by age if you want a starting point.
+          </p>
+        </div>
+
+        <div id="compare" class="scroll-mt-24">
+          <h2>AT1 Pro vs Other LifeSmart Treadmills</h2>
+<p>
+            LifeSmart sells two kinds of machine on Amazon: walking pads without a powered fold, and PowerTouch treadmills that
+            fold themselves. The AT1 Pro is the cheapest of the second kind. Prices are from Amazon&rsquo;s product API on
+            7 December 2026 where it returned one; the TM2000C did not appear in Amazon&rsquo;s search results on 7 December,
+            and the TM4000C listing returned no price that day, so their prices are the 30 November readings from our <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart price guide</a>.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price (Amazon)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fold</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM2305 2-in-1 walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499 (7 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking and light jogging</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manual, 1% or 4%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">245 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manual</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM2202 3-in-1 walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599 (7 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17 x 48 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;3.7 mph walk; 7.5 mph with uprights raised</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manual</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>AT1 Pro PowerTouch</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>$599 (7 Dec)</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 47 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-1% to 10%, powered</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">250 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PowerTouch</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM2000C PowerTouch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799 (30 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3% to 10%, powered</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PowerTouch</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM3000 PowerTouch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199 (7 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;12.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3% to 10%, powered</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PowerTouch</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM4000C PowerTouch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199 (30 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;14 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3% to 10%, powered</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb (our price guide)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PowerTouch</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM5000 PowerTouch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699 (7 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;14 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3% to 15%, powered</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">310 lb (LifeSmart)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PowerTouch</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Figures for the TM2305, TM2202, TM3000, TM4000C and TM5000 are from their Amazon listings on 7 December; the
+            TM2000C&rsquo;s are from its listing on 30 November. The TM3000 was $999 for Prime members on 30 November; on
+            7 December the API returned $1,199. <a href="/buying-a-treadmill-at-costco/" class="text-[#0F62FE] font-medium" data-autolink>Costco</a>&rsquo;s own LifeSmart models, such as the TM6500, are not sold on
+            Amazon and are covered in our <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmill guide</a>.
+          </p>
+        </div>
+
+        <div id="at1-pro-vs-tm2000c" class="scroll-mt-24">
+          <h2>AT1 Pro vs TM2000C, TM2202 and TM3000: Which to Choose</h2>
+<h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">AT1 Pro vs TM2000C: the $200 question</h3>
+          <p>
+            This is the comparison most AT1 Pro shoppers should make. For $200 more on 30 November, the TM2000C moved you from
+            a 16 by 47-inch belt to a 20 by 55-inch one, from 7.5 to 10 mph, from a -1% to a -3% decline, and from 250 lb to
+            300 lb. Its listing also gave 26 programs plus 5 user programs and 3 heart-rate programs, dual Bluetooth speakers
+            and a <a href="/best-treadmills-with-fan/" class="text-[#0F62FE] font-medium" data-autolink>cooling fan</a>. Both fold themselves.
+          </p>
+          <p>
+            Choose the AT1 Pro only if the extra length genuinely will not fit, or every user is a shorter walker. Eight more
+            inches of belt is the difference between a machine that suits most adults and one that suits some of them. The
+            TM2000C listing also mentions &ldquo;a 10-year frame warranty and 1-year parts and labor warranty&rdquo;, which does
+            not match LifeSmart&rsquo;s one-year statement; our parent guide explains why we treat that line as unconfirmed.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">AT1 Pro vs TM2202: same price, different machines</h3>
+          <p>
+            The TM2202 was also $599 on 7 December. It is a 3-in-1 walking pad with a tabletop for working while you walk: a
+            17 by 48-inch belt, 0 to 3.7 mph in walking mode and 7.5 mph with the uprights raised, a 2.5 HP brushless motor,
+            a remote and a 265 lb rating, per its listing. It has a slightly larger belt and a higher weight limit, and the
+            desk surface; the AT1 Pro has powered incline and decline, handlebar controls, heart-rate programs, app support and
+            the self-folding deck. If you want to walk at a desk, the TM2202 is built for that; if you want workouts, the
+            AT1 Pro is. Our <a href="/walking-pad-vs-treadmill/" class="text-[#0F62FE] font-medium">walking pad vs treadmill</a> guide explains the trade-off in general. Our <a href="/lifesmart-tm2202-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM2202 review</a> looks at the desk model in detail.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">AT1 Pro vs TM2305: $100 less, no powered incline</h3>
+          <p>
+            The TM2305 2-in-1 walking pad was $499 on 7 December. Its listing gives a 2.25 HP brushless motor, a manual incline
+            with two settings (1% and 4%), a handlebar, an LED display, Bluetooth app control, a 245 lb limit, a 66 lb machine
+            weight and an unfolded size of 48.82 by 28.35 by 46.93 inches. It is lighter and simpler. The AT1 Pro adds
+            powered incline to 10%, a small decline, 15 programs and PowerTouch for $100 more.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">AT1 Pro vs TM3000: only if you will jog</h3>
+          <p>
+            At $1,199 on 7 December, the TM3000 is double the AT1 Pro&rsquo;s price. Its listing gives a 20 by 55-inch belt,
+            0.6 to 12.5 mph, -3% to 10%, a brushless motor rated 1.5 HP continuous and 3.0 HP peak, 24 preset and 4 user
+            programs and a 300 lb limit. For a walker it adds little the TM2000C does not; for a jogger it adds speed headroom.
+          </p>
+        </div>
+
+        <div id="console-apps" class="scroll-mt-24">
+          <h2>Console, Programs, Heart Rate and Apps</h2>
+<p>
+            The AT1 Pro has an LED console rather than a touchscreen, which keeps the price down and means there is no built-in
+            class subscription. The listing gives a three-window LED display showing time, speed, distance, calories, incline
+            and pulse, with countdown modes for time, distance and calories.
+          </p>
+          <ul>
+            <li><strong>15 programs:</strong> 12 presets and 3 heart-rate-controlled programs. The listing does not name them
+            or describe their profiles.</li>
+            <li><strong>Heart rate:</strong> hand pulse sensors on the handlebars, or a compatible Bluetooth chest strap or
+            wearable, sold separately. Heart-rate programs work best with a strap, because grip sensors only read while you
+            hold them; our <a href="/treadmill-heart-rate-zones/" class="text-[#0F62FE] font-medium">heart-rate zones guide</a> explains how to set a target.</li>
+            <li><strong>Handlebar controls:</strong> speed, incline, start and stop, plus quick speed keys at 2, 4 and 6 mph and
+            incline keys at -1%, 4% and 10%.</li>
+            <li><strong>Apps:</strong> Zwift, Kinomap and Snailcle over Bluetooth, per the listing, for virtual routes and
+            guided workouts. Our <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium">best treadmills with Kinomap</a> includes the AT1 Pro and explains what Kinomap does.</li>
+            <li><strong>Extras:</strong> a Bluetooth speaker, a smart device holder, a wireless charging pad, a USB port and two
+            water bottle holders.</li>
+          </ul>
+          <p>
+            None of this needs a subscription. Zwift and Kinomap are paid apps in their own right, so budget for them if you
+            want virtual routes; the built-in programs and manual mode work without any app. Our <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">treadmills without subscriptions</a> guide covers the wider choice.
+          </p>
+        </div>
+
+        <div id="incline-decline" class="scroll-mt-24">
+          <h2>Incline and Decline: What 10% and -1% Do for a Walker</h2>
+<p>
+            Powered incline is the AT1 Pro&rsquo;s most useful training feature. Walking uphill raises effort without raising
+            speed, which is how a walking-only treadmill gets harder. A 10% maximum is a steep sustained hill, the same top
+            figure as LifeSmart&rsquo;s TM2000C, TM3000 and TM4000C; only the TM5000 goes higher, to 15%. Our <a href="/lifesmart-tm5000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 review</a> covers that model.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Quick key</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it is for</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A slight downhill; mostly useful to offset the feel of a moving belt or vary a long walk</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A moderate hill for steady incline walking</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The maximum; short hill efforts or a steep, slow walk</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The -1% decline is small. LifeSmart&rsquo;s larger machines go to -3%, and dedicated decline treadmills go further;
+            if downhill training matters to you, see our <a href="/best-treadmills-with-decline/" class="text-[#0F62FE] font-medium">best treadmills with decline</a>.
+            Remember too that incline lengthens your stride slightly as you push off, which on a 47-inch belt is one more reason
+            to check the length suits you. For incline machines at other prices, our <a href="/best-folding-treadmills-with-incline/" class="text-[#0F62FE] font-medium">best folding treadmills with incline</a> compares the options.
+          </p>
+        </div>
+
+        <div id="warranty" class="scroll-mt-24">
+          <h2>AT1 Pro Warranty: One Year, Claimed Through the Seller</h2>
+<p>
+            The AT1 Pro listing does not state a warranty. LifeSmart&rsquo;s warranty page, as recorded in our <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmill guide</a> on
+            5 November 2026, states &ldquo;a 1 year limited warranty on all products&rdquo;: functional parts, personal use
+            only, original purchaser or gift recipient, with claims made through the place of purchase. LifeSmart&rsquo;s
+            site could not be reached from our tools on 7 December, so we have no newer reading. LifeSmart&rsquo;s store
+            offered extended plans at checkout from $49.99 for one year to $99.99 for five, as recorded on 5 November.
+          </p>
+          <p>
+            What that means over five years, using the $599 price, the five-year plan price recorded on 5 November and routine
+            upkeep of $15 to $40 a year from our maintenance cost guide:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Option</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Up front</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">5-year total with upkeep</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cover</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AT1 Pro, no plan</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$674 to $799, plus any repair after year one</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AT1 Pro + 5-year plan</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$698.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$773.99 to $898.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Per the plan&rsquo;s terms</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read a plan&rsquo;s terms before buying it: who services the treadmill, whether the lift motor and its sensors are
+            included, and whether labour is covered. On a PowerTouch machine there are two motors and a set of sensors to fail
+            rather than one motor. Our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> explains how to weigh frame, motor, parts and labour cover, and when an extended plan is worth it. Because claims go
+            through the seller, keep your order confirmation and buy from LifeSmart Global or Amazon rather than a third-party
+            reseller.
+          </p>
+        </div>
+
+        <div id="price" class="scroll-mt-24">
+          <h2>LifeSmart AT1 Pro Price</h2>
+<p>
+            Amazon showed the AT1 Pro at $599 on 7 December 2026. That matches every reading we hold: $599 on 20 November,
+            on Black Friday (27 November) and on Cyber Monday (30 November), per our <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart price guide</a>.
+            It did not move for the holiday sales, so there is no reason to wait for a discount we have not seen.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Date</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon price</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 Nov 2026</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Our heart-rate and Kinomap roundups</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">27 Nov 2026 (Black Friday)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Our LifeSmart price guide</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 Nov 2026 (Cyber Monday)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Our LifeSmart price guide</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7 Dec 2026</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon product API, this page</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two listings exist. The current one titles the model &ldquo;AT1Pro&rdquo; and returned the $599 price on
+            7 December; an older &ldquo;AT1 Pro&rdquo; listing with identical bullets returned no price that day. If a link
+            shows the machine unavailable, search for the other spelling. LifeSmart&rsquo;s own store did not list the AT1 Pro
+            when we read it on 5 November, but did list the TM2303 PowerTouch at the same $599. Our <a href="/best-treadmills-under-600/" class="text-[#0F62FE] font-medium">best treadmills under $600</a> shows what else that money buys.
+          </p>
+        </div>
+
+        <div id="vs-rivals" class="scroll-mt-24">
+          <h2>AT1 Pro vs Other $599 Treadmills</h2>
+<p>
+            At $599 the AT1 Pro competes with manual-fold treadmills and with the better walking pads. Here is how it sets
+            against two alternatives with figures we can source.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Machine</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed / incline</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fold</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Classes</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LifeSmart AT1 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599 (Amazon, 7 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;7.5 mph; -1% to 10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Powered (PowerTouch)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Zwift, Kinomap, Snailcle on your device</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm Carbon TL</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599 (Amazon, 7 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;10 mph; 0&ndash;10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manual, with hydraulic soft drop</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFIT; auto-adjust needs a Train membership</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon T101 Connect</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$699 list; sold out at Horizon on 14 Oct (our review)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10 mph; 20 x 55 in. deck</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No subscription</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The ProForm Carbon TL&rsquo;s Amazon listing gives 0 to 10 mph, 0 to 10% incline, ProShox cushioning, a 5-inch LCD
+            and a folding frame with a hydraulic foot bar for a soft landing; its automatic speed and incline changes, heart-rate
+            control and AI coaching all require an iFIT Train membership. The listing we read does not give its belt size or
+            weight limit, so check those before comparing on fit. Our <a href="/horizon-t101-treadmill/" class="text-[#0F62FE] font-medium">Horizon T101 review</a> covers a $699
+            walking treadmill with a 20 by 55-inch deck and longer frame and motor cover than LifeSmart&rsquo;s.
+          </p>
+          <p>
+            The pattern is consistent: at this price the AT1 Pro trades belt size, top speed and warranty for the self-folding
+            deck. If you would not miss the powered fold, a manual-fold treadmill gets you more machine. If you would, nothing
+            else we have found at $599 does it.
+          </p>
+        </div>
+
+        <div id="space-setup" class="scroll-mt-24">
+          <h2>Space, Assembly and Moving It</h2>
+<p>
+            The AT1 Pro listing does not give the machine&rsquo;s assembled or folded dimensions, its weight, its step-up height
+            or its box size. That is a gap for a treadmill bought to save space. Before ordering, ask LifeSmart Global through
+            Amazon&rsquo;s &ldquo;ask a question&rdquo; feature or check the manual for:
+          </p>
+          <ul>
+            <li>the length and width in use, plus clearance behind the deck (our <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">treadmill dimensions guide</a> explains how much space to leave);</li>
+            <li>the folded height, so it clears any shelf or sloped ceiling where it will stand;</li>
+            <li>the machine and box weight, so you know how many people you need on delivery day.</li>
+          </ul>
+          <p>
+            What the listing does give: six-step assembly with the included Allen wrench, four built-in transport wheels and a
+            powered fold. Because the deck is moved by a motor, follow the manual&rsquo;s order exactly during assembly and do not
+            force the deck by hand. Plug it into a wall outlet rather than an extension lead; our <a href="/treadmill-electricity-usage/" class="text-[#0F62FE] font-medium">treadmill electricity guide</a> covers outlets and circuits. For small homes in general, our <a href="/best-treadmills-for-apartments/" class="text-[#0F62FE] font-medium">best treadmills for apartments</a> weighs noise and footprint as well.
+          </p>
+        </div>
+
+        <div id="who-should-buy" class="scroll-mt-24">
+          <h2>Who Should Buy the LifeSmart AT1 Pro</h2>
+<p><strong>Buy it if:</strong></p>
+          <ul>
+            <li>You walk rather than run, and every user is under 250 lb with a short-to-average stride.</li>
+            <li>You want the deck to fold and unfold at a button, because lifting a deck is hard for someone in the house.</li>
+            <li>You want powered incline to 10% at $599, with handlebar controls and heart-rate programs.</li>
+            <li>You accept a one-year warranty, or plan to buy an extended plan.</li>
+          </ul>
+          <p><strong>Choose something else if:</strong></p>
+          <ul>
+            <li>Anyone over about 5 foot 10 will use it: a 55-inch belt such as the TM2000C fits better.</li>
+            <li>You want to jog or run: see our <a href="/best-treadmills-for-walking-and-running/" class="text-[#0F62FE] font-medium">treadmills for walking and running</a>.</li>
+            <li>You want to walk at a desk: the TM2202 or a walking pad from our <a href="/best-walking-pads-on-amazon/" class="text-[#0F62FE] font-medium">best walking pads on Amazon</a> suits that better.</li>
+            <li>You want multi-year cover on the motor and frame: Horizon, ProForm and others offer more.</li>
+          </ul>
+          <p>
+            <strong>Buying one used?</strong> LifeSmart&rsquo;s warranty covers the original purchaser or gift recipient, so a
+            second-hand AT1 Pro has none. Test the fold up and down several times, check the obstruction stop, run the belt at
+            7.5 mph and through the full incline range, and ask for the original receipt. Our <a href="/used-treadmill-buying-checklist/" class="text-[#0F62FE] font-medium">used treadmill checklist</a> covers the rest.
+          </p>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>4 Mistakes People Make Buying a LifeSmart AT1 Pro</h2>
+          <p>Most of these come from treating the AT1 Pro as a smaller version of a full-size treadmill.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Buying it for a tall walker</h3>
+              <p>A 47-inch belt is short. Our belt size guide gives 50 inches for walkers up to 5 foot 10. Buy for the tallest user’s stride, or step up to the TM2000C’s 55 inches.</p>
+            </li>
+            <li>
+              <h3>Planning to run on it</h3>
+              <p>Top speed is 7.5 mph and the belt is 16 by 47 inches. If anyone will run, buy a treadmill with at least a 55-inch belt and 10 mph.</p>
+            </li>
+            <li>
+              <h3>Ignoring the one-year warranty</h3>
+              <p>LifeSmart states one year on all products, and a PowerTouch machine has a lift motor and sensors as well as the drive. Budget for an extended plan and read what it covers.</p>
+            </li>
+            <li>
+              <h3>Not checking the size first</h3>
+              <p>The listing gives no assembled or folded dimensions or weight. Ask the seller or check the manual before ordering for a small room.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Our verdict</h2>
+          <p>
+            <strong class="text-white">The LifeSmart AT1 Pro is a $599 walking treadmill whose main selling point is a deck that
+            folds itself.</strong> It has powered incline to 10%, a small decline, handlebar controls and app support, but
+            its 16 by 47-inch belt, 7.5 mph top speed, 250 lb limit and one-year warranty confine it to shorter walkers in
+            small rooms.
+          </p>
+          <p>
+            If that describes your household and the powered fold matters, it is the cheapest way to get it. If not, the
+            TM2000C&rsquo;s 55-inch belt for $200 more, or a manual-fold treadmill at the same money, is the better buy. Our <a href="/lifesmart-treadmills/" class="text-[#5AA9FF] font-bold no-underline">LifeSmart treadmills</a> guide covers the rest of the range.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/lifesmart-treadmills/">LifeSmart Treadmills</a></li>
+            <li><a href="/how-much-does-a-lifesmart-treadmill-cost/">How Much Does a LifeSmart Treadmill Cost?</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>How much is the LifeSmart AT1 Pro treadmill?</h3></summary>
+            <p class="faq-a">
+              Amazon showed it at $599 on 7 December 2026, the same price we recorded on 20, 27 and 30 November. It did not drop for Black Friday or Cyber Monday.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the weight limit on the LifeSmart AT1 Pro?</h3></summary>
+            <p class="faq-a">
+              The listing gives a 250 lb maximum user weight. That is the lowest of LifeSmart's PowerTouch treadmills on Amazon; the TM2000C, TM3000 and TM4000C are rated to 300 lb.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can you run on the LifeSmart AT1 Pro?</h3></summary>
+            <p class="faq-a">
+              Only lightly. Its top speed is 7.5 mph, an 8-minute mile, and its belt is 16 by 47 inches, shorter than the 55 inches our belt size guide gives for jogging. It is built for walking and easy jogging.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the LifeSmart AT1 Pro fold by itself?</h3></summary>
+            <p class="faq-a">
+              Yes. The listing describes PowerTouch, a dedicated lift motor that raises and lowers the deck with one touch, with pause, reverse and obstruction detection, and four wheels to move it once folded.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the difference between the LifeSmart AT1 Pro and TM2000C?</h3></summary>
+            <p class="faq-a">
+              For $200 more on 30 November, the TM2000C had a 20 by 55-inch belt (47 inches on the AT1 Pro), 10 mph (7.5), a -3% decline (-1%) and a 300 lb limit (250). Both fold themselves. The AT1 Pro suits only shorter walkers and smaller rooms.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Are LifeSmart treadmills good?</h3></summary>
+            <p class="faq-a">
+              They are well-equipped for the price, and PowerTouch is genuinely unusual, but LifeSmart's warranty page gives one year on all products, which is short. Our LifeSmart treadmill guide sets the range against longer-warranted rivals.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the LifeSmart AT1 Pro work with Zwift?</h3></summary>
+            <p class="faq-a">
+              The listing says it is compatible with Zwift, Kinomap and Snailcle over Bluetooth. You run the app on your own device; the treadmill has an LED console, not a screen.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Reviews">
+          <h2 class="section-title">More in Reviews</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/reviews/" class="btn-ghost">See all Reviews</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Reviews &amp; Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/lifesmart-treadmills/" class="card">
+            <div class="c-kicker">Brand guide</div>
+            <div class="c-title">LifeSmart Treadmills</div>
+            <p class="c-blurb">The whole LifeSmart range, Costco models, the TM4500 and the warranty.</p>
+          </a>
+          <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a LifeSmart Treadmill Cost?</div>
+            <p class="c-blurb">Every LifeSmart model priced, from the $599 AT1 Pro to the TM5000.</p>
+          </a>
+          <a href="/best-treadmills-under-600/" class="card">
+            <div class="c-kicker">Budget</div>
+            <div class="c-title">Best Treadmills Under $600</div>
+            <p class="c-blurb">What else $600 buys, folding and walking machines included.</p>
+          </a>
+          <a href="/treadmill-belt-size-guide/" class="card">
+            <div class="c-kicker">Fit</div>
+            <div class="c-title">Treadmill Belt Size Guide</div>
+            <p class="c-blurb">How long and wide a belt you need for your height and pace.</p>
+          </a>
+          <a href="/best-folding-treadmills/" class="card">
+            <div class="c-kicker">Folding</div>
+            <div class="c-title">Best Folding Treadmills</div>
+            <p class="c-blurb">Manual-fold and powered-fold treadmills compared.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

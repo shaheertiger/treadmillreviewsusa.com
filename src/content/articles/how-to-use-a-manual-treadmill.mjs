@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['How to Use a Manual Treadmill', 'Without Fighting the Belt'],
   standfirst:
@@ -402,7 +402,7 @@ export default {
             Three or four sessions a week, with a rest day between them, is plenty to begin with.
             Increase either the length of a session or the effort within it, not both in the same
             week, and repeat a stage if the last one left your calves or shins sore for more than a
-            day.
+            day. If the soreness sits along the shin bone, our guide to <a href="/shin-splints-from-treadmill/" class="text-[#0F62FE] font-medium">treadmill shin splints</a> explains what to do next.
           </p>
           <p>
             <strong>Warm up on the machine itself.</strong> Two or three minutes of easy walking —

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'YPOO Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-26',
-  modified: '2026-11-29',
+  modified: '2026-12-07',
   h1: ['YPOO Treadmills:', 'Is YPOO a Good Brand?'],
   standfirst:
     'YPOO is a real Chinese fitness brand with a US store, a US phone line and a spare-parts shop, and its treadmills are cheap incline walking pads with side handlebars rather than running machines. On Amazon on 26 November 2026 its pads ran from $116.84 to $203.99 and its one folding treadmill was $199.99, rated 300 to 350 lb, with a one-year warranty in every listing. Several listings contradict themselves, so this guide sets out which figures hold, which do not, and what to check before you order.',
@@ -349,7 +349,7 @@ export default {
             nothing in the range goes faster than 8 mph. That puts every YPOO, whatever the title says, in the walking and
             light-jogging class. No listing says whether its horsepower is continuous or peak, and at these prices a
             quoted figure is very likely peak; the continuous rating, which matters on a long desk walk, is usually lower.
-            YPOO's inclines are also all manual: you set one of two or three positions by hand, with the belt stopped.
+            YPOO's inclines are also all manual: you set one of two or three positions by hand, with the belt stopped. For more machines of this type, see the <a href="/best-treadmills-with-manual-incline/" class="text-[#0F62FE] font-medium">best treadmills with manual incline</a>.
           </p>`,
     },
     {

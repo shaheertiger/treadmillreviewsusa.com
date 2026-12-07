@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-20',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['NordicTrack Treadmill Troubleshooting:', 'Reset, Belt, Incline and iFIT Problems'],
   standfirst:
@@ -46,7 +46,7 @@ export default {
             <strong>Start with the safety key, the power switch and the reset breaker on the front of the
             base, then do a clean power cycle: key out, switch off, unplug for a minute, plug back in,
             switch on and let the console boot fully.</strong> That clears most frozen screens and odd
-            behaviour. If the problem survives a power cycle, find your symptom below.
+            behaviour. If the problem survives a power cycle, find your symptom below. Our guide to <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">resetting a treadmill</a> explains how to do that power cycle properly.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -91,7 +91,7 @@ export default {
             by the lanyard, lost, or swapped with another treadmill&rsquo;s key, which may not work.
             Push it firmly home and try again. If it still is not recognised, our guide to a
             <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium">safety key that is not working</a>
-            covers the switch behind it.
+            covers the switch behind it. If the key itself is lost, our guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a> sets out the steps.
           </p>
           <p>
             <strong>The reset breaker.</strong> Many NordicTrack treadmills have a small circuit breaker
@@ -272,7 +272,7 @@ export default {
             model, so use the procedure in your manual or on NordicTrack&rsquo;s support site for your exact
             model number. Nobody should be on the deck while it runs. Our guide to a
             <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">treadmill incline not working</a>
-            covers the motor, sensor and wiring in the general case.
+            covers the motor, sensor and wiring in the general case. On the sister brand, see our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill incline not working</a>.
           </p>`,
     },
     {

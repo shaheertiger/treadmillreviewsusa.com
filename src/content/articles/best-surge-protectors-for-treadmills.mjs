@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Treadmill Surge Protectors',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.7k',
   h1: ['Best Surge Protectors', 'for Treadmills'],
   standfirst:
@@ -321,7 +321,7 @@ export default {
             Never remove, bypass or defeat GFCI protection to stop the trips, and do not plug a
             surge protector in hoping it will help; it will not. If a GFCI trips repeatedly, contact
             the treadmill's manufacturer and have a licensed electrician look at the circuit,
-            because the trip may be catching a genuine fault.
+            because the trip may be catching a genuine fault. Our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a> explains how to recognise a real fault.
           </p>
           <p>
             <strong>Breaker trips.</strong> A breaker that trips when the treadmill starts or speeds

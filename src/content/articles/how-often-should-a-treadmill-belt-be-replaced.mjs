@@ -5,10 +5,10 @@ export default {
     'A maintained treadmill belt lasts 5-10 years; a neglected one can need replacing in two. Here are the five signs it is due, what it costs, and why the deck usually goes with it.',
   crumbLabel: 'How Often Should a Treadmill Belt Be Replaced?',
   kicker: 'Ownership',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '3.5k',
   h1: ['How Often Should a', 'Treadmill Belt Be Replaced?'],
   standfirst:
@@ -30,7 +30,7 @@ export default {
             <strong>A well-maintained home treadmill belt lasts five to ten years</strong>, or
             roughly 1,500 to 3,000 hours of use. For a machine used three times a week for
             45 minutes that is comfortably a decade, and many owners never replace a belt at all
-            before replacing the machine.
+            before replacing the machine. For under-desk machines, see our guide to <a href="/walking-pad-belt-replacement-cost/" class="text-[#0F62FE] font-medium">walking pad belt replacement cost</a>.
           </p>
           <p>
             <strong>A neglected belt can need replacing in two to three years.</strong> The
@@ -46,7 +46,7 @@ export default {
           <p>
             The useful framing is that belt replacement is normal wear rather than failure, in the
             way tyres are. What is not normal is needing one at year three, and that is always a
-            maintenance story rather than a quality one.
+            maintenance story rather than a quality one. For machines built to keep that story short, see our <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">best low-maintenance treadmills</a>.
           </p>`,
     },
     {
@@ -61,7 +61,7 @@ export default {
           <p>
             <strong>Two: fraying or curling at the edges.</strong> Some edge fuzz is normal over
             years. Actual fraying, or edges that have started to curl upward, means the structure
-            is going.
+            is going. Our guide to <a href="/treadmill-belt-fraying/" class="text-[#0F62FE] font-medium">a treadmill belt fraying or curling at the edges</a> works through what causes it and which fixes apply.
           </p>
           <p>
             <strong>Three: the layers separating.</strong> The running surface lifting away from the

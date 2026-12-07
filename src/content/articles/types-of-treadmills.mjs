@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Types of Treadmills,', 'Explained'],
   standfirst:
@@ -252,7 +252,7 @@ export default {
             descents. It is useful for runners preparing for hilly races and a load on the knees
             and quadriceps for everyone, which is why it is introduced gradually. Our roundup of
             <a href="/best-treadmills-with-decline/" class="text-[#0F62FE] font-medium">treadmills with decline</a>
-            lists machines that genuinely go downhill.
+            lists machines that genuinely go downhill. For the compact end of the market, see our answer to <a href="/do-walking-pads-have-decline/" class="text-[#0F62FE] font-medium">do walking pads have decline</a>.
           </p>`,
     },
     {

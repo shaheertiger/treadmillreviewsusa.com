@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'NordicTrack vs ProForm',
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['NordicTrack vs', 'ProForm'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             <a href="/nordictrack/" class="text-[#0F62FE] font-medium">NordicTrack brand guide</a>
             and
             <a href="/proform-treadmill/" class="text-[#0F62FE] font-medium">ProForm brand guide</a>
-            walk through each current lineup tier by tier if you want the detail.
+            walk through each current lineup tier by tier if you want the detail. If you already own a ProForm and it has stopped responding, our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">resetting a ProForm treadmill</a> walks through the options.
           </p>`,
     },
     {

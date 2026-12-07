@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Treadmill Console', 'Not Working?'],
   standfirst:
@@ -140,7 +140,7 @@ export default {
             are frequently wrong for a given machine. Use the manual, or the manufacturer's support
             pages with your model number. For NordicTrack and its sister brands, our guide on
             <a href="/how-to-reset-nordictrack-treadmill/" class="text-[#0F62FE] font-medium">how to reset a NordicTrack treadmill</a>
-            separates the power cycle from the deeper resets and what each one erases.
+            separates the power cycle from the deeper resets and what each one erases. ProForm owners have a matching guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">how to reset a ProForm treadmill</a>.
           </p>
           <p>
             If the console comes back after a reset and then fails again within a few sessions,
@@ -213,7 +213,7 @@ export default {
           <p>
             Handrail speed and incline buttons are a separate case. They are wired through the
             handrails to the console, and when only those fail while the console buttons work, the
-            fault is in the handrail switch or its wiring rather than the keypad.
+            fault is in the handrail switch or its wiring rather than the keypad. On a ProForm, our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline not working</a> covers the incline side in detail.
           </p>`,
     },
     {
@@ -270,7 +270,7 @@ export default {
             update interrupted by a power cut or a dropped connection can leave the console stuck
             on a logo or in a reboot loop. Manufacturers usually have a recovery procedure for this,
             and it is specific to the platform, so use their support pages rather than improvising.
-            A factory reset may erase stored profiles and settings, so check what it does first.
+            A factory reset may erase stored profiles and settings, so check what it does first. On NordicTrack and ProForm touchscreens, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> guide covers stuck updates and frozen screens.
           </p>
           <p>
             <strong>Connectivity and subscriptions.</strong> Some machines gate features — or, on

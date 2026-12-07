@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'How Much Does a Landice Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-27',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Landice Treadmill Cost?'],
   standfirst:
@@ -166,7 +166,7 @@ export default {
           </p>
           <p>
             The banner did not appear on the club or rehabilitation treadmills, and their prices were unchanged.
-            The home page carried no Black Friday wording, only a note that you can pay with an HSA or FSA.
+            The home page carried no Black Friday wording, only a note that you can pay with an HSA or FSA. For another kind of clinic machine, our breakdown of <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">AlterG treadmill prices</a> covers anti-gravity models.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Is this sale better than the autumn offer?</h3>
           <p>

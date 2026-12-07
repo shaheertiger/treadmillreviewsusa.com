@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill vs. Running Outside',
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.6k',
   h1: ['Treadmill vs.', 'Running Outside'],
   standfirst:
@@ -37,7 +37,7 @@ export default {
             <strong>How much easier?</strong> At easy paces the difference is small enough to
             ignore. At faster paces it grows, because air resistance rises steeply with speed. The
             commonly used correction is to set the treadmill to a 1% incline, which is explained
-            properly below along with its limits.
+            properly below along with its limits. Our guide on <a href="/should-you-run-at-1-percent-incline/" class="text-[#0F62FE] font-medium">running at 1% incline</a> focuses on that one setting.
           </p>
           <p>
             <strong>Is it worse training?</strong> Not in any general sense. Treadmills are better
@@ -95,7 +95,7 @@ export default {
           <p>
             On a treadmill you stay in one place relative to the room, so there is no relative
             wind and no drag. That is the single largest reason the same pace is slightly easier
-            indoors, and it is exactly what the 1% incline is meant to approximate.
+            indoors, and it is exactly what the 1% incline is meant to approximate. For a run-by-run answer, see our guide to <a href="/what-incline-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline to run on a treadmill</a>.
           </p>
           <p>
             Outdoors, wind magnifies this. A headwind adds to the drag; a tailwind reduces it,
@@ -243,7 +243,7 @@ export default {
             The fix is simple: a fan aimed at you, a cool room and a window open where possible.
             Many treadmills have a <a href="/best-treadmills-with-fan/" class="text-[#0F62FE] font-medium" data-autolink>built-in fan</a>, but they are generally weak and positioned
             awkwardly; a standalone fan at chest height does far more. Keep water to hand and
-            treat any dizziness or nausea as a reason to stop.
+            treat any dizziness or nausea as a reason to stop. Our guide to <a href="/nausea-after-treadmill/" class="text-[#0F62FE] font-medium">feeling sick after running on a treadmill</a> explains the usual reasons.
           </p>
           <p>
             If you use heart rate to guide your running, expect indoor readings to drift upward
@@ -319,7 +319,7 @@ export default {
           <p>
             <strong>Uphills</strong> are the treadmill's strength. You can set a precise grade and
             hold it for as long as you like, which is something few runners have access to
-            outdoors. For a hilly race, controlled incline work indoors is genuinely useful.
+            outdoors. For a hilly race, controlled incline work indoors is genuinely useful. To translate an incline session into a flat-ground pace, see our <a href="/treadmill-pace-chart-with-incline/" class="text-[#0F62FE] font-medium">treadmill pace chart with incline</a>.
           </p>
           <p>
             <strong>Downhills</strong> are its weakness. Most home treadmills do not decline at

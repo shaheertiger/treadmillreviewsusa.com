@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-15',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.7k',
   h1: ['Best Treadmill Anti-Vibration Pads', 'and What They Can Really Do'],
   standfirst:
@@ -56,7 +56,7 @@ export default {
             If you are not sure whether you need a mat as well as, or instead of, pads, our guide to
             <a href="/do-you-need-a-treadmill-mat/" class="text-[#0F62FE] font-medium">whether you need a treadmill mat</a>
             covers what a mat does for the floor and the motor. This page is about vibration and
-            noise.
+            noise. For the wider set of noise fixes, see <a href="/how-to-make-a-treadmill-quieter/" class="text-[#0F62FE] font-medium">how to make a treadmill quieter</a>.
           </p>`,
     },
     {

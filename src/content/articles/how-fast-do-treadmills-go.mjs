@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How Fast Do Treadmills Go?',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['How Fast Do', 'Treadmills Go?'],
   standfirst:
@@ -172,7 +172,7 @@ export default {
           <p>
             To convert, multiply mph by about 1.61 to get km/h, or divide km/h by 1.61 to get mph.
             For pace, divide 60 by km/h to get minutes per kilometre: 10 km/h is a six-minute
-            kilometre, and 12 km/h is a five-minute kilometre.
+            kilometre, and 12 km/h is a five-minute kilometre. Our <a href="/treadmill-speed-chart-km-h/" class="text-[#0F62FE] font-medium">treadmill speed chart in km/h</a> converts common settings to pace per kilometre.
           </p>
           <p>
             How you switch units varies by machine. On some it is a console setting; on others it

@@ -1,0 +1,749 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "How Much Does a WELLFIT Treadmill Cost? (2026): $160 to $850";
+const description =
+  "WELLFIT treadmills cost $159.99 to $849.99 on its store on 7 Dec 2026: the TM037 pad $159.99, the TM007 $429.99. Amazon prices, warranty and return fees.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "By Price", item: "https://www.treadmillreviewsusa.com/price/" },
+        { "@type": "ListItem", position: 3, name: "How Much Does a WELLFIT Treadmill Cost?", item: "https://www.treadmillreviewsusa.com/how-much-does-a-wellfit-treadmill-cost/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "How much does a WELLFIT treadmill cost?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On WELLFIT’s US store on 7 December 2026 its treadmills and walking pads cost $159.99 to $849.99. TM037 pads were $159.99, mid-range folding treadmills $239.99 to $449.99 and the 500 lb TM029 Pro, TM007MAX and TM029 FOLD $749.99 to $849.99. Amazon listings ran from $149.98 to $849.99.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much is the WELLFIT TM037?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "$159.99 on WELLFIT’s store on 7 December 2026, against a $399.99 “regular” price, for the standard, Christmas Edition and White Pink versions. Two other pink colours were $169.99 and sold out. On Amazon, similar 10% incline WELLFIT pads were $149.98 to $205.99.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is WELLFIT cheaper on Amazon?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Sometimes. On 7 December 2026 Amazon was $30 to $40 cheaper on the 12% auto-incline pad and $30 cheaper on three 15% treadmill listings, but $100 dearer on the height-adjustable model and on one 15% listing. The 500 lb models cost the same in both places.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What warranty does a WELLFIT treadmill have?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "WELLFIT’s warranty policy gives 1 year on the frame (3 years for the TM029 and TM007) and 180 days on other parts, including the deck. Some Amazon listings claim a 3-year frame and 1-year motor term, so get the term for your order in writing. Three-year plans cost $21.99 to $110 on WELLFIT’s store.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What does it cost to return a WELLFIT treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For store orders, a change-of-mind return must be unused and unopened within 30 days, and WELLFIT deducts 20% of the price for shipping. Cancelling after shipment or refusing delivery also costs 20%; cancelling before shipment costs 5%. Defective machines reported within 30 days with photos or video are returned free.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Are WELLFIT treadmill complaints about price or quality?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "We have not counted complaints, but WELLFIT’s own policies set out the costs buyers most often meet: 180 days of parts cover, a 20% fee on change-of-mind returns and curbside-only delivery. Our WELLFIT TM037 review covers the motor and warranty claims; budget for a warranty plan and buy where the return terms suit you.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is the WELLFIT Christmas sale a real discount?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Not against the “regular” prices, which WELLFIT machines do not sell at. WELLFIT’s 12% pad on Amazon was $284.98 on 24 November and $299.99 on 7 December 2026, so it cost more at Christmas than during Black Friday week.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/how-much-does-a-wellfit-treadmill-cost/";
+const HUB = SECTIONS.find((s) => s.slug === "price");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "how much does a wellfit treadmill cost",
+      "wellfit treadmill price",
+      "wellfit tm037 price",
+      "wellfit walking pad price",
+      "wellfit tm007 price",
+      "wellfit treadmill complaints",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See WELLFIT Prices by Model", link: "#price-table" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/price/">By Price</a>
+        <span aria-hidden="true">›</span>
+        <span>Price Guide</span>
+      </nav>
+      <h1 class="ed-title">How Much Does a WELLFIT Treadmill Cost?</h1>
+      <p class="ed-dek">
+        On WELLFIT’s own US store on 7 December 2026 a WELLFIT treadmill cost $159.99 to $849.99: $159.99 to $169.99 for a TM037 walking pad, $239.99 to $449.99 for the TM015, TM037 Pro, TM032 and TM007, and $749.99 to $849.99 for the 500 lb TM029 Pro, TM007MAX and TM029 FOLD. Amazon listings ran from $149.98 to $849.99 the same day. Here is every model, what the “regular” price really means, and what warranty plans, returns and parts add.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on retailer and maker listings, with prices checked on the dates shown.</span>
+        </div>
+        <a href="#price-table" class="btn-ghost">Prices by Model</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          WELLFIT is an Amazon-first treadmill brand that also runs its own US store, and like most brands of its kind it
+          shows a large “regular” price beside a much smaller sale price on nearly every machine. That makes the honest
+          question not only what a WELLFIT costs, but what it actually sells for, and what you pay if something goes
+          wrong. On 7 December 2026 we read every treadmill and walking pad in WELLFIT’s US store catalogue, its Christmas
+          deals page, its warranty, refund and shipping policies, and its parts and warranty-plan prices, and we looked
+          up WELLFIT’s listings on Amazon through Amazon’s product API the same day. Earlier prices come from our own
+          pages that recorded the same Amazon listings in November. We did not buy or use any of these machines.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#price-table">WELLFIT Treadmill Prices by Model (WELLFIT Store, 7 Dec 2026)</a></li>
+            <li><a href="#by-type">What Each WELLFIT Price Tier Gets You</a></li>
+            <li><a href="#amazon">WELLFIT on Amazon: Prices on 7 December 2026</a></li>
+            <li><a href="#store-vs-amazon">Is WELLFIT Cheaper on Amazon or on Its Own Store?</a></li>
+            <li><a href="#sale">The WELLFIT Christmas Sale: How Much Is It Really Worth?</a></li>
+            <li><a href="#warranty">What WELLFIT’s Warranty Covers, and What a Longer Plan Costs</a></li>
+            <li><a href="#fees">What It Costs to Cancel, Return or Re-Route a WELLFIT Order</a></li>
+            <li><a href="#parts">What WELLFIT Parts and Accessories Cost</a></li>
+            <li><a href="#true-cost">The Real Price of a WELLFIT, With Cover and Extras</a></li>
+            <li><a href="#which-to-buy">Which WELLFIT Is Worth the Money at Each Budget</a></li>
+            <li><a href="#vs-rivals">WELLFIT Prices vs UREVO, Goplus and MERACH</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>A WELLFIT treadmill cost $159.99 to $849.99 on WELLFIT’s US store on 7 December 2026, and most buyers
+            pay about $160 for a TM037 walking pad or $330 to $450 for a folding treadmill with powered incline.</strong> The “regular” prices printed beside them ran from $399.99 to $1,399.99, and no one should treat those as the
+            real price. Our guide to <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">UMAY treadmill prices</a> looks at another budget brand in the same way.
+          </p>
+          <ul>
+            <li><strong>TM037 walking pads:</strong> $159.99 (standard, Christmas Edition and White Pink), with two other
+            pink colours at $169.99 and sold out.</li>
+            <li><strong>Mid-range folding treadmills:</strong> $239.99 for the TM015 with side rails, $329.99 to $339.99 for
+            the 12% auto-incline TM037 Pro, $399.99 for the TM032 and $429.99 to $449.99 for the 15% incline TM007.</li>
+            <li><strong>Heavy-duty 500 lb machines:</strong> $749.99 for the TM029 Pro, $799.99 for the TM007MAX and
+            $849.99 for the TM029 FOLD.</li>
+            <li><strong>On Amazon:</strong> WELLFIT listings ran from $149.98 to $849.99, and identical-looking listings were
+            up to $130 apart.</li>
+            <li><strong>Extras:</strong> a three-year warranty plan costs $21.99 for a TM037 and $99.99 to $110 for the
+            biggest machines; a change-of-mind return costs 20% of the price.</li>
+          </ul>
+          <p>
+            For where WELLFIT sits against every other brand and price tier, see our guide to <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">how much does a treadmill cost</a>. For whether the TM037 itself is any
+            good, and the motor and warranty claims behind it, read our <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium">WELLFIT treadmill reviews</a> page.
+          </p>
+        </div>
+
+        <div id="price-table" class="scroll-mt-24">
+          <h2>WELLFIT Treadmill Prices by Model (WELLFIT Store, 7 Dec 2026)</h2>
+<p>
+            The table lists every treadmill and <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> in WELLFIT’s US store on 7 December 2026, cheapest first, with
+            the sale price, the crossed-out “regular” price and the headline figures WELLFIT gives for each model on its
+            product and model-comparison pages. Prices are before tax and before any code at checkout. Every machine
+            listed was in stock except two TM037 Pink colours.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Store price</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">“Regular” price</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Headline figures (WELLFIT)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 (best seller)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$159.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad with fold-up bar, 0–5% manual incline, 0.6–6.2 mph, 320 lb, 43.45 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 Christmas Edition</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$159.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same pad with 0–10% incline, gift packaging and free gifts</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 Pink</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$159.99 (White Pink); $169.99 (Pink, Black Pink, sold out)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–10% incline, up to 6.2 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM015</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$239.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Side rails, 16 x 40 in. belt, 1–7.6 mph, manual 0, 3 or 6% incline, 350 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$329.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–12% auto incline, 16 x 40 in., side handrails, 375 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 Pro with Bosch motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$339.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$519.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">As TM037 Pro, with a Bosch motor</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM032</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Height-adjustable handrail, 0–10% auto incline, 17 x 44 in., up to 8.6 mph, 400 lb, Bosch motor</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM007</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$429.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15% auto incline, 18 x 43 in., 1.0–8.7 mph, 400 lb, 92.62 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM007 (2026 listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$449.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15% auto incline, 1.0–8.8 mph, 4.0 HP, 400 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM029 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$749.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in., 0–15% auto incline, 4.5 HP, 500 lb, Bosch motor</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM007MAX</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18.1 x 48 in., 15% auto incline, up to 10 mph, 500 lb, adjustable height, Bosch motor</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM029 FOLD</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$849.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 50 in., 0–15% auto incline, 1–10 mph, 500 lb, hydraulic fold</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things stand out. First, the store sells two TM007 listings: the older one at $429.99 and a “[2026]” one at
+            $449.99 with near-identical figures (15% incline, 400 lb, 8.7 or 8.8 mph). Nothing on either page explains the
+            $20 difference, so compare the two pages yourself before paying more. Second, the Bosch-motor TM037
+            Pro costs only $10 more than the standard TM037 Pro; WELLFIT’s pages name the Bosch motor as the difference but
+            give no <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium" data-autolink>continuous horsepower</a> for either, so the $10 buys a named motor maker rather than a stated power figure.
+          </p>
+          <p>
+            WELLFIT’s own figures are claims, not measurements. Our <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium">WELLFIT TM037 review</a> explains why the TM037’s “3HP brushless” motor and its weight limit deserve caution, and the same reading applies
+            to the peak horsepower printed on the bigger machines. WELLFIT’s own listings do not even agree on the TM037’s
+            capacity: the store says 320 lb, while several WELLFIT Amazon listings for a similar pad say 350 lb.
+          </p>
+        </div>
+
+        <div id="by-type" class="scroll-mt-24">
+          <h2>What Each WELLFIT Price Tier Gets You</h2>
+<p>
+            WELLFIT’s range falls into three clear price bands, and the jump between them buys specific things rather than
+            general “quality”. Reading the store’s figures side by side:
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">About $160: the TM037 walking pad</h3>
+          <p>
+            Every TM037 version costs $159.99 in its in-stock colour. What you get is a low, light walking pad with a
+            fold-up handlebar, a 0.6 to 6.2 mph speed range, and either a 5% or a 10% manual incline depending on the
+            version. The standard TM037 lists 0–5%; the Christmas Edition and the Pink list 0–10%, at the same price. If you
+            are buying a TM037 at all, the 10% versions give you more incline for the same money. WELLFIT’s
+            model-comparison page gives the running area as 16.2 by 37 inches, which is a walking length: fine for desk
+            walking and short brisk walks, short for jogging. Our <a href="/how-much-does-a-walking-pad-cost/" class="text-[#0F62FE] font-medium">walking pad cost guide</a> shows that $160 sits at the low end of what pads from any brand cost.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">$240 to $450: rails, auto incline and a longer belt</h3>
+          <p>
+            The TM015 at $239.99 is the cheapest WELLFIT with side rails, but its incline is manual (0, 3 or 6%). The TM037
+            Pro at $329.99 adds a powered 0–12% incline you can change while walking and a 40-inch belt. The TM032 at $399.99
+            adds a 44-inch belt, a top speed of 8.6 mph and a handrail that WELLFIT says adjusts through five heights. The
+            TM007 at $429.99 is the first WELLFIT with an 18-inch-wide belt and a 15% incline, and at 92.62 lb it is a real
+            folding treadmill rather than a pad. This is the band most people should shop in if they want to walk on an
+            incline or jog. Our <a href="/best-treadmills-under-500/" class="text-[#0F62FE] font-medium">best treadmills under $500</a> compares this tier across
+            brands.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">$750 to $850: 500 lb ratings and long decks</h3>
+          <p>
+            The TM029 Pro ($749.99), TM007MAX ($799.99) and TM029 FOLD ($849.99) all carry a 500 lb rating. The TM029 Pro has
+            the longest belt WELLFIT sells, 20 by 55 inches; the FOLD trades 5 inches of length for a hydraulic fold; the
+            TM007MAX has an 18.1 by 48-inch belt and a height-adjustable frame. WELLFIT’s comparison page points tall and
+            heavier users to the two TM029 models. At this price you are close to entry-level machines from established
+            brands with longer warranties, so read the warranty section below before deciding, and compare with our <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy duty treadmill cost guide</a>.
+          </p>
+        </div>
+
+        <div id="amazon" class="scroll-mt-24">
+          <h2>WELLFIT on Amazon: Prices on 7 December 2026</h2>
+<p>
+            WELLFIT sells most of its range on Amazon too, usually under long descriptive titles rather than model numbers.
+            These are the WELLFIT listings Amazon’s product API returned on 7 December 2026, with the closest store model
+            judged from the belt, incline and capacity in each listing’s bullets. Where nothing in the store matched, we say
+            so.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon listing (in short)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Key figures in the listing</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon price</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Closest store model</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad with incline and handle bar (B0H6RJWDRC)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% manual incline, 16 x 36 in., 350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$149.98</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 10% versions, $159.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding treadmill, walking pad with incline (B0FSSKSL9L)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% manual incline, 0.6–6.2 mph, 350 lb, 1-year warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$149.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 10% versions, $159.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pink walking pad, 10% incline (B0DDKHWLLN)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% manual incline, 350 lb, 42.2 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$199.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 Pink, $159.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding treadmill, walking pad with incline (B0G3W39ZMG)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 x 16 in. belt, 3-year frame and 1-year motor/parts claim</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$205.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037, $159.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad, 12% auto incline (B0H6WZD58J)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–12% auto, 40 x 16 in., 0.6–7.6 mph, 375 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 Pro, $329.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Auto incline walking pad, Bosch (B0H6ZZL44M)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12% auto, 40 x 16 in., 375 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 Pro with Bosch, $339.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% auto incline treadmills (B0F2N2WBJ3, B0H6RLDLTG, B0FS6CNTCD)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15% auto, 18 x 43 in., 400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99 each</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM007, $429.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heavy duty auto incline foldable, 400 lb (B0FKSLN7JN)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15% auto, 18 x 43 in., 400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$529.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM007, $429.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 level incline heavy duty (B0DHV7RDF4)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–5% manual, 45 x 20 in., 1–10 mph, 450 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$449.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No store match</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Foldable auto incline, adjustable height (B0FT7LK9DP)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–10% auto, 44 x 17 in., 400 lb, handrail 30.5–41 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM032, $399.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Auto incline, 15% heavy duty (B0DWZSKTRG)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15% auto, 55 x 20 in., 500 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$749.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM029 Pro, $749.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% auto incline foldable heavy duty (B0H7BM92LK)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15% auto, 50 x 20 in., 500 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$849.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM029 FOLD, $849.99</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The striking row is the 15% treadmill. Three Amazon listings with the same belt, incline and capacity cost
+            $399.99, and a fourth cost $529.99. Our <a href="/best-treadmills-under-500/" class="text-[#0F62FE] font-medium">under-$500 roundup</a> recorded that
+            $529.99 listing at about $400 on 6 November 2026, so the same machine can move $130 in a month while a
+            near-twin listing stays put. If you are buying a WELLFIT 15% treadmill on Amazon, search for all of its listings
+            and compare the bullets before paying the higher one.
+          </p>
+        </div>
+
+        <div id="store-vs-amazon" class="scroll-mt-24">
+          <h2>Is WELLFIT Cheaper on Amazon or on Its Own Store?</h2>
+<p>
+            Neither is always cheaper, and on 7 December 2026 the answer flipped by model:
+          </p>
+          <ul>
+            <li><strong>Walking pads:</strong> Amazon was about $10 cheaper for a 10% incline pad ($149.98 or $149.99 against
+            $159.99), but the Pink pad was $40 more on Amazon ($199.99) and the listing our TM037 review tracks was $205.99.</li>
+            <li><strong>12% auto-incline pads:</strong> Amazon was $30 to $40 cheaper ($299.99 against $329.99 and $339.99).</li>
+            <li><strong>15% treadmills:</strong> Amazon was $30 cheaper on three listings and $100 dearer on a fourth.</li>
+            <li><strong>Height-adjustable model:</strong> the store was $100 cheaper ($399.99 against $499.99).</li>
+            <li><strong>500 lb models:</strong> the same price in both places ($749.99 and $849.99).</li>
+          </ul>
+          <p>
+            Price is only half of it. WELLFIT’s refund policy covers products bought on its own website and tells Amazon
+            buyers to follow the seller’s own return policy, so an Amazon purchase is returned under Amazon’s terms, not
+            WELLFIT’s 20% fees described below. For a cheap pad where you want an easy way out, that can be worth a few
+            dollars. For warranty claims, WELLFIT says Amazon buyers should email support@uswellfit.com rather than the store
+            address. Our guide to <a href="/buying-a-treadmill-on-amazon/" class="text-[#0F62FE] font-medium">buying a treadmill on Amazon</a> covers what Amazon’s
+            own return terms mean for a heavy box, and our <a href="/treadmill-return-policies/" class="text-[#0F62FE] font-medium">treadmill return policies</a> page compares brands.
+          </p>
+          <p>
+            Two store-only things can tip it the other way: WELLFIT’s store offers Klarna, Affirm and Afterpay at checkout
+            (its financing page advertises 0% APR on four instalments with Klarna and Afterpay), and the Christmas deals page
+            advertises a 30-day price guarantee. Our <a href="/treadmill-financing/" class="text-[#0F62FE] font-medium">treadmill financing guide</a> explains when
+            paying in instalments costs more than it looks.
+          </p>
+        </div>
+
+        <div id="sale" class="scroll-mt-24">
+          <h2>The WELLFIT Christmas Sale: How Much Is It Really Worth?</h2>
+<p>
+            WELLFIT’s deals page on 7 December 2026 carried a “Christmas Sale Event” banner promising “up to $600 off”, a
+            “30-day price guarantee” and “1-3 years warranty promise”. The crossed-out prices make every machine look 33% to
+            62% off. Those percentages are measured against WELLFIT’s “regular” prices, which we have never seen a WELLFIT
+            machine sell for, so they say nothing about whether today is a good day to buy.
+          </p>
+          <p>
+            The deals page also showed lower figures than the product pages for several machines on the same day:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Product page</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Deals page tile</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Gap</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$159.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$149 and $159 (two tiles)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to $11</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM015</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$239.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$239</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$329.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$31</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM032</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM007</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$429.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$379 and $399 (two tiles)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to $51</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM029 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$749.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$699</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$51</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM029 FOLD</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$849.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$51</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The page did not say whether those lower figures need a code, apply at checkout or are out of date, so treat the
+            product-page price as what you will pay unless the basket shows otherwise. If you are buying a TM037 Pro, TM007
+            or TM029, it is worth adding it to the basket and checking whether the $299, $379 or $699 figure appears before
+            you pay.
+          </p>
+          <p>
+            Our own records give a better yardstick than the crossed-out price. WELLFIT’s 12% auto-incline pad on Amazon
+            (B0H6WZD58J) was $284.98 on 24 November 2026, during Black Friday week, and $299.99 on 3 December and again on 7
+            December. So the Christmas price on that pad is $15 higher than Black Friday’s, not lower. Our <a href="/christmas-treadmill-deals/" class="text-[#0F62FE] font-medium">Christmas treadmill deals</a> page tracks which machines are actually at a fair
+            price this month.
+          </p>
+        </div>
+
+        <div id="warranty" class="scroll-mt-24">
+          <h2>What WELLFIT’s Warranty Covers, and What a Longer Plan Costs</h2>
+<p>
+            The warranty is where WELLFIT’s marketing and its policy diverge most, and it decides what a fault costs you. On 7
+            December 2026:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it says</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty policy page</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Structural frame 1 year (3 years for TM029, TM007, TM024 and TM033); other parts and components 180 days; the running deck counts as “other parts”</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Store banners</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“12-36 Month Free Warranty” and, on the deals page, “1-3 Years Warranty Promise”</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon TM037-type and 15% listings</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“3-year frame”, “1-year motor or parts”, “lifetime tech support” and a “24-month satisfaction” line</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon 10% pad listing (B0FSSKSL9L)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“1-year comprehensive warranty”</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The policy page is the document a claim is judged against, and on its plain wording most WELLFIT machines have
+            one year on the frame and 180 days on everything else, including the motor, belt and electronics. Its exclusions
+            also list normal wear on belts, grips, cords and foot pads, noise from normal use, commercial use, and electrical
+            damage from not using a dedicated 16–20 A circuit. If an Amazon listing promises more, screenshot it on the day
+            you buy and ask WELLFIT to confirm in writing which term applies to your order.
+          </p>
+          <p>
+            WELLFIT sells longer cover as an “Extended Warranty Plan” on its store. Prices on 7 December 2026:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">1 year</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">2 years</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">3 years</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">3 years as % of price</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 (any version)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$12.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$18.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$21.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM015</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$18.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$26.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$31.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$23.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$34.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$40.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM032</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$26.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$39.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$47.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM007</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$33.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$48.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$57.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM029 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$57.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$84.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$99.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM007MAX</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$57.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$84.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$99.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM029 FOLD</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$63.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$90.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$110.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13%</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The plan page lists prices only; it does not set out on the page what the plan covers or who administers it, so
+            ask before paying. With parts cover of just 180 days as standard, a plan matters more on a WELLFIT than on a
+            brand that already gives years of motor cover. On a $160 TM037, $21.99 for three years is a small price for two and a half more years than
+            the standard parts cover; on a $750 TM029 Pro, $99.99 is a sensible hedge if the terms
+            cover the motor. Our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> explains what to look for in
+            the small print, and our <a href="/best-treadmills-with-long-warranty/" class="text-[#0F62FE] font-medium">treadmills with long warranties</a> list
+            shows what the same money buys with motor cover included.
+          </p>
+        </div>
+
+        <div id="fees" class="scroll-mt-24">
+          <h2>What It Costs to Cancel, Return or Re-Route a WELLFIT Order</h2>
+<p>
+            Bing’s searches for this brand are dominated by “WELLFIT treadmill complaints” and “reviews and complaints”, and
+            the most expensive surprises in WELLFIT’s own policies are its fees. For orders placed on WELLFIT’s store, its
+            refund policy on 7 December 2026 set these charges:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Situation</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">WELLFIT’s charge</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">On a TM037 ($159.99)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">On a TM007 ($429.99)</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cancel before it ships</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5% processing fee</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$8.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$21.50</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cancel after it ships, or refuse delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20% shipping charge per machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$32.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$86.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Return unused, unopened, within 30 days (change of mind)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20% shipping fee deducted</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$32.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$86.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Change the delivery address</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$20 per item</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$20</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$20</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Defective on arrival, within 30 days</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free return or exchange with photo or video proof; shipping fee not refunded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Defective after 30 days</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No return; exchange or partial refund</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The change-of-mind return needs the box unopened as well as unused, so in practice a WELLFIT bought from the
+            store cannot be tried and then sent back for a full refund; once you have opened it, you are relying on it
+            arriving defective. The policy also says a return sent without WELLFIT’s own label will be refused, that sale
+            items and giveaways are not returnable, and that a warranty is voided once a full refund is issued. These are the
+            terms most likely to surprise a buyer, and they are why the Amazon
+            listing can be the better buy even at a slightly higher price.
+          </p>
+          <p>
+            Delivery itself is free on economy shipping to the 48 contiguous states, with 1–2 business days of processing and
+            1–5 days in transit per WELLFIT’s shipping page. It is curbside only: WELLFIT says it cannot deliver to upper
+            floors, which matters for a 92.62 lb TM007 or a TM029 Pro that WELLFIT lists at 127.16 lb. Its
+            shipping page also warns of holiday delays from December to January, so a Christmas gift ordered in the last two
+            weeks of December may not arrive in time. The checkout also offers an optional “Shipping Protection” add-on,
+            priced separately.
+          </p>
+        </div>
+
+        <div id="parts" class="scroll-mt-24">
+          <h2>What WELLFIT Parts and Accessories Cost</h2>
+<p>
+            A <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>cheap treadmill</a> is often let down by a small part first. WELLFIT’s store priced these on 7 December 2026:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Part or accessory</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">WELLFIT store</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Notes</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Remote control</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$34.99 (was $39.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037, TM037 Pro, TM032, TM037 Pink and others on request</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Safety key</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$29.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every model, one price</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power cord</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$34.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fixed or detachable</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13 ft extension power cord</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$39.99 (was $49.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT’s warranty page asks for a dedicated, grounded circuit</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lubricant oil</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$24.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The main running cost</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% incline foot pads</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$24.99 (was $29.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Replacement feet for the manual-incline pads</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad mat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$39.99 (was $49.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Foldable PVC</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill mat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$59.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Higher-density PVC</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The safety key is the one to note. At $29.99 it costs nearly a fifth of a TM037, and WELLFIT’s refund policy says
+            items sold as “Replacement Parts” are non-returnable and carry no warranty, so order the right one. Most WELLFIT
+            pads are run mainly from the remote or app when the bar is folded, so a lost remote is a real $35 cost too. Keep
+            both somewhere fixed. Our <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium">safety key guide</a> covers what to try before
+            buying a new one, and our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> page lists WELLFIT’s error codes and the fixes it publishes, which can save a part order.
+          </p>
+          <p>
+            On the mat, our page on whether <a href="/do-you-need-a-treadmill-mat/" class="text-[#0F62FE] font-medium">you need a treadmill mat</a> explains when a
+            mat earns its price; any dense mat of the right size does the job, not only WELLFIT’s.
+          </p>
+        </div>
+
+        <div id="true-cost" class="scroll-mt-24">
+          <h2>The Real Price of a WELLFIT, With Cover and Extras</h2>
+<p>
+            Putting the store prices together, this is what a sensibly equipped WELLFIT cost on 7 December 2026 if you add
+            WELLFIT’s three-year plan, one of its mats and a bottle of its lubricant:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Machine</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">3-year plan</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Mat</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Lubricant</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Total</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$159.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$21.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$39.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$24.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$246.96</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM037 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$329.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$40.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$39.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$24.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$435.96</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM007</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$429.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$57.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$59.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$24.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$572.96</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM029 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$749.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$99.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$59.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$24.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$934.96</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Before tax, that is about $250 for a covered TM037, about $440 for a TM037 Pro, about $575 for a TM007 and about
+            $935 for a TM029 Pro. You can skip the mat or buy a cheaper one, and the lubricant can wait until the manual calls for it, so the machine
+            plus the plan is the minimum to budget: $181.98, $370.98, $487.98 and $849.98 respectively.
+          </p>
+          <p>
+            The comparison that matters is the last row. At about $935 fully equipped, a TM029 Pro is in the same range as
+            entry machines from brands whose standard warranties already include years of motor cover. If the 500 lb rating
+            and the 55-inch belt are what you need, WELLFIT is one of the few ways to get both under $1,000; if they are not,
+            spend the same money on a machine with longer standard cover. Our <a href="/best-treadmills-for-heavy-people/" class="text-[#0F62FE] font-medium">treadmills for heavy people</a> guide compares the options.
+          </p>
+        </div>
+
+        <div id="which-to-buy" class="scroll-mt-24">
+          <h2>Which WELLFIT Is Worth the Money at Each Budget</h2>
+<ul>
+            <li><strong>About $150 to $160:</strong> a 10% incline TM037 (Christmas Edition or Pink on the store at $159.99,
+            or a 10% listing on Amazon at $149.98 to $149.99). For light desk walking only; pick the Amazon listing if you
+            want Amazon’s return terms.</li>
+            <li><strong>About $240:</strong> the TM015 if you want side rails on a budget and can live with a manual 0, 3 or
+            6% incline.</li>
+            <li><strong>About $300 to $340:</strong> the 12% auto-incline TM037 Pro type. Amazon’s $299.99 listings were $30
+            to $40 below the store on 7 December.</li>
+            <li><strong>About $400:</strong> a 15% treadmill on Amazon at $399.99 (18 by 43-inch belt, 400 lb), or the TM032
+            on the store at $399.99 if you want a 44-inch belt and adjustable handrail. Do not pay $499.99 for the
+            adjustable-height model on Amazon when the store has it for $100 less.</li>
+            <li><strong>About $750 to $850:</strong> the TM029 Pro for the 55-inch belt or the TM029 FOLD for the hydraulic
+            fold; both were the same price on Amazon and the store.</li>
+          </ul>
+          <p>
+            If you want a pad that folds flat for running as well as walking, our <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium">best cheap walking pads</a> and <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with incline</a> roundups put the WELLFIT pads next to
+            their rivals, and our guide to <a href="/how-long-do-walking-pads-last/" class="text-[#0F62FE] font-medium">how long walking pads last</a> sets fair
+            expectations for a $160 machine.
+          </p>
+        </div>
+
+        <div id="vs-rivals" class="scroll-mt-24">
+          <h2>WELLFIT Prices vs UREVO, Goplus and MERACH</h2>
+<p>
+            WELLFIT competes with the other Amazon pad and folding-treadmill brands on price. Using the most recent prices
+            our own pages recorded for each:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Machine</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price (source, date)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Key difference</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT 10% incline pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$149.99 (Amazon, 7 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% manual incline, 350 lb per the listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Goplus flat walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$139.99 (Amazon, 4 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Flat, no incline</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UREVO Strol 2E Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$171.99 (UREVO store, 27 Nov 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12% manual incline, 300 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MERACH W50</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$256.49 (Amazon, 27 Nov 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12% auto incline, 400 lb, 4 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT 12% auto-incline pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99 (Amazon, 7 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12% auto incline, 375 lb, 7.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UREVO CyberPad for Office</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$349.25 (Amazon, 27 Nov 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14% auto incline</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            WELLFIT’s pads are priced in the same band as UREVO’s and Goplus’s, a little above the flat Goplus and a little
+            below UREVO’s 12% manual pad. Its auto-incline pad sits about $40 above MERACH’s W50 but lists a higher top speed.
+            Where WELLFIT stands apart is the $400 to $850 band, where few of these brands sell 400 to 500 lb folding
+            treadmills with 15% incline. The weak point against UREVO is cover: UREVO offers 18 months if you register in its
+            app, while WELLFIT’s policy gives 180 days on parts. Our <a href="/how-much-does-a-urevo-walking-pad-cost/" class="text-[#0F62FE] font-medium">UREVO walking pad cost</a>, <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">Goplus treadmill cost</a> and <a href="/how-much-does-a-merach-treadmill-cost/" class="text-[#0F62FE] font-medium">MERACH treadmill cost</a> guides have the full model lists.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Where People Go Wrong When Pricing a WELLFIT Treadmill</h2>
+          <p>WELLFIT machines are cheap, which makes the fees, the cover and the duplicate listings matter more.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Treating the “regular” price as the saving</h3>
+              <p>A TM037 shows $240 off a $399.99 “regular” price, but $159.99 is simply what it sells for. Compare against the last real price you saw, not the crossed-out one.</p>
+            </li>
+            <li>
+              <h3>Paying for the dearest duplicate listing</h3>
+              <p>WELLFIT’s 15% treadmill was $399.99 on three Amazon listings and $529.99 on a fourth on 7 December. Search every listing and match the belt, incline and capacity before buying.</p>
+            </li>
+            <li>
+              <h3>Opening the box before deciding</h3>
+              <p>WELLFIT’s store only accepts change-of-mind returns unused and unopened, minus 20%. If you are unsure, buy where returns are easier, or be certain before you cut the tape.</p>
+            </li>
+            <li>
+              <h3>Assuming the motor is covered for years</h3>
+              <p>WELLFIT’s policy gives 180 days on parts other than the frame. Add a plan ($21.99 for three years on a TM037) or keep the listing screenshot if it promised more.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The bottom line</h2>
+          <p>
+            <strong class="text-white">A WELLFIT treadmill costs $159.99 to $849.99 on its store, and most buyers pay about $160 or $330 to $450.</strong> On 7 December 2026 the TM037 pad was $159.99, the TM037 Pro $329.99, the TM007 $429.99 and the 500 lb TM029 Pro
+            $749.99, while Amazon had 10% pads from $149.98 and 15% treadmills at $399.99.
+          </p>
+          <p>
+            <strong class="text-white">Ignore the “regular” price and budget for cover and fees.</strong> WELLFIT’s policy gives
+            180 days on parts, a three-year plan costs about 12% to 14% of the machine, and a change-of-mind return from its
+            store costs 20%. Compare every listing before you buy, and read our <a href="/wellfit-tm037-treadmill/" class="text-[#5AA9FF] font-bold no-underline">WELLFIT review</a> for what the machines’ claims are worth.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/how-much-does-a-treadmill-cost/">How Much Does a Treadmill Cost?</a></li>
+            <li><a href="/wellfit-tm037-treadmill/">WELLFIT TM037 Review</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>How much does a WELLFIT treadmill cost?</h3></summary>
+            <p class="faq-a">
+              On WELLFIT’s US store on 7 December 2026 its treadmills and walking pads cost $159.99 to $849.99. TM037 pads were $159.99, mid-range folding treadmills $239.99 to $449.99 and the 500 lb TM029 Pro, TM007MAX and TM029 FOLD $749.99 to $849.99. Amazon listings ran from $149.98 to $849.99.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much is the WELLFIT TM037?</h3></summary>
+            <p class="faq-a">
+              $159.99 on WELLFIT’s store on 7 December 2026, against a $399.99 “regular” price, for the standard, Christmas Edition and White Pink versions. Two other pink colours were $169.99 and sold out. On Amazon, similar 10% incline WELLFIT pads were $149.98 to $205.99.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is WELLFIT cheaper on Amazon?</h3></summary>
+            <p class="faq-a">
+              Sometimes. On 7 December 2026 Amazon was $30 to $40 cheaper on the 12% auto-incline pad and $30 cheaper on three 15% treadmill listings, but $100 dearer on the height-adjustable model and on one 15% listing. The 500 lb models cost the same in both places.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What warranty does a WELLFIT treadmill have?</h3></summary>
+            <p class="faq-a">
+              WELLFIT’s warranty policy gives 1 year on the frame (3 years for the TM029 and TM007) and 180 days on other parts, including the deck. Some Amazon listings claim a 3-year frame and 1-year motor term, so get the term for your order in writing. Three-year plans cost $21.99 to $110 on WELLFIT’s store.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What does it cost to return a WELLFIT treadmill?</h3></summary>
+            <p class="faq-a">
+              For store orders, a change-of-mind return must be unused and unopened within 30 days, and WELLFIT deducts 20% of the price for shipping. Cancelling after shipment or refusing delivery also costs 20%; cancelling before shipment costs 5%. Defective machines reported within 30 days with photos or video are returned free.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Are WELLFIT treadmill complaints about price or quality?</h3></summary>
+            <p class="faq-a">
+              We have not counted complaints, but WELLFIT’s own policies set out the costs buyers most often meet: 180 days of parts cover, a 20% fee on change-of-mind returns and curbside-only delivery. Our WELLFIT TM037 review covers the motor and warranty claims; budget for a warranty plan and buy where the return terms suit you.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is the WELLFIT Christmas sale a real discount?</h3></summary>
+            <p class="faq-a">
+              Not against the “regular” prices, which WELLFIT machines do not sell at. WELLFIT’s 12% pad on Amazon was $284.98 on 24 November and $299.99 on 7 December 2026, so it cost more at Christmas than during Black Friday week.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in By Price">
+          <h2 class="section-title">More in By Price</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/price/" class="btn-ghost">See all By Price</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related WELLFIT and Price Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/how-much-does-a-treadmill-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a Treadmill Cost?</div>
+            <p class="c-blurb">Every type and price tier, from walking pads to gym machines.</p>
+          </a>
+          <a href="/wellfit-tm037-treadmill/" class="card">
+            <div class="c-kicker">Review</div>
+            <div class="c-title">WELLFIT TM037 Review</div>
+            <p class="c-blurb">Is WELLFIT legit, and the motor and warranty claims checked.</p>
+          </a>
+          <a href="/wellfit-walking-pad-troubleshooting/" class="card">
+            <div class="c-kicker">Fix</div>
+            <div class="c-title">WELLFIT Walking Pad Troubleshooting</div>
+            <p class="c-blurb">Error codes and fixes from WELLFIT’s own support pages.</p>
+          </a>
+          <a href="/how-much-does-a-walking-pad-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a Walking Pad Cost?</div>
+            <p class="c-blurb">Pad prices by type across every brand.</p>
+          </a>
+          <a href="/how-much-does-a-urevo-walking-pad-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a UREVO Walking Pad Cost?</div>
+            <p class="c-blurb">WELLFIT’s closest rival, model by model.</p>
+          </a>
+          <a href="/christmas-treadmill-deals/" class="card">
+            <div class="c-kicker">Deals</div>
+            <div class="c-title">Christmas Treadmill Deals</div>
+            <p class="c-blurb">The machines at a fair price this month.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

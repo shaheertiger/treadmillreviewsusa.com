@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['Best Sole Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -269,7 +269,7 @@ export default {
             <strong>LED consoles on the F50, F63 and F65.</strong> The 2026 versions use a white LED
             display, with dial-style speed and incline controls on the F50 and F63. You bring your
             own device for video or apps. Nothing here ages the way a touchscreen does,
-            and nothing stops working when a membership lapses, because there is none.
+            and nothing stops working when a membership lapses, because there is none. Our answer to <a href="/does-sole-treadmill-require-a-subscription/" class="text-[#0F62FE] font-medium">whether a Sole treadmill requires a subscription</a> goes through the range model by model.
           </p>
           <p>
             <strong>Touchscreens on the F80, F83 and F85.</strong> These add a 10.1-inch or

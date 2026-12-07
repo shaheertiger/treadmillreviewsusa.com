@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-25',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Treadmill Motor Replacement Cost:', 'Parts, Labor and Whether It Pays'],
   standfirst: `For most home treadmills the drive motor itself costs roughly $130 to $550, and a technician's visit adds about $185 to $270 on the published rates we found, so a fitted motor usually lands somewhere around $320 to $820. Before you pay anything, check the warranty: many brands cover the motor for life.`,
@@ -41,7 +41,7 @@ export default {
       html: `          <p>
             <strong>Replacing a home treadmill's drive motor typically costs about $130 to $550 for the part
             and roughly $320 to $820 with a technician, but a lifetime motor warranty may cover the part
-            entirely, so check that before anything else.</strong>
+            entirely, so check that before anything else.</strong> Our guide on <a href="/how-to-tell-if-treadmill-motor-is-bad/" class="text-[#0F62FE] font-medium">how to tell if a treadmill motor is bad</a> walks through those checks.
           </p>
           <ul>
             <li><strong>NordicTrack and ProForm motors</strong> (iFIT machines) were the cheapest to buy:
@@ -306,7 +306,7 @@ export default {
             listings we read advise checking the motor control board before buying a motor, because an
             incompatible or faulty board can stop a new motor working or damage it. The reverse is also true:
             a motor dragging a dry belt for months can overheat a board. If both are suspect, have them tested
-            together rather than replacing one and hoping.
+            together rather than replacing one and hoping. Our guide to the <a href="/treadmill-motor-control-board/" class="text-[#0F62FE] font-medium">motor control board</a> lists the symptoms that point to the board rather than the motor.
           </p>`,
     },
     {
@@ -337,7 +337,7 @@ export default {
             while the old one is off if it is glazed or cracked; our
             <a href="/treadmill-drive-belt/" class="text-[#0F62FE] font-medium">treadmill drive belt</a>
             guide shows how to tell. If the deck is dry or the walking belt is worn, fix that too, or the new
-            motor will work against the same friction that may have killed the old one.
+            motor will work against the same friction that may have killed the old one. If the drive belt is the part to replace, see <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill drive belt replacement cost</a>.
           </p>`,
     },
     {

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'LIVESTRONG Treadmill',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['LIVESTRONG Treadmill:', 'The LS10.0T, Parts and Used Value'],
   standfirst:
@@ -36,7 +36,7 @@ export default {
             <strong>No — not new in the US. LIVESTRONG treadmills were made by Johnson Health Tech
             under a licence that began in 2009, and Johnson no longer sells exercise equipment under
             the LIVESTRONG name.</strong> The LS10.0T, the mid-range model in the line, is now a used
-            machine: there is no manufacturer stock, and any original warranty has long expired.
+            machine: there is no manufacturer stock, and any original warranty has long expired. For fixes you can make yourself, see our <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill troubleshooting</a> guide.
           </p>
           <p>
             That does not make a LIVESTRONG treadmill a bad machine to own. Johnson's own owner's
@@ -422,6 +422,18 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'LIVESTRONG Treadmill Troubleshooting: LUBE, E1, Belt, Incline',
+      blurb: 'LIVESTRONG treadmill stuck on LUBE? Lubricate, then hold STOP and SPEED + for 5 seconds.',
+      url: '/livestrong-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Review',
+      title: 'LiveStrong LS10.0T Treadmill',
+      blurb: 'The LiveStrong LS10.0T has a 2.75 CHP motor, a 325 lb limit and folds to 35 x 43 in.',
+      url: '/livestrong-ls10-0t-treadmill/',
+    },
     {
       kicker: 'Brand Roundup',
       title: 'Best Horizon Treadmills',

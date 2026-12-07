@@ -5,10 +5,10 @@ export default {
     'The Sole F89 was Sole’s 21.5-inch touchscreen folding treadmill. What its specs were, why it is no longer on Sole’s US store, and what to buy or check now.',
   crumbLabel: 'Sole F89 Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.7k',
   h1: ['Sole F89', 'Treadmill Review'],
   standfirst:
@@ -66,7 +66,7 @@ export default {
             well-specified machine: a 22 by 60-inch deck, a 4.0 HP motor, 12 mph, incline and
             decline, a 375 lb user rating and a 21.5-inch touchscreen that needed no subscription.
             Independent reviewers who used it describe it as solid and stable. Nothing we found
-            suggests it was a bad treadmill.
+            suggests it was a bad treadmill. For the current models, see our check of <a href="/does-sole-treadmill-require-a-subscription/" class="text-[#0F62FE] font-medium">whether Sole treadmills require a subscription</a>.
           </p>
           <p>
             What changed is availability. Sole's US store now lists eight treadmills — the F50,

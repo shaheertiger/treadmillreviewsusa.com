@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Redliro Under Desk Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.7k',
   h1: ['Redliro Under Desk Treadmill', 'Review: Read the Listing'],
   standfirst:
@@ -163,7 +163,7 @@ export default {
             under 2 mph while typing, because accuracy and concentration fall away as pace rises. Our
             guide to whether you
             <a href="/can-you-run-on-a-walking-pad/" class="text-[#0F62FE] font-medium">can run on a walking pad</a>
-            explains why a short, narrow belt is the real limit rather than the motor.
+            explains why a short, narrow belt is the real limit rather than the motor. If this is your first pad, read <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The older 2-in-1 is a different machine</h3>
           <p>
@@ -315,7 +315,7 @@ export default {
       html: `          <p>
             Most people buy a Redliro pad to walk slowly while working. That use is gentle on the legs
             and demanding on a small machine, because hours of continuous low-speed running produce
-            more heat and belt wear than a short brisk session.
+            more heat and belt wear than a short brisk session. Our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a> covers how to plan those hours.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Desk height</h3>
           <p>

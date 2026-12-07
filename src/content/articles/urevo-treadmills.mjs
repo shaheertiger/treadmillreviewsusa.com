@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-20',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['UREVO Treadmills:', 'A Buyer’s Guide to the Range'],
   standfirst:
@@ -571,7 +571,7 @@ export default {
             47.6-inch walking area for about $300. Against DeerRun’s similar Q2 Urban, the E1L’s advantage is
             figures that could be checked; our
             <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium">Deer Run treadmill guide</a>
-            sets the two side by side.
+            sets the two side by side. For price alone, see <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">how much a DeerRun walking pad costs</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Walking with incline</h3>
           <p>

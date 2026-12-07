@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Are Walking Pads', 'Worth It?'],
   standfirst:
@@ -77,7 +77,7 @@ export default {
             walking, without asking you to find extra time in the day. It is also its limit. Slow
             walking is light exercise, and a walking pad will not train you for a race, build much
             fitness in someone who is already active, or replace harder sessions if those are what
-            you need.
+            you need. If you do buy one, our guide on <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a> helps you get started.
           </p>
           <p>
             So the honest framing is this. If your day is mostly sitting, a pad that gets used is a
@@ -222,7 +222,7 @@ export default {
             watts while you walk — the rating plate gives the maximum, and actual draw at slow
             walking speed is usually below it — an hour uses 0.2 to 0.4 kWh. At an illustrative 17
             cents per kWh, that is roughly 3 to 7 cents an hour. Your own rate and your pad's draw
-            will differ, but the order of magnitude is pennies, not dollars.
+            will differ, but the order of magnitude is pennies, not dollars. To work out your own figure, see <a href="/how-much-electricity-does-a-walking-pad-use/" class="text-[#0F62FE] font-medium">how much electricity a walking pad uses</a>.
           </p>
           <p>
             For a comparison with a full treadmill over its longer life, our
@@ -248,7 +248,7 @@ export default {
             on <a href="/treadmills-under-1500/" class="text-[#0F62FE] font-medium" data-autolink>mid-range treadmills</a>. Read what the warranty actually covers — motor, frame, belt,
             electronics — and whether it includes parts shipping or labour. Our
             <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a>
-            explains how to read the terms, and the same reading applies to pads.
+            explains how to read the terms, and the same reading applies to pads. Our guide to <a href="/walking-pad-belt-replacement-cost/" class="text-[#0F62FE] font-medium">walking pad belt replacement cost</a> shows what that cover is worth when a belt wears out. To shop by that term first, see our picks of <a href="/best-walking-pads-with-long-warranty/" class="text-[#0F62FE] font-medium">walking pads with long warranties</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Who stands behind it</h3>
           <p>
@@ -274,7 +274,7 @@ export default {
             guide to
             <a href="/how-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">lubricating a walking pad</a>
             covers the method on a deck with no rail to lift against. A well-kept pad will not
-            become a ten-year machine, but it can comfortably outlast its warranty.
+            become a ten-year machine, but it can comfortably outlast its warranty. Our guide on <a href="/how-to-clean-a-walking-pad/" class="text-[#0F62FE] font-medium">how to clean a walking pad</a> covers one of those habits.
           </p>`,
     },
     {
@@ -294,7 +294,7 @@ export default {
             the sofa and plugged in. The desk has to be raised. A busy week breaks the routine. The
             pad goes away to clear floor space for visitors and stays away. Each step is small, but
             a machine that takes two minutes of setup for a twenty-minute walk competes poorly with
-            simply sitting down.
+            simply sitting down. Our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a> covers how long each session should be.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What tends to keep it in use</h3>
           <ul>
@@ -360,7 +360,7 @@ export default {
             Free, varied, and comes with daylight and fresh air. If the obstacle is time rather
             than weather or safety, a pad does not create time; it only moves the walk indoors. For
             many people a fixed daily walk outside does more than a pad that gets used half the
-            time.
+            time. Our comparison of a <a href="/walking-pad-vs-walking-outside/" class="text-[#0F62FE] font-medium">walking pad and walking outside</a> looks at the two side by side.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A walking treadmill</h3>
           <p>

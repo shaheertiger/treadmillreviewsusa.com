@@ -5,10 +5,10 @@ export default {
     'WD-40 is a solvent and water displacer, not a lubricant. On a treadmill deck it strips the low-friction surface, attracts grit and can void your warranty. Here is what to use instead.',
   crumbLabel: 'Can You Use WD-40 on a Treadmill?',
   kicker: 'Maintenance',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '7.3k',
   h1: ['Can You Use WD-40', 'on a Treadmill?'],
   standfirst:
@@ -55,7 +55,7 @@ export default {
             A treadmill deck is not bare wood. It is a board with a low-friction laminate or
             coating on the top face, and that coating is what the belt slides against. The whole
             purpose of belt lubrication is to maintain a slick interface between the belt's
-            underside and that surface.
+            underside and that surface. For machines that keep this job to a minimum, see our guide to the <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">best low-maintenance treadmills</a>.
           </p>
           <p>
             WD-40 attacks this in two ways at once. Its solvent action can soften and degrade the

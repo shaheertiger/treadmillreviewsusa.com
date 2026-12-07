@@ -5,10 +5,10 @@ export default {
     'What a treadmill mat actually does — floor protection, dust control, some vibration damping — what it cannot fix, and how to choose the material, thickness and size.',
   crumbLabel: 'Do You Need a Treadmill Mat?',
   kicker: 'Setup',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '2.8k',
   h1: ['Do You Need a', 'Treadmill Mat?'],
   standfirst:
@@ -51,7 +51,7 @@ export default {
           <p>
             <strong>It catches what the treadmill sheds.</strong> Belts drop fine debris, lubricant
             can migrate to the edges, and sweat drips. A mat collects all of it on a surface you
-            can wipe, rather than on a floor you would rather not refinish.
+            can wipe, rather than on a floor you would rather not refinish. For a walking pad on wood in particular, see our guide to <a href="/walking-pad-on-hardwood-floor/" class="text-[#0F62FE] font-medium">walking pads on hardwood floors</a>.
           </p>
           <p>
             <strong>It takes the edge off vibration.</strong> A dense mat reduces some of the
@@ -64,7 +64,7 @@ export default {
       id: 'noise-and-vibration',
       heading: 'Noise: What a Mat Helps With and What It Does Not',
       html: `          <p>
-            Treadmill noise arrives by two routes, and a mat affects them very differently.
+            Treadmill noise arrives by two routes, and a mat affects them very differently. For fixes that go beyond a mat, read <a href="/how-to-make-a-treadmill-quieter/" class="text-[#0F62FE] font-medium">how to make a treadmill quieter</a>.
           </p>
           <p>
             <strong>Airborne noise</strong> is the sound that travels through the air in the room:
@@ -314,7 +314,7 @@ export default {
             encourage <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium" data-autolink>static build-up</a>, and separating the machine from the carpet can reduce the
             shocks some users get from the console or rails. It is not a complete fix — belt
             friction and humidity are the bigger factors, and a properly grounded outlet matters —
-            but it is a side benefit worth knowing about.
+            but it is a side benefit worth knowing about. To check whether a shock is static at all, see our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a>.
           </p>`,
     },
     {

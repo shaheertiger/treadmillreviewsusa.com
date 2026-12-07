@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-04',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   h1: ['How Much Does a', 'Goplus Treadmill Cost?'],
   standfirst:
     'A Goplus treadmill cost $119.99 to $629.99 on Amazon on 4 December 2026, with a median of $259.99 across 33 Goplus listings, and $129.99 to $722.99 on Costway&rsquo;s own store, where the same family is sold under the Costway name. Walking pads were $139.99 to $149.99, the 2.25 HP SuperFit 2-in-1 $119.99 to $199.99, the 4.75 HP 2-in-1 $329.99, folding running treadmills $239.99 to $307.97 and auto-incline models $399.99 to $629.99. Below: every listing, what each price step buys, the same model at both sellers, running costs, warranty and how Goplus compares with UREVO and WELLFIT at the same money.',
@@ -47,7 +47,7 @@ export default {
       html: `          <p>
             <strong>A Goplus treadmill costs $119.99 to $629.99 on Amazon, with a median of $259.99 across 33 listings, and
             $129.99 to $722.99 on Costway&rsquo;s store (Amazon and costway.com, 4 December 2026).</strong> Most people searching
-            for a Goplus want the 2-in-1 walking pad, and that cost $119.99 to $199.99 for the 2.25 HP SuperFit.
+            for a Goplus want the 2-in-1 walking pad, and that cost $119.99 to $199.99 for the 2.25 HP SuperFit. To compare another budget brand, see <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a UMAY treadmill costs</a>.
           </p>
           <ul>
             <li><strong>Walking pads (no rail):</strong> $139.99 to $149.99 on Amazon; $129.99 to $169.99 on Costway, though every Costway <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> showed &ldquo;Out of stock&rdquo; in its default colour.</li>
@@ -369,7 +369,7 @@ export default {
       heading: 'Goplus vs UREVO and WELLFIT at the Same Price',
       html: `          <p>
             Goplus competes with <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a> and WELLFIT in the $120 to $400 range on Amazon. Here are their nearest listings at each
-            Goplus price point on 4 December 2026, with specs from each listing.
+            Goplus price point on 4 December 2026, with specs from each listing. For one of those brands in full, see <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a WELLFIT treadmill costs</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Price point</th><th class="${th}">Goplus</th><th class="${th}">UREVO</th><th class="${th}">WELLFIT</th></tr></thead>

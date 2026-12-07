@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-16',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Best Walking Pads', 'on Amazon'],
   standfirst:
@@ -241,14 +241,14 @@ export default {
             14%.</strong> The MERACH W50 TrekPad also has powered incline — MERACH gives 12%, though one
             published roundup says 10% — and Sunny’s Treadpad tilts to 7% on a motor and adds a handlebar.
             If you want incline for less, the UREVO Strol 2E Pro, at $198 to $220 on Amazon on
-            6 November 2026, offers 12% set by hand.
+            6 November 2026, offers 12% set by hand. If a powered incline stops responding, see <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a>.
           </p>
           <p>
             Incline matters more on a walking pad than on a full treadmill because a pad’s speed stops
             around 4 mph. Once a brisk 4 mph walk feels easy, raising the grade is the only way to make a
             flat-capped pad harder. That is why the incline pads cost more than flat ones, and why they
             are worth it for anyone who will use a pad for exercise rather than only for slow walking
-            at a desk.
+            at a desk. Our guide to <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a> covers desk and workout speeds side by side.
           </p>
           <p>
             Read the incline line on a listing carefully. Levels are not percent, percent is not
@@ -479,7 +479,7 @@ export default {
             our incline roundup as a budget powered-incline option. Too few of the brand’s figures could be
             cross-checked for a general pick; our
             <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium">Deer Run treadmill guide</a>
-            reads its listings claim by claim.
+            reads its listings claim by claim. For faults on a DeerRun you already own, see our <a href="/deerrun-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">DeerRun troubleshooting guide</a>. Our guide to <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">DeerRun walking pad prices</a> covers what they cost.
           </p>
           <p>
             <strong>The WalkingPad R3 Hybrid+</strong> has a 47.2 by 17.3-inch deck and a 7.5 mph top speed,

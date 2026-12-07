@@ -4,10 +4,10 @@ export default {
   description: "The NordicTrack Commercial 1750 is the best treadmill under $2,000: 22 x 60 in. deck, 3.5 CHP, -3% to 12% incline. The $1,199 Sole F65 skips the subscription.",
   crumbLabel: 'Best Treadmills Under $2,000',
   kicker: "Buyer's Guide",
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '4.6k',
   h1: ['Best Treadmills', 'Under $2,000'],
   standfirst:
@@ -289,7 +289,7 @@ export default {
             If you would rather own outright, the <strong>Sole F65</strong> is the value pick on
             this page by a wide margin once five-year costs are counted — around $1,300 total
             against roughly $4,150 for a connected machine. It gives up screen size and 2 inches of
-            belt width, and nothing that matters to how it runs.
+            belt width, and nothing that matters to how it runs. If 20 inches is enough for you, our pick of the <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch wide treadmills</a> compares machines at that width.
           </p>
           <p>
             For hill training specifically, the <strong>NordicTrack Commercial 2450</strong> is

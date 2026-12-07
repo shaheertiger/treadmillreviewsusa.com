@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-29',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Treadmill Bluetooth', 'Not Connecting?'],
   standfirst:
@@ -264,7 +264,7 @@ export default {
             works with third-party apps depends on the model and firmware; our guides to
             <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">whether iFIT is worth it</a> and
             <a href="/can-you-use-nordictrack-without-ifit/" class="text-[#0F62FE] font-medium">using a NordicTrack
-            without iFIT</a> cover what you can do without the subscription.
+            without iFIT</a> cover what you can do without the subscription. For Wi-Fi, login and loading problems on these consoles, see our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> guide.
           </p>`,
     },
     {

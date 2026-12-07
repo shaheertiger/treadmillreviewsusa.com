@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Cost Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['How Much Does a Treadmill', 'Stress Test Cost?'],
   standfirst: `A plain exercise ECG stress test was listed at $331 to $774 as a prepaid cash price on MDsave, against a Medicare rate of $73.48 in a doctor's office in 2026. Add imaging and the price climbs: stress echo and nuclear tests cost several times more. Here is what each version costs, what insurance and Medicare leave you to pay, and how to get a real number before you book.`,
@@ -155,7 +155,7 @@ export default {
             The practical lesson is to compare like with like. A $500 quote for an exercise ECG at
             an independent cardiology office and a $3,000 bill for a nuclear stress test at a
             hospital are not two prices for the same thing. Confirm which test has been ordered,
-            then compare quotes for that test, at the kind of facility you can actually use.
+            then compare quotes for that test, at the kind of facility you can actually use. If your test is already done and the report says positive, our guide to <a href="/positive-treadmill-stress-test/" class="text-[#0F62FE] font-medium">what a positive treadmill stress test means</a> walks through what usually comes next.
           </p>`,
     },
     {

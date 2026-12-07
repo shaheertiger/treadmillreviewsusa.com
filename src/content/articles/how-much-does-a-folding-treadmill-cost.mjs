@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-01',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   h1: ['How Much Does a', 'Folding Treadmill Cost?'],
   standfirst:
     'A folding treadmill costs about $127 to $600 for a fold-flat walking pad or 2-in-1, $238 to $600 for a budget full-size folder, $616 to $1,100 for a mid-range folding treadmill with power incline, and $1,199 to $2,700 for a premium model from Sole, NordicTrack or Horizon. The median full-size folding treadmill we priced was about $875. Every price below is from Amazon or the maker on 1 December 2026, with delivery, assembly and running costs added.',
@@ -270,7 +270,7 @@ export default {
             the trade-offs, and <a href="/best-non-folding-treadmills/" class="${lk}">best non-folding treadmills</a>
             lists the alternatives. For most homes, the right question is not whether to pay for a fold but whether the
             folded size fits: Sole lists the F63 folded at 42 x 34 x 71 inches and Horizon the 7.0 AT at 44 x 35 x 68
-            inches, so check your ceiling and doorways as well as the floor.
+            inches, so check your ceiling and doorways as well as the floor. For folders that also carry a built-in display, see our roundup of <a href="/best-folding-treadmills-with-touchscreen/" class="text-[#0F62FE] font-medium">folding treadmills with touchscreens</a>.
           </p>`,
     },
     {
@@ -430,7 +430,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">4. Weight rating</h3>
           <p>
             Pads range from 245 lb (Sunny Treadpad) to 350 lb (UMAY). Mid-range folders sit at 300 to 325 lb, and premium
-            ones at 350 to 375 lb (<a href="/horizon-7-8-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.8 AT</a>). The THERUN 16% at $499.99 is an outlier, listed at 400 lb.
+            ones at 350 to 375 lb (<a href="/horizon-7-8-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.8 AT</a>). The THERUN 16% at $499.99 is an outlier, listed at 400 lb. For UMAY’s range in detail, see <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a UMAY treadmill costs</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">5. Warranty you can read</h3>
           <p>

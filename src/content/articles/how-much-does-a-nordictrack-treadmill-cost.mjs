@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['How Much Does a', 'NordicTrack Treadmill Cost?'],
   standfirst: `Most NordicTrack treadmills sell for $1,599 to $2,999 this Black Friday, against list prices of $1,999 to $4,299, and the touchscreen models add an iFIT Pro membership at $39 a month or $396 a year. Here is every current model, the real three- and five-year cost, and where each is cheapest.`,
@@ -125,7 +125,7 @@ export default {
             $1,699 for the T Series 16 it is the cheapest way to get a NordicTrack with a built-in
             touchscreen this month. NordicTrack's page for the T Series 10 lists a 3.0 CHP motor, a
             0 to 12 mph speed range, 12% incline and a 10-inch touchscreen. The T Series 16 moves to a
-            16-inch screen and adds decline.
+            16-inch screen and adds decline. Our <a href="/nordictrack-t-series-10-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack T Series 10 review</a> covers that machine in detail.
           </p>
           <p>
             The price gap to the Commercial range is smaller than the names suggest. At Black Friday

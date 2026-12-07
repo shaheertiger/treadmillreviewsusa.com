@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-03',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   h1: ['How Much Does a', 'Heavy Duty Treadmill Cost?'],
   standfirst:
     'A heavy duty treadmill costs about $250 to $900 for an Amazon-brand listing that claims a 400 to 500 lb capacity, and about $1,200 to $4,250 for a machine from Sole, Horizon, BowFlex, Spirit or 3G Cardio rated 350 lb or more. The median of the 17 established-brand models we priced at 350 lb and up was $2,299; the median of the 13 Amazon-brand 400 lb-plus listings was $569.99. Every price below is from Amazon or the maker on 3 December 2026, with delivery, running and repair costs added.',
@@ -127,7 +127,7 @@ export default {
             (Niceday) rather than capacity. If you need more than 300 lb, a $1,199.99 Sole F65 at 350 lb is a better use of the
             budget than any of the dearer machines here. NordicTrack&rsquo;s Commercial LE ($999.99), 1750 ($1,399), 1250
             ($1,499.99) and 2450 ($2,299) were all on Amazon, but none of those listings states a maximum user weight in its
-            bullets, so they are not in the medians; check the spec sheet before buying one for a heavy user.
+            bullets, so they are not in the medians; check the spec sheet before buying one for a heavy user. Our <a href="/treadmill-weight-limit-by-brand/" class="text-[#0F62FE] font-medium">treadmill weight limit by brand</a> guide gathers the ratings maker by maker.
           </p>`,
     },
     {

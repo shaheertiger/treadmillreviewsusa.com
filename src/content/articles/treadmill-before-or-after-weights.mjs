@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Before or After Weights',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 15, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-11-15',
+  modified: '2026-12-07',
   socialProof: '1.7k',
   h1: ['Treadmill Before or After Weights?', 'Do the One That Matters More First'],
   standfirst:
@@ -378,7 +378,7 @@ export default {
             If you have diabetes, a history of fainting, an eating disorder or any condition where
             blood sugar matters, this is a question for a doctor rather than an equipment review
             site. For everyone else: do what sits comfortably, eat around it sensibly, and treat
-            any claim that fasted training is essential with suspicion.
+            any claim that fasted training is essential with suspicion. If your question is about walking after a meal instead, our guide to <a href="/walking-on-treadmill-after-eating/" class="text-[#0F62FE] font-medium">walking on a treadmill after eating</a> covers it.
           </p>`,
     },
     {

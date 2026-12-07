@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Can a Treadmill Be Fixed', 'After Water Damage?'],
   standfirst:
@@ -106,7 +106,7 @@ export default {
       id: 'flooded-basement',
       heading: 'Treadmill in a Flooded Basement: What to Do, Hour by Hour',
       html: `          <p>
-            A basement flood is the commonest way a home treadmill ends up standing in water, and it is the case where the order of steps matters most, because the outlet, the breaker panel and the machine are often all low down in the same room. The US Centers for Disease Control and Prevention's guidance on re-entering a flooded home, checked on 30 November 2026, sets the ground rules for anything electrical: never turn power on or off, or use an electrical appliance, while standing in water; if the main switch can only be reached through standing water, call an electrician to turn it off; have an electrician check the house's electrical system before the power goes back on; and make sure all electrical equipment and appliances are completely dry before returning them to service.
+            A basement flood is the commonest way a home treadmill ends up standing in water, and it is the case where the order of steps matters most, because the outlet, the breaker panel and the machine are often all low down in the same room. The US Centers for Disease Control and Prevention's guidance on re-entering a flooded home, checked on 30 November 2026, sets the ground rules for anything electrical: never turn power on or off, or use an electrical appliance, while standing in water; if the main switch can only be reached through standing water, call an electrician to turn it off; have an electrician check the house's electrical system before the power goes back on; and make sure all electrical equipment and appliances are completely dry before returning them to service. If you feel any tingle or shock once it is back in use, read our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">electric shock vs static on a treadmill</a>.
           </p>
           <p>
             Applied to a treadmill, that gives a timeline. The times are a practical sequence, not a tested drying schedule; an inspection is a better guide than the clock.

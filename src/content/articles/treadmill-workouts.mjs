@@ -5,10 +5,10 @@ export default {
     'Four session types cover everything a treadmill can do. Here is what each is for, how to build a week from them, and how to progress without breaking the habit.',
   crumbLabel: 'Treadmill Workouts',
   kicker: 'Training Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 15, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-15',
+  modified: '2026-12-07',
   socialProof: '6.8k',
   h1: ['Treadmill', 'Workouts'],
   standfirst:
@@ -120,7 +120,7 @@ export default {
             recovery — 30 seconds hard, 90 seconds easy — develop speed and are relatively gentle.
             Longer efforts with shorter recovery — 3 minutes hard, 90 seconds easy — are
             considerably harder and develop sustainable pace. Both work. Neither works if you do
-            them three times a week.
+            them three times a week. For a gentler walking format built on the same idea, see our guide to <a href="/japanese-interval-walking-on-a-treadmill/" class="text-[#0F62FE] font-medium">Japanese interval walking</a>.
           </p>
           <p>
             A workable first interval session: warm up 10 minutes easy, then 6 rounds of 1 minute

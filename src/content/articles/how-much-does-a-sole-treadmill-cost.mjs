@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-22',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['How Much Does a', 'Sole Treadmill Cost?'],
   standfirst:
@@ -99,7 +99,7 @@ export default {
           <p>
             If screens do not matter to you, the F63 or F65 gives you the running deck and motor for hundreds less than
             the touchscreen models. Our <a href="/best-sole-treadmills/" class="text-[#0F62FE] font-medium">best Sole treadmills</a>
-            ranking compares them in more depth. For Sole&rsquo;s 350 and 375 lb models priced against Spirit, 3G and the Amazon brands, see our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a>. If you do want a big screen for less, <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul’s T3S Plus</a> has a 21.5-inch one for $799.99, on a folding machine aimed at walkers.
+            ranking compares them in more depth. For Sole&rsquo;s 350 and 375 lb models priced against Spirit, 3G and the Amazon brands, see our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a>. If you do want a big screen for less, <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul’s T3S Plus</a> has a 21.5-inch one for $799.99, on a folding machine aimed at walkers. Yesoul’s steeper model is covered in our <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus review</a>.
           </p>`,
     },
     {
@@ -107,7 +107,7 @@ export default {
       heading: 'No Subscription: The Five-Year Cost',
       html: `          <p>
             Sole&rsquo;s product pages list no monthly subscription and a free SOLE+ app. That changes the long-run cost
-            against brands that charge for classes.
+            against brands that charge for classes. For the model-by-model check, see <a href="/does-sole-treadmill-require-a-subscription/" class="text-[#0F62FE] font-medium">does a Sole treadmill require a subscription</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Treadmill</th><th class="${th}">Price</th><th class="${th}">Membership over 5 years</th><th class="${th}">5-year total</th></tr></thead>

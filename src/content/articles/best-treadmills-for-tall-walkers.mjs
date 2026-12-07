@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-04',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'for Tall Walkers'],
   standfirst:
@@ -160,7 +160,7 @@ export default {
             SOLE F63 pair a 60-inch belt with a lifetime frame and motor warranty but stop at 325 lb, and the 7.4 AT
             reaches 350 lb for $1,499.00.
             The two Amazon-brand machines with 55-inch belts cost less for their capacity, the WELLFIT reaching
-            500 lb, but publish no warranty term, no step-on height and no assembled dimensions in their listings.
+            500 lb, but publish no warranty term, no step-on height and no assembled dimensions in their listings. For what the WELLFIT range costs, see <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a WELLFIT treadmill costs</a>.
           </p>`,
     },
     {
@@ -189,7 +189,7 @@ export default {
             <em>Treadmill Running Belt Size Guide 2027</em> (Spencer Cawley, 31 January 2026, read 4 December 2026)
             is more direct: "Taller folks (over 6 feet) need longer belts, like 20" x 60" or 22" x 60"." It lists
             18 by 48 inches as enough for walking in general, so its 60-inch advice for tall users is about height,
-            not running.
+            not running. For how these belts compare with the wider market, see our <a href="/average-treadmill-belt-size/" class="text-[#0F62FE] font-medium">average treadmill belt size</a> guide.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

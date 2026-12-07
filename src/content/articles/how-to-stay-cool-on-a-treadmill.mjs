@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How to Stay Cool on a Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.7k',
   h1: ['How to Stay Cool', 'on a Treadmill'],
   standfirst:
@@ -367,7 +367,7 @@ export default {
             stop the treadmill — use the stop button or pull the safety key rather than jumping
             off a moving belt — then move somewhere cool, loosen clothing, cool your skin with wet
             cloths or a cool shower, and sip water. That guidance advises getting medical help if
-            you are vomiting, if symptoms get worse, or if they last longer than an hour.
+            you are vomiting, if symptoms get worse, or if they last longer than an hour. For heat and the other usual causes, see our guide to <a href="/nausea-after-treadmill/" class="text-[#0F62FE] font-medium">feeling sick after the treadmill</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Signs that mean call 911</h3>
           <p>

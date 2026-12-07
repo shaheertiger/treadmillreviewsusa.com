@@ -21,9 +21,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-01',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   h1: ['FlexiSpot Walking Pad:', 'Four Models, Prices and Desk Fit'],
   standfirst:
     'FlexiSpot, the standing-desk maker, sold four walking pads on its US store on 1 December 2026, from $179.99 (MotionX) to $319.99 (MotionX Ultra, 12% auto incline). Only one, the fold-in-half FoldX, is on Amazon, where it was $247.99 against $269.99 on FlexiSpot’s own store. The FoldX is the one to consider if storage matters; its 39.4-inch walking area and 3.7 mph top speed make it a pad for shorter strides and slow desk walking.',
@@ -411,7 +411,7 @@ export default {
           <p>
             We did not find a pad-and-desk bundle on any of the four FlexiSpot pad pages we read on 1 December 2026, so the
             table adds the two prices together. Pads bought from FlexiSpot’s store and desks from Amazon come from different
-            sellers, with separate returns.
+            sellers, with separate returns. If you would prefer a single product, our pick of <a href="/best-walking-pads-with-desk/" class="text-[#0F62FE] font-medium">walking pads with a built-in desk</a> covers 3-in-1 designs.
           </p>
           ${table(620, ['Setup', 'Pad, 1 Dec 2026', 'Desk, 1 Dec 2026', 'Total'], [
             ['FoldX + EN1', '$247.99 (Amazon)', '$104.45 (Amazon)', '$352.44'],

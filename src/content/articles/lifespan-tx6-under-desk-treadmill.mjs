@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-05',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['LifeSpan TX6-GlowUp', 'Under Desk Treadmill Review'],
   standfirst:
@@ -479,7 +479,7 @@ export default {
             <a href="/under-desk-treadmills/" class="text-[#0F62FE] font-medium">under desk treadmills</a>
             guide and the
             <a href="/best-treadmill-desks/" class="text-[#0F62FE] font-medium">best treadmill desks</a>
-            roundup cover the wider field.
+            roundup cover the wider field. If you are unsure how many hours a day you will walk, our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a> is a good starting point.
           </p>
           <p>
             <strong>Either way</strong>, buy at LifeSpan’s sale price rather than a reference price,

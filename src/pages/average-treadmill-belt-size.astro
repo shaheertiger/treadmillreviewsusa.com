@@ -1,0 +1,807 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Average Treadmill Belt Size: 20 x 55 in Median of 64 Models";
+const description =
+  "The median treadmill belt across 64 current models is 20 x 55 inches (51 x 140 cm). Walking pads median 16 x 40 in; commercial machines 22 x 60 in.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Buying Guides", item: "https://www.treadmillreviewsusa.com/guides/" },
+        { "@type": "ListItem", position: 3, name: "Average Treadmill Belt Size", item: "https://www.treadmillreviewsusa.com/average-treadmill-belt-size/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is the average width of a treadmill belt?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The median width across 64 current treadmills and walking pads is 20 inches (51 cm). By type, walking pads median 16 inches, budget folding treadmills about 16.2 inches, mid-range folding treadmills 20 inches and premium and commercial machines 22 inches (Amazon listings and maker sites, 7 Dec 2026).",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Are all treadmill belts 15 inches wide?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. Only 4 of 64 models in our sample have a 15-inch belt, and widths run from 13 to 24.4 inches. Fifteen inches is a walking-pad width; 36 of the 64 models are 20 inches or wider.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the standard treadmill belt size?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "There is no single standard, but the most common sizes are 22 x 60 inches (premium home and commercial), 20 x 60 and 20 x 55 inches (mid-range home treadmills) and about 16 x 40 inches (walking pads). The median across all 64 models we checked is 20 x 55 inches.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the average size of the belt on a treadmill in cm?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The median is 51 cm wide by 140 cm long. Walking pads median about 41 x 102 cm, mid-range treadmills 51 x 146 cm, and premium and commercial treadmills 56 x 152 cm.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How long is the running belt on a treadmill usually?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The median stated belt length is 55 inches (140 cm) across all 64 models, and 60 inches if walking pads are excluded. Walking pads are usually about 37 to 47 inches long; full-size home treadmills are 55 or 60 inches.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What belt width does a commercial treadmill have?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually 22 inches (56 cm). Every commercial model in our sample was at least 22 inches wide and 60 inches long, and a couple of oversized machines reach 24 inches wide and 63 to 64 inches long.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the normal size of a walking pad belt?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The median walking-pad belt is 16 x 40 inches (41 x 102 cm) across 16 models. The range runs from 15 to 18 inches wide and 37.4 to 47.2 inches long.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/average-treadmill-belt-size/";
+const HUB = SECTIONS.find((s) => s.slug === "guides");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "average treadmill belt size",
+      "average treadmill belt width",
+      "standard treadmill belt size",
+      "treadmill belt size in cm",
+      "walking pad belt size",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See Median Belt Size by Category", link: "#median-by-category" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/guides/">Buying Guides</a>
+        <span aria-hidden="true">›</span>
+        <span>Buying Guide</span>
+      </nav>
+      <h1 class="ed-title">Average Treadmill Belt Size The Median of 64 Current Models</h1>
+      <p class="ed-dek">
+        Across 64 treadmills and walking pads on sale on 7 December 2026, the median belt is 20 inches wide and 55 inches long (51 x 140 cm). That single number hides two different markets: walking pads cluster around 16 x 40 inches, while mid-range and better treadmills sit at 20 to 22 by 55 to 60 inches.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on manufacturer specifications and manuals, and independent sources.</span>
+        </div>
+        <a href="#median-by-category" class="btn-ghost">Median by Category</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          "What size is a normal treadmill belt?" sounds like it should have one answer, and most pages
+          give one: 20 by 55 inches, or 22 by 60, or "about 50 inches". None of them show where the
+          number comes from. This page does. We collected the stated belt (running surface) size of
+          64 treadmills and walking pads currently on sale, from each model's Amazon listing or the
+          manufacturer's own product page, on 7 December 2026, sorted them into five categories, and
+          computed the median width and length for each with a short script. The full list, with the
+          source for every model, is at the bottom of the page, so you can check any figure yourself.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this guide">
+          <h2>In this guide</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#median-by-category">Median Treadmill Belt Size by Category</a></li>
+            <li><a href="#average-width">What Is the Average Width of a Treadmill Belt?</a></li>
+            <li><a href="#average-length">How Long Is a Treadmill Belt Usually?</a></li>
+            <li><a href="#most-common-sizes">The Most Common Treadmill Belt Sizes</a></li>
+            <li><a href="#belt-size-in-cm">Treadmill Belt Size in Centimetres and Millimetres</a></li>
+            <li><a href="#average-vs-right-size">Is the Average Size the Right Size for You?</a></li>
+            <li><a href="#belt-vs-deck">Belt Size, Running Surface, Deck and Footprint: What Listings Mean</a></li>
+            <li><a href="#size-and-price">How Belt Size Tracks Price</a></li>
+            <li><a href="#full-dataset">All 64 Models: Belt Size and Source</a></li>
+            <li><a href="#method">How the Data Was Collected, and Its Limits</a></li>
+            <li><a href="#verdict">The Verdict</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>The average treadmill belt today is about 20 inches wide by 55
+            inches long (51 x 140 cm): that is the median of 64 current models.
+            But almost no single machine is "average". Belt size depends on what kind of treadmill it
+            is.</strong>
+          </p>
+          <ul>
+            <li><strong>Walking pads:</strong> median 16 x 40 in (41 x 102 cm), range 15 to 18 in wide.</li>
+            <li><strong>Budget folding treadmills (under $700):</strong> median 16.2 x 45.5 in (41 x 116 cm).</li>
+            <li><strong>Mid-range folding ($700 to $1,300):</strong> median 20 x 57.5 in, with every model 20 in wide and lengths split 5 at 55 in and 6 at 60 in.</li>
+            <li><strong>Premium home ($1,300 and up):</strong> median 22 x 60 in (56 x 152 cm).</li>
+            <li><strong>Commercial gym treadmills:</strong> median 22 x 60 in, never narrower than 22 in in our sample.</li>
+          </ul>
+          <p>
+            <strong>Are all treadmill belts 15 inches wide? No.</strong> Only 4 of the 64 models
+            have a 15-inch belt, and widths run from 13 to 24.4 inches. Fifteen inches is
+            mostly a walking-pad width; 36 of the 64 models are 20 inches or wider. To pick the right
+            size for your height and pace rather than the average size, use our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a>.
+          </p>
+        </div>
+
+        <div id="median-by-category" class="scroll-mt-24">
+          <h2>Median Treadmill Belt Size by Category</h2>
+<p>
+            The table below is the core of this page. Each row is the median of the stated belt sizes
+            in that category; the median is the middle model when they are lined up from smallest to
+            largest, so one unusually large or small machine cannot drag it around the way it would
+            an arithmetic mean. Centimetres are the inch figures multiplied by 2.54 and rounded.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Category</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Models</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Median width</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Median length</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Width range</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Length range</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Walking pad</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>16 in</strong> (41 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>40 in</strong> (102 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15-18 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">37.4-47.2 in</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Budget folding</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>16.2 in</strong> (41 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>45.5 in</strong> (116 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13-20 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">37-52 in</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Mid folding</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>20 in</strong> (51 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>57.5 in</strong> (146 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 in (all)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">53-60 in</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Premium home</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>22 in</strong> (56 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>60 in</strong> (152 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20-22 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">55-60 in</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Commercial</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>22 in</strong> (56 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>60 in</strong> (152 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22-24.4 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">60-64 in</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>All 64 models</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">64</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>20 in</strong> (51 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>55 in</strong> (140 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13-24.4 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">37-64 in</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Source: stated belt or running-surface dimensions on each model's Amazon listing (Amazon,
+            7 Dec 2026) or the manufacturer's product page (checked 7 Dec 2026). Categories are ours:
+            walking pads are flat under-desk style machines, including ones with a fold-up handlebar;
+            budget and mid-range folding treadmills are split by their Amazon price that day; premium
+            home covers home treadmills at $1,300 or more, plus a few top-of-range home models whose
+            price was not shown; commercial covers machines the maker sells or describes as
+            commercial grade.
+          </p>
+          <p>
+            <strong>What jumps out.</strong> The categories barely overlap. No walking pad in the
+            sample is wider than 18 inches, and no mid-range folding treadmill is narrower than
+            20. Length behaves the same way: the longest walking pad stops at 47.2
+            inches, the shortest mid-range machine starts at 53. In other words, there is
+            not one treadmill belt market with a spread of sizes, but a small-belt market and a
+            full-size market with a thin band of budget folding machines between them.
+          </p>
+          <p>
+            <strong>55 by 20 now shares the middle with 60 by 20.</strong> Fifty-five by 20 inches
+            has long been the default home size, and it is still common: in the current mid-range
+            sample it is a dead heat, 5 models at 55 inches and 6 at 60, all of them
+            20 inches wide. In the premium band, 9 of
+            16 models have moved up to 22 inches wide. If you are shopping between $700 and
+            $1,300 today, a 60-inch belt is no longer a premium extra.
+          </p>
+        </div>
+
+        <div id="average-width" class="scroll-mt-24">
+          <h2>What Is the Average Width of a Treadmill Belt?</h2>
+<p>
+            Across all 64 models the median width is <strong>20 inches (51 cm)</strong> and the mean is 18.9 inches. The mean is lower because the walking pads and budget
+            machines, at 13 to 18 inches, pull it down, while nothing in the sample is wider than
+            24.4 inches to pull it back up. Here is how the widths are distributed.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt width</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Models in the sample</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Categories found there</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>15 in or narrower</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 of 64 (8%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad, Budget folding</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>15.1 to 17.9 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19 of 64 (30%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad, Budget folding</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>18 to 19.9 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 of 64 (6%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad, Budget folding</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>20 to 21.9 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 of 64 (31%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding, Mid folding, Premium home</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>22 in and wider</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 of 64 (25%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home, Commercial</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three widths dominate: 16 inches for walking pads, 20 inches (19 models) for mid-range
+            treadmills and 22 inches (14 models) for premium and commercial ones. Widths in between
+            exist (17, 17.3, 18 and 18.5 inches) but mostly on walking pads and budget machines that
+            advertise themselves as "wide" relative to their own category.
+          </p>
+          <p>
+            <strong>Is the average width enough?</strong> For walking, a 16-inch belt works for most
+            people because feet land in a fairly narrow line at walking pace. For jogging and running,
+            and for anyone with broad shoulders or a wide gait, the 20-inch median of the full-size
+            market is the comfortable floor, and 22 inches is what gyms use. Our <a href="/best-wide-treadmills/" class="text-[#0F62FE] font-medium">best wide treadmills</a> guide collects the 22-inch-and-up machines if width is your main concern.
+          </p>
+          <p>
+            <strong>Commercial belt width.</strong> Every commercial machine in the sample is at least
+            22 inches wide; 5 of the
+            7 are exactly 22 inches and two oversized models reach 24 and 24.4 inches. If you are
+            asked "what belt width does a commercial treadmill have", 22 inches (56 cm) is the honest
+            one-number answer.
+          </p>
+        </div>
+
+        <div id="average-length" class="scroll-mt-24">
+          <h2>How Long Is a Treadmill Belt Usually?</h2>
+<p>
+            The median stated belt length across all 64 models is <strong>55 inches
+            (140 cm)</strong>, and the mean is 52 inches. Leave the walking pads
+            out and the median of the remaining 48 treadmills jumps to
+            60 inches, because once you are past the budget tier almost everything is
+            55 or 60. The length distribution makes the two-market split obvious.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt length</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Models in the sample</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Categories found there</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Under 45 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19 of 64 (30%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad, Budget folding</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>45 to 54.9 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11 of 64 (17%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad, Budget folding, Mid folding</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>55 to 59.9 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7 of 64 (11%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding, Premium home</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>60 in and longer</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">27 of 64 (42%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding, Premium home, Commercial</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            19 models are under 45 inches long and 27 are 60 inches or longer, with
+            comparatively few in the middle. Sixty inches is the single most common length in the
+            sample, and only 6 models are exactly 55 inches. Lengths above 60 inches belong to
+            oversized commercial-style machines: the longest belts in the dataset are 62, 63 and 64
+            inches.
+          </p>
+          <p>
+            <strong>Why walking pads are so short.</strong> A walking pad is designed to slide under a
+            sofa or bed, so its whole frame is only a few inches longer than its belt. A 40-inch belt
+            is enough for an unhurried walking stride for most adults, but it is the reason most
+            walking pads cap their speed at a walking or slow-jog pace. The longest walking pads in
+            the sample (WalkingPad R3 and Z3 at 47.2 inches, the G1 at 47) are the ones to look at if
+            you are tall; our <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> guide covers the full-size options above that.
+          </p>
+        </div>
+
+        <div id="most-common-sizes" class="scroll-mt-24">
+          <h2>The Most Common Treadmill Belt Sizes</h2>
+<p>
+            The median tells you the middle; the most common exact sizes tell you what you are likely
+            to see on a spec sheet. In this sample the three most frequent sizes are:
+          </p>
+          <ul>
+            <li><strong>22 x 60 inches</strong>: 13 models. The default for premium home
+            treadmills and commercial gym machines.</li>
+            <li><strong>20 x 60 inches</strong>: 11 models. The default for mid-range and
+            some premium home treadmills.</li>
+            <li><strong>20 x 55 inches</strong>: 6 models. The entry size for full-size
+            folding treadmills.</li>
+          </ul>
+          <p>
+            Walking pads are more scattered, because they are sold by dozens of brands that each round
+            their belt to a slightly different figure, but 16 x 40 inches is the most common size among
+            them, shared by four models in the sample. Two others list 39.37 inches, which is
+            simply 100 cm converted, and two list 37.4 inches, which is 95 cm.
+          </p>
+          <p>
+            That last point is worth knowing when you compare listings. Many walking pads and budget
+            treadmills are designed in metric and their inch figures are conversions, so a "15.75 x
+            39.37 inch" belt is really a 40 x 100 cm belt. Two listings that look different in inches
+            can be the same size.
+          </p>
+        </div>
+
+        <div id="belt-size-in-cm" class="scroll-mt-24">
+          <h2>Treadmill Belt Size in Centimetres and Millimetres</h2>
+<p>
+            Outside the US, and on many walking pads sold in the US, belt sizes are given in
+            centimetres or millimetres. In metric, the median belt across the sample is <strong>51 cm wide by 140 cm long</strong> (508 x
+            1397 mm). The table converts the sizes you will meet most often.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Size (inches)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Centimetres</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Millimetres</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where it appears</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>16 x 40 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41 x 102 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">406 x 1016 mm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Most common walking-pad belt in the dataset</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>17 x 47 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">43 x 119 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">432 x 1194 mm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Longer walking pads (WalkingPad G1, R3 and Z3 sit here)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>16 x 50 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41 x 127 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">406 x 1270 mm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding treadmills that allow light jogging</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>20 x 55 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 140 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">508 x 1397 mm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Entry mid-range folding treadmills</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>20 x 60 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">508 x 1524 mm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid and premium home treadmills</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>22 x 60 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">559 x 1524 mm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home and commercial gym treadmills</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>24 x 64 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">61 x 163 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">610 x 1626 mm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The largest belts in the dataset</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Reading a metric listing.</strong> A spec line such as "running belt width 400 mm,
+            running belt length 1200 mm" describes a belt of about 15.7 x 47.2 inches, the size class of
+            the longer walking pads. A "39 cm" belt is about 15.4 inches, at the narrow end of the
+            walking-pad range. A 50 cm belt is about 19.7 inches, essentially the 20-inch mid-range
+            width, and 56 cm is the 22-inch premium and commercial width.
+          </p>
+          <p>
+            <strong>Best treadmill width in metric terms.</strong> As a rough guide, about 40 cm (16 in)
+            is the walking-only width, 45 to 46 cm (18 in) is a roomy walking pad, 51 cm (20 in) is the
+            full-size home standard and 56 cm (22 in) is gym width. Which of those suits you depends on
+            what you will do on the machine rather than on the average, which the next section
+            covers.
+          </p>
+        </div>
+
+        <div id="average-vs-right-size" class="scroll-mt-24">
+          <h2>Is the Average Size the Right Size for You?</h2>
+<p>
+            Not necessarily, and this is the most important caveat on the page. The median is a
+            description of what is for sale, not a recommendation. A median of 20 x 55
+            inches is what you get by mixing walking pads, which are meant for slow walking under a
+            desk, with gym treadmills built for sprinting. Neither group's users would be well served
+            by the number in the middle.
+          </p>
+          <p>
+            A more useful way to use the data is to find your category first and compare a machine to
+            that category's median:
+          </p>
+          <ul>
+            <li><strong>Walking under a desk:</strong> the walking-pad median of 16 x 40
+            inches is fine for many people. Look above the median (17 to 18 inches wide, 43 to 47
+            inches long) if you are tall, broad, or want room to look at a screen without drifting
+            off the edge. Our <a href="/best-wide-walking-pads/" class="text-[#0F62FE] font-medium">best wide walking pads</a> list covers that group.</li>
+            <li><strong>Walking and light jogging at home:</strong> budget folding machines at a median
+            of 16.2 x 45.5 inches are a step up in length but often no wider than a walking
+            pad. If you jog, aim for at least 50 inches of length.</li>
+            <li><strong>Regular running:</strong> the mid-range median of 20 x 57.5 inches
+            sits right on the 55 versus 60 decision. Runners above roughly 5 foot 10 are usually
+            better on 60 inches, as our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a> explains in detail.</li>
+            <li><strong>Tall runners, intervals or shared use:</strong> the premium and commercial median
+            of 22 x 60 inches is the target; see our <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium">best treadmills with a 60-inch deck</a>.</li>
+          </ul>
+          <p>
+            The general rule: buy at or above the median for the category you need, not the median of
+            the whole market. A walking pad that matches the overall average would be an unusually
+            large walking pad; a running treadmill that matches it would be on the small side.
+          </p>
+        </div>
+
+        <div id="belt-vs-deck" class="scroll-mt-24">
+          <h2>Belt Size, Running Surface, Deck and Footprint: What Listings Mean</h2>
+<p>
+            Listings use several overlapping terms, and part of the confusion around "average belt
+            size" comes from comparing different measurements.
+          </p>
+          <ul>
+            <li><strong>Running surface or running area:</strong> the usable belt area between the
+            side rails, length by width. This is what nearly every listing in our dataset quotes, and
+            it is what this page reports.</li>
+            <li><strong>Belt size (stated):</strong> on most listings, the same running-surface figure
+            under a different name. Some listings say "running belt", others "deck", for the same
+            number.</li>
+            <li><strong>Belt loop length:</strong> the full circumference of the belt if you cut it and
+            laid it flat, roughly twice the running length plus the wrap around the rollers. This is
+            the figure that matters for a <a href="/best-treadmill-replacement-belts/" class="text-[#0F62FE] font-medium" data-autolink>replacement belt</a>, and it is not what product listings quote.
+            Our guide on <a href="/how-to-replace-treadmill-belt/" class="text-[#0F62FE] font-medium">how to replace a treadmill belt</a> explains how to measure it.</li>
+            <li><strong>Overall dimensions or footprint:</strong> the size of the whole machine. A
+            60-inch belt typically sits in a frame roughly 75 to 85 inches long; for example the Spirit
+            CT850 lists a 22 x 60 inch running surface and an 85-inch set-up length on the maker's
+            site, and the <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.4 AT</a> lists 22 x 60 inches and 76 inches assembled length on
+            Amazon. For room planning, see <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">treadmill dimensions and space requirements</a>.</li>
+          </ul>
+          <p>
+            One listing in the sample illustrates why it pays to read carefully: the <a href="/peloton-tread/" class="text-[#0F62FE] font-medium" data-autolink>Peloton Tread</a>'s
+            Amazon listing gives "59 inches of running space" but no width, so it is not in the
+            dataset. Another, the Sole F85, shows both "22 x 60" and "20 x 60" in its own title, so we
+            left it out rather than guess. When a listing contradicts itself, check the
+            manufacturer's spec sheet before you buy.
+          </p>
+        </div>
+
+        <div id="size-and-price" class="scroll-mt-24">
+          <h2>How Belt Size Tracks Price</h2>
+<p>
+            Belt size is one of the clearest things you get for more money. In this sample the
+            categories line up almost perfectly with price:
+          </p>
+          <ul>
+            <li><strong>Under about $300:</strong> almost entirely walking pads and compact folders,
+            13 to 17 inches wide and under 45 inches long.</li>
+            <li><strong>About $300 to $700:</strong> budget folding treadmills and premium walking
+            pads. Most are 16 to 18 inches wide and 42 to 52 inches long. The BORGUSI (20 x 50 in,
+            $639.99) has the widest belt in this band, followed by the ATEEDGE (18.5 x 45.5 in,
+            $399.99) (Amazon, 7 Dec 2026).</li>
+            <li><strong>About $700 to $1,300:</strong> every mid-range machine in the sample is 20
+            inches wide, and half are 60 inches long. The <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon T202</a> lists a 60 x 20 inch running
+            area at $801.82 (Amazon, 7 Dec 2026), the cheapest 60-inch belt in the dataset.</li>
+            <li><strong>Above $1,300:</strong> 22 x 60 inches is the most common size (9 of 16 premium models are 22 inches wide); the BowFlex T16
+            ($2,150.00) and Sole F83 ($1,699.99) both list it (Amazon, 7 Dec 2026).</li>
+          </ul>
+          <p>
+            The practical takeaway is that the jump from a budget folding treadmill to a mid-range one
+            buys about 4 inches of width and about 12 inches of length at the median, which is
+            the difference between a machine for walking and a machine you can run on.
+          </p>
+        </div>
+
+        <div id="full-dataset" class="scroll-mt-24">
+          <h2>All 64 Models: Belt Size and Source</h2>
+<p>
+            Every model used in the medians above, with its stated belt or running-surface size and
+            where the figure came from. Amazon prices are as shown on 7 December 2026 and will change;
+            "Not shown" means the listing returned no price that day. Maker-site figures were read
+            from the manufacturer's product page the same day.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Category</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt (in)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt (cm)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon price, 7 Dec 2026</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UREVO Smart Walking Pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 x 39.80 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">38 x 101 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B097BKS6Z9)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$153.07</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad R3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.30 x 47.20 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">44 x 120 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HCYKG8N1)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$699.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad G1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17 x 47 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">43 x 119 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0H36GW9C3)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad Z3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.70 x 47.20 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40 x 120 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0H6ZXB9C5)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$559.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MERACH NovaWalk W50</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.50 x 42.50 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">42 x 108 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HJTT2S6R)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not shown</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SereneLife SLFTRD14.5 Walking Pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.53 x 39.37 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">42 x 100 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0G2PFD1GM)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$165.71</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SereneLife Foldable Treadmill with Handrail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.75 x 39.37 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40 x 100 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0H2BNL42G)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$297.42</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Jogwell 18-Inch Walking Pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18 x 43 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">46 x 109 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HPK6SCWJ)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$549.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Vitalwalk 18-Inch Walking Pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18 x 43 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">46 x 109 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0FSD5P747)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$539.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">THERUN Walking Pad with Handle Bar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 40 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41 x 102 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HB5GS69D)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$123.72</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">beachey Under Desk Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17 x 40 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">43 x 102 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0D3WCWLFF)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$69.47</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LONTEK U20F-1 Walking Pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 x 37.40 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">38 x 95 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HDSSGJGP)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$129.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT 12% Incline Walking Pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 40 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41 x 102 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0H6WZD58J)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TOPUTURE 12% Incline Walking Pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 40 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41 x 102 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0FSRXHWND)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$249.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">YPOO 15% Incline Walking Pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 x 37.40 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">38 x 95 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0DWMYV62K)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$129.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Goplus 2-in-1 Folding Treadmill 2.25HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 40 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41 x 102 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B08KDXS59Q)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$129.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Goplus 3.75HP Folding Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17 x 52 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">43 x 132 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B09D814HYX)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$429.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny Health & Fitness SF-T724011</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 50 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41 x 127 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0DMTPTP91)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">XTERRA TRX1000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 50 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41 x 127 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0FBKNYX52)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$367.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MERACH T12</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.50 x 42.50 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">42 x 108 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0F1L2BF59)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$359.98</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">THERUN 16% Incline Folding Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17 x 47.20 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">43 x 120 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0DNJVTQ2J)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$449.98</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ATEEDGE 20% Auto Incline Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18.50 x 45.50 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47 x 116 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0DX6PVSSJ)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Merax Auto-Folding Treadmill 3.5HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.35 x 41.73 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">39 x 106 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0FSCZPFKF)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$180.49</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Merax 3.0HP Auto Folding Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.70 x 43.31 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40 x 110 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0H8SXWXYK)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$219.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">YPOO M4638 Auto-Folding Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 x 37 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">38 x 94 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0D9VPS7CP)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not shown</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">BORGUSI 20-Inch Wide Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 50 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 127 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HGR5WWZB)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$639.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ORASANT 18-Inch Wide Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18 x 51 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">46 x 130 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HQN9GSS9)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$539.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY 20% Manual Incline Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.20 x 42.50 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41 x 108 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0H8SBQN88)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$240.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny Health & Fitness Manual Walking Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Budget folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13 x 42 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">33 x 107 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0D324VLZK)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$199.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny Health & Fitness SF-T723016</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 53 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 135 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0CLHK6N64)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon T101 Connect</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 140 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0F9LQY1P4)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$772.47</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon T202</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0BHZVT9T6)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$801.82</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.0 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0DJ3N5SY9)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,099.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LifeSmart TM3000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 140 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0FFVYX9F9)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F50</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 140 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HFSNMP16)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F63</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HFSXYZY4)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,099.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F65</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HFSZR19W)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Schwinn 810</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 140 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B07WZXVP3H)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Schwinn 815</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0DNFMYCTQ)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,051.01</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm Pro 2000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B08N3NL32C)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,264.59</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Echelon Stride</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mid folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 140 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B08BQS61MR)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,295.76</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm Carbon T7</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 140 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B08N2XSLY6)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,399.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.4 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B08JQQHR7R)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,799.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LifeSmart TM5000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0GP7L3Z99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F83</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HFSQP1G6)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F89</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0CYR8VFR1)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not shown</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole TT8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B003Z4G76Y)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not shown</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PaceMaster Gold Elite 503G63</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0GGT3DYS5)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,653.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3G Cardio Pro Runner X</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20.50 x 58 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">52 x 147 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B00P6VDRXU)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,399.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bowflex Treadmill 7</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B08FM19JF7)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,499.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">BowFlex T16</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0GSBKBRD8)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,150.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit XT285</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B07DLJ1QMH)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,299.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit XT385</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B006BE8T0W)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,399.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit XT485</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B07KQ8Z8JP)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,649.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit XT685</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B07KQMCPCV)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,899.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Life Fitness T3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maker site (lifefitness.com)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not taken</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Life Fitness T5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium home</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maker site (lifefitness.com)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not taken</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Life Fitness Integrity Series</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Commercial</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maker site (lifefitness.com)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not taken</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit CT800</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Commercial</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maker site (spiritfitness.com)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not taken</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit CT850</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Commercial</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maker site (spiritfitness.com)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not taken</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Precor TRM 835</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Commercial</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 152 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B00XEEAGIU)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,599.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3G Cardio Elite Runner X</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Commercial</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 62 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">56 x 157 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B00P6VGSQS)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,250.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">STEPR Tread XL</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Commercial</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">24.40 x 63 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">62 x 160 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0HPCTCWH8)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,799.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GYMOST 15.6 MPH Commercial Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Commercial</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">24 x 64 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">61 x 163 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing (ASIN B0GYVW4QB9)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,999.99</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+
+        <div id="method" class="scroll-mt-24">
+          <h2>How the Data Was Collected, and Its Limits</h2>
+<p>
+            <strong>Method.</strong> On 7 December 2026 we looked up the current Amazon listing of each
+            model through Amazon's product data interface and recorded the belt or running-surface
+            size stated in the listing's title or feature bullets. For three commercial machines and
+            two <a href="/life-fitness/" class="text-[#0F62FE] font-medium" data-autolink>Life Fitness</a> home models we used the specification table on the manufacturer's own
+            website instead. Models were included only if the listing stated both width and length.
+            Medians, means and counts are computed by a script from the table above, not typed in by
+            hand. We did not measure any machine ourselves.
+          </p>
+          <p>
+            <strong>Limits.</strong> This is a sample, not a census. It leans toward models that are
+            currently listed and that state their belt size, and the split between categories is ours.
+            A different mix of walking pads and treadmills would shift the all-model median, which is
+            why the per-category figures are the more reliable ones. Some sizes are metric conversions
+            (39.37 in is 100 cm), and makers do not all measure "running surface" the same way, so
+            differences of half an inch between listings should not be over-read.
+          </p>
+          <p>
+            <strong>Left out.</strong> Listings that gave only one dimension (for example the Peloton
+            Tread, which states 59 inches of running space but no width, and the Sunny SF-T7718, which
+            states a 20-inch width but no length), listings with contradictory figures (the <a href="/sole-f85-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F85</a>),
+            and unbranded listings with no clear specification.
+          </p>
+        </div>
+
+        <div id="verdict" class="scroll-mt-24">
+          <h2>The Verdict</h2>
+<p>
+            <strong>The median treadmill belt in 64 current models is 20 x 55 inches
+            (51 x 140 cm), but the useful answer is the median for your category:</strong> about 16 x 40 inches for walking pads, 16.2 x 45.5 for budget folders,
+            20 x 57.5 for mid-range folding treadmills and 22 x 60 for premium home and
+            commercial machines.
+          </p>
+          <p>
+            Treadmill belts are not all 15 inches; that is the narrow end of the walking-pad range.
+            Most full-size treadmills are 20 or 22 inches wide, and 60 inches is now the most common
+            length outside walking pads. Use the category medians to judge whether a listing is small,
+            typical or generous for its type, then use your height and pace to decide which type you
+            need.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Where People Go Wrong When Comparing Belt Sizes</h2>
+          <p>Most belt-size confusion comes from comparing numbers that measure different things or belong to different kinds of machine.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Using one "average" for every kind of treadmill</h3>
+              <p>The all-model median of 20 x 55 inches mixes walking pads with gym machines. Compare a walking pad with other walking pads and a running treadmill with other running treadmills; the category medians are the meaningful benchmark.</p>
+            </li>
+            <li>
+              <h3>Confusing running surface with the replacement belt size</h3>
+              <p>Listings quote the running surface. A replacement belt is sold by its full loop length, which is roughly twice as long. Ordering a "60-inch belt" for a 60-inch running surface will not fit; measure the loop or use the part number.</p>
+            </li>
+            <li>
+              <h3>Assuming a metric-looking size is unusual</h3>
+              <p>A 15.75 x 39.37 inch belt is a 40 x 100 cm belt, and 37.4 inches is 95 cm. Convert before you compare, or two near-identical walking pads will look different on paper.</p>
+            </li>
+            <li>
+              <h3>Buying the average when you are not average</h3>
+              <p>The median describes the market, not your stride. Tall walkers, runners and anyone sharing a machine with a taller partner should buy above their category median, especially on length.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The bottom line</h2>
+          <p>
+            <strong class="text-white">The average treadmill belt across 64 current models is 20 x
+            55 inches (51 x 140 cm) at the median.</strong> Walking pads sit near
+            16 x 40 inches, mid-range folding treadmills at 20 x 57.5, and premium
+            and commercial machines at 22 x 60. Belts are not all 15 inches; that is the narrow end of
+            the walking-pad range.
+          </p>
+          <p>
+            Use the category median as a yardstick for any listing, then size for yourself: our <a href="/treadmill-belt-size-guide/" class="text-[#5AA9FF] font-bold no-underline">treadmill belt size guide</a> matches belt length and width to your height and pace.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/best-20-inch-wide-treadmills/">Best 20-Inch Wide Treadmills</a></li>
+            <li><a href="/treadmill-belt-size-guide/">Treadmill Belt Size Guide</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>What is the average width of a treadmill belt?</h3></summary>
+            <p class="faq-a">
+              The median width across 64 current treadmills and walking pads is 20 inches (51 cm). By type, walking pads median 16 inches, budget folding treadmills about 16.2 inches, mid-range folding treadmills 20 inches and premium and commercial machines 22 inches (Amazon listings and maker sites, 7 Dec 2026).
+            </p>
+          </details>
+          <details>
+            <summary><h3>Are all treadmill belts 15 inches wide?</h3></summary>
+            <p class="faq-a">
+              No. Only 4 of 64 models in our sample have a 15-inch belt, and widths run from 13 to 24.4 inches. Fifteen inches is a walking-pad width; 36 of the 64 models are 20 inches or wider.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the standard treadmill belt size?</h3></summary>
+            <p class="faq-a">
+              There is no single standard, but the most common sizes are 22 x 60 inches (premium home and commercial), 20 x 60 and 20 x 55 inches (mid-range home treadmills) and about 16 x 40 inches (walking pads). The median across all 64 models we checked is 20 x 55 inches.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the average size of the belt on a treadmill in cm?</h3></summary>
+            <p class="faq-a">
+              The median is 51 cm wide by 140 cm long. Walking pads median about 41 x 102 cm, mid-range treadmills 51 x 146 cm, and premium and commercial treadmills 56 x 152 cm.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How long is the running belt on a treadmill usually?</h3></summary>
+            <p class="faq-a">
+              The median stated belt length is 55 inches (140 cm) across all 64 models, and 60 inches if walking pads are excluded. Walking pads are usually about 37 to 47 inches long; full-size home treadmills are 55 or 60 inches.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What belt width does a commercial treadmill have?</h3></summary>
+            <p class="faq-a">
+              Usually 22 inches (56 cm). Every commercial model in our sample was at least 22 inches wide and 60 inches long, and a couple of oversized machines reach 24 inches wide and 63 to 64 inches long.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the normal size of a walking pad belt?</h3></summary>
+            <p class="faq-a">
+              The median walking-pad belt is 16 x 40 inches (41 x 102 cm) across 16 models. The range runs from 15 to 18 inches wide and 37.4 to 47.2 inches long.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Buying Guides">
+          <h2 class="section-title">More in Buying Guides</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/guides/" class="btn-ghost">See all Buying Guides</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Belt Size Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/best-20-inch-wide-treadmills/" class="card">
+            <div class="c-kicker">Picks</div>
+            <div class="c-title">Best 20-Inch Wide Treadmills</div>
+            <p class="c-blurb">The Horizon 7.0 AT is the best 20-inch wide treadmill: a 20 x 60 in.</p>
+          </a>
+          <a href="/treadmill-belt-size-guide/" class="card">
+            <div class="c-kicker">Sizing</div>
+            <div class="c-title">Treadmill Belt Size Guide</div>
+            <p class="c-blurb">Deck length and width by height and pace, and when 55 inches stops being enough.</p>
+          </a>
+          <a href="/best-wide-treadmills/" class="card">
+            <div class="c-kicker">Best Of</div>
+            <div class="c-title">Best Wide Treadmills</div>
+            <p class="c-blurb">Machines with 22-inch and wider belts for runners and broad-framed users.</p>
+          </a>
+          <a href="/best-treadmills-for-tall-walkers/" class="card">
+            <div class="c-kicker">Best Of</div>
+            <div class="c-title">Best Treadmills for Tall Walkers</div>
+            <p class="c-blurb">Longer decks and higher handrails for walkers over six feet.</p>
+          </a>
+          <a href="/best-treadmills-with-60-inch-deck/" class="card">
+            <div class="c-kicker">Best Of</div>
+            <div class="c-title">Best Treadmills With a 60-Inch Deck</div>
+            <p class="c-blurb">Full-length belts for running, intervals and tall users.</p>
+          </a>
+          <a href="/treadmill-dimensions-space-requirements/" class="card">
+            <div class="c-kicker">Space</div>
+            <div class="c-title">Treadmill Dimensions and Space Requirements</div>
+            <p class="c-blurb">Footprint, ceiling height and safety clearance behind the belt.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

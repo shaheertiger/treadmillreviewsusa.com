@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['Treadmill Incline', 'Not Working?'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             <strong>Power cycle properly.</strong> Switch off at the machine, unplug at the wall,
             wait a full minute, and restart. A quick off-and-on at the switch does not always reset
             the controller; unplugging does. This alone clears a good share of incline and
-            communication faults.
+            communication faults. On a ProForm, our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline that is not working</a> gives the calibration steps by console. Our guide to <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">resetting a treadmill</a> walks through that power cycle and the resets that come after it.
           </p>
           <p>
             <strong>Try manual mode.</strong> Programmes, connected workouts and app-controlled
@@ -250,7 +250,7 @@ export default {
             than it used to, or that manages unloaded but not with a user aboard, is a motor losing
             strength or a mechanism gaining resistance. Clean, inspect and, if the manual allows,
             lubricate the lift screw and pivots with what the manual specifies — not deck silicone
-            and not <a href="/can-you-use-wd40-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WD-40</a> — before concluding the motor is at fault.
+            and not <a href="/can-you-use-wd40-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WD-40</a> — before concluding the motor is at fault. On a LIVESTRONG, our <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill troubleshooting</a> guide covers the incline too.
           </p>
           <p>
             Lift motors are usually replaceable bolt-on parts for mainstream models, and the

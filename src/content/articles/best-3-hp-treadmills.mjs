@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best 3 HP Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Best 3 HP', 'Treadmills'],
   standfirst:
@@ -129,7 +129,7 @@ export default {
             called &ldquo;3 HP&rdquo;, which is why the bare number tells you so little. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
             puts a typical peak figure at roughly 1.5 to 2 times the continuous one, so a motor sold as
-            3.0 HP peak may sustain far less than a motor sold as 3.0 CHP.
+            3.0 HP peak may sustain far less than a motor sold as 3.0 CHP. For the next size up, see our picks of the <a href="/best-4-hp-treadmills/" class="text-[#0F62FE] font-medium">best 4 HP treadmills</a>.
           </p>
           <p>
             Across the listings we read on 30 November 2026, the 3 HP was written in four different ways:
@@ -560,6 +560,12 @@ export default {
   ],
   relatedHeading: 'Related Treadmill Motor Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best 4 HP Treadmills',
+      blurb: 'Only 1 of 7 "4 HP" treadmills states its continuous rating: 2 HP.',
+      url: '/best-4-hp-treadmills/',
+    },
     {
       kicker: 'Motors',
       title: 'Treadmill Horsepower Guide',

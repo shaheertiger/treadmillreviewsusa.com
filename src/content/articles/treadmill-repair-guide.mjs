@@ -6,7 +6,7 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
   socialProof: '2.2k',
   h1: ['Treadmill Repair Guide:', 'What to Fix Yourself, What to Pay For'],
@@ -47,7 +47,7 @@ export default {
             or two parts, and the cheap checks — is the deck dry, is the drive belt intact, does
             the motor try to run, is there a speed signal — narrow it to one. Owners who skip that
             step pay for controllers when the fault was a dry deck, and motors when the fault was
-            a drive belt.
+            a drive belt. Our guide to <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill drive belt replacement cost</a> sets out what that part costs.
           </p>
           <p>
             On cost, the pattern is simple. Owner-serviceable repairs are usually tens of dollars in
@@ -190,7 +190,7 @@ export default {
             works through each symptom in more detail, and the brand-specific guides on the site
             cover console behaviour that differs by manufacturer. Our <a href="/echelon-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Echelon troubleshooting guide</a>,
             for example, sets out what each Stride error code from E00 to E09 means, and our
-            <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> covers the reset switch, status light and error log on Precor machines. Our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> does the same for Sunny’s E01 to E10 codes.
+            <a href="/precor-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Precor troubleshooting guide</a> covers the reset switch, status light and error log on Precor machines. Our <a href="/sunny-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sunny troubleshooting guide</a> does the same for Sunny’s E01 to E10 codes. For a cross-brand overview, see our guide to <a href="/treadmill-error-codes/" class="text-[#0F62FE] font-medium">treadmill error codes</a>.
           </p>`,
     },
     {
@@ -200,7 +200,7 @@ export default {
             The <strong>motor control board</strong> — MCB, controller, motor controller, lower
             board, depending on the brand — deserves a section of its own because it is the
             component owners search for most, the one most often replaced on a guess, and the one
-            where the guess costs the most.
+            where the guess costs the most. Our guide to the <a href="/treadmill-motor-control-board/" class="text-[#0F62FE] font-medium">treadmill motor control board</a> goes through the signs of failure and the checks to make before you order one.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What it does</h3>
           <p>
@@ -486,7 +486,7 @@ export default {
             Nearly every expensive treadmill repair is preceded by a cheap one that was not done.
             Controllers fail because dry decks loaded them for years; motors fail because brushes
             were never checked and dust was never cleared; belts fail early because tension was
-            set by guesswork. The maintenance that prevents all of that takes a few hours a year.
+            set by guesswork. The maintenance that prevents all of that takes a few hours a year. If you want to keep even that to a minimum, see our pick of the <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">best low-maintenance treadmills</a>.
           </p>
           <ul>
             <li>Lubricate the deck at the manual's interval, and check it by hand between times.</li>
@@ -620,5 +620,5 @@ export default {
             <a href="/treadmill-warranty-guide/" class="text-[#5AA9FF] font-bold no-underline">warranty guide</a>
             explains what is usually covered.`,
   ],
-  modified: '2026-12-04',
+  modified: '2026-12-07',
 };

@@ -7,9 +7,9 @@ export default {
   kicker: 'Explainer',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['What Does a Treadmill', 'Stress Test Show?'],
   standfirst:
@@ -409,6 +409,12 @@ export default {
   ],
   relatedHeading: 'Related Training Guides',
   related: [
+    {
+      kicker: 'Training',
+      title: 'Positive Treadmill Stress Test: What It Means and What Comes Next',
+      blurb: 'A positive treadmill stress test usually means 1 mm or more of flat or downsloping ST depression during exercise: what it shows, its…',
+      url: '/positive-treadmill-stress-test/',
+    },
     {
       kicker: 'Training',
       title: 'Treadmill Heart Rate Zones',

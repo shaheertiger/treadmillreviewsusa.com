@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best ProForm Treadmills',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.9k',
   h1: ['Best ProForm Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -220,7 +220,7 @@ export default {
             phone or tablet. You connect that device to the treadmill over Bluetooth, and iFIT then
             runs on the device and controls the machine's speed and incline. Both are rated to 300
             lb, both fold, and both reach 12% incline. They differ on the deck and the speed: the
-            TLX has a 20 by 60-inch belt and 12 mph, the TLS an 18 by 55-inch belt and 10 mph.
+            TLX has a 20 by 60-inch belt and 12 mph, the TLS an 18 by 55-inch belt and 10 mph. For the TLS against the top Carbon model, see <a href="/proform-carbon-pro-9000-vs-carbon-tls/" class="text-[#0F62FE] font-medium">ProForm Carbon Pro 9000 vs Carbon TLS</a>.
           </p>
           <p>
             <strong>What the series name does not tell you.</strong> Both series have the same
@@ -260,7 +260,7 @@ export default {
             <strong>Belt width.</strong> Every current ProForm except the TLS has a 20-inch belt;
             the TLS is 18 inches. Twenty inches is the common width at this price. It is narrower
             than the 22 inches on NordicTrack's Commercial series and some Sole models, which
-            matters most to broad-shouldered runners and anyone who drifts on the belt.
+            matters most to broad-shouldered runners and anyone who drifts on the belt. Our roundup of the <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch treadmills</a> compares machines at the common width across brands.
           </p>
           <p>
             <strong>User capacity.</strong> The two Pro Series machines are rated to 350 lb and the
@@ -303,7 +303,7 @@ export default {
             independent review of the Carbon TLX reports that the treadmill has to be unlocked
             through the app on a device before first use, even if you never subscribe, and that
             iFIT's audio plays through the device rather than the treadmill's speakers. Once set
-            up, the console's buttons control speed and incline without any subscription.
+            up, the console's buttons control speed and incline without any subscription. If the incline ever sticks, our guide to a <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline not working</a> covers calibration.
           </p>
           <p>
             That has two practical consequences. First, the screen on a Pro Series machine is worth
@@ -423,7 +423,7 @@ export default {
             circuit. Our
             <a href="/treadmill-extension-cord/" class="text-[#0F62FE] font-medium">extension cord and circuit guide</a>
             explains why plugging into a shared power strip causes faults that look like a failing
-            machine.
+            machine. If a ProForm does stop responding, our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">resetting a ProForm treadmill</a> explains which reset to try.
           </p>
           <p>
             <strong>Diary the iFIT renewal.</strong> A purchase from ProForm's site came with a month

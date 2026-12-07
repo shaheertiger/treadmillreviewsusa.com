@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Treadmill Fan Not Working',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Treadmill Fan', 'Not Working?'],
   standfirst:
@@ -51,7 +51,7 @@ export default {
             <strong>Press the fan button (or the fan icon on the workout screen) and step through every speed; if nothing
             happens, unplug the treadmill for five minutes, plug it straight into the wall and try again; then check the
             grille for a blockage. If the console works but the fan still will not spin, the fan or its connection has
-            failed, and that is a parts or warranty job.</strong> Most fans come back at the first or second step.
+            failed, and that is a parts or warranty job.</strong> Most fans come back at the first or second step. Our page on <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a> explains the full power cycle and console resets.
           </p>
           <ul>
             <li><strong>Check the control.</strong> Some fans have one on/off key, some have several speeds and an

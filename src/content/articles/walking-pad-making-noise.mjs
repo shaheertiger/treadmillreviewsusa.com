@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-27',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Walking Pad Making Noise?', 'Squeak, Click and Hum Fixes'],
   standfirst:
@@ -169,7 +169,7 @@ export default {
             names. WalkingPad&rsquo;s maintenance guide (read 27 November 2026) warns against household oils and products like
             WD-40, which it says can degrade belt material and may void the warranty. Our step-by-step
             <a href="/how-to-lubricate-a-walking-pad/" class="${a}">how to lubricate a walking pad</a> guide shows how to reach
-            the deck on a pad with no side rails.
+            the deck on a pad with no side rails. Dirt can be a cause too; see <a href="/how-to-clean-a-walking-pad/" class="text-[#0F62FE] font-medium">how to clean a walking pad</a>.
           </p>
           <p>
             <strong>Something loose.</strong> A walking pad shell is made of panels, end caps and covers held on by small

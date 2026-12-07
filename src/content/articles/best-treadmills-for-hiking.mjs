@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Best Treadmills for Hiking', 'Incline and Decline for Trail Prep'],
   standfirst:
@@ -254,7 +254,7 @@ export default {
             both directions, and adjusted for the other things that matter on a steep, slow, loaded
             walk: belt length, what there is to hold, and a user rating with room for a pack.
             Motor rating and top speed counted for little, except where a slow or short machine
-            would limit the workout.
+            would limit the workout. One machine that reaches 30% is covered in our <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus review</a>.
           </p>
           <p>
             Several machines nearly made the list. NordicTrack’s X-series incline trainers combine

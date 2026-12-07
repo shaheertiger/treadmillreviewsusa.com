@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-05',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Best Mini Treadmills', 'for Small Homes and Desks'],
   standfirst:
@@ -577,7 +577,7 @@ export default {
             or your arms end up too high. The flat pads differ most here: the E1L is about 4 to 5 inches
             tall, the Egofit about 7 to 7.5. Our guide to
             <a href="/standing-desk-height-for-walking-pad/" class="text-[#0F62FE] font-medium">standing desk height for a walking pad</a>
-            gives the measurements.
+            gives the measurements. Our guide on <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a> covers what to do once it is in place.
           </p>
           <p>
             <strong>Desk depth and leg spacing.</strong> A pad has to fit between the desk legs and leave

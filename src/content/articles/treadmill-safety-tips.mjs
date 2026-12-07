@@ -6,9 +6,9 @@ export default {
   kicker: 'Safety',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['Treadmill Safety Tips', 'for Kids, Pets and You'],
   standfirst:
@@ -215,7 +215,7 @@ export default {
             deliberately doing so at low speed and holding on; our
             <a href="/walking-backwards-on-a-treadmill/" class="text-[#0F62FE] font-medium">backward walking guide</a>
             covers doing it safely. And if you feel dizzy or unwell, slow down and stop before
-            stepping off rather than jumping to the side rails at speed.
+            stepping off rather than jumping to the side rails at speed. Our guide to <a href="/dizzy-after-treadmill/" class="text-[#0F62FE] font-medium">feeling dizzy after the treadmill</a> explains the common causes.
           </p>`,
     },
     {

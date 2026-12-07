@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-30',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['Sunny Treadmill Troubleshooting:', 'Power, Belt, Console and Remote'],
   standfirst:
@@ -147,7 +147,7 @@ export default {
             The SF-T7603 and SF-T4400 SMART manuals say the treadmill needs a 10-amp, 100 to 120 V power source and a
             properly grounded outlet that matches the plug, with no adapter. Both say never to use a GFCI wall
             outlet, never to run the treadmill from a generator or UPS, and never to remove a cover without first
-            disconnecting the power. The SF-T7515SMART manual repeats the GFCI warning.
+            disconnecting the power. The SF-T7515SMART manual repeats the GFCI warning. Our guide to the <a href="/treadmill-gfci-outlet/" class="text-[#0F62FE] font-medium">treadmill GFCI outlet</a> explains why makers give that warning and what to do about it.
           </p>
           <p>
             Sunny&rsquo;s &ldquo;GFCI/AFCI Outlets&rdquo; article (updated 13 June 2024) explains why. Treadmills use the

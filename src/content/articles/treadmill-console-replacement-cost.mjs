@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-02',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Treadmill Console Replacement Cost:', 'Consoles, Boards, Cables and Labor'],
   standfirst: `A complete replacement console for a home treadmill cost $300 to $900 in most of the 27 listings we checked on 2 December 2026, with a median of $585; touchscreen consoles ran up to $1,299 and more. Before you buy one, rule out the cheaper parts that blank a display: a $10 to $120 console cable or a $110 to $340 lower motor control board.`,
@@ -64,7 +64,7 @@ export default {
           <p>
             If your display has only just gone blank, start with the free checks in our guide to a
             <a href="/treadmill-console-not-working/" class="text-[#0F62FE] font-medium">treadmill console that is not working</a>:
-            a safety key, a power cycle or a loose plug fixes a lot of &ldquo;dead&rdquo; consoles.
+            a safety key, a power cycle or a loose plug fixes a lot of &ldquo;dead&rdquo; consoles. Before pricing a new console, try the steps in our guide on <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a>.
           </p>`,
     },
     {

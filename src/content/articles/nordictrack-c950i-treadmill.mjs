@@ -18,10 +18,10 @@ export default {
     "The NordicTrack C950i is discontinued. Its published specs, what iFIT's 30 April 2023 cut-off means for it, where parts come from, and how to check a used one.",
   crumbLabel: 'NordicTrack C950i Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['NordicTrack C950i', 'Treadmill: Buying One Now'],
   standfirst:
@@ -130,7 +130,7 @@ export default {
             <strong>The NordicTrack C950i is discontinued, so the only way to buy one is used, and a used one
             is only worth buying cheaply, after a proper test, and on the understanding that it is a manual
             treadmill now.</strong> iFIT ended support for older-generation machines on 30 April 2023; machines
-            that lost support still run in manual mode with their preloaded workouts.
+            that lost support still run in manual mode with their preloaded workouts. For faults on machines of this age, see our guide to <a href="/old-nordictrack-treadmill-problems/" class="text-[#0F62FE] font-medium">old NordicTrack treadmill problems</a>.
           </p>
           <p>
             What made the C950i appealing when new still holds: a full 20 by <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch belt</a> on a folding frame,
@@ -205,7 +205,7 @@ export default {
             still be used in manual mode and for any workouts preloaded on the machine. It singles out machines
             that use an external iFIT Wifi Module as affected, and asks owners to compare their console with the
             pictures in the notice, or to contact iFIT by email (upgrade@ifit.com) or phone (844-867-4562) if
-            unsure.
+            unsure. For newer consoles that are still supported, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> guide covers the common faults.
           </p>
           <p>
             We could not find a model-by-model list. A C950i belongs to the generation the notice describes,

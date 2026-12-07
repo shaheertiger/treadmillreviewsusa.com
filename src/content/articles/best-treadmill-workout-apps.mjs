@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-15',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '2.2k',
   h1: ['Best Treadmill Workout Apps', 'and What Each One Controls'],
   standfirst:
@@ -34,7 +34,7 @@ export default {
             The quick version: iFIT if you own or are buying a <a href="/nordictrack-vs-proform/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack or ProForm</a> treadmill and
             want the machine to follow the workout; Zwift or Kinomap if you want a virtual route on a
             machine you already own; Nike Run Club if you want a free coach in your ear; Runna if you
-            are training for a race; and Strava to keep the record whatever else you use.
+            are training for a race; and Strava to keep the record whatever else you use. For filmed routes that do not need a membership, see <a href="/scenic-treadmill-routes-without-subscription/" class="text-[#0F62FE] font-medium">free ways to run scenic routes on a treadmill</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead><tr>

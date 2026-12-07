@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Can You Use a Treadmill Every Day',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Can You Use a Treadmill', 'Every Day?'],
   standfirst:
@@ -114,7 +114,7 @@ export default {
             happened, repeatedly, and the load accumulates instead of building fitness. Heart and
             lung fitness improve quickly, so a beginner often feels capable of daily running well
             before their legs are — a mismatch that is behind many of the shin, Achilles and knee
-            complaints new runners develop.
+            complaints new runners develop. If your shins are already sore, our guide to <a href="/shin-splints-from-treadmill/" class="text-[#0F62FE] font-medium">shin splints from the treadmill</a> covers the causes and how to recover.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A rough guide by experience</h3>
           <ul>

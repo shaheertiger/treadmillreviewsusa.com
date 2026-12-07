@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Best Folding Treadmills With Incline', 'Real Treadmills That Climb, Then Fold Away'],
   standfirst:
@@ -230,7 +230,7 @@ export default {
             guide ranks folding machines on the fold itself, and our
             <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium">best auto incline treadmills</a>
             guide ranks powered incline whether or not the machine folds. This page is the overlap,
-            and none of its six picks repeats either of those lists.
+            and none of its six picks repeats either of those lists. If a touchscreen matters more to you than incline, our list of <a href="/best-folding-treadmills-with-touchscreen/" class="text-[#0F62FE] font-medium">folding treadmills with touchscreens</a> covers that overlap instead.
           </p>`,
     },
     {
@@ -341,7 +341,7 @@ export default {
             no incline motor to wear out or fault. If your plan is a daily walk at a fixed gentle
             grade, set once before you step on, manual incline does exactly that. What it cannot do
             is intervals, and you will not change it often in practice because each change means
-            stopping, stepping off and moving the deck.
+            stopping, stepping off and moving the deck. If that suits you, see our picks for the <a href="/best-treadmills-with-manual-incline/" class="text-[#0F62FE] font-medium">best treadmills with manual incline</a>.
           </p>
           <p>
             A practical test: if you can picture yourself changing the incline more than once in a

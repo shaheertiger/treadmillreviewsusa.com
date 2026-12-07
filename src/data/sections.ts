@@ -75,6 +75,34 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-home/',
           },
           {
+            title: 'Best 4 HP Treadmills (2026): 7 Picks, Peak vs Continuous Checked',
+            description:
+              'Only 1 of 7 "4 HP" treadmills states its continuous rating: 2 HP. The 3G Cardio Elite Runner X ($4,250) is best overall; UREVO is best under $1,000.',
+            badge: 'Roundup',
+            url: '/best-4-hp-treadmills/',
+          },
+          {
+            title: 'Best 20-Inch Wide Treadmills (2026): 7 Picks From $627 to $1,099',
+            description:
+              'The Horizon 7.0 AT is the best 20-inch wide treadmill: a 20 x 60 in. deck, 325 lb rating and $1,099 on 7 Dec 2026. Seven 20-inch belts from $626.99.',
+            badge: 'Roundup',
+            url: '/best-20-inch-wide-treadmills/',
+          },
+          {
+            title: 'Best Rebounders for Heavy People (2026): 7 Rated 310 to 550 lb',
+            description:
+              'The BCAN BT4 is the best rebounder for heavy people: 500 lb rating, adjustable bungees and a handle for $299.99 on 7 Dec 2026. Seven picks rated 310 to 550 lb.',
+            badge: 'Roundup',
+            url: '/best-rebounders-for-heavy-people/',
+          },
+          {
+            title: 'Best Folding Rebounders (2026): 7 Picks by Folded Size and Setup',
+            description:
+              'The BCAN BT8 is the best folding rebounder: one-step fold, 500 lb static rating, $239.99 on 7 Dec 2026. Seven foldable picks from $69.97 to $849.',
+            badge: 'Roundup',
+            url: '/best-folding-rebounders/',
+          },
+          {
             title: "Best Treadmills for Two People",
             description:
               "Six treadmills for couples: capacity margin, a belt long enough for the taller user, and two-profile consoles.",
@@ -262,6 +290,20 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-treadmills/',
           },
           {
+            title: 'Best Treadmills With Adjustable Handlebars (2026): 7 Picks',
+            description:
+              'The CIIHI 15% is the best treadmill with adjustable handlebars: 6 heights from 26.5 to 39.5 in., 400 lb, $263.99 on 7 Dec 2026. Seven picks compared.',
+            badge: 'Roundup',
+            url: '/best-treadmills-with-adjustable-handlebars/',
+          },
+          {
+            title: 'Best Basic Treadmill for Walking (2026): 7 Simple Picks From $368',
+            description:
+              'The best basic treadmill for walking is the Sunny Auto Incline Treadmill: 20 x 53 in. belt, 2.5 HP, 300 lb, 15% incline, $699.99 (7 Dec 2026). 7 picks.',
+            badge: 'Roundup',
+            url: '/best-basic-treadmills-for-walking/',
+          },
+          {
             title: 'Best Walking Pads on Amazon',
             description:
               'Seven walking pads matched to their Amazon listings, from a $135 flat pad to 14% incline, with seller, return and warranty checks.',
@@ -328,6 +370,20 @@ export const SECTIONS: Section[] = [
               'Walking pads that add a powered or fixed incline, and how much grade a pad can realistically give you.',
             badge: 'Incline pad',
             url: '/best-walking-pads-with-incline/',
+          },
+          {
+            title: 'Best Walking Pads With Long Warranty (2026): 6 Picks to 10 Years',
+            description:
+              'The LifeSpan TX6 has the longest walking pad warranty we found: 10 years on the frame and 2 on parts, $1,299. Most pads get 1 to 2 years. 6 picks compared.',
+            badge: 'Roundup',
+            url: '/best-walking-pads-with-long-warranty/',
+          },
+          {
+            title: 'Best Walking Pads With Desk (2026): 7 3-in-1 Picks From $160',
+            description:
+              'The Hccsport 4.0HP 3-in-1 is the best walking pad with desk: a 24.5 x 12 in. removable desk, 330 lb rating and 9% incline for $279.99 on 7 Dec 2026.',
+            badge: 'Roundup',
+            url: '/best-walking-pads-with-desk/',
           },
           {
             title: 'Best Cheap Walking Pads',
@@ -412,6 +468,27 @@ export const SECTIONS: Section[] = [
             url: '/best-incline-treadmills/',
           },
           {
+            title: 'Best Treadmills for 12-3-30 (2026): 7 Picks That Reach 12%',
+            description:
+              'The Horizon T202 is the best treadmill for 12-3-30: a 12% incline, 20 x 60 in. deck and 325 lb rating for $801.82 on 7 Dec 2026. Seven picks from $127.49.',
+            badge: 'Roundup',
+            url: '/best-treadmills-for-12-3-30/',
+          },
+          {
+            title: 'Best Treadmills With Manual Incline (2026): 7 Picks From $140',
+            description:
+              'The MERACH T16 is the best manual incline treadmill: 3 levels to 8%, a 16.5 x 43.5 in. belt and 300 lb rating for $332.99 on 7 Dec 2026. 7 picks, $140 to $600.',
+            badge: 'Roundup',
+            url: '/best-treadmills-with-manual-incline/',
+          },
+          {
+            title: 'Best Low-Maintenance Treadmills With Incline (2026): 7 Picks',
+            description:
+              'The Life Fitness Run CX lists no lube step and Landice asks for lube once a year. 7 incline treadmills ranked by maker-stated upkeep and warranty.',
+            badge: 'Roundup',
+            url: '/best-low-maintenance-treadmills/',
+          },
+          {
             title: "Best Incline Trainers",
             description: "True incline trainers that climb to 30\u201345%, and where NordicTrack's X-series fits.",
             badge: "Incline",
@@ -476,6 +553,27 @@ export const SECTIONS: Section[] = [
               'What each machine becomes when you stop paying, and the five-year cost of the ones that need a fee.',
             badge: 'No fees',
             url: '/best-treadmills-without-subscriptions/',
+          },
+          {
+            title: 'Best Folding Treadmills With Touchscreen (2026): 8 Real Screens',
+            description:
+              'The Sole F83 ($1,799.99) is the best folding treadmill with a touchscreen and no subscription. 8 picks with real 10 to 24 in. screens, from $468.',
+            badge: 'Roundup',
+            url: '/best-folding-treadmills-with-touchscreen/',
+          },
+          {
+            title: 'Scenic Route Treadmills Without Subscription: 3 Free Ways to Run',
+            description:
+              'Yes, you can: free YouTube route videos, the free SunnyFit app (10,000+ scenic routes) and Kinomap’s free map mode all work with no membership.',
+            badge: 'Roundup',
+            url: '/scenic-treadmill-routes-without-subscription/',
+          },
+          {
+            title: 'Does Sole Treadmill Require a Subscription? No: 9 Models Checked',
+            description:
+              'No. All 9 treadmills on Sole’s US site list a free SOLE+ app and no monthly subscription (7 Dec 2026). Zwift and Kinomap are optional paid extras.',
+            badge: 'Roundup',
+            url: '/does-sole-treadmill-require-a-subscription/',
           },
         ],
       },
@@ -759,6 +857,27 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-under-500/',
           },
           {
+            title: 'Walking Pad Belt Replacement Cost (2026): $0-$380 or a New Pad',
+            description:
+              'A walking pad belt costs $0 under warranty. Out of it, makers quote by email; treadmill belts ran $58-$216 on 7 Dec 2026, and a technician adds $269.99.',
+            badge: 'Cost guide',
+            url: '/walking-pad-belt-replacement-cost/',
+          },
+          {
+            title: 'How Much Electricity Does a Walking Pad Use? ~180 W, $1/Month',
+            description:
+              'A walking pad draws about 100 to 300 watts while you walk, around 180 W typically, so an hour a day costs about $1 a month at the 18-cent US average rate.',
+            badge: 'Cost guide',
+            url: '/how-much-electricity-does-a-walking-pad-use/',
+          },
+          {
+            title: 'How Much Does an AlterG Treadmill Cost? (2026): $32K to $45K',
+            description:
+              'An AlterG treadmill costs about $32,000 to $45,000 to buy (median $40,620 across 22 federal orders); sessions run $12.50 to $75 each in the US.',
+            badge: 'Cost guide',
+            url: '/how-much-does-an-alterg-treadmill-cost/',
+          },
+          {
             title: 'Best Treadmills Under $600',
             description:
               'Five real treadmills (not walking pads) from $552 to $590: 18-20 in. belts, up to 400 lb, picked for walking and jogging.',
@@ -870,6 +989,41 @@ export const SECTIONS: Section[] = [
               'Typical US prices from walking pads to gym machines, what each tier buys, and the costs after checkout.',
             badge: 'Price tiers',
             url: '/how-much-does-a-treadmill-cost/',
+          },
+          {
+            title: 'Treadmill Drive Belt Replacement Cost (2026): $20-$40, Median $25',
+            description:
+              'A treadmill drive belt cost $20 to $40 on 7 Dec 2026 (median $24.99 across 419 parts). Maker stores asked $7.19 to $38.99; a technician adds $185 to $270.',
+            badge: 'Cost guide',
+            url: '/treadmill-drive-belt-replacement-cost/',
+          },
+          {
+            title: 'How Much Does a UMAY Treadmill Cost? (2026): $129 to $600',
+            description:
+              'A UMAY treadmill costs $129.49 to $499.99 on Amazon and $159.99 to $599.99 on UMAY’s store (7 Dec 2026); most models sell for about $240 to $300.',
+            badge: 'Cost guide',
+            url: '/how-much-does-a-umay-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a DeerRun Walking Pad Cost? (2026): $119–$319',
+            description:
+              'DeerRun walking pads cost $119 to $319 on DeerRun’s store on 7 Dec 2026, about $239 typical; Amazon had them from $119. Every model, extras and returns.',
+            badge: 'Cost guide',
+            url: '/how-much-does-a-deerrun-walking-pad-cost/',
+          },
+          {
+            title: 'How Much Does a Smart Treadmill Cost? (2026): $999 to $2,900',
+            description:
+              'Most smart treadmills with a touchscreen cost $999 to $2,900 (7 Dec 2026), about $2,000 typical, plus $0 to $49.99 a month for classes.',
+            badge: 'Cost guide',
+            url: '/how-much-does-a-smart-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a WELLFIT Treadmill Cost? (2026): $160 to $850',
+            description:
+              'WELLFIT treadmills cost $159.99 to $849.99 on its store on 7 Dec 2026: the TM037 pad $159.99, the TM007 $429.99. Amazon prices, warranty and return fees.',
+            badge: 'Cost guide',
+            url: '/how-much-does-a-wellfit-treadmill-cost/',
           },
           {
             title: 'How Much Does a NordicTrack Treadmill Cost?',
@@ -1498,6 +1652,13 @@ export const SECTIONS: Section[] = [
             url: '/nordictrack/',
           },
           {
+            title: 'XTERRA TR95H Hiker Treadmill Review (2026): Specs, Price, Desk',
+            description:
+              'The XTERRA TR95H Hiker is $2,199.99 (7 Dec 2026): 3.0 HP, a 20 x 52 in. deck, 7.5 mph, 40 climbing levels, a built-in desk and a 300 lb limit.',
+            badge: 'Review',
+            url: '/xterra-tr95h-treadmill/',
+          },
+          {
             title: 'ProForm Treadmills',
             description: 'NordicTrack’s budget-accessible sibling brand, model by model.',
             badge: 'Brand guide',
@@ -1988,6 +2149,83 @@ export const SECTIONS: Section[] = [
             url: '/nordictrack-commercial-1750-treadmill/',
           },
           {
+            title: 'LifeSmart TM4000 Treadmill Review (2026): TM4000C Specs, Price',
+            description:
+              'The LifeSmart TM4000C PowerTouch costs $1,199: a 20 x 60 in. belt, 0-14 mph, 3.5 HP brushless motor, -3% to 10% incline, 300 lb limit and a 1-year warranty.',
+            badge: 'Review',
+            url: '/lifesmart-tm4000-treadmill/',
+          },
+          {
+            title: 'AlterG Anti-Gravity Treadmill (2026): NEO, NEO+ and PRO Specs',
+            description:
+              'The AlterG anti-gravity treadmill unweights you to as little as 20% of body weight in 1% steps. NEO and NEO+ take users of 80-400 lb and run to 10 mph.',
+            badge: 'Review',
+            url: '/alterg-anti-gravity-treadmill/',
+          },
+          {
+            title: 'LifeSmart TM5000 Treadmill Review (2026): Specs, Price, Verdict',
+            description:
+              'The LifeSmart TM5000 is $1,699 on Amazon: 15% incline, -3% decline, 14 mph, a 20 x 60 in. belt, a 16 in. screen and auto-fold, with a 1-year warranty.',
+            badge: 'Review',
+            url: '/lifesmart-tm5000-treadmill/',
+          },
+          {
+            title: 'LifeSmart TM3000 Treadmill Review (2026): $1,199, Specs, Warranty',
+            description:
+              'The LifeSmart TM3000 is a self-folding treadmill: 20 x 55 in. belt, 0.6-12.5 mph, -3% to 10% incline, 300 lb. $1,199 on Amazon, 7 Dec 2026.',
+            badge: 'Review',
+            url: '/lifesmart-tm3000-treadmill/',
+          },
+          {
+            title: 'LifeSmart TM2202 Treadmill Review (2026): $599 Walking Pad Desk',
+            description:
+              'The LifeSmart TM2202 is a $599 3-in-1 walking pad with a tabletop: 17 x 48 in. belt, 0-3.7 mph walking, 7.5 mph jogging, 2.5 HP brushless motor, 265 lb.',
+            badge: 'Review',
+            url: '/lifesmart-tm2202-treadmill/',
+          },
+          {
+            title: 'LiveStrong LS10.0T Treadmill (2026): Specs, Size, Warranty',
+            description:
+              'The LiveStrong LS10.0T has a 2.75 CHP motor, a 325 lb limit and folds to 35 x 43 in. Warranty: lifetime frame and motor, 3 yr parts, 1 yr labour. Discontinued.',
+            badge: 'Review',
+            url: '/livestrong-ls10-0t-treadmill/',
+          },
+          {
+            title: 'Yesoul T5 Plus Treadmill Review (2026): 30% Incline, $1,399.99',
+            description:
+              'The Yesoul T5 Plus is $1,399.99 at Yesoul (7 Dec 2026): 20 x 60 in. deck, 12.4 mph, 30% incline, 2.0 HP continuous, 5-year frame. Not sold on Amazon.',
+            badge: 'Review',
+            url: '/yesoul-t5-plus-treadmill/',
+          },
+          {
+            title: 'LifeSmart TM6500 PowerTouch Treadmill Review (2026): Specs, Price',
+            description:
+              'The LifeSmart TM6500 is a Costco-only PowerTouch treadmill: 22 in. touchscreen, 4.0 HP, 14 mph, 20 x 60 in. deck, 325 lb and a one-year warranty.',
+            badge: 'Review',
+            url: '/lifesmart-tm6500-treadmill/',
+          },
+          {
+            title: 'LifeSmart AT1 Pro Treadmill Review (2026): $599, Specs, Warranty',
+            description:
+              'The LifeSmart AT1 Pro is a $599 self-folding walking treadmill: 16 x 47 in. belt, 0.6-7.5 mph, 10% incline, -1% decline, 250 lb, one-year warranty.',
+            badge: 'Review',
+            url: '/lifesmart-at1-pro-treadmill/',
+          },
+          {
+            title: 'Yesoul T3S Plus Review (2026): Specs, $799.99 Price, T3S vs Plus',
+            description:
+              'The Yesoul T3S Plus is $799.99 (7 Dec 2026): a 21.5-in. screen, 0–10% incline, 8.7 mph and a 45.3-in. belt. Built for walking, not running; 12-month warranty.',
+            badge: 'Review',
+            url: '/yesoul-t3s-plus-treadmill/',
+          },
+          {
+            title: 'LifeSmart TM4500 Treadmill Review (2026): Specs, Price, Status',
+            description:
+              'The LifeSmart TM4500 PowerTouch is discontinued: a 20 x 60 in. belt, 0-14 mph, 3.5 HP motor. Its replacement, the TM4000C, was $1,199 with a 1-year warranty.',
+            badge: 'Review',
+            url: '/lifesmart-tm4500-treadmill/',
+          },
+          {
             title: 'NordicTrack Commercial 2450',
             description: 'A stronger motor and steeper incline for serious hill training.',
             badge: 'Review',
@@ -2048,6 +2286,13 @@ export const SECTIONS: Section[] = [
               'The T Series 10 and 16 on nordictrack.com and the retailer-only T Series 8, with the figures that agree.',
             badge: 'NordicTrack',
             url: '/nordictrack-t-series-treadmill/',
+          },
+          {
+            title: 'NordicTrack T Series 10 Treadmill Review (2026): Specs, vs 16',
+            description:
+              'The NordicTrack T Series 10 has a 20 x 60 in. belt, 12 mph, 12% incline, a 325 lb limit and a 10 in. touchscreen, $999 on Amazon (7 Dec 2026).',
+            badge: 'Review',
+            url: '/nordictrack-t-series-10-treadmill/',
           },
           {
             title: 'NordicTrack EXP 7i',
@@ -2505,6 +2750,27 @@ export const SECTIONS: Section[] = [
             url: '/walking-pad-vs-treadmill/',
           },
           {
+            title: 'Sole F63 vs F65 (2026): Motor, Deck and the $200 Price Gap',
+            description:
+              'Sole F63 vs F65: same 20 x 60 in. deck, 12 mph and 15% incline; the F65 adds a 3.25 HP motor and 350 lb rating for $200 more (Sole, 7 Dec 2026).',
+            badge: 'Comparison',
+            url: '/sole-f63-vs-f65/',
+          },
+          {
+            title: 'ProForm Carbon Pro 9000 vs Carbon TLS (2026): Run or Walk?',
+            description:
+              'ProForm Carbon Pro 9000 vs Carbon TLS: $1,599 vs $754.97 on Amazon (7 Dec 2026). The 9000 adds a 20 x 60 in. belt, 12 mph, 350 lb and a 16 in. screen.',
+            badge: 'Comparison',
+            url: '/proform-carbon-pro-9000-vs-carbon-tls/',
+          },
+          {
+            title: 'NordicTrack 10 vs 16 Treadmill (2026): T10 vs T16, $300 Apart',
+            description:
+              'NordicTrack T10 vs T16: the T16 adds a 16-inch screen and a 3.6 CHP motor (vs 3.0). Amazon had them at $999 and $1,299 on 7 Dec 2026; all else matches.',
+            badge: 'Comparison',
+            url: '/nordictrack-t10-vs-t16/',
+          },
+          {
             title: 'Walking Pad vs Treadmill for Seniors',
             description:
               'Rails, step height, starting speed and space compared for older walkers, with real machines and prices.',
@@ -2703,6 +2969,41 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-buying-guide-2026/',
           },
           {
+            title: 'Bosch Treadmill Motor: 3 Brands That Use It, How Long It Lasts',
+            description:
+              'A Bosch treadmill motor is named on 8 Amazon listings from 3 brands (Cybergoing, WELLFIT, CARDIRUN) from $152.99. None gives horsepower or a lifespan.',
+            badge: 'Guide',
+            url: '/bosch-treadmill-motor/',
+          },
+          {
+            title: 'Do Walking Pads Have Decline? Yes, but Only 3 Go to -4%',
+            description:
+              'Most walking pads have no decline. On 7 Dec 2026 we found 3 detailed Amazon listings that go to -4%, set by hand. What -4% does, who it suits and what to check.',
+            badge: 'Guide',
+            url: '/do-walking-pads-have-decline/',
+          },
+          {
+            title: 'What Speed to Walk on a Walking Pad: 1-2 mph Desk, 3 mph Workout',
+            description:
+              'Walk 1 to 2 mph on a walking pad while you type, and 2.5 to 3.5 mph for a workout. Most pads stop at 4 mph. How to find your speed and build it up.',
+            badge: 'Guide',
+            url: '/what-speed-to-walk-on-a-walking-pad/',
+          },
+          {
+            title: 'Walking Pad on Hardwood Floor: Is It Safe? 5 Rules to Follow',
+            description:
+              'Yes, a walking pad is fine on hardwood if it sits on a firm 4 to 6 mm non-staining mat. The 5 rules that prevent dents, scratches and rubber stains.',
+            badge: 'Guide',
+            url: '/walking-pad-on-hardwood-floor/',
+          },
+          {
+            title: 'How to Clean a Walking Pad: Belt, Deck and Under the Belt',
+            description:
+              'Unplug it, wipe the belt top with a barely damp microfiber cloth, lift the belt edge to wipe the deck, vacuum the vents. 1 minute daily, 15 minutes monthly.',
+            badge: 'Guide',
+            url: '/how-to-clean-a-walking-pad/',
+          },
+          {
             title: 'Should I Buy a Treadmill?',
             description: 'Who a home treadmill pays off for, who regrets one, cost per use and a self-test.',
             badge: 'Decision',
@@ -2767,10 +3068,31 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-horsepower-guide/',
           },
           {
+            title: 'Treadmill Motor Size for Heavy People: CHP for 250 to 400 lb',
+            description:
+              'At 300 lb, buy 2.5 to 3.0 CHP to walk and 3.25 to 3.5 CHP to jog: add 0.25 CHP per 50 lb over 200 lb, and halve any peak HP figure first.',
+            badge: 'Guide',
+            url: '/treadmill-motor-size-for-heavy-people/',
+          },
+          {
             title: 'Treadmill Belt Size Guide',
             description: 'Deck length and width by stride — and why height is only a proxy.',
             badge: 'Spec',
             url: '/treadmill-belt-size-guide/',
+          },
+          {
+            title: 'Commercial Treadmill Belt Size: 22 x 60 in. Standard, by Brand',
+            description:
+              'Most commercial treadmills use a 22 x 60 in. (56 x 152 cm) belt. Specs for 9 gym brands, how home belts compare, and how to size a replacement.',
+            badge: 'Guide',
+            url: '/commercial-treadmill-belt-size/',
+          },
+          {
+            title: 'Average Treadmill Belt Size: 20 x 55 in Median of 64 Models',
+            description:
+              'The median treadmill belt across 64 current models is 20 x 55 inches (51 x 140 cm). Walking pads median 16 x 40 in; commercial machines 22 x 60 in.',
+            badge: 'Guide',
+            url: '/average-treadmill-belt-size/',
           },
           {
             title: 'Treadmill Weight Capacity Guide',
@@ -2778,6 +3100,13 @@ export const SECTIONS: Section[] = [
               'What a weight limit really means, why running multiplies the load, and how much capacity to buy.',
             badge: 'Sizing',
             url: '/treadmill-weight-capacity-guide/',
+          },
+          {
+            title: 'Treadmill Weight Limit by Brand: 17 Brands, From 220 to 500 lb',
+            description:
+              'Treadmill weight limits by brand: most walking pads 220-265 lb, Sole, Horizon and Bowflex 300-375 lb, commercial Life Fitness and True 400-500 lb.',
+            badge: 'Guide',
+            url: '/treadmill-weight-limit-by-brand/',
           },
           {
             title: 'How Fast Do Treadmills Go?',
@@ -2817,6 +3146,27 @@ export const SECTIONS: Section[] = [
               'Footprint, six feet of clearance behind, ceiling height and the delivery route.',
             badge: 'Space',
             url: '/treadmill-dimensions-space-requirements/',
+          },
+          {
+            title: 'Can You Put a Treadmill Upstairs? Floor Load, Noise and Stairs',
+            description:
+              'Yes, on a sound floor. A 187-330 lb treadmill plus a 200 lb user loads about 22-27 lb per sq ft, below the 30-40 psf homes are designed for. Noise is the catch.',
+            badge: 'Guide',
+            url: '/can-you-put-a-treadmill-upstairs/',
+          },
+          {
+            title: 'Can You Have a Treadmill in an Apartment? 6 Things to Check First',
+            description:
+              'Yes, in most apartments: a treadmill and user load the floor at about 25 psf, under the 40 psf design load. Check the lease, the unit below and the outlet.',
+            badge: 'Guide',
+            url: '/can-you-have-a-treadmill-in-an-apartment/',
+          },
+          {
+            title: 'How to Make a Treadmill Quieter: 8 Fixes for Neighbors Below',
+            description:
+              'Make a treadmill quieter with 8 fixes: level it, tighten bolts, tension and lube the belt, add a rubber mat ($25 to $63) and pads, and soften your stride.',
+            badge: 'Guide',
+            url: '/how-to-make-a-treadmill-quieter/',
           },
           {
             title: 'How Much Does a Treadmill Weigh?',
@@ -3212,6 +3562,34 @@ export const SECTIONS: Section[] = [
             badge: 'Pillar guide',
             url: '/treadmill-troubleshooting/',
           },
+          {
+            title: 'DeerRun Walking Pad Troubleshooting: Won’t Start, Belt, Remote',
+            description:
+              'DeerRun walking pad stopped or won’t start? Check 4 things first: power, the safety key, heat and belt friction. Then the remote, belt, codes and support.',
+            badge: 'Fix guide',
+            url: '/deerrun-walking-pad-troubleshooting/',
+          },
+          {
+            title: 'Walking Pad Incline Not Working? 8 Fixes, From Remote to Motor',
+            description:
+              'Most walking pad incline faults are 1 of 4 things: a remote or mode that can’t send incline, a pad that lost calibration, a blocked deck or a failed lift motor.',
+            badge: 'Fix guide',
+            url: '/walking-pad-incline-not-working/',
+          },
+          {
+            title: 'LIVESTRONG Treadmill Troubleshooting: LUBE, E1, Belt, Incline',
+            description:
+              'LIVESTRONG treadmill stuck on LUBE? Lubricate, then hold STOP and SPEED + for 5 seconds. E1 means a lost speed signal: check the sensor wire first.',
+            badge: 'Fix guide',
+            url: '/livestrong-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Can You Use a ProForm Without iFIT? Yes, and What $39 Adds',
+            description:
+              'Yes: every ProForm runs in manual mode with no membership. iFIT Pro costs $39 a month or $396 a year, Train $15; here is what still works without it.',
+            badge: 'Fix guide',
+            url: '/can-you-use-proform-without-ifit/',
+          },
         ],
       },
       {
@@ -3229,6 +3607,13 @@ export const SECTIONS: Section[] = [
               'Turning it on in the right order, the reset breaker, console factory resets, and taking it apart to move.',
             badge: 'NordicTrack',
             url: '/how-to-reset-nordictrack-treadmill/',
+          },
+          {
+            title: 'Old NordicTrack Treadmill Problems: Reset Button and 7 Fixes',
+            description:
+              'On an old NordicTrack, the reset button is a breaker by the power cord: wait 5 minutes, press it in, then reset the console with Stop, key out, key in.',
+            badge: 'Fix guide',
+            url: '/old-nordictrack-treadmill-problems/',
           },
           {
             title: 'How to Turn On a NordicTrack Treadmill',
@@ -3259,6 +3644,20 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-trips-breaker/',
           },
           {
+            title: 'Treadmill Outlet Requirements: 15 vs 20 Amp Circuits Explained',
+            description:
+              'Most home treadmills need a grounded 120-volt outlet on a dedicated 15-amp circuit; 20 amps is for heavy or commercial machines. How to check yours.',
+            badge: 'Fix guide',
+            url: '/treadmill-outlet-requirements/',
+          },
+          {
+            title: 'Treadmill GFCI Outlet: Why It Trips and What 9 Makers Say',
+            description:
+              'Most treadmill manuals say not to plug into a GFCI outlet, which cuts power at about 4 to 6 mA of leakage. How to tell a nuisance trip from a real fault.',
+            badge: 'Fix guide',
+            url: '/treadmill-gfci-outlet/',
+          },
+          {
             title: 'Treadmill Incline Not Working',
             description:
               'Stuck or stopping at one level? Calibration, obstructions, power, sensors and the motor, in order.',
@@ -3278,6 +3677,69 @@ export const SECTIONS: Section[] = [
               'Resetting the console, iFIT screens that freeze, belt and incline faults, and what to have ready for support.',
             badge: 'ProForm',
             url: '/proform-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Treadmill Error Codes: What E1, E2, E5 and E7 Mean by Brand',
+            description:
+              'There is no standard: E1 is a speed-sensor fault on an XTERRA TR65 but a console-cable fault on a Sunny SF-T4400. 4 brands’ manual tables compared.',
+            badge: 'Fix guide',
+            url: '/treadmill-error-codes/',
+          },
+          {
+            title: 'Treadmill Motor Control Board: 8 Signs It Has Failed and Tests',
+            description:
+              'A bad treadmill motor control board shows as a lit console with a silent motor, a dark board light or a motor error code. New boards cost $99 to $289.',
+            badge: 'Fix guide',
+            url: '/treadmill-motor-control-board/',
+          },
+          {
+            title: 'How to Tell If a Treadmill Motor Is Bad: 6 Signs and 4 Tests',
+            description:
+              'A bad treadmill motor hums without turning, smells hot or loses power after the deck is ruled out. 6 signs, plus 4 tests to run before buying a motor.',
+            badge: 'Fix guide',
+            url: '/how-to-tell-if-treadmill-motor-is-bad/',
+          },
+          {
+            title: 'How to Reset a Treadmill: 4 Kinds of Reset and the Order to Try',
+            description:
+              'To reset a treadmill, pull the key, switch off and unplug for 5 minutes, then press in the breaker by the cord. Factory reset is the last resort.',
+            badge: 'Fix guide',
+            url: '/how-to-reset-a-treadmill/',
+          },
+          {
+            title: 'iFIT Treadmill Troubleshooting: 9 Fixes From iFIT and the Manuals',
+            description:
+              'Most iFIT treadmill faults clear with 1 of 3 fixes: a 5-minute power reset, a firmware update in Maintenance, or the pinhole factory reset. Steps for each.',
+            badge: 'Fix guide',
+            url: '/ifit-treadmill-troubleshooting/',
+          },
+          {
+            title: 'ProForm Treadmill Incline Not Working: 3 Ways to Calibrate It',
+            description:
+              'A stuck ProForm incline is usually fixed by calibrating it. Here are the 3 calibration methods by console, from 10 ProForm manuals, and what to do if it fails.',
+            badge: 'Fix guide',
+            url: '/proform-incline-not-working/',
+          },
+          {
+            title: 'Old ProForm Treadmill Problems: 7 Fixes From the Original Manuals',
+            description:
+              'Most old ProForm treadmill problems are 1 of 5: the key, the reset/off breaker, the reed switch gap, belt tension or incline calibration. Manual-backed fixes.',
+            badge: 'Fix guide',
+            url: '/old-proform-treadmill-problems/',
+          },
+          {
+            title: 'How to Reset a ProForm Treadmill: 4 Resets and the 5-Minute Rule',
+            description:
+              'To reset a ProForm treadmill, unplug it for 5 minutes, plug in and press the frame power switch into reset. On current models that switch is the reset button.',
+            badge: 'Fix guide',
+            url: '/how-to-reset-proform-treadmill/',
+          },
+          {
+            title: 'ProForm Treadmill Stops After a Few Minutes: 7 Manual Fixes',
+            description:
+              'A ProForm that runs then stops is usually its power switch, key or circuit: wait 5 minutes, press the switch in, reseat the key and check the 2-3 in. belt lift.',
+            badge: 'Fix guide',
+            url: '/proform-treadmill-stops-after-a-few-minutes/',
           },
           {
             title: 'Peloton Tread Troubleshooting',
@@ -3453,6 +3915,13 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-belt-slipping/',
           },
           {
+            title: 'Treadmill Belt Fraying or Curling at the Edges: 6 Causes, Fixes',
+            description:
+              'A fraying treadmill belt edge almost always means the belt is rubbing the frame. Stop the rub with 1/4-turn tracking adjustments at 3 mph, then trim or replace.',
+            badge: 'Fix guide',
+            url: '/treadmill-belt-fraying/',
+          },
+          {
             title: 'Belt Slows Down When I Step on It',
             description: 'Friction four times out of five — the fix order, and why tightening first does damage.',
             badge: 'Slowing',
@@ -3552,6 +4021,13 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-safety-key-not-working/',
           },
           {
+            title: 'Lost Treadmill Safety Key? 7 Steps to Get Running Again Safely',
+            description:
+              'Lost your treadmill safety key? It will not run without one. Find your model number and order the matching key: $6 to $24 on 7 Dec 2026.',
+            badge: 'Fix guide',
+            url: '/lost-treadmill-safety-key/',
+          },
+          {
             title: 'Heart Rate Monitor Not Working',
             description:
               'Grip sensors, chest straps and watches: why each fails, what fixes it, and which number to trust.',
@@ -3571,6 +4047,20 @@ export const SECTIONS: Section[] = [
               'Why belt friction, dry air and carpet zap you, how grounding fixes it, and when a shock isn’t static.',
             badge: 'Static',
             url: '/treadmill-static-shock/',
+          },
+          {
+            title: 'How to Ground a Treadmill: 6 Steps From the Makers\' Manuals',
+            description:
+              'To ground a treadmill, plug its 3-prong plug straight into a grounded outlet and confirm it with a $10 tester. The 6 steps, and why static can persist.',
+            badge: 'Fix guide',
+            url: '/how-to-ground-a-treadmill/',
+          },
+          {
+            title: 'Treadmill Electric Shock vs Static: 5 Signs of a Real Fault',
+            description:
+              'Static is 1 sharp snap after walking. A tingle with the motor running, a shock before you step on, a burning smell or a tripping GFCI is a fault: unplug it.',
+            badge: 'Fix guide',
+            url: '/treadmill-electric-shock-vs-static/',
           },
           {
             title: 'Treadmill Speed Sensor',
@@ -3971,6 +4461,83 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-workouts/',
           },
           {
+            title: 'Treadmill With Plantar Fasciitis: Walk, Run or Rest?',
+            description:
+              'Short, flat, easy treadmill walks are often tolerated with plantar fasciitis; pause running and steep incline, and see a doctor if pain lasts 2 weeks.',
+            badge: 'Training guide',
+            url: '/treadmill-with-plantar-fasciitis/',
+          },
+          {
+            title: 'Japanese Interval Walking on a Treadmill: The 3-Minute Method',
+            description:
+              'Japanese interval walking alternates 3 minutes fast and 3 minutes slow, 5 or more times, 4 days a week. Treadmill speeds, an incline version and the research.',
+            badge: 'Training guide',
+            url: '/japanese-interval-walking-on-a-treadmill/',
+          },
+          {
+            title: 'Should You Run at 1% Incline on a Treadmill? Setting and Science',
+            description:
+              'Yes for steady and fast runs: a 1% grade (0.6 degrees) matched outdoor running cost at 6.5 to 11.2 mph in a 1996 study. Easy runs and walks do not need it.',
+            badge: 'Training guide',
+            url: '/should-you-run-at-1-percent-incline/',
+          },
+          {
+            title: 'Walking Pad vs Walking Outside: Steps, Calories and Effort',
+            description:
+              'At the same speed, a walking pad burns about the same calories as a flat outdoor walk. Most desk walking is 1 to 2 mph, which is light effort, not brisk.',
+            badge: 'Training guide',
+            url: '/walking-pad-vs-walking-outside/',
+          },
+          {
+            title: 'What Does Incline Mean on a Treadmill? Percent, Levels, Effort',
+            description:
+              'Treadmill incline is the deck\'s uphill tilt, shown as percent grade: 5 means 5 feet of rise per 100 feet, or 2.9 degrees. Levels, decline and effort explained.',
+            badge: 'Training guide',
+            url: '/what-does-incline-mean-on-a-treadmill/',
+          },
+          {
+            title: 'How to Use a Walking Pad: 9 Steps, Speeds and Your First Week',
+            description:
+              'To use a walking pad, clip on the safety key, start at 0.5 to 1 mph, and walk 20 to 30 minutes on day one, building to about an hour a day by day 7.',
+            badge: 'Training guide',
+            url: '/how-to-use-a-walking-pad/',
+          },
+          {
+            title: 'How Long to Walk on a Walking Pad: 30 Min a Day, 1-Hour Blocks',
+            description:
+              'Walk 30 to 45 minutes a day at about 2.5 mph or faster to meet the 150-minute weekly target. Desk walking adds more, in blocks of 1 to 2 hours at most.',
+            badge: 'Training guide',
+            url: '/how-long-to-walk-on-a-walking-pad/',
+          },
+          {
+            title: 'What Incline Should I Run on a Treadmill? 1% to 8% by Run Type',
+            description:
+              'Most runs belong at 1% incline (0 to 1% is fine for easy jogs); save 4 to 8% for hill repeats. Each 1% of grade adds about 4.5% to the effort of a run.',
+            badge: 'Training guide',
+            url: '/what-incline-should-i-run-on-a-treadmill/',
+          },
+          {
+            title: 'What Is 15 Incline on a Treadmill? 8.5 Degrees, Levels and Effort',
+            description:
+              'A 15% treadmill incline is 8.53 degrees: 15 feet of rise per 100 feet, about 783 feet per mile walked. What level 15 means, how hard it is, and 15% vs 12-3-30.',
+            badge: 'Training guide',
+            url: '/what-is-15-incline-on-a-treadmill/',
+          },
+          {
+            title: 'What Is 10 Incline on a Treadmill? 5.71 Degrees, Rise and Effort',
+            description:
+              'A 10% treadmill incline is 5.71 degrees: 10 feet of rise per 100 feet, or about 525 feet per mile walked. How hard it is, plus 1%, 12% and 15% compared.',
+            badge: 'Training guide',
+            url: '/what-is-10-incline-on-a-treadmill/',
+          },
+          {
+            title: 'Treadmill Incline Chart: 0 to 40% in Degrees, Inches and Feet',
+            description:
+              'Treadmill incline chart, 0 to 40%: 10% is 5.7 degrees, 15% is 8.5 and 40% is 21.8, with deck rise in inches, feet climbed per mile and how to measure yours.',
+            badge: 'Training guide',
+            url: '/treadmill-incline-chart/',
+          },
+          {
             title: 'How to Use a Treadmill',
             description:
               'Safety key, straddling the belt, stepping off safely, running form and a first-week plan.',
@@ -4050,6 +4617,13 @@ export const SECTIONS: Section[] = [
               '3–6% for most walks, 8–12% for hard sessions, and how to progress without sore calves.',
             badge: 'Incline',
             url: '/what-incline-should-i-walk-on-a-treadmill/',
+          },
+          {
+            title: 'Calf Pain After Incline Walking: Causes and What to Change',
+            description:
+              'Calf pain after incline walking is usually overload: one study found calf activity up 175% at a 9 degree grade. What to change, and 5 signs to see a doctor.',
+            badge: 'Training guide',
+            url: '/calf-pain-after-incline-walking/',
           },
           {
             title: 'Walking Backwards on a Treadmill',
@@ -4148,6 +4722,13 @@ export const SECTIONS: Section[] = [
             url: '/how-long-should-i-walk-on-a-treadmill/',
           },
           {
+            title: 'Walking on a Treadmill After Eating: How Soon, How Long',
+            description:
+              'An easy 10 to 15-minute treadmill walk can start soon after a meal and lowers the blood sugar rise. Wait about 2 hours before hard or fast running.',
+            badge: 'Training guide',
+            url: '/walking-on-treadmill-after-eating/',
+          },
+          {
             title: 'Marathon Training on a Treadmill',
             description:
               'Long runs indoors: the 1% convention, fuel, heat, the downhill gap and whether your motor can cope.',
@@ -4195,6 +4776,27 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-pace-and-speed-chart/',
           },
           {
+            title: 'What Is a Good Mile Time on a Treadmill? By Age and Level',
+            description:
+              'A good treadmill mile for a 20 to 30 year old is about 7:35 for men and 8:26 for women (50% age grade). Mile times and mph settings by age from 20 to 80.',
+            badge: 'Training guide',
+            url: '/good-mile-time-on-a-treadmill/',
+          },
+          {
+            title: 'Treadmill Pace Chart With Incline: Flat-Pace Equivalents, 0-15%',
+            description:
+              'By the ACSM equation, each 1% incline equals about 4.5% more flat speed: 6 mph at 5% feels like an 8:10 flat mile, at 10% a 6:54. Chart for 3-10 mph.',
+            badge: 'Training guide',
+            url: '/treadmill-pace-chart-with-incline/',
+          },
+          {
+            title: 'Treadmill Speed Chart km/h: Pace per km, mph and 5K Times',
+            description:
+              'Treadmill speed chart in km/h: 6 km/h is a 10:00 km (3.7 mph), 10 km/h a 6:00 km and 30-minute 5K, 12 km/h a 5:00 km. Every speed from 3 to 20 km/h.',
+            badge: 'Training guide',
+            url: '/treadmill-speed-chart-km-h/',
+          },
+          {
             title: 'What Speed Is a 10-Minute Mile?',
             description:
               '6.0 mph, plus 8-, 9- and 12-minute miles, km/h settings and 5K/10K times.',
@@ -4214,6 +4816,13 @@ export const SECTIONS: Section[] = [
               'What the exercise ECG looks for, how the Bruce protocol runs, how long it takes and how to prepare.',
             badge: 'Explainer',
             url: '/treadmill-stress-test/',
+          },
+          {
+            title: 'Positive Treadmill Stress Test: What It Means and What Comes Next',
+            description:
+              'A positive treadmill stress test usually means 1 mm or more of flat or downsloping ST depression during exercise: what it shows, its accuracy, and next steps.',
+            badge: 'Training guide',
+            url: '/positive-treadmill-stress-test/',
           },
           {
             title: 'How Much Does a Treadmill Stress Test Cost?',
@@ -4262,6 +4871,20 @@ export const SECTIONS: Section[] = [
               'Typical easy, brisk and fast walking speeds, and how to find yours with the talk test.',
             badge: 'Speed',
             url: '/what-speed-should-i-walk-on-a-treadmill/',
+          },
+          {
+            title: 'Average Walking Speed on a Treadmill: mph and km/h by Age and Sex',
+            description:
+              'The average adult walks at about 2.5 to 3 mph (4 to 4.8 km/h), and a brisk treadmill walk is 3 to 3.5 mph. Speeds by age and for women, from gait research.',
+            badge: 'Training guide',
+            url: '/average-walking-speed-on-a-treadmill/',
+          },
+          {
+            title: 'What Speed Should I Run on a Treadmill? 4 to 10 mph by Level',
+            description:
+              'Most beginners run 4 to 5.5 mph, regular runners do easy runs at 5 to 6.5 mph and fast runners 7 mph plus. Speeds by level, goal and race time.',
+            badge: 'Training guide',
+            url: '/what-speed-should-i-run-on-a-treadmill/',
           },
           {
             title: 'Steps in a Mile on a Treadmill',
@@ -4410,6 +5033,13 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-walking-with-arthritis/',
           },
           {
+            title: 'Treadmill Walking for Back Pain: Does It Help, and How Much?',
+            description:
+              'Usually yes: trials find walking works about as well as other exercise for chronic low back pain, and a 2024 trial delayed relapse from 112 to 208 days.',
+            badge: 'Training guide',
+            url: '/treadmill-walking-for-back-pain/',
+          },
+          {
             title: "Treadmill After Knee Replacement",
             description: "When treadmill walking usually starts, first sessions, swelling checks and warning signs.",
             badge: 'Seniors',
@@ -4431,6 +5061,13 @@ export const SECTIONS: Section[] = [
             description: "When to walk after meals, how fast and how long, and how to avoid lows on insulin.",
             badge: 'Health',
             url: '/treadmill-walking-for-diabetes/',
+          },
+          {
+            title: 'Treadmill Walking for High Blood Pressure: Pace, Time, Safety',
+            description:
+              'Yes: regular walking lowers systolic blood pressure by about 4 mm Hg on average. Aim for 150 minutes a week at a brisk pace of 2.5 mph or more, most days.',
+            badge: 'Training guide',
+            url: '/treadmill-walking-for-high-blood-pressure/',
           },
         ],
       },
@@ -4464,6 +5101,34 @@ export const SECTIONS: Section[] = [
               'The real downsides — heat, monotony, falls, sudden mileage jumps — and the myths that are not.',
             badge: 'Running',
             url: '/is-running-on-a-treadmill-bad-for-you/',
+          },
+          {
+            title: 'Why Do My Feet Go Numb on the Treadmill? 7 Causes and Fixes',
+            description:
+              'Feet going numb on a treadmill is most often tight laces or snug shoes pressing on a nerve. 7 causes, the fixes to try first and when to see a doctor.',
+            badge: 'Training guide',
+            url: '/numb-feet-on-treadmill/',
+          },
+          {
+            title: 'Why Do I Feel Sick After Running on a Treadmill? 7 Causes',
+            description:
+              'Feeling sick after a treadmill run usually comes from stopping too fast, hard efforts, food timing, heat, fluids or low sugar. Walk 5-10 minutes to cool down.',
+            badge: 'Training guide',
+            url: '/nausea-after-treadmill/',
+          },
+          {
+            title: 'Dizzy After Getting Off a Treadmill? 6 Causes and What to Do',
+            description:
+              'Usually one of 6 causes: a harmless "floor is moving" after-effect, or a blood pressure dip from stopping suddenly, heat, dehydration, low sugar or medicine.',
+            badge: 'Training guide',
+            url: '/dizzy-after-treadmill/',
+          },
+          {
+            title: 'Shin Splints From the Treadmill: 6 Causes and How to Recover',
+            description:
+              'Treadmill shin splints usually come from doing too much too soon, not the belt. Expect 2 to 4 weeks off running, then a slow return; see a doctor if it worsens.',
+            badge: 'Training guide',
+            url: '/shin-splints-from-treadmill/',
           },
           {
             title: 'Is Treadmill Walking the Same as Outside?',

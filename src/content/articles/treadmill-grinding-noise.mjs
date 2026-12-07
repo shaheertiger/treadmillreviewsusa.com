@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-26',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Treadmill Grinding Noise:', 'Rollers, Bearings or Motor?'],
   standfirst:
@@ -194,7 +194,7 @@ export default {
             pulleys, a belt sitting off-centre on a pulley, or anything loose near the moving parts. Our
             <a href="/treadmill-drive-belt/" class="text-[#0F62FE] font-medium">treadmill drive belt</a> guide covers checking
             and replacing it. Do not confuse the drive belt with the running belt you walk on; tightening the running belt does
-            nothing for a drive belt problem.
+            nothing for a drive belt problem. If the belt needs replacing, see <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill drive belt replacement cost</a>.
           </p>`,
     },
     {

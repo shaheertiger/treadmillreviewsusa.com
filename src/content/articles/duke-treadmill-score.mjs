@@ -195,9 +195,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Calculator',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-30',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   h1: ['Duke Treadmill Score Calculator:', 'Formula and Risk Groups'],
   standfirst:
     'The Duke Treadmill Score is exercise minutes on the Bruce protocol, minus 5 times the largest ST-segment change in millimetres, minus 4 times the angina index. A score of +5 or more is low risk, −10 to +4 is moderate, and −11 or lower is high risk. Enter your numbers below, or use the lookup tables.',
@@ -362,7 +362,7 @@ export default {
             (stress echocardiography or a nuclear scan) or CT coronary angiography to settle the
             question. Your cardiologist also weighs things the score leaves out, such as how your
             blood pressure behaved, whether you had rhythm problems, how quickly your heart rate
-            recovered and what your symptoms were like before the test.
+            recovered and what your symptoms were like before the test. Our guide to <a href="/positive-treadmill-stress-test/" class="text-[#0F62FE] font-medium">a positive treadmill stress test</a> covers what such a result means and the questions worth taking to your doctor.
           </p>
           <h3>Why the moderate band is so wide</h3>
           <p>

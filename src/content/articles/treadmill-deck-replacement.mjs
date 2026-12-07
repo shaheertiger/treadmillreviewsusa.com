@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['Treadmill Deck Replacement:', 'Worn Decks, Flipping and What It Costs'],
   standfirst:
@@ -34,7 +34,7 @@ export default {
             no matter how it is lubricated or tensioned.</strong> On many home machines the deck is
             reversible: it can be unbolted, turned over and refitted once, which gives a fresh
             running surface for the cost of an afternoon and a bottle of lubricant. If it has
-            already been flipped, or if the design is single-sided, the board is replaced.
+            already been flipped, or if the design is single-sided, the board is replaced. If you are choosing a new machine, our guide to the <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">best low-maintenance treadmills</a> explains which belt-and-deck designs need the least attention.
           </p>
           <p>
             A replacement deck as a part commonly costs somewhere in the region of $100 to $300 for
@@ -135,7 +135,7 @@ export default {
           <p>
             <strong>The belt wears on one side.</strong> A belt that frays or glazes on one edge
             only, and that keeps drifting back to that side after centring, is often following a
-            groove or a low spot in the deck.
+            groove or a low spot in the deck. For the belt side of that problem, see our guide to <a href="/treadmill-belt-fraying/" class="text-[#0F62FE] font-medium">a belt fraying or curling at the edges</a>.
           </p>
           <p>
             <strong>The motor runs hot, or the breaker trips under load.</strong> Friction at the

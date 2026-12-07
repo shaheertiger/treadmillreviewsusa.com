@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'How to Make a Cheap Treadmill Last Longer',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['How to Make a Cheap Treadmill', 'Last Longer'],
   standfirst:
@@ -191,7 +191,7 @@ export default {
             interval far sooner than one used for a weekend walk, so a desk walker should check more
             often. Write the date on a strip of tape under the deck or in your phone, because nobody
             remembers when they last did it. Several budget brands make lubrication a condition of the
-            warranty, so the note is also your evidence.
+            warranty, so the note is also your evidence. If you are still choosing a machine, our guide to <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">low-maintenance treadmills</a> compares how much upkeep each one asks for.
           </p>
           <p>
             <strong>Do it properly.</strong> Unplug, lift the belt edge, apply the amount the manual says

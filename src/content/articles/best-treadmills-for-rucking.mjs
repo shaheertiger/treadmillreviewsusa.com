@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-03',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'for Rucking'],
   standfirst:
@@ -159,7 +159,7 @@ export default {
             and motor warranty, the two Horizons and the SOLE, stop at 325 to 350 lb. The two with the highest ratings,
             the WELLFIT at 500 lb and the BORGUSI at 400 lb, are cheaper and state no warranty term. For rucking, where
             the pack adds weight on every session, decide whether you need more than 350 lb of headroom before you
-            give up the warranty to get it. Our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a heavy-duty treadmill costs</a> shows the same split across the market, from $250 to $900 Amazon-brand listings rated 400 to 500 lb to $1,200 to $4,250 machines from Sole, Spirit and 3G.
+            give up the warranty to get it. Our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a heavy-duty treadmill costs</a> shows the same split across the market, from $250 to $900 Amazon-brand listings rated 400 to 500 lb to $1,200 to $4,250 machines from Sole, Spirit and 3G. Our guide to <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">WELLFIT treadmill prices</a> covers what that brand charges.
           </p>`,
     },
     {

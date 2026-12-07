@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills Under $500',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '6.2k',
   h1: ['Best Treadmills', 'Under $500'],
   standfirst:
@@ -69,7 +69,7 @@ export default {
             They are 4 to 6 inches tall, 60 to 90 lbs, slide under a bed or a sofa, and top out
             around 4 mph. Because the whole product is a deck and a motor, the money goes into
             those rather than into a frame, which is why a $400 <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> often has a better
-            belt and a quieter motor than a $400 folding treadmill.
+            belt and a quieter motor than a $400 folding treadmill. For one budget brand’s pads and folders by price, see <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a UMAY treadmill costs</a>.
           </p>
           <p>
             <strong>Budget folding treadmills</strong> have an upright, a console, handrails and
@@ -91,7 +91,7 @@ export default {
             <strong>Continuous-duty horsepower, not peak.</strong> Look for 2.0 CHP or better if
             you will jog at all; 1.5 CHP is walking only. If a listing quotes only peak
             horsepower, assume the continuous figure is unflattering, because it would be quoted
-            if it were not.
+            if it were not. Our guide to the <a href="/best-4-hp-treadmills/" class="text-[#0F62FE] font-medium">best 4 HP treadmills</a> applies the same check to bigger motors.
           </p>
           <p>
             <strong>Weight capacity, discounted.</strong> Stated capacities here cluster around
@@ -285,7 +285,7 @@ export default {
             a walking-only frame, save for the $800 tier or buy used. (A heavier walker who only
             walks can look at the <strong>WELLFIT</strong>, whose maker rates it to 400 lbs, but read
             that figure as this page reads every capacity rating.) That is not a sales pitch for a more expensive page — it is
-            the answer that leaves you with a machine you are still using next year.
+            the answer that leaves you with a machine you are still using next year. Our guide to <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">WELLFIT treadmill prices</a> covers that brand’s range.
           </p>`,
     },
   ],

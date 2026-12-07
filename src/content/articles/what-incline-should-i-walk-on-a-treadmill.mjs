@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['What Incline Should I Walk', 'On a Treadmill?'],
   standfirst:
@@ -31,7 +31,7 @@ export default {
       html: `          <p>
             <strong>For most walking workouts, an incline of 3 to 6% is the useful range.</strong>
             It raises the effort noticeably — enough to turn a comfortable walk into moderate
-            exercise — without changing your walking mechanics much or overloading your calves.
+            exercise — without changing your walking mechanics much or overloading your calves. If your calves do complain after a session, see <a href="/calf-pain-after-incline-walking/" class="text-[#0F62FE] font-medium">calf pain after incline walking</a>.
           </p>
           <ul>
             <li><strong>0 to 2%:</strong> warm-ups, cool-downs, recovery days and complete
@@ -117,7 +117,7 @@ export default {
             Treadmill incline is shown as percent grade: the rise divided by the horizontal
             distance, multiplied by 100. A 10% grade means you climb 10 feet for every 100 feet you
             travel forward. It is not the same as degrees, and the numbers are smaller than they
-            sound.
+            sound. Our explainer on <a href="/what-is-10-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 10 incline on a treadmill means</a> works through that example in more detail.
           </p>
           <ul>
             <li><strong>1%</strong> is about 0.6 degrees.</li>
@@ -132,7 +132,7 @@ export default {
             warning sign. A 15% treadmill setting is a genuinely steep hill to walk up for half an
             hour, even though "8.5 degrees" sounds gentle. Our
             <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">incline percent vs degrees guide</a>
-            has a full conversion table and explains the maths.
+            has a full conversion table and explains the maths. For that setting on its own, see <a href="/what-is-15-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 15 incline is on a treadmill</a>.
           </p>
           <p>
             One practical note: treadmill incline readings are not always precise, and two
@@ -289,7 +289,7 @@ export default {
             <strong>Lower back.</strong> Leaning too far forward from the hips, or leaning back
             against the rails, can leave the lower back sore. Aim for a slight forward lean from
             the ankles with your chest up, as you would on a real hill, rather than folding at the
-            waist.
+            waist. For walkers who already have a sore back, our guide to <a href="/treadmill-walking-for-back-pain/" class="text-[#0F62FE] font-medium">treadmill walking for back pain</a> goes further.
           </p>
           <p>
             <strong>Shins and feet.</strong> Less common than with running, but long steep sessions
@@ -434,6 +434,12 @@ export default {
   ],
   relatedHeading: 'Related Training Guides',
   related: [
+    {
+      kicker: 'Training',
+      title: 'Calf Pain After Incline Walking: Causes and What to Change',
+      blurb: 'Calf pain after incline walking is usually overload: one study found calf activity up 175% at a 9 degree grade.',
+      url: '/calf-pain-after-incline-walking/',
+    },
     {
       kicker: 'Workout',
       title: 'The 12-3-30 Treadmill Workout',

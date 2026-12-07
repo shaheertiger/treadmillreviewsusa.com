@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'How to Use a Treadmill',
   kicker: 'Beginner Guide',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['How to Use', 'a Treadmill'],
   standfirst:
@@ -208,7 +208,7 @@ export default {
           <p>
             <strong>Step off only when the belt has stopped.</strong> Turn and step off to the
             side or the back, carefully. Do not turn around, step backward or hop off while the
-            belt is still moving.
+            belt is still moving. If the floor seems to move once you are off, read our guide to <a href="/dizzy-after-treadmill/" class="text-[#0F62FE] font-medium">feeling dizzy after a treadmill</a>.
           </p>
           <p>
             One more thing people discover the hard way: after twenty or thirty minutes on a
@@ -322,7 +322,7 @@ export default {
             speeds. It is an approximation rather than a law, and it matters less than simply
             being consistent. Our
             <a href="/treadmill-pace-and-speed-chart/" class="text-[#0F62FE] font-medium">pace and speed chart</a>
-            converts belt speed into minutes per mile if you want to compare with outdoor runs.
+            converts belt speed into minutes per mile if you want to compare with outdoor runs. For the grade to use on different kinds of run, see <a href="/what-incline-should-i-run-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline should I run on a treadmill</a>.
           </p>`,
     },
     {

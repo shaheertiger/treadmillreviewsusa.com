@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmill for Weight Loss',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['The Best Treadmill', 'for Weight Loss'],
   standfirst:
@@ -157,7 +157,7 @@ export default {
             Daily use is the whole point of this purchase, so the motor has to be rated for it.
             The figure to compare is continuous horsepower (CHP), not the larger peak figure many
             listings lead with. Peak ratings typically run 1.5 to 2 times the continuous output, so a
-            big peak number on a budget machine often describes a modest motor.
+            big peak number on a budget machine often describes a modest motor. Our list of the <a href="/best-4-hp-treadmills/" class="text-[#0F62FE] font-medium">best 4 HP treadmills</a> checks which big figures hold up.
           </p>
           <p>
             As a broad guide, walking needs around 2.0 to 2.5 CHP, and a machine used for an hour

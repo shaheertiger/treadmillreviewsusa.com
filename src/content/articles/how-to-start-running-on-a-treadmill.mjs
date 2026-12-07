@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How to Start Running on a Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-18',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['How to Start Running', 'on a Treadmill'],
   standfirst:
@@ -82,7 +82,7 @@ export default {
             None of these necessarily rules running out. They mean the right starting point,
             intensity and rate of progress are a conversation with someone who knows your history.
             A physical therapist is the right person for joint and injury questions; a doctor for
-            anything involving the heart, lungs, blood pressure or medication.
+            anything involving the heart, lungs, blood pressure or medication. If blood pressure is the part that applies to you, our guide to <a href="/treadmill-walking-for-high-blood-pressure/" class="text-[#0F62FE] font-medium">treadmill walking for high blood pressure</a> is the page to read alongside this one.
           </p>
           <p>
             <strong>During any session, stop and get checked</strong> if you feel chest pain or
@@ -195,7 +195,7 @@ export default {
             speeds, a 1% grade made the energy cost of treadmill running match outdoor running.
             The reason is air resistance: outdoors you push through still air, and on a treadmill
             you do not. That effect grows with speed, so it is meaningful for a runner at 7 mph and
-            above and small at a beginner's 4 to 5.5 mph.
+            above and small at a beginner's 4 to 5.5 mph. For the full picture, see <a href="/should-you-run-at-1-percent-incline/" class="text-[#0F62FE] font-medium">should you run at 1% incline</a>.
           </p>
           <p>
             So 1% is a harmless habit and a reasonable default, and some people find a slight

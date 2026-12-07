@@ -7,9 +7,9 @@ export default {
   kicker: 'Ownership Cost',
   breadcrumb: { name: 'By Price', url: '/price/' },
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '3.2k',
   h1: ['Is iFIT', 'Worth It?'],
   standfirst:
@@ -60,7 +60,7 @@ export default {
             that also owns NordicTrack and ProForm. That ownership is the important detail. iFIT
             is not a third-party app that happens to work with these machines; the hardware and
             the subscription come from the same company, and the consoles are designed around the
-            service.
+            service. When that software misbehaves, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> guide sets out the fixes in order.
           </p>
           <p>
             The platform delivers workouts to the touchscreen on the treadmill — and, depending on
@@ -173,7 +173,7 @@ export default {
             membership and around $39 a month for a family membership, with annual billing
             generally working out cheaper per month than paying monthly. At the time of writing,
             check iFIT's current plan page for the actual prices and what each plan includes,
-            because both have moved and may move again.
+            because both have moved and may move again. For machine and membership costs side by side, see <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a smart treadmill costs</a>.
           </p>
           <p>
             Two details are easy to miss. First, many machines are sold with a bundled trial or a
@@ -234,7 +234,7 @@ export default {
           <p>
             <strong>People who find treadmills boring.</strong> Scenic routes with matching
             incline, and classes with a running commentary, are the most effective answer to
-            treadmill monotony that the hardware itself offers.
+            treadmill monotony that the hardware itself offers. If you would rather not pay for that, our guide to <a href="/scenic-treadmill-routes-without-subscription/" class="text-[#0F62FE] font-medium">scenic treadmill routes without a subscription</a> sets out the free options.
           </p>
           <p>
             <strong>Households with several users or several machines.</strong> A family plan

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-24',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Best Treadmills With Netflix', 'Which Screens Actually Stream'],
   standfirst:
@@ -133,7 +133,7 @@ export default {
             This page differs from our
             <a href="/best-treadmills-with-screens/" class="text-[#0F62FE] font-medium">best treadmills with screens</a>
             guide, which ranks touchscreen treadmills on the machine and the class platform. Here the
-            only question is what the screen will play. For a cheaper big screen, the <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul T3S Plus</a> pairs a 21.5-inch display with a $799.99 price, though it mirrors a connected phone rather than running apps itself.
+            only question is what the screen will play. For a cheaper big screen, the <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul T3S Plus</a> pairs a 21.5-inch display with a $799.99 price, though it mirrors a connected phone rather than running apps itself. Our <a href="/yesoul-t3s-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S Plus review</a> has the full specifications.
           </p>`,
     },
     {
@@ -222,7 +222,7 @@ export default {
             “unlocks the full experience with interactive and community-driven features”. Our
             <a href="/aviron-treadmill/" class="text-[#0F62FE] font-medium">Aviron review</a> records Aviron
             saying the membership is not required and that streaming apps such as Netflix and YouTube remain
-            available without it; the games, classes and scenic routes need it.
+            available without it; the games, classes and scenic routes need it. Our guide to <a href="/scenic-treadmill-routes-without-subscription/" class="text-[#0F62FE] font-medium">scenic treadmill routes without a subscription</a> looks at the free ways round that.
           </p>
           <p>
             <strong>SOLE: no membership is mentioned.</strong> The F89 listing pairs the screen with Sole’s
@@ -234,7 +234,7 @@ export default {
             Over five years, $39 a month is more than $2,300 before any price rise, which is more than the
             gap between the NordicTrack and the Bowflex. If streaming is the main reason you want a screen and
             you would not use iFIT’s classes, the no-membership machines cost less over their life even when
-            the sticker price is higher.
+            the sticker price is higher. For the full cost of a connected machine, see our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">smart treadmill costs</a>.
           </p>`,
     },
     {

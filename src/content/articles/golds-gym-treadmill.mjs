@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Gold’s Gym Treadmill',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Gold’s Gym Treadmill:', 'Who Made Them and What to Buy Now'],
   standfirst:
@@ -193,7 +193,7 @@ export default {
             iFIT compatible: the treadmill runs in manual mode and on its built-in programmes without
             a membership, and iFIT adds trainer-led workouts and automatic speed and incline control
             if you subscribe. Reviews of the Trainer 720 say it has no Bluetooth at all, so it was
-            never an iFIT machine in the current sense.
+            never an iFIT machine in the current sense. Owners of current iFIT consoles can turn to our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> guide when something goes wrong.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What to expect on an older machine</h3>
           <p>

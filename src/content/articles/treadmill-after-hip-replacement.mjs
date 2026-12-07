@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Treadmill After Hip Replacement',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Recovery',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-17',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.3k',
   h1: ['Treadmill After', 'Hip Replacement'],
   standfirst:
@@ -259,7 +259,7 @@ export default {
             regain muscle strength and hip mobility, and its activities page notes that your doctor may
             recommend a stationary bicycle, typically at physical therapy. One hospital rehab protocol,
             from Mass General Brigham, lists both stationary cycling and treadmill walking as endurance
-            work after hip replacement.
+            work after hip replacement. If your therapist mentions an anti-gravity treadmill, our guide to <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">how much an AlterG treadmill costs</a> covers sessions and machines.
           </p>
           <p>
             For people with posterior precautions, the bike needs one specific adjustment. The AAOS

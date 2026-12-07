@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-27',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['UREVO Walking Pad', 'Troubleshooting'],
   standfirst:
@@ -220,7 +220,7 @@ export default {
           </ul>
           <p>
             If the pad works from its own buttons or the app but not the remote, the remote is the problem, not the pad. Our
-            <a href="/walking-pad-not-working/" class="${a}">walking pad not working</a> guide covers remotes on other brands.
+            <a href="/walking-pad-not-working/" class="${a}">walking pad not working</a> guide covers remotes on other brands. DeerRun owners have their own <a href="/deerrun-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">DeerRun walking pad troubleshooting</a> guide.
           </p>`,
     },
     {

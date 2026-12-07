@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-09',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['How to Lubricate', 'a Walking Pad'],
   standfirst:
@@ -249,7 +249,7 @@ export default {
             tension, a <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="text-[#0F62FE] font-medium" data-autolink>worn belt</a> or a roller problem, and is worth raising with the seller if the
             pad is under warranty. For the full method, including how to tell whether drift is
             caused by the way you walk, see our guide on
-            <a href="/how-to-center-treadmill-belt/" class="text-[#0F62FE] font-medium">how to centre a treadmill belt</a>.
+            <a href="/how-to-center-treadmill-belt/" class="text-[#0F62FE] font-medium">how to centre a treadmill belt</a>. If the belt is worn out, our guide to <a href="/walking-pad-belt-replacement-cost/" class="text-[#0F62FE] font-medium">walking pad belt replacement cost</a> covers what comes next.
           </p>`,
     },
     {
@@ -259,7 +259,7 @@ export default {
             As often as the manual says, and if it gives an interval in hours of use rather than in
             months, you will probably reach it sooner than you expect. Walking pads are often used
             for far more hours a week than a treadmill in a spare room, because they run in the
-            background of a working day.
+            background of a working day. If you are still working out your routine, see our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a>.
           </p>
           <p>
             Manuals vary: some give an interval in hours, some in months, some say to lubricate
@@ -417,6 +417,12 @@ export default {
   ],
   relatedHeading: 'Related Maintenance Guides',
   related: [
+    {
+      kicker: 'Guide',
+      title: 'How to Clean a Walking Pad: Belt, Deck and Under the Belt',
+      blurb: 'Unplug it, wipe the belt top with a barely damp microfiber cloth, lift the belt edge to wipe the deck, vacuum the vents.',
+      url: '/how-to-clean-a-walking-pad/',
+    },
     {
       kicker: 'Method',
       title: 'Treadmill Belt Lubrication',

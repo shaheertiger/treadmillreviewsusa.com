@@ -1,0 +1,854 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Treadmill With Plantar Fasciitis: Walk, Run or Rest?";
+const description =
+  "Short, flat, easy treadmill walks are often tolerated with plantar fasciitis; pause running and steep incline, and see a doctor if pain lasts 2 weeks.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Workouts & Training", item: "https://www.treadmillreviewsusa.com/training/" },
+        { "@type": "ListItem", position: 3, name: "Treadmill With Plantar Fasciitis", item: "https://www.treadmillreviewsusa.com/treadmill-with-plantar-fasciitis/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is walking on a treadmill good for plantar fasciitis?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It is not a treatment, but short, flat, easy treadmill walks are often tolerated and can be easier to control than walking outside. The NHS advises against walking or standing for long periods, so keep sessions short at first, wear cushioned, supportive shoes and judge each walk by how your heel feels the next morning.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I run on a treadmill with plantar fasciitis?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually not while it hurts. AAOS says the first step is to decrease or stop activities that make the pain worse and names running as one you may need to stop. A treadmill does not make running low impact. Return gradually, starting with short walk-run intervals once normal walking no longer causes a flare, ideally with a physical therapist's plan.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is incline walking bad for plantar fasciitis?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Steep incline is one of the first things to turn down. A 2022 lab study found plantar fascia strain increased as walking slope increased, testing angles up to 10 degrees (about 17.6% grade). Keep the belt at 0% to 2% while the heel is sore, leave decline off, and add incline back 1% at a time later.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is a treadmill better than walking outside with plantar fasciitis?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It can be easier to manage: the surface is even, there are no downhill stretches unless you set decline, and you can stop the moment the timer ends. MedlinePlus lists downhill running and uneven surfaces as risk factors. The downside is that every stride is identical, so keep treadmill sessions short and vary your activity across the week.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What shoes should I wear on a treadmill with plantar fasciitis?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The NHS recommends shoes with cushioned heels and good arch support, and AAOS says thick soles with extra cushioning can reduce pain with walking. Replace shoes before they wear out, avoid walking barefoot or in socks on the belt, and bring any insole or orthotic when you try shoes on.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How long does plantar fasciitis take to heal?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually months. AAOS says more than 90% of patients improve within 10 months of starting simple treatment, and MedlinePlus says most people feel better within 6 to 18 months. The NHS advises seeing a GP if it has not improved after 2 weeks of self-care, or sooner if the pain is severe.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I use a walking pad at my desk with plantar fasciitis?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Cautiously. Spending most of the day on your feet is a risk factor; a 2003 study found an odds ratio of 3.6 for people who spent most of their workday weight-bearing. Walk in short blocks with sitting breaks, wear supportive shoes rather than socks, and keep the pad flat.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/treadmill-with-plantar-fasciitis/";
+const HUB = SECTIONS.find((s) => s.slug === "training");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "treadmill with plantar fasciitis",
+      "walking on treadmill with plantar fasciitis",
+      "running with plantar fasciitis",
+      "incline walking plantar fasciitis",
+      "heel pain treadmill",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See the Walk, Run or Rest Table", link: "#walk-run-rest" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/training/">Workouts & Training</a>
+        <span aria-hidden="true">›</span>
+        <span>Training</span>
+      </nav>
+      <h1 class="ed-title">Treadmill With Plantar Fasciitis</h1>
+      <p class="ed-dek">
+        Usually walk, rarely run, and rest when it flares. Guidance from the NHS and the American Academy of Orthopaedic Surgeons is to cut back the activities that make heel pain worse, so running and steep incline are the first things to pause, while short, flat, easy walks in cushioned shoes are often fine if your heel is no worse the next morning.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on NHS, AAOS OrthoInfo and MedlinePlus guidance and PubMed-indexed studies, all read on 7 Dec 2026. General information, not medical advice.</span>
+        </div>
+        <a href="#walk-run-rest" class="btn-ghost">Walk, Run or Rest Table</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          Plantar fasciitis is heel pain from a strained plantar fascia, the band of tissue that runs
+          along the sole from the heel bone to the toes. It is common: the American Academy of
+          Orthopaedic Surgeons says about 2 million patients are treated for it every year. If you
+          own a treadmill, or walk on one at the gym, the obvious question is whether to keep using
+          it. This page answers that for each setting the machine gives you (speed, incline, time,
+          running versus walking), using only what the NHS, AAOS OrthoInfo, the US National Library
+          of Medicine&rsquo;s MedlinePlus and published studies actually say. It is general
+          information from an equipment site, not a diagnosis or a treatment plan.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#what-it-is">What Plantar Fasciitis Is, and Why Walking Can Hurt</a></li>
+            <li><a href="#walk-run-rest">Walk, Run or Rest? A Treadmill Decision Table</a></li>
+            <li><a href="#walking">Is Walking on a Treadmill Good for Plantar Fasciitis?</a></li>
+            <li><a href="#running">Can You Run on a Treadmill With Plantar Fasciitis?</a></li>
+            <li><a href="#incline">Is Incline Walking Bad for Plantar Fasciitis?</a></li>
+            <li><a href="#settings">Treadmill Settings for a Sore Heel</a></li>
+            <li><a href="#stretch-and-strengthen">Stretching and Strength Work Before and After the Treadmill</a></li>
+            <li><a href="#shoes">Shoes, Insoles and Why Not Barefoot</a></li>
+            <li><a href="#walking-pad">Walking Pads and Treadmill Desks With Plantar Fasciitis</a></li>
+            <li><a href="#recovery">How Long Before You Are Back to Normal?</a></li>
+            <li><a href="#when-to-see-doctor">When to See a Doctor or Physical Therapist</a></li>
+            <li><a href="#alternatives">Treadmill, Bike or Elliptical While Your Heel Settles?</a></li>
+            <li><a href="#verdict">The Bottom Line</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>Can you use a treadmill with plantar fasciitis? Often yes, for walking, but
+            keep it short, flat and easy, pause running, and let next-morning heel pain decide
+            whether you do more, the same or less.</strong> None of the health bodies quoted
+            here sets a treadmill speed or time limit, so treat the ranges below as cautious
+            starting points to agree with your doctor or physical therapist, not as a
+            prescription.
+          </p>
+          <ul>
+            <li><strong>Running:</strong> pause it while the heel is painful. AAOS lists
+            &ldquo;decreasing or even stopping&rdquo; activities that make the pain worse as the
+            first step, and names running as one you may need to stop.</li>
+            <li><strong>Walking:</strong> short sessions (think 10 to 20 minutes) at an easy,
+            conversational pace, with the belt flat or at a gentle 1% to 2%.</li>
+            <li><strong>Incline:</strong> keep it low. A 2022 lab study found plantar fascia
+            strain rose as the walking slope got steeper.</li>
+            <li><strong>Shoes:</strong> cushioned heel and good arch support, never barefoot or
+            in socks on the belt. Both the NHS and AAOS put footwear near the top of their
+            self-care lists.</li>
+            <li><strong>The test:</strong> if your first steps the next morning are worse than
+            usual, the session was too much. If they are the same or better, it was fine.</li>
+          </ul>
+          <p>
+            <strong>See a doctor</strong> if the pain is severe, stops you doing normal things,
+            keeps coming back, has not improved after 2 weeks of self-care, comes with tingling
+            or numbness, or if you have diabetes; those are the NHS triggers. Shoes matter more
+            than any treadmill setting here, so our guide to the <a href="/best-walking-shoes-for-treadmill/" class="text-[#0F62FE] font-medium">best shoes for walking on treadmill</a> sessions is the natural next read.
+          </p>
+        </div>
+
+        <div id="what-it-is" class="scroll-mt-24">
+          <h2>What Plantar Fasciitis Is, and Why Walking Can Hurt</h2>
+<p>
+            The plantar fascia is a long, thin, strong band of tissue under the skin of the sole.
+            AAOS describes it as connecting the heel to the front of the foot and supporting the
+            arch; MedlinePlus says it &ldquo;creates the arch of the foot&rdquo;. It is designed
+            to absorb the stresses of walking and running, but AAOS explains that too much
+            pressure can damage or tear the tissue, and the body&rsquo;s response is the heel
+            pain and soreness people know as plantar fasciitis. MedlinePlus lists alternative
+            names that hint at the treadmill link: plantar fasciosis, plantar fasciopathy, and
+            the old nickname &ldquo;jogger&rsquo;s heel&rdquo;.
+          </p>
+          <p>
+            Every walking step loads the fascia. When the heel lifts and the toes bend upward to
+            push off, the band is pulled tight across the arch. AAOS notes that as the heel
+            strikes the ground &ldquo;a large amount of tension is placed on the fascia&rdquo;,
+            causing tiny tears, and that a cushioned shoe or insert reduces that tension. A
+            treadmill does not change this mechanism; it simply makes it easy to repeat it
+            thousands of times in a row at an identical speed and angle.
+          </p>
+          <p>
+            <strong>The classic pattern.</strong> The three sources agree on the symptoms:
+          </p>
+          <ul>
+            <li>Pain on the bottom of the foot, around the heel and arch (NHS), often worst just
+            in front of the heel bone (AAOS).</li>
+            <li>Pain that is much worse with the first steps after sleep or a long rest, then
+            eases as you move around (NHS, AAOS, MedlinePlus).</li>
+            <li>Pain that gets worse again if you stand, walk or run for a long time (NHS).</li>
+            <li>Greater pain <em>after</em> exercise than during it (AAOS). MedlinePlus adds that
+            pain is often worse after intense activity and when climbing stairs.</li>
+          </ul>
+          <p>
+            That &ldquo;after, not during&rdquo; point is the single most useful thing to know
+            before you step on a treadmill. A walk can feel fine while the belt is moving and
+            still leave you limping the next morning. It is why the rest of this page uses the
+            next morning, not the session itself, as the measure of whether a treadmill workout
+            was too much.
+          </p>
+          <p>
+            <strong>Heel spurs are not the cause.</strong> Both AAOS and MedlinePlus say this
+            plainly. AAOS: heel spurs can show on an X-ray, but most people who have them do not
+            have heel pain, and plantar fasciitis can be treated without removing the spur. If
+            an X-ray has shown a spur, that is not by itself a reason to stop walking.
+          </p>
+        </div>
+
+        <div id="walk-run-rest" class="scroll-mt-24">
+          <h2>Walk, Run or Rest? A Treadmill Decision Table</h2>
+<p>
+            The table below turns the official self-care advice into treadmill terms. The
+            left-hand column uses the symptom descriptions from the NHS and AAOS; the
+            suggestions are cautious general guidance, not numbers any of those bodies
+            publishes. A physical therapist who has examined your foot can and should
+            override them.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">How your heel is</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill walking</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill running</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Other options</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Severe pain, limping, or pain stopping normal activities</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Skip it and see a GP or doctor (NHS trigger)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rest, ice, feet up; ask about a walking boot (AAOS)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sharp first-step pain that lasts well into the day</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rest a few days, then try 5 to 10 min, flat, slow</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Swimming or cycling (NHS, AAOS)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">First-step pain that eases within minutes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10 to 20 min, flat or 1% to 2%, easy pace</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pause</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stretching and strength work most days</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mild morning stiffness, no worse after walks for 1 to 2 weeks</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Add a few minutes per session, one change at a time</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not yet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Keep the exercises going</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Several weeks with no next-morning flare after 30+ min walks</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Normal walking, gentle incline back in gradually</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ask your clinician about short walk-run intervals</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Keep shoes fresh; keep strength work</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Tingling or loss of feeling, or you have diabetes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Get it checked first (NHS)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Doctor or podiatrist before more exercise</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two notes on reading it. First, &ldquo;rest&rdquo; in the official advice means
+            reducing the load that hurts, not lying in bed. MedlinePlus suggests resting as much
+            as possible for at least a week as an early step, AAOS says decrease or stop the
+            activities that make the pain worse, and the NHS says not to walk or stand for long
+            periods. Second, the NHS and AAOS both point to exercise that does not put pressure
+            on the feet, such as swimming or cycling, to keep fit while the heel settles. AAOS
+            says low-impact options like these put less stress on the feet than walking or
+            running. If your gym has a bike next to the treadmill, that is the obvious swap on
+            bad days.
+          </p>
+        </div>
+
+        <div id="walking" class="scroll-mt-24">
+          <h2>Is Walking on a Treadmill Good for Plantar Fasciitis?</h2>
+<p>
+            Walking on a treadmill is not a treatment for plantar fasciitis, and none of the
+            sources here recommends it as one. What they recommend is reducing the load that
+            aggravates the heel while it calms down. The honest answer is that treadmill walking
+            can be a <em>tolerable</em> way to stay active for many people, and in some ways an
+            easier one to control than <a href="/is-walking-on-a-treadmill-the-same-as-walking-outside/" class="text-[#0F62FE] font-medium" data-autolink>walking outdoors</a>.
+          </p>
+          <p>
+            <strong>What a treadmill does well.</strong> It lets you set an exact speed, an exact
+            gradient and an exact time, and then change only one of them. Outdoors, a planned
+            20-minute walk can become 40 minutes because you are a mile from home when the heel
+            starts to ache. On a treadmill you stop when the timer says so, step off, and you are
+            already home. The belt is also flat and even: no kerbs, tree roots or cambered
+            pavements. MedlinePlus lists running downhill or on uneven surfaces among the
+            things that make plantar fasciitis more likely, and a treadmill removes both unless
+            you dial in decline.
+          </p>
+          <p>
+            <strong>What it does badly.</strong> Every stride is identical, so the same tissue
+            takes the same load thousands of times. It is also easy to lose track of how long you
+            have been on your feet if you walk at a desk. The NHS advice not to walk or stand for
+            long periods applies to a walking pad under a standing desk just as much as to a long
+            hike, which is why the desk-walking section below suggests short blocks rather than a
+            whole morning.
+          </p>
+          <p>
+            <strong>Is the deck softer than the pavement?</strong> Most home treadmills have some
+            deck suspension, so the surface gives slightly compared with concrete. That can make
+            walking feel more comfortable, but our explainer on <a href="/treadmill-cushioning-explained/" class="text-[#0F62FE] font-medium">treadmill cushioning</a> explains why a softer deck is not automatically better and why your shoes matter more
+            than the machine. Note too that the NHS lists &ldquo;recently started exercising on
+            hard surfaces&rdquo; as a risk factor, so a sudden switch from treadmill walking to
+            long outdoor walks on concrete is itself a change worth making gradually.
+          </p>
+          <p>
+            <strong>A sensible first session.</strong> Warm up by walking very slowly for two or
+            three minutes. Settle at a pace where you could hold a full conversation; the right
+            number is whatever feels easy for you, not a figure from a chart. Keep the incline at 0% to 2%. Stop at 10 to 20 minutes even if
+            the heel feels fine, because the pain shows up afterwards. Then judge the session the
+            next morning, not that evening.
+          </p>
+        </div>
+
+        <div id="running" class="scroll-mt-24">
+          <h2>Can You Run on a Treadmill With Plantar Fasciitis?</h2>
+<p>
+            Usually not while it hurts. AAOS is direct about it: rest, meaning decreasing or even
+            stopping the activities that make the pain worse, is the first step, and &ldquo;you
+            may need to stop athletic activities where your feet pound on hard surfaces (for
+            example, running, dancing, or step aerobics)&rdquo;. Its list of risk factors also
+            starts with &ldquo;new or increased activity&rdquo; and &ldquo;repetitive high
+            impact activity (running/dancing/sports)&rdquo;. The NHS adds that doing a lot of
+            running, or starting to do a lot more than usual, makes plantar fasciitis more
+            likely.
+          </p>
+          <p>
+            A treadmill does not turn running into a low-impact activity. The belt may be a
+            little more forgiving than asphalt, but the foot still lands, loads and pushes off
+            at higher force than in walking. So running on a treadmill is not a loophole for
+            keeping up mileage while the heel is sore.
+          </p>
+          <p>
+            <strong>Returning to running.</strong> No source quoted here gives a return-to-run
+            timeline, and you should not trust one that is not based on your own foot. A common,
+            cautious pattern is to wait until ordinary walking (including longer treadmill walks)
+            no longer causes a next-morning flare, then to try short running intervals inside a
+            walk, for example one minute of easy running followed by a few minutes of walking,
+            and to judge it, as always, by the next morning. A physical therapist can set the
+            pace of that progression for you.
+          </p>
+          <p>
+            The treadmill actually helps here, because you can make the intervals exact and stop
+            between them. When you do run, the general advice on <a href="/treadmill-running-form/" class="text-[#0F62FE] font-medium">treadmill running form</a> (shorter, quicker steps, no overstriding, no leaning on the rails) still applies.
+            Wear shoes that are not worn out; AAOS specifically says to replace athletic shoes
+            before they wear out and stop supporting your feet.
+          </p>
+        </div>
+
+        <div id="incline" class="scroll-mt-24">
+          <h2>Is Incline Walking Bad for Plantar Fasciitis?</h2>
+<p>
+            It is not banned, but it is one of the first settings to turn down. The reason is
+            mechanical: walking uphill keeps the ankle more bent upward through each step, and
+            the fascia is stretched as the toes lift to push off. A 2022 study in <em>Acta of Bioengineering and Biomechanics</em> (Yamin and colleagues, Universiti
+            Malaysia Perlis) had 23 men walk on a platform at 0, 5, 7.5 and 10 degrees, both
+            uphill and downhill, and reported that plantar fascia strain increased as the surface
+            inclination increased. It is a small lab study in healthy men, not a trial in people
+            with heel pain, but its direction matches what many people with plantar fasciitis
+            feel on a steep belt.
+          </p>
+          <p>
+            The study used degrees; treadmills show percent grade. Here is how its test angles
+            translate, using the standard conversion (grade equals the tangent of the angle
+            times 100).
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Angle in the 2022 study</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill setting (% grade)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What that means on a home treadmill</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Flat belt, the safest starting point</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 8.7%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A steep walking incline for most people</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.5&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 13.2%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Above the 12% used in the popular 12-3-30 workout</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 17.6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Beyond the top setting of many home treadmills</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            For the full conversion chart, see our page on <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">treadmill incline percent vs degrees</a>.
+            The practical reading: if you are walking at 8% to 15% for a calorie-burning workout
+            such as <a href="/12-3-30-treadmill-workout/" class="text-[#0F62FE] font-medium" data-autolink>12-3-30</a>, you are in the range where the study measured more fascia strain,
+            and that is a reasonable place to cut back while your heel recovers. A 1% to 2%
+            gradient is a far gentler setting and a more sensible ceiling for a sore heel.
+          </p>
+          <p>
+            <strong>Decline is not a gentle alternative.</strong> The same study tested downhill
+            walking, and MedlinePlus lists running downhill among the risk factors for plantar
+            fasciitis. If your treadmill offers decline, leave it at zero until the heel has
+            settled.
+          </p>
+          <p>
+            <strong>Bring incline back slowly.</strong> When flat walking no longer causes a
+            next-morning flare, add 1% at a time, and do not add time and incline in the same
+            week. Tight calves make this harder (see the next section), so calf flexibility is
+            often the limiting factor for steep walking.
+          </p>
+        </div>
+
+        <div id="settings" class="scroll-mt-24">
+          <h2>Treadmill Settings for a Sore Heel</h2>
+<p>
+            Pulling the above together, here is a settings checklist for walking with plantar
+            fasciitis. The &ldquo;why&rdquo; column cites the source each suggestion rests on;
+            the specific numbers are our cautious starting points, not figures from those
+            sources.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Setting</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Starting point</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Session length</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10 to 20 min, then build by a few minutes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NHS: avoid walking or standing for long periods</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Easy, conversational pace</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AAOS: high-impact activity is a risk factor</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0% to 2%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yamin 2022: fascia strain rose with slope</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Decline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Off</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MedlinePlus: downhill running is a risk factor</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Paused while it hurts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AAOS: you may need to stop running</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Footwear</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cushioned heel, arch support, not worn out</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NHS and AAOS self-care advice</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frequency</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every other day at first</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Gives a clear next-morning read on each session</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Progression</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One change at a time</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NHS and AAOS: sudden increases are a risk factor</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Use the console to stop guessing.</strong> Most treadmills let you set a time
+            goal and many let you save a program. Set a fixed walk and repeat it until two or
+            three sessions in a row cause no next-morning flare, then change one thing. A paper
+            log (date, minutes, speed, incline, next-morning heel score from 0 to 10) is the
+            simplest way to see the pattern, and it is exactly what a physical therapist will
+            want to see.
+          </p>
+          <p>
+            <strong>Hold the rails only for balance.</strong> Leaning on the handrails to take
+            weight off a sore foot changes your stride and posture without solving anything. If
+            you need the rails to walk at all, the session is probably too long or too fast,
+            and that is a sign to rest or switch to a bike.
+          </p>
+        </div>
+
+        <div id="stretch-and-strengthen" class="scroll-mt-24">
+          <h2>Stretching and Strength Work Before and After the Treadmill</h2>
+<p>
+            Footwear and load management buy time; the exercises are what AAOS calls the most
+            effective way to relieve the pain. AAOS says plantar fasciitis is aggravated by tight
+            muscles in the feet and calves, and that stretching the calves and plantar fascia
+            &ldquo;is the most effective way to relieve the pain&rdquo;. It describes two
+            stretches:
+          </p>
+          <ul>
+            <li><strong>Calf stretch.</strong> Lean against a wall with the back knee straight
+            and heel down, front knee bent, and push the hips toward the wall. Hold 10 seconds,
+            relax, and repeat 20 times on each foot. You should feel a strong pull in the
+            calf. A treadmill handrail or the console is a convenient wall after a walk.</li>
+            <li><strong>Plantar fascia stretch.</strong> Sitting, cross the sore foot over the
+            other knee, hold the toes and pull them slowly back toward you until the sole feels
+            like a tight band. Hold 10 seconds and repeat 20 times. AAOS says this is best done
+            in the morning before standing or walking.</li>
+          </ul>
+          <p>
+            <strong>Why calves matter so much.</strong> A 2003 case-control study in the <em>Journal of Bone and Joint Surgery</em> (Riddle and colleagues, Virginia
+            Commonwealth University) compared 50 people with plantar fasciitis against matched
+            controls. People with 0 degrees or less of ankle dorsiflexion (the ankle barely
+            bending upward with the knee straight) had an odds ratio of 23.3 compared with those
+            who had more than 10 degrees. The authors concluded that reduced ankle dorsiflexion
+            appeared to be the most important risk factor of the three they studied. That is an
+            association, not proof that stretching cures it, but it explains why steep incline
+            walking, which needs plenty of ankle bend, is hard on people with tight calves.
+          </p>
+          <p>
+            <strong>Strength training.</strong> A 2015 randomized trial in the <em>Scandinavian
+            Journal of Medicine &amp; Science in Sports</em> (Rathleff and colleagues, Aalborg
+            University Hospital) gave 48 patients with ultrasound-confirmed plantar fasciitis shoe
+            inserts plus either daily plantar fascia stretching or high-load progressive strength
+            training every second day. The strength exercise was a single-leg heel raise with a
+            towel rolled under the toes. At 3 months the strength group&rsquo;s Foot Function
+            Index was 29 points lower (better) than the stretch group&rsquo;s; at 1, 6 and 12
+            months there was no difference between groups. The authors&rsquo; conclusion was that
+            high-load strength training &ldquo;may aid in a quicker reduction in pain and
+            improvements in function&rdquo;. Ask a physical therapist to set the load and
+            progression; a single-leg heel raise is hard work on a sore foot.
+          </p>
+          <p>
+            Physical therapists in the US work from a clinical practice guideline on heel pain
+            and plantar fasciitis published by the Orthopaedic Section of the American Physical
+            Therapy Association (Koc and colleagues, <em>JOSPT</em>, revised December 2023). If
+            you see a therapist, that is the evidence summary they are likely to draw on.
+          </p>
+        </div>
+
+        <div id="shoes" class="scroll-mt-24">
+          <h2>Shoes, Insoles and Why Not Barefoot</h2>
+<p>
+            Every source here puts footwear at the centre of self-care. The NHS says to wear
+            shoes with cushioned heels and good arch support, to use insoles or heel pads, and
+            not to wear flip-flops, backless slippers or high heels. AAOS says shoes with thick
+            soles and extra cushioning can reduce pain with standing and walking, that soft
+            silicone heel pads are an inexpensive option, and that pre-made or custom orthotics
+            also help. MedlinePlus lists shoes with poor arch support or soft soles among the
+            risk factors.
+          </p>
+          <p>
+            For treadmill walking that points to a well-cushioned walking or running shoe with a
+            firm heel counter and a supportive midsole, replaced before it is worn flat. Our
+            roundup of the <a href="/best-walking-shoes-for-treadmill/" class="text-[#0F62FE] font-medium">best walking shoes for treadmill</a> use covers stack height, drop and width for current models, and our guide on <a href="/how-often-to-replace-running-shoes/" class="text-[#0F62FE] font-medium">how often to replace running shoes</a> explains how to tell when a pair has gone. If you already use an insert or orthotic,
+            take it with you when you try shoes on, because it changes the fit.
+          </p>
+          <p>
+            <strong>Do not walk barefoot or in socks on the belt.</strong> The NHS advises trying
+            not to walk barefoot on hard surfaces when you have plantar fasciitis, and treadmill
+            makers generally require athletic shoes for safety anyway. Our page on whether you <a href="/can-you-walk-barefoot-on-a-treadmill/" class="text-[#0F62FE] font-medium">can walk barefoot on a treadmill</a> covers the safety side. This applies at home too: slipping off your trainers and
+            padding around on a hard floor between sessions undoes some of the good.
+          </p>
+          <p>
+            <strong>Night splints.</strong> AAOS notes that most people sleep with their feet
+            pointed down, which relaxes the fascia and is one reason the first steps hurt. A
+            night splint holds the fascia stretched overnight; AAOS calls it very effective,
+            though hard to get used to. If your morning pain is the main problem, it is worth
+            asking about.
+          </p>
+        </div>
+
+        <div id="walking-pad" class="scroll-mt-24">
+          <h2>Walking Pads and Treadmill Desks With Plantar Fasciitis</h2>
+<p>
+            Under-desk walking pads create a new pattern of load: hours of slow walking, often in
+            whatever shoes you wear to work, or none. The NHS lists doing a lot of standing,
+            walking or running, or starting to do a lot more than usual, as a risk factor, and
+            Riddle&rsquo;s 2003 study found people who spent most of their workday on their feet
+            had an odds ratio of 3.6 for plantar fasciitis compared with those who did not. A
+            new walking pad can quietly turn a seated job into an on-your-feet job overnight.
+          </p>
+          <p>If you walk at a desk with a sore heel:</p>
+          <ul>
+            <li>Walk in short blocks (for example 15 to 20 minutes) and sit between them, rather
+            than walking all morning.</li>
+            <li>Wear your supportive shoes, not slippers or socks.</li>
+            <li>Keep the pad flat; <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium" data-autolink>incline walking pads</a> are better saved for later.</li>
+            <li>Remember that standing still at a standing desk also loads the heel; sitting
+            breaks count.</li>
+          </ul>
+          <p>
+            Our <a href="/treadmill-desk-guide/" class="text-[#0F62FE] font-medium">treadmill desk guide</a> covers speeds and setup for desk walking in general.
+          </p>
+        </div>
+
+        <div id="recovery" class="scroll-mt-24">
+          <h2>How Long Before You Are Back to Normal?</h2>
+<p>
+            Longer than most people hope, but the outlook is good. Here is what each source says,
+            with the date we read it:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it says about recovery</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Page date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AAOS OrthoInfo</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">More than 90% of patients improve within 10 months of starting simple treatment; surgery is generally kept for those not improved after 12 months of nonsurgical treatment</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Updated 23 Mar 2026; read 7 Dec 2026</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MedlinePlus (NIH)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nonsurgical treatment almost always improves the pain; treatment can last from several months to 2 years; most people feel better within 6 to 18 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reviewed 27 Jun 2026; read 7 Dec 2026</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NHS</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">You can usually ease it yourself; see a GP if it does not improve within 2 weeks</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reviewed 14 Feb 2025; read 7 Dec 2026</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            For a treadmill user, the practical message is that this is a months-long project,
+            not a weekend off. The people who struggle are usually the ones who rest for a week,
+            feel better, and go straight back to their old running mileage or steep incline
+            sessions. A gradual return, with the treadmill used precisely because it makes
+            gradual easy, is the better route.
+          </p>
+          <p>
+            If simple measures have not helped after several months, AAOS describes further
+            options a doctor may discuss, including injections, shockwave therapy and, rarely,
+            surgery. Those are decisions for you and a specialist; nothing about treadmill
+            settings changes them.
+          </p>
+        </div>
+
+        <div id="when-to-see-doctor" class="scroll-mt-24">
+          <h2>When to See a Doctor or Physical Therapist</h2>
+<p>
+            This site reviews treadmills and is not giving medical advice. Heel pain has other
+            causes; AAOS lists insertional Achilles tendinitis, a calcaneal (heel) stress
+            fracture and nerve entrapment among the conditions a doctor will want to rule out.
+            The NHS says to see a GP if:
+          </p>
+          <ul>
+            <li>the pain is severe or stopping you doing normal activities;</li>
+            <li>the pain is getting worse or keeps coming back;</li>
+            <li>it has not improved after 2 weeks of treating it yourself;</li>
+            <li>you have tingling or loss of feeling in your foot;</li>
+            <li>you have diabetes and foot pain, because foot problems can be more serious with
+            diabetes.</li>
+          </ul>
+          <p>
+            A physical therapist or podiatrist can assess your calves,
+            arch and footwear and give you a walking and strength plan; the NHS notes a
+            podiatrist can recommend insoles, shoes and night splints.
+          </p>
+          <p>
+            <strong>Medication.</strong> The NHS and AAOS both mention over-the-counter painkillers
+            such as ibuprofen, and AAOS adds that you should not use NSAIDs for more than 1 month
+            without talking to your primary care doctor. Ask a pharmacist or doctor which is right
+            for you, and do not use painkillers to push through a treadmill session that would
+            otherwise hurt.
+          </p>
+        </div>
+
+        <div id="alternatives" class="scroll-mt-24">
+          <h2>Treadmill, Bike or Elliptical While Your Heel Settles?</h2>
+<p>
+            Both the NHS and AAOS name swimming as a foot-friendly option, and AAOS adds cycling.
+            At home, an <a href="/best-exercise-bikes/" class="text-[#0F62FE] font-medium" data-autolink>exercise bike</a> takes almost all of the weight off the heel and is the
+            simplest swap on a bad day. An elliptical keeps the feet on the pedals, so there is
+            no landing impact, though you are still standing and the heel still carries load; how
+            it feels varies from person to person. Our comparison of the <a href="/treadmill-vs-elliptical/" class="text-[#0F62FE] font-medium">treadmill vs elliptical</a> covers impact and muscle use in more detail.
+          </p>
+          <p>
+            A reasonable week for many people with a sore heel might combine short flat treadmill
+            walks on some days, a bike or swim on others, and the stretching and strength
+            exercises most days, with the mix shifting back toward walking as the morning pain
+            fades. If you have bought a treadmill for running and are now limited to walking,
+            that is not wasted money: easy walking, then walk-run intervals, are how most returns
+            to running start anyway.
+          </p>
+          <p>
+            If you are shopping for a machine with sore feet or joints in mind, look for a stable,
+            well-supported deck and fine speed and incline control rather than the softest
+            possible feel; our <a href="/best-cushioned-treadmills/" class="text-[#0F62FE] font-medium">best cushioned treadmills</a> guide explains the trade-offs. Weight is a risk factor in all three sources here,
+            and if that applies to you, a machine rated comfortably above your weight is
+            steadier underfoot.
+          </p>
+        </div>
+
+        <div id="verdict" class="scroll-mt-24">
+          <h2>The Bottom Line</h2>
+<p>
+            With plantar fasciitis, a treadmill is a tool, not a cure. Used for short, flat, easy
+            walks in supportive shoes, judged by how the heel feels the next morning, it is often
+            one of the more controllable ways to stay active. Used for running, steep incline or
+            long desk-walking sessions, it can keep the problem going.
+          </p>
+          <p>
+            The official advice is consistent: cut back what hurts, stretch the calves and sole,
+            wear cushioned, supportive shoes, and see a doctor if the pain is severe, has not
+            improved in 2 weeks or comes with numbness. Most people do recover, but over months.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>4 Mistakes on a Treadmill With Plantar Fasciitis</h2>
+          <p>Each of these is easy to make when the heel feels fine during the walk. Remember that plantar fasciitis tends to hurt more after exercise than during it.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Judging the session while you are on the belt</h3>
+              <p>AAOS notes the pain is typically greater after exercise than during it, so a walk that feels fine can still cause a flare. Judge each session by your first steps the next morning, and only add time, speed or incline when those are no worse.</p>
+            </li>
+            <li>
+              <h3>Keeping the steep incline workout</h3>
+              <p>Incline walking at 8% to 15% is popular for burning calories, but a 2022 study found plantar fascia strain rose with slope. Drop to 0% to 2% while the heel is sore and bring incline back 1% at a time, never in the same week as adding time.</p>
+            </li>
+            <li>
+              <h3>Walking barefoot or in socks</h3>
+              <p>The NHS advises against walking barefoot on hard surfaces with plantar fasciitis and recommends cushioned heels and arch support. On a treadmill or walking pad, wear supportive athletic shoes every time, including short desk-walking sessions.</p>
+            </li>
+            <li>
+              <h3>Going straight back to old mileage</h3>
+              <p>New or increased activity is the first risk factor AAOS lists. After a week or two of rest the heel can feel better, but recovery usually takes months. Rebuild walking first, then short walk-run intervals, changing one thing at a time.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The takeaway</h2>
+          <p>
+            <strong class="text-white">Walk, mostly; run, not yet; rest when it flares.</strong> Short, flat, easy treadmill walks in cushioned, supportive shoes are often fine with
+            plantar fasciitis, as long as your heel is no worse the next morning. Pause running,
+            steep incline and decline until it settles, and keep up the calf and sole stretches
+            AAOS describes.
+          </p>
+          <p>
+            See a doctor if the pain is severe, has not improved after 2 weeks, keeps coming back
+            or comes with numbness, or if you have diabetes. And start with the shoes: our <a href="/best-walking-shoes-for-treadmill/" class="text-[#5AA9FF] font-bold no-underline">best walking shoes for treadmill</a> guide is the place to begin.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/best-walking-shoes-for-treadmill/">Best Shoes for Walking on Treadmill</a></li>
+            <li><a href="/treadmill-cushioning-explained/">Treadmill Cushioning Explained</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Is walking on a treadmill good for plantar fasciitis?</h3></summary>
+            <p class="faq-a">
+              It is not a treatment, but short, flat, easy treadmill walks are often tolerated and can be easier to control than walking outside. The NHS advises against walking or standing for long periods, so keep sessions short at first, wear cushioned, supportive shoes and judge each walk by how your heel feels the next morning.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can I run on a treadmill with plantar fasciitis?</h3></summary>
+            <p class="faq-a">
+              Usually not while it hurts. AAOS says the first step is to decrease or stop activities that make the pain worse and names running as one you may need to stop. A treadmill does not make running low impact. Return gradually, starting with short walk-run intervals once normal walking no longer causes a flare, ideally with a physical therapist's plan.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is incline walking bad for plantar fasciitis?</h3></summary>
+            <p class="faq-a">
+              Steep incline is one of the first things to turn down. A 2022 lab study found plantar fascia strain increased as walking slope increased, testing angles up to 10 degrees (about 17.6% grade). Keep the belt at 0% to 2% while the heel is sore, leave decline off, and add incline back 1% at a time later.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is a treadmill better than walking outside with plantar fasciitis?</h3></summary>
+            <p class="faq-a">
+              It can be easier to manage: the surface is even, there are no downhill stretches unless you set decline, and you can stop the moment the timer ends. MedlinePlus lists downhill running and uneven surfaces as risk factors. The downside is that every stride is identical, so keep treadmill sessions short and vary your activity across the week.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What shoes should I wear on a treadmill with plantar fasciitis?</h3></summary>
+            <p class="faq-a">
+              The NHS recommends shoes with cushioned heels and good arch support, and AAOS says thick soles with extra cushioning can reduce pain with walking. Replace shoes before they wear out, avoid walking barefoot or in socks on the belt, and bring any insole or orthotic when you try shoes on.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How long does plantar fasciitis take to heal?</h3></summary>
+            <p class="faq-a">
+              Usually months. AAOS says more than 90% of patients improve within 10 months of starting simple treatment, and MedlinePlus says most people feel better within 6 to 18 months. The NHS advises seeing a GP if it has not improved after 2 weeks of self-care, or sooner if the pain is severe.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can I use a walking pad at my desk with plantar fasciitis?</h3></summary>
+            <p class="faq-a">
+              Cautiously. Spending most of the day on your feet is a risk factor; a 2003 study found an odds ratio of 3.6 for people who spent most of their workday weight-bearing. Walk in short blocks with sitting breaks, wear supportive shoes rather than socks, and keep the pad flat.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Workouts & Training">
+          <h2 class="section-title">More in Workouts & Training</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/training/" class="btn-ghost">See all Workouts & Training</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/best-walking-shoes-for-treadmill/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Shoes for Walking on Treadmill</div>
+            <p class="c-blurb">Six current walking and hybrid shoes, with stack, drop and width for each.</p>
+          </a>
+          <a href="/treadmill-cushioning-explained/" class="card">
+            <div class="c-kicker">Explainer</div>
+            <div class="c-title">Treadmill Cushioning Explained</div>
+            <p class="c-blurb">What deck suspension does, and why softer is not always better.</p>
+          </a>
+          <a href="/can-you-walk-barefoot-on-a-treadmill/" class="card">
+            <div class="c-kicker">Safety</div>
+            <div class="c-title">Can You Walk Barefoot on a Treadmill?</div>
+            <p class="c-blurb">What manuals say about footwear, and why socks are not safer.</p>
+          </a>
+          <a href="/are-treadmills-bad-for-your-knees/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">Are Treadmills Bad for Your Knees?</div>
+            <p class="c-blurb">What the evidence says, and the habits that cause trouble on a belt.</p>
+          </a>
+          <a href="/treadmill-vs-elliptical/" class="card">
+            <div class="c-kicker">Comparison</div>
+            <div class="c-title">Treadmill vs Elliptical</div>
+            <p class="c-blurb">Impact, muscle use and which suits sore feet and joints.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-01',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['Goplus Treadmill Troubleshooting:', 'Power, Remote Pairing, Error Codes and Belt'],
   standfirst:
@@ -169,7 +169,7 @@ export default {
             key or its switch may be faulty; our guide to a
             ${A('/treadmill-safety-key-not-working/', 'treadmill safety key that is not working')} covers how
             to tell, and our ${A('/best-treadmill-safety-keys/', 'safety key replacement guide')} explains how to
-            match a magnetic key.
+            match a magnetic key. If the key is missing, our guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a> covers what to do first.
           </p>
           <h3 class="${h3}">3. Power-saving mode</h3>
           <p>
@@ -338,7 +338,7 @@ export default {
             and take breaks. Our guide to
             ${A('/walking-pad-overheating/', 'walking pad overheating')} explains the signs, and our guide to a
             ${A('/treadmill-shuts-off-by-itself/', 'treadmill that shuts off by itself')} covers causes common to
-            every brand.
+            every brand. If you own a DeerRun instead, see our <a href="/deerrun-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">DeerRun walking pad troubleshooting</a> guide.
           </p>`,
     },
     {
@@ -429,7 +429,7 @@ export default {
             the motor balance bolt half a turn counter-clockwise to square the motor, then turn the belt
             tightening bolts clockwise half a turn; it also says to clean the belt and pulley grooves regularly.
             Because this means removing the motor cover, which the same manual says non-professionals should not
-            open, ask Costway first while the treadmill is under warranty.
+            open, ask Costway first while the treadmill is under warranty. Out of warranty, our guide to <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill drive belt replacement cost</a> sets out the price.
           </p>`,
     },
     {

@@ -5,10 +5,10 @@ export default {
     'Almost every treadmill needs 100% silicone — the real decision is bottle versus aerosol, and whether your deck is pre-waxed and must never receive silicone at all.',
   crumbLabel: 'Best Treadmill Lubricant',
   kicker: 'Maintenance',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '5.7k',
   h1: ['Best Treadmill', 'Lubricant'],
   standfirst:
@@ -41,7 +41,7 @@ export default {
             that releases gradually under heat and friction. These must never receive silicone —
             the two do not coexist, and the result is a contaminated surface that has to be
             replaced rather than cleaned. Some are genuinely maintenance-free for their life; some
-            take a proprietary wax stick or paraffin-based product.
+            take a proprietary wax stick or paraffin-based product. If you would rather choose a machine with less upkeep from the start, see our pick of the <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">best low-maintenance treadmills</a>.
           </p>
           <p>
             <strong>Self-lubricating decks</strong> use an impregnated low-friction layer, and the
@@ -179,7 +179,7 @@ export default {
       heading: 'Signs You Have Left It Too Long',
       html: `          <p>
             Four symptoms indicate rising friction, and all of them mean lubricate before doing
-            anything else.
+            anything else. If a LIVESTRONG console is stuck on LUBE, our <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill troubleshooting</a> guide explains how to clear it.
           </p>
           <p>
             <strong>The belt hesitates when you step on.</strong> The most reliable early signal.

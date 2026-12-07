@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'How Much Does an Echelon Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-26',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.0k',
   h1: ['How Much Does an', 'Echelon Treadmill Cost?'],
   standfirst:
@@ -109,7 +109,7 @@ export default {
             Echelon’s 2026 Stride-8s page says 400 lb and 12 mph, and Amazon’s Stride-6 title mentions an
             HD touchscreen that Echelon says the Stride-6 does not have. Third, Echelon’s compare-at prices
             are its own reference figures, not prices we have seen it charge; we have only ever seen
-            these models sold below them.
+            these models sold below them. To compare Echelon with other connected brands, see our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">smart treadmill costs</a>.
           </p>
           <p>
             The Stride-4s-22 also appeared in the collection at $1,399.99 (compare-at $2,599.00) but was

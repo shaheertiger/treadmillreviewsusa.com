@@ -4,10 +4,10 @@ export default {
   description: "Loosen both rear bolts one full turn, vacuum under the belt, wipe the deck with isopropyl alcohol, let it dry 15–30 minutes, then lube with 100% silicone.",
   crumbLabel: 'How to Clean Under a Treadmill Belt',
   kicker: 'Maintenance',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '3.8k',
   h1: ['How to Clean Under', 'a Treadmill Belt'],
   standfirst:
@@ -30,7 +30,7 @@ export default {
             Lubrication gets all the attention and cleaning is the step that makes it work. The two
             are not alternatives; applying fresh silicone over accumulated grit traps the abrasive
             directly against the deck surface, which is precisely the friction you were trying to
-            remove.
+            remove. If you would rather do less of this, our roundup of <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">low-maintenance treadmills</a> compares the designs that need the least upkeep.
           </p>
           <p>
             The material that accumulates is worse than ordinary dust. Carpet fibre is the main

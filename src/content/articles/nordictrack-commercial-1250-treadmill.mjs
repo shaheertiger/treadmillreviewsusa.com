@@ -5,10 +5,10 @@ export default {
     'The NordicTrack Commercial 1250 treadmill as sold now (NTL14125): 3.6 CHP, 22 x 60 in. belt, 400 lb rating, -3% to 12% incline, 10 in. screen. What changed, and who should buy it.',
   crumbLabel: 'NordicTrack Commercial 1250',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['NordicTrack Commercial 1250', 'Treadmill Review'],
   standfirst:
@@ -470,7 +470,7 @@ export default {
             <a href="/proform-carbon-pro-9000-treadmill/" class="text-[#0F62FE] font-medium">Carbon Pro 9000</a>
             is the sister brand's nearest equivalent, with a 16-inch screen but a 20-inch belt and no
             decline. Our <a href="/best-nordictrack-treadmills/" class="text-[#0F62FE] font-medium">best NordicTrack treadmills</a>
-            roundup places the 1250 in the whole current range.
+            roundup places the 1250 in the whole current range. If a 20-inch belt suits you, our guide to the <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch wide treadmills</a> compares the options.
           </p>`,
     },
     {

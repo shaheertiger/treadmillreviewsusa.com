@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-28',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   h1: ['Ksports Treadmills:', 'Rehab, Folding and Walking Pad Models'],
   standfirst:
     'Ksports is a small Amazon brand selling a rehab walking treadmill with long handrails, two folding home treadmills, a treadmill bundle and four walking pads, every one sold by the same storefront, Spreetail, with a one-year warranty. On 28 November 2026 they cost $112.99 to $419.99, and the rehab treadmill carried a Cyber Monday Deal price of $211.99. They are budget walking machines with app support, not running treadmills, and several listings leave out the figures you most need, so this guide sets out what each one states and what to check.',
@@ -359,7 +359,7 @@ export default {
             If app support is why you are looking, the 16.5-inch Ksports also appears in our guides to the
             <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium">best treadmills with Kinomap</a>
             and the <a href="/best-treadmills-with-fitshow/" class="text-[#0F62FE] font-medium">best treadmills with FitShow</a>,
-            which explain what each app can and cannot control on a manual-incline machine.
+            which explain what each app can and cannot control on a manual-incline machine. Our list of the <a href="/best-treadmills-with-manual-incline/" class="text-[#0F62FE] font-medium">best treadmills with manual incline</a> covers the wider choice.
           </p>`,
     },
     {

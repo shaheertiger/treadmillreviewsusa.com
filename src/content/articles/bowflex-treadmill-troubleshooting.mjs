@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Bowflex Treadmill Troubleshooting:', 'Power, Belt, Lube and JRNY Problems'],
   standfirst: `Most Bowflex treadmill faults come down to a safety key that is not seated, an outlet the manual does not allow (GFCI, power strip or extension cord), a belt that needs a quarter-turn of tension or a centring tweak, a deck that is due for silicone, or a phone that has lost its JRNY connection. Here is the order to check them in, using Bowflex&rsquo;s own manuals and support guides.`,
@@ -153,7 +153,7 @@ export default {
             KEY OFF or only displays dashes. The checks it gives are that the key is securely in
             place and, for a magnetic key, that the key is still magnetised. A key that has been
             dropped, chewed by a dog or stored next to other magnets can stop registering while
-            looking perfectly normal.
+            looking perfectly normal. If the key is gone altogether, see our guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a>.
           </p>
           <ul>
             <li><strong>Pull it out and push it back in firmly.</strong> Bowflex&rsquo;s support
@@ -211,7 +211,7 @@ export default {
             The BXT216 support guide adds a step worth knowing on any Bowflex with one: if the
             switch glows, push the circuit breaker next to the power switch, because it may have
             tripped. On a folding machine that has been moved, the cable connections at the top and
-            bottom of the upright are the usual suspects.
+            bottom of the upright are the usual suspects. Our general guide on <a href="/how-to-reset-a-treadmill/" class="text-[#0F62FE] font-medium">how to reset a treadmill</a> covers switch, breaker and console resets.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Touchscreen consoles: asleep, not dead</h3>
           <p>
@@ -238,7 +238,7 @@ export default {
             The manual also explains how to check for a dedicated circuit: switch off that circuit at
             the panel and see whether anything else loses power. If it does, move those devices to a
             different circuit. A room usually has several outlets on one circuit, so a treadmill on
-            its own outlet is not necessarily on its own circuit.
+            its own outlet is not necessarily on its own circuit. For the general rules on circuits and plugs, see our guide to <a href="/treadmill-outlet-requirements/" class="text-[#0F62FE] font-medium">treadmill outlet requirements</a>.
           </p>
           <p>
             Bowflex&rsquo;s support guide for a treadmill that stops during a workout (written for

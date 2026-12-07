@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.7k',
   h1: ['Treadmill Extension Cords:', 'What the Manual Says and Why'],
   standfirst:
@@ -45,7 +45,7 @@ export default {
             machine's current is the lesser evil — never a thin household cord, never a power strip,
             and never a cord run under a rug or across a doorway. Treat it as a temporary measure
             while you arrange an outlet where the treadmill lives, and be aware that some
-            manufacturers' warranty language treats damage traced to an extension cord as excluded.
+            manufacturers' warranty language treats damage traced to an extension cord as excluded. Our guide on <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a> covers the outlet side.
           </p>
           <p>
             Most home treadmills are designed to run from a standard household circuit, and on a
@@ -232,7 +232,7 @@ export default {
             can share with a bathroom heater or a hallway. If the treadmill's outlet shares with
             anything that draws heavily or cycles on its own, the practical options are to move the
             treadmill to a different outlet, move the other appliance, or have an electrician add a
-            dedicated circuit.
+            dedicated circuit. For which circuit and outlet a treadmill needs in the first place, see our guide to <a href="/treadmill-outlet-requirements/" class="text-[#0F62FE] font-medium">treadmill outlet requirements</a>.
           </p>
           <p>
             <strong>When a dedicated circuit is clearly worth it.</strong> A heavier machine that

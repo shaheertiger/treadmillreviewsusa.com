@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-26',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Why Does My Treadmill', 'Keep Beeping?'],
   standfirst:
@@ -210,7 +210,7 @@ export default {
             model-specific. The same code can mean different things on two brands, and even on two models from the same
             maker, so look yours up rather than relying on a generic list. For example, the Sole F50 manual we read lists
             codes from E01 to E06 plus E3, E22 and E31, while XTERRA&rsquo;s TR150 manual uses a different set starting at
-            E0, which it links to the safety switch.
+            E0, which it links to the safety switch. Our guide to <a href="/treadmill-error-codes/" class="text-[#0F62FE] font-medium">treadmill error codes</a> compares the common codes by brand.
           </p>
           <p>
             What to do when a code appears:

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-28',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['Black Friday', 'Folding Treadmill Deals 2026'],
   standfirst:
@@ -302,7 +302,7 @@ export default {
             heavier, steadier frame, and some of the best running decks do not fold at all. Our
             comparison of
             <a href="/folding-vs-non-folding-treadmill/" class="text-[#0F62FE] font-medium">folding and non-folding treadmills</a>
-            sets out that trade properly.
+            sets out that trade properly. If you want a folder with a built-in display, our guide to <a href="/best-folding-treadmills-with-touchscreen/" class="text-[#0F62FE] font-medium">folding treadmills with touchscreens</a> narrows the field.
           </p>
           <p>
             A folding treadmill is the right choice if the machine genuinely has to give floor back —

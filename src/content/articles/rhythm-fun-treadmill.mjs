@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'RHYTHM FUN Treadmill',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-05',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '710',
   h1: ['RHYTHM FUN Treadmill:', 'What We Could Confirm'],
   standfirst:
@@ -213,7 +213,7 @@ export default {
             the DeerRun A6 Plus on Amazon. For the cheapest handle-bar pad, the $199.99 model, or ANCHEER’s
             handle-bar pad on Amazon. The
             S8 is hard to justify at its price. And for a longer, wider belt and checked figures, the MERACH
-            W50 TrekPad.
+            W50 TrekPad. Our guide to <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">DeerRun walking pad prices</a> covers that brand’s other models.
           </p>`,
     },
     {

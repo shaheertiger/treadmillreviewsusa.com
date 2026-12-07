@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Sole vs NordicTrack',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.3k',
   h1: ['Sole vs', 'NordicTrack'],
   standfirst:
@@ -143,7 +143,7 @@ export default {
             subscription, and every model's console controls speed, incline and the built-in
             programmes on its own. On the touchscreen models, the screen runs streaming apps and
             Sole's app; it is a convenience, not a gateway. When you stop using an app, nothing on
-            the treadmill changes.
+            the treadmill changes. We set out the details in <a href="/does-sole-treadmill-require-a-subscription/" class="text-[#0F62FE] font-medium">does a Sole treadmill require a subscription</a>.
           </p>
           <p>
             <strong>NordicTrack: built around iFIT.</strong> NordicTrack says manual mode is always
@@ -160,7 +160,7 @@ export default {
             compare the two, add the iFIT membership for every year you expect to use it to the
             NordicTrack's sale price before deciding which is cheaper. Our
             <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">iFIT guide</a>
-            works through that arithmetic without quoting prices that change.
+            works through that arithmetic without quoting prices that change. For that sum across other connected brands, see our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a smart treadmill costs</a>.
           </p>
           <p>
             <strong>What Sole does not give you.</strong> A class library that controls the
@@ -212,7 +212,7 @@ export default {
             60-inch belt that every source agrees on. Sole's 2026 listings give the F65 and F80 a
             20-inch deck where older sources say 22, so confirm the width for those. On
             NordicTrack, the T Series is 20 inches, the Commercial 2450 and X Series 22 inches, and
-            the <a href="/nordictrack-commercial-1250-vs-1750/" class="text-[#0F62FE] font-medium" data-autolink>1250 and 1750</a> widths are quoted inconsistently.
+            the <a href="/nordictrack-commercial-1250-vs-1750/" class="text-[#0F62FE] font-medium" data-autolink>1250 and 1750</a> widths are quoted inconsistently. Our guide to the <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch wide treadmills</a> compares machines at the narrower width.
           </p>
           <p>
             <strong>User rating.</strong> Sole's folding models are rated to 350 lb at most on its

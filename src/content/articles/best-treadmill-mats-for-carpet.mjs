@@ -4,10 +4,10 @@ export default {
   description: "The Rubber-Cal 48 x 90 in. rubber mat (about $63) is the best treadmill mat for most carpet. Five picks by pile and machine size, and when you need a board.",
   crumbLabel: 'Best Treadmill Mats for Carpet',
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Best Treadmill Mats', 'for Carpet'],
   standfirst:
@@ -182,7 +182,7 @@ export default {
             into a properly grounded outlet, and following the manufacturer's advice on grounding. Our guide
             to <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>
             covers the fixes in order. Do not use an anti-static spray on the belt itself unless the treadmill's
-            maker says it is safe, because some sprays affect belt grip.
+            maker says it is safe, because some sprays affect belt grip. If the shocks do not fit the static pattern, our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a> lists the signs to look for.
           </p>
           <p>
             <strong>Lint.</strong> Here a mat does help, by covering the carpet under and around the machine so

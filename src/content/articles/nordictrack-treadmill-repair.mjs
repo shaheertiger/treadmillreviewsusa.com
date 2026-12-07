@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['NordicTrack Treadmill Repair:', 'Warranty Service, Parts and What It Costs'],
   standfirst:
@@ -182,7 +182,7 @@ export default {
             your warranty status (the motor or frame may still be covered when parts and labour are not),
             identify the correct part for your exact model and serial number, and tell you whether it can
             arrange a paid technician visit in your area and at what cost. iFIT does not publish a price list
-            for out-of-warranty service visits, so get the quote in writing before agreeing.
+            for out-of-warranty service visits, so get the quote in writing before agreeing. If the fault is on the touchscreen or in the software, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT troubleshooting guide</a> covers the checks to try before a visit.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">2. An independent treadmill technician</h3>
           <p>
@@ -202,7 +202,7 @@ export default {
             Replacement Parts&rdquo; section tells you to have the model number, serial number, product name and
             the <strong>key number and description</strong> of the part from the part list and exploded
             drawing at the back of the manual (checked November 2026). That key number is not a part number;
-            it is the label on the drawing that lets support find the right part for your exact build.
+            it is the label on the drawing that lets support find the right part for your exact build. For the drive belt specifically, see <a href="/treadmill-drive-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill drive belt replacement cost</a>.
           </p>
           <p>
             <strong>Where to buy parts.</strong> The manual routes parts orders through iFIT&rsquo;s customer
@@ -211,7 +211,7 @@ export default {
             FitnessRepairParts and Sears PartsDirect list NordicTrack parts by model number, which helps for
             older machines; some listings are marked no longer available or on back order. Our guide to
             <a href="/treadmill-parts/" class="text-[#0F62FE] font-medium">where to buy treadmill parts</a>
-            covers OEM against aftermarket parts and how to match them.
+            covers OEM against aftermarket parts and how to match them. For fixes on older machines before you order parts, see our guide to <a href="/old-nordictrack-treadmill-problems/" class="text-[#0F62FE] font-medium">old NordicTrack treadmill problems</a>.
           </p>`,
     },
     {

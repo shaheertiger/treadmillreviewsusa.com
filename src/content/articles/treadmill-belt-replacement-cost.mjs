@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['Treadmill Belt Replacement Cost:', 'What You Will Actually Pay'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             the belt drag, which makes it slip under load, which makes the motor labour. Our guide
             to <a href="/treadmill-belt-lubrication/" class="text-[#0F62FE] font-medium">treadmill belt lubrication</a>
             covers the how and how much. If the symptoms clear after lubrication and a short run,
-            the belt was fine.
+            the belt was fine. When the time comes to replace the whole machine, our guide to the <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">best low-maintenance treadmills</a> covers the designs that are easiest to keep running.
           </p>
           <p>
             <strong>Then check tension and tracking.</strong> A belt that slips when you push off
@@ -191,7 +191,7 @@ export default {
             worn belt within the warranty period is sometimes covered and sometimes a symptom of a
             defect that is. Our
             <a href="/treadmill-repair-guide/" class="text-[#0F62FE] font-medium">treadmill repair guide</a>
-            covers how to find and brief a technician.
+            covers how to find and brief a technician. For the smaller machines, see our guide to <a href="/walking-pad-belt-replacement-cost/" class="text-[#0F62FE] font-medium">walking pad belt replacement cost</a>.
           </p>`,
     },
     {

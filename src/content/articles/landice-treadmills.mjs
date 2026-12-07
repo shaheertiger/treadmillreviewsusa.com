@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Landice Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-29',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Landice Treadmills:', 'Models, Warranty and Where to Buy'],
   standfirst:
@@ -183,7 +183,7 @@ export default {
       html: `          <p>
             On 14 October 2026 Landice's online store split its treadmills into three collections:
             residential, commercial and rehabilitation. The same few frames appear across all three,
-            built and warranted for different use.
+            built and warranted for different use. For anti-gravity rehab machines, see our guide to <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">how much an AlterG treadmill costs</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead>

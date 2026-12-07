@@ -5,10 +5,10 @@ export default {
     'Worth it on sale for walkers, not runners: the NordicTrack T 6.5 S has a 20 x 55 in. deck, 10 mph, 10% incline and 2.6 CHP. iFIT, size, warranty and rivals.',
   crumbLabel: 'NordicTrack T 6.5 S',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-15',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['NordicTrack T 6.5 S', 'Treadmill Review'],
   standfirst:
@@ -143,7 +143,7 @@ export default {
             its current machines NordicTrack says a free iFit account is required to operate the equipment.
             A free account and a paid membership are different things; our guide to
             <a href="/can-you-use-nordictrack-without-ifit/" class="text-[#0F62FE] font-medium">using a NordicTrack without iFit</a>
-            explains the difference and why unofficial workarounds are not worth relying on.
+            explains the difference and why unofficial workarounds are not worth relying on. If setup stalls or the screen freezes, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> guide sets out what to try.
           </p>
           <p>
             What you lose without a membership is the entire reason to choose this brand: the

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'What Speed Should I Walk On?',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['What Speed Should I Walk', 'On a Treadmill?'],
   standfirst:
@@ -210,7 +210,7 @@ export default {
             For people with diabetes, timing matters as much as speed: a brisk 10 to 15-minute walk soon
             after a meal lowers the rise in blood sugar more than the same walk at another time. Our guide to
             <a href="/treadmill-walking-for-diabetes/" class="text-[#0F62FE] font-medium">treadmill walking for diabetes</a>
-            covers when to walk and how to avoid lows.
+            covers when to walk and how to avoid lows. For the general question of timing around meals, see <a href="/walking-on-treadmill-after-eating/" class="text-[#0F62FE] font-medium">walking on a treadmill after eating</a>.
           </p>`,
     },
     {
@@ -348,7 +348,7 @@ export default {
             to make walks harder without speeding up. <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>Walking pads</a> are the main exception — some
             are limited to around 4 mph or so, which is fine for desk walking and easy sessions but
             may cap your fast-walking blocks. Check the specification if fast walking matters to
-            you.
+            you. Our guide to <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a> covers pads in more detail.
           </p>
           <p>
             Our
@@ -424,6 +424,18 @@ export default {
   ],
   relatedHeading: 'Related Training Guides',
   related: [
+    {
+      kicker: 'Training',
+      title: 'Average Walking Speed on a Treadmill: mph and km/h by Age and Sex',
+      blurb: 'The average adult walks at about 2.5 to 3 mph (4 to 4.8 km/h), and a brisk treadmill walk is 3 to 3.5 mph.',
+      url: '/average-walking-speed-on-a-treadmill/',
+    },
+    {
+      kicker: 'Training',
+      title: 'What Speed Should I Run on a Treadmill?',
+      blurb: 'Most beginners run 4 to 5.5 mph, regular runners do easy runs at 5 to 6.5 mph and fast runners 7 mph plus.',
+      url: '/what-speed-should-i-run-on-a-treadmill/',
+    },
     {
       kicker: 'Steps',
       title: 'Steps on a Treadmill in 30 Minutes',

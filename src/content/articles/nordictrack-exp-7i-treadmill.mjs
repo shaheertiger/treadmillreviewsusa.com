@@ -4,10 +4,10 @@ export default {
   description: "The NordicTrack EXP 7i: 20 x 55 in. belt, 2.6 CHP, 10 mph, 12% incline, 300 lb, 7 in. touchscreen. No longer listed; what to check used and what replaces it.",
   crumbLabel: 'NordicTrack EXP 7i',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['NordicTrack EXP 7i', 'Treadmill Review'],
   standfirst:
@@ -111,7 +111,7 @@ export default {
             0 to 12% incline, 10 mph, 300 lb rating, 7-inch touchscreen — that NordicTrack no longer lists in
             its treadmill range. It suits walkers and joggers, not runners. Buy one used only if the price is
             well below a new T Series 8 and the unit passes a proper inspection; otherwise a current T Series
-            model is the better value.</strong>
+            model is the better value.</strong> To pick between the current T Series machines, see our <a href="/nordictrack-t10-vs-t16/" class="text-[#0F62FE] font-medium">NordicTrack T10 vs T16 comparison</a>.
           </p>
           <p>
             Three things decide it. The first is the deck: 55 inches long and 20 wide is fine for walking and

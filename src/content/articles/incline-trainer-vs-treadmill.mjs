@@ -7,9 +7,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['Incline Trainer vs', 'Treadmill'],
   standfirst:
@@ -34,7 +34,7 @@ export default {
             for hiking or mountain preparation, or because steep walking is how you like to train.
             Buy a standard treadmill for almost everything else</strong>, including running, general
             fitness, weight-management walking and popular incline routines like 12-3-30, which a
-            normal machine handles comfortably.
+            normal machine handles comfortably. Our roundup of the <a href="/best-treadmills-for-12-3-30/" class="text-[#0F62FE] font-medium">best treadmills for 12-3-30</a> lists machines that suit it.
           </p>
           <p>
             An incline trainer typically reaches a maximum grade of around 40%, against roughly 10% to
@@ -96,7 +96,7 @@ export default {
             Two cautions balance that. Low impact is not the same as low load: steep walking puts a lot
             of stretch and work through the calves and Achilles tendons, and people who jump straight
             to high grades often find that is what complains first. And the effort rises faster than
-            people expect, so build gradually.
+            people expect, so build gradually. If your calves are what complains, read our guide to <a href="/calf-pain-after-incline-walking/" class="text-[#0F62FE] font-medium">calf pain after incline walking</a>.
           </p>`,
     },
     {

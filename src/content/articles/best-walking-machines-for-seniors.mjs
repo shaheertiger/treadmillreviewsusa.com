@@ -18,9 +18,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-17',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   h1: ['Best Walking Machines', 'for Seniors'],
   standfirst:
     'The best walking machine for an older person depends less on the machine than on the walker: how steady they are, how high they can step and whether they need something to hold. Here are six machines across four types, from a full-rail treadmill to a seated stepper, and a simple table for choosing between them.',
@@ -73,7 +73,7 @@ export default {
             full-size machines, and our ${A('/best-treadmills-with-handrails/', 'treadmills with handrails')}
             roundup covers five rail treadmills sold on Amazon. Our guide to <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers a
             budget Amazon brand built around a rehab walking treadmill with long handrails. This page sits above both: it is for the
-            reader who has not yet decided what kind of machine to buy.
+            reader who has not yet decided what kind of machine to buy. If you already know you want a plain treadmill, see our picks for the <a href="/best-basic-treadmills-for-walking/" class="text-[#0F62FE] font-medium">best basic treadmills for walking</a>.
           </p>`,
     },
     {
@@ -215,7 +215,7 @@ export default {
             which is a kerb rather than a stair. Clinical rehabilitation treadmills such as the <a href="/landice-l7-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Landice
             L7</a> Rehabilitation model take the same idea further, with features like reverse belts, but
             are sold through dealers at clinic prices. For a home user with stiff hips or knees, a low
-            deck with rails is the most practical version of a treadmill.
+            deck with rails is the most practical version of a treadmill. For the clinic end of the market, our guide to <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">AlterG treadmill costs</a> sets out what an anti-gravity machine costs.
           </p>
           <p>
             <strong>3. Walking pads with a handrail.</strong> A walking pad is a compact, low treadmill
@@ -307,7 +307,7 @@ export default {
             than full-size treadmills: 16 to 16.5 inches wide against the 20 to 22 inches of a full-size
             machine. A narrow belt leaves less margin for a step that lands off-centre, which is one more
             reason to keep a hand near the rail and the speed modest. A tall walker with a long stride
-            should look for a belt of at least 45 inches for walking. Our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> covers belt length, step-on height and ceiling clearance in detail.
+            should look for a belt of at least 45 inches for walking. Our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> covers <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium" data-autolink>belt length</a>, step-on height and ceiling clearance in detail.
           </p>
           <p>
             <strong>Seat and entry on seated machines.</strong> On a seated cross trainer the details

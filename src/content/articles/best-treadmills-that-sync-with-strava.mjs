@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-12-02',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Best Treadmills That', 'Sync With Strava'],
   standfirst:
@@ -268,7 +268,7 @@ export default {
           <p>
             <strong>iFIT.</strong> iFIT's membership page gives Train at $15 a month and Pro at
             $39 a month, and the regular prices of its 1-year plans as $144 and $396. The
-            Strava, Garmin and Apple Health integration is listed under both.
+            Strava, Garmin and Apple Health integration is listed under both. Our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">what a smart treadmill costs</a> adds plans like these to the machine price.
           </p>
           <p>
             <strong>Peloton.</strong> Peloton's membership page gave All-Access as $49.99 a month on
@@ -411,7 +411,7 @@ export default {
             Deleting the duplicate on Strava is enough for most people. Be careful which copy you
             delete when iFIT is involved: Strava's page says deleting an activity in Strava deletes
             it in iFIT too if the activity was first created in Strava, while deleting in iFIT does
-            not remove it from Strava.
+            not remove it from Strava. If workouts are not recording or syncing at all, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT troubleshooting guide</a> covers that problem.
           </p>`,
     },
     {

@@ -4,10 +4,10 @@ export default {
   description: "The Sole F63 is the best treadmill for apartments: hydraulic fold, heavy frame, no subscription, $899–$1,099. Six picks ranked on noise, footprint and stairs.",
   crumbLabel: 'Best Treadmills for Apartments',
   kicker: "Buyer's Guide",
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '3.6k',
   h1: ['Best Treadmills for', 'Apartments'],
   standfirst:
@@ -42,7 +42,7 @@ export default {
             Structure-borne noise is footfall energy travelling through the frame into the floor
             slab, and it is what your downstairs neighbour hears. Heavier machines are usually
             louder beside the deck and quieter downstairs, because mass absorbs impact rather
-            than transmitting it. That inversion catches people out constantly.
+            than transmitting it. That inversion catches people out constantly. For an upstairs room in a house, see <a href="/can-you-put-a-treadmill-upstairs/" class="text-[#0F62FE] font-medium">can you put a treadmill upstairs</a>. For the fixes that cut both kinds, see our guide on <a href="/how-to-make-a-treadmill-quieter/" class="text-[#0F62FE] font-medium">how to make a treadmill quieter</a>.
           </p>
           <p>
             <strong>Floor space, folded and unfolded.</strong> An apartment treadmill usually has
@@ -54,7 +54,7 @@ export default {
           <p>
             <strong>The lease.</strong> Many leases contain clauses about exercise equipment,
             floor loading or noise hours, and some buildings prohibit treadmills outright. This
-            costs nothing to check and occasionally saves a great deal.
+            costs nothing to check and occasionally saves a great deal. Our guide to <a href="/can-you-have-a-treadmill-in-an-apartment/" class="text-[#0F62FE] font-medium">having a treadmill in an apartment</a> goes through the lease, the floor and the neighbours before you buy.
           </p>`,
     },
     {
@@ -438,6 +438,12 @@ export default {
   ],
   relatedHeading: 'Related Apartment &amp; Space Guides',
   related: [
+    {
+      kicker: 'Guide',
+      title: 'Can You Have a Treadmill in an Apartment?',
+      blurb: 'Yes, in most apartments: a treadmill and user load the floor at about 25 psf, under the 40 psf design load.',
+      url: '/can-you-have-a-treadmill-in-an-apartment/',
+    },
     {
       kicker: 'Noise',
       title: 'Quiet Treadmills',

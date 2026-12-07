@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Treadmill Workout for Seniors',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-17',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Treadmill Workout', 'for Seniors'],
   standfirst:
@@ -79,7 +79,7 @@ export default {
             moderate walking safe for me, and is there anything I should avoid, such as incline or
             certain heart-rate levels? If you take a beta-blocker, your heart rate will not rise
             normally with effort, which is one reason this plan uses the talk test rather than
-            heart-rate numbers.
+            heart-rate numbers. If high blood pressure is the reason you are walking, our guide to <a href="/treadmill-walking-for-high-blood-pressure/" class="text-[#0F62FE] font-medium">treadmill walking for high blood pressure</a> covers pace, time and safety.
           </p>
           <p>
             <strong>Wear proper shoes.</strong> Closed walking or <a href="/best-running-shoes-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>running shoes</a> with a firm heel

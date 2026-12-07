@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'New vs. Used Treadmill',
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-09-08',
-  modified: '2026-12-02',
+  modified: '2026-12-07',
   socialProof: '3.9k',
   h1: ['New vs. Used', 'Treadmill'],
   standfirst:
@@ -87,7 +87,7 @@ export default {
             <strong>Motor and controller board.</strong> The expensive failures, and almost always
             caused by the same thing: belt-to-deck friction rising because nobody lubricated the
             machine. Replacement typically runs several hundred dollars with labour, which on a
-            $500 purchase is most of the value.
+            $500 purchase is most of the value. Buying new also lets you choose one of the <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">low-maintenance treadmills</a> designed to cut down that routine.
           </p>
           <p>
             <strong>Deck surface.</strong> Decks wear through their low-friction coating and

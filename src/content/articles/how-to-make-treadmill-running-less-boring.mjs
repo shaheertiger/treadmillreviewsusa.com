@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How to Make Treadmill Running Less Boring',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.4k',
   h1: ['How to Make Treadmill', 'Running Less Boring'],
   standfirst:
@@ -62,7 +62,7 @@ export default {
             <strong>Nothing changes on its own.</strong> Outdoors your brain is constantly busy —
             corners, traffic, hills, other people, the weather. Each is a tiny event that breaks the
             run into pieces. On a treadmill the scenery, pace and surface are identical minute to
-            minute, and the brain fills the gap by watching the clock.
+            minute, and the brain fills the gap by watching the clock. One way to give your eyes something else is covered in our guide to <a href="/scenic-treadmill-routes-without-subscription/" class="text-[#0F62FE] font-medium">free scenic treadmill routes</a>.
           </p>
           <p>
             <strong>The pace never lets up.</strong> Outdoors you drift slower on the uphill and

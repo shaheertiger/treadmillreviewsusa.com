@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Outdoors',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Treadmill Outdoors:', 'Can You Keep One Outside?'],
   standfirst:
@@ -189,7 +189,7 @@ export default {
             circuit interrupter (GFCI) protection on outdoor receptacles. A GFCI cuts the power when
             it detects current leaking to ground, which is the protection that stops a shock from
             becoming fatal. Never plug an outdoor treadmill into an unprotected outlet, and never
-            remove or bypass a GFCI.
+            remove or bypass a GFCI. Our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a> explains how to tell a real shock from static.
           </p>
           <p>
             <strong>Nuisance tripping.</strong> Treadmills can trip GFCI devices. Sole's 2026 F65

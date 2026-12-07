@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-21',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   h1: ['Average Time on a Treadmill', 'Stress Test by Age'],
   standfirst:
     'There is no single official "normal time" table, but the published data are clear on the shape: exercise capacity falls with age and is lower in women, and the ACC/AHA guideline aims for 6 to 12 minutes of exercise. In one large study of adults over 75 on the Bruce protocol, median time was 7 minutes 22 seconds for men aged 76 to 80 and 6 minutes for women.',
@@ -292,7 +292,7 @@ export default {
             What a "good time" is <em>not</em> is a diagnosis. A long time with worrying ECG
             changes is still worrying, and a short time can have reasons that have nothing to do
             with the heart: arthritis, balance, unfamiliarity with treadmills, or a protocol that
-            was simply too steep for the patient. That combined reading is your cardiologist's job.
+            was simply too steep for the patient. That combined reading is your cardiologist's job. For how a result labelled abnormal is read and followed up, see our explainer on <a href="/positive-treadmill-stress-test/" class="text-[#0F62FE] font-medium">a positive treadmill stress test</a>.
           </p>`,
     },
     {

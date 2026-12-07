@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-23',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['How Much Does an', 'Incline Trainer Cost?'],
   standfirst:
@@ -228,7 +228,7 @@ export default {
             Simple multiplication at the prices above, with no price rises, sales tax, delivery or extended warranty
             included. A three-year iFIT Pro plan at $899 followed by two yearly renewals at $396 brings five years down to
             $1,691. Even so, an X16 with iFIT costs around $5,400 to $6,000 over five years, about five times a Sole F65 that
-            climbs to 15% with no subscription. That is the number to have in mind when you decide whether you need 40%. A newer middle option is the <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul T5 series</a>, which reaches 30% on a 60-inch deck from $1,399.99.
+            climbs to 15% with no subscription. That is the number to have in mind when you decide whether you need 40%. A newer middle option is the <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul T5 series</a>, which reaches 30% on a 60-inch deck from $1,399.99. For the full picture on that model, read our <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus treadmill review</a>.
           </p>
           <p>
             The FreeMotion and Sunny totals assume you use their built-in programs; the i11.9&rsquo;s iFit Live programming

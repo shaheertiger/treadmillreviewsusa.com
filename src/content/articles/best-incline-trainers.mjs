@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-06',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.8k',
   h1: ['The Best', 'Incline Trainers'],
   standfirst:
@@ -47,7 +47,7 @@ export default {
             15% incline. The FreeMotion i11.9 is an older 30% incline trainer still listed on Amazon. And the
             CURSOR 32% Incline Treadmill reaches 32% for $199.99, but you set the incline by hand and
             the belt is walking-pad sized, so treat it as a cheap way to try steep walking rather than a
-            real incline trainer. A step up from that, <a href="/therun-treadmills/" class="text-[#0F62FE] font-medium">THERUN’s flagship</a> reaches a powered 20% incline for $799.99 on Amazon. If a standard incline is enough, our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> puts incline treadmills at about $500 to $3,000, and our <a href="/best-incline-treadmills-under-1000/" class="text-[#0F62FE] font-medium">best incline treadmills under $1,000</a> page picks seven with 10% to 20% powered incline from $739.99 to $999.99.
+            real incline trainer. A step up from that, <a href="/therun-treadmills/" class="text-[#0F62FE] font-medium">THERUN’s flagship</a> reaches a powered 20% incline for $799.99 on Amazon. If a standard incline is enough, our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a> puts incline treadmills at about $500 to $3,000, and our <a href="/best-incline-treadmills-under-1000/" class="text-[#0F62FE] font-medium">best incline treadmills under $1,000</a> page picks seven with 10% to 20% powered incline from $739.99 to $999.99. For a 30% option that is not an incline trainer, see our <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus treadmill review</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
             <thead>

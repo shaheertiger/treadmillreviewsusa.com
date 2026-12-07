@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'How Many Steps in a Mile?',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.6k',
   h1: ['How Many Steps in a Mile', 'on a Treadmill?'],
   standfirst:
@@ -150,7 +150,7 @@ export default {
           <p>
             These are estimates at an ordinary walking pace. At a brisk pace most people lengthen
             their step, so the counts drop — a tall person walking briskly may well come in under
-            2,000. At a slow stroll the counts rise.
+            2,000. At a slow stroll the counts rise. Our guide to <a href="/average-walking-speed-on-a-treadmill/" class="text-[#0F62FE] font-medium">average walking speed on a treadmill</a> explains what counts as an ordinary pace.
           </p>
           <p>
             Height also explains why two people walking side by side on treadmills set to the same

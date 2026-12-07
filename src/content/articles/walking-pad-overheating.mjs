@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-27',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Walking Pad Overheating?', 'Why It Stops and How to Cool It'],
   standfirst:
@@ -186,7 +186,7 @@ export default {
             Every walking pad has a rated user weight and a maximum speed, and both are there partly because of heat. The motor
             and controller are sized for a certain load at a certain pace. Ask for more and the pad draws more current for the
             whole session, so it reaches its protective limit sooner. You do not need to be over the limit to feel this: a user
-            close to the maximum, walking briskly, works the motor far harder than a lighter user strolling. That matters with brands such as <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium">UMAY</a>, where one model’s weight limit changes from page to page, so plan around the lower figure.
+            close to the maximum, walking briskly, works the motor far harder than a lighter user strolling. That matters with brands such as <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium">UMAY</a>, where one model’s weight limit changes from page to page, so plan around the lower figure. Our guide to <a href="/how-much-does-a-umay-treadmill-cost/" class="text-[#0F62FE] font-medium">UMAY treadmill prices</a> lists those models.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Load factor</th><th class="${th}">Why it adds heat</th><th class="${th}">What helps</th></tr></thead>
@@ -245,7 +245,7 @@ export default {
             and over months it insulates the motor and adds grit to the belt. Unplug the pad and vacuum the floor around and
             under it regularly, wipe the belt edges and side rails, and clear any visible fluff from external vents. Homes with
             pets need this more often. Do not open the motor cover to clean inside unless the manual tells you how and says it is
-            allowed, because on many pads that is a support job and opening it can affect the warranty.
+            allowed, because on many pads that is a support job and opening it can affect the warranty. Our guide on <a href="/how-to-clean-a-walking-pad/" class="text-[#0F62FE] font-medium">how to clean a walking pad</a> covers the safe way to clear it.
           </p>`,
     },
     {
@@ -256,7 +256,7 @@ export default {
             or long extension cord, or a power strip shared with a computer, monitors and a space heater, can sag the voltage the
             pad receives. A motor running on a weak supply has to draw more current to do the same work, which means more heat in
             the motor and controller, and the cord or strip itself can run warm. It is a less common cause than a dry belt, but
-            under-desk set-ups make it especially likely, because the nearest outlet is usually a crowded power strip.
+            under-desk set-ups make it especially likely, because the nearest outlet is usually a crowded power strip. For what a pad actually draws from that outlet, see <a href="/how-much-electricity-does-a-walking-pad-use/" class="text-[#0F62FE] font-medium">walking pad electricity use</a>.
           </p>
           <ul>
             <li><strong>Plug straight into a wall outlet</strong> as the manual says. <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a>&rsquo;s own guidance is not to use an
@@ -362,7 +362,7 @@ export default {
           <p>
             Keep a note of when you last lubricated and roughly how many hours a week the pad runs. If it starts stopping early,
             that note tells you at once whether maintenance is overdue, and it is useful evidence if you need to make a warranty
-            claim.
+            claim. If you are unsure how long each session should be, our guide to <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a> covers it.
           </p>`,
     },
     {

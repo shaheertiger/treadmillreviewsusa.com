@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-01',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['Can You Use a NordicTrack', 'Without iFIT?'],
   standfirst:
@@ -39,7 +39,7 @@ export default {
             membership, where you start the belt and set speed and incline yourself.</strong> What
             goes without a paid membership is the trainer-led workout library, the automatic speed
             and incline control that follows those workouts, and the streaming and entertainment
-            features on the screen. Paid yearly, iFIT Pro adds $396 to a treadmill that costs $1,999 to $4,299 at NordicTrack’s list prices, as our <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">guide to NordicTrack treadmill prices</a> shows.
+            features on the screen. Paid yearly, iFIT Pro adds $396 to a treadmill that costs $1,999 to $4,299 at NordicTrack’s list prices, as our <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">guide to NordicTrack treadmill prices</a> shows. Our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">what a smart treadmill costs</a> sets the same sums out across brands.
           </p>
           <p>
             NordicTrack's own iFIT FAQ puts it plainly: you can always use the treadmill in manual
@@ -169,7 +169,7 @@ export default {
             a free account and Wi-Fi are what the console asks for to get going, and manual mode is
             what remains when the paid plan ends. The fine print does not say what a console does
             if the Wi-Fi drops later, so do not assume either way; keep the machine within reach of
-            your router during setup.
+            your router during setup. If the console will not connect or gets stuck, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a> guide works through the fixes.
           </p>
           <p>
             <strong>What the sister brand says.</strong> ProForm's current product pages state
@@ -415,7 +415,7 @@ export default {
             at all. Machines from the external-module generation lost iFIT support in 2023. And
             machines in between may be on software versions that behave differently from the
             current ones. If you are buying used, the model number and a demonstration of manual
-            mode are worth more than any general rule, including this one.
+            mode are worth more than any general rule, including this one. If an older machine is misbehaving, our guide to <a href="/old-nordictrack-treadmill-problems/" class="text-[#0F62FE] font-medium">old NordicTrack treadmill problems</a> covers the common fixes.
           </p>`,
     },
     {

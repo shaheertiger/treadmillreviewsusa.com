@@ -1,0 +1,837 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Why Do I Feel Sick After Running on a Treadmill? 7 Causes";
+const description =
+  "Feeling sick after a treadmill run usually comes from stopping too fast, hard efforts, food timing, heat, fluids or low sugar. Walk 5-10 minutes to cool down.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Workouts & Training", item: "https://www.treadmillreviewsusa.com/training/" },
+        { "@type": "ListItem", position: 3, name: "Nausea After Treadmill", item: "https://www.treadmillreviewsusa.com/nausea-after-treadmill/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Why do I feel sick after running on a treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The usual causes are stopping a hard effort too suddenly, running harder than you are used to, food still in your stomach, or overheating in a still indoor room. Dehydration, drinking too much plain water and low blood sugar can also cause it. Most episodes pass within minutes once you slow down, cool off and sit; nausea with chest pain or confusion needs a 911 call.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it normal to feel nauseous after a hard treadmill workout?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Brief nausea after a genuinely hard effort is common. In a 2019 lab study, nausea rose after a single 60-second all-out sprint and stayed raised for at least 10 minutes, tracking with lactate and blood acidity. It is not normal if it lasts, comes with vomiting or chest discomfort, or happens after easy sessions too.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Why do I feel sick when I stop running on the treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "When you stop suddenly, your heart rate and blood pressure drop quickly while your blood vessels are still wide open, and your leg muscles stop pumping blood back to the heart. The American Heart Association says stopping too fast can make you feel sick or pass out. Walk it down for 5 to 10 minutes instead of pressing stop at full speed.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can dehydration cause nausea after running?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Cleveland Clinic says dehydration can cause headaches that come with nausea and vomiting, along with dizziness and fatigue. Signs include thirst and dark yellow urine. Be careful not to overcorrect: drinking large amounts of plain water during long sessions can lower blood sodium, which also causes nausea.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How long should nausea last after exercise?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Ordinary post-exercise nausea usually fades within minutes to about half an hour of rest as your breathing and heart rate settle. The NHS says someone with heat exhaustion should start to feel better within 30 minutes of cooling and drinking; if not, treat it as heatstroke and call for emergency help.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Should I eat before running on a treadmill to avoid nausea?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Running with a full stomach and running completely empty can both cause problems. Leave more time after a large meal, and if you run fasted and feel shaky and sick, try a small, familiar snack beforehand. If you have diabetes, follow your care team's plan, since activity can lower blood glucose for up to 24 hours (NIDDK).",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can watching TV on a treadmill make you feel sick?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It may for some people. Motion sickness happens when your eyes, inner ear and body send conflicting messages to the brain, and screens and virtual reality are known triggers (Cleveland Clinic). We found no study on treadmills specifically, but looking straight ahead at a fixed point and avoiding moving video or reading is a reasonable first fix.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/nausea-after-treadmill/";
+const HUB = SECTIONS.find((s) => s.slug === "training");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "nausea after treadmill",
+      "feel sick after running",
+      "nauseous after running on treadmill",
+      "treadmill nausea",
+      "exercise nausea",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See the 7 Causes", link: "#causes" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/training/">Workouts & Training</a>
+        <span aria-hidden="true">›</span>
+        <span>Question Answered</span>
+      </nav>
+      <h1 class="ed-title">Why Do I Feel Sick After Running on a Treadmill?</h1>
+      <p class="ed-dek">
+        Most nausea after a treadmill run comes from stopping a hard effort abruptly, running too hard for your current fitness, eating or drinking at the wrong time, or overheating in a still room. It usually passes within minutes once you slow down, cool off and sit. Nausea with chest pain, confusion or fainting is different and needs emergency help.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on published exercise guidance. General information, not medical advice.</span>
+        </div>
+        <a href="#causes" class="btn-ghost">The 7 Causes</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          Finishing a treadmill run and then standing with your hands on your knees, feeling
+          like you might throw up, is common enough that most runners have done it at least once.
+          The good news is that the usual reasons are well understood and mostly fixable with
+          small changes to how you start, pace, fuel and finish a session. The less good news is
+          that nausea is also on the warning-sign lists for heat illness, low blood sodium, low
+          blood sugar and heart attack, so it is worth knowing which kind you are dealing with.
+          This page walks through each cause, how to tell them apart and what the medical sources
+          say to do. It is general information from a site that covers treadmills, not medical
+          advice; if nausea keeps happening, talk to your doctor.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#causes">The 7 Causes of Nausea After a Treadmill Run</a></li>
+            <li><a href="#stopping">Stopping Too Fast: Why the First Minute Off the Belt Is the Worst</a></li>
+            <li><a href="#intensity">Running Too Hard: Sprints, Intervals and New Personal Bests</a></li>
+            <li><a href="#stomach">What You Ate and Drank Before the Run</a></li>
+            <li><a href="#heat">Overheating: The Indoor Treadmill Problem</a></li>
+            <li><a href="#fluids">Fluids: Too Little and Too Much Can Both Make You Sick</a></li>
+            <li><a href="#blood-sugar">Low Blood Sugar: Running Fasted or With Diabetes</a></li>
+            <li><a href="#motion">Screens, Belt Motion and Motion Sickness</a></li>
+            <li><a href="#what-to-do">What to Do the Moment You Feel Sick on the Treadmill</a></li>
+            <li><a href="#doctor">When Nausea After Exercise Means See a Doctor</a></li>
+            <li><a href="#prevention">A Simple Routine to Stop Feeling Sick After Treadmill Runs</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>Feeling sick after running on a treadmill is usually caused by stopping a
+            hard effort too suddenly, running harder than your body is ready for, a full or empty
+            stomach, or overheating, and it normally settles within minutes once you slow down,
+            cool off and sit.</strong> A treadmill makes several of these more likely: the room is
+            often warm and still, the belt keeps the pace steady even when you are fading, and the
+            stop button lets you go from a hard run to standing still in seconds.
+          </p>
+          <ul>
+            <li><strong>Stopping abruptly:</strong> the American Heart Association warns that if
+            you stop exercising too fast "you could feel sick or pass out", and recommends slowing
+            your walking speed for 5 to 10 minutes as a cool-down.</li>
+            <li><strong>Going too hard:</strong> in a 2019 lab study, nausea rose sharply after a
+            single 60-second all-out sprint and stayed raised for at least 10 minutes.</li>
+            <li><strong>Food and drink timing:</strong> a 2014 review in Sports Medicine reports
+            that 30 to 50% of athletes have gut complaints during exercise, and names reduced blood
+            flow to the gut during hard exercise as a main contributor.</li>
+            <li><strong>Heat:</strong> nausea or vomiting is on the NHS and Cleveland Clinic symptom
+            lists for heat exhaustion, alongside dizziness, headache and heavy sweating.</li>
+            <li><strong>Fluids and sugar:</strong> too little water, too much water and low blood
+            sugar can all bring on nausea, lightheadedness or both.</li>
+          </ul>
+          <p>
+            For the wider picture of the risks of indoor running, see our main guide: <a href="/is-running-on-a-treadmill-bad-for-you/" class="text-[#0F62FE] font-medium">is running on a treadmill bad for you</a>.
+            This page goes deeper on the one symptom. Call 911 straight away if nausea comes with
+            chest discomfort, shortness of breath, a cold sweat, confusion or fainting, and talk to
+            your doctor if it happens after most sessions, if you have diabetes or a heart
+            condition, or if you take medicines that affect blood pressure or blood sugar.
+          </p>
+        </div>
+
+        <div id="causes" class="scroll-mt-24">
+          <h2>The 7 Causes of Nausea After a Treadmill Run</h2>
+<p>
+            Most episodes have one main cause, sometimes helped along by a second. The table puts
+            the seven common ones side by side with the clue that usually points to each, and the
+            first thing to change. Each row is explained in its own section below, with the source
+            behind it.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cause</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Typical clue</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">First thing to change</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Stopping too suddenly</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fine while running, sick or woozy within a minute of stopping the belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 to 10 minutes of easy walking before you stop</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">American Heart Association</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Effort too high</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">After sprints, hard intervals or a new personal best</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shorter or easier hard efforts, longer recoveries</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Merrells et al., Physiol Rep, 2019</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Food in the stomach</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ran soon after a meal; sloshing, burping, reflux</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">More time between eating and running; smaller pre-run snack</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">de Oliveira et al., Sports Med, 2014</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Overheating</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warm room, heavy sweat, headache, red face, cramps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fan, cooler room, lighter clothing, easier pace</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NHS; Cleveland Clinic</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Too little fluid</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Thirst, dark urine, dizziness, headache</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drink through the day so urine stays pale</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cleveland Clinic; NHS</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Too much plain water</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long session, drank a lot, bloated, headache, confused</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drink to thirst; do not force fluids</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hoffman &amp; Stuempfle, MSSE, 2015; Cleveland Clinic</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Low blood sugar</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shaky, sweaty, very hungry; ran fasted or take diabetes medicine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A small carbohydrate snack; check glucose if you have diabetes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NIDDK; Cleveland Clinic</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            There is also an eighth possibility that is specific to indoor machines: a mismatch
+            between what your eyes see and what your inner ear feels, which is the mechanism behind
+            motion sickness. It is covered further down, with the caveat that we could not find a
+            medical source that studies it on treadmills specifically.
+          </p>
+          <p>
+            A useful first question is <em>when</em> the nausea starts. If it arrives the moment
+            you stop, think cool-down and blood pressure. If it builds during the run, think
+            intensity, heat or what is in your stomach. If it comes on an hour or more later, or
+            keeps getting worse, think fluids, sugar or illness, and take it more seriously.
+          </p>
+        </div>
+
+        <div id="stopping" class="scroll-mt-24">
+          <h2>Stopping Too Fast: Why the First Minute Off the Belt Is the Worst</h2>
+<p>
+            The most common treadmill-specific trigger is the stop button. Outdoors, a run usually
+            ends with a jog or walk home. On a treadmill it is easy to run hard until the timer
+            hits zero, press stop, and stand still within seconds.
+          </p>
+          <p>
+            The American Heart Association explains what happens next. After exercise your heart
+            is still beating faster than normal, your body temperature is higher and your blood
+            vessels are widened. In its words, "if you stop too fast, you could feel sick or pass
+            out", and stopping suddenly "can cause light-headedness because your heart rate and
+            blood pressure drop rapidly" (AHA, Warm Up, Cool Down, last reviewed January 2024).
+          </p>
+          <p>
+            The leg muscles are part of the reason. While you run, each stride squeezes the veins
+            in your calves and thighs and helps push blood back up to the heart. Stand still and
+            that pump switches off while the vessels are still wide open, so blood tends to settle
+            in the legs. A 2014 review in the European Journal of Applied Physiology on
+            post-exercise fainting (Halliwill and colleagues) describes it as a combination of
+            post-exercise low blood pressure and "loss of the muscle pump", and estimates that 50
+            to 80% of healthy people would develop pre-fainting signs and symptoms if tilted
+            head-up for 15 minutes after exercise. Nausea, sweating and a grey, woozy feeling are
+            classic pre-fainting signs.
+          </p>
+          <p>
+            The same review notes that physical counter-manoeuvres that keep the muscle pump
+            working are often found to help prevent a significant drop in blood pressure after
+            exercise. On a treadmill the simplest version is a proper cool-down:
+          </p>
+          <ul>
+            <li><strong>Drop the speed, not to zero.</strong> Bring a run down to a brisk walk,
+            then an easy walk, over 5 to 10 minutes, as the AHA suggests. If you used incline,
+            lower it gradually too.</li>
+            <li><strong>Keep moving after the belt stops.</strong> Walk around the room for a
+            minute before you stand at the console reading your stats.</li>
+            <li><strong>Sit or lie down if you feel it coming.</strong> If you go grey or queasy,
+            stop the belt with the button or safety key, step off to the side, and sit or lie down
+            where you cannot fall. Do not try to tough it out standing up.</li>
+          </ul>
+          <p>
+            Our <a href="/treadmill-warm-up-and-cool-down/" class="text-[#0F62FE] font-medium">treadmill warm-up and cool-down guide</a> has minute-by-minute speed plans for walkers and runners. One honest caveat: a 2018
+            review in Sports Medicine (Van Hooren and Peake) found that active cool-downs do little
+            for next-day soreness or performance, and that it is not known whether they reduce
+            fainting. The case for walking it down here is the AHA guidance and the physiology
+            above, not proof that a cool-down prevents every episode.
+          </p>
+        </div>
+
+        <div id="intensity" class="scroll-mt-24">
+          <h2>Running Too Hard: Sprints, Intervals and New Personal Bests</h2>
+<p>
+            If you only feel sick after interval days, the effort itself is the likely culprit.
+            Very hard running produces a lot of lactate and hydrogen ions (the acid that makes
+            muscles burn), and there is lab evidence linking those to nausea.
+          </p>
+          <p>
+            In a 2019 study in Physiological Reports, Merrells and colleagues had 13 recreationally
+            active men do one 60-second all-out sprint on a bike. Nausea, blood lactate and acidity
+            all rose after the sprint and stayed raised for at least 10 minutes. Nausea tracked
+            closely with lactate and hydrogen ion levels during recovery, which the authors say is
+            consistent with them being possible causes, though they add that more research is
+            needed. It is a small study on cycling rather than running, so treat it as a strong
+            hint rather than the final word.
+          </p>
+          <p>
+            Hard running also slows the stomach. A 2015 meta-analysis in Sports Medicine (Horner
+            and colleagues, 20 studies) found a dose-response: at lower intensities the stomach
+            emptied faster, and at high intensities it emptied more slowly. Walking was associated
+            with faster emptying. So the same snack that sits fine before an easy walk can still be
+            sitting there halfway through a set of hard repeats.
+          </p>
+          <p>
+            Things that usually help, without giving up hard training:
+          </p>
+          <ul>
+            <li><strong>Earn the intensity.</strong> If you are new to intervals, start with
+            shorter or less intense efforts and longer recoveries, and build over weeks. Our <a href="/treadmill-hiit-workout/" class="text-[#0F62FE] font-medium">treadmill HIIT workout</a> page has beginner-friendly versions.</li>
+            <li><strong>Warm up properly.</strong> The AHA recommends 5 to 10 minutes, and says
+            the more intense the activity, the longer the warm-up.</li>
+            <li><strong>Watch the jumps on the console.</strong> Pressing a quick-key from 6 to 10
+            mph is a bigger shock than easing up over 20 seconds.</li>
+            <li><strong>Use heart rate, not just speed.</strong> On a hot day the same speed is a
+            harder effort. Our <a href="/treadmill-heart-rate-zones/" class="text-[#0F62FE] font-medium">treadmill heart rate zones</a> guide explains how to set effort by zone.</li>
+          </ul>
+          <p>
+            Feeling queasy for a few minutes after a genuinely maximal effort is common in healthy
+            people. Vomiting, nausea that does not ease after 15 to 20 minutes of rest, or nausea
+            that comes with chest discomfort is not something to train through.
+          </p>
+        </div>
+
+        <div id="stomach" class="scroll-mt-24">
+          <h2>What You Ate and Drank Before the Run</h2>
+<p>
+            Your gut is the other big source of nausea. A 2014 review in Sports Medicine by de
+            Oliveira, Burini and Jeukendrup reports that, across studies, 30 to 50% of athletes
+            experience gastrointestinal complaints during exercise. Most are mild and harmless. The
+            review groups the causes as physiological, mechanical or nutritional, and says one of
+            the main contributors is that during intense exercise, and especially when you are
+            under-hydrated, blood flow to the gut falls.
+          </p>
+          <p>
+            Other findings point the same way:
+          </p>
+          <ul>
+            <li>In a 2008 survey of 1,281 runners after a long-distance race (ter Steege and colleagues, Scandinavian Journal of Gastroenterology), 45% reported at
+            least one gut complaint while running, and 11% had serious complaints. Serious symptoms
+            were more common in runners not used to drinking during a run, younger runners and
+            women.</li>
+            <li>A 2017 systematic review in Alimentary Pharmacology and Therapeutics (Costa and
+            colleagues) found that gut disturbance rises as exercise gets harder and longer, that
+            heat and running in particular make it worse, and that about 2 hours or more at 60% of
+            maximal aerobic capacity appears to be the threshold where significant problems show
+            up, whatever a person's fitness.</li>
+            <li>A 2004 review of gastrointestinal problems in runners (Simons and Kennedy, Current
+            Sports Medicine Reports) lists reflux, nausea, vomiting and gastritis among the upper
+            gut problems runners report, and notes that these symptoms worsen as exertion
+            increases.</li>
+          </ul>
+          <p>
+            Most treadmill sessions are far shorter than the races in those studies, so for a
+            typical 30- to 60-minute run the practical issues are simpler: what is in your stomach
+            and how hard you go.
+          </p>
+          <ul>
+            <li><strong>Give a big meal time.</strong> Leave more time after a large or fatty meal
+            than after a small, plain snack. If you feel sick on runs that follow lunch, move the
+            run or the meal.</li>
+            <li><strong>Keep pre-run snacks small and simple.</strong> The de Oliveira review says
+            that "nutritional training" and suitable food choices can reduce the risk of discomfort.
+            Try a new snack on an easy day first.</li>
+            <li><strong>Do not gulp a big drink right before you start.</strong> The Horner
+            meta-analysis found that larger volumes and more concentrated drinks were associated
+            with slower stomach emptying during exercise.</li>
+            <li><strong>Watch strong coffee and pre-workout drinks.</strong> We could not find an
+            authoritative source with a figure to give you here, so treat this as a common-sense
+            experiment: if nausea follows your pre-run coffee or a pre-workout powder, try a run
+            without it.</li>
+          </ul>
+          <p>
+            Running on a completely empty stomach is not automatically the fix either. That can
+            bring its own problem, low blood sugar, covered below.
+          </p>
+        </div>
+
+        <div id="heat" class="scroll-mt-24">
+          <h2>Overheating: The Indoor Treadmill Problem</h2>
+<p>
+            A treadmill run has no breeze. Outdoors, moving through the air helps sweat evaporate
+            and carry heat away. Indoors, in a spare room or garage with the heating on or no
+            air-conditioning in summer, your body has to shed the same heat with far less help.
+          </p>
+          <p>
+            Nausea is a textbook symptom of heat exhaustion. The NHS lists tiredness, dizziness,
+            headache, "feeling sick (nausea) or being sick (vomiting)", heavy sweating with pale,
+            clammy skin, cramps, a high temperature and strong thirst (NHS, Heat exhaustion and
+            heatstroke, reviewed May 2026). Cleveland Clinic gives a similar list, adds a fast,
+            weak pulse and fast breathing, and puts body temperature in heat exhaustion at
+            typically 101 to 104&deg;F (38.3 to 40&deg;C). It notes that muscle cramps are often
+            the first warning sign (Cleveland Clinic, Heat Exhaustion, updated October 2024).
+          </p>
+          <p>
+            What to do, from those two sources:
+          </p>
+          <ul>
+            <li>Stop the belt properly and move somewhere cooler.</li>
+            <li>Take off extra layers, drink water or a sports drink, and cool your skin with water
+            and a fan.</li>
+            <li>The NHS says a person with heat exhaustion should start to feel better within 30
+            minutes. Still unwell after 30 minutes of resting, cooling and drinking is one of its
+            signs of heatstroke, which is an emergency.</li>
+            <li>Very high temperature, hot skin that is not sweating, confusion, slurred speech, a
+            seizure or collapse mean heatstroke: call 911.</li>
+          </ul>
+          <p>
+            Prevention is mostly about the room. A floor fan aimed at your chest makes a bigger
+            difference than the small console fan most treadmills have; see our picks of the <a href="/best-treadmill-fans/" class="text-[#0F62FE] font-medium">best treadmill fans</a>.
+            Our <a href="/how-to-stay-cool-on-a-treadmill/" class="text-[#0F62FE] font-medium">guide to staying cool on a treadmill</a> covers room temperature, clothing and timing in detail. On a warm day, slow the pace
+            down and judge the session by effort, not by the number on the console.
+          </p>
+        </div>
+
+        <div id="fluids" class="scroll-mt-24">
+          <h2>Fluids: Too Little and Too Much Can Both Make You Sick</h2>
+<p>
+            Dehydration is the cause most people guess first, and it can play a part. Cleveland
+            Clinic says that being thirsty already means you are mildly dehydrated, that this can
+            cause headache, fatigue and dizziness, and, answering the question directly, that
+            dehydration can lead to headaches that come with nausea and vomiting (Cleveland
+            Clinic, Dehydration, updated June 2023). The NHS lists thirst, dark yellow and
+            strong-smelling urine, peeing less often, feeling dizzy or lightheaded and feeling
+            tired as signs, and advises drinking enough through the day that your urine is pale
+            (NHS, Dehydration, reviewed May 2026).
+          </p>
+          <p>
+            The opposite problem is less well known and more dangerous. Drinking far more plain
+            water than you lose can dilute the sodium in your blood, a condition called
+            hyponatremia. Cleveland Clinic lists its symptoms as muscle cramps or weakness, nausea
+            and vomiting, extreme low energy, headache, confusion and seizures, and suggests using
+            thirst as your guide to how much to drink unless your doctor says otherwise
+            (Cleveland Clinic, Hyponatremia, updated November 2024).
+          </p>
+          <p>
+            In endurance sport the risk is real but tied to long events. In a 2015 study of the
+            161-km Western States Endurance Run (Hoffman and Stuempfle, Medicine &amp; Science in
+            Sports &amp; Exercise), 6.6% of finishers who gave a blood sample had low blood sodium.
+            The authors concluded that overhydration was the main characteristic of those who
+            developed it and that avoiding overhydration is the most important prevention. They
+            also found that nausea and vomiting did not separate the runners with low sodium from
+            those without, which is why nausea alone cannot tell you which problem you have.
+            Exercise-associated hyponatremia has its own international consensus statement
+            (Hew-Butler and colleagues, Clinical Journal of Sport Medicine, 2015).
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Clue</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Points toward too little fluid</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Points toward too much water</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Thirst</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Strong thirst</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not thirsty, but kept drinking</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Urine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dark yellow, small amounts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Very pale or clear, frequent</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Session</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hot room, heavy sweat, little drunk</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long session, large volumes of plain water</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Other symptoms</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dizziness, tiredness, headache</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Headache, bloating, confusion, cramps</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fix</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drink, cool down, rest</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stop drinking water; get medical help if confused</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The table is a rough guide built from the symptom lists above, not a diagnostic test.
+            Confusion, a worsening headache, vomiting or a seizure after drinking heavily during a
+            long session needs emergency care, not more water. For most people on a 30- to
+            60-minute treadmill run, the sensible approach is simply to start the session well
+            hydrated, keep a bottle within reach and drink when you are thirsty.
+          </p>
+        </div>
+
+        <div id="blood-sugar" class="scroll-mt-24">
+          <h2>Low Blood Sugar: Running Fasted or With Diabetes</h2>
+<p>
+            If the nausea comes with shakiness, sweating, sudden strong hunger or a foggy head,
+            low blood sugar (hypoglycemia) is worth considering, especially if you ran first thing
+            in the morning without eating, or you take medicine that lowers blood sugar.
+          </p>
+          <p>
+            Cleveland Clinic lists the early signs as shaking or trembling, sweating and chills, a
+            faster heart rate, dizziness or lightheadedness, extreme hunger, weakness, confusion,
+            anxiety and colour draining from the skin. For most people with diabetes, it defines
+            hypoglycemia as blood sugar below 70 mg/dL; for most people without diabetes, below
+            55 mg/dL (Cleveland Clinic, Hypoglycemia, updated July 2026). The National Institute of
+            Diabetes and Digestive and Kidney Diseases (NIDDK) says that increasing physical
+            activity beyond your usual routine can lower blood glucose for up to 24 hours
+            afterwards, and that people with diabetes may need to check glucose before, during and
+            after activity and adjust medicine or carbohydrate, for example with a snack before
+            exercise (NIDDK, Low Blood Glucose).
+          </p>
+          <p>
+            Cleveland Clinic describes the "15-15 rule" that healthcare providers often recommend
+            for low blood sugar: eat or drink 15 grams of fast-acting carbohydrate, recheck after
+            15 minutes, and repeat if glucose is still under 70 mg/dL. If you have diabetes, follow
+            the plan your own care team has given you, and talk to them before starting or
+            stepping up a <a href="/treadmill-workout-plan/" class="text-[#0F62FE] font-medium" data-autolink>treadmill routine</a>.
+          </p>
+          <p>
+            If you do not have diabetes and simply feel shaky and sick after fasted morning runs,
+            try a small, easily digested snack beforehand and see whether it changes. If it does
+            not, or the episodes are severe, mention them to your doctor.
+          </p>
+        </div>
+
+        <div id="motion" class="scroll-mt-24">
+          <h2>Screens, Belt Motion and Motion Sickness</h2>
+<p>
+            Some people feel queasy on a treadmill even at an easy pace, especially when watching
+            a screen, scrolling a phone or following a scenic video. This fits the mechanism behind
+            motion sickness, though we could not find a medical source that studies it on
+            treadmills specifically, so treat this section as a reasonable explanation rather than
+            a proven one.
+          </p>
+          <p>
+            Cleveland Clinic explains motion sickness as what happens when your eyes, inner ear and
+            body send conflicting messages to your brain, and lists triggers that include video
+            games and immersive virtual reality as well as vehicles. Symptoms include nausea, a
+            cold sweat and headache (Cleveland Clinic, Motion Sickness, updated April 2024). The
+            NHS describes the same mismatch and advises looking straight ahead at a fixed point
+            and not reading or using screens while it is happening (NHS, Motion sickness).
+          </p>
+          <p>
+            On a treadmill, your legs and inner ear say you are moving while the room stays still.
+            Add a moving video, a phone held at an angle, or a long glance sideways at a TV, and it
+            is easy to see how the signals could disagree. Things to try:
+          </p>
+          <ul>
+            <li>Look ahead at a fixed point at eye level, not down at the belt or your feet.</li>
+            <li>Put the phone on the console shelf rather than holding it, and skip reading while
+            running.</li>
+            <li>If scenic or virtual-run videos bother you, switch to audio or a static screen.</li>
+            <li>Mount a TV straight ahead rather than off to one side. Our <a href="/treadmill-safety-tips/" class="text-[#0F62FE] font-medium">treadmill safety tips</a> explain why turning your head also makes stumbles more likely.</li>
+          </ul>
+          <p>
+            Cleveland Clinic advises seeing a healthcare provider if you have motion-sickness
+            symptoms when you are not doing a moving activity, or persistent nausea and vomiting.
+            It is also worth getting checked if a spinning feeling lasts long after you step off.
+          </p>
+        </div>
+
+        <div id="what-to-do" class="scroll-mt-24">
+          <h2>What to Do the Moment You Feel Sick on the Treadmill</h2>
+<p>
+            Nausea on a moving belt is a fall risk as well as a stomach problem, because the next
+            step can be lightheadedness. Get off safely first, then work out the cause.
+          </p>
+          <ol>
+            <li><strong>Slow the belt, do not jump off.</strong> Reduce speed to a slow walk. If
+            you feel faint, press stop or pull the safety key and hold the rails while the belt
+            slows. Our guide on whether you <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium">should hold the handrails on a treadmill</a> covers when holding on is the right call; this is one of them.</li>
+            <li><strong>Sit or lie down.</strong> Somewhere you cannot fall, before you look at
+            your stats or reach for your phone.</li>
+            <li><strong>Cool down.</strong> Fan, cooler room, remove a layer, cool water on your
+            face and neck.</li>
+            <li><strong>Sip, do not gulp.</strong> Small sips of water or a sports drink if you are
+            thirsty and hot. If you drank a great deal during a long session and feel confused or
+            bloated, do not keep drinking water.</li>
+            <li><strong>Check for sugar signs.</strong> Shaky, sweaty and very hungry, especially
+            if you have diabetes: follow your glucose plan.</li>
+            <li><strong>Give it 15 to 30 minutes.</strong> Most post-exercise nausea fades as your
+            heart rate and breathing settle. The NHS uses 30 minutes of rest and cooling as the
+            point where heat exhaustion that has not improved becomes an emergency.</li>
+          </ol>
+          <p>
+            Do not get back on the belt the same day to finish the session. Note what you ate,
+            how hot the room was, how hard you went and how you stopped. That log is what will show
+            you the pattern, and it is what a doctor will want to see if it keeps happening.
+          </p>
+        </div>
+
+        <div id="doctor" class="scroll-mt-24">
+          <h2>When Nausea After Exercise Means See a Doctor</h2>
+<p>
+            Most post-run nausea is harmless. These are the exceptions, taken from the medical
+            sources on this page. A 2004 review in Clinical Autonomic Research (Krediet and
+            colleagues) makes the general point: fainting or near-fainting linked to exercise "may
+            be the first indication of a dangerous underlying cardiovascular condition", so heart
+            causes have to be ruled out first.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Nausea plus...</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Could mean</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What to do</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Chest pressure or pain; pain in the arm, back, neck, jaw or stomach; shortness of breath; cold sweat; lightheadedness</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heart attack warning signs (AHA)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Call 911</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Very high temperature, hot skin that is not sweating, confusion, seizure, collapse</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heatstroke (NHS; Cleveland Clinic)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Call 911</strong> and cool the person</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Confusion, worsening headache, vomiting or seizure after drinking a lot during long exercise</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Low blood sodium (Cleveland Clinic)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Emergency care</strong>; stop drinking water</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fainting during exercise, not just after</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Needs a heart check (Krediet et al., 2004)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stop exercising; see a doctor before running again</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heat exhaustion symptoms not better after 30 minutes of cooling</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Progression toward heatstroke (NHS)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Call 911</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nausea after most sessions, even easy ones</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Something beyond normal effort</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Book a routine appointment</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The American Heart Association's list of heart attack warning signs includes nausea,
+            a cold sweat, feeling lightheaded and feeling unusually tired as "other signs", next to
+            chest discomfort and shortness of breath. It adds that women may have other symptoms less
+            typically associated with heart attack, such as nausea, vomiting, upset stomach and
+            shortness of breath, and that you should get checked even if you are not sure, since
+            calling 911 is almost always the fastest way to treatment (AHA, Warning Signs of a
+            Heart Attack, last reviewed December 2024).
+          </p>
+          <p>
+            Also talk to your doctor before carrying on if you have diabetes, a heart or blood
+            pressure condition, a history of fainting, or take medicines that affect heart rate,
+            blood pressure or blood sugar, and nausea is a regular part of your treadmill sessions.
+          </p>
+        </div>
+
+        <div id="prevention" class="scroll-mt-24">
+          <h2>A Simple Routine to Stop Feeling Sick After Treadmill Runs</h2>
+<p>
+            Put together, the sources point to a short checklist. Change one thing at a time so you
+            can tell which one fixed it.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">When</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Do this</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Through the day</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drink so your urine stays pale</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NHS dehydration advice</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Before</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Leave time after a big meal; keep any pre-run snack small and familiar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Gut complaints are common in hard exercise (de Oliveira, 2014)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Before</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Set up a fan and cool the room</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nausea is a heat exhaustion symptom (NHS)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">First 5 to 10 min</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warm up, longer for harder sessions</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AHA warm-up guidance</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">During</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Build interval intensity over weeks; look ahead, not at screens to the side</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sprint nausea (Merrells, 2019); motion mismatch (Cleveland Clinic)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">During</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drink to thirst; do not force water</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Overhydration risk (Hoffman, 2015)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Last 5 to 10 min</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reduce speed gradually to an easy walk</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AHA cool-down guidance</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">After</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Keep walking a minute before standing still; sit if woozy</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Muscle pump and blood pressure (Halliwill, 2014)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            If you follow all of this for a couple of weeks and still feel sick after ordinary
+            sessions, that is the point to take your notes to a doctor rather than keep
+            experimenting on your own.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>4 Mistakes That Make Treadmill Nausea Worse</h2>
+          <p>Each of these turns a passing queasy feeling into a worse session, or a safety problem on a moving belt.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Hitting stop at full speed and standing still</h3>
+              <p>Going from a hard run to standing at the console in seconds is the classic trigger. Heart rate and blood pressure fall quickly while your leg muscles stop helping blood return to the heart. Bring the speed down over 5 to 10 minutes, as the AHA advises, and keep walking for a minute after the belt stops.</p>
+            </li>
+            <li>
+              <h3>Jumping off the side of a moving belt when you feel sick</h3>
+              <p>Nausea can turn into lightheadedness quickly, and a sudden step onto the side rails while the belt is moving is how falls happen. Slow the belt or press stop, use the safety key if you need to, hold the rails while it slows, then step off and sit down.</p>
+            </li>
+            <li>
+              <h3>Drinking as much water as possible to fix it</h3>
+              <p>More water helps if you are dehydrated, but forcing large amounts of plain water during long sessions can dilute blood sodium, which causes nausea, headache and confusion. Drink to thirst, use a sports drink on long or very sweaty sessions, and get help for confusion rather than drinking more.</p>
+            </li>
+            <li>
+              <h3>Training through nausea every session</h3>
+              <p>Occasional queasiness after a maximal effort is common. Feeling sick after most runs, including easy ones, is not something to push through. Change one thing at a time (cool-down, room temperature, food timing, intensity), keep notes, and see a doctor if the pattern does not change.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The takeaway</h2>
+          <p>
+            <strong class="text-white">Feeling sick after a treadmill run is usually your body
+            reacting to a sudden stop, an effort it is not ready for, food still in your stomach,
+            or heat in a still room.</strong> The American Heart Association warns that stopping
+            too fast can make you feel sick or pass out, and studies put gut complaints during
+            exercise at 30 to 50% of athletes, so you are far from alone. Most episodes settle
+            within minutes of slowing down, cooling off and sitting.
+          </p>
+          <p>
+            Walk it down for 5 to 10 minutes, cool the room, build interval intensity gradually,
+            and drink to thirst. Call 911 for nausea with chest discomfort, confusion or fainting,
+            and see your doctor if it happens after most sessions. For the bigger picture on indoor
+            running, read our guide to whether <a href="/is-running-on-a-treadmill-bad-for-you/" class="text-[#5AA9FF] font-bold no-underline">running on a treadmill is bad for you</a>.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/is-running-on-a-treadmill-bad-for-you/">Is Running on a Treadmill Bad for You?</a></li>
+            <li><a href="/treadmill-warm-up-and-cool-down/">Treadmill Warm-Up and Cool-Down</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Why do I feel sick after running on a treadmill?</h3></summary>
+            <p class="faq-a">
+              The usual causes are stopping a hard effort too suddenly, running harder than you are used to, food still in your stomach, or overheating in a still indoor room. Dehydration, drinking too much plain water and low blood sugar can also cause it. Most episodes pass within minutes once you slow down, cool off and sit; nausea with chest pain or confusion needs a 911 call.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is it normal to feel nauseous after a hard treadmill workout?</h3></summary>
+            <p class="faq-a">
+              Brief nausea after a genuinely hard effort is common. In a 2019 lab study, nausea rose after a single 60-second all-out sprint and stayed raised for at least 10 minutes, tracking with lactate and blood acidity. It is not normal if it lasts, comes with vomiting or chest discomfort, or happens after easy sessions too.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Why do I feel sick when I stop running on the treadmill?</h3></summary>
+            <p class="faq-a">
+              When you stop suddenly, your heart rate and blood pressure drop quickly while your blood vessels are still wide open, and your leg muscles stop pumping blood back to the heart. The American Heart Association says stopping too fast can make you feel sick or pass out. Walk it down for 5 to 10 minutes instead of pressing stop at full speed.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can dehydration cause nausea after running?</h3></summary>
+            <p class="faq-a">
+              Yes. Cleveland Clinic says dehydration can cause headaches that come with nausea and vomiting, along with dizziness and fatigue. Signs include thirst and dark yellow urine. Be careful not to overcorrect: drinking large amounts of plain water during long sessions can lower blood sodium, which also causes nausea.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How long should nausea last after exercise?</h3></summary>
+            <p class="faq-a">
+              Ordinary post-exercise nausea usually fades within minutes to about half an hour of rest as your breathing and heart rate settle. The NHS says someone with heat exhaustion should start to feel better within 30 minutes of cooling and drinking; if not, treat it as heatstroke and call for emergency help.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Should I eat before running on a treadmill to avoid nausea?</h3></summary>
+            <p class="faq-a">
+              Running with a full stomach and running completely empty can both cause problems. Leave more time after a large meal, and if you run fasted and feel shaky and sick, try a small, familiar snack beforehand. If you have diabetes, follow your care team's plan, since activity can lower blood glucose for up to 24 hours (NIDDK).
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can watching TV on a treadmill make you feel sick?</h3></summary>
+            <p class="faq-a">
+              It may for some people. Motion sickness happens when your eyes, inner ear and body send conflicting messages to the brain, and screens and virtual reality are known triggers (Cleveland Clinic). We found no study on treadmills specifically, but looking straight ahead at a fixed point and avoiding moving video or reading is a reasonable first fix.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Workouts & Training">
+          <h2 class="section-title">More in Workouts & Training</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/training/" class="btn-ghost">See all Workouts & Training</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Treadmill Health Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/is-running-on-a-treadmill-bad-for-you/" class="card">
+            <div class="c-kicker">Question Answered</div>
+            <div class="c-title">Is Running on a Treadmill Bad for You?</div>
+            <p class="c-blurb">The real risks of indoor running, from heat and falls to joints, and the myths.</p>
+          </a>
+          <a href="/treadmill-warm-up-and-cool-down/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">Treadmill Warm-Up and Cool-Down</div>
+            <p class="c-blurb">Speed plans for the first and last minutes of every session.</p>
+          </a>
+          <a href="/how-to-stay-cool-on-a-treadmill/" class="card">
+            <div class="c-kicker">Guide</div>
+            <div class="c-title">How to Stay Cool on a Treadmill</div>
+            <p class="c-blurb">Room temperature, fans, clothing and heat warning signs.</p>
+          </a>
+          <a href="/treadmill-safety-tips/" class="card">
+            <div class="c-kicker">Safety</div>
+            <div class="c-title">Treadmill Safety Tips</div>
+            <p class="c-blurb">Safety keys, stepping on and off, and avoiding falls.</p>
+          </a>
+          <a href="/treadmill-heart-rate-zones/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">Treadmill Heart Rate Zones</div>
+            <p class="c-blurb">Set effort by heart rate so hot days and hard intervals stay in control.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

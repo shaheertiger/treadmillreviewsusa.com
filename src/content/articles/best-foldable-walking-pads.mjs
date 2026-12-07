@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-30',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '1.1k',
   h1: ['Best Foldable', 'Walking Pads'],
   standfirst:
@@ -400,7 +400,7 @@ export default {
             app; the C2 adds FootSense, WalkingPad's mode that speeds the belt up as you walk toward the front
             and slows it as you drop back, which some desk walkers like and some switch off. The
             <a href="#desk-height" class="text-[#0F62FE] font-medium">desk height section</a> below gives
-            each pad's unfolded height, which decides how high your desk has to rise.
+            each pad's unfolded height, which decides how high your desk has to rise. For setting up and walking on it day to day, see <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A shared home where more than one person walks</h3>
           <p>
@@ -488,7 +488,7 @@ export default {
             plate, and every fold-in-half pad has some catch that holds it open or closed. Check it is engaged
             before you step on, every time. Third, folding twice a day for years is wear that a flat pad does
             not get, so the warranty term matters more on a folding pad, and a one-year warranty is a short
-            one for a hinge.
+            one for a hinge. If cover matters more than the fold, our guide to <a href="/best-walking-pads-with-long-warranty/" class="text-[#0F62FE] font-medium">walking pads with long warranties</a> ranks pads by the term they state.
           </p>
           <p>
             None of this means a fold-in-half pad is a bad buy. It means you should buy one because you need

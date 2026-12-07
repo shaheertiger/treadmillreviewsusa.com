@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-13',
-  modified: '2026-12-03',
+  modified: '2026-12-07',
   socialProof: '2.7k',
   h1: ['Best Smart Treadmills', 'Screens, Apps and the Ongoing Cost'],
   standfirst:
@@ -292,7 +292,7 @@ export default {
             than the hardware did. We do not quote current prices because all of these platforms
             change them, but the shape of the cost is stable: a monthly or annual fee, sometimes
             with a first year bundled in at purchase, renewing automatically at full price after
-            that.
+            that. Our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a smart treadmill costs</a> works through that shape of cost brand by brand.
           </p>
           <p>
             The useful question is what each machine becomes when you stop paying, and the answers
@@ -347,7 +347,7 @@ export default {
             progressive runs, the incline walks that are the most common use of these machines —
             far easier to follow. iFIT's version extends to outdoor-route workouts where the deck
             follows the elevation of a real course, which is where the Commercial 1750's decline
-            earns its place.
+            earns its place. For route running without a paid platform, read our guide to <a href="/scenic-treadmill-routes-without-subscription/" class="text-[#0F62FE] font-medium">scenic treadmill routes without a subscription</a>.
           </p>
           <p>
             Three caveats are worth knowing. First, on the built-in platforms automatic control is
@@ -374,7 +374,7 @@ export default {
             incline and distance to third-party apps on a phone, tablet or laptop. That is what
             lets a Bowflex T16 or a Horizon 7.4 AT run Zwift, the Peloton app or Kinomap without
             either manufacturer's involvement, and it is the single most useful feature to look
-            for if you do not want to be tied to one platform.
+            for if you do not want to be tied to one platform. For another machine that does not tie you to a platform, read our <a href="/yesoul-t3s-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S Plus review</a>.
           </p>
           <p>
             The built-in platforms are much less open. iFIT, Peloton and Echelon machines are

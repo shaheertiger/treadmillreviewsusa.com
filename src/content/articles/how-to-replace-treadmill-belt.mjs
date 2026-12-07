@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-04',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['How to Replace', 'a Treadmill Belt'],
   standfirst:
@@ -49,7 +49,7 @@ export default {
             and
             <a href="/treadmill-squeaking-noise/" class="text-[#0F62FE] font-medium">squeaking noises</a>
             cover them. The full checklist, and the typical lifespan, is in
-            <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="text-[#0F62FE] font-medium">how often a treadmill belt should be replaced</a>. On a walking pad, our <a href="/walking-pad-belt-slipping/" class="text-[#0F62FE] font-medium">walking pad belt slipping</a> guide covers those fixes before you buy a new belt.
+            <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="text-[#0F62FE] font-medium">how often a treadmill belt should be replaced</a>. On a walking pad, our <a href="/walking-pad-belt-slipping/" class="text-[#0F62FE] font-medium">walking pad belt slipping</a> guide covers those fixes before you buy a new belt. If yours is a walking pad, our guide to <a href="/walking-pad-belt-replacement-cost/" class="text-[#0F62FE] font-medium">walking pad belt replacement cost</a> covers the options.
           </p>`,
     },
     {

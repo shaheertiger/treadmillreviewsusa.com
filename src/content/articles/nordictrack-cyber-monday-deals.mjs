@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'NordicTrack Cyber Monday Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Cyber Monday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-11-28',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   h1: ['NordicTrack', 'Cyber Monday Deals 2026'],
   standfirst:
     'We checked every NordicTrack treadmill Amazon sells on Saturday 28 November and again on Cyber Monday, 30 November. Monday brought one cut: the Commercial LE fell $299.01 to $999.99. The T Series 10 ($941.50), T Series 16 ($1,039.20), T Series 5 ($445.75) and Commercial 1250 ($1,439.10) held Saturday’s prices. Here is what each is worth against what we recorded before.',
@@ -52,7 +52,7 @@ export default {
             Saturday’s bar was the Commercial LE, cut $299.01 to $999.99 with no deal label.</strong> The
             Commercial 1750 ($1,960.69) and 2450 ($2,299.00) did not move. The two T Series touchscreen
             machines and the T Series 5 are at or below the prices we said would make them worth buying; of
-            the Commercial machines, only the LE is now a clear deal.
+            the Commercial machines, only the LE is now a clear deal. For how the two compare beyond price, see <a href="/nordictrack-t10-vs-t16/" class="text-[#0F62FE] font-medium">NordicTrack T10 vs T16</a>.
           </p>
           <ul>
             <li><strong>New on Monday:</strong> the Commercial LE at $999.99, $299.01 below Saturday and the

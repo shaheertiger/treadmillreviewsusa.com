@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Underwater Treadmill for Dogs',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Explainer',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '1.2k',
   h1: ['Underwater Treadmill for Dogs:', 'Canine Hydrotherapy Explained'],
   standfirst:
@@ -349,7 +349,7 @@ export default {
             air pressure rather than water to reduce body weight; our explainer on the
             <a href="/anti-gravity-treadmill/" class="text-[#0F62FE] font-medium">anti-gravity treadmill</a>
             covers how it works and what sessions cost. Water treadmills are also used for horses,
-            in larger and considerably more expensive installations.
+            in larger and considerably more expensive installations. For the human version, our guide to <a href="/how-much-does-an-alterg-treadmill-cost/" class="text-[#0F62FE] font-medium">AlterG treadmill costs</a> covers buying and booking sessions.
           </p>
           <p>
             As with dogs, whether aquatic treadmill therapy suits you is a question for your doctor

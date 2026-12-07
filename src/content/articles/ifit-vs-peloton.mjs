@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'iFIT vs Peloton',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-12-07',
   socialProof: '2.1k',
   h1: ['iFIT vs Peloton:', 'Two Ecosystems, Two Kinds of Treadmill Buyer'],
   standfirst:
@@ -37,7 +37,7 @@ export default {
             incline to follow a filmed route or a coached workout, if you want to pick from a wide
             range of machines at many price points, or if the idea of running through a scenic
             location on screen while the machine handles the hills appeals more than a studio with
-            an instructor.
+            an instructor. If the scenery is the draw but the fee is not, our page on <a href="/scenic-treadmill-routes-without-subscription/" class="text-[#0F62FE] font-medium">scenic routes without a subscription</a> covers the alternatives.
           </p>
           <p>
             <strong>Choose Peloton</strong> if the thing that gets you onto a treadmill is a live
@@ -236,7 +236,7 @@ export default {
             <a href="/nordictrack/" class="text-[#0F62FE] font-medium">NordicTrack range</a>
             and the
             <a href="/proform-treadmill/" class="text-[#0F62FE] font-medium">ProForm range</a>
-            do that machine by machine.
+            do that machine by machine. For the total price of a connected machine, see <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a smart treadmill costs</a>.
           </p>
           <p>
             <strong>Peloton hardware is consistent and premium.</strong> With one line, there is no

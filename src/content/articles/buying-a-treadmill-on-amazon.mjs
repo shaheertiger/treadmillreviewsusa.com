@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Buying a Treadmill on Amazon',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '2.4k',
   h1: ['Buying a Treadmill', 'on Amazon'],
   standfirst:
@@ -110,7 +110,7 @@ export default {
             saying so. If you cannot find a continuous rating on the listing or the manufacturer's
             site, assume the figure you are looking at is peak. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
-            covers what continuous rating you need for walking, jogging and running, and our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> shows how often a 3 HP listing turns out to be peak.
+            covers what continuous rating you need for walking, jogging and running, and our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> shows how often a 3 HP listing turns out to be peak. Our <a href="/best-4-hp-treadmills/" class="text-[#0F62FE] font-medium">best 4 HP treadmills</a> roundup does the same for larger motors.
           </p>
           <p>
             <strong>Deck size is the running surface, not the machine.</strong> Look for belt width

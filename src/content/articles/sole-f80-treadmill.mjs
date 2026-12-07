@@ -14,10 +14,10 @@ export default {
   description: "The 2026 Sole F80 has a 3.25 HP brushless motor, 20 x 60 in. deck, 350 lb rating and 10.1 in. touchscreen for about $1,500. What changed from the 22 in. F80.",
   crumbLabel: 'Sole F80 Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 7, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-07',
   socialProof: '2.9k',
   h1: ['Sole F80 Treadmill', 'Review for 2026'],
   standfirst:
@@ -251,7 +251,7 @@ export default {
             and Run Reviews agrees that no subscription is necessary. Speed, incline and the built-in
             programs work from the console itself; the touchscreen adds streaming and Sole's app rather
             than unlocking treadmill functions. That is the opposite of the iFIT model, where much of
-            the screen's value depends on a membership that renews for as long as you want the classes.
+            the screen's value depends on a membership that renews for as long as you want the classes. Our guide to <a href="/does-sole-treadmill-require-a-subscription/" class="text-[#0F62FE] font-medium">whether Sole treadmills need a subscription</a> covers the same question across the whole line-up.
           </p>
           <p>
             The honest framing is that you are paying for a built-in screen, not for access to the
