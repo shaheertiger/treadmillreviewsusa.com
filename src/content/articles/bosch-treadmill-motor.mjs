@@ -166,7 +166,7 @@ export default {
       products: true,
       html: `          <p>
             <strong>On 7 December 2026 we found eight Amazon listings, from three brands, that put "Powered by Bosch" in the
-            product title.</strong> We searched Amazon’s product API for "walking pad Bosch motor", "treadmill powered by
+            product title.</strong> We searched Amazon’s product API for "<a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> Bosch motor", "treadmill powered by
             Bosch", "Bosch motor treadmill" and the brand names, then read every matching listing’s title and bullet points.
             The table lists all of them with the price shown that day.
           </p>
@@ -200,7 +200,7 @@ export default {
           </p>
           <p>
             Cybergoing’s own store tells the same story. Its product catalogue, which we could read on 7 December 2026,
-            lists a "Cybergoing T12 Walking Pad Treadmill for Home Powered By Bosch" at $199.99, a "T16 Treadmill for Home"
+            lists a "Cybergoing T12 Walking Pad Treadmill for Home Powered By Bosch" at $199.99, a "<a href="/bowflex-t16-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>T16 Treadmill</a> for Home"
             at $264.99 and a "Treadmill for Home" at $166.79. The product descriptions in that catalogue were empty and the
             product pages themselves would not load for us, so the store adds a price check but no motor detail. The
             four cards below cover one listing per machine.
@@ -308,7 +308,7 @@ export default {
             motor sees. If your pad cuts out mid-walk, read <a href="/walking-pad-overheating/" class="text-[#0F62FE] font-medium">walking pad overheating</a> before you assume the motor has failed.</li>
             <li><strong>Dust and airflow.</strong> Pads sit low over carpet and floor dust. Keeping the underside and vents
             clean helps the motor shed heat.</li>
-            <li><strong>Brushes.</strong> A brushed DC motor has carbon brushes that wear with use; a brushless motor does
+            <li><strong>Brushes.</strong> A brushed DC motor has carbon brushes that wear with use; a <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a> does
             not have them. Only the CARDIRUN listing says its Bosch motor is brushless. Our page on
             <a href="/treadmill-motor-brushes/" class="text-[#0F62FE] font-medium">treadmill motor brushes</a> explains what they do.</li>
           </ul>
@@ -369,7 +369,7 @@ export default {
       html: `          <p>
             <strong>Not that we could confirm from Amazon on 7 December 2026.</strong> People search for a "TM037 treadmill
             with Bosch" because WELLFIT’s best-known pad is the TM037 and WELLFIT now sells a Bosch-badged pad. But the
-            WELLFIT TM037 listing we read that day (a folding walking pad with a handle bar, 36 by 16-inch belt and
+            WELLFIT TM037 listing we read that day (a <a href="/best-foldable-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>folding walking pad</a> with a handle bar, 36 by 16-inch belt and
             350 lb+ capacity, $205.99) does not mention Bosch anywhere in its title or bullets. The WELLFIT listing that
             does say "Powered By Bosch" gives no model number at all.
           </p>

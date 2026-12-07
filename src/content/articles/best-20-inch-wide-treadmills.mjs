@@ -43,7 +43,7 @@ export default {
           <ul>
             <li><strong>Best overall:</strong> <a href="/horizon-7-0-at-treadmill/" class="text-[#0F62FE] font-medium">Horizon 7.0 AT</a>, $1,099.00, the full 60-inch length with a 500 lb thrust incline motor and 3 years on parts, per Horizon.</li>
             <li><strong>Best value from a major brand:</strong> <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium">Horizon T202</a>, $801.82, also 20 by 60 inches and 325 lb, with a 12% incline and a lifetime frame and motor warranty.</li>
-            <li><strong>Highest capacity:</strong> WELLFIT 15% Auto Incline Treadmill, $749.99, a 55 by 20-inch belt rated for 500 lb per its listing.</li>
+            <li><strong>Highest capacity:</strong> <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> 15% Auto Incline Treadmill, $749.99, a 55 by 20-inch belt rated for 500 lb per its listing.</li>
             <li><strong>Steepest under $1,000:</strong> THERUN 20% Auto Incline Treadmill, $799.99, 55 by 20 inches, up to 20% incline and 12 mph, rated for 300 lb.</li>
             <li><strong>No assembly:</strong> Sunny Health &amp; Fitness Fully Assembled Auto Incline Treadmill, $699.99, a 53 by 20-inch running surface that arrives built and folds flat to 11.4 inches high.</li>
           </ul>
@@ -210,7 +210,7 @@ export default {
             Once the width is fixed at 20 inches, the decision is length, and the seven picks here cover the full
             spread from 50 to 60 inches. Length is set by your stride, and your stride grows much faster with pace than
             with height. A 5 foot 8 walker might put down something like 26 to 28 inches between heel strikes at 3 mph,
-            and close to 48 inches at a 9-minute mile, which is why a deck that feels roomy at a walk can feel short at
+            and close to 48 inches at a <a href="/what-speed-is-a-10-minute-mile-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>9-minute mile</a>, which is why a deck that feels roomy at a walk can feel short at
             a run. Some of the belt is also unusable: the front few inches sit under the motor hood and you would not
             want to plant a foot right at the rear roller.
           </p>
@@ -282,7 +282,7 @@ export default {
       heading: '20-Inch vs 22-Inch: What Two Inches Cost',
       html: `          <p>
             The clearest price comparison comes from Horizon, which sells the same frame family at both widths. Its
-            own specification table, read on 7 December 2026, sets the 7.0 AT and 7.4 AT side by side:
+            own specification table, read on 7 December 2026, sets the 7.0 AT and <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>7.4 AT</a> side by side:
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -410,7 +410,7 @@ export default {
           </p>
           <p>
             Several well-known 20-inch-class machines are not on the list because we could not confirm their belt size
-            today. The NordicTrack T Series 6.5 S ($799.00), NordicTrack T Series 10 ($999.00) and ProForm Carbon TLX
+            today. The NordicTrack T Series 6.5 S ($799.00), <a href="/nordictrack-t-series-10-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack T Series 10</a> ($999.00) and ProForm Carbon TLX
             ($999.00) were all on Amazon, but none of their listings states a belt or running-area size in the title or
             bullets, and the makers' sites did not load for us. We also left out a second BORGUSI listing (50 by 20
             inches, 350 lb, $633.99) because it is close to the 400 lb BORGUSI on the list, and the WELLFIT 2-level

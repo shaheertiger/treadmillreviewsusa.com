@@ -320,7 +320,7 @@ export default {
             intensity of exercise gradually, and warns that overdoing it raises the risk of injury and
             soreness. Go up one or two percent at a time, and check the talk test after each change.</li>
             <li><strong>Steep, fast intervals are vigorous exercise.</strong> Workouts such as the popular
-            12-3-30 (12% incline, 3 mph, 30 minutes) push many people well past moderate intensity. The
+            12-3-30 (<a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% incline</a>, 3 mph, 30 minutes) push many people well past moderate intensity. The
             ACSM position stand suggests that some people with hypertension, especially men over 45 and
             women over 55, may need an exercise test before starting a vigorous programme. Ask your doctor
             before you build up to steep workouts like the
@@ -489,7 +489,7 @@ export default {
             than holding your breath.
           </p>
           <p>
-            Sitting less is the other. If you work at a desk, a slow walking pad or
+            Sitting less is the other. If you work at a desk, a slow <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> or
             <a href="/best-treadmill-desks/" class="text-[#0F62FE] font-medium">treadmill desk</a>
             lets you break up long stretches of sitting with easy walking during the day, on top of your
             brisk walks. Easy desk walking is light activity and does not replace the moderate minutes,

@@ -119,7 +119,7 @@ export default {
           <p>
             A pad on a slick floor can slowly creep forward or sideways as you walk, which is both
             a scratch risk and a safety risk. Hard floors also carry the thump of footsteps and the
-            motor hum into the structure, which is what the people below or beside you hear. A mat
+            <a href="/treadmill-humming-noise/" class="text-[#0F62FE] font-medium" data-autolink>motor hum</a> into the structure, which is what the people below or beside you hear. A mat
             with a grippy underside stops the creep and takes the edge off the vibration, though it
             will not make a pad silent.
           </p>`,
@@ -158,7 +158,7 @@ export default {
           </p>
           <p>
             What matters for dents is how much area that load sits on. Here is simple arithmetic
-            for the WalkingPad C2 example above, about 275 lb in total at its stated limit, spread
+            for the <a href="/walkingpad-c2-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad C2</a> example above, about 275 lb in total at its stated limit, spread
             over different contact areas. These are illustrations, not measurements of any pad's
             feet.
           </p>
@@ -371,7 +371,7 @@ export default {
             with fold-out feet or a bracket.
           </p>
           <ul>
-            <li><strong>Powered incline</strong> (the DeerRun Z10 and MERACH NovaWalk W50 are sold
+            <li><strong>Powered incline</strong> (the <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>DeerRun</a> Z10 and MERACH NovaWalk W50 are sold
             with a 12% automatic incline, per their Amazon listings) lifts the front of the deck
             on a motor. At an angle, more of your weight shifts onto the rear of the pad and the
             lifting mechanism at the front, rather than being shared evenly along the frame.</li>
@@ -421,7 +421,7 @@ export default {
             the floor. If it is too heavy to lift, roll it on its wheels across a clean floor and
             then lift the wheel end onto the mat.</li>
             <li><strong>Level it.</strong> UREVO's advice is that if the pad wobbles, "adjust the
-            leveling feet underneath until it is entirely stable." A pad that rocks wears its feet
+            <a href="/treadmill-shaking-or-wobbling/" class="text-[#0F62FE] font-medium" data-autolink>leveling feet</a> underneath until it is entirely stable." A pad that rocks wears its feet
             and scrapes the mat or the floor.</li>
             <li><strong>Route the cable.</strong> Run the power cord away from the walking area so
             nobody trips on it and it is not pinched under a foot. Do not tape it to a finished

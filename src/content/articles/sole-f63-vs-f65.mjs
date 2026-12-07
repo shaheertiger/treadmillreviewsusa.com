@@ -49,7 +49,7 @@ export default {
             <li><strong>Price:</strong> F63 $1,199.99, F65 $1,399.99 on Sole’s US store (7 Dec 2026). Amazon listed the F65 at $1,399.99 the same day.</li>
             <li><strong>Motor:</strong> brushless 3.0 HP (F63) vs brushless 3.25 HP (F65).</li>
             <li><strong>User rating:</strong> 325 lb (F63) vs 350 lb (F65).</li>
-            <li><strong>Shared:</strong> 20 x 60 in. running surface, 18 mm deck, 0.5 to 12 mph, 15 incline levels, lifetime frame and motor warranty, free SOLE+ app with no monthly subscription.</li>
+            <li><strong>Shared:</strong> 20 x 60 in. running surface, 18 mm deck, 0.5 to 12 mph, 15 <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline levels</a>, lifetime frame and motor warranty, free SOLE+ app with no monthly subscription.</li>
             <li><strong>Small differences:</strong> F63 has dial knobs and an integrated tablet holder; F65 has roller dials, a crossflow fan and an add-on tablet holder.</li>
           </ul>
           <p>
@@ -186,7 +186,7 @@ export default {
           <p>
             What a quarter of a horsepower will not do is change the machine’s limits. Both top out
             at 12 mph and 15 incline levels, both run the same belt over the same rollers, and both
-            carry the same lifetime motor warranty. Sole is telling you, in effect, that it expects
+            carry the same <a href="/best-treadmills-with-long-warranty/" class="text-[#0F62FE] font-medium" data-autolink>lifetime motor warranty</a>. Sole is telling you, in effect, that it expects
             either motor to last. The F65’s extra rating is margin, not capability.
           </p>
           <p>
@@ -281,7 +281,7 @@ export default {
             tablet every session, confirm what comes in the F65’s box before you order.
           </p>
           <p>
-            <strong>Fan and audio.</strong> Both have a built-in cooling fan; the F65’s is listed as
+            <strong>Fan and audio.</strong> Both have a built-in <a href="/best-treadmills-with-fan/" class="text-[#0F62FE] font-medium" data-autolink>cooling fan</a>; the F65’s is listed as
             a crossflow fan, which Sole also uses on the F80. Both have dual Bluetooth speakers and
             a USB-C charging port rated 5V/1.5A, enough to keep a phone topped up.
           </p>
@@ -391,7 +391,7 @@ export default {
           </p>
           <ul>
             <li><strong>Buying new from a third-party retailer.</strong> Some stores may still be selling earlier stock. Check the running surface and motor on the listing for the exact unit, not the model name.</li>
-            <li><strong>Buying used.</strong> An older F65 may genuinely have the 22-inch deck. That can make a used F65 a better buy than a new one for a broad runner, provided the motor and belt are sound and you accept that warranty terms are typically for the original owner.</li>
+            <li><strong>Buying used.</strong> An older F65 may genuinely have the <a href="/best-wide-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>22-inch deck</a>. That can make a used F65 a better buy than a new one for a broad runner, provided the motor and belt are sound and you accept that warranty terms are typically for the original owner.</li>
             <li><strong>Reading reviews and complaints.</strong> Owner feedback written about the LCD-console, brushed-motor generation tells you little about the 2026 brushless machines. Check the date and the console type described before you weigh a complaint.</li>
           </ul>
           <p>

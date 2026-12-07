@@ -237,7 +237,7 @@ export default {
             representative, and that servicing other than the procedures in the manual should be performed by
             an authorised service representative only. That manual&rsquo;s limited warranty covers the frame
             for ten years and parts and labour for one year from purchase, for the original purchaser only,
-            with repairs pre-authorised by ICON (now iFIT). Many treadmill brands also offer longer cover on
+            with repairs pre-authorised by ICON (now iFIT). Many <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium" data-autolink>treadmill brands</a> also offer longer cover on
             the motor itself. If your machine is within any motor or parts warranty, call support before you
             open it; our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a>
             explains how motor, parts and labour cover differ.</li>
@@ -469,7 +469,7 @@ export default {
             through a current limiter that protects the board, so a controller that cuts power under heavy load
             may be doing its job because the motor or the deck is asking for too much. Second, the page warns
             that a controller swap often does not fix an underlying problem: a motor drawing excess current
-            against a worn deck can damage a new board too. If the motor and the board are both suspect, have
+            against a <a href="/treadmill-deck-replacement/" class="text-[#0F62FE] font-medium" data-autolink>worn deck</a> can damage a new board too. If the motor and the board are both suspect, have
             them tested together. Our
             <a href="/treadmill-turns-on-but-belt-wont-move/" class="text-[#0F62FE] font-medium">treadmill turns on but the belt won&rsquo;t move</a>
             guide works through the board side of the no-movement fault.

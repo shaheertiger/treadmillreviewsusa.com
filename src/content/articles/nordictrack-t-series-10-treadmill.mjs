@@ -165,7 +165,7 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The motor is sized for moderate use</h3>
           <p>
-            The reviewer called the motor sufficient for running, but not suited to marathon training, daily long
+            The reviewer called the motor sufficient for running, but not suited to <a href="/treadmill-marathon-training/" class="text-[#0F62FE] font-medium" data-autolink>marathon training</a>, daily long
             runs or several users sharing the machine. That matches NordicTrack&rsquo;s own signals: a 3.0 CHP
             rating, the lowest in its current touchscreen range, and a two-year motor warranty where the
             Commercial 1750 gets lifetime motor cover. It also called the plastic handrails less supportive than
@@ -470,7 +470,7 @@ export default {
             <li>The T Series 16 is within about $100 of it: the bigger screen and motor rating are worth that.</li>
             <li>You run most days or train for a marathon: look at the <a href="/nordictrack-commercial-1250-treadmill/" class="${link}">Commercial 1250</a>.</li>
             <li>You will never pay for a subscription: see <a href="/best-treadmills-without-subscriptions/" class="${link}">treadmills without subscriptions</a>.</li>
-            <li>You want decline or a 22-inch belt (Commercial 1250), or a lifetime motor warranty (Commercial 1750).</li>
+            <li>You want decline or a 22-inch belt (Commercial 1250), or a <a href="/best-treadmills-with-long-warranty/" class="text-[#0F62FE] font-medium" data-autolink>lifetime motor warranty</a> (Commercial 1750).</li>
           </ul>
           <p>
             For other brands at the same budget, our <a href="/treadmills-under-1500/" class="${link}">treadmills under $1,500</a>

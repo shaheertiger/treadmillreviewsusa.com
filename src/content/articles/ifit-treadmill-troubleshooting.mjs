@@ -50,7 +50,7 @@ export default {
             settings on the console, run a firmware update from Settings &gt; Maintenance, calibrate the
             incline from the same menu, and only then use the pinhole factory reset if the console still
             freezes or will not boot.</strong> If the console is dead rather than misbehaving, start with
-            the power switch: the current manuals say a tripped switch needs five minutes before you press it
+            the <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a>: the current manuals say a tripped switch needs five minutes before you press it
             back in.
           </p>
           <ul>
@@ -146,7 +146,7 @@ export default {
             <li>Use the back button (arrow) to leave the menu.</li>
           </ol>
           <p>
-            On the 2018 Freemotion console the same screen is called Network Setup, a green checkmark shows
+            On the 2018 <a href="/freemotion-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Freemotion</a> console the same screen is called Network Setup, a green checkmark shows
             Wi-Fi is on, the word CONNECTED appears at the top when it works, and the Forget button removes a
             saved network so you can enter it again.
           </p>
@@ -183,7 +183,7 @@ export default {
       id: 'stuck-updating',
       heading: 'Stuck on Loading, Retry or a Firmware Update',
       html: `          <p>
-            Searches such as &ldquo;iFIT treadmill keeps attempting update&rdquo; and &ldquo;stuck on retry
+            Searches such as &ldquo;<a href="/best-ifit-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>iFIT treadmill</a> keeps attempting update&rdquo; and &ldquo;stuck on retry
             screen&rdquo; describe a console that cannot finish downloading or installing its software.
             iFIT&rsquo;s manuals and help articles agree on how updates are meant to work, and that tells
             you what to leave alone.
@@ -281,7 +281,7 @@ export default {
       html: `          <p>
             <strong>The factory reset on a current iFIT touchscreen is a small button inside a pinhole on the
             side of the console, pressed with a bent paper clip while a second person switches the power
-            on.</strong> The ProForm Carbon Pro 9000 and NordicTrack Commercial 2950 manuals describe the
+            on.</strong> The ProForm Carbon Pro 9000 and <a href="/nordictrack-commercial-2950-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack Commercial 2950</a> manuals describe the
             same steps:
           </p>
           <ol>

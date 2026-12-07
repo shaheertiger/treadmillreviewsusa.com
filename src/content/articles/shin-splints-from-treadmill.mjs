@@ -190,7 +190,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Notice that hardly any of these are about the machine. A cheap treadmill and an
+            Notice that hardly any of these are about the machine. A <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>cheap treadmill</a> and an
             expensive one will produce the same shin splints if you go from nothing to six runs a
             week in a fortnight. The point of the list is that the treadmill gives you exact control
             over speed, grade and time, which means you can also use it to control load very
@@ -351,7 +351,7 @@ export default {
             low-impact work is encouraged. An elliptical is one of the options MedlinePlus names;
             our comparison of a
             <a href="/treadmill-vs-elliptical/" class="text-[#0F62FE] font-medium">treadmill versus an elliptical</a>
-            explains why the elliptical is lower-impact. A stationary bike or a pool session are
+            explains why the elliptical is lower-impact. A <a href="/best-exercise-bikes/" class="text-[#0F62FE] font-medium" data-autolink>stationary bike</a> or a pool session are
             other ways to hold on to fitness while the shin settles.
           </p>
           <p>

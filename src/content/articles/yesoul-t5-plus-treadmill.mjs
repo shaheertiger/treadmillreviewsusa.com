@@ -373,7 +373,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Bundles</h3>
           <p>
             Yesoul&rsquo;s store listed T5 Plus bundles on 7 December: with the T3S Plus treadmill for $2,099.98, with the
-            G1M Plus bike or the R1M Plus rower for $1,799.98, and with the G1M Max bike or J1M Plus recumbent bike for
+            G1M Plus bike or the R1M Plus rower for $1,799.98, and with the G1M Max bike or J1M Plus <a href="/best-recumbent-bikes/" class="text-[#0F62FE] font-medium" data-autolink>recumbent bike</a> for
             $1,899.98. The T5 Plus and T3S Plus pair costs $100 less than the two bought separately ($1,399.99 + $799.99).
             Bundles only make sense if you were going to buy the second machine anyway. For how this price compares with the
             market, see our <a href="/treadmills-under-1500/" class="text-[#0F62FE] font-medium">treadmills under $1,500</a>.
@@ -588,7 +588,7 @@ export default {
           </table></div>
           <p>
             Do not open the motor cover or electrics yourself: Yesoul&rsquo;s warranty is void after unauthorised repair or
-            disassembly. Our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul troubleshooting guide</a>
+            <a href="/how-to-disassemble-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>disassembly</a>. Our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul troubleshooting guide</a>
             covers the T3S Plus and walking-pad codes.
           </p>`,
     },

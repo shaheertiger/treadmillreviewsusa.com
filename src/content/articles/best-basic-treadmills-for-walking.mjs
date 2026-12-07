@@ -41,7 +41,7 @@ export default {
             that needs no subscription, for $699.99 on Amazon on 7 December 2026.</strong>
           </p>
           <ul>
-            <li><strong>Cheapest real treadmill:</strong> the XTERRA TRX1000, $367.99 on Amazon: a 2.25 HP motor, a 16 by 50-inch belt, a 250 lb rating, three manual incline positions and a lifetime frame warranty from XTERRA.</li>
+            <li><strong>Cheapest real treadmill:</strong> the <a href="/xterra-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>XTERRA</a> TRX1000, $367.99 on Amazon: a 2.25 HP motor, a 16 by 50-inch belt, a 250 lb rating, three manual incline positions and a lifetime frame warranty from XTERRA.</li>
             <li><strong>Simplest with power incline:</strong> the XTERRA TRX1200, $549.99 on XTERRA's own store ($636.17 on Amazon), with 10 levels of electronic incline and one-touch speed and incline keys.</li>
             <li><strong>Heavier walkers:</strong> the WELLFIT 15% Auto Incline Treadmill, rated for 500 lb with a 55 by 20-inch belt, $749.99.</li>
             <li><strong>Worth stretching for:</strong> the SOLE F50 at $899.99: a 2.0 HP brushless motor, a 20 by 55-inch deck, dial controls and a lifetime frame and motor warranty.</li>
@@ -380,7 +380,7 @@ export default {
       html: `          <p>
             Not tested hands-on; picked from listings, maker specifications and owner reviews. We searched Amazon for
             basic and walking treadmills on 7 December 2026, read the full listing details for about 15 candidates, and
-            checked the makers' own stores for XTERRA, Sunny Health & Fitness, Horizon and SOLE. WELLFIT figures come from its Amazon listings.
+            checked the makers' own stores for XTERRA, <a href="/sunny-health-fitness-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Sunny Health & Fitness</a>, Horizon and SOLE. WELLFIT figures come from its Amazon listings.
             A machine got a card only if it passed the five rules above, came from a named brand, and gave a belt size,
             a motor figure and a weight rating in its listing or on the maker's site.
           </p>
@@ -419,7 +419,7 @@ export default {
             are less forgiving of neglect. Three habits matter most.
           </p>
           <ul>
-            <li><strong>Lubricate on schedule.</strong> The Sunny SF-T7718's console shows a lubrication reminder every 188 miles, per its listing, and XTERRA sells its own treadmill lubricant ($11.99 on its store on 7 December). A dry belt makes the motor work harder and is a common cause of the belt slipping or the motor overheating. Follow your manual for the interval and the type of lubricant.</li>
+            <li><strong>Lubricate on schedule.</strong> The Sunny SF-T7718's console shows a lubrication reminder every 188 miles, per its listing, and XTERRA sells its own treadmill lubricant ($11.99 on its store on 7 December). A dry belt makes the motor work harder and is a common cause of the belt slipping or the <a href="/treadmill-overheating/" class="text-[#0F62FE] font-medium" data-autolink>motor overheating</a>. Follow your manual for the interval and the type of lubricant.</li>
             <li><strong>Keep the belt centered and tensioned.</strong> A walker tends to favor one side, which pulls the belt that way over time. Check it every few weeks and adjust as your manual describes.</li>
             <li><strong>Put it on a mat.</strong> A mat protects the floor, keeps dust out of the motor compartment and damps some of the vibration that carries to the room below. XTERRA lists a treadmill mat at $59.99, and Sunny sells one too.</li>
           </ul>
@@ -438,7 +438,7 @@ export default {
             A basic treadmill is the right buy for most people who walk. It is the wrong buy for three groups.
           </p>
           <ul>
-            <li><strong>Tall walkers and anyone who will jog.</strong> You need a 60-inch belt, and few machines under $800 have one. Our tall-walker guide starts at the Horizon T202 ($801.82 on Amazon on 7 December).</li>
+            <li><strong>Tall walkers and anyone who will jog.</strong> You need a 60-inch belt, and few machines under $800 have one. Our tall-walker guide starts at the <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon T202</a> ($801.82 on Amazon on 7 December).</li>
             <li><strong>Daily long walkers who want the machine to last a decade.</strong> Our main walking guide's view is that the $800 to $1,300 band is where walking treadmills "get genuinely good": a 60-inch deck, 12 to 15% incline and a heavier frame. The SOLE F63 and F65 sit there.</li>
             <li><strong>Steep incline walkers.</strong> If you want 15% or more every day, consider a dedicated incline trainer rather than asking a budget motor to lift you up a steep grade for an hour.</li>
           </ul>

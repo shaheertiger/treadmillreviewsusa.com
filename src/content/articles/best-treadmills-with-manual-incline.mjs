@@ -44,8 +44,8 @@ export default {
             <li><strong>Best overall:</strong> MERACH T16, $332.99, the best balance of grade, belt size, handrails and price, with controls on the handrails.</li>
             <li><strong>Best budget full treadmill:</strong> THERUN Manual Incline Treadmill, $208.99, 0 to 6% in three positions, 0.6 to 9 mph, a 43.3 by 16.5-inch running area and a 300 lb rating.</li>
             <li><strong>Longest belt:</strong> Sunny Health &amp; Fitness Smart Manual Incline Wi-Fi Treadmill, $599.99, a 16 by 50-inch belt and 9 mph, but only a gentle 4.7% at its top setting.</li>
-            <li><strong>Steepest manual incline:</strong> LONTEK 15%/32% Incline Walking Pad, $197.99, five manual levels from 0 to 32% with 51-inch handrails and a 350 lb rating.</li>
-            <li><strong>Cheapest under-desk option:</strong> UREVO Smart Walking Pad with 6% Manual Incline, $139.99, flat or 6% under a standing desk.</li>
+            <li><strong>Steepest manual incline:</strong> LONTEK 15%/<a href="/lontek-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>32% Incline Walking Pad</a>, $197.99, five manual levels from 0 to 32% with 51-inch handrails and a 350 lb rating.</li>
+            <li><strong>Cheapest under-desk option:</strong> UREVO <a href="/best-walking-pads-with-app/" class="text-[#0F62FE] font-medium" data-autolink>Smart Walking Pad</a> with 6% Manual Incline, $139.99, flat or 6% under a standing desk.</li>
           </ul>
           <p>
             The trade-off is simple: you cannot change the grade mid-walk, and most of these machines stop well short of
@@ -135,7 +135,7 @@ export default {
           </table></div>
           <p>
             The second table covers what the listings say about the drive, the fold and the warranty, the parts that
-            decide how a cheap treadmill copes over a few years.
+            decide how a <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>cheap treadmill</a> copes over a few years.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -301,7 +301,7 @@ export default {
           <ul>
             <li><strong>Belt length.</strong> The Sunny's 50-inch belt is the longest here and the only one long enough for an easy jog for most adults. The MERACH (43.5 in.), THERUN (43.3 in.) and ApexNexus (42 in.) suit walking and slow jogging. The LONTEK's 38.6-inch belt is a walking belt; its listing suggests its tall handrails for users 5 feet 7 inches and up, but a long stride on a short belt at a steep grade needs care.</li>
             <li><strong>Belt width.</strong> Most here are 15 to 16.5 inches wide. That is narrower than the 20 inches of a full-size home treadmill, and on an incline you will want to keep to the centre.</li>
-            <li><strong>Speed.</strong> Every pick except the UREVO lists a top speed between 7.5 and 9 mph; none is a running treadmill for fast runs.</li>
+            <li><strong>Speed.</strong> Every pick except the <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a> lists a top speed between 7.5 and 9 mph; none is a running treadmill for fast runs.</li>
             <li><strong>Handrails.</strong> On an incline, something to steady yourself on when stepping on and off matters. Every pick except the UREVO has a handlebar or side rails.</li>
           </ul>
           <p>

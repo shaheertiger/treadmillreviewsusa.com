@@ -46,8 +46,8 @@ export default {
             <li><strong>Amps:</strong> Sole, Peloton and Life Fitness all specify a 15-amp
             circuit (or "15 or more amps") for the home models we checked on 7 December 2026.</li>
             <li><strong>Dedicated:</strong> "only the treadmill plugged into the circuit" (Sole),
-            "a dedicated, grounded circuit" (Peloton), "dedicated 120 V / 15 A circuit" (Life
-            Fitness Run CX).</li>
+            "a dedicated, grounded circuit" (Peloton), "dedicated 120 V / 15 A circuit" (<a href="/life-fitness-run-cx-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Life
+            Fitness Run CX</a>).</li>
             <li><strong>Outlet type:</strong> a standard NEMA 5-15 grounded receptacle suits a
             treadmill with an ordinary three-prong plug. A plug with one blade turned sideways is a
             20-amp plug and needs a 20-amp outlet on a 20-amp circuit.</li>
@@ -253,7 +253,7 @@ export default {
       html: `          <p>
             Every treadmill carries a rating plate, usually near the power switch or on the motor
             hood, giving its voltage and current. Peloton prints the figures on its specs page:
-            120 Vac, 60 Hz, 12 A for the Tread Flex and 15 A for the Tread Vision and Tread+
+            120 Vac, 60 Hz, 12 A for the <a href="/peloton-tread/" class="text-[#0F62FE] font-medium" data-autolink>Tread Flex</a> and 15 A for the Tread Vision and Tread+
             Vision. That is the maximum the machine is rated to draw, not what it draws during an
             easy walk; actual draw rises with speed, incline, user weight and belt friction.
           </p>
@@ -339,7 +339,7 @@ export default {
             Treadmill makers are open about the friction. Horizon lists its 7.0, 7.4 and 7.8 AT as
             "not compatible w/ GFCI outlets". Sole's manuals say "Avoid AFCI/GFCI circuit
             breakers if possible", explaining that the drive's inrush current can trip them and
-            that "this is an issue that affects all treadmill brands", then add that "new laws in
+            that "this is an issue that affects all <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium" data-autolink>treadmill brands</a>", then add that "new laws in
             your area may require these breakers." Sole names Eaton (Cutler Hammer series),
             Leviton (Smart lock pro) and Schneider Electric (Canadian Home series) as AFCI/GFCI
             brands that did not trip in its own trials when the treadmill was alone on the circuit.
@@ -502,7 +502,7 @@ export default {
           </p>
           <p>
             At the other extreme, motorless curved treadmills need no outlet at all. Assault
-            Fitness describes the AssaultRunner Pro as using "no electricity", with the display
+            Fitness describes the <a href="/assaultrunner-pro-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>AssaultRunner Pro</a> as using "no electricity", with the display
             running on four AA batteries. If your space has no workable outlet and adding one is
             impractical, that is a genuine alternative; our
             <a href="/curved-treadmill-guide/" class="text-[#0F62FE] font-medium">curved treadmill guide</a>

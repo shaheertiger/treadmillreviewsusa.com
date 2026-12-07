@@ -137,7 +137,7 @@ export default {
           <p>
             The 2024 Adult Compendium of Physical Activities, the reference table researchers use
             to assign energy costs to activities, reflects the same overlap. It lists "jogging,
-            2.6 to 3.7 mph" as a separate, very light entry (3.3 METs) and starts its "running"
+            2.6 to 3.7 mph" as a separate, very light entry (3.3 <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>METs</a>) and starts its "running"
             entries at 4 to 4.2 mph (13 minutes per mile). In other words, even the reference book
             treats a 4 mph trot as running for energy purposes.
           </p>
@@ -198,7 +198,7 @@ export default {
           </p>
           <p>
             Heart rate is a third option if you wear a chest strap. It is more precise than the
-            grip sensors on most consoles, but formula-based maximums can be well off for an
+            <a href="/treadmill-heart-rate-not-working/" class="text-[#0F62FE] font-medium" data-autolink>grip sensors</a> on most consoles, but formula-based maximums can be well off for an
             individual. Our guide to
             <a href="/treadmill-heart-rate-zones/" class="text-[#0F62FE] font-medium">treadmill heart rate zones</a>
             explains how far to trust the numbers.

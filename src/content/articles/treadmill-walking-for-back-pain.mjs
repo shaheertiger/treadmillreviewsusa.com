@@ -148,7 +148,7 @@ export default {
             <li><strong>MedlinePlus, US National Library of Medicine (reviewed June 2026).</strong>
             For acute low back pain: reduce activity only for the first couple of days, then slowly
             return to usual activities. After 2 to 3 weeks, gradually start exercising again,
-            beginning with light aerobic activity; walking, a stationary bike and swimming are
+            beginning with light aerobic activity; walking, a <a href="/best-exercise-bikes/" class="text-[#0F62FE] font-medium" data-autolink>stationary bike</a> and swimming are
             the examples given. It also states plainly that bed rest is not recommended.</li>
             <li><strong>World Health Organization (fact sheet, 2023).</strong> Lists being
             physically active first among the ways to reduce symptoms and help prevent further
@@ -193,7 +193,7 @@ export default {
             <li><strong>Hills only when you want them.</strong> The incline stays at whatever you
             set, so you can keep the deck flat while your back settles.</li>
             <li><strong>Walking breaks during the working day.</strong> If long periods of sitting
-            aggravate your back, a treadmill or walking pad at home makes a five-minute walk every
+            aggravate your back, a treadmill or <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> at home makes a five-minute walk every
             hour realistic. MedlinePlus’s own advice for long drives is to stop and walk around
             every hour.</li>
           </ul>
@@ -370,8 +370,8 @@ export default {
           <ul>
             <li><strong>Short and often.</strong> Five minutes of easy walking every hour or so
             breaks up sitting without needing a change of clothes.</li>
-            <li><strong>Slow is fine.</strong> Walking breaks do not need to be brisk. If you walk
-            while you work at a desk, keep it slow enough that you can type and still walk with a
+            <li><strong>Slow is fine.</strong> Walking breaks do not need to be brisk. If you <a href="/treadmill-desk-guide/" class="text-[#0F62FE] font-medium" data-autolink>walk
+            while you work</a> at a desk, keep it slow enough that you can type and still walk with a
             normal posture.</li>
             <li><strong>Set the desk height properly.</strong> Hunching over a laptop on a desk that
             is too low while walking cancels out much of the point. Our guide to

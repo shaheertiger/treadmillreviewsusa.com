@@ -54,7 +54,7 @@ export default {
             minutes a week of moderate activity. That is about 22 minutes every day, or 30 minutes
             on five days; up to 300 minutes a week (about 43 minutes a day) brings more benefit.</li>
             <li><strong>What counts as moderate on a pad:</strong> in the CADENCE-Adults treadmill
-            study, walking on the flat reached moderate intensity (3 METs) on average at 2.5 mph,
+            study, walking on the flat reached moderate intensity (3 <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>METs</a>) on average at 2.5 mph,
             or about 100 steps a minute. At 1.5 to 2 mph it was light activity.</li>
             <li><strong>For desk walking:</strong> start with 30 to 60 minutes spread across the
             day in 15 to 30 minute blocks, and add time week by week as your feet, legs and
@@ -127,7 +127,7 @@ export default {
             The two US references most people mean when they talk about "how much exercise" are the
             <em>Physical Activity Guidelines for Americans</em>, published by the Department of
             Health and Human Services, and the American Heart Association's recommendations, which
-            follow them. Neither mentions walking pads, but both apply directly.
+            follow them. Neither mentions <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pads</a>, but both apply directly.
           </p>
           <ul>
             <li><strong>Minutes per week:</strong> the AHA's recommendation for adults, read on
@@ -220,7 +220,7 @@ export default {
           <p>
             <strong>Energy use.</strong> The best-known study comes from James Levine and Jennifer
             Miller at the Mayo Clinic, published in the <em>British Journal of Sports Medicine</em>
-            in 2007. Fifteen sedentary office workers with obesity used a treadmill desk at a speed
+            in 2007. Fifteen sedentary office workers with obesity used a <a href="/treadmill-desk-guide/" class="text-[#0F62FE] font-medium" data-autolink>treadmill desk</a> at a speed
             they chose themselves, which averaged 1.1 mph. Their energy use was 72 kcal an hour
             sitting at work and 191 kcal an hour walking and working, an increase of 119 kcal an
             hour. The authors calculated that replacing 2 to 3 hours a day of seated computer time

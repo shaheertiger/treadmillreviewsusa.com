@@ -87,7 +87,7 @@ export default {
             under it on the next walk.</li>
           </ul>
           <p>
-            Makers draw the link between dirt and wear directly. KingSmith, which makes WalkingPad,
+            Makers draw the link between dirt and wear directly. <a href="/kingsmith-walkingpad/" class="text-[#0F62FE] font-medium" data-autolink>KingSmith</a>, which makes WalkingPad,
             describes most treadmill breakdowns as building up slowly "from skipped lubrication, dust
             buildup, or a belt that's drifted out of alignment", and calls dust the motor's "biggest
             enemy" in its maintenance guide. UREVO's own walking pad care guide warns that dust, dirt
@@ -126,7 +126,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            UREVO's care guide recommends microfiber because it picks up "dust, dirt, and sweat
+            <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a>'s care guide recommends microfiber because it picks up "dust, dirt, and sweat
             without damaging the surface", and suggests mild detergents or a diluted vinegar-and-water
             mixture for basic cleaning while avoiding harsh chemicals. If your manual names a
             different cleaner, the manual wins. If you want ready-made options, our round-up of the
@@ -330,7 +330,7 @@ export default {
             just wrapped in hair.</li>
             <li><strong>Underside and feet.</strong> Tip the pad onto its side if your manual allows
             it, or lift one end with help, and vacuum the underside and the rubber feet. Dirt under
-            the feet can make a pad rock, which is a common source of knocking noise.</li>
+            the feet can make a pad rock, which is a common source of <a href="/treadmill-thumping-noise/" class="text-[#0F62FE] font-medium" data-autolink>knocking noise</a>.</li>
             <li><strong>Power cord and plug.</strong> Unplugged, wipe the cord with a dry cloth and
             check it along its length for nicks, kinks or flattened sections where a chair wheel or
             the pad itself has rolled over it. A damaged cord is a reason to stop using the pad and
@@ -519,7 +519,7 @@ export default {
           </p>
           <p>
             Stop and contact the seller or brand, rather than cleaning and carrying on, if you notice
-            a burning smell, scorch marks, a damaged cord, a deck that looks worn through, or a pad
+            a <a href="/treadmill-burning-smell/" class="text-[#0F62FE] font-medium" data-autolink>burning smell</a>, scorch marks, a damaged cord, a deck that looks worn through, or a pad
             that cuts out repeatedly. KingSmith's guide lists a burning smell and a belt that keeps
             slipping after you have checked tension and lubrication among the signs to call in a
             professional. On a pad still under warranty, describe what you found and what cleaning

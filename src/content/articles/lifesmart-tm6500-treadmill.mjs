@@ -245,7 +245,7 @@ export default {
             Read across the rows and the TM6500&rsquo;s position is clear. <strong>It is a TM5000 with a bigger screen and a
             higher rating, sold at Costco</strong>. It is a long way up from the TM4500 and TM4000C, which have LED consoles
             and smaller motors. And its true rival is Costco&rsquo;s other big-screen LifeSmart, the TM22X, which has the same
-            screen size and capacity, a larger 4.5 HP motor and a two-inch-wider belt, but a 12% incline and no decline on its
+            screen size and capacity, a larger 4.5 HP motor and a two-inch-wider belt, but a <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% incline</a> and no decline on its
             listing. Every model in the table carries the same one-year warranty, so the choice comes down to screen, deck
             width, decline and where you prefer to buy.
           </p>`,
@@ -272,7 +272,7 @@ export default {
             TM5000, its nearest relative, was $1,699 on Amazon that day.</li>
           </ul>
           <p>
-            What stays the same: a 20 by 60-inch belt, 14 mph, the -3% decline (if Costco&rsquo;s 10% figure is the right one),
+            What stays the same: a 20 by <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch belt</a>, 14 mph, the -3% decline (if Costco&rsquo;s 10% figure is the right one),
             the PowerTouch fold and the one-year warranty. If you liked the TM4500 for its deck and speed and do not want a
             touchscreen, the TM4000C at $1,199 is the closer match. If you want the screen, the TM6500 is the Costco way to
             get it.
@@ -297,7 +297,7 @@ export default {
             <li><strong>Casting</strong> means you show what is on your own phone or tablet on the 22-inch screen. That is
             how you would watch a streaming service or a class app on it: through your device, not a built-in app store.</li>
             <li><strong>No named subscription.</strong> Costco&rsquo;s listing does not tie the TM6500 to a paid class
-            platform the way NordicTrack ties its screens to iFIT. That keeps running costs down, but it also means there is no
+            platform the way NordicTrack ties its screens to <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium" data-autolink>iFIT</a>. That keeps running costs down, but it also means there is no
             built-in automatic control of speed and incline by a class.</li>
           </ul>
           <p>
@@ -309,7 +309,7 @@ export default {
             ${A('/best-treadmills-with-screens/', 'best treadmills with screens')}.
           </p>
           <p>
-            Costco&rsquo;s description and retailer copies of it also list 30 built-in programs, a cooling fan and a heart-rate
+            Costco&rsquo;s description and retailer copies of it also list 30 built-in programs, a <a href="/best-treadmills-with-fan/" class="text-[#0F62FE] font-medium" data-autolink>cooling fan</a> and a heart-rate
             monitor. The listing does not name the programs or say whether heart rate is read through hand grips or a
             strap, so we do not either.
           </p>`,
@@ -482,7 +482,7 @@ export default {
             <li>You do not need a big screen: the TM4000C at $1,199 has the same deck and speed with an LED console
             instead of a touchscreen.</li>
             <li>You are not a Costco member: the TM5000 on Amazon is the nearest LifeSmart.</li>
-            <li>You want a wider deck: Costco&rsquo;s TM22X has a 22-inch belt and a 4.5 HP motor, though no listed decline.</li>
+            <li>You want a wider deck: Costco&rsquo;s TM22X has a <a href="/best-wide-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>22-inch belt</a> and a 4.5 HP motor, though no listed decline.</li>
             <li>You need a rating above 325 lb.</li>
           </ul>
           <p>

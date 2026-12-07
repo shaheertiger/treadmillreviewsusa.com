@@ -91,7 +91,7 @@ export default {
             to the maximum on many home machines. Six degrees is about 10.5%, and three degrees about
             5.2%. So the study's steepest uphill condition is roughly what you are doing when you
             run a 15% incline walk, and its middle condition is close to the 10 to 12% many people
-            use for steep walking workouts.
+            use for steep <a href="/treadmill-walking-workouts/" class="text-[#0F62FE] font-medium" data-autolink>walking workouts</a>.
           </p>
           <p>
             A second group, at the Georgia Institute of Technology, measured walking on a ramp at
@@ -493,7 +493,7 @@ export default {
           <p>
             <strong>Fluids and conditions.</strong> Both the NHS and MedlinePlus list dehydration as
             a cause of cramps, and the NHS notes exercise cramps can be worse in hot or humid
-            weather. A warm, stuffy room with the treadmill fan off is a common setting for
+            weather. A warm, stuffy room with the <a href="/best-treadmill-fans/" class="text-[#0F62FE] font-medium" data-autolink>treadmill fan</a> off is a common setting for
             calf cramps. Drink before and during longer sessions and ventilate the room.
           </p>`,
     },

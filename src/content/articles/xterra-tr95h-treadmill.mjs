@@ -196,7 +196,7 @@ export default {
           <p>
             The split is the TR95H&rsquo;s central idea. Climbing mode caps speed at 3.7 mph, a brisk walk, so the steep
             end of the range can only be walked, never run. That suits hikers training for elevation and anyone who wants
-            a hard workout at walking pace; it rules out running hill repeats at the top of the range. Running mode gives
+            a hard workout at walking pace; it rules out running <a href="/treadmill-hill-workout/" class="text-[#0F62FE] font-medium" data-autolink>hill repeats</a> at the top of the range. Running mode gives
             the full 7.5 mph, but only on the lower 15 levels. The manual says you can switch from one mode to the
             other&rsquo;s quick start at any time.
           </p>
@@ -235,7 +235,7 @@ export default {
             The desktop is what makes the TR95H different from every other XTERRA, and from most climbing treadmills.
             XTERRA&rsquo;s product video shows it fixed above the console, holding a tablet while the user walks, and
             notes that the desk supports a tablet or laptop, neither of which is included. The spec list adds dual cup
-            holders, a phone and tablet holder and a USB charging port at the bottom left of the console.
+            holders, a phone and tablet holder and a <a href="/best-treadmills-with-usb-charging/" class="text-[#0F62FE] font-medium" data-autolink>USB charging port</a> at the bottom left of the console.
           </p>
           <p>
             The manual is clear about when to use it. Its safety list says not to operate a tablet or laptop while

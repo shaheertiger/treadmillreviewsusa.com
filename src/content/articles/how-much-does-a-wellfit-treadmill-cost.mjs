@@ -71,7 +71,7 @@ export default {
       id: 'price-table',
       heading: 'WELLFIT Treadmill Prices by Model (WELLFIT Store, 7 Dec 2026)',
       html: `          <p>
-            The table lists every treadmill and walking pad in WELLFIT’s US store on 7 December 2026, cheapest first, with
+            The table lists every treadmill and <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> in WELLFIT’s US store on 7 December 2026, cheapest first, with
             the sale price, the crossed-out “regular” price and the headline figures WELLFIT gives for each model on its
             product and model-comparison pages. Prices are before tax and before any code at checkout. Every machine
             listed was in stock except two TM037 Pink colours.
@@ -105,7 +105,7 @@ export default {
             $449.99 with near-identical figures (15% incline, 400 lb, 8.7 or 8.8 mph). Nothing on either page explains the
             $20 difference, so compare the two pages yourself before paying more. Second, the Bosch-motor TM037
             Pro costs only $10 more than the standard TM037 Pro; WELLFIT’s pages name the Bosch motor as the difference but
-            give no continuous horsepower for either, so the $10 buys a named motor maker rather than a stated power figure.
+            give no <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium" data-autolink>continuous horsepower</a> for either, so the $10 buys a named motor maker rather than a stated power figure.
           </p>
           <p>
             WELLFIT’s own figures are claims, not measurements. Our ${A('/wellfit-tm037-treadmill/', 'WELLFIT TM037 review')}
@@ -342,7 +342,7 @@ export default {
       id: 'parts',
       heading: 'What WELLFIT Parts and Accessories Cost',
       html: `          <p>
-            A cheap treadmill is often let down by a small part first. WELLFIT’s store priced these on 7 December 2026:
+            A <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>cheap treadmill</a> is often let down by a small part first. WELLFIT’s store priced these on 7 December 2026:
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Part or accessory</th><th class="${th}">WELLFIT store</th><th class="${th}">Notes</th></tr></thead>

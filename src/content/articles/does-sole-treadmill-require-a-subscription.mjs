@@ -50,7 +50,7 @@ export default {
             has more than 3,000 guided workouts. Its Google Play listing, published by Dyaco
             International, is free to install but does carry Google’s “In-app purchases” label,
             without saying what they are.</li>
-            <li><strong>Touchscreen models</strong> (F80, F83, F85, F89, TT8): Wi-Fi, streaming and,
+            <li><strong>Touchscreen models</strong> (F80, F83, <a href="/sole-f85-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F85</a>, F89, TT8): Wi-Fi, streaming and,
             on most, screen mirroring, with nothing on Sole’s pages locking a treadmill function
             behind a membership.</li>
             <li><strong>Third-party apps</strong> such as Zwift and Kinomap: optional, sold by
@@ -102,7 +102,7 @@ export default {
             the cheapest and most expensive machines carry the same “No Monthly Subscription”
             line. What you pay more for is hardware — motor, deck width, user weight, screen —
             not access. Second, the screen is the real dividing line. The F50, F63 and F65 have
-            LED consoles and expect you to bring your own phone or tablet; the F80 and above put a
+            LED consoles and expect you to bring your own phone or tablet; the <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F80</a> and above put a
             Wi-Fi touchscreen in front of you. Our
             <a href="/how-much-does-a-sole-treadmill-cost/" class="text-[#0F62FE] font-medium">Sole treadmill price guide</a>
             sets the full price ladder out with warranty terms.
@@ -360,7 +360,7 @@ export default {
           <p>
             The second thing the table shows is where your money goes. The gap between the F63
             and the F89 is $1,600 on Sole’s sale prices, and all of it buys hardware: a
-            3.75 HP motor rather than 3.0 HP, a 22-inch deck rather than 20 inches,
+            3.75 HP motor rather than 3.0 HP, a <a href="/best-wide-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>22-inch deck</a> rather than 20 inches,
             a 375 lb rating rather than 325 lb, and a 24-inch touchscreen rather than an LED
             console, per Sole’s pages. None of it buys access you would otherwise rent.
           </p>`,
@@ -445,7 +445,7 @@ export default {
             F85 and F89 run streaming apps without naming them. If one service is the reason you
             want a touchscreen, get confirmation for that model.</li>
             <li><strong>Check third-party compatibility on the app’s side.</strong> Sole says
-            Kinomap works with “compatible” Sole treadmills without listing them. Look up your
+            Kinomap works with “compatible” <a href="/sole-fitness/" class="text-[#0F62FE] font-medium" data-autolink>Sole treadmills</a> without listing them. Look up your
             model in the app’s own compatibility list before paying for a membership.</li>
             <li><strong>Price the optional apps on their own sites.</strong> Zwift and Kinomap set
             their own prices and trial terms. Zwift’s monthly trial, for example, needs a payment

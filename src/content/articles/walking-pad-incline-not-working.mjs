@@ -96,7 +96,7 @@ export default {
             <li><strong>Powered (auto) incline.</strong> A lift motor under the front of the deck raises it while you walk. You
             change it with incline buttons on the console, the remote or an app. This is the only kind with a motor,
             a position sensor and a calibration routine, and so the only kind with incline error codes.</li>
-            <li><strong>Manual incline.</strong> Fold-out feet or brackets prop the front up. The WELLFIT TM037 manual, for
+            <li><strong>Manual incline.</strong> Fold-out feet or brackets prop the front up. The <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT TM037</a> manual, for
             example, tells you to turn the &ldquo;Foldable Incline Pads&rdquo; until they reach the stopper, then unscrew the
             middle footpad until it reaches the ground for extra support, and to repeat on the other side. You set it
             before you walk, with the pad off.</li>
@@ -199,7 +199,7 @@ export default {
           <p>A clean restart, done properly:</p>
           <ol>
             <li>Stop the belt and step off.</li>
-            <li>Remove the safety key and switch off at the pad&rsquo;s own power switch (on the TM037 Pro it is on the right side).</li>
+            <li>Remove the safety key and switch off at the pad&rsquo;s own <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> (on the TM037 Pro it is on the right side).</li>
             <li>Unplug the cord from the wall and wait about a minute.</li>
             <li>Plug straight into a grounded wall outlet, not a power strip or extension lead. The TM037 Pro safety section asks for a properly grounded outlet, and the UREVO troubleshooting tables list &ldquo;power supply interrupted&rdquo; as a cause of a pad that will not work at all.</li>
             <li>Switch on, refit the key, start the belt with nobody on the deck and press incline up once.</li>
@@ -313,7 +313,7 @@ export default {
           <p>
             UREVO&rsquo;s FAQ, in its general check for a pad that is not working, also says to inspect the running belt for
             obstruction or jamming, and both UREVO manuals list foreign objects in moving parts as a cause of
-            over-current errors. If you hear the lift motor hum or click but nothing moves, stop pressing the button.
+            over-current errors. If you hear the lift <a href="/treadmill-humming-noise/" class="text-[#0F62FE] font-medium" data-autolink>motor hum</a> or click but nothing moves, stop pressing the button.
             Repeatedly driving a stalled motor is how a minor jam becomes a burnt-out motor.
           </p>`,
     },
@@ -351,7 +351,7 @@ export default {
             <li>No sound at all from the front of the pad when you press incline, with a working, paired remote and the belt running.</li>
             <li>An incline error that returns straight after a restart and a calibration (E09 on the TM037 Pro, for example).</li>
             <li>A grinding, clicking or labouring noise from the front while the deck moves unevenly or stops.</li>
-            <li>Any burning smell. UREVO&rsquo;s FAQ says a burning smell may mean the motor needs replacing and to contact them; stop using the pad until you have.</li>
+            <li>Any <a href="/treadmill-burning-smell/" class="text-[#0F62FE] font-medium" data-autolink>burning smell</a>. UREVO&rsquo;s FAQ says a burning smell may mean the motor needs replacing and to contact them; stop using the pad until you have.</li>
           </ul>
           <p>
             The WELLFIT manual&rsquo;s fix for E09 is to check the VR cable, then replace the incline motor if movement is

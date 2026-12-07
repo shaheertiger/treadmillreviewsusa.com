@@ -463,7 +463,7 @@ export default {
           <ul>
             <li><strong>It describes an average person.</strong> The equations predict typical
             oxygen cost per kilogram. Running economy varies widely between individuals, and
-            heavier runners, beginners and people with long or short strides will sit above or
+            <a href="/best-treadmills-for-heavy-runners/" class="text-[#0F62FE] font-medium" data-autolink>heavier runners</a>, beginners and people with long or short strides will sit above or
             below the estimate.</li>
             <li><strong>It assumes no handrails.</strong> Holding or leaning on the rails takes
             weight off the legs while the console still shows the full grade. Every cell on this

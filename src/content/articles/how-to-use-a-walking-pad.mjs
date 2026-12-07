@@ -53,7 +53,7 @@ export default {
           </p>
           <ul>
             <li><strong>Starting speed:</strong> the pad's minimum, which is about 0.5 to 0.6 mph
-            on most current models (WalkingPad says the A1 Pro starts at 0.5 mph; UREVO lists 0.6
+            on most current models (WalkingPad says the <a href="/walkingpad-a1-pro-review/" class="text-[#0F62FE] font-medium" data-autolink>A1 Pro</a> starts at 0.5 mph; UREVO lists 0.6
             mph minimums across its pads).</li>
             <li><strong>Working speed:</strong> about 1 to 2 mph if you are typing or reading; 2.5
             to 4 mph for a walk on its own. The CDC counts walking at 2.5 mph or faster as
@@ -102,7 +102,7 @@ export default {
             rocker switch near the cord. The magnetic safety key sits on the console or deck, and
             its clip goes on your waistband (more on this below).</li>
             <li><strong>Check which mode you are in.</strong> Many pads have a manual mode and an
-            automatic mode. Start in manual. On WalkingPad models, "M" means manual speed and "A"
+            automatic mode. Start in manual. On <a href="/kingsmith-walkingpad/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad models</a>, "M" means manual speed and "A"
             means automatic speed; you switch between them on the remote.</li>
             <li><strong>Start the belt, then step on.</strong> Stand with a foot on each side rail
             if your pad has them, press start, and step on once the belt is moving at its slowest
@@ -387,7 +387,7 @@ export default {
       heading: 'How to Use the Incline on a Walking Pad',
       html: `          <p>
             Many walking pads are flat. Those that tilt do it in one of three ways, and you use each
-            differently. WalkingPad's own FAQ draws the main line: automatic incline uses a motor
+            differently. WalkingPad's own FAQ draws the main line: <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>automatic incline</a> uses a motor
             you control from the remote or panel, while manual incline means setting the deck
             position by hand.
           </p>
@@ -410,7 +410,7 @@ export default {
             a pad that tops out at 4 mph. The ACSM walking equation, the standard formula for the
             oxygen cost of walking, puts numbers on it. The figures below are estimates for an
             average adult from that equation, not measurements; the CDC puts moderate intensity at
-            3 to 5.9 METs and vigorous at 6 or more.
+            3 to 5.9 <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>METs</a> and vigorous at 6 or more.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

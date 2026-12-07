@@ -127,7 +127,7 @@ export default {
             So neither seller is always cheaper. The CyberPad for Office was about $21 cheaper on Amazon, the FoldiMix-style
             desk treadmill about $45 cheaper on UREVO’s store, and the Strol 2E Pro sat within a few dollars either way
             depending on the listing. UREVO’s store advertised a 30-day price match guarantee on 27 November, which may
-            close the gap if you prefer to buy direct; read its terms first. On 4 December 2026 a Goplus flat walking pad listed at $139.99 on Amazon against $132.99 for UREVO’s Smart Walking Pad, as our <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">Goplus treadmill cost</a> guide compares.
+            close the gap if you prefer to buy direct; read its terms first. On 4 December 2026 a Goplus flat walking pad listed at $139.99 on Amazon against $132.99 for UREVO’s <a href="/best-walking-pads-with-app/" class="text-[#0F62FE] font-medium" data-autolink>Smart Walking Pad</a>, as our <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">Goplus treadmill cost</a> guide compares.
           </p>
           <p>
             One warning about Amazon listings. Our walking-pad pages have found UREVO listings whose title names one model

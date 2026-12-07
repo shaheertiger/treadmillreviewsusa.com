@@ -275,11 +275,11 @@ export default {
       heading: 'Does the ProForm Carbon Pro 9000 Have Decline?',
       html: `          <p>
             <strong>No. The current Carbon Pro 9000 inclines from 0 to 12% and does not decline, and neither does
-            the Carbon TLS.</strong> Both Amazon listings, read on 7 December 2026, give 0 to 12% incline, and
+            the Carbon TLS.</strong> Both Amazon listings, read on 7 December 2026, give 0 to <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% incline</a>, and
             ProForm’s own figures recorded in our reviews say the same.
           </p>
           <p>
-            The confusion comes from the name. An older ProForm treadmill sold as the Pro 9000, with a 22-inch
+            The confusion comes from the name. An <a href="/old-proform-treadmill-problems/" class="text-[#0F62FE] font-medium" data-autolink>older ProForm treadmill</a> sold as the Pro 9000, with a 22-inch
             screen, did decline, to -3%, and its reviews are still widely read. On 7 December 2026 Amazon still
             carried a listing titled "ProForm Pro 9000" with a 22-inch touchscreen. If a listing mentions decline
             or a 22-inch screen, it describes that older machine, not the current Carbon Pro 9000 (model

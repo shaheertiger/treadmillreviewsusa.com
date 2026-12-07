@@ -54,7 +54,7 @@ export default {
             <li><strong>Best overall:</strong> BCAN BT4 Soft Land Pro, $299.99, 500 lb, adjustable bungee tension and a handle included.</li>
             <li><strong>Best premium:</strong> bellicon 44-inch with screw-on legs, $749.00, listed "up to 440 lbs" when ordered with the bungee strength for that weight.</li>
             <li><strong>Highest rating:</strong> BCAN BT2 48-inch, $149.99, 550 lb, the highest stated rating on this page.</li>
-            <li><strong>Biggest frame on a budget:</strong> ANCHEER 50-inch hexagonal rebounder, $113.05, 500 lb, non-folding frame and a T-bar that adjusts from 45 to 52 inches.</li>
+            <li><strong>Biggest frame on a budget:</strong> <a href="/ancheer-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>ANCHEER</a> 50-inch hexagonal rebounder, $113.05, 500 lb, non-folding frame and a T-bar that adjusts from 45 to 52 inches.</li>
             <li><strong>Best spring option:</strong> MXL Maximus Pro Spring Folding Rebounder, $299.99, 310 lb, with a handle; or, from its maker, the Cellerciser at 400 lb.</li>
           </ul>
           <p>
@@ -194,7 +194,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">1. Leave a margin</h3>
           <p>
             Bouncing loads the frame repeatedly, many times a session, and every landing pushes harder than standing
-            still. A rating that exactly matches your weight leaves nothing for a heavier landing, a weighted vest or
+            still. A rating that exactly matches your weight leaves nothing for a heavier landing, a <a href="/best-weighted-vests-for-walking/" class="text-[#0F62FE] font-medium" data-autolink>weighted vest</a> or
             a heavier household member. A practical rule many buyers use is to choose a rating at least 50 lb above
             the heaviest user; at 260 lb that points to 310 lb or more, at 300 lb to 350 lb or more. That is general
             guidance, not a maker figure; follow any margin your maker's manual sets.
@@ -300,7 +300,7 @@ export default {
             PRO from JumpSport's own store, rated 425 lb with a handle bar made for it. The same height arithmetic
             applies to treadmills, and our
             <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">treadmills for tall walkers</a>
-            guide covers deck length if you are choosing between the two.
+            guide covers <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium" data-autolink>deck length</a> if you are choosing between the two.
           </p>`,
     },
     {

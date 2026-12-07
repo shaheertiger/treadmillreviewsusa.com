@@ -40,11 +40,11 @@ export default {
             two or three tiers.
           </p>
           <ul>
-            <li><strong>Walking pads:</strong> 220 lb (WalkingPad C2) to 265 lb (UREVO, Goplus 2-in-1, XTERRA WalkSlim), with a few heavy-duty pads rated 400 lb (LifeSpan TX6, Merach W60, Cursor Fitness).</li>
+            <li><strong>Walking pads:</strong> 220 lb (WalkingPad C2) to 265 lb (UREVO, <a href="/goplus-2-in-1-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Goplus 2-in-1</a>, XTERRA WalkSlim), with a few heavy-duty pads rated 400 lb (LifeSpan TX6, Merach W60, Cursor Fitness).</li>
             <li><strong>Budget and compact folders:</strong> 250 to 300 lb (XTERRA TRX series, Sunny, Merach T12, Schwinn SFT4.1).</li>
             <li><strong>Mid-range home treadmills:</strong> 300 to 350 lb (Sole F50 to F85, Horizon T101 to 7.4 AT, Bowflex T6 and T9, Life Fitness T3 and F3).</li>
-            <li><strong>Top of the home range:</strong> 375 to 400 lb (Sole F89 and TT8, Bowflex T16, Horizon 7.8 AT).</li>
-            <li><strong>Commercial:</strong> 400 lb (Life Fitness Club Series and Integrity+) to 500 lb (True Stryker).</li>
+            <li><strong>Top of the home range:</strong> 375 to 400 lb (Sole F89 and TT8, Bowflex T16, <a href="/horizon-7-8-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.8 AT</a>).</li>
+            <li><strong>Commercial:</strong> 400 lb (<a href="/life-fitness-club-series-plus-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Life Fitness Club Series</a> and Integrity+) to 500 lb (True Stryker).</li>
           </ul>
           <p>
             Pick from a brand's list using the margin rule in our
@@ -435,7 +435,7 @@ export default {
             the better buy, and 375 lb gives more headroom still.
           </p>
           <p>
-            "Should you buy a treadmill rated 50 lb over your body weight?" is the same question
+            "<a href="/should-i-buy-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Should you buy a treadmill</a> rated 50 lb over your body weight?" is the same question
             from the other end. Fifty pounds is the floor for walking, not a target for running.
             If you share the machine, use the heaviest regular user's weight. If you walk with a
             weighted vest or rucksack, count it; the deck carries everything on you. And if you

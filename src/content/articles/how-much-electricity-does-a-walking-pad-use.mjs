@@ -139,7 +139,7 @@ export default {
           <p>
             Over a year, an hour a day at 180 W is about 65 kWh and about $12. For comparison, the cheapest walking
             pads on Amazon on 7 December 2026 were listed at around $76 to $110, and branded models such as the
-            WalkingPad P1 at $349.00 and the WalkingPad C2 at $399.00 (Amazon, 7 Dec 2026). The pad will usually
+            WalkingPad P1 at $349.00 and the <a href="/walkingpad-c2-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad C2</a> at $399.00 (Amazon, 7 Dec 2026). The pad will usually
             wear out long before its electricity has cost as much as the machine did; our guide to
             <a href="/how-long-do-walking-pads-last/" class="text-[#0F62FE] font-medium">how long walking pads last</a>
             covers that side of the running cost.
@@ -214,7 +214,7 @@ export default {
             produces. A standard US household outlet on a 15-amp, 120-volt circuit can deliver at most about 1,800
             watts. A walking pad that genuinely drew 2,237 W (3 HP) would trip that breaker within moments, yet
             these pads plug into ordinary wall outlets and run all day. The horsepower figures are peak motor
-            ratings, the most the motor can produce briefly, and in the UREVO case the page says so plainly with
+            ratings, the most the motor can produce briefly, and in the <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a> case the page says so plainly with
             "maximum horsepower." The C2 is a good illustration of how loose the numbers are: the same pad is
             described as 3 HP on WalkingPad's own site and 2.0 HP on its Amazon listing.
           </p>
@@ -263,7 +263,7 @@ export default {
             figure, not tighter.</li>
           </ul>
           <p>
-            Motor type has a smaller effect than these. Brushless DC motors, which many newer pads use, are
+            Motor type has a smaller effect than these. Brushless <a href="/ac-vs-dc-treadmill-motor/" class="text-[#0F62FE] font-medium" data-autolink>DC motors</a>, which many newer pads use, are
             generally more efficient than brushed motors, so a brushless pad turns slightly more of what it draws
             into belt movement. At walking-pad wattages that efficiency gap is worth cents a month, not dollars,
             and it is not a reason to choose one pad over another on cost grounds. Quietness and lifespan are the
@@ -317,7 +317,7 @@ export default {
       heading: 'Standby Power: Should You Unplug a Walking Pad?',
       html: `          <p>
             Most walking pads have a small display and a receiver for the remote or app, and many sit in a "ready"
-            state while plugged in with the power switch on. None of the makers whose pages we checked publishes a
+            state while plugged in with the <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> on. None of the makers whose pages we checked publishes a
             standby wattage. Our main electricity guide puts treadmill standby at typically 2 to 8 watts; at the
             September 2026 US average rate, that range works out to about 26 cents to $1.05 a month if the pad is
             left plugged in and switched on around the clock. A walking pad with a small LED display and no

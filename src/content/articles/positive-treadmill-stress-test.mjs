@@ -196,7 +196,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            The nondiagnostic group matters. In an Italian study of 206 people with type 2 diabetes
+            The nondiagnostic group matters. In an Italian study of 206 people with <a href="/treadmill-walking-for-diabetes/" class="text-[#0F62FE] font-medium" data-autolink>type 2 diabetes</a>
             and extra risk factors, only 141 (68%) had a diagnostic exercise test; the rest could not
             exercise enough or had ECGs that could not be interpreted (Bacci et al., <em>European
             Journal of Endocrinology</em>, 2002). That was a higher-risk group than average, but it
@@ -510,7 +510,7 @@ export default {
           </p>
           <p>
             What is not a good idea is trying to recreate the test at home. A home treadmill and a
-            wrist heart rate reading cannot see ST depression, which needs a multi-lead ECG and
+            <a href="/chest-strap-vs-wrist-heart-rate/" class="text-[#0F62FE] font-medium" data-autolink>wrist heart rate</a> reading cannot see ST depression, which needs a multi-lead ECG and
             trained staff, and pushing hard at a steep incline to "see what happens" is exactly the
             unsupervised strain the clinical test is designed to avoid. Most home treadmills also
             top out below the inclines used in later Bruce stages.

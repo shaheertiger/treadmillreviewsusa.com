@@ -128,7 +128,7 @@ export default {
             along these lines works:
           </p>
           <ul>
-            <li><strong>What it is:</strong> the type of machine (folding treadmill or walking pad),
+            <li><strong>What it is:</strong> the type of machine (<a href="/walking-pad-vs-folding-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>folding treadmill or walking pad</a>),
             its size, and roughly what it weighs.</li>
             <li><strong>Where it will go:</strong> the room, and that it will sit on a rubber mat
             rather than directly on the floor.</li>
@@ -289,7 +289,7 @@ export default {
             does. A full-size folding treadmill arrives in one long box, typically 200 to 300 lb,
             and it cannot be tilted round a tight stair landing the way a flat-pack bookcase can.
             Delivery terms matter as much as dimensions. On 7 December 2026, the Amazon listings for
-            both the Sole F63 and the Sole F65 stated that the item "ships via freight with curbside
+            both the Sole F63 and the <a href="/sole-f65-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F65</a> stated that the item "ships via freight with curbside
             service only", with assembly service optional and arranged separately. Curbside means
             the box stops at the street. From there it is your job, or a paid mover's, to get it up
             the steps and through the door.
@@ -314,7 +314,7 @@ export default {
             Our guide on
             <a href="/how-to-move-a-treadmill/" class="text-[#0F62FE] font-medium">how to move a treadmill</a>
             covers stairs, dollies and folding and locking the deck. This is also where walking pads
-            win outright: on 7 December 2026, the Amazon listing for the LifeSpan TX6 under-desk
+            win outright: on 7 December 2026, the Amazon listing for the <a href="/lifespan-tx6-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>LifeSpan TX6</a> under-desk
             treadmill gave its weight as 88 lb, and the listing for the LifeSpan TR5000B gave its
             body size as 63 x 28.5 x 7.25 inches, the kind of machine that goes up a stairwell like
             a large suitcase.
@@ -327,7 +327,7 @@ export default {
             Treadmill motors draw a lot of current when they start and when the belt is under load,
             and apartment wiring is often the limiting factor in older buildings, where one circuit
             may feed several rooms. Manufacturers are specific about this. Sole's 2026 owner's
-            manual for the F63 tells owners to install the treadmill "on a flat level surface with
+            manual for the <a href="/sole-f63-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F63</a> tells owners to install the treadmill "on a flat level surface with
             access to a 120-volt, 15-amp grounded outlet with only the treadmill plugged into the
             circuit". It allows an extension cord only if it is 14 AWG or heavier with a single
             outlet on the end, and warns that AFCI and GFCI breakers may trip occasionally because of

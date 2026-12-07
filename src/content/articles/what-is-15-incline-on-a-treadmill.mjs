@@ -150,7 +150,7 @@ export default {
           </p>
           <p>
             Deck-tilt figures assume the belt length is the part that tilts and are relative to
-            the machine's own 0% position. Incline trainers have different geometry, and the
+            the machine's own 0% position. <a href="/incline-trainer-vs-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Incline trainers</a> have different geometry, and the
             maker's stated height at full incline beats any calculation; for example, CURSOR's
             Amazon listing for its 32% manual-incline treadmill says the running deck "reaches 15
             inches high" at maximum slope (Amazon, 7 Dec 2026).
@@ -257,7 +257,7 @@ export default {
           <p>
             <strong>Percent with a percent sign, or levels that equal percent.</strong> This is the
             norm on powered-incline home treadmills. The Horizon listing gives an incline range of
-            "0 &ndash; 15%". BowFlex markets the T6 with "15 levels of motorized incline" in its
+            "0 &ndash; 15%". <a href="/bowflex/" class="text-[#0F62FE] font-medium" data-autolink>BowFlex</a> markets the T6 with "15 levels of motorized incline" in its
             spec table while the same page says "up to 15% motorized incline", and the T6 owner's
             manual says the incline is "shown as percent" and that the incline dial moves it "in
             small increments (.5%)". Sunny's listing describes its auto incline model as having
@@ -429,7 +429,7 @@ export default {
       html: `          <p>
             Most people do not need to start with 30 continuous minutes at 15%. These three formats
             use the setting in ways that are easier to build into. Speeds are starting points;
-            adjust for your stride and fitness, and warm up and cool down on the flat for 3 to 5
+            adjust for your stride and fitness, and <a href="/treadmill-warm-up-and-cool-down/" class="text-[#0F62FE] font-medium" data-autolink>warm up and cool down</a> on the flat for 3 to 5
             minutes each.
           </p>
           <ul>
@@ -473,7 +473,7 @@ export default {
             minute or two apart, adjusting your posture as the slope builds.</li>
             <li><strong>Check the display</strong> reads 15 or 15.0 with a percent sign. If it
             shows a level number, check the manual to see what that level is in percent.</li>
-            <li><strong>Watch the belt speed.</strong> The BowFlex T6 owner's manual warns that the
+            <li><strong>Watch the belt speed.</strong> The <a href="/bowflex-t6-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>BowFlex T6</a> owner's manual warns that the
             belt "may speed up" during high-incline workouts and that the console then lowers the
             incline automatically by 3% at a time. If your belt surges at 15%, lower the grade.</li>
             <li><strong>Lower it before you stop.</strong> Bring the grade down and walk for a few

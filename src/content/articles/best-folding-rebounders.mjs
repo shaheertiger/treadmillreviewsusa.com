@@ -188,7 +188,7 @@ export default {
             Classic spring rebounders such as the Marcy TPL-42SQ, and BCAN's SP-series spring models, fold only
             after you take off the legs (and the handle, if there is one). Marcy says you remove the lock pins and
             legs and the frame folds to 40 x 20 x 5 inches; BCAN says its SP2 folds to about a quarter of its
-            unfolded size once the handle and legs are off, and describes that as useful for long-term storage
+            unfolded size once the handle and legs are off, and describes that as useful for <a href="/how-to-store-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>long-term storage</a>
             or moving. That is accurate: this is a fold for the end of the season, not the end of a session.
           </p>
           <p>

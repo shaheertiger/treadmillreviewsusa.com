@@ -265,7 +265,7 @@ export default {
             When it inflates, the bag swells. AlterG&rsquo;s manuals say that at the lowest cockpit height and the
             highest pressure settings, the bag may expand by as much as about 10 inches on each side, which is why
             facilities are told to leave at least 24 inches either side of the machine. Inside, your legs move on a
-            22-inch-wide belt, the same width as many gym treadmills.
+            <a href="/best-wide-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>22-inch-wide belt</a>, the same width as many gym treadmills.
           </p>
           <p>
             AlterG&rsquo;s manuals and FAQ do not address claustrophobia. Because the upper body is outside and
@@ -402,7 +402,7 @@ export default {
           <ul>
             <li>You are recovering from lower-limb injury or surgery and your surgeon or therapist wants you
             walking or running before you can manage full body weight.</li>
-            <li>You are a runner managing a stress injury and want to keep running form while it heals, with
+            <li>You are a runner managing a stress injury and want to keep <a href="/treadmill-running-form/" class="text-[#0F62FE] font-medium" data-autolink>running form</a> while it heals, with
             medical sign-off.</li>
             <li>You have a neurological condition and your therapist uses gait training; a NEO+ adds video and gait
             symmetry measures.</li>

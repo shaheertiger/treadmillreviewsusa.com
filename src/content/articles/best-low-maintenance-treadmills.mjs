@@ -52,8 +52,8 @@ export default {
             which of them are easiest to keep running.
           </p>
           <ul>
-            <li><strong>No owner lubrication listed:</strong> Life Fitness Run CX and NordicTrack Commercial 2450.</li>
-            <li><strong>Once a year (average home use):</strong> Landice L7, every six months above 20 hours a week.</li>
+            <li><strong>No owner lubrication listed:</strong> <a href="/life-fitness-run-cx-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Life Fitness Run CX</a> and NordicTrack Commercial 2450.</li>
+            <li><strong>Once a year (average home use):</strong> <a href="/landice-l7-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Landice L7</a>, every six months above 20 hours a week.</li>
             <li><strong>By speed:</strong> 3G Cardio Elite Runner X, from about every six months walking to every two months running.</li>
             <li><strong>Every 90 hours or 90 days:</strong> Sole F80 (with a console reminder) and Spirit XT485.</li>
             <li><strong>Every 150 miles or 3 months:</strong> Horizon 7.4 AT, which uses a silicone running surface.</li>

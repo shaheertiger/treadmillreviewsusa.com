@@ -48,7 +48,7 @@ export default {
             <li><strong>Best 20 by 60-inch deck under $3,000:</strong> Niceday TM3, $2,599.98, 4.0 HP brushless, 11.2 mph, 15% auto incline, 330 lb.</li>
             <li><strong>Best for running under $1,000:</strong> UREVO Cyber Mega, $899.99, &ldquo;Dual Brushless 4.0 HP&rdquo;, 12.4 mph and 12% auto incline; no belt size or capacity on the listing.</li>
             <li><strong>Only stated continuous rating:</strong> Body-Solid Endurance T25, $1,965, which says plainly it is &ldquo;2 HP continuous duty and 4 HP peak&rdquo;.</li>
-            <li><strong>Budget picks:</strong> WELLFIT 4.0 HP ($449.99, 450 lb, &ldquo;max 4.0 HP&rdquo;), THERUN 16% Auto Incline ($449.98) and UMAY 20% Auto Incline ($288.99), all walking and jogging machines whatever the motor says.</li>
+            <li><strong>Budget picks:</strong> WELLFIT 4.0 HP ($449.99, 450 lb, &ldquo;max 4.0 HP&rdquo;), THERUN 16% Auto Incline ($449.98) and <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a> 20% Auto Incline ($288.99), all walking and jogging machines whatever the motor says.</li>
           </ul>
           <p>
             If a listing says 4 HP and nothing else, treat it as a peak figure until the manual says otherwise.
@@ -198,7 +198,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            One big-brand listing says this out loud. The BowFlex Treadmill 10 listing on Amazon, read on
+            One big-brand listing says this out loud. The <a href="/bowflex-treadmill-10/" class="text-[#0F62FE] font-medium" data-autolink>BowFlex Treadmill 10</a> listing on Amazon, read on
             7 December 2026, describes &ldquo;operational horsepower up to approx. 1.9HP&rdquo; and adds that the
             &ldquo;motor is 2.5HP capable but restricted by amperage from home outlets&rdquo;. That is a 2.5 HP
             motor its maker says delivers about 1.9 HP in a home. A 4 HP claim on a machine with an ordinary plug
@@ -243,7 +243,7 @@ export default {
           </table></div>
           <p>
             <strong>Marathon training.</strong> One question that reaches our horsepower guide asks whether a
-            treadmill rated &ldquo;2.5 CHP DC (4 HP peak)&rdquo; is good enough for marathon training. On the
+            treadmill rated &ldquo;2.5 CHP DC (4 HP peak)&rdquo; is good enough for <a href="/treadmill-marathon-training/" class="text-[#0F62FE] font-medium" data-autolink>marathon training</a>. On the
             guide&rsquo;s numbers, 2.5 CHP is enough for walking at any realistic weight and occasional light jogging
             by a lighter user, but below the 3.5 to 4.0 CHP it suggests for daily running. Marathon blocks mean long
             runs and several sessions a week, so the continuous figure, not the 4 HP peak, is the one to compare.
@@ -424,7 +424,7 @@ export default {
             <li><strong>Search the whole listing for the qualifier.</strong> Look for &ldquo;peak&rdquo;, &ldquo;max&rdquo;, &ldquo;continuous&rdquo;, &ldquo;CHP&rdquo; and &ldquo;duty&rdquo;. The Body-Solid gives its continuous figure only in a bullet, and the WELLFIT&rsquo;s &ldquo;max&rdquo; sits in a bullet too.</li>
             <li><strong>Watch for &ldquo;dual motor&rdquo;.</strong> Every auto-incline treadmill has a second motor to lift the deck. If a listing says &ldquo;dual&rdquo; next to a horsepower figure, ask whether the figure is for the drive motor alone.</li>
             <li><strong>Find the maker&rsquo;s page or manual.</strong> 3G Cardio&rsquo;s page repeats the 4.0 HP and adds the warranty terms. Where a manual conflicts with a listing, trust the manual and the lower figure.</li>
-            <li><strong>Read the motor warranty.</strong> A long motor warranty is the maker&rsquo;s own bet on the motor. 3G states a lifetime motor warranty for residential use; FUNMILY&rsquo;s left-out listing gives one year on the motor; most budget picks here give no term at all.</li>
+            <li><strong>Read the motor warranty.</strong> A long motor warranty is the maker&rsquo;s own bet on the motor. 3G states a lifetime motor warranty for residential use; <a href="/funmily-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>FUNMILY</a>&rsquo;s left-out listing gives one year on the motor; most budget picks here give no term at all.</li>
             <li><strong>Check the plug and circuit.</strong> A machine sold on an ordinary household plug cannot sustain anything near 4 HP, as the power table above shows. Follow the manual&rsquo;s circuit requirement.</li>
           </ol>
           <p>

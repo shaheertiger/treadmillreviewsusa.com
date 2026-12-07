@@ -103,7 +103,7 @@ export default {
             wait for five minutes, and then plug it back in.</li>
             <li><strong>Remove the key from the console, and then reinsert it.</strong></li>
             <li><strong>If the treadmill still will not run,</strong> contact Member Care. The Trainer 8.7 manual
-            gives my.iFIT.com and the phone number 1-833-680-IFIT (1-833-680-4348).</li>
+            gives my.<a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium" data-autolink>iFIT</a>.com and the phone number 1-833-680-IFIT (1-833-680-4348).</li>
           </ol>
           <p>
             Older ProForm manuals use the word <em>PROBLEM</em> instead of <em>SYMPTOM</em> and call the switch the
@@ -142,8 +142,8 @@ export default {
       heading: 'The Power Switch by the Cord: Why the Five-Minute Wait Matters',
       html: `          <p>
             The most common reason a ProForm runs and then goes completely dark is the small switch on the
-            frame where the power cord enters. On the current manuals it is simply the &ldquo;power
-            switch&rdquo;; on older ones it is the &ldquo;reset/off circuit breaker&rdquo;. Either way it is
+            frame where the power cord enters. On the current manuals it is simply the &ldquo;<a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power
+            switch</a>&rdquo;; on older ones it is the &ldquo;reset/off circuit breaker&rdquo;. Either way it is
             more than an on/off control: it trips to cut the power when something is wrong, and the
             treadmill will not restart until it has been reset.
           </p>
@@ -243,7 +243,7 @@ export default {
             for a newer model, follow your own manual; for an older ProForm on a bathroom, basement or garage
             GFCI outlet, that line is a direct answer to &ldquo;why does it keep cutting out&rdquo;. ProForm
             also asks for the treadmill to be kept indoors, away from moisture and dust, and not in a garage
-            or covered patio.
+            or <a href="/outdoor-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>covered patio</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Extension cords</h3>
           <p>
@@ -472,7 +472,7 @@ export default {
       heading: 'Speed Reading Drops Out: The Reed Switch and Magnet',
       html: `          <p>
             Owners sometimes describe a stop that starts with the console: the speed reading drops to zero or
-            jumps about, then the belt stops. On ProForm treadmills the part that tells the console how fast the
+            jumps about, then the belt stops. On <a href="/proform-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>ProForm treadmills</a> the part that tells the console how fast the
             belt is moving is a reed switch, with a magnet on the motor pulley passing it on each turn.
           </p>
           <p>

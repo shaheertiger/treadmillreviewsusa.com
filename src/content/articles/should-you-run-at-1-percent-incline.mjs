@@ -44,8 +44,8 @@ export default {
             <li><strong>What setting is 1% incline?</strong> On a console that shows percent, press
             incline up until the display reads 1.0 (two taps on machines that move in 0.5% steps).
             On a "levels" console, see the conversion below.</li>
-            <li><strong>In degrees:</strong> 1% is 0.57 degrees. In height, the front of a 60-inch
-            belt sits about 0.6 inch higher than at 0%.</li>
+            <li><strong>In degrees:</strong> 1% is 0.57 degrees. In height, the front of a <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch
+            belt</a> sits about 0.6 inch higher than at 0%.</li>
             <li><strong>Where the rule comes from:</strong> Jones and Doust,
             <em>Journal of Sports Sciences</em>, 1996. Nine trained runners, speeds of about 6.5 to
             11.2 mph; a 1% grade matched outdoor road running across that range.</li>
@@ -94,7 +94,7 @@ export default {
             grade, so use manual mode when you want to hold 1%.
           </p>
           <p>
-            <strong>Manual incline.</strong> Budget folding treadmills often have two or three
+            <strong>Manual incline.</strong> Budget <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>folding treadmills</a> often have two or three
             fixed positions set by hand before you start. The first raised position on these is
             usually well above 1%, so you generally cannot set exactly 1%. Running flat is the
             sensible choice; do not prop the frame up with books or blocks, which can make the
@@ -245,7 +245,7 @@ export default {
             resistance climbs very steeply as you run faster.
           </p>
           <p>
-            That steep curve explains the results in the table above. At an 8- or 9-minute mile the
+            That steep curve explains the results in the table above. At an 8- or <a href="/what-speed-is-a-10-minute-mile-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>9-minute mile</a> the
             air is a small part of the effort, too small to show up in a study of nine runners, so
             0% and 1% both match the road. At 7-minute pace and faster, air resistance becomes big
             enough to matter, and 0% falls short. At very fast speeds the gap grows further, which
@@ -392,7 +392,7 @@ export default {
           <p>
             Whatever the grade, walk it without hanging on to the rails. At 1% there is no reason to
             hold on for support, and gripping the console takes weight off the legs and makes the
-            calorie readout optimistic.
+            <a href="/are-treadmill-calories-accurate/" class="text-[#0F62FE] font-medium" data-autolink>calorie readout</a> optimistic.
           </p>`,
     },
     {

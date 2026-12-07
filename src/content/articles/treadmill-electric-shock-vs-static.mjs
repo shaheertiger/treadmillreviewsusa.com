@@ -127,7 +127,7 @@ export default {
             <li><strong>Seasonality.</strong> It is a winter complaint, when heating dries indoor air,
             and it often disappears in a humid summer.</li>
             <li><strong>Location.</strong> It lands wherever your hand first gets close to metal: the
-            console edge, a grip sensor, the end of a handrail.</li>
+            console edge, a <a href="/treadmill-heart-rate-not-working/" class="text-[#0F62FE] font-medium" data-autolink>grip sensor</a>, the end of a handrail.</li>
           </ul>
           <p>
             Static can still do harm, just not to you. Repeated discharges into the console can make it
@@ -196,8 +196,8 @@ export default {
           <p>
             Two weaker signs are worth noting too. Shocks that started after the treadmill was moved,
             serviced, got wet, or had something spilled into it point toward a fault. So does a shock
-            that comes with odd behavior from the machine, such as the console flickering, the belt
-            surging or changing speed without input, or error codes that were not there before.
+            that comes with odd behavior from the machine, such as the console flickering, the <a href="/treadmill-belt-jerking/" class="text-[#0F62FE] font-medium" data-autolink>belt
+            surging</a> or changing speed without input, or error codes that were not there before.
           </p>`,
     },
     {
@@ -211,7 +211,7 @@ export default {
             <li><strong>Stop the belt.</strong> Press stop, or pull the safety key, which cuts the
             belt on almost every home treadmill. Step off onto the side rails and then onto the floor.
             Do not keep gripping the metal rails if you can feel a tingle.</li>
-            <li><strong>Switch off and unplug at the wall.</strong> Turn the treadmill's power switch
+            <li><strong>Switch off and unplug at the wall.</strong> Turn the treadmill's <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a>
             off, then pull the plug by its body, not the cord. If the plug, cord or outlet is smoking,
             sparking, melting or too hot to touch, do not reach for it: switch off that circuit at the
             breaker panel if you can do so safely, keep people and pets away, and if there is fire or
@@ -289,7 +289,7 @@ export default {
             models sold for between $2,100 and $8,100.
           </p>
           <p>
-            Third, the Cybex recalls show that <strong>dust and a botched repair</strong> can both cause
+            Third, the <a href="/cybex-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Cybex</a> recalls show that <strong>dust and a botched repair</strong> can both cause
             fires. The 2003 hazard was dust building up under the motor hood without regular
             maintenance; the 2007 recall was for machines whose earlier repair had been done with
             improperly installed wire nuts. That is a good argument for leaving electrical work to the
@@ -337,7 +337,7 @@ export default {
             connections that can heat up. Most manuals say to plug straight into a grounded wall
             outlet. The
             <a href="/treadmill-extension-cord/" class="text-[#0F62FE] font-medium">treadmill extension cord</a>
-            page goes through why, and what makers say about surge protectors.
+            page goes through why, and what makers say about <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium" data-autolink>surge protectors</a>.
           </p>`,
     },
     {
@@ -370,7 +370,7 @@ export default {
           </table></div>
           <p>
             Two points from those manuals are worth drawing out. The grounding paragraph is written for
-            the moment something goes wrong: "if it should malfunction or break down", as the Landice L7
+            the moment something goes wrong: "if it should malfunction or break down", as the <a href="/landice-l7-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Landice L7</a>
             manual puts it. In normal use you never notice the ground wire. When a fault puts voltage
             on the frame, the ground wire is what carries that current away (and trips the breaker or
             GFCI) instead of letting it pass through you. That is why defeating the ground pin is

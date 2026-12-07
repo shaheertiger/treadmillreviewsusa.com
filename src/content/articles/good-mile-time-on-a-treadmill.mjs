@@ -265,7 +265,7 @@ export default {
           </p>
           <ul>
             <li><strong>To compare with a road or track mile,</strong> run your treadmill mile at
-            1% incline. That is the closest match the research supports.</li>
+            <a href="/treadmill-vs-running-outside/" class="text-[#0F62FE] font-medium" data-autolink>1% incline</a>. That is the closest match the research supports.</li>
             <li><strong>At 0%,</strong> expect your treadmill mile to be slightly flattering,
             especially if you are fast. The gap is small at jogging speed and grows as speed
             rises, because air resistance grows with speed.</li>
@@ -445,7 +445,7 @@ export default {
       html: `          <p>
             Less than you might expect. Running faster burns calories faster per minute, but you
             also finish the mile sooner. The 2024 Adult Compendium of Physical Activities lists
-            MET values (multiples of resting energy use) for running at set speeds. Multiplying METs
+            <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>MET values</a> (multiples of resting energy use) for running at set speeds. Multiplying METs
             by body weight in kilograms and by hours gives an estimate of calories, and the result
             per mile is surprisingly flat across speeds.
           </p>

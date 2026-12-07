@@ -377,7 +377,7 @@ export default {
             for low blood sugar: eat or drink 15 grams of fast-acting carbohydrate, recheck after
             15 minutes, and repeat if glucose is still under 70 mg/dL. If you have diabetes, follow
             the plan your own care team has given you, and talk to them before starting or
-            stepping up a treadmill routine.
+            stepping up a <a href="/treadmill-workout-plan/" class="text-[#0F62FE] font-medium" data-autolink>treadmill routine</a>.
           </p>
           <p>
             If you do not have diabetes and simply feel shaky and sick after fasted morning runs,

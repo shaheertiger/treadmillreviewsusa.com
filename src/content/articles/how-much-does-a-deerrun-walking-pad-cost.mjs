@@ -71,7 +71,7 @@ export default {
       id: 'price-table',
       heading: 'DeerRun Walking Pad Prices by Model',
       html: `          <p>
-            These are the walking pads in DeerRun’s US store on 7 December 2026, the price you would pay before tax, the
+            These are the <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pads</a> in DeerRun’s US store on 7 December 2026, the price you would pay before tax, the
             crossed-out “was” price where the store showed one, and the headline figures DeerRun gives on the product
             page. Every figure is DeerRun’s claim; we have not tested these pads.
           </p>
@@ -102,7 +102,7 @@ export default {
             was $30 cheaper than the black one, while on the handrail version and the Sleek Fold SE it was the rose gold
             that cost $20 more. If you do not mind the colour, check both before you buy. Second, the Z10 appears as more
             than one listing. The “Upgrade” Z10 in black was $229 and the rose-gold and pink listings were $239; DeerRun’s
-            own Z10 page lists the 12% incline, 300 lb limit, 0.6 to 3.8 mph and a 35.43 by 15.90-inch belt.
+            own Z10 page lists the <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% incline</a>, 300 lb limit, 0.6 to 3.8 mph and a 35.43 by 15.90-inch belt.
           </p>
           <p>
             Several pages also disagree with themselves. The store menu labelled the Sleek R1 with a “330 lb Capacity”, while

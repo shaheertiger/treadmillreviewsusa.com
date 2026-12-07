@@ -115,7 +115,7 @@ export default {
             cannot find one: they are looking at the screen, and the button is down by the floor.
           </p>
           <p>
-            ProForm&rsquo;s manuals are a good example of the combined design. The power switch on the frame
+            ProForm&rsquo;s manuals are a good example of the combined design. The <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> on the frame
             has an off position and a reset position, and the troubleshooting page of the ProForm ZT6
             manual says that if the switch &ldquo;protrudes&rdquo;, it has tripped: &ldquo;To reset the
             power switch, wait for five minutes and then press the switch back in.&rdquo; Other brands use a
@@ -172,7 +172,7 @@ export default {
             <li><strong>Switch off at the treadmill&rsquo;s power switch.</strong> On a touchscreen, shut the screen down from its menu first if the maker&rsquo;s instructions say to; let it finish.</li>
             <li><strong>Unplug the cord from the wall.</strong> Not just the switch: the plug.</li>
             <li><strong>Wait at least five minutes</strong> (10 for a WalkingPad, per its FAQ). Use the time to check the cord for damage and the outlet with a lamp.</li>
-            <li><strong>Plug straight into a grounded wall outlet</strong>, not a power strip or extension cord.</li>
+            <li><strong>Plug straight into a grounded wall outlet</strong>, not a power strip or <a href="/treadmill-extension-cord/" class="text-[#0F62FE] font-medium" data-autolink>extension cord</a>.</li>
             <li><strong>Check the breaker or reset switch</strong> is pushed fully in, then switch on.</li>
             <li><strong>Let the console boot completely</strong> before you touch anything. A touchscreen can take a minute or more; an incline system may move on power-up on some machines, so stay off the deck until it stops.</li>
             <li><strong>Reinsert the safety key</strong> and try a short, slow test at walking speed.</li>

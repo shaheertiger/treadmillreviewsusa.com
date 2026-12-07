@@ -45,7 +45,7 @@ export default {
             wait five minutes, plug it back in, press the power switch on the frame into the reset
             position, and reinsert the key.</strong> If the machine is dead and the power switch is
             sticking out, it has tripped: ProForm's manuals say to wait five minutes and then press it
-            back in. That switch is the reset button on current ProForm treadmills, which is why many
+            back in. That switch is the reset button on current <a href="/proform-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>ProForm treadmills</a>, which is why many
             owners go looking for a separate button and cannot find one.
           </p>
           <ul>
@@ -223,7 +223,7 @@ export default {
           <p>
             <strong>Touchscreen consoles take time.</strong> A touchscreen ProForm is a small
             computer. After a power cycle it boots, reconnects to Wi-Fi and may check for firmware
-            updates before it is ready; the Carbon Pro 9000 manual notes that it "may take a moment
+            updates before it is ready; the <a href="/proform-carbon-pro-9000-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Carbon Pro 9000</a> manual notes that it "may take a moment
             for the console to be ready for use". Switching off again because the screen has not
             appeared within a few seconds starts the whole process over.
           </p>
@@ -246,7 +246,7 @@ export default {
           <p>
             <strong>Reset the displays on an LCD console.</strong> The ProForm Trainer 8.0 manual
             gives this: "To reset the displays, press the Stop button twice, remove the key, and then
-            reinsert the key." On the Carbon TLS, the manual says to step onto the foot rails, press Stop
+            reinsert the key." On the <a href="/proform-carbon-tls-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Carbon TLS</a>, the manual says to step onto the foot rails, press Stop
             twice (DONE appears, then your results) and press Stop a third time to reset the display
             to zero.
             None of this affects saved settings.
@@ -454,7 +454,7 @@ export default {
       id: 'when-to-stop',
       heading: 'When a Reset Is Not the Fix',
       html: `          <p>
-            Resets fix software hiccups and one-off breaker trips. They do not fix a worn belt, a
+            Resets fix software hiccups and one-off breaker trips. They do not fix a <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="text-[#0F62FE] font-medium" data-autolink>worn belt</a>, a
             failing motor, a damaged controller board or a circuit that cannot carry the load. Stop
             resetting and get help if:
           </p>

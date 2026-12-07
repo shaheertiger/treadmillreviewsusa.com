@@ -323,7 +323,7 @@ export default {
       id: 'compare',
       heading: 'TM2202 vs Other LifeSmart Treadmills',
       html: `          <p>
-            LifeSmart sells two walking pads on Amazon (the TM2202 and the cheaper TM2305) and a run of PowerTouch
+            LifeSmart sells two <a href="/best-walking-pads-on-amazon/" class="text-[#0F62FE] font-medium" data-autolink>walking pads on Amazon</a> (the TM2202 and the cheaper TM2305) and a run of PowerTouch
             treadmills whose decks fold themselves. Prices are Amazon&rsquo;s on 7 December 2026, except the TM2000C, which
             did not appear in Amazon&rsquo;s search that day; its figure is the 30 November reading in our
             <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart price guide</a>.
@@ -484,7 +484,7 @@ export default {
           </ul>
           <p><strong>Choose something else if:</strong></p>
           <ul>
-            <li>You want incline: the <a href="/lifesmart-at1-pro-treadmill/" class="text-[#0F62FE] font-medium">AT1 Pro</a> at the same price, or the WELLFIT for half.</li>
+            <li>You want incline: the <a href="/lifesmart-at1-pro-treadmill/" class="text-[#0F62FE] font-medium">AT1 Pro</a> at the same price, or the <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> for half.</li>
             <li>You weigh more than 265 lb: see our <a href="/best-walking-pads-for-heavy-people/" class="text-[#0F62FE] font-medium">walking pads for heavy people</a>.</li>
             <li>You want app tracking or programs built in.</li>
             <li>You want to run regularly: a folding treadmill with a 55 to 60-inch deck suits that better.</li>

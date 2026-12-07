@@ -212,7 +212,7 @@ export default {
             <li><strong>Data may not match.</strong> Yesoul notes that third-party apps may calculate workout metrics
             differently, so distance or calories in Zwift and on the console can disagree.</li>
             <li><strong>Bluetooth is separate.</strong> The treadmill pairs by Bluetooth with YESOUL Fitness, Zwift and
-            Kinomap, which is how those apps read your speed. That link is independent of the video cable.</li>
+            <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium" data-autolink>Kinomap</a>, which is how those apps read your speed. That link is independent of the video cable.</li>
           </ul>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Do you need a Yesoul membership?</h3>
           <p>
@@ -302,8 +302,8 @@ export default {
       id: 'motor-power',
       heading: 'Motor, Power Use and the One-Hour Limit',
       html: `          <p>
-            Yesoul gives the T3S Plus a <strong>3.0 HP peak brushless motor</strong>. A brushless motor has no carbon
-            brushes to wear, and Yesoul and the Amazon listing both describe it as quiet. What Yesoul does not publish is a
+            Yesoul gives the T3S Plus a <strong>3.0 HP peak brushless motor</strong>. A brushless motor has no <a href="/treadmill-motor-brushes/" class="text-[#0F62FE] font-medium" data-autolink>carbon
+            brushes</a> to wear, and Yesoul and the Amazon listing both describe it as quiet. What Yesoul does not publish is a
             continuous-duty rating, the figure that tells you what the motor can sustain. For a walking treadmill that is a
             smaller concern than it would be for a running machine, but it means the 3.0 HP number cannot be compared
             directly with treadmills that quote continuous horsepower.

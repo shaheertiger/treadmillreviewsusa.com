@@ -343,7 +343,7 @@ export default {
             pace feels manageable for 10 minutes on the machine, that is useful information, but
             it is not proof you can hold it outdoors over the full distance, where wind, hills and
             turns all cost time. The main <a href="/treadmill-pace-and-speed-chart/" class="text-[#0F62FE] font-medium">treadmill pace chart</a>
-            explains why treadmill and road paces differ and when a 1% incline is worth setting.
+            explains why treadmill and road paces differ and when a <a href="/treadmill-vs-running-outside/" class="text-[#0F62FE] font-medium" data-autolink>1% incline</a> is worth setting.
           </p>`,
     },
     {
@@ -390,7 +390,7 @@ export default {
             <strong>Steady, tempo and intervals (10.5 km/h and up).</strong> 10.5 to 13.7 km/h
             covers most steady and tempo running for regular runners; faster than that is interval
             and sprint work for most people. If you need the top of the range, check the machine
-            first: most home running treadmills top out around 19 km/h (12 mph), and walking pads
+            first: most home running treadmills top out around 19 km/h (12 mph), and <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pads</a>
             usually stop far lower. Our guide to <a href="/how-fast-do-treadmills-go/" class="text-[#0F62FE] font-medium">how fast treadmills go</a>
             compares top speeds by machine type.
           </p>`,
@@ -406,7 +406,7 @@ export default {
           </p>
           <ol>
             <li><strong>Time one unit of distance.</strong> Consoles switch the distance readout
-            along with the speed; the Sole F80, F83 and F85 manual, for example, says the distance
+            along with the speed; the Sole F80, F83 and <a href="/sole-f85-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F85</a> manual, for example, says the distance
             window shows miles, or kilometres "if the treadmill is set to metric". Walk at your
             normal easy pace and time how long the readout takes to go from 0 to 1.0. About 12
             minutes means kilometres; about 19 to 20 minutes means miles.</li>
@@ -422,7 +422,7 @@ export default {
             "E" or an "M".</li>
           </ol>
           <p>
-            Treadmills sold in the US normally come set to mph. The Landice L10 manual, for
+            Treadmills sold in the US normally come set to mph. The <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Landice</a> L10 manual, for
             example, says its display shows English units (mph) by default, and the treadmill repair site
             Treadmill Doctor notes that machines "are set to run in MPH from the factory" and "can
             be changed to KPH". If a US machine suddenly shows kilometres, someone has usually
@@ -455,7 +455,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            <strong>Read the warnings that come with it.</strong> The Vision Fitness manual warns
+            <strong>Read the warnings that come with it.</strong> The <a href="/vision-fitness-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Vision Fitness</a> manual warns
             that changing units "does affect the stored value of weight and clears any stored user
             programs", so write your custom programs down first. On the Sole F80, F83 and F85 the
             units choice also appears inside the calibration procedure, which ends with an
@@ -540,7 +540,7 @@ export default {
             stride length, so the step count your tracker shows for the same session will differ
             from someone else's. Our guide to
             <a href="/how-long-is-a-mile-on-a-treadmill/" class="text-[#0F62FE] font-medium">how long a mile is on a treadmill</a>
-            covers distance readouts and why a console's distance and a wrist tracker's often
+            covers distance readouts and why a console's distance and a <a href="/best-fitness-trackers/" class="text-[#0F62FE] font-medium" data-autolink>wrist tracker</a>'s often
             disagree.
           </p>
           <p>

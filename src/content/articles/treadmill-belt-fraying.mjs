@@ -149,7 +149,7 @@ export default {
             This is the cause in most cases. A belt is steered by the angle of the rear roller: if one
             end of the roller sits slightly further back than the other, the belt walks towards one side.
             On a new machine the roller is set at the factory, but shipping, assembly, use and time move
-            it. Sole&rsquo;s F80 manual puts it plainly: proper belt tracking is an owner responsibility
+            it. Sole&rsquo;s <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F80</a> manual puts it plainly: proper belt tracking is an owner responsibility
             common with all treadmills. Check the gap between each edge of the belt and the side rail. If
             one side has noticeably less room, and that is the frayed side, you have found the cause.
           </p>
@@ -397,7 +397,7 @@ export default {
             That does not mean you should not ask. If the belt frayed within weeks of delivery, or the
             treadmill was assembled by the retailer or the maker&rsquo;s technician, explain that, and send
             photos of the edge and of the contact point. A roller that was out of square from the factory,
-            or a part that was fitted wrongly during professional assembly, is a different question from
+            or a part that was fitted wrongly during <a href="/how-to-assemble-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>professional assembly</a>, is a different question from
             owner maintenance. Read the warranty terms for your own model, because coverage and exclusions
             differ between makers and change over time.
           </p>`,

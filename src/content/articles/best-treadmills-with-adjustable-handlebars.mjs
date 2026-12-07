@@ -40,9 +40,9 @@ export default {
             a 43.31 by 16.93-inch belt, for $263.99 on Amazon on 7 December 2026.</strong>
           </p>
           <ul>
-            <li><strong>Best overall:</strong> CIIHI 15% Auto Incline Treadmill, $263.99, the most positions of any full-size pick (six) and the highest rating (400 lb) alongside the UMAY.</li>
-            <li><strong>Best for tall users:</strong> UMAY Fitness 20% Auto Incline Treadmill, $253.99, a three-level handlebar from 45.5 to 53.5 inches, a 2 to 20% incline and a 400 lb rating.</li>
-            <li><strong>Best height and angle adjustment:</strong> TOPUTURE 12% Incline Walking Pad, $243.49, a bar that moves from 32 to 45 inches and tilts to 95° or 105°.</li>
+            <li><strong>Best overall:</strong> CIIHI 15% Auto Incline Treadmill, $263.99, the most positions of any full-size pick (six) and the highest rating (400 lb) alongside the <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a>.</li>
+            <li><strong>Best for tall users:</strong> UMAY Fitness 20% <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Auto Incline Treadmill</a>, $253.99, a three-level handlebar from 45.5 to 53.5 inches, a 2 to 20% incline and a 400 lb rating.</li>
+            <li><strong>Best height and angle adjustment:</strong> <a href="/toputure-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>TOPUTURE</a> 12% Incline Walking Pad, $243.49, a bar that moves from 32 to 45 inches and tilts to 95° or 105°.</li>
             <li><strong>Best from a major walking-pad maker:</strong> WalkingPad X214, $899, a 47 by 18-inch belt, 1 to 8.5 mph and a handrail WalkingPad describes as height-adjustable.</li>
             <li><strong>Cheapest:</strong> Trisomy 4-in-1 Walking Pad, $119.99, a six-level bar from 35 to 47 inches and a 350 lb rating.</li>
           </ul>
@@ -404,7 +404,7 @@ export default {
             can work loose and nothing else. Three situations where a fixed design is better:
           </p>
           <p>
-            <strong>You are tall and live alone.</strong> Some machines build the height in. UMAY's 32% incline treadmill
+            <strong>You are tall and live alone.</strong> Some machines build the height in. UMAY's 32% <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>incline treadmill</a>
             (a different model from the UMAY pick above) lists fixed 51.2-inch dual handrails, which UMAY says let users
             5'7" and taller walk upright, at $199.99 on Amazon on 7 December 2026. Its incline is set by hand in five
             steps, and its belt is 36.8 by 15.4 inches, so it is a walking machine, not a running one. Our

@@ -176,7 +176,7 @@ export default {
       html: `          <p>
             The studies above used walks from 10 to 45 minutes, at intensities from a comfortable
             stroll to a brisk pace. DiPietro&rsquo;s treadmill walks were set at an intensity of
-            about 3 METs, which is a moderate walking effort for most adults; Franke&rsquo;s
+            about 3 <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>METs</a>, which is a moderate walking effort for most adults; Franke&rsquo;s
             digestion study, covered below, used a slow 4 km/h, which is about 2.5 mph. None of them
             needed running or steep incline to see a benefit.
           </p>
@@ -266,7 +266,7 @@ export default {
           <ul>
             <li>Keep the pace easy and the incline low; bending forward over the console and
             bouncing can push stomach contents up.</li>
-            <li>Stand tall and hold the rails lightly, if at all.</li>
+            <li>Stand tall and <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>hold the rails</a> lightly, if at all.</li>
             <li>If walking after meals reliably brings on heartburn, walk later or before the meal
             instead, and mention it to your doctor.</li>
           </ul>
@@ -401,7 +401,7 @@ export default {
             on the belt. A fixed trigger beats willpower.</li>
             <li><strong>Make it pleasant.</strong> A podcast, a phone call or the evening news on a
             tablet on the console turns ten minutes into something you look forward to.</li>
-            <li><strong>Use the lunch slot at work.</strong> If you work from home, a walking pad
+            <li><strong>Use the lunch slot at work.</strong> If you work from home, a <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a>
             under a standing desk lets you walk slowly after lunch while answering email. The
             Buffey meta-analysis found light walking breaks beat both sitting and standing for
             after-meal glucose.</li>

@@ -225,7 +225,7 @@ export default {
           <p>
             Figures for the TM2305, TM2202, TM3000, TM4000C and TM5000 are from their Amazon listings on 7 December; the
             TM2000C&rsquo;s are from its listing on 30 November. The TM3000 was $999 for Prime members on 30 November; on
-            7 December the API returned $1,199. Costco&rsquo;s own LifeSmart models, such as the TM6500, are not sold on
+            7 December the API returned $1,199. <a href="/buying-a-treadmill-at-costco/" class="text-[#0F62FE] font-medium" data-autolink>Costco</a>&rsquo;s own LifeSmart models, such as the TM6500, are not sold on
             Amazon and are covered in our <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmill guide</a>.
           </p>`,
     },
@@ -237,7 +237,7 @@ export default {
             This is the comparison most AT1 Pro shoppers should make. For $200 more on 30 November, the TM2000C moved you from
             a 16 by 47-inch belt to a 20 by 55-inch one, from 7.5 to 10 mph, from a -1% to a -3% decline, and from 250 lb to
             300 lb. Its listing also gave 26 programs plus 5 user programs and 3 heart-rate programs, dual Bluetooth speakers
-            and a cooling fan. Both fold themselves.
+            and a <a href="/best-treadmills-with-fan/" class="text-[#0F62FE] font-medium" data-autolink>cooling fan</a>. Both fold themselves.
           </p>
           <p>
             Choose the AT1 Pro only if the extra length genuinely will not fit, or every user is a shorter walker. Eight more

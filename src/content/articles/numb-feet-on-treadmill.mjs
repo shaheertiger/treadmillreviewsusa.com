@@ -91,7 +91,7 @@ export default {
             to the surface gets pressed by a lace or a stiff shoe upper, or squeezed between bones
             when the forefoot is crammed into too little space, and it is pressed again with every
             one of several thousand steps. Nothing about the belt is unusual here: the same thing
-            can happen walking outside. What the treadmill adds is uniformity. The surface, speed
+            can happen <a href="/is-walking-on-a-treadmill-the-same-as-walking-outside/" class="text-[#0F62FE] font-medium" data-autolink>walking outside</a>. What the treadmill adds is uniformity. The surface, speed
             and stride are identical for the whole session, so the same spot on the foot takes the
             same load for 30, 45 or 60 minutes without the small changes in direction, camber and
             pace that happen on a road.
@@ -165,7 +165,7 @@ export default {
           <p>
             There is direct research on where shoes press. A 2010 study in <em>Research in Sports
             Medicine</em> (Hagen and colleagues, University of Duisburg-Essen) measured pressure
-            under the tongue of running shoes in 14 male runners using four lacing patterns. The
+            under the tongue of <a href="/best-running-shoes-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>running shoes</a> in 14 male runners using four lacing patterns. The
             highest peak pressures were over the talus, the navicular bone and the first ray, the
             line of the big toe, and lower pressure on those spots went with better comfort. A
             2019 review in <em>The Physician and Sportsmedicine</em> (Lohrer and colleagues) also
@@ -208,7 +208,7 @@ export default {
             slightly bigger during exercise. A 2008 study in the <em>North American Journal of
             Sports Physical Therapy</em> (McWhorter) measured foot volume in 31 healthy adults aged
             50 and over before and after 10 minutes of treadmill walking and 10 minutes on an
-            upright exercise bike. Foot volume rose by 1.4% after the treadmill walk, a
+            upright <a href="/best-exercise-bikes/" class="text-[#0F62FE] font-medium" data-autolink>exercise bike</a>. Foot volume rose by 1.4% after the treadmill walk, a
             statistically significant change; when men and women were analyzed separately, the
             increase was significant in the men and not in the women. The evidence is mixed rather
             than universal: a much smaller 1995 study of nine female college volleyball players
@@ -435,7 +435,7 @@ export default {
             when cold or stressed, the NHS describes this as Raynaud's, where blood stops flowing
             properly to the fingers and toes. It is common and usually not serious, and the NHS
             lists keeping warm, avoiding sudden temperature changes, not smoking and exercising
-            regularly among the things that help (reviewed 20 July 2023). A cold garage or
+            regularly among the things that help (reviewed 20 July 2023). A <a href="/treadmill-in-garage/" class="text-[#0F62FE] font-medium" data-autolink>cold garage</a> or
             basement treadmill can trigger it; warm socks and warming up indoors first are
             sensible. Sometimes Raynaud's is a sign of another condition, so mention it to your
             doctor.

@@ -193,7 +193,7 @@ export default {
             is moving is one way the console can lose track of the deck. Our
             <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium">treadmill surge protector guide</a>
             explains the ratings.</li>
-            <li><strong>A clean power cycle.</strong> Remove the key, switch off at the power switch near the cord, unplug,
+            <li><strong>A clean power cycle.</strong> Remove the key, switch off at the <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> near the cord, unplug,
             wait, plug back in and switch on. For a tripped power switch, the PFTL90924.1 manual says to wait five
             minutes before pressing it back in. Then calibrate.</li>
           </ol>`,
@@ -272,7 +272,7 @@ export default {
       heading: 'iFIT Changing the Incline, or Not Changing It',
       html: `          <p>
             Two opposite complaints come from iFIT owners. One is the incline &ldquo;auto activating&rdquo;, as a search about
-            a ProForm 4318 put it. The other is &ldquo;why won&rsquo;t the iFIT treadmill control my speed or incline
+            a ProForm 4318 put it. The other is &ldquo;why won&rsquo;t the <a href="/best-ifit-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>iFIT treadmill</a> control my speed or incline
             automatically&rdquo;. Both usually come down to how iFIT workouts work.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Incline moving on its own</h3>
@@ -282,7 +282,7 @@ export default {
             iFIT&rsquo;s help article on SmartAdjust (fetched 7 Dec 2026) says it &ldquo;automatically scales your workout
             as you make adjustments to speed or incline&rdquo;. As of August 2026 it also uses your recent workout history
             to set the workout&rsquo;s starting level. iFIT&rsquo;s ActivePulse article says that with ActivePulse on and a
-            Bluetooth heart rate monitor connected, the workout&rsquo;s intensity is adjusted automatically to keep you in a
+            Bluetooth <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>heart rate monitor</a> connected, the workout&rsquo;s intensity is adjusted automatically to keep you in a
             target heart rate zone. Current ProForm Amazon listings describe ActivePulse as adjusting both speed and incline.
             iFIT also notes that turning on ActivePulse turns on SmartAdjust.
           </p>
@@ -488,7 +488,7 @@ export default {
           </p>
           <ul>
             <li>ProForm user&rsquo;s manuals for model numbers PFTL90924.1 and PFTL16925.1 (PDFs hosted by Lowe&rsquo;s),
-            PFTL59721.0 (PDF hosted by Costco), and PFTL10916.0, PFTL34616.1 and PFTL97718.1 (PDFs hosted by Home Depot).</li>
+            PFTL59721.0 (PDF hosted by Costco), and PFTL10916.0, PFTL34616.1 and PFTL97718.1 (PDFs hosted by <a href="/home-depot-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Home Depot</a>).</li>
             <li>The maintenance-mode pages of the ProForm PFTL01411.0, PFTL14511.1 and ProForm 2400 manuals, and the
             troubleshooting page of the ProForm ZT6 manual, through manual archive sites.</li>
             <li>iFIT&rsquo;s help articles &ldquo;Introducing SmartAdjust&rdquo; and &ldquo;Get to Know ActivePulse&rdquo;

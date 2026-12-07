@@ -42,7 +42,7 @@ export default {
             It is not 10 degrees; a 10-degree slope would be a 17.6% grade.</li>
             <li><strong>In height climbed:</strong> about 525 feet for every mile of belt you walk,
             and about 788 feet in a 30-minute walk at 3 mph.</li>
-            <li><strong>On the machine itself:</strong> a 60-inch belt tilted to 10% has its front
+            <li><strong>On the machine itself:</strong> a <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch belt</a> tilted to 10% has its front
             end about 6 inches higher than at 0%.</li>
             <li><strong>In effort:</strong> walking 3 mph at 10% is about 7.4 METs by the American
             College of Sports Medicine (ACSM) walking equation, roughly 2.25 times the cost of
@@ -298,8 +298,8 @@ export default {
             Ten, twelve and fifteen are the three grades people compare most, partly because they
             are the most common maximums on home treadmills. Here they are side by side, with 1%
             and 5% for reference. Effort is from the ACSM walking equation at 3 mph; calories are
-            gross estimates for a 30-minute walk by a 154 lb (70 kg) person, without holding the
-            rails.
+            gross estimates for a 30-minute walk by a 154 lb (70 kg) person, without <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>holding the
+            rails</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -519,7 +519,7 @@ export default {
       heading: 'Which Treadmills Reach 10% Incline?',
       html: `          <p>
             Ten percent is a common dividing line. Many entry-level powered treadmills stop there,
-            mainstream home machines usually go to 12 or 15%, and incline trainers go much further.
+            mainstream home machines usually go to 12 or 15%, and <a href="/incline-trainer-vs-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline trainers</a> go much further.
           </p>
           <ul>
             <li><strong>Walking pads:</strong> most have no incline. Those that do usually have a

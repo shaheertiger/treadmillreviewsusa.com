@@ -144,7 +144,7 @@ export default {
             models it is on the frame rather than the console. Treadmill Doctor, a long-running parts
             seller, says the model number on an upright treadmill is usually on the underside of the steel
             frame deck, and if not there, at the front base where the power cord enters (checked 7 December
-            2026). On a folding XP or Crosswalk, fold the deck up, or look low on the frame by the power
+            2026). On a folding XP or Crosswalk, <a href="/how-to-fold-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>fold the deck</a> up, or look low on the frame by the power
             cord and the reset/off breaker. Copy the whole number, including the digits after the last
             point: Treadmill Doctor notes that ICON brands, ProForm among them, need the complete model
             number to identify parts, and two revisions of the same XP 542e have separate manuals.
@@ -227,7 +227,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">3. The reset/off circuit breaker</h3>
           <p>
             Old ProForms have a reset/off circuit breaker on the frame near the power cord (the 600i calls
-            it the power switch). If it protrudes, it has tripped. The instruction in every manual is the
+            it the <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a>). If it protrudes, it has tripped. The instruction in every manual is the
             same: wait five minutes, then press it back in. If the treadmill switches off during a workout,
             check the breaker, then unplug the cord, wait five minutes and plug it back in, then reseat the
             key. If it still will not run, the manuals&rsquo; last step is to call service.
@@ -332,7 +332,7 @@ export default {
             with the platform. Our
             <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">treadmill belt slipping</a>
             guide covers telling a worn belt from a loose drive belt; the XP 550s part list shows a separate
-            motor belt and motor tension bolts, so a slipping drive belt is possible too.
+            <a href="/treadmill-drive-belt/" class="text-[#0F62FE] font-medium" data-autolink>motor belt</a> and motor tension bolts, so a slipping drive belt is possible too.
           </p>`,
     },
     {
@@ -523,7 +523,7 @@ export default {
             vulnerable to power problems: the XP 550s manual says a missing or failed surge suppressor can
             damage the control system. If you replace a controller, fix the power supply at the same time.
             Second, a slipping or dragging belt makes the motor draw more current; a new controller on a
-            worn belt and platform may fail again, so price the belt and deck before buying a board.
+            <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="text-[#0F62FE] font-medium" data-autolink>worn belt</a> and platform may fail again, so price the belt and deck before buying a board.
           </p>
           <p>
             Our <a href="/proform-treadmill-repair/" class="text-[#0F62FE] font-medium">ProForm treadmill repair</a>

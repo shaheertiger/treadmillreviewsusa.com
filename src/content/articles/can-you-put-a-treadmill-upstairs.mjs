@@ -158,7 +158,7 @@ export default {
           </p>
           <p>
             Walking pads are a different scale entirely. The WalkingPad Z1 weighs 50 lb and supports
-            up to 242 lb, and the WalkingPad C2 weighs 55 lb and supports up to 220 lb, per their
+            up to 242 lb, and the <a href="/walkingpad-c2-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad C2</a> weighs 55 lb and supports up to 220 lb, per their
             Amazon listings ($329 and $399 on Amazon, 7 Dec 2026). The listings do not give a full
             footprint, but at a few hundred pounds in total, the floor load question does not
             really arise. Our
@@ -349,7 +349,7 @@ export default {
             box has to pivot, and at the top, where it has to turn into a hallway and then through a
             bedroom door. Measure the narrowest width, the headroom above the stairs where the box
             will be tilted, and the length available at each landing. A 40-inch-wide box such as the
-            Horizon 7.8 AT's will not pass through a standard interior door flat, so it has to go
+            <a href="/horizon-7-8-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.8 AT</a>'s will not pass through a standard interior door flat, so it has to go
             on edge.
           </p>
           <p>
@@ -376,7 +376,7 @@ export default {
             roof, a dormer or a low beam, and you stand higher on a treadmill than you think. The
             rule of thumb from our main space guide is your height plus the deck height plus at
             least 12 inches of head clearance. Horizon lists a step-on height of 8 5/8 inches for the
-            7.0 AT and 8 3/4 inches for the 7.4 AT and 7.8 AT.
+            7.0 AT and 8 3/4 inches for the <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>7.4 AT</a> and 7.8 AT.
           </p>
           <ul>
             <li><strong>A 6 ft user on the Horizon 7.0 AT at flat:</strong> 72 + 8.6 + 12 = about
@@ -402,7 +402,7 @@ export default {
       heading: 'Is a Walking Pad Better Upstairs?',
       html: `          <p>
             If you mainly walk, a walking pad is often the better choice for an upstairs room. It
-            weighs a fraction of a full treadmill (50 to 55 lb for the WalkingPad Z1 and C2, per
+            weighs a fraction of a full treadmill (50 to 55 lb for the <a href="/walkingpad-z1-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad Z1</a> and C2, per
             their Amazon listings), so floor load, stairs and moving it around all stop being
             questions. One person can carry it up in its box. It slides under a bed or a sofa when
             you are not using it.

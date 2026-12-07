@@ -44,9 +44,9 @@ export default {
           <ul>
             <li><strong>Best overall:</strong> Hccsport 4.0HP 3-in-1, $279.99, the only pick whose listing gives the desk size, the handlebar height range and the weight rating together.</li>
             <li><strong>Biggest desktop:</strong> GYMAX Treadmill with Desk, $269.99, with a 26.7 by 13-inch table top, the largest stated, but no incline and no weight rating in its bullets.</li>
-            <li><strong>Best with a powered incline:</strong> UREVO 10% Auto Incline Walking Pad with Adjustable Laptop Desk, $323.99, the only pick that raises the deck at the touch of a button.</li>
-            <li><strong>Steepest incline:</strong> YPOO Walking Pad with Removable Desk, $227.99, with three levels at 0, 10 and 16% and a 300 lb rating.</li>
-            <li><strong>Cheapest:</strong> Advzon Walking Pad Treadmill with Desk Workstation, $159.99, with a 3.0 HP brushless motor and handrails from 36 to 44 inches, but no stated weight rating.</li>
+            <li><strong>Best with a powered incline:</strong> <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a> 10% Auto Incline Walking Pad with Adjustable Laptop Desk, $323.99, the only pick that raises the deck at the touch of a button.</li>
+            <li><strong>Steepest incline:</strong> <a href="/ypoo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>YPOO Walking Pad</a> with Removable Desk, $227.99, with three levels at 0, 10 and 16% and a 300 lb rating.</li>
+            <li><strong>Cheapest:</strong> Advzon Walking Pad Treadmill with Desk Workstation, $159.99, with a 3.0 HP <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a> and handrails from 36 to 44 inches, but no stated weight rating.</li>
           </ul>
           <p>
             A built-in desk is a laptop desk, not a full workstation: it moves with the handlebar, it is only about a
@@ -218,7 +218,7 @@ export default {
             That makes the handlebar's height range the single most important figure on a walking pad with a desk, and
             it is the one most listings leave out. Three give a range: the Hccsport (41 to 51 inches, in 10 steps), the
             Advzon (36 to 44 inches), and the RUNIMON we left out on price (36.6 to 42.5 inches). The YPOO gives a user
-            height range instead, 4 feet 11 inches to 6 feet 5 inches. The Acezoe, UREVO and FUNMILY say only that the
+            height range instead, 4 feet 11 inches to 6 feet 5 inches. The Acezoe, UREVO and <a href="/funmily-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>FUNMILY</a> say only that the
             handlebar or desk is adjustable.
           </p>
           <p>

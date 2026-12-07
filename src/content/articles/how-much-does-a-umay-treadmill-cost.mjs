@@ -46,7 +46,7 @@ export default {
       html: `          <p>
             <strong>A UMAY treadmill costs $129.49 to $499.99 on Amazon and $159.99 to $599.99 on UMAY’s own store on
             7 December 2026, with most models selling for about $240 to $300.</strong> That puts UMAY at the bottom of
-            the market: the cheapest machine with a 20% incline costs less than many brands’ flat walking pads.
+            the market: the cheapest machine with a 20% incline costs less than many brands’ flat <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pads</a>.
           </p>
           <ul>
             <li><strong>Walking pads:</strong> $129.49 (Amazon, a 15% incline pad with side handlebars) to $239.99
@@ -230,7 +230,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            <strong>The pattern is clear.</strong> On the 20% incline treadmills, Amazon was cheaper by $111 to $176,
+            <strong>The pattern is clear.</strong> On the 20% <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>incline treadmills</a>, Amazon was cheaper by $111 to $176,
             which is 28% to 41% off UMAY’s own store price. On the 40% walker and the vibration pad the two were level.
             We did not find the SF20, U20F, U16F, X5F, U19F, X9F or U80 on Amazon US under any search we ran, so for
             those, UMAY’s store is the place to buy. Our UMAY review found the same gap for the SF20 and U20F in November.
@@ -249,7 +249,7 @@ export default {
       id: 'price-history',
       heading: 'What UMAY Treadmills Have Sold For',
       html: `          <p>
-            UMAY’s store prices barely moved through Black Friday and Cyber Monday. The prices below come from our own
+            UMAY’s store prices barely moved through Black Friday and <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium" data-autolink>Cyber Monday</a>. The prices below come from our own
             UMAY pages, with the date each was seen, set against the price on 7 December 2026.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
@@ -389,7 +389,7 @@ export default {
       html: `          <p>
             No. None of the UMAY Amazon listings or store pages we read on 7 December 2026 requires an app or a
             membership to run the machine; each has its own console, remote or handlebar buttons. UMAY’s home page says
-            its products work with the Zwift, Kinomap and SPAX apps and promotes SPAX’s “50K+ Classes”, but it does not
+            its products work with the Zwift, <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium" data-autolink>Kinomap</a> and SPAX apps and promotes SPAX’s “50K+ Classes”, but it does not
             give a price for any of them, and we did not price those third-party apps for this page. We have left any
             app cost out of the sums below.
           </p>
@@ -469,10 +469,10 @@ export default {
             that make the most sense, and where to buy them.
           </p>
           <ul>
-            <li><strong>Cheapest UMAY of any kind:</strong> the 15% incline walking pad with side handlebars at $129.49
+            <li><strong>Cheapest UMAY of any kind:</strong> the 15% <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium" data-autolink>incline walking pad</a> with side handlebars at $129.49
             on Amazon. It is not on UMAY’s store, so Amazon’s terms apply.</li>
             <li><strong>Cheapest UMAY with full-height handrails:</strong> the 32% incline walker at $189.99 on Amazon,
-            $110 under the X5FD 32% on UMAY’s store. Read the belt length in the bullets: one 32% listing gives 38.6
+            $110 under the X5FD 32% on UMAY’s store. Read the <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium" data-autolink>belt length</a> in the bullets: one 32% listing gives 38.6
             inches, the other 36.8.</li>
             <li><strong>Best value overall:</strong> a 20% powered-incline, 400 lb folding treadmill at $253.99 to
             $289.99 on Amazon, against $429.99 for the L10 on UMAY’s store.</li>

@@ -147,7 +147,7 @@ export default {
           <ul>
             <li><strong>Price:</strong> $1,199 at LifeSmart (5 Nov 2026) and on Amazon (21, 27 and 30 Nov 2026). Amazon showed no price or stock on 7 Dec 2026.</li>
             <li><strong>Core specs:</strong> 20 x 60 in. belt, 0&ndash;14 mph, 3.5 HP brushless motor, -3% to 10% power incline, 300 lb user capacity.</li>
-            <li><strong>What sets it apart:</strong> PowerTouch automatic fold and unfold with an infrared safety sensor, plus Kinomap and Zwift over Bluetooth and wireless charging.</li>
+            <li><strong>What sets it apart:</strong> PowerTouch automatic fold and unfold with an infrared safety sensor, plus Kinomap and <a href="/zwift-treadmill-guide/" class="text-[#0F62FE] font-medium" data-autolink>Zwift</a> over Bluetooth and wireless charging.</li>
             <li><strong>Warranty:</strong> one year, limited, original purchaser, claimed through the place of purchase.</li>
             <li><strong>TM4000 or TM4000C?</strong> Same price, same deck and speed; the C version adds a reinforced frame, wireless charging and 26 programs, per LifeSmart. Buy the C.</li>
           </ul>
@@ -333,7 +333,7 @@ export default {
       html: `          <p>
             The TM4000C has an LED console, not a touchscreen. The listing describes a 4-window HD LED display with a full
             matrix window showing time, speed, distance, calories and more, a multi-colour LED speed dial with start and stop,
-            quick keys for incline and decline, and EKG handgrip pulse sensors. Around it are a cooling fan, a device shelf for
+            quick keys for incline and decline, and EKG handgrip pulse sensors. Around it are a <a href="/best-treadmills-with-fan/" class="text-[#0F62FE] font-medium" data-autolink>cooling fan</a>, a device shelf for
             a phone or tablet, two bottle holders, dual Bluetooth speakers, a wireless charging pad, and USB and USB-C ports.
           </p>
           <p>
@@ -347,8 +347,8 @@ export default {
             video routes or run in Zwift on a phone or tablet on the shelf, with the treadmill&rsquo;s speed feeding the app.
             The listing does not say whether either app can change the treadmill&rsquo;s speed or incline for you, so treat
             app control as unconfirmed. Both apps charge their own subscriptions; the TM4000C itself needs none, which is a
-            real saving against iFIT-based treadmills whose classes cost $39 a month (the figure NordicTrack&rsquo;s T Series
-            10 listing gives for iFIT Pro).
+            real saving against iFIT-based treadmills whose classes cost $39 a month (the figure NordicTrack&rsquo;s <a href="/nordictrack-t-series-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>T Series
+            10</a> listing gives for iFIT Pro).
           </p>
           <ul>
             <li>For routes and video runs: ${A('/best-treadmills-with-kinomap/', 'treadmills that work with Kinomap')}.</li>
@@ -357,7 +357,7 @@ export default {
           </ul>
           <p>
             What the console does not do: no streaming, no built-in classes, no screen mirroring (that starts at the
-            TM5000&rsquo;s 16-inch screen), and the listing names no Apple Watch or Apple Health link. If you want to record
+            TM5000&rsquo;s 16-inch screen), and the listing names no <a href="/best-treadmills-for-apple-watch/" class="text-[#0F62FE] font-medium" data-autolink>Apple Watch</a> or Apple Health link. If you want to record
             runs in Apple Health or Strava, plan to do it through the app you use on the shelf.
           </p>`,
     },
@@ -378,7 +378,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            <strong>What that tells you.</strong> LifeSmart did not discount the TM4000C for Black Friday or Cyber Monday, so
+            <strong>What that tells you.</strong> LifeSmart did not discount the TM4000C for Black Friday or <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium" data-autolink>Cyber Monday</a>, so
             there is no sale price to wait for; $1,199 is the price. What did change was stock: it fell from four to three on
             Amazon over the holiday weekend, and by 7 December Amazon returned no price at all, which usually means the
             listing has no available offer. Check LifeSmart&rsquo;s own store before assuming it is gone.
@@ -554,7 +554,7 @@ export default {
           <ul>
             <li>You would rather have a 10-year or lifetime frame warranty than an automatic fold: see the alternatives above
             and ${A('/best-treadmills-with-long-warranty/', 'the longest-warranty treadmills')}.</li>
-            <li>You need more than 300 lb of capacity or a 22-inch belt.</li>
+            <li>You need more than 300 lb of capacity or a <a href="/best-wide-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>22-inch belt</a>.</li>
             <li>You want decline on a brand with longer cover: see ${A('/best-treadmills-with-decline/', 'treadmills with decline')}.</li>
           </ul>
           <p>

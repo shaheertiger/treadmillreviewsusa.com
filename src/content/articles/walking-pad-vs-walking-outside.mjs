@@ -44,7 +44,7 @@ export default {
           </p>
           <ul>
             <li><strong>Calories:</strong> the 2024 Compendium of Physical Activities lists
-            treadmill walking at 3.0 to 3.4 mph at 3.8 METs and outdoor walking at 2.8 to 3.4 mph
+            treadmill walking at 3.0 to 3.4 mph at 3.8 <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>METs</a> and outdoor walking at 2.8 to 3.4 mph
             on a firm, level surface at the same 3.8 METs. Speed for speed, the energy cost is
             about the same.</li>
             <li><strong>Desk speeds:</strong> the Compendium puts treadmill walking at 1.2 to 1.9
@@ -76,7 +76,7 @@ export default {
       heading: 'Is a Walking Pad Easier Than Walking Outside?',
       html: `          <p>
             Not at the same speed. The research on motorised treadmills, which is the same kind of
-            moving belt a walking pad uses, finds that indoor and outdoor walking at matched speeds
+            moving belt a <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> uses, finds that indoor and outdoor walking at matched speeds
             are very close, and where they differ, the treadmill is slightly harder rather than
             easier.
           </p>
@@ -345,7 +345,7 @@ export default {
       html: `          <p>
             Here is how the two compare on everything that tends to matter when people choose
             between them. "Pad" means a typical under-desk walking pad; check your own model's
-            listing for its speed range, belt size and incline.
+            listing for its speed range, <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium" data-autolink>belt size</a> and incline.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

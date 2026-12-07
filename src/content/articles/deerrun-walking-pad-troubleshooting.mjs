@@ -159,8 +159,8 @@ export default {
           </ol>
           <h3 class="${h3}">Codes that are worth a check before you call</h3>
           <p>
-            Without DeerRun&rsquo;s table we will not assign a meaning to any number. What we can say is that on walking
-            pads generally, the faults owners can clear themselves are the ones tied to the safety key, the power supply,
+            Without DeerRun&rsquo;s table we will not assign a meaning to any number. What we can say is that on <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking
+            pads</a> generally, the faults owners can clear themselves are the ones tied to the safety key, the power supply,
             heat and belt friction, which are exactly the four DeerRun lists. Codes that point at wiring, the motor or the
             control board are for DeerRun, not for a screwdriver: its guidance is that ordinary users are not advised to
             disassemble the machine, and its warranty excludes &ldquo;man-made damage&rdquo;, so ask DeerRun before you open the motor hood.
@@ -289,7 +289,7 @@ export default {
           <h3 class="${h3}">3. Re-pair it</h3>
           <p>
             Remotes on budget walking pads usually pair at power-on, often by holding a button on the remote while the
-            pad is switched on at its power switch. The exact button and timing vary by model, so use the pairing steps in
+            pad is switched on at its <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a>. The exact button and timing vary by model, so use the pairing steps in
             your DeerRun manual, or ask support for them with your model and order number. Close the PitPat app while
             pairing, in case the app connection is interfering.
           </p>
@@ -313,7 +313,7 @@ export default {
             the same point, calling 3.8 mph &ldquo;already quite fast&rdquo; for desk use.
           </p>
           <p>
-            The 2-in-1 models with a handlebar work differently. DeerRun says of the A6 Plus that with the handle folded
+            The <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium" data-autolink>2-in-1 models</a> with a handlebar work differently. DeerRun says of the A6 Plus that with the handle folded
             down you use it for walking, and that raising the handle increases the maximum speed to 7.5 mph. Its handlebar
             models on Amazon (the A1, ASIN B0FL6JHS1F, and the foldable 9% incline pad, ASIN B0H2HVXBHC) are listed at 0.6
             to 7.5 mph. So if a handlebar DeerRun will not go above walking pace:
@@ -347,7 +347,7 @@ export default {
           </p>
           <h3 class="${h3}">Auto incline: Z10 family</h3>
           <p>
-            The Z10&rsquo;s 12 incline levels are powered and, per its Amazon listing, adjusted from the remote or the app.
+            The Z10&rsquo;s 12 <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline levels</a> are powered and, per its Amazon listing, adjusted from the remote or the app.
             If the incline will not move:
           </p>
           <ul>
@@ -525,7 +525,7 @@ export default {
             <li>Your order number and where you bought the pad (DeerRun, Amazon or Target).</li>
             <li>The model from the label on the machine.</li>
             <li>The exact error code, with a photo of the display.</li>
-            <li>A short video of the fault: the pad stopping, the belt slipping, the noise.</li>
+            <li>A short video of the fault: the pad stopping, the <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium" data-autolink>belt slipping</a>, the noise.</li>
             <li>What you have already checked: outlet and cord, safety key, cooling time, belt and lubrication.</li>
           </ul>
           <h3 class="${h3}">What the warranty says</h3>

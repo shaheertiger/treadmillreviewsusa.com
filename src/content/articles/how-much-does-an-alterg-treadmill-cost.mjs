@@ -57,7 +57,7 @@ export default {
             Clinic in Utah (down to $12.50 on a membership), $30 at the University of Washington
             and $75 at the Shirley Ryan AbilityLab in Chicago.</li>
             <li><strong>Home alternative:</strong> Boost Treadmills lists a home rental of its
-            Boost 3 air-pressure treadmill online at $499, and its HSA/FSA guide quotes rentals
+            Boost 3 air-pressure treadmill online at $499, and its <a href="/are-treadmills-hsa-fsa-eligible/" class="text-[#0F62FE] font-medium" data-autolink>HSA/FSA</a> guide quotes rentals
             from $599 a month.</li>
           </ul>
           <p>
@@ -206,7 +206,7 @@ export default {
             used market, where prices depend on age, service history and whether the seller will
             arrange a technician-supervised move. We did not find a reliable source of used AlterG
             prices to quote, so ask any seller for the serial number and service records, and ask
-            AlterG whether the unit can still be serviced and put under an extended warranty.
+            AlterG whether the unit can still be serviced and put under an <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium" data-autolink>extended warranty</a>.
           </p>`,
     },
     {

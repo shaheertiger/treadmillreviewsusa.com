@@ -140,7 +140,7 @@ export default {
             <strong>2. The board light is out.</strong> Many motor control boards carry one or more small LEDs.
             BH Fitness&rsquo;s service manual for its S1Ti, T300i and T500i treadmills tells technicians that
             with the unit plugged in and switched on, the controller light should be on if 110 VAC is present
-            at the controller. Treadmill Doctor, a parts supplier, documents a board family whose yellow LVS
+            at the controller. Treadmill Doctor, a <a href="/treadmill-parts/" class="text-[#0F62FE] font-medium" data-autolink>parts supplier</a>, documents a board family whose yellow LVS
             light should be lit whenever the machine has AC power, and says that if AC power is present and
             that light stays dark, the controller should be replaced. You need the hood off to see it, so read
             the safety section below first.
@@ -434,7 +434,7 @@ export default {
             <li><strong>MC1648DLS</strong>, sold as a replacement for 406077 and ZE0824, listed for the
             NordicTrack 1750 and 2450, several ProForm Pro and Carbon T models and FreeMotion machines.</li>
             <li><strong>MC-2100</strong> in several revisions (REV B, SDI REV A, 12A, WA), listed for older
-            ProForm, NordicTrack and Reebok treadmills.</li>
+            ProForm, NordicTrack and <a href="/reebok-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Reebok treadmills</a>.</li>
           </ul>
           <p>
             Three warnings in those listings are worth repeating. <strong>Socket colour matters:</strong> the
