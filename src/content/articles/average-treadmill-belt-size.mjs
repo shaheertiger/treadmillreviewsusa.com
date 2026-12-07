@@ -146,9 +146,10 @@ const TOP1 = sizeCounts[0];
 const TOP2 = sizeCounts[1];
 const TOP3 = sizeCounts[2];
 
+const rng = (a, b) => (a === b ? `${fmt(a)} in (all)` : `${fmt(a)}-${fmt(b)} in`);
 const catRows = CATS.map((c) => {
   const s = S(c);
-  return `<tr><td class="${td}"><strong>${c}</strong></td><td class="${td}">${s.n}</td><td class="${td}"><strong>${fmt(s.mw)} in</strong> (${cm(s.mw)} cm)</td><td class="${td}"><strong>${fmt(s.ml)} in</strong> (${cm(s.ml)} cm)</td><td class="${td}">${fmt(s.minW)}-${fmt(s.maxW)} in</td><td class="${td}">${fmt(s.minL)}-${fmt(s.maxL)} in</td></tr>`;
+  return `<tr><td class="${td}"><strong>${c}</strong></td><td class="${td}">${s.n}</td><td class="${td}"><strong>${fmt(s.mw)} in</strong> (${cm(s.mw)} cm)</td><td class="${td}"><strong>${fmt(s.ml)} in</strong> (${cm(s.ml)} cm)</td><td class="${td}">${rng(s.minW, s.maxW)}</td><td class="${td}">${rng(s.minL, s.maxL)}</td></tr>`;
 }).join('\n              ');
 
 const widthBands = [

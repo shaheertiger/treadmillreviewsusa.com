@@ -85,7 +85,7 @@ export default {
               <tr><td class="${td}">Size folded (W x H x D)</td><td class="${td}">35 x 63 x 43 in.</td><td class="${td}">Amazon listing, LS10.0T-2</td></tr>
               <tr><td class="${td}">Unit weight</td><td class="${td}">234 lb (Amazon); 229 lb (2012 European manual)</td><td class="${td}">Two sources, close agreement</td></tr>
               <tr><td class="${td}">Programs</td><td class="${td}">11 (2010 console) or 12 program keys (2012 console)</td><td class="${td}">Owner&rsquo;s manuals</td></tr>
-              <tr><td class="${td}">Heart rate</td><td class="${td}">Hand-grip sensors; a chest strap is listed in the 2010 hardware pack</td><td class="${td}">2010 owner&rsquo;s manual</td></tr>
+              <tr><td class="${td}">Heart rate</td><td class="${td}">Grip pulse handrails (the 2010 manual includes a chest strap with the LS13.0T only)</td><td class="${td}">2010 owner&rsquo;s manual</td></tr>
               <tr><td class="${td}">Extras</td><td class="${td}">Speakers and audio-in, personal fan, USB port, LiveTrack fitness journal, reading rack</td><td class="${td}">Owner&rsquo;s manuals</td></tr>
               <tr><td class="${td}">Electrical (US)</td><td class="${td}">Dedicated circuit; minimum 15 A (2010 manual) or 20 A (2012 manual)</td><td class="${td}">Owner&rsquo;s manuals</td></tr>
               <tr><td class="${td}">Warranty when new</td><td class="${td}">Lifetime frame, lifetime drive and elevation motors, 3 yr electronics and parts, 1 yr labour</td><td class="${td}">Owner&rsquo;s manuals and Amazon listing</td></tr>
@@ -142,11 +142,14 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Dimensions when apart</h3>
           <p>
             We found no published figure for the LS10.0T taken apart or in its shipping box. What the 2010 owner&rsquo;s
-            manual does show is how little comes apart: assembly attaches the two console masts and the console to the
-            base, so dismantling it for a move means removing those and leaving a folding base that carries the deck,
-            motor and rollers. That base is most of the 229 to 234 lb, so taking the console off does not make the
-            machine light. For most moves it is easier to fold it, lock it and roll it on its rear wheels, as the
-            manual describes. Our guides to
+            manual does show is how little comes apart: the box holds the base plus a console assembly, two console
+            masts, caps, boots, hardware, a safety key and a power cord, so dismantling it for a move means removing
+            the console and masts and leaving a folding base that carries the deck, motor and rollers. That base is
+            most of the 229 to 234 lb, so taking the console off does not make the machine light. The manual also
+            warns that the deck has high-pressure shocks and may spring open if mishandled, and says not to lift or
+            transport the unit unless it is upright and folded with the lock latch secure. Johnson&rsquo;s Treadmill
+            Guide gives the moving method for folding models: fold and latch it, grasp the handlebars, tilt it back
+            and roll it on its two wheels. Our guides to
             <a href="/how-to-move-a-treadmill/" class="${a}">moving a treadmill</a> and
             <a href="/how-much-does-a-treadmill-weigh/" class="${a}">how much treadmills weigh</a> cover the rest.
           </p>
@@ -376,8 +379,8 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Where to buy the parts</h3>
           <p>
             FitnessRepairParts.com lists all four LS10.0T versions with exploded diagrams. On 7 December 2026 it
-            showed 189 parts for the TM406, about 185 for the TM406B, 164 for the TM438 and 169 for the TM438C. Each
-            version had five parts marked no longer available, always including the speed sensor (49004899) and the
+            showed about 185 parts for the TM406B, 164 for the TM438 and 169 for the TM438C (the TM406 showed 189 when
+            we checked it in October). Each version had five parts marked no longer available, always including the speed sensor (49004899) and the
             incline motor (49009404), plus the keypad overlay, a washer and one other small part.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
