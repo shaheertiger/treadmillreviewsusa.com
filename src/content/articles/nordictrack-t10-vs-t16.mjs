@@ -533,7 +533,7 @@ export default {
   mistakes: [
     {
       title: 'Paying a large premium for the screen alone',
-      body: 'The screen is the main difference and the part with the shortest warranty, one year on both. At a $0 to $150 gap the bigger screen is good value; at $300 the same money is two-thirds of the way to a Commercial 1250 with decline.',
+      body: 'The screen is the main difference and the part with the shortest warranty, one year on both. At a $0 to $150 gap the bigger screen is good value; at $300 the same money covers 60% of the step from a T Series 10 to a Commercial 1250 with decline.',
     },
     {
       title: 'Reading the higher motor rating as more durability',

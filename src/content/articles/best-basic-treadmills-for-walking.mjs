@@ -202,7 +202,7 @@ export default {
           </p>
           <ul>
             <li><strong>A bare figure</strong> ("2.25 HP motor" on the XTERRA pair, "2.5HP" on the Sunny SF-T7718). Treat it as a peak figure unless the maker says otherwise.</li>
-            <li><strong>A "max" or "peak" figure</strong> ("max 4.5 HP" on the WELLFIT, "max 4.0 HP" on its cheaper sibling). These are the highest output the motor reaches briefly, not what it holds for an hour.</li>
+            <li><strong>A "max" or "peak" figure</strong> ("max 4.5 HP" on the WELLFIT 15%, "max 4.0 HP" on WELLFIT's cheaper 450 lb, 2-level model). These are the highest output the motor reaches briefly, not what it holds for an hour.</li>
             <li><strong>No figure at all</strong>, as on the Horizon T101 Connect, whose listing describes an "ultra-quiet" Johnson Drive System motor and a lifetime motor warranty but no horsepower.</li>
           </ul>
           <p>
@@ -339,7 +339,7 @@ export default {
           <ul>
             <li><strong>XTERRA:</strong> the TRX1200 has Bluetooth FTMS for third-party apps such as Zwift and Kinomap; XTERRA says its own XF Connect app is "free for life with your serial number". Third-party apps may charge, as XTERRA's own product video notes.</li>
             <li><strong>Sunny:</strong> both incline models pair with the SunnyFit app, which the listings call free; the SF-T7718 lists no app.</li>
-            <li><strong>WELLFIT:</strong> Bluetooth to the WELLFIT app, Kinomap and Apple Health, per the listing of its 400 lb sibling; the 15% model's listing mentions a smart app via Bluetooth.</li>
+            <li><strong>WELLFIT:</strong> the 15% model's listing describes a smart app over Bluetooth for control, tracking and programs, and does not say whether it costs anything.</li>
             <li><strong>SOLE:</strong> SOLE+ app pairing, per the F50's Amazon listing. SOLE does not state a price for it on the F50 listing.</li>
             <li><strong>Horizon (not a card):</strong> the T101 Connect listing names JRNY, Peloton and Zwift and adds "Separate subscriptions required for fitness apps." The treadmill itself still works without them.</li>
           </ul>
@@ -379,8 +379,8 @@ export default {
       heading: 'How We Chose',
       html: `          <p>
             Not tested hands-on; picked from listings, maker specifications and owner reviews. We searched Amazon for
-            basic and walking treadmills on 7 December 2026, read the listing details for more than 15 candidates, and
-            checked the makers' own stores for XTERRA, Sunny Health & Fitness, Horizon, SOLE and WELLFIT's Amazon pages.
+            basic and walking treadmills on 7 December 2026, read the full listing details for about 15 candidates, and
+            checked the makers' own stores for XTERRA, Sunny Health & Fitness, Horizon and SOLE. WELLFIT figures come from its Amazon listings.
             A machine got a card only if it passed the five rules above, came from a named brand, and gave a belt size,
             a motor figure and a weight rating in its listing or on the maker's site.
           </p>
@@ -400,8 +400,8 @@ export default {
             <li><strong>Measure the space.</strong> Allow the treadmill's length plus clear space behind it; our main walking guide covers placement. The XTERRA TRX1000 is 64 inches long set up, per XTERRA; the Sunny Auto Incline is 63.8 inches, per its listing.</li>
             <li><strong>Check the belt against your height and pace</strong> using the table above. If you are over 5 feet 10 or walk fast, rule out the 47 and 50-inch belts.</li>
             <li><strong>Check the weight rating</strong> against your weight plus a margin, and ideally against anyone else in the house who will use it.</li>
-            <li><strong>Check the outlet.</strong> Horizon says the T101 is not compatible with GFCI outlets, and WELLFIT's listing says its treadmill must go into a grounded outlet. Plug a treadmill straight into the wall, not a power strip.</li>
-            <li><strong>Check delivery and assembly.</strong> The Sunny Auto Incline arrives fully assembled, per its listing; WELLFIT's 400 lb sibling says 95% pre-assembled; the SOLE F50 ships by freight, curbside only, per its listing. A treadmill can weigh over 100 lb (the TRX1000 is 103.6 lb, per XTERRA), so plan how it gets inside.</li>
+            <li><strong>Check the outlet.</strong> Horizon's spec table says the T101 and T202 need a 120V outlet and are not compatible with GFCI outlets. Read your model's electrical requirements before delivery, and plug a treadmill straight into the wall, not a power strip.</li>
+            <li><strong>Check delivery and assembly.</strong> The Sunny Auto Incline arrives fully assembled, per its listing; the SOLE F50 ships by freight, curbside only, per its listing. A treadmill can weigh over 100 lb (the TRX1000 is 103.6 lb, per XTERRA), so plan how it gets inside.</li>
           </ol>
           <p>
             If you are buying for an older parent, our guide to the

@@ -4,7 +4,7 @@ const link = 'text-[#0F62FE] font-medium';
 
 export default {
   slug: 'nordictrack-t-series-10-treadmill',
-  title: 'NordicTrack T Series 10 Treadmill Review (2026): Specs, Price, vs 16',
+  title: 'NordicTrack T Series 10 Treadmill Review (2026): Specs, vs 16',
   description:
     'The NordicTrack T Series 10 has a 20 x 60 in. belt, 12 mph, 12% incline, a 325 lb limit and a 10 in. touchscreen, $999 on Amazon (7 Dec 2026).',
   crumbLabel: 'NordicTrack T Series 10',
@@ -291,7 +291,7 @@ export default {
             Commercial 1250 and 1750.
           </p>
           <p>
-            A rating is a maximum, not a comfortable working load. Most buying guides suggest leaving a margin of
+            A rating is a maximum, not a comfortable working load. Our own rule of thumb is to leave a margin of
             roughly 50 lb under the limit for running, because each foot strike puts more force through the deck
             than standing body weight, and running wears the motor and belt faster than walking. On that basis the
             T Series 10 suits walkers up to the full 325 lb and runners up to about 275 lb. Heavier runners should
@@ -380,20 +380,23 @@ export default {
       id: 'warranty',
       heading: 'Warranty, Returns and Repairs',
       html: `          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
-            <thead><tr><th class="${th}">Part</th><th class="${th}">T Series 10</th><th class="${th}">Commercial 1250, for comparison</th></tr></thead>
+            <thead><tr><th class="${th}">Part</th><th class="${th}">T Series 10</th><th class="${th}">Commercial 1250</th><th class="${th}">Commercial 1750</th></tr></thead>
             <tbody>
-              <tr><td class="${td}">Frame</td><td class="${td}">10 years</td><td class="${td}">See our 1250 review</td></tr>
-              <tr><td class="${td}">Motor</td><td class="${td}">2 years</td><td class="${td}">Longer than the T Series</td></tr>
-              <tr><td class="${td}">Parts</td><td class="${td}">2 years</td><td class="${td}">See our 1250 review</td></tr>
-              <tr><td class="${td}">Touchscreen</td><td class="${td}">1 year</td><td class="${td}">See our 1250 review</td></tr>
-              <tr><td class="${td}">Labour</td><td class="${td}">1 year</td><td class="${td}">See our 1250 review</td></tr>
+              <tr><td class="${td}">Frame</td><td class="${td}">10 years</td><td class="${td}">10 years</td><td class="${td}">See our 1750 review</td></tr>
+              <tr><td class="${td}">Motor</td><td class="${td}">2 years</td><td class="${td}">2 years</td><td class="${td}">Lifetime</td></tr>
+              <tr><td class="${td}">Parts</td><td class="${td}">2 years</td><td class="${td}">2 years</td><td class="${td}">See our 1750 review</td></tr>
+              <tr><td class="${td}">Touchscreen</td><td class="${td}">1 year</td><td class="${td}">1 year</td><td class="${td}">See our 1750 review</td></tr>
+              <tr><td class="${td}">Labour</td><td class="${td}">1 year</td><td class="${td}">1 year</td><td class="${td}">See our 1750 review</td></tr>
             </tbody>
           </table></div>
           <p>
             T Series 10 terms from NordicTrack&rsquo;s product copy, read on 7 December 2026: ten years on the frame,
             two years on the motor and all other parts, one year on the touchscreen and one year of labour. The
             touchscreen and the motor controller are the costly parts to replace on any connected treadmill, so the
-            short screen and labour cover is the main warranty weakness. Paid extended plans are offered at checkout.
+            short screen and labour cover is the main warranty weakness. The Commercial 1250 carries the same terms,
+            so stepping up to it buys a bigger deck rather than more cover; the lifetime motor warranty starts at the
+            <a href="/nordictrack-commercial-1750-treadmill/" class="${link}">Commercial 1750</a>. Paid extended plans
+            are offered at checkout.
           </p>
           <p>
             Where you buy changes the returns. NordicTrack&rsquo;s own 30-day trial applies only to purchases from
@@ -467,7 +470,7 @@ export default {
             <li>The T Series 16 is within about $100 of it: the bigger screen and motor rating are worth that.</li>
             <li>You run most days or train for a marathon: look at the <a href="/nordictrack-commercial-1250-treadmill/" class="${link}">Commercial 1250</a>.</li>
             <li>You will never pay for a subscription: see <a href="/best-treadmills-without-subscriptions/" class="${link}">treadmills without subscriptions</a>.</li>
-            <li>You want decline, a 22-inch belt or a lifetime motor warranty.</li>
+            <li>You want decline or a 22-inch belt (Commercial 1250), or a lifetime motor warranty (Commercial 1750).</li>
           </ul>
           <p>
             For other brands at the same budget, our <a href="/treadmills-under-1500/" class="${link}">treadmills under $1,500</a>

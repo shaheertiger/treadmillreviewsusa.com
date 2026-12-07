@@ -137,9 +137,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Source: each maker's own manual or support document, read 7 December 2026. Horizon's
-            help centre (Johnson Health Tech) also publishes a grounding article, covered in the
-            ground-wire section below.
+            Source: each maker's own manual or support document, read 7 December 2026.
           </p>
           <p>
             <strong>The surge suppressor split matters.</strong> NordicTrack and ProForm
@@ -366,8 +364,7 @@ export default {
       html: `          <p>
             Owners searching for a "treadmill static shock belt fix grounding" are often looking
             for a strap or wire that drains the belt. Some treadmills do have internal ground
-            wires, and some makers supply extra parts for static, but they are part of the
-            machine's design, not something to improvise.
+            wires, but they are part of the machine's design, not something to improvise.
           </p>
           <h3 class="text-xl font-black text-gray-900 mt-8 mb-3">The console ground wire you fitted during assembly</h3>
           <p>
@@ -388,16 +385,6 @@ export default {
             connections that the assembly steps show. Reseat a loose plug-together connector as
             the manual describes. If a wire is cut or crushed, that is a replacement part and a
             technician visit, not a tape repair.
-          </p>
-          <h3 class="text-xl font-black text-gray-900 mt-8 mb-3">Maker grounding kits</h3>
-          <p>
-            Horizon Fitness's help centre has an article titled "How to Install a Grounding Kit
-            on a Treadmill to Avoid Static Shock". It says some customers have reported static
-            shocks on Horizon treadmills and attaches instructions for adding a grounding wire
-            and/or an Electro Static Discharge (ESD) board. That is the clearest example of a
-            maker's own static fix that goes beyond the outlet. If you own a Horizon or another
-            Johnson Health Tech machine with persistent static, ask Horizon support whether a kit
-            applies to your model and serial number before buying anything third-party.
           </p>
           <h3 class="text-xl font-black text-gray-900 mt-8 mb-3">What not to do</h3>
           <p>
@@ -649,7 +636,7 @@ export default {
     },
     {
       q: 'What do treadmill manufacturers recommend to prevent static shock?',
-      a: `A properly grounded outlet first, then a rubber mat under the machine, a humidifier to keep humidity around 30% to 50%, cotton clothing and shoes in good condition. SOLE also suggests anti-static spray on clothing, and Horizon offers a grounding kit with a ground wire and/or ESD board for some machines.`,
+      a: `A properly grounded outlet first, then a rubber mat under the machine, a humidifier to keep humidity around 30% to 50%, cotton clothing and shoes in good condition. SOLE also suggests anti-static spray on clothing in dry winter months.`,
     },
   ],
   mistakesHeading: 'Common Mistakes When Grounding a Treadmill',
