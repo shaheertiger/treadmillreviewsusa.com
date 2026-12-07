@@ -4,9 +4,9 @@ const link = 'text-[#0F62FE] font-medium';
 
 export default {
   slug: 'calf-pain-after-incline-walking',
-  title: 'Calf Pain After Incline Walking: Why It Happens and What to Change',
+  title: 'Calf Pain After Incline Walking: Causes and What to Change',
   description:
-    'Calf pain after incline walking is usually overload: one study found calf muscle activity up 175% at a 9 degree grade. What to change, and 5 signs to see a doctor.',
+    'Calf pain after incline walking is usually overload: one study found calf activity up 175% at a 9 degree grade. What to change, and 5 signs to see a doctor.',
   crumbLabel: 'Calf Pain After Incline Walking',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',

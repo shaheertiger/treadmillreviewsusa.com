@@ -286,10 +286,10 @@ export default {
             </thead>
             <tbody>
               <tr><td class="${td}"><strong>Shin splints (MTSS)</strong></td><td class="${td}">Tenderness spread along the inner shin (at least 5 cm, per Moen 2009); worse during and after running, better with rest</td><td class="${td}">Rest from running, self-care, gradual return; GP if not improving</td></tr>
-              <tr><td class="${td}"><strong>Possible stress fracture</strong></td><td class="${td}">Pain concentrated in one small, very tender spot on the bone; pain that persists at rest or at night</td><td class="${td}">Stop running and see a doctor; imaging may be needed</td></tr>
+              <tr><td class="${td}"><strong>Possible stress fracture</strong></td><td class="${td}">Pain concentrated in one small, very tender spot on the bone, or pain that does not settle with rest</td><td class="${td}">Stop running and see a doctor; imaging may be needed</td></tr>
               <tr><td class="${td}"><strong>Chronic exertional compartment syndrome</strong></td><td class="${td}">Tightness or pain building during exercise, sometimes with numbness, tingling or weakness</td><td class="${td}">See a doctor; MedlinePlus says pressure testing may be done during and after activity</td></tr>
               <tr><td class="${td}"><strong>Tendon problem (tendonitis)</strong></td><td class="${td}">Pain linked to a tendon rather than the bone edge</td><td class="${td}">Physical therapist or doctor assessment</td></tr>
-              <tr><td class="${td}"><strong>Infection or a clot</strong></td><td class="${td}">Leg red, hot, increasingly swollen; not linked to effort</td><td class="${td}">Medical help promptly</td></tr>
+              <tr><td class="${td}"><strong>Something other than an overuse injury</strong></td><td class="${td}">Shin red and hot to the touch, or lower-leg swelling that is getting worse (MedlinePlus warning signs)</td><td class="${td}">Contact a doctor promptly</td></tr>
             </tbody>
           </table></div>
           <p>
@@ -306,7 +306,7 @@ export default {
             stretch of bone, while a stress fracture tends to hurt in one spot you can cover with a
             fingertip. It is a useful prompt rather than a test, because the two can overlap and
             only an examination, and sometimes imaging, can separate them. If you can put a finger on
-            one exquisitely tender point, or the pain is there when you are resting in bed, stop
+            one exquisitely tender point, or the pain does not settle when you rest, stop
             running and book an appointment. Running on an undiagnosed stress fracture is how a few
             weeks off becomes months.
           </p>`,
@@ -549,8 +549,8 @@ export default {
             red and feels hot to the touch</strong> (MedlinePlus).</li>
             <li><strong>Numbness, tingling, weakness or pale skin</strong> in the leg, or pain far
             beyond what you would expect (symptoms MedlinePlus lists for compartment syndrome).</li>
-            <li><strong>Pain in one specific spot on the bone,</strong> or pain at rest or at night,
-            which a doctor will want to check for a stress fracture.</li>
+            <li><strong>Pain in one specific spot on the bone,</strong> or pain that does not settle
+            with rest, which a doctor may want to check for a stress fracture.</li>
           </ul>
           <p>
             A doctor, sports medicine physician or physical therapist can usually diagnose shin
@@ -593,7 +593,7 @@ export default {
     },
     {
       q: 'How do I know if it is shin splints or a stress fracture?',
-      a: `You cannot be sure without an examination. Shin splints typically cause tenderness spread along a stretch of the inner shin, while pain in one small, very tender spot, or pain at rest or at night, raises concern about a stress fracture. If you notice either of those, stop running and see a doctor, who may arrange imaging.`,
+      a: `You cannot be sure without an examination. Shin splints typically cause tenderness spread along a stretch of the inner shin, while pain in one small, very tender spot, or pain that does not settle with rest, raises concern about a stress fracture. If you notice either of those, stop running and see a doctor, who may arrange imaging.`,
     },
   ],
   mistakesHeading: 'Common Mistakes With Treadmill Shin Splints',
