@@ -276,9 +276,9 @@ export default {
             setting inside a hill program. The Life Fitness T5i manual says that in its HILL and
             RANDOM workouts "the word 'level' refers to a range of incline percentages", and its
             table puts level 15 at 5.5 to 11.3% and level 20, the top, at 9.0 to 15.0%. Pick level
-            15 there and the grade moves around inside that band; it never reaches 15%. That is the
-            same table our <a href="/life-fitness/" class="text-[#0F62FE] font-medium">Life Fitness</a>
-            readers ask about when level 12 does not feel like 12%.
+            15 there and the grade moves around inside that band; it never reaches 15%. Our
+            <a href="/life-fitness/" class="text-[#0F62FE] font-medium">Life Fitness</a> brand guide
+            covers the company's other treadmills.
           </p>
           <p>
             If your manual gives levels with no percentages, and the spec sheet gives a maximum
