@@ -60,7 +60,7 @@ export default {
             <li><strong>On Amazon:</strong> DeerRun pads were $119 to $239.99 on 7 December, with the Z10 at $239.99.</li>
           </ul>
           <p>
-            Shipping was free to the contiguous US, and the walking pads we read need no assembly. The costs to watch are
+            Shipping was free to the contiguous US, and the pad pages that address it (Sleek Fold SE, Z20) say no assembly is needed. The costs to watch are
             return shipping if you change your mind, a one-year warranty, and pre-order pads that take a deposit now and
             the balance later. For pads from every brand, see
             ${A('/how-much-does-a-walking-pad-cost/', 'how much a walking pad costs')}; for whether DeerRun itself can be
@@ -109,7 +109,7 @@ export default {
             its product page gave a maximum of 300 lb. The Q2 Urban is sold as 7% incline on DeerRun’s store but as 6% on
             the Amazon listings we read. For the full list of DeerRun figures that do not line up, including the disputed
             brushless-motor claim, see our ${A('/deer-run-treadmill/', 'DeerRun brand guide')}. On price alone, the
-            median of the ten pad listings above is $239, and seven of the ten cost $259 or less.
+            median of the ten pad listings above is $239, and eight of the ten cost $259 or less.
           </p>`,
     },
     {
@@ -134,7 +134,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            The jump from a pad to a 2-in-1 is smaller than it looks. A6 Plus at $249 costs $10 more than a Z10, and buys a
+            The jump from a pad to a 2-in-1 is smaller than it looks. The A6 Plus at $249 costs $10 to $20 more than a Z10, and buys a
             handlebar and a top speed of 7.5 mph instead of 3.8. What it does not buy is a longer belt; of the machines
             above, only the Flex Rise 1 lists a 47.2-inch running belt, the length that starts to suit jogging for most
             adults. If running is the reason you are looking, read our guide to
@@ -232,13 +232,13 @@ export default {
             <thead><tr><th class="${th}">Item</th><th class="${th}">DeerRun store price (7 Dec)</th><th class="${th}">Do you need it?</th></tr></thead>
             <tbody>
               <tr><td class="${td}">Standard shipping</td><td class="${td}">Free to the 48 contiguous states and DC</td><td class="${td}">Included; no shipping to Alaska, Hawaii, PO boxes or APO/FPO</td></tr>
-              <tr><td class="${td}">Shipping Protection (cart add-on)</td><td class="${td}">From $0.98, priced by cart value</td><td class="${td}">Optional; covers loss, theft and transit damage per DeerRun</td></tr>
+              <tr><td class="${td}">Shipping Protection (cart add-on)</td><td class="${td}">From $0.98, priced by cart value</td><td class="${td}">Optional; DeerRun says it covers loss, non-delivery and transit damage</td></tr>
               <tr><td class="${td}">Shipping Protection added after ordering</td><td class="${td}">$5.90 flat</td><td class="${td}">Optional, before the order ships</td></tr>
               <tr><td class="${td}">Price Lock Guarantee, Ship-Date Protection, Wait &amp; Earn Credit</td><td class="${td}">From $0.98 each</td><td class="${td}">Optional; aimed at pre-orders</td></tr>
-              <tr><td class="${td}">Expert In-Home Assembly</td><td class="${td}">$400 per machine</td><td class="${td}">Not for a pad; the pads we read need no assembly</td></tr>
+              <tr><td class="${td}">Expert In-Home Assembly</td><td class="${td}">$400 per machine</td><td class="${td}">Not for a pad; the Sleek Fold SE and Z20 pages say no assembly is needed</td></tr>
               <tr><td class="${td}">Freight for remote areas</td><td class="${td}">$130</td><td class="${td}">Only if DeerRun asks for it</td></tr>
               <tr><td class="${td}">Magnet safety key</td><td class="${td}">$14.99</td><td class="${td}">A spare is cheap insurance</td></tr>
-              <tr><td class="${td}">Quiet Glide kit with lubricant</td><td class="${td}">$39.90 (was $69.90)</td><td class="${td}">The pads we read ship with oil</td></tr>
+              <tr><td class="${td}">Quiet Glide kit with lubricant</td><td class="${td}">$39.90 (was $69.90)</td><td class="${td}">The Sleek Fold SE ships with a bottle of oil</td></tr>
               <tr><td class="${td}">Extension power cord, 10 or 13 ft</td><td class="${td}">$24.99–$29.99</td><td class="${td}">Only if no outlet is close</td></tr>
               <tr><td class="${td}">Treadmill mat</td><td class="${td}">$49.99 (foldable), $59.99 (6 mm Glory Mat)</td><td class="${td}">Useful on hard floors</td></tr>
               <tr><td class="${td}">Magnetic cup holder</td><td class="${td}">$14.99</td><td class="${td}">No</td></tr>
@@ -246,7 +246,7 @@ export default {
           </table></div>
           <p>
             For most buyers the realistic extra is a mat, about $50 to $60, and perhaps a spare safety key at $14.99, which
-            takes a $119 Q2 Urban to roughly $185 all in. A pad does not need the $400 assembly service: the Sleek Fold SE
+            takes a $119 Q2 Urban to roughly $185 to $195 all in. A pad does not need the $400 assembly service: the Sleek Fold SE
             page, for example, lists the contents as the pad, a 5.9 ft power cord, oil, a 6 mm hex key, two bolts and the
             manual, and says no assembly is required. Our guides to
             ${A('/do-you-need-a-treadmill-mat/', 'whether you need a treadmill mat')} and
@@ -310,8 +310,8 @@ export default {
           <p>
             In cost terms, the return policy matters more than the warranty. A “60-day risk-free trial” that requires the
             pad to be unused is a window for returning a faulty or unwanted machine, not for walking on it for a month and
-            then deciding. And because you pay return shipping on a change of mind, sending back a 35 to 59 lb pad from
-            Texas or California can eat into a $119 saving. Test the pad thoroughly in the first few days, keep every piece
+            then deciding. And because you pay return shipping on a change of mind, sending a 24 to 59 lb pad back to DeerRun’s
+            return warehouse in El Monte, California, can eat into a $119 saving. Test the pad thoroughly in the first few days, keep every piece
             of packaging, and screenshot the return window on the exact page you buy from. Our
             ${A('/treadmill-return-policies/', 'treadmill return policies')} and
             ${A('/treadmill-warranty-guide/', 'treadmill warranty guide')} explain what to ask before you rely on either.
@@ -353,7 +353,7 @@ export default {
       html: `          <ul>
             <li><strong>About $120 to $150:</strong> the Q2 Urban, $119 in rose gold or $149 in black, for a light 35 lb
             under-desk pad with a fixed 7% tilt and a 300 lb rating. On Amazon the comparable 6% pad was also $119. Its
-            belt is short, so it suits walkers of average height or shorter.</li>
+            belt is about 35 inches by our October record, so it suits walkers of average height or shorter.</li>
             <li><strong>About $150 to $170:</strong> the Q2 Urban with Handrail at $149 in black if you want something to
             hold, or the Sleek Fold SE at $169 if storage space is the problem; DeerRun says it folds to 24.6 inches and
             weighs about 24.3 lb.</li>
@@ -422,7 +422,7 @@ export default {
     },
     {
       q: 'About how much does a small walking treadmill cost?',
-      a: `A small under-desk walking pad typically costs about $120 to $300. DeerRun’s ranged from $119 to $319 on 7 December 2026, and our walking pad price guide covers other brands. Folding treadmills with a handlebar and a faster top speed usually cost more, about $250 to $500 in DeerRun’s range.`,
+      a: `DeerRun’s small under-desk walking pads cost $119 to $319 on 7 December 2026. Across all brands our treadmill cost guide puts walking pads at roughly $200 to $600, so DeerRun sits at the cheap end. Folding treadmills with a handlebar and a faster top speed usually cost more, about $250 to $500 in DeerRun’s range.`,
     },
     {
       q: 'Does DeerRun charge for shipping or returns?',
