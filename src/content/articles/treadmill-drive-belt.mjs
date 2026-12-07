@@ -424,6 +424,12 @@ export default {
   relatedHeading: 'Related Repair Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'Treadmill Drive Belt Replacement Cost',
+      blurb: 'A treadmill drive belt cost $20 to $40 on 7 Dec 2026 (median $24.99 across 419 parts).',
+      url: '/treadmill-drive-belt-replacement-cost/',
+    },
+    {
       kicker: 'Diagnosis',
       title: 'Treadmill Burning Smell',
       blurb: 'What each smell means and when to stop using the machine.',

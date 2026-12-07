@@ -991,6 +991,13 @@ export const SECTIONS: Section[] = [
             url: '/how-much-does-a-treadmill-cost/',
           },
           {
+            title: 'Treadmill Drive Belt Replacement Cost (2026): $20-$40, Median $25',
+            description:
+              'A treadmill drive belt cost $20 to $40 on 7 Dec 2026 (median $24.99 across 419 parts). Maker stores asked $7.19 to $38.99; a technician adds $185 to $270.',
+            badge: 'Cost guide',
+            url: '/treadmill-drive-belt-replacement-cost/',
+          },
+          {
             title: 'How Much Does a UMAY Treadmill Cost? (2026): $129 to $600',
             description:
               'A UMAY treadmill costs $129.49 to $499.99 on Amazon and $159.99 to $599.99 on UMAY’s store (7 Dec 2026); most models sell for about $240 to $300.',
