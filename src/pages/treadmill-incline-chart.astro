@@ -1,0 +1,854 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Treadmill Incline Chart: 0 to 40% in Degrees, Inches and Feet";
+const description =
+  "Treadmill incline chart, 0 to 40%: 10% is 5.7 degrees, 15% is 8.5 and 40% is 21.8, with deck rise in inches, feet climbed per mile and how to measure yours.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Workouts & Training", item: "https://www.treadmillreviewsusa.com/training/" },
+        { "@type": "ListItem", position: 3, name: "Treadmill Incline Chart", item: "https://www.treadmillreviewsusa.com/treadmill-incline-chart/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is 40% incline on a treadmill in degrees?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "21.8 degrees. Forty percent means 40 feet of rise for every 100 horizontal feet, and arctan(0.40) is 21.8 degrees. It lifts the front of a 60-inch belt about 22 inches and climbs about 1,961 feet per mile walked, which is incline-trainer territory rather than an ordinary treadmill.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do you calculate treadmill incline percentage?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Divide the rise by the horizontal distance and multiply by 100. On your own machine, measure the difference in height between two points on the side rail at 0% and at the setting, subtract, divide by the distance between the points and multiply by 100. To turn a phone angle reading into percent, use tan(angle) &times; 100.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much does a treadmill incline in inches?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It depends on belt length. On a 60-inch belt the front of the running surface rises about 0.6 inches per 1% at low grades: about 6.0 inches at 10%, 8.9 inches at 15% and 22.3 inches at 40%. A 50-inch belt rises about 7.4 inches at 15%.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the highest incline in degrees on a treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The highest grade we could confirm from a manufacturer on a home machine is 40%, which is 21.8 degrees. Most home treadmills stop at 15%, only 8.5 degrees. A few newer machines and listings state 42% or 45% (22.8 and 24.2 degrees); check the maker's spec sheet before relying on those figures.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "If a treadmill has a max 12% incline with 15 settings, what setting is 6%?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "If the 15 settings are evenly spaced from 0 to 12%, each one is 0.8%, so 6% falls at setting 7.5: setting 7 is 5.6% and setting 8 is 6.4%. Check the manual first, because not every machine spaces its levels evenly.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is 1 degree on a treadmill the same as 1 percent?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. One degree is a 1.75% grade, and 1% is only 0.57 degrees. Treadmill consoles show percent, so a setting of 1 is 1%, a little over half a degree.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is 10% incline in degrees?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "5.7 degrees (5.71 to two decimals). A 10% grade rises 10 feet per 100 horizontal feet, lifts the front of a 60-inch belt about 6 inches and climbs about 525 feet per mile walked.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/treadmill-incline-chart/";
+const HUB = SECTIONS.find((s) => s.slug === "training");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "treadmill incline chart",
+      "treadmill incline height chart",
+      "incline percent to degrees",
+      "treadmill incline inches",
+      "how to calculate treadmill incline",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See the 0-40% Incline Chart", link: "#incline-chart" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/training/">Workouts & Training</a>
+        <span aria-hidden="true">›</span>
+        <span>Training</span>
+      </nav>
+      <h1 class="ed-title">Treadmill Incline Chart 0 to 40% in Degrees, Inches and Feet</h1>
+      <p class="ed-dek">
+        Every whole-number treadmill grade from 0% to 40%, converted to degrees, to inches of deck rise and to feet climbed per mile. 10% is 5.7 degrees, 15% is 8.5 degrees and 40% is 21.8 degrees, and a 60-inch belt at 15% lifts its front about 9 inches.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on published exercise guidance. General information, not medical advice.</span>
+        </div>
+        <a href="#incline-chart" class="btn-ghost">The 0-40% Chart</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          A treadmill console gives you one number: the grade in percent. That number can be turned
+          into four other things people actually want to know: the angle in degrees, how many feet
+          you rise over a given distance, how many inches the front of the deck lifts, and how much
+          height you gain for each mile you walk. This page is the full chart, from a flat deck to
+          the 40% of an incline trainer, with the formulas behind it and a way to check whether
+          your own machine really sits at the grade its display claims.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#incline-chart">Treadmill Incline Chart: 0% to 40%</a></li>
+            <li><a href="#incline-height-chart">Treadmill Incline Height Chart: How Many Inches the Deck Rises</a></li>
+            <li><a href="#formulas">How to Calculate Treadmill Incline Percentage</a></li>
+            <li><a href="#degrees-to-percent">Degrees to Percent: The Reverse Chart</a></li>
+            <li><a href="#measure-your-incline">How to Measure Your Own Treadmill's Incline</a></li>
+            <li><a href="#levels-to-percent">Incline Levels vs Percent: Working Out What a Setting Means</a></li>
+            <li><a href="#highest-degree-levels">Treadmill Highest Degree Levels: 15%, 30%, 40% and Decline</a></li>
+            <li><a href="#speed-and-incline-chart">Speed and Incline Chart: Feet Climbed per Hour</a></li>
+            <li><a href="#using-the-chart">Using the Chart: Four Common Jobs</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>Treadmill incline is a percentage grade: feet of rise per 100 feet of horizontal
+            distance. To get degrees, take the inverse tangent of the percent divided by 100, so 10%
+            is 5.7 degrees, 15% is 8.5 degrees and 40% is 21.8 degrees.</strong>
+          </p>
+          <ul>
+            <li><strong>Common home maximums:</strong> 10% = 5.7&deg;, 12% = 6.8&deg;, 15% = 8.5&deg;.</li>
+            <li><strong>Incline trainers:</strong> 20% = 11.3&deg;, 30% = 16.7&deg;, 40% = 21.8&deg;.</li>
+            <li><strong>Deck height:</strong> on a 60-inch belt, each 1% lifts the front about 0.6
+            inches at low grades, so 10% is about 6.0 inches, 15% about 8.9 inches and 40% about 22.3
+            inches.</li>
+            <li><strong>Feet climbed:</strong> about 53 feet per mile of belt for each 1% at low grades:
+            525 feet per mile at 10%, 783 at 15% and 1,961 at 40%.</li>
+            <li><strong>Quick estimate:</strong> divide the percent by 1.75 for degrees. It is within
+            about 0.1 degree up to 20% and drifts to 1.1 degrees too high at 40%.</li>
+          </ul>
+          <p>
+            Why percent and degrees disagree, the 1% rule and which grade to train at are covered in
+            our main guide to <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">treadmill incline percent vs degrees</a>.
+            This page goes further on the numbers: the complete 0-40% chart, the inches and feet,
+            the formulas and how to measure your own deck. If you have heart, lung, balance or
+            Achilles problems, check with your doctor or physical therapist before using steep grades.
+          </p>
+        </div>
+
+        <div id="incline-chart" class="scroll-mt-24">
+          <h2>Treadmill Incline Chart: 0% to 40%</h2>
+<p>
+            Every row below is calculated from the grade alone, so it holds for any treadmill whose
+            display shows true percent. Common console maximums and incline-trainer maximums are in
+            bold. The columns are explained under the table.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Grade</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Degrees</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Rise per 100 ft across the ground</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Rise per 100 ft of belt</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Front of 60-in. belt raised</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Feet climbed per mile walked</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.0&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.0 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">53 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.1&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.2 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">106 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">158 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.3&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.4 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">211 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>5%</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>2.9&deg;</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>5 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>5.0 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>3.0 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>264 ft</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.4&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.6 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">316 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.2 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">369 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">421 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.1&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.4 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">473 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>10%</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>5.7&deg;</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>10 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>10.0 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>6.0 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>525 ft</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.3&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.9 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.6 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">577 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>12%</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>6.8&deg;</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>12 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>11.9 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>7.1 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>629 ft</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.4&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.9 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.7 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">681 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.0&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13.9 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.3 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">732 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>15%</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>8.5&deg;</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>15 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>14.8 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>8.9 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>783 ft</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.1&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.8 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.5 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">834 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.8 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.1 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">885 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.2&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.7 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.6 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">935 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.8&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18.7 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.2 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">986 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>20%</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>11.3&deg;</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>20 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>19.6 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>11.8 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>1,035 ft</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.9&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20.6 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.3 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,085 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.4&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.5 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.9 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,134 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">23%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13.0&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">23 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22.4 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13.4 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,183 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">24%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13.5&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">24 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">23.3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.0 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,232 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">25%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.0&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">25 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">24.3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.6 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,281 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">26%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">26 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">25.2 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.1 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,329 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">27%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.1&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">27 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">26.1 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.6 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,376 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">28%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">28 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">27.0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.2 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,424 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">29%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.2&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">29 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">27.9 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.7 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,471 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>30%</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>16.7&deg;</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>30 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>28.7 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>17.2 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>1,517 ft</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">31%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.2&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">31 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">29.6 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,563 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">32%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">32 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30.5 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18.3 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,609 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">33%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18.3&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">33 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">31.3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,655 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">34%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18.8&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">34 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">32.2 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19.3 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,700 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">35%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19.3&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">35 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">33.0 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,744 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19.8&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">33.9 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20.3 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,788 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">37%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20.3&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">37 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">34.7 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,832 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">38%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20.8&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">38 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">35.5 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.3 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,876 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">39%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.3&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">39 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36.3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,918 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>40%</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>21.8&deg;</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>40 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>37.1 ft</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>22.3 in</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>1,961 ft</strong></td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Degrees</strong> is the angle between the belt and the floor (assuming the
+            machine sits level at 0%). <strong>Rise per 100 ft across the ground</strong> is simply the
+            definition of percent grade: a 12% grade rises 12 feet over 100 horizontal feet. That is
+            why the column matches the grade exactly.
+          </p>
+          <p>
+            <strong>Rise per 100 ft of belt</strong> is what you actually get on a treadmill, because
+            the belt distance your console counts is measured along the slope, not across the
+            ground. A 100-foot length of slope is slightly shorter horizontally than 100 feet, so it
+            rises slightly less: 14.8 feet at 15% rather than 15, and 37.1 feet at 40% rather than 40.
+            Below about 10% the two columns are the same to one decimal place.
+          </p>
+          <p>
+            <strong>Front of 60-inch belt raised</strong> is how much higher the front of a 60-inch
+            running surface sits than its rear, compared with the flat position. Sixty inches is a
+            common belt length on full-size home treadmills; the next section has 50- and 55-inch
+            belts too. <strong>Feet climbed per mile walked</strong> is the vertical height you gain
+            for every mile the console logs, which is the number hikers and stair-climbers usually
+            want.
+          </p>
+          <p>
+            Two things stand out. Up to 15%, each extra 1% adds almost exactly 0.6 inches of deck
+            tilt and 51 to 53 feet of climb per mile, so you can do the maths in your head. Above
+            that, the gains per step shrink slowly: going from 39% to 40% adds 43 feet per mile, not
+            53. The chart stays accurate either way, because it uses the exact trigonometry rather
+            than the shortcut. For a detailed look at one popular setting, see <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 12 incline on a treadmill means</a>,
+            which turns 12% into effort, posture and a workout plan.
+          </p>
+        </div>
+
+        <div id="incline-height-chart" class="scroll-mt-24">
+          <h2>Treadmill Incline Height Chart: How Many Inches the Deck Rises</h2>
+<p>
+            "How high does a treadmill incline" is really a question about belt length. The grade is
+            a ratio, so a longer deck rises more at the same setting. The table shows how far the
+            front of the running surface sits above the rear, relative to 0%, for three common belt
+            lengths.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Grade</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">50-in. belt</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">55-in. belt</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">60-in. belt</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.7 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 in</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.0 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.5 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.0 in</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.0 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.6 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.1 in</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.4 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.2 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.9 in</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.8 in</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.4 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.2 in</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18.6 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20.4 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22.3 in</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Fifty inches is typical of compact folding machines and many walking pads, 55 inches of
+            mid-size folders, and 60 inches of full-size running treadmills. Your manual or spec sheet
+            gives the exact running-surface length; plug it into the formula in the next section if
+            yours is different.
+          </p>
+          <p>
+            Three practical points follow from these figures:
+          </p>
+          <ul>
+            <li><strong>You stand near the front, so you rise with it.</strong> Most people walk in the
+            front half of the belt. At 15% on a 60-inch belt, your feet are several inches higher than
+            they would be at 0%, on top of the deck's step-up height. At 40%, the front of a 60-inch
+            surface would be about 22 inches up, which is why incline trainers need far more headroom
+            than ordinary treadmills.</li>
+            <li><strong>The real machine may differ a little.</strong> These are the geometric rises of
+            the running surface itself. The motor hood and frame tilt with it, and the pivot point is
+            not always at the very back of the belt, so the floor-to-front measurement of a real
+            machine can change by a bit more or less than the table.</li>
+            <li><strong>Check the ceiling at the highest grade you will use.</strong> Add your height,
+            the deck's step-up height and the rise from this table for your belt and maximum grade,
+            then leave clearance above your head for your stride bounce. Our <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">treadmill dimensions and space guide</a> walks through the full headroom sum.</li>
+          </ul>
+        </div>
+
+        <div id="formulas" class="scroll-mt-24">
+          <h2>How to Calculate Treadmill Incline Percentage</h2>
+<p>
+            Every column in the chart comes from four short formulas. You need a calculator with
+            tan, arctan (tan<sup>-1</sup>) and sin keys, set to degrees, or a spreadsheet.
+          </p>
+          <ul>
+            <li><strong>Percent grade from a rise and a run:</strong> grade % = rise &divide;
+            horizontal run &times; 100. A slope that rises 6 inches over 60 horizontal inches is
+            6 &divide; 60 &times; 100 = 10%.</li>
+            <li><strong>Degrees from percent:</strong> angle = arctan(grade % &divide; 100). For 15%:
+            arctan(0.15) = 8.53&deg;. In a spreadsheet: <code>=DEGREES(ATAN(15/100))</code>.</li>
+            <li><strong>Percent from degrees:</strong> grade % = tan(angle) &times; 100. For 8&deg;:
+            tan 8&deg; &times; 100 = 14.1%. In a spreadsheet: <code>=TAN(RADIANS(8))*100</code>.</li>
+            <li><strong>Rise along a length of belt:</strong> rise = length &times; sin(angle), which
+            is the same as length &times; grade &divide; &radic;(10,000 + grade&sup2;). For a 60-inch
+            belt at 12%: 60 &times; 12 &divide; &radic;10,144 = 7.1 inches. For feet climbed per mile,
+            use 5,280 feet as the length: 5,280 &times; sin(6.84&deg;) = 629 feet.</li>
+          </ul>
+          <p>
+            For grades up to about 15% you can skip the square root. Rise per mile is close to 52.8
+            &times; the grade (528 feet at 10% against an exact 525), and rise along a 60-inch belt is
+            close to 0.6 &times; the grade in inches. At 40% those shortcuts overstate the answer by
+            about 8%, so use the full formula on incline trainers.
+          </p>
+          <h3>The divide-by-1.75 shortcut, checked</h3>
+          <p>
+            The quick way to turn percent into degrees is to divide by 1.75. Here is how far that
+            drifts from the exact answer as the grade rises:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Grade</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Percent &divide; 1.75</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Exact degrees</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Shortcut error</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.9&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.86&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-0.01&deg;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.71&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.00&deg;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.53&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.04&deg;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.4&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.31&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.12&deg;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">25%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.3&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.04&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.25&deg;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.1&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16.70&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.44&deg;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22.9&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.80&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.06&deg;</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Up to 20% the shortcut is good to about a tenth of a degree, which is finer than any
+            treadmill display. On an incline trainer at 30 to 40% it reads 0.4 to 1.1 degrees too high,
+            so use arctan there.
+          </p>
+          <h3>Worked example: a hill you want to copy</h3>
+          <p>
+            Say a trail climbs 900 feet over 1.5 horizontal miles (7,920 feet). The average grade is
+            900 &divide; 7,920 &times; 100 = 11.4%, so 11.5% on the console is a close match. If a map
+            or app gives the climb and the distance along the trail instead, the error from treating
+            trail distance as horizontal distance is under 1% of the answer at grades like these, so
+            the simple division is fine. To turn a hill you know by its angle into a setting, use tan:
+            a 10-degree slope is tan 10&deg; &times; 100 = 17.6%, beyond most home treadmills.
+          </p>
+        </div>
+
+        <div id="degrees-to-percent" class="scroll-mt-24">
+          <h2>Degrees to Percent: The Reverse Chart</h2>
+<p>
+            Phone level apps, protractors and some hiking apps give angles, not grades. Use this table
+            to turn a reading in degrees into the number a treadmill console would show.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Angle</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill grade</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where it falls</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.7%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Within a typical 0-15% home treadmill range</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Within a typical 0-15% home treadmill range</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.2%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Within a typical 0-15% home treadmill range</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Within a typical 0-15% home treadmill range</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.7%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Within a typical 0-15% home treadmill range</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Within a typical 0-15% home treadmill range</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Within a typical 0-15% home treadmill range</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14.1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Within a typical 0-15% home treadmill range</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline trainer range (above 15%)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17.6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline trainer range (above 15%)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline trainer range (above 15%)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">26.8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline trainer range (above 15%)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36.4%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline trainer range (above 15%)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">25&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">46.6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Beyond any home treadmill</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">57.7%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Beyond any home treadmill</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">45&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">100.0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Beyond any home treadmill</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The jump between 8 and 9 degrees is the useful line to remember: 8&deg; is 14.1%, just
+            inside the 15% ceiling most home treadmills have, and 9&deg; is 15.8%, just outside it.
+            So if you want "a 10-degree incline" from a workout plan or a video, you need an incline
+            trainer (17.6%), not a typical treadmill. And 45 degrees is 100% grade, not vertical; no
+            treadmill gets anywhere near it.
+          </p>
+          <p>
+            Watch for plans that mix the two units. A workout that says "15 degrees" almost always
+            means 15% on the console. Fifteen actual degrees is a 26.8% grade, which only incline
+            trainers reach.
+          </p>
+        </div>
+
+        <div id="measure-your-incline" class="scroll-mt-24">
+          <h2>How to Measure Your Own Treadmill's Incline</h2>
+<p>
+            The console number is not a live measurement. It comes from how the lift motor was set up
+            at the factory, so a display can be off, and a manual incline that uses pins or fold-out
+            legs may have no stated grade at all. Two home methods give you a real figure. Unplug the
+            machine (or at least switch it off and remove the safety key) before you put anything on
+            the deck.
+          </p>
+          <h3>Method 1: a phone level app</h3>
+          <ol>
+            <li><strong>Get an angle app.</strong> On an iPhone, Apple's built-in Measure app includes a
+            Level tool. On Android, install a clinometer or bubble-level app. Set it to show degrees.</li>
+            <li><strong>Find a rigid, straight surface.</strong> The belt flexes, so lay the phone on
+            the side rail of the deck, or on a straight board or long book laid along the belt, with
+            the phone's long edge pointing front to back.</li>
+            <li><strong>Read it at 0%.</strong> Lower the incline to 0, then switch off and unplug.
+            Note the angle. Floors are rarely perfectly level, and some decks sit slightly nose-up
+            even at zero, so this is your baseline.</li>
+            <li><strong>Read it at the setting you want to check.</strong> Plug in, raise the incline
+            to that setting (for a full check, the maximum), switch off and unplug, and put the phone
+            back in the same spot. Note the angle.</li>
+            <li><strong>Subtract and convert.</strong> The rise from incline is the second reading
+            minus the first. Convert that angle to percent with tan &times; 100, or the reverse chart
+            above. Example: 0.6&deg; at zero and 7.9&deg; at maximum is 7.3&deg; of lift, and tan
+            7.3&deg; &times; 100 = 12.8%.</li>
+          </ol>
+          <p>
+            Phone apps usually read to 0.1 degree, and one tenth of a degree is about 0.17% of grade,
+            so this method is good to roughly a quarter of a percent if the phone sits flat and still.
+            Calibrate the app first on a known-level surface if it offers that option, and take each
+            reading twice.
+          </p>
+          <h3>Method 2: a tape measure</h3>
+          <ol>
+            <li><strong>Mark two points on the side rail</strong>, for example 48 inches apart along
+            the rail. Use the same two marks for every reading.</li>
+            <li><strong>At 0%, machine off,</strong> measure straight up from the floor to the top of the
+            rail at each mark. Subtract the rear height from the front height; that is the baseline
+            rise.</li>
+            <li><strong>At your test setting, machine off,</strong> measure the same two heights again
+            and work out the new rise.</li>
+            <li><strong>Calculate.</strong> Grade % = (new rise &minus; baseline rise) &divide; distance
+            between the marks &times; 100.</li>
+          </ol>
+          <p>
+            Example: the marks are 48 inches apart. At 0% the front mark is 0.5 inches higher than the
+            rear; at the console's maximum it is 7.0 inches higher. The incline added 6.5 inches over
+            48, which is 6.5 &divide; 48 &times; 100 = 13.5%. Doing it the strictly correct way
+            (turning each reading into an angle, subtracting and converting back) gives 13.7%, so the
+            simple version is close enough. If that console claimed 15% at maximum, this deck would be
+            about 1.3 to 1.5 points short of its display.
+          </p>
+          <p>
+            Measure both marks every time, not just the front. On many treadmills the deck pivots
+            somewhere other than the exact rear end, so the back of the rail can drop or rise slightly
+            as the front lifts. Measuring straight down to the floor matters too: use a small square
+            or a level on the tape so it is vertical, because a tape leaning a few degrees reads high.
+          </p>
+          <h3>What to do with the result</h3>
+          <ul>
+            <li><strong>Within about 1% of the display:</strong> normal. Treat the console number as a
+            label for repeating workouts, and use your measured figure only when comparing machines or
+            matching an outdoor hill.</li>
+            <li><strong>Several percent short, or different at the same setting from day to day:</strong> the incline may need recalibrating. Many consoles have an incline calibration routine in a
+            service or maintenance menu; your manual gives the steps. Our <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">treadmill incline not working guide</a> covers lift motors that stall, drift or stop short, and the <a href="/treadmill-calibration/" class="text-[#0F62FE] font-medium">treadmill calibration guide</a> covers checking speed the same way.</li>
+            <li><strong>A manual incline with no stated grade:</strong> write down your measured figure
+            for each pin or leg position. That is the only reliable way to know what each position is.</li>
+          </ul>
+        </div>
+
+        <div id="levels-to-percent" class="scroll-mt-24">
+          <h2>Incline Levels vs Percent: Working Out What a Setting Means</h2>
+<p>
+            The chart assumes your console shows percent. Many do, with a decimal and often a percent
+            sign. Others show levels, numbered positions that are not percentages. To compare a
+            level-based machine with the chart, you need its mapping, and the manual or spec sheet is
+            the only reliable source. Where a manual simply says the machine has a certain number of
+            evenly spaced levels up to a stated maximum, you can work it out:
+          </p>
+          <ul>
+            <li><strong>Percent per level</strong> = maximum grade &divide; number of levels above zero.</li>
+            <li><strong>Level for a target grade</strong> = target grade &divide; percent per level.</li>
+          </ul>
+          <p>
+            Example: a treadmill with a 12% maximum and 15 evenly spaced levels moves 12 &divide; 15 =
+            0.8% per level. To get 6%, divide 6 by 0.8: level 7.5, so level 7 (5.6%) or level 8 (6.4%).
+            On a machine with 15 levels and a 15% maximum, each level is exactly 1%, and the two scales
+            match. On a three-position manual incline, "level 3" is simply the steepest position, and its
+            grade is whatever the manual says (or whatever you measure with the methods above).
+          </p>
+          <p>
+            Do not assume the levels are evenly spaced unless the manual says so. Some programs use
+            level numbers as bands of grades, and some machines start their level count at 1 rather
+            than 0. If you cannot find the mapping, measure the deck at two or three levels and you will
+            see the pattern quickly.
+          </p>
+        </div>
+
+        <div id="highest-degree-levels" class="scroll-mt-24">
+          <h2>Treadmill Highest Degree Levels: 15%, 30%, 40% and Decline</h2>
+<p>
+            Maximum grades fall into clear tiers, and in degrees they are smaller than most people
+            expect:
+          </p>
+          <ul>
+            <li><strong>10% (5.7&deg;):</strong> the top of many entry-level powered treadmills.</li>
+            <li><strong>12% (6.8&deg;):</strong> common on mid-range folders, and the grade used in the
+            12-3-30 workout.</li>
+            <li><strong>15% (8.5&deg;):</strong> the most common maximum on full-size home treadmills.</li>
+            <li><strong>30% (16.7&deg;):</strong> some commercial incline trainers.</li>
+            <li><strong>40% (21.8&deg;):</strong> the highest grade on a home treadmill that our ranking
+            could confirm from a manufacturer.</li>
+          </ul>
+          <p>
+            A few newer machines and listings state more. A 42% maximum would be 22.8 degrees and a
+            45% maximum would be 24.2 degrees. Check where such a figure comes from (a manufacturer's
+            spec sheet or manual, or only a marketplace listing) before you rely on it. Our ranking of <a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium">treadmills with the highest incline</a> sorts the machines by confirmed maximum grade and notes where a figure comes only from a
+            listing. If you want the machines built around steep grades specifically, see our <a href="/best-incline-trainers/" class="text-[#0F62FE] font-medium">best incline trainers</a>.
+          </p>
+          <h3>Decline settings, converted</h3>
+          <p>
+            Some treadmills and most incline trainers also tilt nose-down. The same formulas apply with a
+            minus sign:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Decline</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Degrees</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Front of 60-in. belt lowered</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Feet descended per mile</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-0.6&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-0.6 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-53 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-2%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-1.1&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-1.2 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-106 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-1.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-1.8 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-158 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-4%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-2.3&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-2.4 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-211 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-2.9&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3.0 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-264 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3.4&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3.6 in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-316 ft</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Decline ranges are short, usually a few percent, because downhill walking and running load
+            the front of the thigh hard even at small grades. A &minus;3% setting is only 1.7 degrees but
+            is enough to change how your legs feel the next day if you are not used to it.
+          </p>
+        </div>
+
+        <div id="speed-and-incline-chart" class="scroll-mt-24">
+          <h2>Speed and Incline Chart: Feet Climbed per Hour</h2>
+<p>
+            Hikers and climbers often train to a vertical rate, such as feet gained per hour, rather
+            than a pace. Multiply feet per mile by speed in mph and you get the climb per hour at any
+            combination. The figures use belt distance, the same distance the console counts.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Grade</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">2 mph</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">2.5 mph</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">3 mph</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">3.5 mph</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">4 mph</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">317 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">396 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">475 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">554 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">633 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">527 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">659 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">791 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">923 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,055 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">842 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,053 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,263 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,474 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,684 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,051 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,313 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,576 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,839 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2,102 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,258 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,573 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,887 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2,202 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2,516 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,566 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,958 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2,350 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2,741 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3,133 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2,071 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2,589 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3,106 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3,624 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4,142 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3,034 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3,793 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4,552 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5,310 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6,069 ft</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3,922 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4,902 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5,883 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6,863 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7,844 ft</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            For a 30-minute session, halve the figure; for 45 minutes, take three quarters. The 12-3-30
+            workout (12% at 3 mph for 30 minutes) works out at 1,887 feet per hour, so about 944 feet
+            in the half-hour session. A 15% grade at 2.5 mph gains about 1,958 feet an hour, slightly
+            more vertical than 12-3-30 at a slower walk, which is one reason a slower, steeper setting
+            can suit people whose knees or breathing limit their speed.
+          </p>
+          <p>
+            Keep two limits in mind. First, these are the climbs the belt delivers, not what your body
+            does if you lean on the handrails; holding on takes weight off your legs and the console
+            cannot tell. Our guide on whether you <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium">should hold the handrails on a treadmill</a> explains when a light touch is fine. Second, many treadmills limit top speed at steep
+            grades, so the 4 mph column may not be available at 30 or 40% on your machine. For help
+            picking a grade in the first place, see <a href="/what-incline-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline you should walk on</a>,
+            and for a full build-up plan, the <a href="/12-3-30-treadmill-workout/" class="text-[#0F62FE] font-medium">12-3-30 treadmill workout</a>.
+          </p>
+        </div>
+
+        <div id="using-the-chart" class="scroll-mt-24">
+          <h2>Using the Chart: Four Common Jobs</h2>
+<p>
+            The tables answer most incline questions directly. Here is how to use them for the four
+            jobs people most often bring to them.
+          </p>
+          <ol>
+            <li><strong>Matching an outdoor hill.</strong> Find the hill's grade from a route profile
+            (most cycling and hiking maps show percent), or divide its climb by its horizontal length.
+            Set that grade on the console. If the route gives only an angle, convert it with the
+            reverse chart. Then pick the speed you would realistically walk the hill outdoors.</li>
+            <li><strong>Planning a vertical target.</strong> If you want to climb 1,000 feet in a
+            session, find a grade-and-speed pair in the feet-per-hour table and work out the time:
+            at 10% and 3 mph you climb about 1,576 feet an hour, so 1,000 feet takes about 38 minutes.
+            At 15% and 3 mph (2,350 feet an hour) it takes about 26 minutes.</li>
+            <li><strong>Comparing two machines.</strong> A treadmill with a 12% maximum and one with
+            15% differ by only 1.7 degrees, but by about 154 feet of climb per mile. Compare in
+            feet per mile, not degrees, if vertical work is the point.</li>
+            <li><strong>Checking headroom.</strong> Take the inches of rise for your belt length and the
+            highest grade you will use from the height chart, and add it to your height and the
+            deck's step-up height before measuring the room.</li>
+          </ol>
+          <p>
+            The same rule applies to all four: the chart is exact for the grade, but your console's
+            grade is only as accurate as its calibration. If a setting feels unusually easy or hard
+            compared with another treadmill, measure the deck before you blame your fitness.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Where People Go Wrong When Reading an Incline Chart</h2>
+          <p>Three of these are arithmetic slips that put the answer out by a lot. The fourth is trusting a display that has never been checked.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Treating "15 degrees" and 15% as the same</h3>
+              <p>Fifteen percent is 8.5 degrees; fifteen degrees is a 26.8% grade that only incline trainers reach. When a plan or video gives an angle, convert it with tan &times; 100 or the reverse chart before you set the console.</p>
+            </li>
+            <li>
+              <h3>Using the divide-by-1.75 shortcut on an incline trainer</h3>
+              <p>The shortcut is within about 0.1 degree up to 20%, but it reads 1.1 degrees high at 40% (22.9 instead of 21.8). Above 20%, use arctan, or just read the angle off the chart.</p>
+            </li>
+            <li>
+              <h3>Measuring the deck without a baseline</h3>
+              <p>Floors are seldom perfectly level and some decks are not flat at 0%. A single reading at the test setting measures floor plus deck. Always take a reading at 0% in the same spot and subtract it.</p>
+            </li>
+            <li>
+              <h3>Assuming level numbers are percent</h3>
+              <p>On a machine with 15 levels up to 12%, level 12 is about 9.6%, not 12%. Find the mapping in the manual or measure two or three levels before you compare your workouts with a percent-based chart or plan.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The takeaway</h2>
+          <p>
+            <strong class="text-white">Treadmill incline is rise over horizontal run in percent; degrees are
+            the arctan of that figure.</strong> 10% is 5.7 degrees, 15% is 8.5 degrees and 40% is 21.8
+            degrees. On a 60-inch belt that is about 6, 9 and 22 inches of deck rise, and 525, 783 and
+            1,961 feet climbed per mile walked.
+          </p>
+          <p>
+            Use the chart to match hills, plan vertical targets and check headroom, but remember the console
+            number is a calibration, not a measurement. A phone level or a tape measure, a 0% baseline
+            and a minute of arithmetic tell you what your deck really does. For the reasoning behind the
+            units, see <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#5AA9FF] font-bold no-underline">treadmill incline percent vs degrees</a>.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/treadmill-incline-percent-vs-degrees/">Treadmill Incline: Percent vs Degrees</a></li>
+            <li><a href="/what-is-12-incline-on-a-treadmill/">What Is 12 Incline on a Treadmill?</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>What is 40% incline on a treadmill in degrees?</h3></summary>
+            <p class="faq-a">
+              21.8 degrees. Forty percent means 40 feet of rise for every 100 horizontal feet, and arctan(0.40) is 21.8 degrees. It lifts the front of a 60-inch belt about 22 inches and climbs about 1,961 feet per mile walked, which is incline-trainer territory rather than an ordinary treadmill.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How do you calculate treadmill incline percentage?</h3></summary>
+            <p class="faq-a">
+              Divide the rise by the horizontal distance and multiply by 100. On your own machine, measure the difference in height between two points on the side rail at 0% and at the setting, subtract, divide by the distance between the points and multiply by 100. To turn a phone angle reading into percent, use tan(angle) &times; 100.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much does a treadmill incline in inches?</h3></summary>
+            <p class="faq-a">
+              It depends on belt length. On a 60-inch belt the front of the running surface rises about 0.6 inches per 1% at low grades: about 6.0 inches at 10%, 8.9 inches at 15% and 22.3 inches at 40%. A 50-inch belt rises about 7.4 inches at 15%.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the highest incline in degrees on a treadmill?</h3></summary>
+            <p class="faq-a">
+              The highest grade we could confirm from a manufacturer on a home machine is 40%, which is 21.8 degrees. Most home treadmills stop at 15%, only 8.5 degrees. A few newer machines and listings state 42% or 45% (22.8 and 24.2 degrees); check the maker's spec sheet before relying on those figures.
+            </p>
+          </details>
+          <details>
+            <summary><h3>If a treadmill has a max 12% incline with 15 settings, what setting is 6%?</h3></summary>
+            <p class="faq-a">
+              If the 15 settings are evenly spaced from 0 to 12%, each one is 0.8%, so 6% falls at setting 7.5: setting 7 is 5.6% and setting 8 is 6.4%. Check the manual first, because not every machine spaces its levels evenly.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is 1 degree on a treadmill the same as 1 percent?</h3></summary>
+            <p class="faq-a">
+              No. One degree is a 1.75% grade, and 1% is only 0.57 degrees. Treadmill consoles show percent, so a setting of 1 is 1%, a little over half a degree.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is 10% incline in degrees?</h3></summary>
+            <p class="faq-a">
+              5.7 degrees (5.71 to two decimals). A 10% grade rises 10 feet per 100 horizontal feet, lifts the front of a 60-inch belt about 6 inches and climbs about 525 feet per mile walked.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Workouts & Training">
+          <h2 class="section-title">More in Workouts & Training</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/training/" class="btn-ghost">See all Workouts & Training</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Incline Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/treadmill-incline-percent-vs-degrees/" class="card">
+            <div class="c-kicker">Reference</div>
+            <div class="c-title">Treadmill Incline: Percent vs Degrees</div>
+            <p class="c-blurb">Why the two units differ, the 1% rule and which grade to train at.</p>
+          </a>
+          <a href="/what-is-12-incline-on-a-treadmill/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">What Is 12 Incline on a Treadmill?</div>
+            <p class="c-blurb">12% in degrees, feet of climb and effort, with 10% and 15% beside it.</p>
+          </a>
+          <a href="/treadmills-with-the-highest-incline/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Treadmills With the Highest Incline</div>
+            <p class="c-blurb">Ranked by maximum grade, from 15% folders to 40% trainers.</p>
+          </a>
+          <a href="/what-incline-should-i-walk-on-a-treadmill/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">What Incline Should I Walk On?</div>
+            <p class="c-blurb">Which grade suits your goal, and how to progress.</p>
+          </a>
+          <a href="/treadmill-incline-not-working/" class="card">
+            <div class="c-kicker">Fix</div>
+            <div class="c-title">Treadmill Incline Not Working</div>
+            <p class="c-blurb">Lift motors that stall, drift or stop short, and how to fix them.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
