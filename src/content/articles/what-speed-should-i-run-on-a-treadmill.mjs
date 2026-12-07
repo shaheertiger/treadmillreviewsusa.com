@@ -5,7 +5,7 @@ export default {
   slug: 'what-speed-should-i-run-on-a-treadmill',
   title: 'What Speed Should I Run on a Treadmill? 4 to 10 mph by Level',
   description:
-    'Most beginners run 4 to 5.5 mph, regular runners do easy runs at 5 to 6.5 mph and fast runners 7 mph plus. Speeds by level, goal and race time, plus a quick test.',
+    'Most beginners run 4 to 5.5 mph, regular runners do easy runs at 5 to 6.5 mph and fast runners 7 mph plus. Speeds by level, goal and race time.',
   crumbLabel: 'What Speed Should I Run?',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',

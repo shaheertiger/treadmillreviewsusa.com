@@ -1,0 +1,794 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "What Speed to Walk on a Walking Pad: 1-2 mph Desk, 3 mph Workout";
+const description =
+  "Walk 1 to 2 mph on a walking pad while you type, and 2.5 to 3.5 mph for a workout. Most pads stop at 4 mph. How to find your speed and build it up.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Buying Guides", item: "https://www.treadmillreviewsusa.com/guides/" },
+        { "@type": "ListItem", position: 3, name: "Walking Pad Speed", item: "https://www.treadmillreviewsusa.com/what-speed-to-walk-on-a-walking-pad/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What speed should I walk on a walking pad?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "About 1 to 2 mph while you work at a desk and 2.5 to 3.5 mph when you are walking for exercise. Many people type best near 1.4 mph and do a brisk walk near 3 mph. Use the talk test to fine-tune the workout speed.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is a good walking pad speed for working?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Around 1.2 to 1.8 mph for typing, starting at about 1.4 mph. In a 2012 Miami University study, typing at 2.25 km/h (about 1.4 mph) was no worse than typing seated, while 0.8 and 2 mph both reduced performance. Slow down a little for detailed mouse work.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is 2 mph on a walking pad good?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes for desk work, calls and reading: 2 mph is a steady, easy walk that most people can hold for long periods. It is below the CDC's 2.5 mph marker for brisk walking, so for exercise sessions aim for 2.5 mph or more, or add incline if your pad has it.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is 3 mph on a walking pad brisk?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For most adults, yes. The CDC lists walking briskly at 2.5 mph or faster as moderate-intensity activity, and 3 mph is a 20-minute mile. If you can still sing at that speed, you are fitter than average and can push toward 3.5 mph or add incline.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How fast do walking pads go?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Most go up to about 4 mph in walking mode, and some start as low as 0.4 to 0.6 mph. In Amazon listings on 7 December 2026, the WalkingPad Z1 and C2 ran 1 to 4 mph and the UREVO Smart Walking Pad 0.6 to 4 mph; 2-in-1 pads with a handle reach about 6 mph.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What speed should a beginner walk on a walking pad?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Start at 1 to 1.5 mph for 10 to 15 minutes, standing on the side rails while the belt starts. Raise the speed by 0.2 to 0.3 mph every few sessions once the belt feels natural. Talk to your doctor first if you have a heart, lung, balance or joint condition.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is 4 mph on a walking pad walking or jogging?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "4 mph is a 15-minute mile, which is a very fast walk for most people and the point at which many start to jog. Most pads stop there in walking mode. If you want to jog, check the belt length and use a pad with a handle and a running mode, or a full treadmill.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/what-speed-to-walk-on-a-walking-pad/";
+const HUB = SECTIONS.find((s) => s.slug === "guides");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "walking pad speed",
+      "what speed to walk on a walking pad",
+      "walking pad mph",
+      "under desk treadmill speed",
+      "walking pad speed for beginners",
+      "walking pad speed while working",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See the Speed Chart", link: "#speed-chart" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/guides/">Buying Guides</a>
+        <span aria-hidden="true">›</span>
+        <span>Question Answered</span>
+      </nav>
+      <h1 class="ed-title">What Speed to Walk on a Walking Pad?</h1>
+      <p class="ed-dek">
+        Walk at 1 to 2 mph on a walking pad while you are typing, reading or on calls, and at 2.5 to 3.5 mph when the walk itself is the workout. Most pads top out at 4 mph, so above that point incline, not speed, is how you make it harder.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on manufacturer specifications and manuals, and independent sources.</span>
+        </div>
+        <a href="#speed-chart" class="btn-ghost">Speed Chart</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          A walking pad is used in two quite different ways, and they need two quite different
+          speeds. Under a standing desk, the pad is a way to keep moving while your hands and
+          attention are on a keyboard, so the right speed is the one that lets you work. In front of
+          the TV or as a dedicated session, the walk is the point, and the right speed is the one
+          that gets your heart rate up. This page gives both numbers, the research behind the desk
+          figure, a speed chart in mph, km/h and minutes per mile, and a simple way to find your own
+          setting on a pad that stops at 4 mph.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this guide">
+          <h2>In this guide</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#speed-chart">Walking Pad Speed Chart: mph, km/h and Pace</a></li>
+            <li><a href="#desk-speed">What Speed to Walk on a Walking Pad While Working</a></li>
+            <li><a href="#workout-speed">What Speed to Walk on a Walking Pad for Exercise</a></li>
+            <li><a href="#find-your-speed">How to Find Your Own Walking Pad Speed</a></li>
+            <li><a href="#pad-speeds">How Fast Do Walking Pads Go? Real Speed Ranges</a></li>
+            <li><a href="#speed-vs-incline">Speed or Incline: What to Change When 4 mph Is Not Enough</a></li>
+            <li><a href="#beginners">Walking Pad Speed for Beginners, Seniors and Heavier Users</a></li>
+            <li><a href="#speed-accuracy">Is Your Walking Pad Speed Accurate?</a></li>
+            <li><a href="#sample-day">A Sample Walking Pad Day: Speeds by Task</a></li>
+            <li><a href="#safety">Speed and Safety on a Pad Without a Handrail</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>Walk at about 1 to 2 mph on a walking pad while you work at a desk, and at 2.5 to
+            3.5 mph when you are walking for exercise; most people settle near 1.5 mph for typing and
+            near 3 mph for a brisk workout walk.</strong>
+          </p>
+          <ul>
+            <li><strong>Working at a desk (typing, mouse work):</strong> 1 to 2 mph. A Miami
+            University study found typing while walking at about 1.4 mph (2.25 km/h) was no worse
+            than typing seated, while 0.8 mph and 2 mph were both worse.</li>
+            <li><strong>Calls, reading, video meetings:</strong> 1.5 to 2.5 mph. Reading and
+            attention held up while walking in the studies below; fine mouse work and maths did not.</li>
+            <li><strong>Exercise walking:</strong> 2.5 to 3.5 mph. The CDC counts walking briskly at
+            2.5 mph or faster as moderate-intensity activity.</li>
+            <li><strong>First week on a pad:</strong> 1 to 1.5 mph, raised by 0.2 to 0.3 mph every few
+            days once the belt feels normal under you.</li>
+            <li><strong>Top end:</strong> most walking pads stop at 3.7 to 4 mph in walking mode, so
+            past 3.5 mph your next step is incline or longer sessions, not more speed.</li>
+          </ul>
+          <p>
+            If you are still choosing a pad and want one that can make the walk harder once you hit
+            that speed ceiling, see our guide to the <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with incline</a>.
+            For treadmill walking speed in general, on a full-size machine, our page on <a href="/what-speed-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what speed to walk on a treadmill</a> covers the wider range. If you have a heart, lung, balance or joint condition, or you are
+            returning to exercise after illness or surgery, talk to your doctor about a safe starting
+            speed first.
+          </p>
+        </div>
+
+        <div id="speed-chart" class="scroll-mt-24">
+          <h2>Walking Pad Speed Chart: mph, km/h and Pace</h2>
+<p>
+            Most US walking pads display speed in mph, but some imported pads and apps default to
+            km/h, and pace is easier to compare with outdoor walks. This chart covers the whole range a
+            typical pad offers, from its slowest setting to its walking-mode maximum. The conversions
+            are arithmetic, not measurements of any one machine.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed (mph)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">km/h</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Minutes per mile</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Miles in 1 hour</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it is good for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">100:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Starting the belt; balance practice</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.6</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">60:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">First sessions; slow desk walking</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>1.5</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>2.4</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>40:00</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>1.5</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Typing and email at a desk</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Calls, reading, light desk work</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">24:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Start of brisk walking (CDC)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>3.0</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>4.8</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>20:00</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>3.0</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Steady workout walk</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.6</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">17:09</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fast walk; hard to sustain on a short belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.4</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15:00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Top speed of most pads; near a jog for many people</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things stand out. First, the useful range on a pad is narrow: everything from a slow
+            desk shuffle to a fast fitness walk fits inside about 3 mph of dial. Small changes matter,
+            and a move of 0.3 mph is a noticeable step at these speeds. Second, the jump from desk
+            speed to workout speed is big. Walking at 3 mph is twice as fast as walking at 1.5 mph,
+            and it feels like a different activity, which is why most people who try to work at their
+            workout speed give up on one or the other within a few minutes.
+          </p>
+          <p>
+            For metric speeds beyond the walking range, our <a href="/treadmill-speed-chart-km-h/" class="text-[#0F62FE] font-medium">treadmill speed chart in km/h</a> continues the table into jogging and running paces.
+          </p>
+        </div>
+
+        <div id="desk-speed" class="scroll-mt-24">
+          <h2>What Speed to Walk on a Walking Pad While Working</h2>
+<p>
+            The desk speed is the question most pad owners actually have, and it is the one with the
+            most useful research behind it. Treadmill workstations have been studied since the mid
+            2000s, and the studies agree on the broad picture: people walk slowly when they work, some
+            tasks suffer a little, and some do not suffer at all.
+          </p>
+          <p>
+            <strong>People choose about 1 mph on their own.</strong> In a Mayo Clinic study by Levine
+            and Miller, published in the <em>British Journal of Sports Medicine</em> in 2007, 15
+            office workers with obesity walked at a self-selected speed while using a computer at a
+            treadmill workstation. Their average chosen speed was 1.1 mph. A 2021 study in <em>Gait &amp; Posture</em> by Marshall and colleagues at Samford University let 49 younger
+            and older adults pick a comfortable treadmill-desk speed between 0.5 and 2.0 mph for
+            cognitive tests. Left to themselves, people working at a desk do not walk anywhere near a
+            fitness pace.
+          </p>
+          <p>
+            <strong>Typing works best at about 1.4 mph.</strong> The most direct test of speed is a
+            2012 study by Funk and colleagues at Miami University, published in <em>Perceptual and
+            Motor Skills</em>. Twenty-four young adults typed seated and while walking at 1.3, 2.25
+            and 3.2 km/h, which is about 0.8, 1.4 and 2.0 mph. Typing while walking was worse than
+            seated typing at the slowest and the fastest speeds, but at 2.25 km/h (1.4 mph) it was not
+            different from typing seated. The authors concluded that walking at that speed offers
+            low-intensity activity without compromising typing performance.
+          </p>
+          <p>
+            That middle result is worth noticing. Slower was not better: typing at 0.8 mph was worse than at 1.4 mph,
+            just as typing at 2 mph was. A very slow walk tends to turn into a stop-start shuffle,
+            which may be part of the reason. Many people who find desk walking clumsy are walking too slowly rather than too
+            fast.
+          </p>
+          <p>
+            <strong>Fine motor tasks suffer more than thinking tasks.</strong> A University of
+            Tennessee study by John and colleagues, in the <em>Journal of Physical Activity and
+            Health</em> in 2009, tested 20 young adults seated and walking, without any practice period
+            on the treadmill desk first. Walking reduced mouse clicking, drag-and-drop, typing speed
+            and maths scores by about 6 to 11%, but made no difference to selective attention,
+            processing speed or reading comprehension. A larger Rutgers study by Alderman and
+            colleagues (66 participants, same journal, 2014) found no difference at all between
+            walking at a self-selected speed and sitting on Stroop, flanker or reading comprehension
+            tests. A 2014 review in the <em>International Journal of Obesity</em> by Tudor-Locke and
+            colleagues summed it up: typing impairment is reported inconsistently, and mouse-related
+            tasks may be more affected.
+          </p>
+          <p>
+            Put together, a practical desk rule looks like this:
+          </p>
+          <ul>
+            <li><strong>Precise mouse work, spreadsheets, design, maths:</strong> 1 to 1.5 mph, or
+            stop the belt for the fiddly parts.</li>
+            <li><strong>Typing emails and documents:</strong> 1.2 to 1.8 mph, starting around 1.4
+            mph.</li>
+            <li><strong>Reading, listening, video calls:</strong> 1.5 to 2.5 mph; your hands are
+            mostly still, so a little more speed costs you little.</li>
+            <li><strong>Phone calls with the camera off:</strong> up to the low end of brisk, 2.5 mph,
+            as long as you can talk without sounding out of breath.</li>
+          </ul>
+          <p>
+            Your desk height affects all of this. A keyboard that is too high or too low makes
+            walking and typing fight each other, and no speed fixes it. Our guide to the right <a href="/standing-desk-height-for-walking-pad/" class="text-[#0F62FE] font-medium">standing desk height for a walking pad</a> explains how to set it with the pad's deck height added in.
+          </p>
+        </div>
+
+        <div id="workout-speed" class="scroll-mt-24">
+          <h2>What Speed to Walk on a Walking Pad for Exercise</h2>
+<p>
+            When you step on the pad to exercise rather than to work, the target changes from
+            &ldquo;slow enough to type&rdquo; to &ldquo;fast enough to count&rdquo;. The clearest
+            public marker is from the CDC, which lists walking briskly at 2.5 miles per hour or
+            faster as an example of moderate-intensity activity. The CDC's adult guidelines ask for
+            at least 150 minutes of moderate-intensity activity a week, such as 30 minutes on five
+            days.
+          </p>
+          <p>
+            So on a pad, the exercise range starts at 2.5 mph. In practice:
+          </p>
+          <ul>
+            <li><strong>2.5 to 2.8 mph:</strong> brisk for most adults, comfortable for most shorter
+            walkers, and the best starting point for a 20 to 30-minute session.</li>
+            <li><strong>3.0 to 3.3 mph:</strong> a solid workout walk for most people of average
+            height. Breathing is noticeably faster but you can still talk in full sentences.</li>
+            <li><strong>3.4 to 3.8 mph:</strong> a fast walk. Taller people with a long stride can hold
+            it; many shorter people start to feel the pull toward a jog, which a walking-only pad is
+            not built for.</li>
+            <li><strong>4.0 mph:</strong> the walking-mode limit on most pads. It is a pace of 15
+            minutes per mile, and for many people it is close to the speed at which walking turns into
+            jogging. Use it for short pushes rather than whole sessions.</li>
+          </ul>
+          <p>
+            Speed is not the only thing that decides the effort. The talk test the CDC describes is a
+            better guide than any number on the display: during moderate-intensity activity you can
+            talk but not sing, and during vigorous activity you cannot say more than a few words
+            without pausing for breath. If you can sing along to music at 3 mph, your workout speed
+            is higher than that, or you need incline. If you cannot finish a sentence at 2.5 mph, slow
+            down; you are working harder than moderate.
+          </p>
+          <p>
+            Remember that the CDC figure is a general guide, not a personal target. A fit 30-year-old
+            may feel little at 2.5 mph, while for someone older, heavier or recovering from an injury
+            it can be a hard walk. Use the talk test to place yourself, and treat the chart as a
+            starting point.
+          </p>
+        </div>
+
+        <div id="find-your-speed" class="scroll-mt-24">
+          <h2>How to Find Your Own Walking Pad Speed</h2>
+<p>
+            Charts give a range; your legs give the answer. Two short tests, one for the desk and one
+            for the workout, will find a setting that suits your stride, your pad and your work.
+          </p>
+          <p>
+            <strong>The desk test (about 15 minutes).</strong>
+          </p>
+          <ul>
+            <li>Set your desk height first, with the pad underneath, so your elbows sit at about 90
+            degrees with your shoulders relaxed.</li>
+            <li>Start the belt at 1.0 mph and type a normal paragraph of work for three minutes.</li>
+            <li>Raise to 1.4 mph and type another three minutes, then 1.8 mph for three more.</li>
+            <li>Note which speed gave you the fewest typos and the smoothest stride. If two felt the
+            same, choose the faster one; it adds activity without costing anything.</li>
+            <li>Do one mouse-heavy task at your chosen speed. If it feels clumsy, drop 0.2 to 0.3 mph
+            for those tasks only.</li>
+          </ul>
+          <p>
+            <strong>The workout test (about 12 minutes).</strong>
+          </p>
+          <ul>
+            <li>Warm up at 2.0 mph for three minutes.</li>
+            <li>Raise the speed by 0.2 mph every minute.</li>
+            <li>At each step, say a sentence out loud. Note the speed at which you can still talk but
+            could not comfortably sing: that is your moderate workout speed.</li>
+            <li>Keep going until your stride feels rushed, you want to jog, or you reach the pad's
+            limit. Stop there; that is your ceiling for intervals.</li>
+            <li>Cool down for three minutes at 2.0 mph.</li>
+          </ul>
+          <p>
+            Repeat both tests after a month. Walking ability improves faster than most people expect,
+            and a speed that felt brisk in week one is often easy in week five.
+          </p>
+          <p>
+            A cadence check is a good backup if your pad's speed reading is off. In the CADENCE-Adults
+            studies led by Tudor-Locke (<em>International Journal of Behavioral Nutrition and Physical
+            Activity</em>), about 100 steps per minute corresponded with moderate intensity (3 METs)
+            in adults aged 21 to 60, and the 2021 paper on 61 to 85-year-olds found the same 100
+            steps per minute threshold, with 110 and 120 steps per minute matching 4 and 5 METs. Count
+            your steps for 15 seconds and multiply by four: at 100 or more, you are walking at
+            moderate intensity whatever the display says.
+          </p>
+        </div>
+
+        <div id="pad-speeds" class="scroll-mt-24">
+          <h2>How Fast Do Walking Pads Go? Real Speed Ranges</h2>
+<p>
+            The speed you can use is capped by the speed your pad can reach, and pads vary less than
+            their marketing suggests. These are the speed ranges stated in Amazon listings on 7
+            December 2026 for some of the best-known pads, with the price shown that day where Amazon
+            displayed one.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Walking pad</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed range (listing)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price (Amazon, 7 Dec 2026)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad Z1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 to 4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad C2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 to 4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UREVO Smart Walking Pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6 to 4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$153.07</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MERACH NovaWalk W50</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 4.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not shown</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UREVO Strol 2E Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6 to 4 mph walking mode; 0.4 to 6.2 mph running mode</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not shown</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny Health &amp; Fitness Treadpad (7% incline)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5 to 3.7 mph without handles; up to 6 mph with handlebar extended</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$589.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LifeSpan TX6 Under Desk Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.4 to 6.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,299.00</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three patterns are worth knowing before you set a speed goal.
+          </p>
+          <ul>
+            <li><strong>4 mph is the standard ceiling.</strong> Flat, handle-free pads almost all stop
+            at 3.7 to 4 mph. That is enough for every speed on this page, but not much more.</li>
+            <li><strong>Low starts vary.</strong> Some pads start at 1 mph, others at 0.4 to 0.6 mph.
+            If you want a very slow desk speed while you get used to the belt, a pad that starts at
+            1 mph cannot give you the slowest settings.</li>
+            <li><strong>Higher speeds usually need a handle.</strong> 2-in-1 pads such as the Treadpad
+            and the Strol 2E Pro unlock their running modes only with the handlebar up, because a
+            short, rail-free deck is not a safe place for a running stride.</li>
+          </ul>
+          <p>
+            If you are hoping to go faster than a walk, read <a href="/can-you-run-on-a-walking-pad/" class="text-[#0F62FE] font-medium">can you run on a walking pad</a> before you buy, and check the belt length as well as the top speed. For pad-by-pad picks,
+            our <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium">best walking pads</a> roundup compares belts, motors and capacities.
+          </p>
+        </div>
+
+        <div id="speed-vs-incline" class="scroll-mt-24">
+          <h2>Speed or Incline: What to Change When 4 mph Is Not Enough</h2>
+<p>
+            Once you can walk comfortably near the top of your pad's range, you have three ways to
+            make the session harder: walk faster (which the pad will not let you do much longer), walk
+            longer, or walk uphill. On a walking pad, incline is usually the best of the three.
+          </p>
+          <p>
+            The American College of Sports Medicine's walking equation, published in its <em>Guidelines for Exercise Testing and Prescription</em>, estimates the energy cost of
+            treadmill walking from speed and grade. It is intended for walking speeds of roughly 1.9
+            to 3.7 mph, so treat the 4 mph row as a rough extension. These figures are gross estimates
+            (they include resting energy) and assume you are not holding a rail.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed and grade</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Estimated METs</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Per hour, 154 lb (70 kg)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Per hour, 198 lb (90 kg)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 mph, 0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 175 kcal</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 230 kcal</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 mph, 0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.9</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 205 kcal</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 265 kcal</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 mph, 0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 230 kcal</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 295 kcal</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 mph, 0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.7</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 260 kcal</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 330 kcal</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 mph, 0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 285 kcal</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 365 kcal</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>2 mph, 5%</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>3.9</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>about 275 kcal</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>about 350 kcal</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 mph, 5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.6</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 325 kcal</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 420 kcal</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>3 mph, 5%</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>5.4</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>about 375 kcal</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>about 485 kcal</strong></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 mph, 10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.4</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 520 kcal</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 670 kcal</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The comparison that matters is in bold. Walking at 2 mph up a 5% grade is estimated to
+            cost about as much as walking flat at 4 mph, and 3 mph at 5% costs more than any flat
+            speed a pad can reach. Slower and uphill also keeps your stride short and controlled,
+            which suits the short belts on most pads far better than pushing toward a jog.
+          </p>
+          <p>
+            Only some pads have incline, and the range is usually modest. Our guide to the <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pad with incline</a> explains the difference between powered, manual and fixed-angle decks. On a full-size
+            treadmill, our page on <a href="/what-incline-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline to walk on</a> goes further up the grade range.
+          </p>
+          <p>
+            If your pad is flat, the other lever is time. A desk walker at 1.5 mph for two hours covers
+            three miles without a single dedicated workout. The Levine and Miller study found walking
+            and working at about 1.1 mph raised energy use from 72 kcal per hour seated to 191 kcal per
+            hour, an increase of about 119 kcal per hour in that group, and the Tudor-Locke review puts
+            treadmill desks at about 2 to 4 kcal per minute against about 1.2 for sitting.
+          </p>
+        </div>
+
+        <div id="beginners" class="scroll-mt-24">
+          <h2>Walking Pad Speed for Beginners, Seniors and Heavier Users</h2>
+<p>
+            The first week on a pad is about getting used to a moving belt under a short deck with no
+            handrail, not about speed. A pad feels different from a full treadmill: the belt is
+            shorter, you stand closer to the front, and there is usually nothing to hold.
+          </p>
+          <ul>
+            <li><strong>Beginners:</strong> start at 1 to 1.5 mph for 10 to 15 minutes at a time. Raise
+            the speed by 0.2 to 0.3 mph every two or three sessions, and add time before you add
+            speed. Most people reach a comfortable 2.5 to 3 mph within a few weeks.</li>
+            <li><strong>Older adults:</strong> start nearer 1 mph and stand on the side rails, not the
+            belt, while it starts. A pad with a handle, or a full treadmill with rails, is a sensible
+            choice if balance is a concern. Our page on <a href="/treadmill-speed-for-seniors/" class="text-[#0F62FE] font-medium">treadmill speed for seniors</a> has a fuller progression.</li>
+            <li><strong>Heavier walkers:</strong> the right speed is the same, but check the pad's
+            stated weight limit first; across the listings above it ranged from 220 lb to 400 lb. A
+            slower, longer walk is also gentler on the pad's motor than a fast one.</li>
+            <li><strong>Shorter walkers:</strong> the same mph means more, quicker steps on a shorter
+            stride. If 3 mph feels rushed, 2.6 to 2.8 mph at a steady effort gives the same benefit.</li>
+            <li><strong>Taller walkers:</strong> check belt length. A long stride at 3.5 mph can reach
+            the front of a short belt; if you catch the motor cover, slow down or choose a longer
+            deck.</li>
+          </ul>
+          <p>
+            Anyone with a heart or lung condition, diabetes complications affecting the feet, a recent
+            fall or joint replacement should agree a starting speed with their doctor or physical
+            therapist. This site reviews equipment; it does not give medical advice.
+          </p>
+        </div>
+
+        <div id="speed-accuracy" class="scroll-mt-24">
+          <h2>Is Your Walking Pad Speed Accurate?</h2>
+<p>
+            The number on a walking pad's display is calculated from the motor and roller, not
+            measured at the belt, and a cheap pad's reading can be off. If your pad shows 3 mph and
+            you feel as if you are strolling, or 2 mph feels like a race, it may not be you.
+          </p>
+          <p>
+            A simple check takes two minutes. Put a strip of tape across the belt, set a known speed,
+            and count how many times the tape passes a fixed point in one minute. Multiply that count
+            by the belt's total loop length (roughly twice the deck length plus a little for the
+            rollers, or the figure in the manual) to get distance per minute, then convert to mph.
+            Our guide on whether <a href="/is-my-treadmill-speed-accurate/" class="text-[#0F62FE] font-medium">your treadmill speed is accurate</a> walks through the sum and what to do if the gap is large.
+          </p>
+          <p>
+            Two other things change how a speed feels. A belt that is loose or dry slips slightly as
+            you push off, so it slows under your foot even though the display does not change; and a
+            pad on thick carpet can feel heavier than the same pad on a hard floor. Neither means the
+            speed setting is wrong, but both are worth fixing before you chase a higher number.
+          </p>
+          <p>
+            Also be wary of the pad's calorie and step counts. They come from the speed reading and a
+            generic formula, and if you hold the desk while walking, as most desk walkers do at least
+            some of the time, the energy figure will read high.
+          </p>
+        </div>
+
+        <div id="sample-day" class="scroll-mt-24">
+          <h2>A Sample Walking Pad Day: Speeds by Task</h2>
+<p>
+            Most people use a pad best when they stop thinking of it as one long workout and treat it
+            as a mix of slow working walks and one short brisk session. Here is one way a home-office
+            day can look. It is an example, not a prescription; use your own tested speeds.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Block</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Task</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Time</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Morning</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Email and messages</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.4 to 1.6 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 min</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Late morning</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Focused writing or spreadsheets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sit or stand; belt off</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">60 to 90 min</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Midday</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brisk workout walk, no laptop</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.8 to 3.3 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 to 30 min</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Afternoon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Video calls and reading</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.8 to 2.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 to 45 min</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Evening</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TV or a podcast</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 to 3 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 to 30 min</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Split this way, the brisk blocks alone can reach 40 to 60 minutes a day of walking at 2.5
+            mph or more, which on five days a week clears the CDC's 150-minute guideline, while the
+            slow desk blocks add movement without costing you work. It also gives the pad's motor
+            rest between sessions, which matters on budget pads with short recommended run times;
+            check your manual for any continuous-use limit.
+          </p>
+          <p>
+            Change your speed every so often during long desk blocks. Holding exactly the same pace
+            for an hour or more puts the same load on the same tissues, and a small change of 0.2 to
+            0.3 mph, or a few minutes standing still, keeps your feet and calves happier.
+          </p>
+        </div>
+
+        <div id="safety" class="scroll-mt-24">
+          <h2>Speed and Safety on a Pad Without a Handrail</h2>
+<p>
+            Most walking pads have no rail and a deck only 35 to 45 inches long, which changes how
+            you should handle speed compared with a full treadmill.
+          </p>
+          <ul>
+            <li><strong>Start and stop slowly.</strong> Stand on the side rails while the belt starts,
+            and step on at the lowest speed. Most pads ramp up a step at a time from the remote, so
+            let each step settle before pressing again.</li>
+            <li><strong>Walk in the middle of the belt.</strong> If you drift forward you will catch
+            the motor cover; if you drift back you can step off the end. Drifting back usually means
+            the speed is too high for your current attention, typically during a hard task at the
+            desk.</li>
+            <li><strong>Lower the speed before you look away.</strong> Turning to talk to someone,
+            reaching for a drink or reading a phone at 3 mph is how people stumble. Drop to desk speed
+            first.</li>
+            <li><strong>Keep the remote within reach.</strong> Some pads stop when you step off the
+            belt sensor; others keep running. Know which yours does.</li>
+            <li><strong>Leave the desk for brisk walks.</strong> If your desk sits right over the pad,
+            it is tempting to hold its edge at 3 mph or more. Light contact is fine; leaning on it
+            changes your stride and reduces the work.</li>
+          </ul>
+          <p>
+            For holding on in general, see our guide on whether you <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium">should hold the handrails on a treadmill</a>.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Common Walking Pad Speed Mistakes</h2>
+          <p>Most problems with walking pad speed come from using one number for two different jobs, or from walking too slowly rather than too fast.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Working at workout speed</h3>
+              <p>Typing at 3 mph feels productive for five minutes and then both the work and the walk suffer. Use two settings: 1 to 2 mph while you work, and a separate 20 to 30-minute block at 2.5 to 3.5 mph with your hands free.</p>
+            </li>
+            <li>
+              <h3>Crawling at 0.5 mph to type better</h3>
+              <p>Very slow walking breaks your rhythm into stop-start steps, and in the Miami University study typing at 0.8 mph was worse than at 1.4 mph. If desk walking feels clumsy, try speeding up by 0.3 mph before slowing down.</p>
+            </li>
+            <li>
+              <h3>Chasing speed past the pad’s limit</h3>
+              <p>Once 3.5 to 4 mph is comfortable, pushing toward a jog on a short, rail-free belt is risky and hard on a walking motor. Add incline if your pad has it, or walk longer; 3 mph at 5% is estimated to cost more than any flat speed a pad can reach.</p>
+            </li>
+            <li>
+              <h3>Trusting the display over your breathing</h3>
+              <p>Budget pads can read fast or slow, and the same mph feels different on a short stride. Use the talk test and a step count of about 100 steps per minute to confirm a moderate effort, and check the belt speed with tape if the number feels wrong.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The bottom line</h2>
+          <p>
+            <strong class="text-white">Walk at about 1 to 2 mph on a walking pad while you work, starting
+            near 1.4 mph for typing, and at 2.5 to 3.5 mph when the walk is your exercise.</strong> The
+            CDC counts 2.5 mph and faster as brisk walking, and most pads stop at about 4 mph, so the
+            whole useful range is narrow and small changes of 0.2 to 0.3 mph matter.
+          </p>
+          <p>
+            Find your desk speed with a short typing test and your workout speed with the talk test,
+            then retest after a month. When 3.5 mph feels easy, add time or incline rather than
+            pushing toward a jog on a short belt; our guide to the <a href="/best-walking-pads-with-incline/" class="text-[#5AA9FF] font-bold no-underline">best walking pads with incline</a> shows which pads can give you that next step.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/best-walking-pads-with-incline/">Best Walking Pads With Incline</a></li>
+            <li><a href="/what-speed-should-i-walk-on-a-treadmill/">What Speed Should I Walk on a Treadmill?</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>What speed should I walk on a walking pad?</h3></summary>
+            <p class="faq-a">
+              About 1 to 2 mph while you work at a desk and 2.5 to 3.5 mph when you are walking for exercise. Many people type best near 1.4 mph and do a brisk walk near 3 mph. Use the talk test to fine-tune the workout speed.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is a good walking pad speed for working?</h3></summary>
+            <p class="faq-a">
+              Around 1.2 to 1.8 mph for typing, starting at about 1.4 mph. In a 2012 Miami University study, typing at 2.25 km/h (about 1.4 mph) was no worse than typing seated, while 0.8 and 2 mph both reduced performance. Slow down a little for detailed mouse work.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is 2 mph on a walking pad good?</h3></summary>
+            <p class="faq-a">
+              Yes for desk work, calls and reading: 2 mph is a steady, easy walk that most people can hold for long periods. It is below the CDC's 2.5 mph marker for brisk walking, so for exercise sessions aim for 2.5 mph or more, or add incline if your pad has it.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is 3 mph on a walking pad brisk?</h3></summary>
+            <p class="faq-a">
+              For most adults, yes. The CDC lists walking briskly at 2.5 mph or faster as moderate-intensity activity, and 3 mph is a 20-minute mile. If you can still sing at that speed, you are fitter than average and can push toward 3.5 mph or add incline.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How fast do walking pads go?</h3></summary>
+            <p class="faq-a">
+              Most go up to about 4 mph in walking mode, and some start as low as 0.4 to 0.6 mph. In Amazon listings on 7 December 2026, the WalkingPad Z1 and C2 ran 1 to 4 mph and the UREVO Smart Walking Pad 0.6 to 4 mph; 2-in-1 pads with a handle reach about 6 mph.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What speed should a beginner walk on a walking pad?</h3></summary>
+            <p class="faq-a">
+              Start at 1 to 1.5 mph for 10 to 15 minutes, standing on the side rails while the belt starts. Raise the speed by 0.2 to 0.3 mph every few sessions once the belt feels natural. Talk to your doctor first if you have a heart, lung, balance or joint condition.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is 4 mph on a walking pad walking or jogging?</h3></summary>
+            <p class="faq-a">
+              4 mph is a 15-minute mile, which is a very fast walk for most people and the point at which many start to jog. Most pads stop there in walking mode. If you want to jog, check the belt length and use a pad with a handle and a running mode, or a full treadmill.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Buying Guides">
+          <h2 class="section-title">More in Buying Guides</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/guides/" class="btn-ghost">See all Buying Guides</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Walking Pad Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/best-walking-pads-with-incline/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Walking Pads With Incline</div>
+            <p class="c-blurb">Powered, manual and fixed-angle pads for when 4 mph is not enough.</p>
+          </a>
+          <a href="/what-speed-should-i-walk-on-a-treadmill/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">What Speed Should I Walk on a Treadmill?</div>
+            <p class="c-blurb">Walking speeds on full-size treadmills, by goal and fitness.</p>
+          </a>
+          <a href="/standing-desk-height-for-walking-pad/" class="card">
+            <div class="c-kicker">Setup</div>
+            <div class="c-title">Standing Desk Height for a Walking Pad</div>
+            <p class="c-blurb">Set the keyboard height with the pad’s deck added in.</p>
+          </a>
+          <a href="/can-you-run-on-a-walking-pad/" class="card">
+            <div class="c-kicker">Question Answered</div>
+            <div class="c-title">Can You Run on a Walking Pad?</div>
+            <p class="c-blurb">Speed caps, belt length and which pads can jog.</p>
+          </a>
+          <a href="/do-walking-pads-help-you-lose-weight/" class="card">
+            <div class="c-kicker">Weight Loss</div>
+            <div class="c-title">Do Walking Pads Help You Lose Weight?</div>
+            <p class="c-blurb">What daily pad walking adds up to, and what it does not.</p>
+          </a>
+          <a href="/treadmill-pace-and-speed-chart/" class="card">
+            <div class="c-kicker">Reference</div>
+            <div class="c-title">Treadmill Pace and Speed Chart</div>
+            <p class="c-blurb">Every speed from a stroll to a sprint, as pace per mile.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

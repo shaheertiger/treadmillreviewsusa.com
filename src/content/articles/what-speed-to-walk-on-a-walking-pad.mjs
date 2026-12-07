@@ -136,9 +136,9 @@ export default {
             low-intensity activity without compromising typing performance.
           </p>
           <p>
-            That middle result is worth noticing. Slower was not better: at 0.8 mph the gait becomes
-            awkward and stop-start, and that seems to disturb the hands as much as walking faster
-            does. Many people who find desk walking clumsy are walking too slowly rather than too
+            That middle result is worth noticing. Slower was not better: typing at 0.8 mph was worse than at 1.4 mph,
+            just as typing at 2 mph was. A very slow walk tends to turn into a stop-start shuffle,
+            which may be part of the reason. Many people who find desk walking clumsy are walking too slowly rather than too
             fast.
           </p>
           <p>

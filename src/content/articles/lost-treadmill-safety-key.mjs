@@ -196,19 +196,18 @@ export default {
               </tr>
             </thead>
             <tbody>
-              <tr><td class="${td}">Round magnetic key</td><td class="${td}">A shallow round recess, often with a key symbol beside it</td><td class="${td}">A magnet in the key closes a magnetic (reed or Hall-effect) switch behind the plastic</td><td class="${td}">Many "universal" keys are this type; magnet strength and position must suit the console</td></tr>
+              <tr><td class="${td}">Round magnetic key</td><td class="${td}">A shallow round recess, often with a key symbol beside it</td><td class="${td}">A magnet in the key triggers a magnetic switch behind the plastic</td><td class="${td}">Many "universal" keys are this type; magnet strength and position must suit the console</td></tr>
               <tr><td class="${td}">Clip or tab key</td><td class="${td}">A slot with a small lever or plunger inside</td><td class="${td}">The key's tab holds a mechanical switch closed; pulling it lets the switch open</td><td class="${td}">The tab shape matters; a magnetic key will do nothing here</td></tr>
               <tr><td class="${td}">Stick or plug-in key</td><td class="${td}">A round hole the key pushes into</td><td class="${td}">The stick presses a switch inside the console</td><td class="${td}">Length and diameter must match; common on some older machines</td></tr>
               <tr><td class="${td}">Walking pad key or clip</td><td class="${td}">A small magnet pad on the deck or a clip on the remote</td><td class="${td}">Usually magnetic; some walking pads have no tethered key at all</td><td class="${td}">Order by exact model; walking pad keys vary more than full treadmill keys</td></tr>
             </tbody>
           </table></div>
           <p>
-            Two quick checks help when the manual is missing. First, hold a fridge magnet near the
-            empty recess with the treadmill plugged in and switched on, nobody on the deck, and watch
-            the console. If the message changes, the switch is magnetic. Take the magnet away again
-            immediately; this is an identification check, not a way to run the machine. Second, look
-            into the slot with a torch: a visible lever or plunger means a mechanical switch, and a
-            magnetic key will not operate it.
+            When the manual is missing, look into the empty slot with a torch. A smooth, shallow round
+            recess with nothing moving inside usually means a magnetic switch. A visible lever,
+            plunger or narrow slot means a mechanical switch, and a magnetic key will not operate it.
+            A deep round hole means a stick-style key. Most makers post manuals online by model
+            number, and the parts list in the back shows the key with its part number.
           </p>
           <p>
             Also note the key's colour and logo if you remember them. Several makers have changed key
@@ -241,8 +240,8 @@ export default {
             production run your machine came from, and therefore which key and switch it has.
           </p>
           <p>
-            If you own one of the large iFIT-made brands (NordicTrack, ProForm, Weslo, Gold's Gym,
-            Reebok in some markets and others), the model number usually starts with a short brand
+            If you own one of the iFIT family of brands (NordicTrack, ProForm, and on many models
+            Weslo, Gold's Gym and HealthRider), the model number usually starts with a short brand
             prefix followed by digits, and the manual's parts list gives a numeric part number for
             the key. Searching that part number, rather than the model name, finds the right listing
             fastest. Our <a href="/weslo-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Weslo treadmill troubleshooting</a>
