@@ -71,7 +71,7 @@ export default {
             </thead>
             <tbody>
               <tr><td class="${td}">Life Fitness Run CX</td><td class="${td}">None listed in the owner&rsquo;s manual</td><td class="${td}">Lubricant-infused belt, reversible 3/4-in. deck</td><td class="${td}">3.0 HP continuous DC</td><td class="${td}">Lifetime frame, 10 yr motor, 7 yr parts, 1 yr labour</td><td class="${td}">$4,899 (Life Fitness store)</td></tr>
-              <tr><td class="${td}">NordicTrack Commercial 2450</td><td class="${td}">None by owner: &ldquo;never apply&rdquo; unless service says so</td><td class="${td}">Belt coated with lubricant at the factory</td><td class="${td}">Not stated in sources read</td><td class="${td}">Lifetime motor, 10 yr frame, 2 yr parts, 1 yr labour</td><td class="${td}">$2,299 (Amazon)</td></tr>
+              <tr><td class="${td}">NordicTrack Commercial 2450</td><td class="${td}">None by owner: &ldquo;never apply&rdquo; unless service says so</td><td class="${td}">Belt coated with lubricant at the factory</td><td class="${td}">Not stated in sources read</td><td class="${td}">Not confirmed on NordicTrack&rsquo;s site on 7 Dec 2026; check before buying</td><td class="${td}">$2,299 (Amazon)</td></tr>
               <tr><td class="${td}">Landice L7</td><td class="${td}">Once a year; every 6 months over 20 h/week</td><td class="${td}">1-in. reversible deck, wax and TFE layers, silicone Slipcoat</td><td class="${td}">4 HP continuous duty</td><td class="${td}">Lifetime parts, 1 yr labour</td><td class="${td}">From $5,429, $4,829 with sale (Landice)</td></tr>
               <tr><td class="${td}">3G Cardio Elite Runner X</td><td class="${td}">By speed: about 6 months walking to 2 months running</td><td class="${td}">Orthopedic belt, 100% silicone lube</td><td class="${td}">4.0 HP</td><td class="${td}">Lifetime frame and motor, 10 yr parts, 2 yr in-home labour</td><td class="${td}">$4,250 (Amazon and 3G)</td></tr>
               <tr><td class="${td}">Sole F80 (2026)</td><td class="${td}">Every 90 hours or 90 days; console reminder</td><td class="${td}">Pre-lubricated belt and deck, silicone</td><td class="${td}">3.25 HP brushless</td><td class="${td}">Lifetime frame and motor, 3 yr parts, 1 yr labour</td><td class="${td}">$1,499.99 (Sole)</td></tr>
@@ -256,7 +256,7 @@ export default {
               <tr><td class="${td}">3G Cardio Elite Runner X</td><td class="${td}">4.0 HP</td><td class="${td}">Lifetime</td></tr>
               <tr><td class="${td}">Spirit XT485</td><td class="${td}">4.0 HP PowerMax</td><td class="${td}">Lifetime</td></tr>
               <tr><td class="${td}">Horizon 7.4 AT</td><td class="${td}">3.5 CHP RapidSync</td><td class="${td}">Lifetime</td></tr>
-              <tr><td class="${td}">NordicTrack Commercial 2450</td><td class="${td}">Not stated in sources read</td><td class="${td}">Lifetime (US Commercial Series page)</td></tr>
+              <tr><td class="${td}">NordicTrack Commercial 2450</td><td class="${td}">Not stated in sources read</td><td class="${td}">Not confirmed on NordicTrack&rsquo;s site on 7 Dec 2026; check before buying</td></tr>
             </tbody>
           </table></div>
           <p>
@@ -274,7 +274,7 @@ export default {
             covers the trade-offs, and our pages on
             <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium">treadmills with a brushless motor</a>
             and <a href="/best-treadmills-with-ac-motor/" class="text-[#0F62FE] font-medium">treadmills with an AC motor</a>
-            rank the machines that state one. In practice a lifetime motor warranty, which five of these seven carry, does
+            rank the machines that state one. In practice a lifetime motor warranty, which five of these seven carry on their makers&rsquo; pages, does
             more for your peace of mind than the motor&rsquo;s label.
           </p>`,
     },
@@ -381,7 +381,7 @@ export default {
             <thead><tr><th class="${th}">Budget</th><th class="${th}">Least-upkeep pick</th><th class="${th}">What you give up</th></tr></thead>
             <tbody>
               <tr><td class="${td}">Under $2,000</td><td class="${td}">Horizon 7.4 AT or Sole F80</td><td class="${td}">Lubrication every 2 to 3 months; Sole adds a reminder, Horizon two years of labour</td></tr>
-              <tr><td class="${td}">$2,000 to $3,000</td><td class="${td}">NordicTrack Commercial 2450</td><td class="${td}">Shorter parts cover (2 years); iFIT classes cost $39 a month if you want them</td></tr>
+              <tr><td class="${td}">$2,000 to $3,000</td><td class="${td}">NordicTrack Commercial 2450</td><td class="${td}">Warranty not confirmed on NordicTrack&rsquo;s site on 7 Dec 2026; iFIT classes cost $39 a month if you want them</td></tr>
               <tr><td class="${td}">$4,000 to $5,500</td><td class="${td}">Life Fitness Run CX, Landice L7 or 3G Elite Runner X</td><td class="${td}">Price; the Landice and Run CX are sold mainly direct or through dealers</td></tr>
             </tbody>
           </table></div>
@@ -408,8 +408,8 @@ export default {
           </p>
           <p>
             Where a maker did not state something, the table says so. NordicTrack&rsquo;s US site refused our requests on
-            the day, so its warranty comes from NordicTrack&rsquo;s Commercial Series page as indexed, and its lubrication
-            guidance from the Commercial 2450 user manual published by its maker. The 3G Cardio manual we downloaded
+            the day, so we could not confirm its warranty, and the Commercial 2450 user manual we read gives no US warranty
+            terms; its lubrication guidance comes from that manual, published by its maker. The 3G Cardio manual we downloaded
             prints two versions of its lubrication table on top of each other, so we give the range rather than a single
             figure. We did not use review scores or star ratings.
           </p>`,
@@ -446,21 +446,20 @@ export default {
       category: 'Factory-Coated Belt, No Owner Lubrication',
       badge: 'Best Value No-Lube',
       priceRange: '$2,299 (Amazon, 7 Dec 2026)',
-      specs: 'Lubricant-coated belt · 0–14 mph · -3% to 12% incline · 24 in. touchscreen · folding · lifetime motor · 10 yr frame · 2 yr parts · 1 yr labour',
+      specs: 'Lubricant-coated belt · 0–14 mph · -3% to 12% incline · 24 in. touchscreen · folding · warranty not confirmed (check before buying)',
       pros: [
         'Manual: belt is coated with high-performance lubricant; owners should not add any',
-        'Lifetime motor and ten-year frame on NordicTrack’s Commercial Series page',
         'Decline to -3% as well as 12% incline, per the Amazon listing',
         'Works without a subscription, per the listing',
       ],
       cons: [
-        'Two years on parts and one on labour, shorter than the Landice, 3G and Spirit',
+        'Warranty not confirmed on NordicTrack’s site on 7 Dec 2026; check the terms before buying',
         'More electronics (24-inch screen) to go wrong than a basic console',
         'iFIT Pro costs $39 a month for classes and auto-adjust',
       ],
       bottomLine: 'The cheapest way to a treadmill whose manual tells you not to lubricate it.',
       description:
-        'NordicTrack’s Commercial 2450 user manual (model NTL19124) says the treadmill “features a walking belt coated with high-performance lubricant” and that owners should never apply silicone spray or other substances to the belt or platform unless an authorised service representative says to, because they may deteriorate the belt and cause excessive wear. In other words, there is no owner lubrication schedule. The Amazon listing gives 0 to 14 mph, a -3% to 12% incline range, a 24-inch tilting touchscreen, RunFlex cushioning and a folding frame. NordicTrack’s US Commercial Series page lists a lifetime motor, ten-year frame, two-year parts and one-year labour warranty. Its parts cover is short for a machine with a large screen, which is the trade. Amazon showed it at $2,299.00 on 7 December 2026.',
+        'NordicTrack’s Commercial 2450 user manual (model NTL19124) says the treadmill “features a walking belt coated with high-performance lubricant” and that owners should never apply silicone spray or other substances to the belt or platform unless an authorised service representative says to, because they may deteriorate the belt and cause excessive wear. In other words, there is no owner lubrication schedule. The Amazon listing gives 0 to 14 mph, a -3% to 12% incline range, a 24-inch tilting touchscreen, RunFlex cushioning and a folding frame. We could not confirm the warranty: NordicTrack’s site refused our requests on 7 December 2026 and the manual we read gives no US terms, so check the parts and labour cover before buying, especially on a machine with a large screen. Amazon showed it at $2,299.00 on 7 December 2026.',
     },
     {
       id: 'landice-l7',
@@ -579,7 +578,7 @@ export default {
   faqs: [
     {
       q: 'What is an easy to maintain, high-usage home treadmill with incline?',
-      a: `On the makers' own figures, the Life Fitness Run CX (no lubrication step in its manual) and the Landice L7 (lubricant once a year, every six months above 20 hours a week, with lifetime parts cover). The NordicTrack Commercial 2450 also asks owners not to lubricate its coated belt and costs less, but has two years on parts.`,
+      a: `On the makers' own figures, the Life Fitness Run CX (no lubrication step in its manual) and the Landice L7 (lubricant once a year, every six months above 20 hours a week, with lifetime parts cover). The NordicTrack Commercial 2450 also asks owners not to lubricate its coated belt and costs less, but we could not confirm its warranty on NordicTrack's site on 7 December 2026, so check it before buying.`,
     },
     {
       q: 'Which treadmills do not need belt lubrication?',
