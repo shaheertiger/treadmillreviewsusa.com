@@ -1,0 +1,789 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "How Much Does a UMAY Treadmill Cost? (2026): $129 to $600";
+const description =
+  "A UMAY treadmill costs $129.49 to $499.99 on Amazon and $159.99 to $599.99 on UMAY’s store (7 Dec 2026); most models sell for about $240 to $300.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "By Price", item: "https://www.treadmillreviewsusa.com/price/" },
+        { "@type": "ListItem", position: 3, name: "How Much Does a UMAY Treadmill Cost?", item: "https://www.treadmillreviewsusa.com/how-much-does-a-umay-treadmill-cost/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "How much does a UMAY treadmill cost?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On 7 December 2026, UMAY treadmills and walking pads cost $129.49 to $499.99 on Amazon and $159.99 to $599.99 on UMAY’s own store. Most models sit at about $240 to $300, and the median Amazon listing was $277.99.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much is the UMAY SF20 treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The SF20 was $289.99 on UMAY’s store on 7 December 2026, the same as on 5 November, against a $479.99 compare-at price. We did not find it on Amazon US under that name, so UMAY’s store is the place to buy it.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much is a UMAY walking pad?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "UMAY’s walking pads cost $129.49 to $179.99 on Amazon and $159.99 to $239.99 on its store on 7 December 2026. The cheapest is a 15% incline pad with side handlebars on Amazon; the U16F, at $159.99, is the cheapest on UMAY’s store.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is UMAY cheaper on Amazon or on its own website?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually Amazon, where a listing exists. On 7 December 2026 Amazon was $110 to $176 cheaper on the X5FD 32%, L20, L10 and U70 equivalents, and level on the 40% walker and the vibration pad. The SF20, U20F and several pads are sold only on UMAY’s store.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much is the UMAY 20% incline treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On Amazon on 7 December 2026, UMAY’s 20% incline treadmills cost $240.99 with a manual incline and $253.99 to $289.99 with powered incline. On UMAY’s store the L20 was $389.99, the U70 $399.99, the L10 $429.99 and the U80 $599.99.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What warranty comes with a UMAY treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "One year, according to the banner on every page of UMAY’s store on 7 December 2026. The sold-out SF10’s page says two years, and the Amazon listings we read did not state a term. Keep your order confirmation and the product page as it stood on the day you bought.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is a UMAY treadmill worth the money?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For incline walking on a tight budget, often yes: a 400 lb, 20% powered-incline folding treadmill for about $254 to $290 on Amazon is cheap for what the listing describes. Its figures conflict between listings, though, and the warranty is one year, so buy where returns are easiest.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-07",
+      dateModified: "2026-12-07",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/how-much-does-a-umay-treadmill-cost/";
+const HUB = SECTIONS.find((s) => s.slug === "price");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-07",
+    modifiedTime: "2026-12-07",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "how much does a umay treadmill cost",
+      "umay treadmill price",
+      "umay walking pad price",
+      "umay sf20 price",
+      "umay l20 price",
+      "umay 20% incline treadmill price",
+      "umay 32% incline treadmill price",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See UMAY Prices by Model", link: "#price-table" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/price/">By Price</a>
+        <span aria-hidden="true">›</span>
+        <span>Price Guide</span>
+      </nav>
+      <h1 class="ed-title">How Much Does a UMAY Treadmill Cost?</h1>
+      <p class="ed-dek">
+        A UMAY treadmill costs $129.49 to $499.99 on Amazon and $159.99 to $599.99 on UMAY’s own store on 7 December 2026, and the middle of both ranges sits at about $280 to $295. Walking pads run $129 to $240, steep manual-incline walkers $190 to $310, 20% incline treadmills $241 to $430, and UMAY’s top U80 is $599.99. Amazon was $110 to $176 cheaper than UMAY’s store on four of the six models we could match, and every store price sits about 40% below a “compare at” figure nobody charges.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on retailer and maker listings, with prices checked on the dates shown.</span>
+        </div>
+        <a href="#price-table" class="btn-ghost">Prices by Model</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          UMAY Fitness sells walking pads, steep manual-incline walkers, folding treadmills with 20% incline and a
+          small range of senior and rehab treadmills. It sells them in two places that rarely agree on price: its own
+          US store at umayfitness.com and a long list of Amazon listings, many of which do not use the model names the
+          store does. We read every treadmill and walking pad in UMAY’s store data and on its home page, and every
+          UMAY-branded treadmill listing Amazon returned for five searches, on Monday 7 December 2026. Earlier prices
+          come from our own UMAY pages, with the dates they were seen. Specifications are the listing’s or UMAY’s own
+          words; where the two disagree, we say so.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#price-table">UMAY Treadmill Prices on Amazon, by Type</a></li>
+            <li><a href="#store-prices">UMAY’s Own Store Prices, Every Model</a></li>
+            <li><a href="#store-vs-amazon">UMAY Store vs Amazon: Where It Is Cheaper</a></li>
+            <li><a href="#price-history">What UMAY Treadmills Have Sold For</a></li>
+            <li><a href="#step-up">What Each Step Up the UMAY Range Buys</a></li>
+            <li><a href="#mystery-box">The UMAY Treadmill Mystery Box: Is It Worth $209.99?</a></li>
+            <li><a href="#extra-costs">Shipping, Returns, Warranty and Other Costs</a></li>
+            <li><a href="#app">Does a UMAY Treadmill Need a Subscription?</a></li>
+            <li><a href="#vs-rivals">UMAY vs MERACH, UREVO, Sunny and Horizon at the Same Money</a></li>
+            <li><a href="#five-year-cost">The Five-Year Cost of a UMAY</a></li>
+            <li><a href="#which-to-buy">Which UMAY Is Worth the Money?</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>A UMAY treadmill costs $129.49 to $499.99 on Amazon and $159.99 to $599.99 on UMAY’s own store on
+            7 December 2026, with most models selling for about $240 to $300.</strong> That puts UMAY at the bottom of
+            the market: the cheapest machine with a 20% incline costs less than many brands’ flat walking pads.
+          </p>
+          <ul>
+            <li><strong>Walking pads:</strong> $129.49 (Amazon, a 15% incline pad with side handlebars) to $239.99
+            (UMAY’s U19F vibration pad). UMAY’s store pads run $159.99 to $239.99.</li>
+            <li><strong>Steep manual-incline walkers (32% and 40%):</strong> $189.99 to $299.99 on Amazon; $299.99 to
+            $309.99 for the X5FD on UMAY’s store.</li>
+            <li><strong>Folding treadmills with 20% incline:</strong> $240.99 to $289.99 on Amazon; $389.99 (L20,
+            manual) to $429.99 (L10, powered) on UMAY’s store.</li>
+            <li><strong>Senior and rehab treadmills (Amazon only):</strong> $269.99 to $499.99.</li>
+            <li><strong>Top of the range:</strong> the U80, with 20% powered incline and a 55 by 18-inch belt, at
+            $599.99 on UMAY’s store. There is no required membership, and the warranty is one year.</li>
+          </ul>
+          <p>
+            For how those figures sit against the whole market, see our guide to <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">how much does a treadmill cost</a>: its typical range for a
+            budget folding treadmill is about $400 to $900, and UMAY’s 20% incline treadmills sell below that on Amazon.
+            For the brand itself, which figures hold up and which do not, read our <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium">UMAY treadmill review</a>.
+          </p>
+        </div>
+
+        <div id="price-table" class="scroll-mt-24">
+          <h2>UMAY Treadmill Prices on Amazon, by Type</h2>
+<p>
+            These are the UMAY-branded treadmill and walking pad listings Amazon US returned on 7 December 2026, grouped
+            by type, with the price Amazon showed that day. Specifications come from each listing’s title and feature
+            bullets. UMAY’s Amazon titles mostly describe a feature (“20% Auto Incline”, “32% Incline”) rather than a
+            model name, so the “closest store model” column is our match on belt, incline, speed and capacity, not a
+            model number printed on the listing.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Walking pads</h3>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Listing</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon (7 Dec)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Key specs (Amazon listing)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Closest store model</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Fitness 15% Incline Walking Pad with Handle Bar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$129.49</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0, 12 and 15% incline; 0.6–6.2 mph; 350 lb; 3.0 HP; 9.6 in. side handlebars; folds to 4 in. high</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None on the store</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Walking Pad with Handle Bar &amp; Vibration Plate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$179.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% manual incline; 3 vibration modes; 0.6–6.2 mph; 265 lb; 3.0 HP; remote</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U19 ($179.99), which UMAY lists at 350 lb and 1–5 mph</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Steep manual-incline walkers (32% and 40%)</h3>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Listing</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon (7 Dec)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Key specs (Amazon listing)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Closest store model</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY 32% Incline Walking Pad Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$189.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 manual levels (2, 10, 18, 25, 32%); deck to about 15 in.; 38.6 x 15.4 in. belt; 0.6–7.5 mph; 350 lb; 51 in. handrails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X5FD 32% ($299.99)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY 32% Incline Treadmill with 51" Tall Handlebar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$199.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 manual levels, 2–32%; 36.8 x 15.4 in. belt in the bullets; 0.6–7.5 mph; 350 lb; says it also works unplugged</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X5FD 32% ($299.99)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Treadmill for Home, 40% Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 manual levels (0, 10, 20, 30, 40%); deck to about 15 in.; 38.6 x 15.4 in. belt; 0.6–7.5 mph; 350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X5FD 40% ($299.99)</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Folding treadmills with 20% incline</h3>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Listing</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon (7 Dec)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Key specs (Amazon listing)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Closest store model</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Fitness Treadmill with 20% Manual Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$240.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2–20% incline; 42.5 x 16.1 in. in the title (16.2 in. in the bullets); 0.6–8.7 mph; 400 lb; 3.5 HP; folds to 5 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">L20 ($389.99)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Fitness 20% Treadmill with Auto Incline (B0HSV96S43)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$253.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2–20% powered incline; 400 lb; 3.5 HP; handlebar 45.5–53.5 in.; 8.7 mph in the title, 9.5 mph in the bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">L10 ($429.99)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Fitness 20% Treadmill with Auto Incline (B0HHMH6YXN)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$285.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 levels, 2–20%; 16.2 x 42.5 in. belt; 0–8.7 mph; 400 lb; 3.5 HP; folds to 6.5 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">L10 ($429.99)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Fitness 20% Auto Incline Treadmill with Auto Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$288.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 levels to 20%; 44.1 x 16 in. belt; 0.6–8.0 mph; 400 lb; 4.0 HP; hydraulic fold; pulse grips</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U70 ($399.99)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Fitness Treadmill with 2–20% Auto Incline, Height Adjustable Handlebar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$289.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2–20% powered incline; 16.5 x 42.5 in. belt; up to 9.5 mph in the bullets; 400 lb; 3.5 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">L10 ($429.99)</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Senior and rehab treadmills</h3>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Listing</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon (7 Dec)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Key specs (Amazon listing)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Walking Treadmill for Seniors with Extended Long Handrails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$269.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Detachable full-size handrails; safety strap; 0.1 mph steps from a 0.5 mph start; up to 8.7 mph; 400 lb; 3.0 HP; hydraulic fold; pulse grips</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Quiet Recovery Treadmill for Seniors (two listings)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handrails and waist safety belt; 0.1 mph start; 0, 3 and 6% manual incline; 300 lb; 3.0 HP; hydraulic fold</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Fitness Rehab Treadmill with Extended Handrails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Detachable handrails; safety strap; 0.1 mph steps; 3-level incline; up to 8.7 mph; 300 lb; 3.0 HP maximum; hydraulic fold; pulse grips</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Across the 14 listings, the median price was $277.99, between the $269.99 senior walker and the $285.99
+            20% treadmill. Three of the conflicts above matter for the money. The vibration pad at $179.99 gives 265 lb
+            where UMAY’s own U19 page gives 350 lb at the same price, so it may be a different version. The two cheaper
+            20% powered-incline listings give a 9.5 mph top speed in their bullets and 8.7 mph in a title or on UMAY’s
+            L10 page. And the $269.99 senior walker and the $499.99 rehab treadmill describe almost the same handrails,
+            strap and folding system, yet one gives 400 lb and the other 300 lb. Our <a href="/treadmill-weight-capacity-guide/" class="text-[#0F62FE] font-medium">treadmill weight capacity guide</a> explains why the lower
+            figure is the safer one to plan around.
+          </p>
+        </div>
+
+        <div id="store-prices" class="scroll-mt-24">
+          <h2>UMAY’s Own Store Prices, Every Model</h2>
+<p>
+            UMAY’s US store lists 15 treadmill and walking pad models in its product data (counting the X5FD’s 32% and
+            40% versions as one), 12 of them in stock on 7 December 2026. Nearly every one carries a “compare at” price
+            that makes the real price look about 40% off. The
+            table gives both, the discount that implies, and the stock status the store reported.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Type, per UMAY</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">UMAY price (7 Dec)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Compare at</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Implied discount</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Stock</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U16F</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3-in-1 pad, no incline, 350 lb, 0.6–5 mph, 36 x 15 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$159.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$269.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock (black and pink)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U19</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Vibration pad, 15% manual incline, 350 lb, 1–5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$179.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U20F</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3-in-1 pad, 10% incline or 15% with a riser, 0.6–6.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$209.99 Basic; $219.99 Pro with armrests</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$349.99–$369.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X5F</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3-in-1 pad, 16% incline, 350 lb, 1–6.5 mph, 15.8 x 38 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$229.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">43%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U19F</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3-in-1 vibration pad, 15% manual incline, 350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$239.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SF20</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding treadmill with handrails, 0/7/15% incline, 7.2 mph, 400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$289.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$479.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X5FD 32% or 40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Steep manual-incline walker, 51 in. rails, 38.6 x 15.4 in., 350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99 black; $309.99 white</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499.99–$519.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X9F</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking treadmill, 17% powered incline, 45 in. armrests, 0.6–7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SF60</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding treadmill, 15% powered incline, 7.5 mph, 400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$329.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$549.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sold out</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">L20</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding treadmill, 2/16/20% manual incline, 8.7 mph, 400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$389.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$649.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U70</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding treadmill, 2–20% powered incline, 8 mph, 400 lb, 4.0 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">33%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">L10</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding treadmill, 2–20% powered incline, 8.7 mph, 400 lb, 16.2 x 42.5 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$429.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$719.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U80</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill, 2–20% powered incline, 9.5 mph, 400 lb, 4.0 HP, 55 x 18 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$999.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A7 (“Flagship”)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill, 15-level powered incline, 9.3 mph, 320 lb, 18.5 in. wide belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$999.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None shown</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sold out</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The store data also holds the SF10, an older folding treadmill, at $269.99 to $279.99, sold out. Leaving
+            out the three sold-out machines, UMAY’s in-stock treadmills and pads run from $159.99 to $599.99, and the
+            middle of the 12 in-stock models sits at about $295, between the SF20 and the X5FD.
+          </p>
+          <p>
+            <strong>Treat the compare-at price as decoration.</strong> Every in-stock model but one shows 40% to 43%
+            off, and our UMAY review recorded the same 40% pattern on 5 November 2026. A discount that never ends is
+            the price. The only exception, the U70 at 33% off, is not a better deal; it simply has a lower compare-at
+            figure. The specifications in the type column are UMAY’s, and our <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium">UMAY review</a> explains which of them, such as the U20F’s weight limit, change
+            from page to page.
+          </p>
+        </div>
+
+        <div id="store-vs-amazon" class="scroll-mt-24">
+          <h2>UMAY Store vs Amazon: Where It Is Cheaper</h2>
+<p>
+            Six store models had an Amazon listing close enough to compare on 7 December 2026. The match is ours, made
+            on belt, incline, speed and capacity, because the Amazon titles do not carry UMAY’s model names.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Store model</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">UMAY store (7 Dec)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Closest Amazon listing (7 Dec)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cheaper by</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What differs in the listing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X5FD 32%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$189.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, $110</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 incline levels (2–32%) where the store lists 4 (0, 10, 20, 32%)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X5FD 40%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 levels to 40% where the store lists 4</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">L20</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$389.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$240.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, $149</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Gives a belt width (16.1–16.2 in.) the store page leaves out</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">L10</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$429.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$253.99–$289.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, $140–$176</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Two listings give 9.5 mph; the store and the third listing give 8.7</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U70</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$288.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, $111</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same 4.0 HP, 400 lb, 8.0 mph and hydraulic fold</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U19</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$179.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$179.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb and 0.6–6.2 mph on Amazon; 350 lb and 1–5 mph on the store</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>The pattern is clear.</strong> On the 20% incline treadmills, Amazon was cheaper by $111 to $176,
+            which is 28% to 41% off UMAY’s own store price. On the 40% walker and the vibration pad the two were level.
+            We did not find the SF20, U20F, U16F, X5F, U19F, X9F or U80 on Amazon US under any search we ran, so for
+            those, UMAY’s store is the place to buy. Our UMAY review found the same gap for the SF20 and U20F in November.
+          </p>
+          <p>
+            Buying from UMAY’s store still has two things going for it. You deal with UMAY alone for returns and
+            warranty claims, with a US phone line (Monday to Friday, 9am to 5pm Pacific, per its footer) and a published
+            30-day returns policy. On Amazon, the seller named in the buy box handles returns, and the listing’s own
+            terms apply. For a $110 to $176 difference on a 20% treadmill, most buyers will take Amazon; our guide to <a href="/treadmill-return-policies/" class="text-[#0F62FE] font-medium">treadmill return policies</a> explains what you give up. MERACH showed
+            a similar split in late November, as our guide to <a href="/how-much-does-a-merach-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a MERACH treadmill costs</a> records.
+          </p>
+        </div>
+
+        <div id="price-history" class="scroll-mt-24">
+          <h2>What UMAY Treadmills Have Sold For</h2>
+<p>
+            UMAY’s store prices barely moved through Black Friday and Cyber Monday. The prices below come from our own
+            UMAY pages, with the date each was seen, set against the price on 7 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model or listing</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Earlier prices we recorded</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">7 Dec 2026</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SF20 (UMAY store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$289.99 against $479.99 (5 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$289.99 against $479.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">L20 (UMAY store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$389.99 against $649.99 (5 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$389.99 against $649.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">L10 (UMAY store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$429.99 (5 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$429.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U20F (UMAY store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$209.99 (early November)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$209.99 Basic; $219.99 Pro</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% incline pad with handlebars (Amazon)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$127.49 (1 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$129.49</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">32% incline walker (Amazon)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$189.99 (1 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$189.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40% incline walker (Amazon)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99 (1 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20% auto incline, auto folding (Amazon)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$288.99 (3 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$288.99</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things follow. First, UMAY did not cut its store prices for Black Friday: the SF20, L20 and L10 cost the
+            same on 7 December as on 5 November, a month earlier. UMAY’s “sale” is permanent, so there is little reason
+            to wait for an event. Second, Amazon prices drift by a few dollars from day to day, as the $2 move on the
+            15% pad shows, but did not move much on the bigger machines in the week after Cyber Monday. The 1 December
+            figures come from our <a href="/how-much-does-an-incline-treadmill-cost/" class="text-[#0F62FE] font-medium">incline treadmill cost guide</a>, and
+            the 3 December figure from our <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill cost guide</a>, which sets that
+            $288.99 UMAY against 400 lb treadmills costing ten times as much.
+          </p>
+          <p>
+            UMAY’s home page on 7 December carried a banner offering an “Extra 10% OFF” alongside a cash-back promotion
+            for buyers who share an unboxing and a positive review. The page we read did not print a code or say which
+            products the 10% applies to, so the prices on this page are before any code. Check the total at checkout
+            before assuming it applies.
+          </p>
+        </div>
+
+        <div id="step-up" class="scroll-mt-24">
+          <h2>What Each Step Up the UMAY Range Buys</h2>
+<p>
+            UMAY’s range climbs in small steps. Using the cheapest price for each type on 7 December 2026, from Amazon
+            where a listing exists and from UMAY’s store where it does not, this is what each extra dollar buys, according
+            to the listings and UMAY’s own pages.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Step</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Extra cost (7 Dec)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What you get, per the listings</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% pad ($129.49) → 32% walker ($189.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">+$60.50</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51-inch handrails instead of 9.6-inch side grips, a 38.6-inch belt, 32% incline instead of 15%, 7.5 mph instead of 6.2; same 350 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">32% walker → L20-type 20% manual treadmill ($240.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">+$51</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A 42.5-inch belt, 8.7 mph, 400 lb and a 3.5 HP rating; a lower top incline (20%) but a proper treadmill deck and console</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">L20-type → 20% powered incline ($253.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">+$13</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline you change with a button mid-walk, in 20 levels, and a handlebar that adjusts from 45.5 to 53.5 inches</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20% powered ($253.99) → U70-type ($288.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">+$35</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A 44.1-inch belt, a 4.0 HP rating and hydraulic folding; but 8.0 mph rather than 8.7</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U70-type → U80 (UMAY store, $599.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">+$311</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A 55 by 18-inch belt, 9.5 mph and a heavy 55 by 32 by 30-inch frame, per UMAY</td></tr>
+            </tbody>
+          </table></div>
+          <ul>
+            <li><strong>The cheapest step with the most value is the $13 to powered incline.</strong> At $253.99 on
+            Amazon, a 2 to 20% powered treadmill rated at 400 lb costs about as much as many flat walking pads, and you
+            can change the slope without stepping off. The catch is the 8.7 or 9.5 mph conflict; treat 8.7 as the real
+            top speed.</li>
+            <li><strong>The 32% and 40% walkers are a different tool.</strong> Their incline is set by hand before you
+            start, their belts are under 39 inches, and they top out at 7.5 mph. They suit steep incline walking with
+            something tall to hold, not running. Our page on <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">treadmill incline percent vs degrees</a> shows why a 40%
+            grade is about 22 degrees, steeper than the “16.05°” the 40% listing states.</li>
+            <li><strong>The U80 is the only UMAY with a 55-inch belt.</strong> For regular running that length matters
+            more than the incline. At $599.99, compare it with a Horizon T101 before buying, as the rivals section below
+            explains.</li>
+          </ul>
+        </div>
+
+        <div id="mystery-box" class="scroll-mt-24">
+          <h2>The UMAY Treadmill Mystery Box: Is It Worth $209.99?</h2>
+<p>
+            UMAY’s store sells a “Treadmill Mystery Box” for $209.99, described on 7 December 2026 as limited to 100
+            units. Its product description gives the odds of each machine you might receive. Setting those odds against each
+            machine’s own store price that day gives the box’s expected value.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Machine</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Stated chance</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Its own store price (7 Dec)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Contribution to expected value</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U20F 3-in-1 pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$209.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$63.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U19F vibration pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">25%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$239.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$60.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X5F 3-in-1 pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$229.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$46.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SF20 folding treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$289.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$43.50</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X5FD 32% walker</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$30.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Total</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">100%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>About $242.49</strong></td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            On UMAY’s own prices the box looks fair: the worst outcome, a U20F, is worth what you paid, and the average
+            outcome is worth about $32 more. But the sums change once Amazon is in the picture. The X5FD 32% you have a
+            one-in-ten chance of getting was $189.99 on Amazon, less than the box. And the box only makes sense if you
+            would be happy with any of five quite different machines: a flat-folding pad with a handle, a vibration pad,
+            a folding treadmill with rails or a steep walker. If you know which one you want, buy that one. The product
+            description did not say whether a mystery box can be returned on the usual terms, so ask UMAY before you order.
+          </p>
+        </div>
+
+        <div id="extra-costs" class="scroll-mt-24">
+          <h2>Shipping, Returns, Warranty and Other Costs</h2>
+<p>
+            The price of a UMAY is close to the price you pay, but a few costs and conditions sit around it. These are
+            from UMAY’s shipping policy, refund policy and home page, read on 7 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Item</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What UMAY’s store says (7 Dec 2026)</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shipping</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free on orders over $49 to the contiguous US by FedEx or UPS; $9.90 under $49. Processing in about 48 business hours, then 3–7 business days in transit. No Alaska, Hawaii, Puerto Rico, Guam or P.O. boxes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Faster delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A “Priority Shipping” item at $19.00 in the store’s product list</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Returns</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 calendar days from delivery; no restocking fee; you pay return shipping if you simply changed your mind; shipping charges not refunded</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Return condition</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The policy says “unopened, unactivated” and in original packaging in one place, and “unused” in another</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Damage claims</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Report delivery damage within 5 business days and keep the packaging</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cancellation</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free within 24 hours, before the order ships</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“1-Year Warranty” on every page’s banner; the sold-out SF10’s page says 2 years</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spare parts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Remote $24.99; magnetic safety key (2 pack) $24.99; lubricant $24.99, sold out</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Payment</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“4 Interest-Free Installments” offered; HSA/FSA eligibility advertised for “select UMAY products”</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>The return condition is the one to read twice.</strong> A treadmill has to be unboxed to be
+            assembled, so a policy that asks for an “unopened, unactivated” item effectively covers only a change of mind
+            before you open it, plus faulty or damaged machines, which UMAY says it will take back at its own cost. If you
+            are unsure about a model, decide before the box is opened, because return freight on a boxed treadmill,
+            which you pay on a change of mind, can be a large share of a $200 to $400 price.
+          </p>
+          <p>
+            <strong>The warranty is one year,</strong> which our UMAY review read in November as one year on parts and
+            one on the frame. That is short. MERACH gives two years once you register, and Horizon’s T101 has a lifetime
+            frame and motor warranty. Our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> explains what
+            each term covers. On payment, UMAY’s banner says buyers “Qualify to Save 30% with HSA/FSA” on select
+            products, but the page did not list which ones; our guide to whether <a href="/are-treadmills-hsa-fsa-eligible/" class="text-[#0F62FE] font-medium">treadmills are HSA/FSA eligible</a> explains how that usually
+            works and what to ask first. Split into four, a $289.99 SF20 is about $72.50 a payment, if the instalment
+            option applies at checkout; our <a href="/treadmill-financing/" class="text-[#0F62FE] font-medium">treadmill financing</a> guide compares the
+            options.
+          </p>
+        </div>
+
+        <div id="app" class="scroll-mt-24">
+          <h2>Does a UMAY Treadmill Need a Subscription?</h2>
+<p>
+            No. None of the UMAY Amazon listings or store pages we read on 7 December 2026 requires an app or a
+            membership to run the machine; each has its own console, remote or handlebar buttons. UMAY’s home page says
+            its products work with the Zwift, Kinomap and SPAX apps and promotes SPAX’s “50K+ Classes”, but it does not
+            give a price for any of them, and we did not price those third-party apps for this page. We have left any
+            app cost out of the sums below.
+          </p>
+          <p>
+            That is a real saving at this end of the market. A brand built around a subscription can cost more in a
+            year of membership than a whole UMAY. NordicTrack’s iFIT Pro, for example, costs $39 a month or $396 a year, as
+            our <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">NordicTrack price guide</a> sets out, which is more
+            than a 20% incline UMAY costs on Amazon.
+          </p>
+        </div>
+
+        <div id="vs-rivals" class="scroll-mt-24">
+          <h2>UMAY vs MERACH, UREVO, Sunny and Horizon at the Same Money</h2>
+<p>
+            UMAY competes with the other brands that sell mostly online. The rival prices below come from our own dated
+            cost pages, so they are a few days older than UMAY’s; check them on the day you buy.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Budget</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">UMAY (7 Dec)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">MERACH (Amazon, 28 Nov)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">UREVO (UREVO, 27 Nov)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Sunny (Sunny, 27 Nov)</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $130–$200</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% pad with grips $129.49; U16F $159.99; vibration pad $179.99; 32% walker $189.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">W50 Lite $199.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Strol 2E $161.99; Strol 2E Pro $171.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SF-T1407SMART manual walker $199.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $200–$300</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U20F $209.99; 20% manual treadmill $240.99; 20% powered treadmills $253.99–$289.99; SF20 $289.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">W50 TrekPad $256.49; W60 $280.49</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SpaceWalk 3S $239.99; SpaceWalk 5L $269.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadpad 100 $299.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $300–$450</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X9F $299.99; L20 $389.99 and L10 $429.99 on UMAY’s store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T12 15% $339.99; T16 15% $379.96</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">CyberPad for Office $369.99–$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TP10 Smart Treadmill $399.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $500–$700</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rehab treadmill $499.99; U80 $599.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18-level 55 in. model $552.49</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Several auto-incline folders $599.99</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read across the rows and UMAY’s strength is incline for the money. At $240 to $290 on Amazon it sells
+            400 lb-rated folding treadmills with 20% incline, where MERACH’s cheapest powered-incline folding treadmill,
+            the 15% T12, was $339.99 and UREVO’s 14% CyberPad, still a pad, $369.99 or more. Our <a href="/how-much-does-a-urevo-walking-pad-cost/" class="text-[#0F62FE] font-medium">UREVO price guide</a> and <a href="/how-much-does-a-sunny-treadmill-cost/" class="text-[#0F62FE] font-medium">Sunny price guide</a> give those brands’ full ranges.
+          </p>
+          <p>
+            Where UMAY loses is evidence and cover. We found no independent hands-on review of its main models, its
+            figures conflict between listings, and its warranty is one year against MERACH’s two. At the top of the
+            range, the U80’s $599.99 is within about $100 of Horizon’s T101, which our <a href="/horizon-t101-treadmill/" class="text-[#0F62FE] font-medium">Horizon T101 review</a> lists with a 20 by 55-inch deck, 10 mph, a 300 lb
+            rating and a lifetime frame and motor warranty; it was $699 on Horizon’s store, though sold out, when we
+            checked on 23 November. For someone who will
+            run several times a week, that warranty gap is worth more than the price gap.
+          </p>
+        </div>
+
+        <div id="five-year-cost" class="scroll-mt-24">
+          <h2>The Five-Year Cost of a UMAY</h2>
+<p>
+            With no required membership, a UMAY’s five-year cost is close to its price. The table uses the cheapest
+            price for each type on 7 December 2026, free shipping, no extended plan and no app subscription, and divides
+            by five years and by about 1,250 sessions (five a week for five years).
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Machine (7 Dec price)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Membership</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Five-year total</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Per year</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Per session</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Years with no warranty</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% pad with grips, $129.49 (Amazon)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$129.49</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $26</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $0.10</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">32% walker, $189.99 (Amazon)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$189.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $38</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $0.15</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20% powered treadmill, $253.99 (Amazon)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$253.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $51</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $0.20</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SF20, $289.99 (UMAY)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$289.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $58</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $0.23</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">U80, $599.99 (UMAY)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $120</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $0.48</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The column that matters is the last. With a one-year warranty, four of the five years are at your risk, and
+            on a budget machine a motor controller, a remote or a worn belt can cost a meaningful share of the price.
+            UMAY sells a replacement remote and safety keys at $24.99 each, which is a small cost; a controller or motor
+            would be more, and UMAY’s store did not list either. Whether a cheap machine lasts five years depends on how
+            hard and how often it is used. Our guide to <a href="/how-long-do-walking-pads-last/" class="text-[#0F62FE] font-medium">how long walking pads last</a> sets out what shortens a pad’s life, and a belt lubricant, if your manual calls for one, is the main
+            running cost.
+          </p>
+        </div>
+
+        <div id="which-to-buy" class="scroll-mt-24">
+          <h2>Which UMAY Is Worth the Money?</h2>
+<p>
+            Going by price, specifications and where each is cheapest on 7 December 2026, these are the UMAY machines
+            that make the most sense, and where to buy them.
+          </p>
+          <ul>
+            <li><strong>Cheapest UMAY of any kind:</strong> the 15% incline walking pad with side handlebars at $129.49
+            on Amazon. It is not on UMAY’s store, so Amazon’s terms apply.</li>
+            <li><strong>Cheapest UMAY with full-height handrails:</strong> the 32% incline walker at $189.99 on Amazon,
+            $110 under the X5FD 32% on UMAY’s store. Read the belt length in the bullets: one 32% listing gives 38.6
+            inches, the other 36.8.</li>
+            <li><strong>Best value overall:</strong> a 20% powered-incline, 400 lb folding treadmill at $253.99 to
+            $289.99 on Amazon, against $429.99 for the L10 on UMAY’s store.</li>
+            <li><strong>Best bought from UMAY’s store:</strong> the SF20 at $289.99 and the U20F at $209.99, neither
+            of which we found on Amazon US.</li>
+            <li><strong>For an older or recovering walker:</strong> the senior and rehab treadmills at $269.99 to
+            $499.99, with safety straps and 0.1 mph speed steps. Choose by the capacity and incline you need, not the
+            price; and if you are recovering from surgery or an illness, ask your doctor or physical therapist what
+            speed and incline to start at. Our guide to the <a href="/best-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best treadmills for seniors</a> compares them with other brands.</li>
+          </ul>
+          <p>
+            And the one to think twice about: the U80 at $599.99, the only UMAY with a 55-inch belt, sits close enough to
+            a Horizon T101 that the warranty decides it. For other budget options, our guide to the <a href="/best-treadmills-under-300/" class="text-[#0F62FE] font-medium">best treadmills under $300</a> sets UMAY against the brands above, and our <a href="/how-much-does-a-walking-pad-cost/" class="text-[#0F62FE] font-medium">walking pad cost guide</a> shows what a flat pad without incline
+            costs. Prices at UMAY did not move for Black Friday, so the <a href="/best-time-of-year-to-buy-a-treadmill/" class="text-[#0F62FE] font-medium">best time to buy a treadmill</a> matters less for this brand
+            than comparing its store with Amazon on the day.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Where People Go Wrong When Pricing a UMAY Treadmill</h2>
+          <p>UMAY prices are low. These are the ways buyers still end up paying more than they need to.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Buying on UMAY’s store without checking Amazon</h3>
+              <p>On 7 December the L10, L20 and U70 equivalents were $111 to $176 cheaper on Amazon. Match the belt, incline and capacity, not the name, and compare both on the same day.</p>
+            </li>
+            <li>
+              <h3>Trusting the compare-at price</h3>
+              <p>Almost every UMAY shows about 40% off a compare-at price, and did so a month earlier too. The sale price is the price; the discount is not a reason to buy today.</p>
+            </li>
+            <li>
+              <h3>Assuming an Amazon listing is the store model</h3>
+              <p>UMAY’s Amazon listings use feature titles, and some differ from the store page: 265 against 350 lb on the vibration pad, 9.5 against 8.7 mph on the 20% treadmill. Plan around the lower figure.</p>
+            </li>
+            <li>
+              <h3>Opening the box before you are sure</h3>
+              <p>UMAY’s policy asks for an “unopened, unactivated” item for a change-of-mind return, and you pay the shipping. Decide before you unbox, and report any damage within 5 business days.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The bottom line</h2>
+          <p>
+            <strong class="text-white">A UMAY treadmill costs about $130 to $600.</strong> On 7 December 2026 Amazon had
+            UMAY listings at $129.49 to $499.99, and UMAY’s store charged $159.99 to $599.99 for the treadmills and pads
+            it had in stock, each about 40% below a compare-at price that never seems to be charged. Most models sit at
+            about $240 to $300, and UMAY’s store prices did not move through Black Friday.
+          </p>
+          <p>
+            <strong class="text-white">Compare the store with Amazon, plan around the lower spec, and decide before you unbox.</strong> Amazon was $110 to $176 cheaper on UMAY’s 20% treadmills; the SF20 and U20F are store-only. With a one-year
+            warranty, buy where returns are easiest. See our <a href="/umay-treadmills/" class="text-[#5AA9FF] font-bold no-underline">UMAY treadmill review</a> before you order.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/how-much-does-a-treadmill-cost/">How Much Does a Treadmill Cost?</a></li>
+            <li><a href="/umay-treadmills/">UMAY Treadmills</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>How much does a UMAY treadmill cost?</h3></summary>
+            <p class="faq-a">
+              On 7 December 2026, UMAY treadmills and walking pads cost $129.49 to $499.99 on Amazon and $159.99 to $599.99 on UMAY’s own store. Most models sit at about $240 to $300, and the median Amazon listing was $277.99.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much is the UMAY SF20 treadmill?</h3></summary>
+            <p class="faq-a">
+              The SF20 was $289.99 on UMAY’s store on 7 December 2026, the same as on 5 November, against a $479.99 compare-at price. We did not find it on Amazon US under that name, so UMAY’s store is the place to buy it.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much is a UMAY walking pad?</h3></summary>
+            <p class="faq-a">
+              UMAY’s walking pads cost $129.49 to $179.99 on Amazon and $159.99 to $239.99 on its store on 7 December 2026. The cheapest is a 15% incline pad with side handlebars on Amazon; the U16F, at $159.99, is the cheapest on UMAY’s store.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is UMAY cheaper on Amazon or on its own website?</h3></summary>
+            <p class="faq-a">
+              Usually Amazon, where a listing exists. On 7 December 2026 Amazon was $110 to $176 cheaper on the X5FD 32%, L20, L10 and U70 equivalents, and level on the 40% walker and the vibration pad. The SF20, U20F and several pads are sold only on UMAY’s store.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much is the UMAY 20% incline treadmill?</h3></summary>
+            <p class="faq-a">
+              On Amazon on 7 December 2026, UMAY’s 20% incline treadmills cost $240.99 with a manual incline and $253.99 to $289.99 with powered incline. On UMAY’s store the L20 was $389.99, the U70 $399.99, the L10 $429.99 and the U80 $599.99.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What warranty comes with a UMAY treadmill?</h3></summary>
+            <p class="faq-a">
+              One year, according to the banner on every page of UMAY’s store on 7 December 2026. The sold-out SF10’s page says two years, and the Amazon listings we read did not state a term. Keep your order confirmation and the product page as it stood on the day you bought.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is a UMAY treadmill worth the money?</h3></summary>
+            <p class="faq-a">
+              For incline walking on a tight budget, often yes: a 400 lb, 20% powered-incline folding treadmill for about $254 to $290 on Amazon is cheap for what the listing describes. Its figures conflict between listings, though, and the warranty is one year, so buy where returns are easiest.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in By Price">
+          <h2 class="section-title">More in By Price</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/price/" class="btn-ghost">See all By Price</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related UMAY and Treadmill Price Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/how-much-does-a-treadmill-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a Treadmill Cost?</div>
+            <p class="c-blurb">Every type and tier, from walking pads to gym machines, with the hidden costs.</p>
+          </a>
+          <a href="/umay-treadmills/" class="card">
+            <div class="c-kicker">Brand</div>
+            <div class="c-title">UMAY Treadmills</div>
+            <p class="c-blurb">The SF20, U20F and L20 checked, and where UMAY’s own figures disagree.</p>
+          </a>
+          <a href="/how-much-does-an-incline-treadmill-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does an Incline Treadmill Cost?</div>
+            <p class="c-blurb">From $190 manual 32% walkers to $4,000 incline trainers, with dated prices.</p>
+          </a>
+          <a href="/how-much-does-a-merach-treadmill-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a MERACH Treadmill Cost?</div>
+            <p class="c-blurb">MERACH’s pads and folding treadmills priced on its store and Amazon.</p>
+          </a>
+          <a href="/best-treadmills-under-300/" class="card">
+            <div class="c-kicker">Budget</div>
+            <div class="c-title">Best Treadmills Under $300</div>
+            <p class="c-blurb">The budget treadmills and pads worth buying at UMAY’s prices.</p>
+          </a>
+          <a href="/how-much-does-a-walking-pad-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a Walking Pad Cost?</div>
+            <p class="c-blurb">What a walking pad costs by type, with and without incline.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

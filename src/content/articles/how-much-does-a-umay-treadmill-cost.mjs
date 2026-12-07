@@ -156,8 +156,9 @@ export default {
       id: 'store-prices',
       heading: 'UMAY’s Own Store Prices, Every Model',
       html: `          <p>
-            UMAY’s US store lists 14 treadmills and walking pads in its product data, 12 of them in stock on
-            7 December 2026. Every one carries a “compare at” price about 40% above the price it actually charges. The
+            UMAY’s US store lists 15 treadmill and walking pad models in its product data (counting the X5FD’s 32% and
+            40% versions as one), 12 of them in stock on 7 December 2026. Nearly every one carries a “compare at” price
+            that makes the real price look about 40% off. The
             table gives both, the discount that implies, and the stock status the store reported.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
@@ -194,8 +195,8 @@ export default {
             middle of the 12 in-stock models sits at about $295, between the SF20 and the X5FD.
           </p>
           <p>
-            <strong>Treat the compare-at price as decoration.</strong> Every in-stock model but one shows almost exactly
-            40% off, and our UMAY review recorded the same 40% pattern on 5 November 2026. A discount that never ends is
+            <strong>Treat the compare-at price as decoration.</strong> Every in-stock model but one shows 40% to 43%
+            off, and our UMAY review recorded the same 40% pattern on 5 November 2026. A discount that never ends is
             the price. The only exception, the U70 at 33% off, is not a better deal; it simply has a lower compare-at
             figure. The specifications in the type column are UMAY’s, and our
             ${A('/umay-treadmills/', 'UMAY review')} explains which of them, such as the U20F’s weight limit, change
@@ -319,7 +320,7 @@ export default {
       heading: 'The UMAY Treadmill Mystery Box: Is It Worth $209.99?',
       html: `          <p>
             UMAY’s store sells a “Treadmill Mystery Box” for $209.99, described on 7 December 2026 as limited to 100
-            units. Its product page gives the odds of each machine you might receive. Setting those odds against each
+            units. Its product description gives the odds of each machine you might receive. Setting those odds against each
             machine’s own store price that day gives the box’s expected value.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
@@ -339,7 +340,7 @@ export default {
             one-in-ten chance of getting was $189.99 on Amazon, less than the box. And the box only makes sense if you
             would be happy with any of five quite different machines: a flat-folding pad with a handle, a vibration pad,
             a folding treadmill with rails or a steep walker. If you know which one you want, buy that one. The product
-            page did not say whether a mystery box can be returned on the usual terms, so ask UMAY before you order.
+            description did not say whether a mystery box can be returned on the usual terms, so ask UMAY before you order.
           </p>`,
     },
     {
@@ -367,8 +368,8 @@ export default {
             <strong>The return condition is the one to read twice.</strong> A treadmill has to be unboxed to be
             assembled, so a policy that asks for an “unopened, unactivated” item effectively covers only a change of mind
             before you open it, plus faulty or damaged machines, which UMAY says it will take back at its own cost. If you
-            are unsure about a model, decide before the box is opened. The return shipping on a 70 to 150 lb machine can
-            be a large share of a $200 to $400 price.
+            are unsure about a model, decide before the box is opened, because return freight on a boxed treadmill,
+            which you pay on a change of mind, can be a large share of a $200 to $400 price.
           </p>
           <p>
             <strong>The warranty is one year,</strong> which our UMAY review read in November as one year on parts and
@@ -394,8 +395,9 @@ export default {
           </p>
           <p>
             That is a real saving at this end of the market. A brand built around a subscription can cost more in a
-            year of membership than a whole UMAY. NordicTrack’s iFIT, for example, adds hundreds of dollars a year, as
-            our guide to ${A('/how-much-does-a-treadmill-cost/', 'treadmill prices')} sets out among its hidden costs.
+            year of membership than a whole UMAY. NordicTrack’s iFIT Pro, for example, costs $39 a month or $396 a year, as
+            our ${A('/how-much-does-a-nordictrack-treadmill-cost/', 'NordicTrack price guide')} sets out, which is more
+            than a 20% incline UMAY costs on Amazon.
           </p>`,
     },
     {
@@ -426,7 +428,8 @@ export default {
             figures conflict between listings, and its warranty is one year against MERACH’s two. At the top of the
             range, the U80’s $599.99 is within about $100 of Horizon’s T101, which our
             ${A('/horizon-t101-treadmill/', 'Horizon T101 review')} lists with a 20 by 55-inch deck, 10 mph, a 300 lb
-            rating and a lifetime frame and motor warranty at $699 on Horizon’s store in November. For someone who will
+            rating and a lifetime frame and motor warranty; it was $699 on Horizon’s store, though sold out, when we
+            checked on 23 November. For someone who will
             run several times a week, that warranty gap is worth more than the price gap.
           </p>`,
     },
