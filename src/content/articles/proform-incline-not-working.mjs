@@ -554,6 +554,12 @@ export default {
   relatedHeading: 'Related ProForm and Incline Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'ProForm Treadmill Won\'t Speed Up: 8 Fixes From ProForm Manuals',
+      blurb: 'A ProForm that won\'t speed up is usually an iFIT setting, a 10 mph top speed, metric units or a tight belt.',
+      url: '/proform-treadmill-wont-speed-up/',
+    },
+    {
       kicker: 'Parent guide',
       title: 'ProForm Treadmill Troubleshooting',
       blurb: 'Safety key, resets, belt, incline and iFIT faults, in order.',

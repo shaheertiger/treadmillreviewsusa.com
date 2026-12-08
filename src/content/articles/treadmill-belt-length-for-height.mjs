@@ -248,7 +248,7 @@ export default {
       id: 'maker-guidance',
       heading: 'What Treadmill Makers Say About Belt Length and Height',
       html: `          <p>
-            We read the sizing advice published by four treadmill and walking pad brands. They are not
+            We read the sizing advice published by four treadmill and <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> brands. They are not
             neutral parties (each sells the sizes it recommends), but their numbers agree closely, and
             none of them contradicts the chart above.
           </p>
@@ -272,7 +272,7 @@ export default {
           <p>
             The consensus is easy to read off. Walking: about 48 to 50 inches, less for a slow walk on a
             walking pad. Running: 55 inches as the floor. Six feet and over, or running fast: 60 inches.
-            UREVO's guide also makes a point worth repeating: its figures, it says, are starting points
+            <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a>'s guide also makes a point worth repeating: its figures, it says, are starting points
             for shopping, not guaranteed fit, and a shorter runner with a long, forceful stride may need
             more room than a chart suggests.
           </p>

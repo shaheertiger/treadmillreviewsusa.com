@@ -51,7 +51,7 @@ export default {
           </p>
           <ul>
             <li><strong>Check the top speed of your model.</strong> Current Amazon listings give 0&ndash;10 mph for the
-            Carbon TL and Carbon TLS, and 0&ndash;12 mph for the Carbon TLX, Carbon Pro 2000 and Carbon Pro 9000
+            Carbon TL and Carbon TLS, and 0&ndash;12 mph for the Carbon TLX, Carbon Pro 2000 and <a href="/proform-carbon-pro-9000-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Carbon Pro 9000</a>
             (8 Dec 2026).</li>
             <li><strong>Check the units.</strong> ProForm consoles can show speed in miles or kilometres per hour. A
             reading of 16 on a km/h console is only about 10 mph.</li>
@@ -241,7 +241,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Older ProForms vary more. The manual for the PFTL30012.0, sold as the Boston Marathon treadmill, advertises a
+            Older ProForms vary more. The manual for the PFTL30012.0, sold as the Boston <a href="/best-treadmills-for-marathon-training/" class="text-[#0F62FE] font-medium" data-autolink>Marathon treadmill</a>, advertises a
             15.0 mph top speed on a standard 120-volt, 15-amp plug. If you own an older or a store-exclusive model, find the
             model number on the serial number decal on the frame and check its own manual or listing. The name on the
             console is not enough. Our <a href="/best-proform-treadmills/" class="text-[#0F62FE] font-medium">best ProForm treadmills</a>

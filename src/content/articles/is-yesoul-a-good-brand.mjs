@@ -147,7 +147,7 @@ export default {
             Islands, the Marshall Islands and the Northern Mariana Islands are excluded, as are PO boxes and
             APO/FPO addresses.</li>
             <li><strong>What else it sells:</strong> the G1M Plus, G1M Max and S3 exercise bikes, the J1M Plus
-            recumbent bike, the R1M Plus rower, the W2 walking pad, accessories and multi-machine bundles.</li>
+            <a href="/best-recumbent-bikes/" class="text-[#0F62FE] font-medium" data-autolink>recumbent bike</a>, the R1M Plus rower, the W2 walking pad, accessories and multi-machine bundles.</li>
             <li><strong>Who it markets with:</strong> the T5 pages carry a "Dean Karnazes &amp; Matt Hanson · Now
             with Yesoul" banner. That is a marketing partnership, not evidence of durability.</li>
           </ul>
@@ -214,7 +214,7 @@ export default {
             A repaired or replaced component is covered for the rest of its original period or 30 days,
             whichever is longer. The warranty is for residential, indoor use in a single household, and
             commercial, demo or outdoor use voids it. It also excludes normal wear, cosmetic damage, software
-            and connectivity services, and, on the T5, failures caused by self-repair or disassembly by anyone
+            and connectivity services, and, on the T5, failures caused by self-repair or <a href="/how-to-disassemble-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>disassembly</a> by anyone
             other than a designated provider.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How to read those terms</h3>
@@ -426,7 +426,7 @@ export default {
             For context, the treadmill recalls in the same database in recent years involve other brands:
             Nautilus in June 2022, Horizon Fitness in October 2022, and Johnson Health Tech’s Matrix commercial
             treadmills, a recall that was expanded in April 2024 and again in January 2026 to take in Matrix
-            retail and Vision treadmills. A clean record does not prove a product is safe, and a newer brand has
+            retail and <a href="/vision-fitness-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Vision treadmills</a>. A clean record does not prove a product is safe, and a newer brand has
             had less time to build a record either way, but it does mean there is no known safety action to
             check before buying a Yesoul.
           </p>
@@ -491,7 +491,7 @@ export default {
       html: `          <p>
             <strong>Yesoul is a good choice if</strong> you want a big screen without a subscription, you are
             happy to order direct and keep the box through the trial, and you are buying the line that matches
-            how you train: the T3S Plus for walking and jogging, a T5 for steep incline walking or running.
+            how you train: the T3S Plus for walking and jogging, a T5 for steep <a href="/incline-walking-vs-running/" class="text-[#0F62FE] font-medium" data-autolink>incline walking or running</a>.
           </p>
           <p>
             <strong>Look elsewhere if</strong> you want a long warranty on a sub-$1,000 treadmill, you want to

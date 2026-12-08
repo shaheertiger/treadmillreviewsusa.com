@@ -3714,6 +3714,13 @@ export const SECTIONS: Section[] = [
             url: '/proform-treadmill-troubleshooting/',
           },
           {
+            title: 'ProForm Treadmill Won\'t Speed Up: 8 Fixes From ProForm Manuals',
+            description:
+              'A ProForm that won\'t speed up is usually an iFIT setting, a 10 mph top speed, metric units or a tight belt. 8 checks from ProForm manuals, in order.',
+            badge: 'Fix guide',
+            url: '/proform-treadmill-wont-speed-up/',
+          },
+          {
             title: 'Treadmill Error Codes: What E1, E2, E5 and E7 Mean by Brand',
             description:
               'There is no standard: E1 is a speed-sensor fault on an XTERRA TR65 but a console-cable fault on a Sunny SF-T4400. 4 brands’ manual tables compared.',
