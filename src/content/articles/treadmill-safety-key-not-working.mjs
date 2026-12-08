@@ -1,3 +1,18 @@
+const th = 'text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4';
+const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
+
+// Sources added 8 Dec 2026 (all fetched that day):
+// - SOLE F63 owner's manual, 2026 edition (soletreadmills.com/cdn/shop/files/2026_F63_OM.pdf), linked from
+//   soletreadmills.com/pages/treadmills-service-and-manuals: SAFE message, "Square Safety Key (20)", one to two
+//   step coast, key removal similar to sleep, power switch below motor hood, F1 calibration / F2 engineering
+//   menus entered while inserting the key, "Display does not light" checklist (front-grill breaker first).
+// - SOLE F80 owner's manual, 2026 edition (2026_F80_OM.pdf, same page): "Safety key removed, machine stopped"
+//   message; "Display does not light" checklist lists "Tether cord not in position" first.
+// - WalkingPad FAQ (walkingpad.com/pages/faq): red safety key in the handrail, SAFE = safe mode, remote pairing,
+//   safety keys "designed for specific brands, models, and product versions".
+// - Amazon listings via Creators API (item.mjs): B07XL1P217 (GCQ, $6.59, "round" key, no guarantee for all
+//   treadmills), B0FQV63SPY (NQEUEPN, $5.99, round clasp about 2.7 cm, "verify your treadmill's magnet size").
+
 export default {
   slug: 'treadmill-safety-key-not-working',
   title: 'Treadmill Safety Key Not Working or Lost? What to Do',
@@ -7,9 +22,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '2.6k',
   h1: ['Treadmill Safety Key', 'Not Working or Lost?'],
   standfirst:
@@ -117,6 +132,44 @@ export default {
           </p>`,
     },
     {
+      id: 'console-messages',
+      heading: 'What the Console Shows When It Cannot Read the Key',
+      html: `          <p>
+            A key fault rarely announces itself as one. What you actually see is a word on the
+            display, a dark console, or a machine that lights up and then ignores the Start button.
+            The manuals for two widely sold designs, a Sole folding treadmill and a WalkingPad
+            walking pad, show how differently the same missing key can look.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Machine (source)</th>
+                <th class="${th}">Where the key goes</th>
+                <th class="${th}">What you see without it</th>
+                <th class="${th}">What the maker says to do</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Sole F63 (2026 owner's manual)</td><td class="${td}">The console control head; the parts list calls it a square safety key</td><td class="${td}">"SAFE. Please replace the key to Operate"; the manual also says the treadmill will not power on without the key</td><td class="${td}">Put the safety key back to continue</td></tr>
+              <tr><td class="${td}">Sole F80 (2026 owner's manual)</td><td class="${td}">The console control head</td><td class="${td}">"Safety key removed, machine stopped"; a dark display is listed under "Tether cord not in position"</td><td class="${td}">Replace the key, then check the front-grill circuit breaker</td></tr>
+              <tr><td class="${td}">WalkingPad (maker's FAQ)</td><td class="${td}">The handrail, on models that have one; the FAQ describes a red key</td><td class="${td}">"SAFE" on the screen; the machine is in safe mode</td><td class="${td}">Check the red safety key is plugged into the handrail</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things follow. First, the word <strong>SAFE</strong> on a display is not an error
+            code and not a fault: on both of these brands it simply means the machine cannot see
+            its key. Second, a completely dark console can be the same problem. Sole's own
+            diagnosis table for the F80 puts "tether cord not in position" ahead of the breaker,
+            the plug and the household circuit when the display does not light.
+          </p>
+          <p>
+            Other brands use other signals, and some of them do use numbered codes; the brand
+            notes in the section on <a href="#weak-key" class="text-[#0F62FE] font-medium">weak, damaged or wrong keys</a>
+            list the ones we have confirmed from manuals. If your console shows a message you do
+            not recognise, look it up in your own manual before assuming the key is to blame.
+          </p>`,
+    },
+    {
       id: 'key-not-seating',
       heading: 'Key Not Working: Seating, Dust and Orientation',
       html: `          <p>
@@ -217,6 +270,91 @@ export default {
           </p>`,
     },
     {
+      id: 'sole-key-in-still-dead',
+      heading: 'Sole Treadmills: Key In but the Machine Is Still Dead',
+      html: `          <p>
+            Sole's current manuals are a useful worked example of what to check once the key is
+            definitely in place, because they spell out the order. On the F63 and F80, the
+            "Getting Started" page says to plug the treadmill into the wall, turn on the power
+            switch at the front of the treadmill below the motor hood, and make sure the safety
+            key is installed, "as the treadmill will not power on without it". That is three
+            separate conditions, and owners often check only one.
+          </p>
+          <p>
+            If the display still does not light, the F63 service checklist lists, in order: the
+            <strong>circuit breaker on the front grill</strong> has tripped (push it in until it
+            locks); the plug is not firmly in the wall outlet; the household breaker has tripped;
+            and only then a treadmill defect that needs the dealer. The F80 checklist adds the
+            tether cord at the top of the same list. A treadmill breaker that has popped looks
+            exactly like a key that is not being read, so check both before ordering anything.
+            If the breaker keeps tripping, our guide to a
+            <a href="/treadmill-trips-breaker/" class="text-[#0F62FE] font-medium">treadmill that trips the breaker</a>
+            covers why.
+          </p>
+          <p>
+            Two other details from the Sole manuals explain behaviour that owners sometimes read as
+            a key fault:
+          </p>
+          <ul>
+            <li><strong>Pulling the key is not the same as switching off.</strong> The F63 manual
+            says removing the safety key is similar to entering sleep mode; only the main power
+            switch at the front removes power completely. Unplug before any work.</li>
+            <li><strong>Holding buttons while inserting the key opens hidden menus.</strong> The
+            F63 calibration procedure is entered by holding Start and Speed 3 while replacing the
+            key, which brings up "F1"; holding Start, Stop and Display/Enter while inserting the key
+            brings up the engineering menu, "F2". If your console shows F1 or F2 after you pushed
+            the key in, a button was probably held down at the same moment. Follow the manual to
+            exit rather than changing settings you do not need.</li>
+            <li><strong>A short coast after pulling the key is normal.</strong> Sole says the
+            treadmill will stop with "a one to two step coast" when the key is pulled, depending on
+            speed, and that the red Stop key is for normal stopping.</li>
+          </ul>
+          <p>
+            For Sole faults that are not about the key, see our
+            <a href="/sole-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Sole treadmill troubleshooting</a>
+            guide.
+          </p>`,
+    },
+    {
+      id: 'walking-pad-keys',
+      heading: 'Walking Pads: SAFE Mode, Red Keys and the Remote',
+      html: `          <p>
+            Walking pads add a complication full-size treadmills do not have: many are started and
+            controlled from a handheld remote or an app, and on models with a fold-up handrail the
+            safety key lives on the handrail rather than on a console. That gives two separate
+            things that can stop the pad responding, and they are easy to confuse.
+          </p>
+          <p>
+            <strong>The key.</strong> WalkingPad's FAQ is direct about it: if the screen shows
+            "SAFE", check that the red safety key is plugged into the handrail, because without it
+            "the machine will turn into safe mode". A pad in safe mode will not start from the
+            remote, the app or its own button, however many times you press them.
+          </p>
+          <p>
+            <strong>The remote.</strong> A pad that has its key in place and still ignores the
+            remote may have a remote problem, not a key problem. WalkingPad's FAQ says a remote
+            has to be matched to the machine first: when the power comes on and a white progress
+            bar appears, press the remote's conversion button five to eight times to pair it. If
+            it will not match, check the battery is fitted correctly; the FAQ lists a CR2032 cell
+            for the C2, A1 Pro, R1 Pro, R2 and Z1 remotes and two AAA batteries for the P1 and C1.
+            If pairing still fails, WalkingPad support replaces the remote.
+          </p>
+          <p>
+            <strong>The power.</strong> The same FAQ's first check for a black screen is whether the
+            power switch is on, and if a white light shows but the screen stays black, to try
+            another power cable or plug. That is worth ruling out before blaming either the key or
+            the remote.
+          </p>
+          <p>
+            The practical order on a walking pad is therefore: power switch and cable, then the
+            key, then the remote or app. Our
+            <a href="/walkingpad-troubleshooting/" class="text-[#0F62FE] font-medium">WalkingPad troubleshooting</a>
+            guide covers the error codes, and if you are choosing a pad, our guide to the
+            <a href="/best-walking-pads-with-remote/" class="text-[#0F62FE] font-medium">best walking pads with a remote</a>
+            explains how remote and key work together on other models.
+          </p>`,
+    },
+    {
       id: 'lost-key',
       heading: 'Lost Your Safety Key? What to Do',
       html: `          <p>
@@ -284,6 +422,46 @@ export default {
             the belt stops promptly. Then do the same while you are walking, <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>holding the
             handrails</a>. A key that starts the machine but does not stop it reliably is worse than no
             key at all.
+          </p>`,
+    },
+    {
+      id: 'before-ordering',
+      heading: 'Before You Order a Replacement Key: Five Checks',
+      html: `          <p>
+            A replacement key is cheap, but ordering the wrong one costs a week and solves nothing.
+            Run through these before you buy.
+          </p>
+          <ol>
+            <li><strong>Confirm the key is the fault.</strong> Rule out the power switch, the
+            treadmill's own breaker and the wall outlet first, as above. If a known-good key for the
+            same model also fails, a new key will not help; the switch or wiring is the problem.</li>
+            <li><strong>Look at the shape of the slot, not just the key.</strong> Many aftermarket
+            keys are round magnets. The GCQ listing on Amazon, for example, describes itself as
+            working on "most treadmills requiring a round treadmill safety key", and the NQEUEPN
+            listing gives its round magnetic head as about 2.7 cm (1.06 in) and asks buyers to
+            "verify your treadmill's magnet size before purchase". Sole's F63 manual, by contrast,
+            calls its part a "Square Safety Key". A round key will not seat in a square recess,
+            and a clip-type or stick-type switch does not respond to a magnet at all.</li>
+            <li><strong>Get the full model name, not the brand.</strong> WalkingPad's FAQ says
+            safety keys are "designed for specific brands, models, and product versions" and
+            warns: "Do not select a safety key based only on its connector or appearance." The
+            same advice applies to any brand that has changed key designs over the years.</li>
+            <li><strong>Read the listing's compatibility wording closely.</strong> "Most" is not
+            "all". The GCQ listing names many brands but also says that "for size reasons" it
+            cannot guarantee the key suits every treadmill. Prefer a listing that names your
+            model, or your manufacturer's own part, and a seller who accepts returns.</li>
+            <li><strong>Check the price date.</strong> On 8 December 2026 those two round universal
+            keys were listed at $6.59 (GCQ) and $5.99 (NQEUEPN) on Amazon. Model-specific keys
+            cost more; our guide to a
+            <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a>
+            lists brand-by-brand routes and prices, and our roundup of the
+            <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">best treadmill safety keys</a>
+            compares the common types.</li>
+          </ol>
+          <p>
+            When the new key arrives, test it before trusting it: start the belt slowly with nobody
+            on it, pull the key, and confirm the belt stops within the short coast the manual
+            describes.
           </p>`,
     },
     {
@@ -414,6 +592,18 @@ export default {
     {
       q: 'Why does my treadmill stop when I move the safety key clip?',
       a: `The key is barely held in contact — usually a weakened magnet, debris in the recess, or a cord pulling the key at an angle. Clean the recess, let the cord hang freely, and try a known-good key. If the problem persists with a new key, the switch or wiring behind the console may be failing.`,
+    },
+    {
+      q: 'What does SAFE mean on a treadmill display?',
+      a: `On Sole treadmills and WalkingPad walking pads, SAFE means the machine cannot detect its safety key. Sole's F63 manual shows "SAFE. Please replace the key to Operate", and WalkingPad's FAQ says the pad goes into safe mode when the red key is not plugged into the handrail. Reseat or replace the key and the message clears.`,
+    },
+    {
+      q: 'Where does the safety key go on a treadmill?',
+      a: `On most full-size treadmills it sits in a recess on the console; Sole's manuals call it the console control head. On walking pads with a fold-up handrail, such as WalkingPad models, it plugs into the handrail. Clip the other end to your clothing at the waist, not to the machine.`,
+    },
+    {
+      q: 'Why will my walking pad not respond to the remote when the key is in?',
+      a: `The remote may not be paired, or its battery may be fitted wrongly. WalkingPad's FAQ says to pair by pressing the remote's conversion button five to eight times while the white progress bar shows at power-up, and to check the battery if that fails. If the screen shows SAFE, the key is the problem, not the remote.`,
     },
   ],
   mistakesHeading: 'Common Mistakes With Treadmill Safety Keys',
