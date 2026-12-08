@@ -337,7 +337,7 @@ export default {
             on the assumption that you will keep paying. If you are not sure, weight the deck,
             incline and warranty more heavily and the screen less. Second, the free tier is much
             the same on every model, so a cheaper NordicTrack does not lose more without iFIT than
-            an expensive one does — it simply has less screen sitting idle.
+            an expensive one does — it simply has less screen sitting idle. For the detail on each model, see <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium">what every NordicTrack treadmill loses without iFIT</a>.
           </p>
           <p>
             Our <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">iFIT guide</a>

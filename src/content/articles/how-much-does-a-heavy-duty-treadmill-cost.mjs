@@ -445,7 +445,7 @@ export default {
             NordicTrack&rsquo;s Commercial listings say the machines work out of the box, with an iFIT Pro membership at $39 a
             month to unlock guided workouts and auto-adjusting speed and incline. Sole says SOLE+ has no monthly subscription;
             BowFlex says its T6, T9 and T16 need no subscription; Spirit&rsquo;s XT listings say they work with the Spirit Fit
-            app; 3G Cardio lists FreeSync FTMS Bluetooth connectivity. None of those listings mentions a monthly fee.
+            app; 3G Cardio lists FreeSync FTMS Bluetooth connectivity. None of those listings mentions a monthly fee. Our guide to <a href="/best-commercial-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">commercial treadmills without a subscription</a> compares the heavy-duty machines that run fully on their own consoles.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Five-year cost</h3>
           <p>

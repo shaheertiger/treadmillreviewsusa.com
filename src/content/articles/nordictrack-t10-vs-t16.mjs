@@ -386,7 +386,7 @@ export default {
             <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">whether iFIT is worth it</a>
             sets out the arithmetic in more detail, and
             <a href="/can-you-use-nordictrack-without-ifit/" class="text-[#0F62FE] font-medium">using a NordicTrack without iFIT</a>
-            covers what still works when you stop paying.
+            covers what still works when you stop paying. To see how the T10 compares with the rest of the range on this, read our breakdown of <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium">NordicTrack treadmills without iFIT</a>.
           </p>`,
     },
     {

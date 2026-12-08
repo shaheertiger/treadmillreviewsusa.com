@@ -264,7 +264,7 @@ export default {
             <a href="/can-you-use-nordictrack-without-ifit/" class="text-[#0F62FE] font-medium">using a NordicTrack without iFIT</a>
             lists what still works, and
             <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">is iFIT worth it</a>
-            weighs the membership against what it costs.
+            weighs the membership against what it costs. Our page on <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium">NordicTrack treadmills without iFIT</a> goes through the current models one by one.
           </p>`,
     },
     {

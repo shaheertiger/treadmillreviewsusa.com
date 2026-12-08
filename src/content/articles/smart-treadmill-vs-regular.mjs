@@ -40,7 +40,7 @@ export default {
             value.</strong> The money a large touchscreen adds to the price, plus the membership, buys
             a stronger motor, a longer deck or better cushioning instead — the parts that decide how
             the machine feels and how long it lasts. A tablet on a shelf and a third-party app can
-            cover most of what the built-in screen does, often without locking you to one brand.
+            cover most of what the built-in screen does, often without locking you to one brand. If sturdier mechanicals are the priority, our list of <a href="/best-commercial-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">heavy-duty treadmills that need no subscription</a> is a good place to start.
           </p>
           <p>
             The middle ground is wider than the marketing suggests. Many regular treadmills now

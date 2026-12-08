@@ -386,7 +386,7 @@ export default {
             short answer is that the treadmill remains a treadmill, but much of what you paid for in
             the screen becomes idle, and connected consoles change with software updates. Ask the seller
             what the console does without an active membership on the model you are buying, and keep
-            the answer.
+            the answer. Our model-by-model guide to <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium">NordicTrack treadmills without iFIT</a> is a useful starting point for that conversation.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Is the pivot worth paying for?</h3>
           <p>

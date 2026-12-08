@@ -258,7 +258,7 @@ export default {
             as light-commercial: machines built for heavier use than a typical home treadmill and
             sometimes sold for small facilities such as hotel gyms, offices and apartment buildings,
             as well as for homes. Alongside them are home lines from commercial manufacturers, which
-            carry the same engineering approach into a machine designed and supported for a house.
+            carry the same engineering approach into a machine designed and supported for a house. For light-commercial machines that need no app account, see our <a href="/best-commercial-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">commercial grade treadmills without membership</a> guide.
           </p>
           <p>
             For most people who want a gym-grade feel, this is the better answer. These machines

@@ -277,7 +277,7 @@ export default {
             modes. Independent reviewers
             describe the console as straightforward and the onboard workouts as limited, with Assault's own
             app adding more. That is the right expectation. This is not a screen-led machine and there is no
-            subscription required to use it; you bring the plan.
+            subscription required to use it; you bring the plan. Our guide to <a href="/best-commercial-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">commercial treadmills that run without a membership</a> sets the Pro against other heavy-duty, app-optional machines.
           </p>
           <p>
             Two small practical points come up in both reviews we read: there is no water-bottle holder on
