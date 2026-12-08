@@ -144,6 +144,8 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 - [ ] `how-much-does-a-famistar-treadmill-cost` — How Much Does a Famistar Treadmill Cost? (2026): Every Model — /price/ — pillar /famistar-treadmill/ (Bing "famistar f70 treadmill reviews" 1/1, "famistar treadmill" 3 in earlier files; the page had 3 search visitors and has no price H2 or FAQ; skip if fewer than 4 current models can be priced)
 - [x] `how-much-electricity-does-a-walking-pad-use` — How Much Electricity Does a Walking Pad Use? Watts and Cost per Month — /price/ — pillar /treadmill-electricity-usage/ (one walking pad row only) (Bing "how much power does a treadmill use" 2 at pos 1 today, ~20 electricity variants in earlier files incl. "how much energy do treadmill displays use when idle" with clicks; /treadmill-electricity-usage/ 3 search visitors)
 
+- [ ] `lifesmart-60ts-proflex-treadmill` — LifeSmart 60TS ProFlex Treadmill: Specs, Price, Who It Suits — /reviews/ — parent /lifesmart-treadmills/ (FROZEN, link up only) (Bing "lifesmart 60ts proflex treadmill" 9 imp + "reviews" 5, "proflex" 5; skipped 8 Dec: no Amazon listing, LifeSmart site unreachable, Costco 429; write only once a maker page, manual or retailer listing with specs can be fetched)
+
 ## Parked: do not write unless a future export shows this type winning
 
 Health, walking pad how-to, running plans, weight loss and home ownership questions drew almost no clicks
