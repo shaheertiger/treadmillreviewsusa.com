@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treadmill Surge Protector',
   kicker: 'Setup',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.9k',
   h1: ['Do You Need a Surge', 'Protector for a Treadmill?'],
   standfirst:
@@ -111,7 +111,7 @@ export default {
             draw considerably more current than it does running steadily. How much depends on the
             motor and the controller's design; many controllers soften it. But a strip with a
             sensitive breaker can trip on these peaks, which is the classic symptom of a treadmill
-            that cuts out every time you step on or speed up.
+            that cuts out every time you step on or speed up. On a ProForm, the surge suppressor is one of the checks in our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a>.
           </p>
           <p>
             Add the other things plugged into the same strip, and the strip is now carrying the

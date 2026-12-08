@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.3k',
   h1: ['Yesoul T3S Plus', 'Treadmill Review'],
   standfirst:
@@ -446,7 +446,7 @@ export default {
             carriers will not take the treadmill without it. Keep the carton and the inner packing until the 14-day trial is
             over. For warranty claims you will need the serial number and order number; Yesoul assesses faults first and
             usually sends parts for you to fit. Our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">warranty guide</a>
-            explains how a one-year term compares with other brands.
+            explains how a one-year term compares with other brands. Our look at <a href="/is-yesoul-a-good-brand/" class="text-[#0F62FE] font-medium">whether Yesoul is a good brand</a> weighs that warranty alongside returns and reviews.
           </p>`,
     },
     {
@@ -586,6 +586,12 @@ export default {
   ],
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
+    {
+      kicker: 'Review',
+      title: 'Is Yesoul a Good Brand?',
+      blurb: 'Yes, if you buy direct: the T5 has a 5-year frame warranty, no Yesoul recall is on the CPSC list and no subscription is forced.',
+      url: '/is-yesoul-a-good-brand/',
+    },
     {
       kicker: 'Brand',
       title: 'Yesoul Treadmill Review',

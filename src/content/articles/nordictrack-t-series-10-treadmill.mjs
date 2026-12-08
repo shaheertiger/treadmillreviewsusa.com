@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.1k',
   h1: ['NordicTrack T Series 10', 'Treadmill Review'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             run a few times a week, and a poor one for daily long runs or heavy users.</strong> It has the same
             60-inch deck, 12 mph, 12% incline and 325 lb rating as the T Series 16; the 16 adds a 16-inch screen and
             a higher motor rating for $300 more on Amazon on 7 December 2026. Its weak points are on paper too: two
-            years on the motor, no decline, and a console that does little without iFIT.
+            years on the motor, no decline, and a console that does little without iFIT. Our comparison of <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium">NordicTrack treadmills without iFIT</a> shows how the T Series 10 fares against the rest of the range.
           </p>
           <ul>
             <li><strong>Price:</strong> $999.00 on Amazon, 7 December 2026 (T Series 16: $1,299.00).</li>

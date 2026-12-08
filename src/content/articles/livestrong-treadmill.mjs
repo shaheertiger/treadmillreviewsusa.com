@@ -1,15 +1,15 @@
 export default {
   slug: 'livestrong-treadmill',
-  title: 'LIVESTRONG Treadmill LS10.0T (2026): Specs, Parts, Used Value',
+  title: 'LIVESTRONG Treadmill Guide (2026): Models, Maker, Parts, Value',
   description:
-    'LIVESTRONG treadmill LS10.0T: discontinued; 20 x 55 in. deck, 12 mph, 12% incline, 325 lb. Manual, parts from a $125 belt to a $534 motor, used value.',
+    'LIVESTRONG treadmills were made by Johnson Health Tech from 2009 and are no longer sold new. LS10.0T and LS13.0T specs, parts and used value.',
   crumbLabel: 'LIVESTRONG Treadmill',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.6k',
   h1: ['LIVESTRONG Treadmill:', 'The LS10.0T, Parts and Used Value'],
   standfirst:

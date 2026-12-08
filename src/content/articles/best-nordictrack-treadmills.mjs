@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '2.2k',
   h1: ['Best NordicTrack Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -337,7 +337,7 @@ export default {
             on the assumption that you will keep paying. If you are not sure, weight the deck,
             incline and warranty more heavily and the screen less. Second, the free tier is much
             the same on every model, so a cheaper NordicTrack does not lose more without iFIT than
-            an expensive one does — it simply has less screen sitting idle.
+            an expensive one does — it simply has less screen sitting idle. For the detail on each model, see <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium">what every NordicTrack treadmill loses without iFIT</a>.
           </p>
           <p>
             Our <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">iFIT guide</a>
@@ -544,6 +544,12 @@ export default {
   ],
   relatedHeading: 'Related NordicTrack Guides',
   related: [
+    {
+      kicker: 'Compare',
+      title: 'NordicTrack Treadmills Without iFIT: 9 Models, What Each Loses',
+      blurb: 'No current NordicTrack treadmill ships without iFIT, but all 9 on Amazon run with no paid plan.',
+      url: '/nordictrack-treadmills-without-ifit/',
+    },
     {
       kicker: 'The Brand',
       title: 'NordicTrack Treadmills',

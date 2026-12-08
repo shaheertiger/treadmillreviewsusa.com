@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.6k',
   h1: ['Types of Treadmills,', 'Explained'],
   standfirst:
@@ -244,7 +244,7 @@ export default {
             unused: if you rarely reach the top of a standard treadmill's incline, a 40% ceiling is
             not an upgrade you need. Our comparison of
             <a href="/incline-trainer-vs-treadmill/" class="text-[#0F62FE] font-medium">incline trainers vs treadmills</a>
-            sets out who genuinely benefits.
+            sets out who genuinely benefits. And for what that grade looks like in practice, read <a href="/what-is-40-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 40% incline on a treadmill is</a>.
           </p>
           <p>
             Decline is a related feature rather than a type of its own. A small number of standard

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills for Two People',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-11-24',
-  modified: '2026-11-30',
+  modified: '2026-12-08',
   socialProof: '1.1k',
   h1: ['Best Treadmills for Two People', 'Couples, Different Heights and Paces'],
   standfirst:
@@ -172,7 +172,7 @@ export default {
             The taller user’s stride decides the deck length, and the faster user’s pace makes it longer still.
             Stride lengthens with height and with speed, so a tall runner needs more deck than a tall walker, and
             either needs more than a shorter partner. A 55-inch deck suits walking and easy jogging for most adults;
-            60 inches is the usual recommendation for regular running and for taller users at any pace.
+            60 inches is the usual recommendation for regular running and for taller users at any pace. Our <a href="/treadmill-belt-length-for-height/" class="text-[#0F62FE] font-medium">treadmill belt length for height chart</a> sets out the length that suits each partner.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

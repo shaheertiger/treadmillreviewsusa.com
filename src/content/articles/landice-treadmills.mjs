@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.4k',
   h1: ['Landice Treadmills:', 'Models, Warranty and Where to Buy'],
   standfirst:
@@ -409,7 +409,7 @@ export default {
             No. Every Landice console works on its own, and Landice does not sell a membership of
             its own. The Elite touchscreen gives access to third-party entertainment and fitness
             apps, and Landice is explicit that the console does not include subscriptions — any app
-            that charges, charges you directly.
+            that charges, charges you directly. For other heavy-duty machines built the same way, see our picks of <a href="/best-commercial-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">commercial grade treadmills without membership</a>.
           </p>
           <p>
             That makes a Landice one of the cleaner long-term propositions at its price. A

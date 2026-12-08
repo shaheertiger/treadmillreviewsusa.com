@@ -7,9 +7,9 @@ export default {
   kicker: 'Ownership Cost',
   breadcrumb: { name: 'By Price', url: '/price/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '3.2k',
   h1: ['Is iFIT', 'Worth It?'],
   standfirst:
@@ -43,7 +43,7 @@ export default {
             aware of, the treadmill runs in a manual mode with speed and incline control. What
             you lose beyond the classes varies by model and firmware, and on many current models
             the large touchscreen does considerably less without a membership. Check the specific
-            model before you buy.
+            model before you buy. Our model-by-model look at <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium">NordicTrack treadmills without iFIT</a> sets out what each current machine keeps and loses.
           </p>
           <p>
             If you are still choosing a machine, our guide to

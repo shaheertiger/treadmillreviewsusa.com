@@ -4,8 +4,8 @@ export default {
   description: "NordicTrack Commercial 1750 review: lifetime motor warranty, 400 lb rating, 22 x 60 in. deck and -3% to 12% incline for about $2,000. Durability and faults.",
   crumbLabel: 'NordicTrack Commercial 1750',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-14',
   socialProof: '1.9k',
   h1: ['NordicTrack Commercial 1750', 'Treadmill Review'],
@@ -386,7 +386,7 @@ export default {
             short answer is that the treadmill remains a treadmill, but much of what you paid for in
             the screen becomes idle, and connected consoles change with software updates. Ask the seller
             what the console does without an active membership on the model you are buying, and keep
-            the answer.
+            the answer. Our model-by-model guide to <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium">NordicTrack treadmills without iFIT</a> is a useful starting point for that conversation.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Is the pivot worth paying for?</h3>
           <p>
@@ -733,5 +733,5 @@ export default {
             does the same work on the belt for less. Whichever you choose, buy by model number, not by
             name — the figures that circulate for the 1750 describe more than one machine.`,
   ],
-  modified: '2026-11-30',
+  modified: '2026-12-08',
 };

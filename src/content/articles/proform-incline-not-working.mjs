@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   h1: ['ProForm Treadmill Incline Not Working:', 'Calibration, Stuck Levels, Decline and iFIT'],
   standfirst:
     'Every ProForm manual we read gives the same fix for an incline that will not move, sticks at one level or reads wrong: calibrate the incline system. How you start the calibration depends on your console, and there are three ways in. If calibration does not work, the cause is mechanical or electrical: the incline motor, its frame and pins, the upright wire or the controller.',
@@ -553,6 +553,12 @@ export default {
   ],
   relatedHeading: 'Related ProForm and Incline Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'ProForm Treadmill Won\'t Speed Up: 8 Fixes From ProForm Manuals',
+      blurb: 'A ProForm that won\'t speed up is usually an iFIT setting, a 10 mph top speed, metric units or a tight belt.',
+      url: '/proform-treadmill-wont-speed-up/',
+    },
     {
       kicker: 'Parent guide',
       title: 'ProForm Treadmill Troubleshooting',

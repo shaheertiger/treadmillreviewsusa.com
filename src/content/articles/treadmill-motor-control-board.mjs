@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.1k',
   h1: ['Treadmill Motor Control Board:', '8 Signs It Has Failed'],
   standfirst:
@@ -456,7 +456,7 @@ export default {
             then stops a few minutes into a run, read the parent
             <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm troubleshooting</a>
             guide&rsquo;s section on stopping before assuming the board: friction and the speed sensor are more
-            common causes.
+            common causes. If the symptom is a belt that will not go faster, start with our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a>.
           </p>`,
     },
     {

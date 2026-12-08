@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.8k',
   h1: ['Is ProForm', 'a Good Brand?'],
   standfirst:
@@ -77,7 +77,7 @@ export default {
             decisions about software support. When iFIT ended support for older-generation
             machines that used an external iFIT Wi-Fi module in April 2023, its announcement said
             owners would keep manual mode and any preloaded workouts but lose updates and iFIT
-            workouts. That applied across the group, not to one badge. Weslo, the group’s discontinued budget badge, has no current models at all, which is why our <a href="/weslo-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Weslo treadmill troubleshooting</a> page focuses on fixes owners can do at home. For older ProForm models, see our guide to <a href="/old-proform-treadmill-problems/" class="text-[#0F62FE] font-medium">old ProForm treadmill problems and fixes</a>.
+            workouts. That applied across the group, not to one badge. Weslo, the group’s discontinued budget badge, has no current models at all, which is why our <a href="/weslo-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Weslo treadmill troubleshooting</a> page focuses on fixes owners can do at home. For older ProForm models, see our guide to <a href="/old-proform-treadmill-problems/" class="text-[#0F62FE] font-medium">old ProForm treadmill problems and fixes</a>. If a current ProForm will not go faster, see our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a>.
           </p>
           <p>
             One thing ownership does not tell you is how a particular ProForm model is built. The

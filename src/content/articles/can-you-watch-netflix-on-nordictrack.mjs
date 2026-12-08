@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-20',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.4k',
   h1: ['Can You Watch Netflix', 'on a NordicTrack?'],
   standfirst:
@@ -202,7 +202,7 @@ export default {
             <strong>When the membership ends.</strong> The streaming apps go with it. The treadmill
             keeps running in manual mode, as NordicTrack says it always will, but the screen loses
             the apps along with the class library. If you cancel, plan on a tablet for
-            entertainment from then on.
+            entertainment from then on. For what else each model gives up, see our guide to <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium">NordicTrack treadmills without iFIT</a>.
           </p>`,
     },
     {

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-02',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.2k',
   h1: ["Treadmill Won't Speed Up:", 'Speed Caps, Power, Belt Drag and Electronics'],
   standfirst:
@@ -194,7 +194,7 @@ export default {
       heading: "ProForm or NordicTrack Treadmill Won't Speed Up: Why?",
       html: `          <p>
             ProForm and NordicTrack are both made by iFIT and share consoles and electronics, so the same checks apply
-            to both. Work through them in this order.
+            to both. Work through them in this order. ProForm owners can also go straight to our dedicated guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a>.
           </p>
           <ol>
             <li><strong>Is a workout in control?</strong> iFIT classes and routes set the speed for you. The ProForm

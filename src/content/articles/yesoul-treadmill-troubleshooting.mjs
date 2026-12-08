@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-01',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.0k',
   h1: ['Yesoul Treadmill Troubleshooting:', 'Error Codes, Safety Key, Remote, App and Belt'],
   standfirst:
@@ -642,7 +642,7 @@ export default {
           <p>
             Yesoul&rsquo;s support page says it replies within 24 hours and to check your spam folder if you hear
             nothing, and its app page says support works Monday to Friday. Yesoul does not publish a phone number on
-            its contact page; email and the ticket form are the routes it gives.
+            its contact page; email and the ticket form are the routes it gives. For how that support record fits the wider picture, see our verdict on <a href="/is-yesoul-a-good-brand/" class="text-[#0F62FE] font-medium">whether Yesoul is a good brand</a>.
           </p>
           <h3 class="${h3}">Parts you can buy</h3>
           <p>

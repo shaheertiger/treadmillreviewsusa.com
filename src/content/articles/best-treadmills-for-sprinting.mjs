@@ -5,10 +5,10 @@ export default {
     'The NordicTrack Commercial 2450 (0–14 mph, 22 x 60 in. belt) is the fastest motorised sprint pick; curved trainers such as the SOLE C80 have no speed limit.',
   crumbLabel: 'Best Treadmills for Sprinting',
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-12-08',
   socialProof: '1.5k',
   h1: ['Best Treadmills', 'for Sprinting'],
   standfirst:
@@ -90,7 +90,7 @@ export default {
           <p>
             <strong>Deck length.</strong> Stride lengthens with speed. Most guidance puts 60 in. as the
             sensible minimum for running fast, and longer is safer. Both motorised picks have 60 in. belts;
-            the SOLE C80's curved deck is 62 in.
+            the SOLE C80's curved deck is 62 in. For how belt length scales with your height, see our <a href="/treadmill-belt-length-for-height/" class="text-[#0F62FE] font-medium">treadmill belt length for height</a> guide.
           </p>
           <p>
             <strong>Stability and capacity.</strong> A frame that shakes at 12 mph is unpleasant and unsafe.

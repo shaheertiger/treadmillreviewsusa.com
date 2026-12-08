@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   h1: ['ProForm Treadmill Stops After a Few Minutes:', 'Why It Runs, Then Quits, and What the Manual Says to Do'],
   standfirst:
     'When a ProForm runs for a few minutes and then stops, ProForm&rsquo;s own manuals point to a short list: the power switch beside the cord has tripped, the key has been pulled or is not seated, the circuit or surge suppressor is wrong for the treadmill, the workout simply ended, or the belt is so tight it is loading the motor. Here is each one, with the exact fix the manual gives and the point at which iFIT Member Care takes over.',
@@ -205,7 +205,7 @@ export default {
             the manuals warn that failing to use a properly functioning surge suppressor could damage the
             treadmill&rsquo;s control system, and that if the control system is damaged, the walking belt may
             slow, accelerate or stop unexpectedly. In other words, ProForm names a missing suppressor as a
-            cause of exactly the symptom on this page.
+            cause of exactly the symptom on this page. If the belt slows rather than stops, see our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm that won’t speed up</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

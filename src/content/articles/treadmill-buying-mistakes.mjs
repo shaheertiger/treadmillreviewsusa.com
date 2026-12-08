@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.9k',
   h1: ['Treadmill Buying Mistakes', 'to Avoid'],
   standfirst:
@@ -91,7 +91,7 @@ export default {
             Deck length is set by stride, and stride is set far more by pace than by height. A
             walker covers much less belt per step than the same person running, which is why a deck
             that feels roomy in a showroom at walking pace can feel cramped the first time you
-            push the speed up at home.
+            push the speed up at home. Before you buy, check our <a href="/treadmill-belt-length-for-height/" class="text-[#0F62FE] font-medium">belt length for height guide</a> against your own height and pace.
           </p>
           <p>
             The symptom of a short deck is rarely falling off the back. It is unconsciously

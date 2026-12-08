@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-14',
-  modified: '2026-12-03',
+  modified: '2026-12-08',
   socialProof: '1.6k',
   h1: ['Spirit Treadmills:', 'The XT Range, Warranty and Apps'],
   standfirst:
@@ -273,7 +273,7 @@ export default {
             Spirit's own app, SPIRIT+, offers on-demand classes, and Spirit says a qualifying
             equipment purchase includes a free membership; without one it is a monthly
             subscription, and a serial number is needed to activate the free version. Check the
-            current terms when you buy.
+            current terms when you buy. Spirit’s XT685 also appears in our roundup of <a href="/best-commercial-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">commercial-grade treadmills without a membership</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Zwift and Kinomap</h3>
           <p>

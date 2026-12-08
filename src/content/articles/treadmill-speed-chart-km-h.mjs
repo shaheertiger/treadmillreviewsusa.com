@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Reference',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.1k',
   h1: ['Treadmill Speed Chart km/h:', 'Pace per km, mph and Race Times'],
   standfirst:
@@ -75,7 +75,7 @@ export default {
             columns tell you how long one kilometre and one mile take at that speed; the mph column
             is what the same belt speed would read on a machine set to imperial units. Rows run
             in 0.5 km/h steps, which is the step most metric training plans use; your console will
-            usually adjust in 0.1 km/h steps between them.
+            usually adjust in 0.1 km/h steps between them. If a ProForm seems to stop short of its top speed, our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a> explains how a console set to km/h can look like a fault.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[460px] w-full text-sm border-collapse">
             <thead>

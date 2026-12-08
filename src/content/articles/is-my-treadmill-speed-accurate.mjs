@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-06',
-  modified: '2026-12-02',
+  modified: '2026-12-08',
   socialProof: '1.9k',
   h1: ['Is My Treadmill', 'Speed Accurate?'],
   standfirst:
@@ -36,7 +36,7 @@ export default {
             footstrike, and <strong>calibration drift</strong>, where the console's assumptions no
             longer match the hardware — after a belt replacement, for example. Slip makes the
             treadmill read <em>fast</em>, meaning you are actually going a little slower than it
-            says.
+            says. If a ProForm will not reach the speed you set at all, our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a> covers that separate problem.
           </p>
           <p>
             You can check it yourself. Measure the belt's full loop length, mark the belt, run the

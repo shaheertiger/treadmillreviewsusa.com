@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-03',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.0k',
   h1: ['WELLFIT Walking Pad Troubleshooting:', 'Safety Key, Remote, Error Codes and Belt'],
   standfirst:
@@ -499,7 +499,7 @@ export default {
             again (every 1 month for light and heavy users, every 3 months for medium). Where the numbers disagree, use
             the manual&rsquo;s own hand check below to decide, and err towards the smaller amount: both manuals say
             excessive lubrication is not recommended. Desk walkers rack up hours fast; an hour every weekday is 5
-            hours a week, which puts you in the medium-to-heavy band. For how long to walk in the first place, see <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a>.
+            hours a week, which puts you in the medium-to-heavy band. For <a href="/how-long-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>how long to walk</a> in the first place, see <a href="/how-long-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">how long to walk on a walking pad</a>.
           </p>
           <h3 class="${h3}">How to tell whether it needs oil</h3>
           <p>

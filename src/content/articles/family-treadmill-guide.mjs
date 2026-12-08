@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Family Treadmill Guide',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-08',
   socialProof: '1.4k',
   h1: ['Buying a Treadmill', 'for the Whole Family'],
   standfirst:
@@ -58,7 +58,7 @@ export default {
       html: `          <p>
             Deck length is set by stride, and stride grows with pace far more than with height. In a
             household where one person walks and another runs, the runner sets the length — and if
-            the runner is also the tallest person in the house, the requirement is clear.
+            the runner is also the tallest person in the house, the requirement is clear. To match that runner’s height to a deck, see our guide to <a href="/treadmill-belt-length-for-height/" class="text-[#0F62FE] font-medium">treadmill belt length for height</a>.
           </p>
           <p>
             The typical guidance is 50 to 55 inches for walkers, 55 inches for joggers under about

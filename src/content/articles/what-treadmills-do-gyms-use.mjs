@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-18',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.3k',
   h1: ['What Treadmills', 'Do Gyms Use?'],
   standfirst:
@@ -237,7 +237,7 @@ ${row('Landice', 'Family-run, New Jersey', 'L-Series club and rehabilitation mod
             class — full commercial for clubs, light commercial for hotels, apartment buildings and
             offices, and residential for homes. The warranty terms, not just the hardware, change with
             the class, and using a residential machine in a commercial setting typically voids its
-            warranty.
+            warranty. If you want a gym-built machine at home that runs with no app account, see our roundup of <a href="/best-commercial-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">commercial-grade treadmills without a membership</a>.
           </p>
           <p>
             <strong>Frames and weight.</strong> Club treadmills are heavy, non-folding steel structures.

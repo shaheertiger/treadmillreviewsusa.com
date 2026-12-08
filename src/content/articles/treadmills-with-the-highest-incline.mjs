@@ -6,9 +6,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.9k',
   h1: ['The Treadmill With the Highest Incline', 'Every Grade From 40% Down to 15%'],
   standfirst:
@@ -528,6 +528,12 @@ export default {
   ],
   relatedHeading: 'Related Incline Guides',
   related: [
+    {
+      kicker: 'Guide',
+      title: 'What Is 40% Incline on a Treadmill?',
+      blurb: 'A 40% treadmill incline is 21.8 degrees, not 40: 40 feet of rise per 100 feet, about 1,961 feet per mile walked.',
+      url: '/what-is-40-incline-on-a-treadmill/',
+    },
     {
       kicker: 'Cost',
       title: 'How Much Does an Incline Treadmill Cost?',

@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair and Service',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.4k',
   h1: ['ProForm Treadmill Repair:', 'Warranty Service, Technicians, Parts and Cost'],
   standfirst: `A ProForm still inside its warranty is repaired through iFIT, ProForm's parent company, after a pre-authorised claim, usually for no more than a small handling or trip charge. Out of warranty, you pay for parts and labour: tens of dollars for the jobs an owner can do, and commonly $350 to $700 when a technician replaces a motor control board or drive motor.`,
@@ -460,6 +460,12 @@ export default {
   ],
   relatedHeading: 'Related ProForm and Repair Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'ProForm Treadmill Won\'t Speed Up: 8 Fixes From ProForm Manuals',
+      blurb: 'A ProForm that won\'t speed up is usually an iFIT setting, a 10 mph top speed, metric units or a tight belt.',
+      url: '/proform-treadmill-wont-speed-up/',
+    },
     {
       kicker: 'Diagnose First',
       title: 'ProForm Treadmill Troubleshooting',

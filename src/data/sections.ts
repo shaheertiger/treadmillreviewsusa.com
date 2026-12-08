@@ -555,6 +555,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-without-subscriptions/',
           },
           {
+            title: 'Commercial Grade Treadmills Without Membership (2026): 6 Picks',
+            description:
+              'The 3G Cardio Elite Runner X needs no membership: 400 lb rating, 22 x 62 in. deck, $4,250 on 8 Dec 2026. Six heavy-duty picks from $1,799 that run with no app.',
+            badge: 'Roundup',
+            url: '/best-commercial-treadmills-without-subscription/',
+          },
+          {
             title: 'Best Folding Treadmills With Touchscreen (2026): 8 Real Screens',
             description:
               'The Sole F83 ($1,799.99) is the best folding treadmill with a touchscreen and no subscription. 8 picks with real 10 to 24 in. screens, from $468.',
@@ -1957,6 +1964,13 @@ export const SECTIONS: Section[] = [
             url: '/yesoul-treadmills/',
           },
           {
+            title: 'Is Yesoul a Good Brand? Warranty, Returns, Recalls and Reviews',
+            description:
+              'Yes, if you buy direct: the T5 has a 5-year frame warranty, no Yesoul recall is on the CPSC list and no subscription is forced. The T3S Plus gets 12 months.',
+            badge: 'Review',
+            url: '/is-yesoul-a-good-brand/',
+          },
+          {
             title: 'KingSmith WalkingPad',
             description:
               'Every WalkingPad model with 30 Nov Amazon and store prices: Z1, C2, A1 Pro, R3, G1 and X21, which suits a desk and which carries 300 lb or more.',
@@ -2892,6 +2906,13 @@ export const SECTIONS: Section[] = [
             url: '/can-you-use-nordictrack-without-ifit/',
           },
           {
+            title: 'NordicTrack Treadmills Without iFIT: 9 Models, What Each Loses',
+            description:
+              'No current NordicTrack treadmill ships without iFIT, but all 9 on Amazon run with no paid plan. The 4 LCD models lose least; the 5 touchscreens lose most.',
+            badge: 'Comparison',
+            url: '/nordictrack-treadmills-without-ifit/',
+          },
+          {
             title: 'Can You Watch Netflix on a NordicTrack?',
             description:
               'Which streaming apps iFIT puts on the screen, the plan they need, and why the privileged-mode hack is a bad idea.',
@@ -3081,6 +3102,13 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-belt-size-guide/',
           },
           {
+            title: 'Treadmill Belt Length for Height: Chart From 5\'0" to 6\'6"',
+            description:
+              'Treadmill belt length for height: walkers to 5\'10" need 50-55 in., joggers 55 in., runners 5\'10"-6\'2" 60 x 20 in., and over 6\'2" 60-62 x 22 in.',
+            badge: 'Guide',
+            url: '/treadmill-belt-length-for-height/',
+          },
+          {
             title: 'Commercial Treadmill Belt Size: 22 x 60 in. Standard, by Brand',
             description:
               'Most commercial treadmills use a 22 x 60 in. (56 x 152 cm) belt. Specs for 9 gym brands, how home belts compare, and how to size a replacement.',
@@ -3120,6 +3148,13 @@ export const SECTIONS: Section[] = [
             description: '15 per cent is only 8.5 degrees. The conversion chart and what each grade demands.',
             badge: 'Spec',
             url: '/treadmill-incline-percent-vs-degrees/',
+          },
+          {
+            title: 'What Is 40% Incline on a Treadmill? 21.8 Degrees and Machines',
+            description:
+              'A 40% treadmill incline is 21.8 degrees, not 40: 40 feet of rise per 100 feet, about 1,961 feet per mile walked. Which treadmills reach it and how hard it is.',
+            badge: 'Guide',
+            url: '/what-is-40-incline-on-a-treadmill/',
           },
           {
             title: 'Treadmill Cushioning Explained',
@@ -3677,6 +3712,13 @@ export const SECTIONS: Section[] = [
               'Resetting the console, iFIT screens that freeze, belt and incline faults, and what to have ready for support.',
             badge: 'ProForm',
             url: '/proform-treadmill-troubleshooting/',
+          },
+          {
+            title: 'ProForm Treadmill Won\'t Speed Up: 8 Fixes From ProForm Manuals',
+            description:
+              'A ProForm that won\'t speed up is usually an iFIT setting, a 10 mph top speed, metric units or a tight belt. 8 checks from ProForm manuals, in order.',
+            badge: 'Fix guide',
+            url: '/proform-treadmill-wont-speed-up/',
           },
           {
             title: 'Treadmill Error Codes: What E1, E2, E5 and E7 Mean by Brand',

@@ -70,8 +70,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-07',
+  modified: '2026-12-08',
   h1: ['Treadmill Incline Chart', '0 to 40% in Degrees, Inches and Feet'],
   standfirst:
     'Every whole-number treadmill grade from 0% to 40%, converted to degrees, to inches of deck rise and to feet climbed per mile. 10% is 5.7 degrees, 15% is 8.5 degrees and 40% is 21.8 degrees, and a 60-inch belt at 15% lifts its front about 9 inches.',
@@ -242,7 +243,7 @@ export default {
             For grades up to about 15% you can skip the square root. Rise per mile is close to 52.8
             &times; the grade (528 feet at 10% against an exact 525), and rise along a 60-inch belt is
             close to 0.6 &times; the grade in inches. At 40% those shortcuts overstate the answer by
-            about 8%, so use the full formula on incline trainers.
+            about 8%, so use the full formula on incline trainers. Our explainer on <a href="/what-is-40-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 40% incline on a treadmill means</a> works through the top of that range.
           </p>
           <h3>The divide-by-1.75 shortcut, checked</h3>
           <p>

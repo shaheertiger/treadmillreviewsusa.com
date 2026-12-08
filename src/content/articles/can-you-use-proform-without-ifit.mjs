@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   h1: ['Can You Use a ProForm', 'Without iFIT?'],
   standfirst:
     'Yes. Every ProForm treadmill runs in manual mode with no paid iFIT membership: the belt, the speed and incline buttons and the full hardware range all work. What you lose is the class library, the automatic trainer control and, on the touchscreen models, the streaming apps.',
@@ -111,7 +111,7 @@ export default {
             Carbon TLX, Carbon Pro 2000 and <a href="/proform-carbon-pro-9000-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Carbon Pro 9000</a>. If your machine stops short of its
             listed range in manual mode, that is a fault to report, not a membership lock; our
             <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm troubleshooting guide</a>
-            covers incline and speed problems. For incline faults alone, see our <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline calibration guide</a>.
+            covers incline and speed problems. For incline faults alone, see our <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline calibration guide</a>. For speed faults alone, see our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a>.
           </p>`,
     },
     {
