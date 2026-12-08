@@ -1,0 +1,869 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "ProForm Treadmill Won't Speed Up: 8 Fixes From ProForm Manuals";
+const description =
+  "A ProForm that won't speed up is usually an iFIT setting, a 10 mph top speed, metric units or a tight belt. 8 checks from ProForm manuals, in order.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Fault Diagnosis", item: "https://www.treadmillreviewsusa.com/problems/" },
+        { "@type": "ListItem", position: 3, name: "ProForm Won't Speed Up", item: "https://www.treadmillreviewsusa.com/proform-treadmill-wont-speed-up/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Pro-Form treadmill won't speed up: why?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually because something other than you is setting the speed. An iFIT workout, SmartAdjust, ActivePulse or a Max Treadmill Speed set in iFIT's Settings > In Workout can all hold it down. Start a manual workout and press Speed increase: if the belt speeds up there, the hardware is fine. Also check your model's top speed and that the console is not in metric.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Why is my ProForm treadmill speed control not working?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "If the buttons change the number but the belt does not follow, ProForm's manuals list two fixes: a surge suppressor that meets the manual's specification, and loosening an over-tight belt by turning both idler roller screws a quarter turn counterclockwise. If the buttons do nothing at all, check that demo mode is off and the key is fully in, then contact Member Care.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Why does my ProForm treadmill slow down when I walk on it?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "ProForm's manuals blame power quality and belt tension. Use a UL 1449 surge suppressor rated 400 volts or less and at least 450 joules, on a grounded 15-amp circuit with nothing heavy on it. Then check that each belt edge lifts 2 to 3 inches off the deck on most models, and do not add lubricant unless iFIT service tells you to.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Why does my ProForm treadmill run then stop?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "ProForm's manuals treat this as the power turning off during use. Check the power switch by the cord, and if it has tripped, wait five minutes before pressing it back in. Unplug for five minutes, reseat the key and try again. If it keeps stopping, check the outlet type and contact Member Care.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Why won't the iFIT treadmill control my speed automatically?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually because you overrode the workout, which hands control to you until you tap Follow Trainer or Follow Workout. A Max Treadmill Speed set in iFIT also stops automatic changes going above that number. SmartAdjust is not available in manual workouts, and iFIT says your machine should run the latest software.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the top speed of a ProForm treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It depends on the model. Amazon listings on 8 December 2026 give 10 mph for the Carbon TL, Carbon TLS and Carbon T7, and 12 mph for the Carbon TLX, Carbon Pro 2000, Carbon Pro 9000, Pro 2000 and Pro 9000. The older Boston Marathon model (PFTL30012.0) was sold with a 15 mph top speed.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do I change my ProForm from km/h to mph?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On LCD consoles, open the settings mode with the gear or settings button, press Stop until the unit screen appears, and select Std for miles or Met for kilometres. On touchscreens, open Settings and look under Equipment Info or Equipment Settings. Numbered speed buttons do not work for decimal speeds in metric on several models.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-08",
+      dateModified: "2026-12-08",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/proform-treadmill-wont-speed-up/";
+const HUB = SECTIONS.find((s) => s.slug === "problems");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-08",
+    modifiedTime: "2026-12-08",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "proform treadmill won't speed up",
+      "proform treadmill speed control not working",
+      "proform treadmill slows down when walked on",
+      "proform treadmill runs then stops",
+      "proform treadmill not going speed set",
+      "ifit max treadmill speed",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Find Your Symptom", link: "#short-answer" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/problems/">Fault Diagnosis</a>
+        <span aria-hidden="true">›</span>
+        <span>Troubleshooting</span>
+      </nav>
+      <h1 class="ed-title">ProForm Treadmill Won't Speed Up: iFIT Limits, Top Speed, Power, Belt and Sensor</h1>
+      <p class="ed-dek">
+        When a ProForm treadmill will not go faster, check the settings before the hardware. An iFIT workout, SmartAdjust's Max Treadmill Speed, the model's top speed or a console switched to km/h can all hold the number down. If the belt slows when you step on it, ProForm's manuals point to the surge suppressor and an over-tight belt. A speed reading that drops out points to the speed sensor.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 8, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on manufacturer manuals and service guidance, and the faults owners report most.</span>
+        </div>
+        <a href="#short-answer" class="btn-ghost">Find Your Symptom</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          Searches such as &ldquo;pro-form treadmill won&rsquo;t speed up why?&rdquo;, &ldquo;proform treadmill speed
+          control not working&rdquo; and &ldquo;proform treadmill not going speed set&rdquo; describe several different
+          faults. Sometimes the number on the console will not climb. Sometimes the number climbs but the belt drags
+          under your feet. Sometimes the belt reaches speed and then stops. ProForm&rsquo;s user&rsquo;s manuals treat
+          these as separate symptoms with separate fixes, and several of the commonest causes are not faults at all:
+          an iFIT workout in control, a speed limit set in iFIT, a console showing kilometres per hour, or a model that
+          simply tops out at 10 mph. This guide goes through each one in the order that costs least to check. We did
+          not test any treadmill for this page. Every procedure comes from a ProForm user&rsquo;s manual or an iFIT
+          page we read on 8 December 2026, and each is named with the model number it comes from.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="Jump to">
+          <h2>Jump to</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#which-kind">First, Work Out Which Kind of “Won’t Speed Up” You Have</a></li>
+            <li><a href="#ifit-control">iFIT Workouts, SmartAdjust and the Max Treadmill Speed Setting</a></li>
+            <li><a href="#top-speed">Top Speed, km/h and Other Console Settings That Look Like Faults</a></li>
+            <li><a href="#power">The Surge Suppressor and the Circuit</a></li>
+            <li><a href="#belt-tension">The Belt Slows When You Walk on It: Tension and Lubricant</a></li>
+            <li><a href="#speed-sensor">Speed Reading Wrong or Dropping to Zero: The Reed Switch and Magnet</a></li>
+            <li><a href="#runs-then-stops">ProForm Treadmill Runs Then Stops</a></li>
+            <li><a href="#firmware-weight">Firmware, User Weight and Other Things to Rule Out</a></li>
+            <li><a href="#member-care">When It Is the Controller or Motor: Member Care and Warranty</a></li>
+            <li><a href="#sources">Where This Guide Comes From</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>If your ProForm will not speed up, start a manual workout and press Speed increase. If the belt
+            speeds up normally there, the hardware is fine and the limit is in the iFIT workout or iFIT&rsquo;s Max
+            Treadmill Speed setting. If the belt slows when you walk on it, check the surge suppressor and loosen an
+            over-tight belt, which are the two fixes in ProForm&rsquo;s manuals. If it still will not speed up, call
+            iFIT Member Care.</strong>
+          </p>
+          <ul>
+            <li><strong>Check the top speed of your model.</strong> Current Amazon listings give 0&ndash;10 mph for the
+            Carbon TL and Carbon TLS, and 0&ndash;12 mph for the Carbon TLX, Carbon Pro 2000 and Carbon Pro 9000
+            (8 Dec 2026).</li>
+            <li><strong>Check the units.</strong> ProForm consoles can show speed in miles or kilometres per hour. A
+            reading of 16 on a km/h console is only about 10 mph.</li>
+            <li><strong>Check iFIT.</strong> iFIT says automatic adjustments stay within the Max Treadmill Speed you
+            set while SmartAdjust or ActivePulse is on. You can override it at any time.</li>
+            <li><strong>Belt drags under your weight?</strong> ProForm&rsquo;s fix is a surge suppressor that meets the
+            manual&rsquo;s specification and a belt you can lift 2 to 3 inches at each edge. Never add lubricant
+            yourself.</li>
+          </ul>
+          <p>
+            This page goes deeper on one fault from our main <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm treadmill troubleshooting</a> guide. For the same symptom on any brand, see <a href="/treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">treadmill won&rsquo;t speed up</a>.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What you see</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Most likely reason</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">First thing to do</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed stops climbing during an iFIT class</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The workout, SmartAdjust or the Max Treadmill Speed setting</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Override with the Speed buttons; check Settings &gt; In Workout</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Your change is undone a minute later</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The next workout segment set a new speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Use a manual workout for a fixed speed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console will not go past 10 or 12</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The model&rsquo;s top speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check the listed range for your model</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Top speed looks low, distance looks high</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console set to metric (KPH)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Switch the unit setting to standard</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Number goes up, belt drags under your feet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power quality or an over-tight belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check the surge suppressor, then belt tension</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed reading wrong or drops to zero</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed sensor (reed switch and magnet) on older models</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check the gap on models whose manual shows it; otherwise call</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Runs, then the power goes off</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Tripped power switch or circuit</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wait five minutes, reset the switch, check the outlet</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing helps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Controller, drive motor, motor belt or wiring</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Contact Member Care with the model number</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+
+        <div id="which-kind" class="scroll-mt-24">
+          <h2>First, Work Out Which Kind of “Won’t Speed Up” You Have</h2>
+<p>
+            The phrase covers four different problems, and the fixes do not overlap much. Spend two minutes sorting out
+            which one you have before you pick up a hex key. Stand on the foot rails, clip the key to your clothes, and
+            watch both the console and the belt.
+          </p>
+          <ol>
+            <li><strong>The number will not go up.</strong> You press Speed increase and the speed setting stays where it
+            is, or stops at a particular figure. This is almost always a setting, a workout or the model&rsquo;s top
+            speed. Go to the iFIT and top-speed sections.</li>
+            <li><strong>The number goes up, the belt does not follow.</strong> The display says 6 mph and the belt
+            plainly is not doing 6 mph, or it slows each time a foot lands. ProForm&rsquo;s manuals call this
+            &ldquo;the walking belt slows when walked on&rdquo;. Go to the power and belt sections.</li>
+            <li><strong>The belt runs, then stops.</strong> The belt reaches speed, then the power goes off or the belt
+            coasts to a stop. That is a separate entry in the manuals, &ldquo;the power turns off during use&rdquo;.
+            See the runs-then-stops section and our page on a <a href="/proform-treadmill-stops-after-a-few-minutes/" class="text-[#0F62FE] font-medium">ProForm treadmill that stops after a few minutes</a>.</li>
+            <li><strong>The speed reading is wrong.</strong> The belt seems right but the speed or distance on the
+            console is jumpy, zero or clearly off. That points at the speed sensor. See the sensor section.</li>
+          </ol>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The two-minute manual-mode test</h3>
+          <p>
+            The quickest way to split setting problems from hardware problems is a manual workout, where nothing but
+            your own button presses changes the speed. On a touchscreen ProForm, the PFTL16925.1 manual says to touch <strong>Manual Start</strong> or press <strong>Start</strong>; the belt starts at a low speed and a warm-up
+            begins. On an LCD ProForm such as the PFTL59721.0, press the <strong>Manual</strong> button if manual mode is
+            not already selected, then <strong>Start</strong>; the belt starts at 1 mph.
+          </p>
+          <p>
+            Now press Speed increase a step at a time. On the PFTL59721.0 each press adds 0.1 mph and holding the button
+            moves it in 0.5 mph steps. That manual adds a note worth knowing: &ldquo;After you press the button, it may
+            take a moment for the walking belt to reach the selected speed setting.&rdquo; The belt eases up to speed on
+            purpose. A gap of a second or two is normal. A belt that never gets there is not.
+          </p>
+          <ul>
+            <li><strong>Belt reaches each speed in manual mode:</strong> the motor, controller and belt are doing their
+            job. The limit is in a workout, an iFIT setting or the units.</li>
+            <li><strong>Belt reaches speed empty but drags when you walk:</strong> load problem. Power and belt
+            tension.</li>
+            <li><strong>Belt will not reach speed even with nobody on it:</strong> stop testing and go to the section on
+            calling Member Care. Do not keep running it.</li>
+          </ul>
+        </div>
+
+        <div id="ifit-control" class="scroll-mt-24">
+          <h2>iFIT Workouts, SmartAdjust and the Max Treadmill Speed Setting</h2>
+<p>
+            On any ProForm that runs iFIT, the workout is allowed to drive the treadmill. The PFTL16925.1 manual says
+            that during an iFIT workout &ldquo;the speed and incline of the treadmill will change automatically
+            according to the settings of the workout.&rdquo; That is the whole point of the classes, and it is also the
+            most common reason a ProForm seems to refuse to go faster. Three iFIT behaviours cause it.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">1. The next segment resets your speed</h3>
+          <p>
+            Older ProForm workouts run in segments. The PFTL99909.0 manual describes its built-in iFit workouts as 30
+            one-minute segments and says that if a segment&rsquo;s speed is too high or too low you can override it
+            with the Speed buttons, &ldquo;however, when the current segment of the workout ends, the treadmill will
+            automatically adjust to the speed and incline settings for the next segment.&rdquo; If you speed up and the
+            treadmill drops back a minute later, that is the workout, not a fault.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">2. You overrode the trainer, or SmartAdjust scaled you</h3>
+          <p>
+            On newer touchscreens a manual change hands control to you. The PFTL16925.1 manual says that to return to the
+            programmed settings you touch <strong>Follow Workout</strong>. iFIT&rsquo;s SmartAdjust page (read
+            8 Dec 2026) says SmartAdjust &ldquo;automatically scales your workout as you make adjustments to speed or
+            incline&rdquo;, and that since August 2026 it also uses your recent workout history to set the starting level
+            before the class begins. So a class can open slower than the trainer&rsquo;s plan, and stay that way, because
+            of how you ran the last few. iFIT shows a pre-workout screen comparing your personalised settings with the
+            trainer&rsquo;s. Check it before you press start.
+          </p>
+          <p>
+            To switch SmartAdjust off during a workout, iFIT says to tap the screen and turn it off in the bottom right
+            corner; you then follow the trainer-led workout. The PFTL16925.1 manual describes the same switch as the
+            smart adjust toggle that appears when you touch an open part of the screen.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">3. A Max Treadmill Speed is set</h3>
+          <p>
+            This is the setting most owners do not know exists. iFIT&rsquo;s instructions, word for word in substance:
+          </p>
+          <ol>
+            <li>Tap the three horizontal lines in the top left corner of the screen to open the side menu.</li>
+            <li>Tap <strong>Settings</strong>, then <strong>In Workout</strong>.</li>
+            <li>In the <strong>Personalized Training</strong> section, the toggle sets whether SmartAdjust starts on or
+            off for your next workout.</li>
+            <li>The same section lets you set a <strong>Max Treadmill Speed</strong>.</li>
+          </ol>
+          <p>
+            iFIT says automatic adjustments &ldquo;will now consistently stay within this limit while SmartAdjust or
+            ActivePulse are enabled, so your speed won&rsquo;t climb above the number you&rsquo;ve set.&rdquo; It adds that
+            you can override it at any time during a workout. If a class always tops out at the same figure, look here
+            first. Someone else in the household may have set it.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">ActivePulse holds the speed down on purpose</h3>
+          <p>
+            The PFTL16925.1 manual says that with active pulse enabled, the console scales the intensity of the workout
+            from your heart rate when you use a compatible heart rate monitor. Current ProForm Amazon listings describe
+            ActivePulse as adjusting both speed and incline. If your heart rate is already in the target zone, the
+            treadmill has no reason to go faster. Turn ActivePulse off, or use a manual workout, if you want to choose the
+            speed yourself.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">iFIT behaviour</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it does to speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">How to take control back</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Workout segments (older iFit consoles)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Each new segment sets its own speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Use a manual workout</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Trainer-led class</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Trainer changes the speed for you</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Press Speed buttons to override</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SmartAdjust</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Scales the class from your changes and recent history</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Toggle it off on screen or in Settings &gt; In Workout</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max Treadmill Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Automatic changes stay at or under the limit</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Raise it, or override with the Speed buttons</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ActivePulse</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Adjusts intensity to your heart rate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Turn it off, or use a manual workout</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            iFIT notes that SmartAdjust is not available for manual workouts, which is why the manual-mode test above is
+            such a clean check. If the membership is not worth it for you, our guide on <a href="/can-you-use-proform-without-ifit/" class="text-[#0F62FE] font-medium">using a ProForm without iFIT</a> explains what the console does on its own. For other iFIT screen problems, see <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT treadmill troubleshooting</a>.
+          </p>
+        </div>
+
+        <div id="top-speed" class="scroll-mt-24">
+          <h2>Top Speed, km/h and Other Console Settings That Look Like Faults</h2>
+<p>
+            A ProForm that stops at 10 is not broken if 10 is its top speed. Here are the speed ranges on current ProForm
+            Amazon listings, read on 8 December 2026:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed range (per listing)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline range (per listing)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price (Amazon, 8 Dec 2026)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm Carbon TL</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm Carbon TLS</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$754.97</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm Carbon T7</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,399.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm Carbon TLX</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$999.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm Carbon Pro 2000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,299.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm Carbon Pro 9000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,599.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm Pro 2000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&minus;3% to 12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,264.59</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm Pro 9000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0&ndash;12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&minus;3% to 12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,776.05</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Older ProForms vary more. The manual for the PFTL30012.0, sold as the Boston Marathon treadmill, advertises a
+            15.0 mph top speed on a standard 120-volt, 15-amp plug. If you own an older or a store-exclusive model, find the
+            model number on the serial number decal on the frame and check its own manual or listing. The name on the
+            console is not enough. Our <a href="/best-proform-treadmills/" class="text-[#0F62FE] font-medium">best ProForm treadmills</a> guide compares the current line.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Kilometres per hour</h3>
+          <p>
+            Every ProForm manual we read says the console can show speed and distance in standard or metric units. On
+            LCD consoles such as the PFTL59721.0, PFTL67723.2 and PFTL79925.1 the setting is a screen in the settings mode
+            labelled with the unit: select <strong>Std</strong> for miles or <strong>Met</strong> for kilometres. On the
+            PFTL59721.0 you open settings with the gear button, press Stop repeatedly to reach the unit screen, and
+            press Speed increase to change it. The PFTL79925.1 also has an <strong>St/M</strong> button for switching the
+            units of the workout displays. On touchscreens such as the PFTL16925.1, the unit is under Equipment Info or
+            Equipment Settings in the settings menu.
+          </p>
+          <p>
+            A console left in metric shows a bigger number for the same belt speed, so 16 km/h is about 10 mph and
+            19.3 km/h about 12 mph. If your treadmill seems to cap out at a strange figure, or the distance seems too
+            high for your pace, check the unit. Our <a href="/treadmill-speed-chart-km-h/" class="text-[#0F62FE] font-medium">treadmill speed chart in km/h</a> converts every setting.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Numbered speed buttons in metric</h3>
+          <p>
+            LCD ProForms let you pick a decimal speed by pressing two numbered buttons in a row, for example 3 then 5 for
+            3.5 mph. The PFTL59721.0, PFTL67723.2 and PFTL12820.8 manuals all add the same note: this
+            &ldquo;will not function&rdquo; when the console is set to metric units. A numbered button that seems to do
+            nothing may be a metric console, not a faulty keypad.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Demo mode</h3>
+          <p>
+            Several ProForm consoles have a store display demo mode. The PFTL59721.0 manual says that with it on, the
+            console will not turn off and the display will not reset when you finish. If your displays stay lit after
+            the key comes out, the manuals say demo mode is on. Turn it off in the settings mode (<strong>Doff</strong> on
+            the PFTL59721.0) before you troubleshoot anything else, because a console in demo mode does not behave
+            normally. On the older PFTL99909.0, holding Stop for a few seconds turns it off.
+          </p>
+        </div>
+
+        <div id="power" class="scroll-mt-24">
+          <h2>The Surge Suppressor and the Circuit</h2>
+<p>
+            When the belt slows under you, the first fix in every current ProForm manual we read is the same:
+            &ldquo;Use only a surge suppressor that meets all of the specifications&rdquo; in the manual. That is unusual
+            advice, and owners tend to skip it because the treadmill runs fine without one. The manuals explain why it
+            matters. The PFTL16925.1 manual says voltage surges, spikes and noise interference can come from weather or
+            from other appliances switching on and off, and that &ldquo;failure to use a properly functioning surge
+            suppressor could result in damage to the control system of the treadmill and serious injury to users.&rdquo;
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Requirement (PFTL16925.1 manual)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it means in practice</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UL 1449 listed as a transient voltage surge suppressor (TVSS)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Look for the UL 1449 listing on the box, not just &ldquo;surge protector&rdquo;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UL suppressed voltage rating of 400 volts or less</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lower is better; above 400 does not meet the spec</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Minimum surge dissipation of 450 joules</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">450 joules or more</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Electrically rated for 120 volts AC and 15 amps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A light-duty strip may not qualify</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A monitoring light</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The light shows whether it is still protecting</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Grounded outlet, nominal 120-volt circuit, 15 amps or more</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing else on the circuit except low-power devices such as phone chargers</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The older PFTL99909.0 manual specifies a <em>single-outlet</em> surge suppressor in its fix for a belt that
+            slows. Our <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium">treadmill surge protector guide</a> explains the ratings and how to read a label.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Shared circuits, AFCI and GFCI outlets</h3>
+          <p>
+            A treadmill on the same circuit as a space heater, a freezer or a window air conditioner is sharing the
+            current it needs at speed. The manuals ask for a circuit with nothing else on it but low-power devices. If
+            your belt drags only at certain times of day, or when something else switches on, suspect the circuit.
+          </p>
+          <p>
+            Two outlet types get special mention. The PFTL59721.0 and PFTL16925.1 manuals say that if the treadmill is on
+            an AFCI-equipped outlet and the breaker trips repeatedly, you should see the front cover of the manual to buy
+            an arc filter. The PFTL30012.0 manual says that treadmill &ldquo;is not compatible with GFCI-equipped outlets
+            and may not be compatible with AFCI-equipped outlets.&rdquo; See our guides to a <a href="/treadmill-gfci-outlet/" class="text-[#0F62FE] font-medium">treadmill on a GFCI outlet</a> and a <a href="/treadmill-trips-breaker/" class="text-[#0F62FE] font-medium">treadmill that trips the breaker</a>,
+            and do not use an extension cord as a fix; our <a href="/treadmill-extension-cord/" class="text-[#0F62FE] font-medium">treadmill extension cord</a> page
+            explains why.
+          </p>
+        </div>
+
+        <div id="belt-tension" class="scroll-mt-24">
+          <h2>The Belt Slows When You Walk on It: Tension and Lubricant</h2>
+<p>
+            After the surge suppressor, ProForm&rsquo;s second fix for &ldquo;the walking belt slows when walked on&rdquo;
+            is belt tension, and the direction surprises people. The manuals do not tell you to tighten the belt. They
+            tell you to loosen it. The PFTL59721.0 manual says: &ldquo;If the walking belt is overtightened, treadmill
+            performance may decrease and the walking belt may become damaged.&rdquo; An over-tight belt adds drag at the
+            rollers on every stride, and the motor has to fight it.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How ProForm says to check and loosen it</h3>
+          <ol>
+            <li>Remove the key and <strong>unplug the power cord</strong>.</li>
+            <li>Lift each edge of the walking belt at the middle of the deck. On most current models the manuals say a
+            properly tightened belt lifts <strong>2 to 3 inches (5 to 7 cm)</strong> off the walking platform.</li>
+            <li>If it is tighter than that, use the hex key to turn <strong>both</strong> idler roller screws at the rear
+            of the treadmill <strong>counterclockwise, 1/4 of a turn</strong>.</li>
+            <li>Keep the belt centred. Turn both screws by the same amount.</li>
+            <li>Plug in, insert the key, and walk on the treadmill for a few minutes. Repeat until the belt is properly
+            tightened.</li>
+          </ol>
+          <p>
+            One older manual is different. The PFTL30012.0 (Boston Marathon) tells you to raise the incline to 20 percent
+            first, then unplug, and says a correctly tightened belt lifts <strong>3 to 4 inches (8 to 10 cm)</strong>. That
+            is why you need your own model&rsquo;s manual: a figure from another ProForm can leave your belt too tight or
+            too loose.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Manual (model no.)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt lift at each edge</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fix for a belt that slows</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL16925.1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2&ndash;3 in. (5&ndash;7 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Surge suppressor, loosen 1/4 turn, no added lubricant, then Member Care</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL59721.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2&ndash;3 in. (5&ndash;7 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same four steps</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL79925.1, PFTL67723.2, PFTL12820.8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2&ndash;3 in. (5&ndash;7 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same four steps</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL99909.0 (older)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2&ndash;3 in. (5&ndash;7 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Single-outlet surge suppressor, loosen 1/4 turn, then customer care</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL30012.0 (Boston Marathon)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3&ndash;4 in. (8&ndash;10 cm), incline at 20% first</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Surge suppressor, loosen 1/4 turn, no added lubricant, then customer care</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Slowing versus slipping</h3>
+          <p>
+            ProForm&rsquo;s manuals keep two belt symptoms apart. A belt that <strong>slows</strong> when walked on gets
+            loosened. A belt that <strong>slips</strong>, where the motor and front roller keep turning but the belt
+            hesitates or jerks under your foot, gets tightened: both idler roller screws clockwise 1/4 turn, to the same 2
+            to 3 inch lift. Doing the wrong one makes the problem worse. If you cannot tell which you have, see our guides
+            to a <a href="/treadmill-belt-slows-down-when-i-step-on-it/" class="text-[#0F62FE] font-medium">treadmill belt that slows when you step on it</a> and <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">treadmill belt slipping</a>.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Do not lubricate it yourself</h3>
+          <p>
+            This is where ProForm differs from most other brands. The PFTL59721.0 manual says the treadmill has a walking
+            belt coated with high-performance lubricant and warns: &ldquo;Never apply silicone spray or other substances to
+            the walking belt or the walking platform unless instructed to do so by an authorized service
+            representative. Such substances may deteriorate the walking belt and cause excessive wear.&rdquo; If you
+            suspect the belt needs more lubricant, the manual sends you to customer care. Generic advice to lubricate a
+            dragging deck, including on our <a href="/treadmill-belt-lubrication/" class="text-[#0F62FE] font-medium">treadmill belt lubrication</a> page, does not override your ProForm manual.
+          </p>
+        </div>
+
+        <div id="speed-sensor" class="scroll-mt-24">
+          <h2>Speed Reading Wrong or Dropping to Zero: The Reed Switch and Magnet</h2>
+<p>
+            ProForm treadmills measure belt speed at the front of the machine. On older models the parts list names the
+            pieces: the PFTL99909.0 and PFTL30012.0 parts lists include a <strong>Reed Switch</strong> and a <strong>Magnet</strong>. The magnet sits on the drive pulley and passes the reed switch once a turn, and the
+            console counts the pulses. If the magnet moves or the gap opens up, the console gets bad pulses, and the
+            speed display goes wrong.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The procedure in the PFTL99909.0 manual</h3>
+          <p>
+            The PFTL99909.0 manual lists this under &ldquo;The displays of the console do not function properly&rdquo;.
+            It is the only speed sensor procedure in the ProForm manuals we read, and it is written for that model:
+          </p>
+          <ol>
+            <li>Set the incline to 5 percent. Remove the key and unplug the power cord.</li>
+            <li>With a helper, carefully tip down the uprights. Remove the two screws in the bottom of the belly pan if
+            there are any (the manual says you need a Phillips screwdriver with a shaft at least 5 inches long), then
+            raise the uprights.</li>
+            <li>Remove the three #8 x 3/4&Prime; screws and carefully pivot the motor hood off.</li>
+            <li>Find the reed switch and the magnet on the left side of the pulley. Turn the pulley until the magnet lines
+            up with the reed switch.</li>
+            <li>Check that the gap between them is about <strong>1/8 inch (3 mm)</strong>. If not, loosen the screw, move
+            the reed switch slightly and retighten.</li>
+            <li>Refit the motor hood and screws, then run the treadmill for a few minutes to check for a correct speed
+            reading.</li>
+          </ol>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Newer ProForms: leave the hood on</h3>
+          <p>
+            The current manuals we read (PFTL16925.1, PFTL59721.0, PFTL79925.1) do not name a reed switch in their parts
+            lists and have no speed sensor procedure. They also say, in their safety precautions, &ldquo;Never remove the
+            motor hood unless instructed to do so by an authorized service representative.&rdquo; On those models, a
+            speed reading that drops to zero or jumps around is a Member Care call, not a screwdriver job. Note what the
+            console shows and film it. Our general <a href="/treadmill-speed-sensor/" class="text-[#0F62FE] font-medium">treadmill speed sensor</a> guide explains
+            the symptoms, and our guide to <a href="/is-my-treadmill-speed-accurate/" class="text-[#0F62FE] font-medium">whether your treadmill speed is accurate</a> shows how to time the belt yourself with the power on and you off the deck.
+          </p>
+        </div>
+
+        <div id="runs-then-stops" class="scroll-mt-24">
+          <h2>ProForm Treadmill Runs Then Stops</h2>
+<p>
+            &ldquo;Proform treadmill runs then stops&rdquo; is one of the searches on our main troubleshooting page, and it
+            is a different fault from a treadmill that will not speed up. ProForm&rsquo;s manuals file it under
+            &ldquo;The power turns off during use&rdquo;, and the steps in the PFTL59721.0 manual are:
+          </p>
+          <ol>
+            <li>Check the power switch on the frame near the cord. If it has tripped, wait <strong>five minutes</strong> and
+            then press it back in.</li>
+            <li>Make sure the power cord is plugged in. If it is, unplug it, wait five minutes, and plug it back in.</li>
+            <li>Remove the key from the console and reinsert it.</li>
+            <li>If it still will not run, contact customer care.</li>
+          </ol>
+          <p>
+            Three non-faults stop a ProForm too. The key and clip stop the belt whenever the key is pulled from the
+            console, which is the point of it. A built-in or iFIT workout ends and the belt slows to a stop when the last
+            segment ends. And older iFit consoles stop the workout when you press Stop; the PFTL99909.0 manual says
+            pressing Start or Speed increase restarts the belt at 1 mph. Our page on a <a href="/proform-treadmill-stops-after-a-few-minutes/" class="text-[#0F62FE] font-medium">ProForm treadmill that stops after a few minutes</a> goes through power switches, outlets and overheating in detail.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What about error codes?</h3>
+          <p>
+            One search asks about a ProForm that &ldquo;starts and stops&rdquo; with &ldquo;code 4&rdquo;. None of the
+            ProForm user&rsquo;s manuals we read lists a numbered error code for speed or the drive motor. We will not
+            print a code list from unofficial sources: ProForm has made many consoles, and the same code does not mean the
+            same thing on all of them. Write down the code exactly, note when it appears (at power-up, on start, or at
+            speed), and give it to Member Care with your model number.
+          </p>
+        </div>
+
+        <div id="firmware-weight" class="scroll-mt-24">
+          <h2>Firmware, User Weight and Other Things to Rule Out</h2>
+<h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Update the console</h3>
+          <p>
+            ProForm&rsquo;s touchscreens check for firmware updates when you first set them up, and the PFTL16925.1
+            manual says new settings or features may not be described in the manual as a result. It tells you to check
+            regularly under <strong>Maintenance &gt; Update</strong>, and warns: &ldquo;do not press the power switch or
+            unplug the power cord while the firmware is being updated.&rdquo; iFIT also tells owners to run the latest
+            software before using SmartAdjust. On the older PFTL30012.0, the fix for &ldquo;The iFit mode does not
+            function correctly&rdquo; is to make sure the treadmill has the most current firmware. If speed changes from
+            iFIT are erratic but manual mode is fine, update first.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">User weight</h3>
+          <p>
+            Every manual gives a maximum user weight, and it varies by model more than people expect. A machine run near
+            or over its limit has to work harder at every footstrike, and that load shows up first as a belt that drags at
+            speed.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Manual (model no.)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Maximum user weight (per manual)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL99909.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">275 lbs. (125 kg)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL59721.0, PFTL79925.1, PFTL12820.8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lbs. (136 kg)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL67723.2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lbs. (135 kg)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL16925.1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lbs. (159 kg)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL30012.0 (Boston Marathon)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lbs. (181 kg)</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Speed up in small steps</h3>
+          <p>
+            The PFTL16925.1 precautions say: &ldquo;The treadmill is capable of high speeds. Adjust the speed in small
+            increments to avoid sudden jumps in speed.&rdquo; The PFTL59721.0 and PFTL16925.1 manuals both say the quick or
+            numbered speed buttons change the belt speed gradually until it reaches the setting, not instantly. That short ramp is by design and protects you as much as the
+            motor.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The incline is part of the same system</h3>
+          <p>
+            If the incline is also misbehaving, the shared parts (the console, the upright wire and the controller) are
+            more likely than the drive motor. Calibrate the incline first, as described in our <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline not working</a> guide, and note whether speed and incline failed together when you call. A full power cycle is in our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">resetting a ProForm treadmill</a>.
+          </p>
+        </div>
+
+        <div id="member-care" class="scroll-mt-24">
+          <h2>When It Is the Controller or Motor: Member Care and Warranty</h2>
+<p>
+            Every ProForm troubleshooting entry for a belt that still slows ends the same way: contact customer care. The
+            manuals stop there because the remaining causes are inside the motor hood. The parts lists in the current
+            manuals name the parts involved:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Part (as named in the parts list)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it does</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Signs it may be involved</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Controller</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Powers the drive and incline motors from the console&rsquo;s commands</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt will not reach speed with nobody on it; speed and incline faults together</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drive Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Turns the belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Labours, smells hot or hums at speed after the belt and power checks</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Links the motor to the front roller pulley</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor sound rises but the walking belt lags</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Upright Wire</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Carries signals between console and base</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Faults started after a move or fold; several functions fail</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reed Switch and Magnet (older models)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed sensing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed display wrong or zero</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Check the warranty first.</strong> The PFTL16925.1 manual warrants the frame for ten years, parts for two
+            years, and the tablet and labor for one year. The PFTL59721.0 manual gives ten years on the frame and one year
+            on parts and labor. Both run only to the original purchaser, and the PFTL16925.1 says warranty repairs must be
+            preauthorized by iFIT.
+          </p>
+          <p>
+            <strong>How to reach Member Care.</strong> The PFTL16925.1 manual sends owners to my.iFIT.com or
+            1-833-680-IFIT (1-833-680-4348). Older manuals list other numbers, and the website is the safer route. Have
+            this ready:
+          </p>
+          <ul>
+            <li>the model and serial numbers from the serial number decal on the frame;</li>
+            <li>proof of purchase with the date;</li>
+            <li>what you have ruled out: manual mode, Max Treadmill Speed, units, surge suppressor, belt lift;</li>
+            <li>a short phone video of the console and belt as you press Speed increase, with and without someone on it.</li>
+          </ul>
+          <p>
+            Out of warranty, our <a href="/proform-treadmill-repair/" class="text-[#0F62FE] font-medium">ProForm treadmill repair</a> guide covers your options, and our guides to the <a href="/treadmill-motor-control-board/" class="text-[#0F62FE] font-medium">treadmill motor control board</a> and <a href="/treadmill-motor-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill motor replacement cost</a> help you judge whether a repair is worth it.
+          </p>
+        </div>
+
+        <div id="sources" class="scroll-mt-24">
+          <h2>Where This Guide Comes From</h2>
+<p>
+            We did not test any treadmill for this guide. Every procedure comes from a ProForm user&rsquo;s manual or an
+            iFIT page, read on 8 December 2026:
+          </p>
+          <ul>
+            <li>ProForm user&rsquo;s manuals for model numbers PFTL16925.1, PFTL79925.1 and PFTL12820.8 (PDFs hosted by
+            Lowe&rsquo;s), PFTL59721.0 and PFTL67723.2 (PDFs hosted by Costco), and the older PFTL99909.0 and
+            PFTL30012.0 (PDFs in the Internet Archive).</li>
+            <li>iFIT&rsquo;s article &ldquo;Introducing SmartAdjust&rdquo; on ifit.com, including the Max Treadmill Speed
+            setting.</li>
+            <li>Speed ranges, incline ranges and prices from Amazon listings, 8 December 2026.</li>
+          </ul>
+          <p>
+            proform.com&rsquo;s support pages returned &ldquo;too many requests&rdquo; errors when we tried to load them.
+            If ProForm publishes a newer procedure for your model there, follow it.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Where People Go Wrong When a ProForm Won't Speed Up</h2>
+          <p>These four turn a settings problem into a repair bill.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Ordering a motor before trying manual mode</h3>
+              <p>If the belt speeds up normally in a manual workout, the motor and controller are fine and the limit is in an iFIT workout, SmartAdjust or the Max Treadmill Speed setting. Run the two-minute manual test before buying any part.</p>
+            </li>
+            <li>
+              <h3>Tightening a belt that slows</h3>
+              <p>ProForm manuals say an overtightened belt decreases performance and can damage the belt. For a belt that slows when walked on, the fix is to loosen both idler roller screws a quarter turn until each edge lifts 2 to 3 inches on most models. Tightening is for a belt that slips.</p>
+            </li>
+            <li>
+              <h3>Spraying silicone on the deck</h3>
+              <p>ProForm belts come coated with lubricant, and the manuals say never to apply silicone spray or other substances unless an authorized service representative tells you to. Call Member Care if you think it needs more.</p>
+            </li>
+            <li>
+              <h3>Plugging into a basic power strip or extension cord</h3>
+              <p>ProForm asks for a UL 1449 surge suppressor rated 400 volts or less, at least 450 joules, 120 V and 15 A, with a monitoring light, on a grounded 15-amp circuit. A light-duty strip or long extension cord can leave the belt dragging at speed.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The fix, in short</h2>
+          <p>
+            <strong class="text-white">If your ProForm will not speed up, test it in a manual workout before anything else.</strong> If the belt speeds up there, the limit is a setting: an iFIT workout or segment, SmartAdjust, ActivePulse, a
+            Max Treadmill Speed under Settings &gt; In Workout, a console set to km/h, or a model that tops out at 10 mph.
+            Fix those in a few taps.
+          </p>
+          <p>
+            If the number climbs but the belt drags under you, follow ProForm&rsquo;s own order: a surge suppressor that
+            meets the manual&rsquo;s specification on a clean 15-amp circuit, then loosen an over-tight belt a quarter turn
+            at a time, and never add lubricant yourself. If it still will not hold speed, or will not reach speed with
+            nobody on it, stop using it and call Member Care with your model number. Our <a href="/proform-treadmill-troubleshooting/" class="text-[#5AA9FF] font-bold no-underline">ProForm treadmill troubleshooting</a> guide covers the rest of the machine, and our <a href="/proform-treadmill-repair/" class="text-[#5AA9FF] font-bold no-underline">ProForm repair guide</a> explains your options when it needs a part.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/proform-treadmill-troubleshooting/">ProForm Treadmill Troubleshooting</a></li>
+            <li><a href="/treadmill-wont-speed-up/">Treadmill Won't Speed Up</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Pro-Form treadmill won't speed up: why?</h3></summary>
+            <p class="faq-a">
+              Usually because something other than you is setting the speed. An iFIT workout, SmartAdjust, ActivePulse or a Max Treadmill Speed set in iFIT's Settings > In Workout can all hold it down. Start a manual workout and press Speed increase: if the belt speeds up there, the hardware is fine. Also check your model's top speed and that the console is not in metric.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Why is my ProForm treadmill speed control not working?</h3></summary>
+            <p class="faq-a">
+              If the buttons change the number but the belt does not follow, ProForm's manuals list two fixes: a surge suppressor that meets the manual's specification, and loosening an over-tight belt by turning both idler roller screws a quarter turn counterclockwise. If the buttons do nothing at all, check that demo mode is off and the key is fully in, then contact Member Care.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Why does my ProForm treadmill slow down when I walk on it?</h3></summary>
+            <p class="faq-a">
+              ProForm's manuals blame power quality and belt tension. Use a UL 1449 surge suppressor rated 400 volts or less and at least 450 joules, on a grounded 15-amp circuit with nothing heavy on it. Then check that each belt edge lifts 2 to 3 inches off the deck on most models, and do not add lubricant unless iFIT service tells you to.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Why does my ProForm treadmill run then stop?</h3></summary>
+            <p class="faq-a">
+              ProForm's manuals treat this as the power turning off during use. Check the power switch by the cord, and if it has tripped, wait five minutes before pressing it back in. Unplug for five minutes, reseat the key and try again. If it keeps stopping, check the outlet type and contact Member Care.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Why won't the iFIT treadmill control my speed automatically?</h3></summary>
+            <p class="faq-a">
+              Usually because you overrode the workout, which hands control to you until you tap Follow Trainer or Follow Workout. A Max Treadmill Speed set in iFIT also stops automatic changes going above that number. SmartAdjust is not available in manual workouts, and iFIT says your machine should run the latest software.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the top speed of a ProForm treadmill?</h3></summary>
+            <p class="faq-a">
+              It depends on the model. Amazon listings on 8 December 2026 give 10 mph for the Carbon TL, Carbon TLS and Carbon T7, and 12 mph for the Carbon TLX, Carbon Pro 2000, Carbon Pro 9000, Pro 2000 and Pro 9000. The older Boston Marathon model (PFTL30012.0) was sold with a 15 mph top speed.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How do I change my ProForm from km/h to mph?</h3></summary>
+            <p class="faq-a">
+              On LCD consoles, open the settings mode with the gear or settings button, press Stop until the unit screen appears, and select Std for miles or Met for kilometres. On touchscreens, open Settings and look under Equipment Info or Equipment Settings. Numbered speed buttons do not work for decimal speeds in metric on several models.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Fault Diagnosis">
+          <h2 class="section-title">More in Fault Diagnosis</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/problems/" class="btn-ghost">See all Fault Diagnosis</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related ProForm and Speed Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/proform-treadmill-troubleshooting/" class="card">
+            <div class="c-kicker">Parent guide</div>
+            <div class="c-title">ProForm Treadmill Troubleshooting</div>
+            <p class="c-blurb">Safety key, resets, belt, incline and iFIT faults, in order.</p>
+          </a>
+          <a href="/treadmill-wont-speed-up/" class="card">
+            <div class="c-kicker">All brands</div>
+            <div class="c-title">Treadmill Won't Speed Up</div>
+            <p class="c-blurb">Speed caps, power, belt drag, sensors and motors on any treadmill.</p>
+          </a>
+          <a href="/proform-treadmill-stops-after-a-few-minutes/" class="card">
+            <div class="c-kicker">ProForm</div>
+            <div class="c-title">ProForm Treadmill Stops After a Few Minutes</div>
+            <p class="c-blurb">Power switch, outlets, the key and overheating.</p>
+          </a>
+          <a href="/treadmill-speed-sensor/" class="card">
+            <div class="c-kicker">Sensor</div>
+            <div class="c-title">Treadmill Speed Sensor</div>
+            <p class="c-blurb">Symptoms, safe checks and replacement of the speed sensor.</p>
+          </a>
+          <a href="/proform-incline-not-working/" class="card">
+            <div class="c-kicker">ProForm</div>
+            <div class="c-title">ProForm Incline Not Working</div>
+            <p class="c-blurb">The three calibration methods, by console.</p>
+          </a>
+          <a href="/how-to-reset-proform-treadmill/" class="card">
+            <div class="c-kicker">How-to</div>
+            <div class="c-title">How to Reset a ProForm Treadmill</div>
+            <p class="c-blurb">Power cycle, console resets and calibration.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
