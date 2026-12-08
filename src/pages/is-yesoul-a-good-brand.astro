@@ -1,0 +1,929 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Is Yesoul a Good Brand? Warranty, Returns, Recalls and Reviews";
+const description =
+  "Yes, if you buy direct: the T5 has a 5-year frame warranty, no Yesoul recall is on the CPSC list and no subscription is forced. The T3S Plus gets 12 months.";
+
+const PRODUCTS = [
+  {
+    id: "yesoul-t3s-plus",
+    name: "Yesoul T3S Plus",
+    brand: "Yesoul",
+    category: "The Yesoul Treadmill Sold on Amazon",
+    badge: "Most Widely Sold",
+    amazonUrl: "https://www.amazon.com/dp/B0GN9BXJG1?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/413KgWQ9RnL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "$799.99 (Amazon and Yesoul, 8 Dec 2026)",
+    priceBounds: {"low":799.99,"high":799.99},
+    specs: "21.5 in. swivel screen · 0–10% auto incline · 0.62–8.7 mph · 45.3 x 17.7 in. belt · 3.0 HP peak · 300 lb",
+    pros: [
+      "Free, unlimited wired screen mirroring with no paid Yesoul membership, per Yesoul",
+      "Powered incline to 10% in 1% steps from the console",
+      "Folds upright with gas-spring-assisted lowering and wheels",
+      "Same $799.99 on Amazon and on Yesoul’s own store on 8 Dec 2026",
+    ],
+    cons: [
+      "12-month limited warranty, and Yesoul’s warranty covers only orders from yesoulfitness.com",
+      "45.3-inch belt and 8.7 mph top speed suit walking and jogging, not running",
+      "No continuous motor rating published, only 3.0 HP peak",
+    ],
+    bottomLine: "The Yesoul most buyers are judging the brand by: a sensible walking and jogging machine with a big free screen, best bought direct so the warranty applies.",
+    description: "The T3S Plus is the only Yesoul treadmill we found on Amazon on 8 December 2026, and the model Consumer Reports lists in its budget folding treadmill category. Yesoul’s US page lists a 21.5-inch 1080p display that swivels up to 180 degrees each way, a 0 to 10% motorised incline adjustable in 1% steps, 0.62 to 8.7 mph, a 3.0 HP peak brushless motor, a 45.3 by 17.7-inch running surface, a 300 lb user limit and a 123.9 lb product weight. The screen mirrors a connected phone by cable: Yesoul says it charges nothing for mirroring, sets no time limit and requires no paid Yesoul membership, but iPhone Air, iPhone 16e and iPhone 17e, and Android phones without DisplayPort output, are not supported for direct wired mirroring. It carries a 12-month limited warranty and a 14-day home trial with a $100 restocking fee for a change-of-mind return. Amazon and Yesoul both listed it at $799.99 on 8 December 2026, against Yesoul’s stated $1,199.99. Read the warranty section of this page before choosing where to buy.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Brands", item: "https://www.treadmillreviewsusa.com/brands/" },
+        { "@type": "ListItem", position: 3, name: "Is Yesoul a Good Brand?", item: "https://www.treadmillreviewsusa.com/is-yesoul-a-good-brand/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is Yesoul a good brand for treadmills?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes, with conditions. Yesoul publishes clear warranty and return terms, forces no subscription and has no recall on the CPSC database. The T5 series has a 5-year frame and 3-year motor warranty, but the T3S Plus has 12 months, the warranty covers only direct purchases, and independent long-term evidence is thin.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What do Yesoul treadmill reviews on Consumer Reports say?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Consumer Reports has lab-tested the Yesoul T3S Plus and lists it under budget folding treadmills, scoring ergonomics, construction, ease of use, exercise range and user safety. The scores are for members only. We found no Consumer Reports page for any T5 model on 8 December 2026.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Where are Yesoul treadmills made?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yesoul’s US website and the Amazon listing we read do not state the country of manufacture, and the site does not name a parent company or headquarters. US orders ship from a warehouse in the United States. Check the country-of-origin label on the box or ask Yesoul support if it matters to you.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does Yesoul have a membership fee?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No membership is required. Yesoul says wired mirroring on the T3S Plus and T5 Plus is free and unlimited, and the T5 Max and Ultra run streaming apps on the screen. We found no price for a paid Yesoul membership on its US store on 8 December 2026; third-party apps you mirror may charge their own fees.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is the Yesoul warranty valid if I buy on Amazon?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Not as Yesoul’s warranty is written. It applies only to products bought from yesoulfitness.com and excludes third-party marketplaces, resellers and second-hand units. You keep the retailer’s return terms and your statutory rights, but ask the seller who honours the warranty before buying anywhere else.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Has Yesoul had a treadmill recall?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. A search of the US Consumer Product Safety Commission’s recall database on 8 December 2026 found no recall of any Yesoul product. Recent treadmill recalls in that database involve other brands, including Nautilus, Horizon and Matrix.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Where is Yesoul USA?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yesoul does not publish a US office address on its store. It sells through yesoulfitness.com, ships US orders by FedEx or UPS from a US warehouse, and handles support by ticket, email at support@yesoulfitness.com and live chat, Monday to Friday. Return addresses are given only through a support ticket.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-08",
+      dateModified: "2026-12-08",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 1,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/is-yesoul-a-good-brand/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/is-yesoul-a-good-brand/";
+const HUB = SECTIONS.find((s) => s.slug === "brands");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-08",
+    modifiedTime: "2026-12-08",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "is yesoul a good brand",
+      "is yesoul a good treadmill brand",
+      "yesoul reviews",
+      "yesoul treadmill reviews consumer reports",
+      "yesoul warranty",
+      "yesoul membership fee",
+      "where are yesoul treadmills made",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Most Widely Sold: Yesoul T3S Plus", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/brands/">Brands</a>
+        <span aria-hidden="true">›</span>
+        <span>Question Answered</span>
+      </nav>
+      <h1 class="ed-title">Is Yesoul a Good Brand?</h1>
+      <p class="ed-dek">
+        Yesoul is a reasonable brand to buy from if you buy direct from its own US store: its terms are published in full, its screens need no subscription, and there is no Yesoul recall on the US government’s list. The weak points are a 12-month warranty on everything but the T5, a warranty that excludes Amazon and other resellers, and very little independent long-term evidence.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 8, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on the maker’s specification sheet and manual, retailer listings and owner reports. Not tested hands-on.</span>
+        </div>
+        <a href="#yesoul-t3s-plus" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Nobody pays to be reviewed here. If you buy through our links we may earn a commission, at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#yesoul-t3s-plus"><img src="https://m.media-amazon.com/images/I/413KgWQ9RnL._SL500_.jpg" alt="Yesoul T3S Plus" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>Yesoul T3S Plus</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          "Is Yesoul a good brand?" is a fair question about a company most treadmill buyers had
+          not heard of a few years ago. Yesoul made its name with screen-equipped exercise bikes and now
+          sells two treadmill lines in the US. Instead of a verdict built on star ratings or borrowed review
+          quotes, this page answers the question the way you would check any brand before spending $800 to
+          $1,800: what the warranty actually covers, what a return costs, how support and parts work, whether
+          you are locked into a subscription, whether the government has recalled anything, and what
+          independent testers have published. Every figure below comes from Yesoul’s own US store, the
+          Amazon listing, Consumer Reports’ public page or the Consumer Product Safety Commission’s recall
+          database, all read on 8 December 2026.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this review">
+          <h2>In this review</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#scorecard">How Yesoul Scores on Seven Brand Checks</a></li>
+            <li><a href="#who-makes-yesoul">Who Makes Yesoul, and Where Are Yesoul Treadmills Made?</a></li>
+            <li><a href="#warranty">Yesoul Warranty: What It Covers and the Catch</a></li>
+            <li><a href="#returns-delivery">Yesoul Returns, Home Trial and Delivery: What a Change of Mind Costs</a></li>
+            <li><a href="#support-parts">Yesoul Customer Service and Spare Parts</a></li>
+            <li><a href="#membership">Does Yesoul Charge a Membership Fee?</a></li>
+            <li><a href="#specs-value">Are Yesoul Treadmills Good Value for the Specs?</a></li>
+            <li><a href="#recalls-safety">Has Yesoul Had a Recall? What the CPSC Database Shows</a></li>
+            <li><a href="#reviews">Yesoul Treadmill Reviews: What Consumer Reports Shows</a></li>
+            <li><a href="#who-should-buy">Who Should Buy a Yesoul, and Who Should Not</a></li>
+            <li><a href="#current-model">The Yesoul You Can Buy on Amazon</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>Yes, Yesoul is a reasonable brand to buy a treadmill from, with three conditions: buy it
+            from Yesoul’s own US store, pick the right line for how you train, and accept that independent
+            long-term evidence is still thin.</strong> Nothing we read on 8 December 2026 points to a brand
+            to avoid, and several things point the other way. But the terms that make Yesoul a safe buy only
+            apply in full when you order direct.
+          </p>
+          <ul>
+            <li><strong>Warranty:</strong> 5 years on the frame, 3 on the motor and 12 months on parts and
+            labour for the T5 Plus, Max and Ultra; 12 months on everything for the T3S Plus.</li>
+            <li><strong>The catch:</strong> Yesoul’s limited warranty applies only to products bought from
+            yesoulfitness.com. Third-party marketplaces, resellers and second-hand units are excluded in its
+            own wording.</li>
+            <li><strong>Returns:</strong> free cancellation within 24 hours; a 14-day home trial on the T3S
+            Plus ($100 restocking fee plus return shipping) and 30 days on the T5 ($300 return shipping).</li>
+            <li><strong>Subscription:</strong> none forced. Wired mirroring on the T3S Plus and T5 Plus is free
+            and unlimited; the T5 Max and Ultra run streaming apps on the screen.</li>
+            <li><strong>Safety record:</strong> no Yesoul recall in the CPSC recall database when we searched
+            on 8 December 2026.</li>
+          </ul>
+          <p>
+            This page goes deeper on the brand question than our main <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul treadmill</a> review,
+            which covers the models, prices and Cyber Monday offers. If you already know you want a Yesoul and
+            only need to choose between models, start there, or go straight to our <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus review</a>.
+          </p>
+        </div>
+
+        <div id="scorecard" class="scroll-mt-24">
+          <h2>How Yesoul Scores on Seven Brand Checks</h2>
+<p>
+            "Good brand" means different things to different buyers, so it helps to split the question into
+            the checks that decide whether a treadmill purchase goes well. The table sets out each one, what we
+            found on 8 December 2026 and where we found it. There are no star ratings here, because we did not
+            test the machines and we will not borrow scores we have not seen.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Check</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What we found (8 Dec 2026)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">How it reads</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty length</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5: 5 yr frame, 3 yr motor, 12 mo parts and labour. T3S Plus: 12 months, all components</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yesoul warranty page (updated 6 Aug 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Good on the T5, short on the T3S Plus</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Who the warranty covers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Only products bought from yesoulfitness.com; marketplaces, resellers and second-hand excluded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yesoul warranty page</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The biggest catch</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Returns</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">24-hour free cancellation; 14-day trial ($100 restocking + shipping) or 30-day T5 trial ($300 shipping)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yesoul refund policy</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Clear, but a change of mind costs money</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Support and parts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ticket system, email and live chat; Monday to Friday, 24-hour average answer stated; spare parts sold on the store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yesoul app page and store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Better than many online-only brands</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Subscription</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No forced subscription; free unlimited wired mirroring; T5 Max and Ultra run apps natively</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yesoul product pages</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A genuine strength</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Recalls</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No Yesoul recall found</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">CPSC recall database search</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Clean so far</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Independent testing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Consumer Reports lists the T3S Plus with a members-only score; no T5 page found</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Consumer Reports public page and search</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Thin, especially for the T5</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read across the rows and a pattern appears. Yesoul publishes its terms in detail, sometimes in more
+            detail than larger brands, and the terms themselves are mostly fair. What it cannot yet offer is
+            the thing that makes an established brand feel safe: years of independent reviews and owner
+            reports on the exact model you are buying. The T5 series only went on sale in the US in June 2026,
+            which is why the gap is widest there.
+          </p>
+        </div>
+
+        <div id="who-makes-yesoul" class="scroll-mt-24">
+          <h2>Who Makes Yesoul, and Where Are Yesoul Treadmills Made?</h2>
+<p>
+            <strong>Yesoul’s US website does not say who owns the company, where it is headquartered or where its
+            treadmills are manufactured, and the Amazon listing we read does not either.</strong> The store’s
+            footer gives only "Yesoul Fitness", the About Us page carries no company history, and the terms of
+            service say the site is operated by "yesoulfitness" and that purchases are processed by "our
+            respective entity in the corresponding country" shown in the billing statement. We could not
+            confirm the country of manufacture from any page we read, so we will not state one.
+          </p>
+          <p>
+            If country of origin matters to you, there are two reliable ways to find out for the machine you
+            are considering: read the country-of-origin marking on the box or the product label once it
+            arrives (and use the trial if you do not like the answer), or ask Yesoul support before you order.
+            Search results that name a city or a parent company are not a substitute for either.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What Yesoul does disclose</h3>
+          <ul>
+            <li><strong>Where orders ship from:</strong> Yesoul’s shipping policy says US orders ship by FedEx or
+            UPS "from our warehouse located in the United States", usually within 24 hours on business days,
+            with delivery in 4 to 14 business days after that.</li>
+            <li><strong>Where it delivers:</strong> the contiguous US. Alaska, Hawaii, Puerto Rico, the US Virgin
+            Islands, the Marshall Islands and the Northern Mariana Islands are excluded, as are PO boxes and
+            APO/FPO addresses.</li>
+            <li><strong>What else it sells:</strong> the G1M Plus, G1M Max and S3 exercise bikes, the J1M Plus
+            recumbent bike, the R1M Plus rower, the W2 walking pad, accessories and multi-machine bundles.</li>
+            <li><strong>Who it markets with:</strong> the T5 pages carry a "Dean Karnazes &amp; Matt Hanson · Now
+            with Yesoul" banner. That is a marketing partnership, not evidence of durability.</li>
+          </ul>
+          <p>
+            None of this tells you whether the machine is well built. It does tell you that you are buying from
+            a direct-to-consumer brand with a US warehouse and published policies, which is the setting the
+            rest of this page judges it in. For a wider view of how Yesoul sits against the long-established
+            names, see our <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium">best treadmill brands</a> ranking.
+          </p>
+        </div>
+
+        <div id="warranty" class="scroll-mt-24">
+          <h2>Yesoul Warranty: What It Covers and the Catch</h2>
+<p>
+            The warranty is where Yesoul’s two treadmill lines differ most, and where the most important
+            condition of buying a Yesoul sits. Yesoul’s "Warranties &amp; Protection Plans" page, last updated
+            on 6 August 2026, sets out the following periods.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Product (Yesoul, 8 Dec 2026)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Component</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Warranty period</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5 Plus, T5 Max, T5 Ultra</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frame</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 years</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5 Plus, T5 Max, T5 Ultra</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 years</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5 Plus, T5 Max, T5 Ultra</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Parts (console, belt, deck, display, electronics)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 months</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5 Plus, T5 Max, T5 Ultra</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Labour</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 months</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T3S Plus, T3S Pro, T3S</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">All original components</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 months</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bikes, rower, recumbent bike</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">All original components</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 months</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Customer-paid replacement parts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The part</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 months</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The catch: direct purchases only</h3>
+          <p>
+            Section 1 of the warranty says it "applies only to Yesoul Fitness Products purchased directly from
+            Yesoul’s official website (yesoulfitness.com)", and that products bought "through any other channel,
+            including third-party marketplaces, resellers, or secondhand, are not eligible for coverage". The T5
+            policy page repeats it. Warranty service also needs proof of purchase from yesoulfitness.com and the
+            serial number.
+          </p>
+          <p>
+            That matters because the T3S Plus is sold on Amazon at the same $799.99 Yesoul charges. Read
+            literally, a T3S Plus bought from Amazon or another retailer is not covered by Yesoul’s limited
+            warranty, even if it is brand new. You would still have the retailer’s own return window and
+            whatever rights your state’s consumer law gives you, and the warranty itself says it does not limit
+            those statutory rights. But you would not have the published 12 months of manufacturer cover. Before
+            buying anywhere except Yesoul’s store, ask the seller in writing who honours the warranty. Our guide
+            to <a href="/buying-a-treadmill-on-amazon/" class="text-[#0F62FE] font-medium">buying a treadmill on Amazon</a> explains how to check who the seller is.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What a claim actually gets you</h3>
+          <p>
+            For most products, the general warranty page says Yesoul will "provide replacement parts with
+            instructions or remote guidance for self-installation". In other words, the normal remedy is a part
+            in the post and a video call, not a technician. The T5 policy goes further: after a technical
+            diagnosis, the service may be remote troubleshooting, replacement parts, an on-site repair by an
+            authorised technician (available across the US, "excluding remote areas and islands") or a
+            replacement machine if the fault cannot reasonably be repaired. For a confirmed defect, Yesoul says
+            it covers the part and the shipping, and you pay nothing; for damage it decides is not covered, you
+            pay for the part and shipping, and Yesoul says it will confirm the cost before going ahead.
+          </p>
+          <p>
+            A repaired or replaced component is covered for the rest of its original period or 30 days,
+            whichever is longer. The warranty is for residential, indoor use in a single household, and
+            commercial, demo or outdoor use voids it. It also excludes normal wear, cosmetic damage, software
+            and connectivity services, and, on the T5, failures caused by self-repair or disassembly by anyone
+            other than a designated provider.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How to read those terms</h3>
+          <p>
+            The T5’s five-year frame and three-year motor cover is solid for a treadmill at $1,400 to $1,800, and
+            the fact that Yesoul publishes a continuous motor rating (2.0 HP, alongside 4.5 HP peak) makes the
+            motor term easier to judge. The T3S Plus’s 12 months is short: anything that fails in year two is
+            your cost. The useful comparison is not the headline frame figure, which rarely matters, but the
+            motor, parts and labour terms. Our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> explains how to weigh each part of a warranty against another brand’s.
+          </p>
+        </div>
+
+        <div id="returns-delivery" class="scroll-mt-24">
+          <h2>Yesoul Returns, Home Trial and Delivery: What a Change of Mind Costs</h2>
+<p>
+            Yesoul’s refund policy is long, but the fees come down to four moments: just after ordering, while
+            the machine is in transit, after it arrives, and when something is wrong with it. The table sets out
+            each one for the two treadmill lines, from the policy as published on 8 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Situation</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">T3S Plus and other large equipment</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">T5 Plus, Max, Ultra</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cancel within 24 hours of ordering</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free, even if already shipped</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free, even if already shipped</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cancel in transit after 24 hours, or refuse delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$100 interception or return fee; paid shipping not refunded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$600 interception or return fee; paid shipping, delivery and installation not refunded</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Change of mind after delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Within 14 days: you pay return shipping (no prepaid label) plus a $100 restocking fee; must be new and unused</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Within 30 days: $300 return shipping fee; normal use allowed; paid delivery and installation not refunded</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Verified defect, shipping damage or wrong item</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free; Yesoul covers return shipping, no restocking fee</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Free; Yesoul covers return shipping, no restocking fee</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">After the trial ends</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No refund unless there is a verified quality issue</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No refund unless there is a verified quality issue</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three details in the policy catch people out. First, the original packaging is required for every
+            approved return, including returns for a fault, because Yesoul says carriers will not take the
+            machine without it. If you have thrown the box away, Yesoul says it will look at parts, on-site
+            repair or another solution case by case instead. Second, the T3S Plus trial requires the machine to
+            be "new and unused", which sits oddly with the idea of a home trial; the T5 policy, by contrast, says
+            "normal use during the 30-day return window is allowed". Third, returns sent without approval from
+            support may be refused, so always open a ticket first.
+          </p>
+          <p>
+            Yesoul also recommends filming the unboxing, and asks T5 owners to report delivery damage within two
+            days with photos or video. Refunds go back to the original payment method, which the policy says
+            takes 3 to 5 business days.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Delivery terms</h3>
+          <ul>
+            <li><strong>Standard delivery</strong> is free on US orders over $99 and goes to the first sheltered
+            spot, with no stairs and no assembly.</li>
+            <li><strong>White-glove delivery</strong> is offered on the T5 series only, at $299.99 per machine,
+            and covers room-of-choice delivery and assembly by a third-party provider. Stairs, multi-floor
+            carries and difficult access can cost extra, and Yesoul says it is not responsible for damage or
+            injury caused by that provider.</li>
+            <li><strong>Missed T5 appointments</strong> cost a $195 redelivery fee.</li>
+            <li><strong>Price protection:</strong> on the T5, if Yesoul lowers the price within 30 days of your
+            order, you can ask for the difference back.</li>
+          </ul>
+          <p>
+            Set against other direct-to-consumer brands, these are clear and mostly reasonable terms; the
+            difference from a retailer is that a change of mind is never free once the first 24 hours have
+            passed. Our <a href="/treadmill-return-policies/" class="text-[#0F62FE] font-medium">treadmill return policies</a> guide compares them with what big-box stores offer.
+          </p>
+        </div>
+
+        <div id="support-parts" class="scroll-mt-24">
+          <h2>Yesoul Customer Service and Spare Parts</h2>
+<p>
+            Yesoul sells online only, so support quality is a larger part of "is it a good brand" than it would
+            be for a treadmill bought from a local dealer. Here is what Yesoul publishes.
+          </p>
+          <ul>
+            <li><strong>Channels:</strong> a help centre with a ticket form, email at support@yesoulfitness.com,
+            and live chat on the store. There is no phone number on the policy pages we read.</li>
+            <li><strong>Hours:</strong> Yesoul’s app page says support is available Monday to Friday, with an
+            "average answer time" of 24 hours.</li>
+            <li><strong>Process:</strong> every warranty claim starts with a technical diagnosis. You supply the
+            order number, serial number, proof of purchase, a description and photos or video if asked, and a
+            Yesoul technician decides on the remedy.</li>
+          </ul>
+          <p>
+            A 24-hour average on weekdays is reasonable for an online brand, though it means a fault that
+            appears on a Friday evening will wait for Monday. We have no data on how long claims take to
+            resolve in practice, and we have not seen enough independent owner accounts to say.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Spare parts you can buy</h3>
+          <p>
+            One encouraging sign is that Yesoul sells replacement parts for its machines on its own store,
+            listed as customer-paid after-sales items, and its warranty covers those parts for 12 months. A brand
+            that stocks small parts makes an out-of-warranty fix possible instead of leaving the machine stranded.
+            These are the T3S Plus parts we found on 8 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Part (Yesoul store)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Stock on 8 Dec 2026</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T3/T3S Plus motor upper cover assembly (with lower cover)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$25.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T3S Plus side trim (left or right)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$30.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Right rear protective corner (T3 / T3S Plus)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$15.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In stock</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Safety key assembly for T3S Plus</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$10.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sold out</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T3S Plus power cord (US)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$10.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sold out</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The list is short and covers trim and small items rather than motors, belts or control boards for
+            the treadmills; those would come through a warranty ticket. Two of the five were sold out on the
+            day. It is a start rather than a full parts catalogue, but it is more than many budget treadmill
+            sellers on Amazon offer. If your Yesoul has a fault now, our <a href="/yesoul-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Yesoul treadmill troubleshooting</a> guide covers the common problems and what to try before opening a ticket.
+          </p>
+        </div>
+
+        <div id="membership" class="scroll-mt-24">
+          <h2>Does Yesoul Charge a Membership Fee?</h2>
+<p>
+            <strong>You do not need a paid membership to use a Yesoul treadmill or its screen.</strong> That is
+            one of the clearest things in Yesoul’s favour, and the reason it turns up in searches for <a href="/best-peloton-alternatives/" class="text-[#0F62FE] font-medium">Peloton alternatives</a>.
+            How it works depends on the model.
+          </p>
+          <ul>
+            <li><strong>T3S Plus and T5 Plus:</strong> the screen mirrors your phone by cable. Yesoul says it
+            does not charge for mirroring, does not impose a time limit and does not require a paid Yesoul
+            membership. You need a free Yesoul Fitness account for setup.</li>
+            <li><strong>T5 Max and T5 Ultra:</strong> the touchscreen runs streaming apps itself, with wireless
+            mirroring and AirPlay; Yesoul names Netflix, Prime Video, Disney+, HBO Max and Spotify among them.</li>
+            <li><strong>Heart-rate features:</strong> the T5’s ZoneSync speed adjustment works with the Yesoul
+            chest strap, Apple Watch or supported Garmin, Polar, Wahoo, COROS and WHOOP devices.</li>
+          </ul>
+          <p>
+            Two limits are worth knowing. Wired mirroring does not work with iPhone Air, iPhone 16e or iPhone
+            17e, or with Android phones that lack DisplayPort video output, so check your phone before you buy.
+            And third-party services such as Peloton, Zwift, Kinomap or Netflix "may require accounts, compatible
+            devices or paid access" in Yesoul’s words: the screen is free, the apps you put on it may not be.
+            Yesoul also notes that mirroring does not let a third-party app control the treadmill’s speed and
+            incline.
+          </p>
+          <p>
+            Searches for the Yesoul membership fee are common, so we looked for a price. Neither the Yesoul app
+            page nor the product pages we read on 8 December 2026 listed a price for a paid Yesoul membership,
+            and Consumer Reports’ public spec table for the T3S Plus answers "Paid subscription required" with
+            "No". If a paid tier exists for Yesoul’s own guided classes, it is optional. Compare that with the
+            brands whose screens are built around a subscription; our analysis of <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">whether iFIT is worth it</a> shows what that model costs over a few years.
+          </p>
+        </div>
+
+        <div id="specs-value" class="scroll-mt-24">
+          <h2>Are Yesoul Treadmills Good Value for the Specs?</h2>
+<p>
+            A brand is only as good as the machine at the price you pay. The table lists every Yesoul treadmill
+            and walking pad on the US store on 8 December 2026 with the figures Yesoul publishes. Yesoul shows a
+            higher "regular" price beside almost everything; we give the price you would pay, with the stated
+            price in brackets.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Key figures (Yesoul)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price, 8 Dec 2026</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Warranty</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T3S Plus</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">45.3 x 17.7 in. belt, 0.62–8.7 mph, 0–10% incline, 3.0 HP peak, 300 lb, 21.5 in. screen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.99 ($1,199.99); also $799.99 on Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 months</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5 Plus</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in. deck, 0.5–12.4 mph, up to 30% incline, 2.0 HP continuous / 4.5 HP peak, 350 lb, wired mirroring</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,399.99 ($1,899.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 yr frame, 3 yr motor, 1 yr parts and labour</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5 Max</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">As T5 Plus, plus touchscreen with built-in streaming and a camera with privacy shutter</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,599.99 ($2,099.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">As T5 Plus</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T5 Ultra</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">As T5 Max, plus -3% decline and an adjustable fan</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,799.99 ($2,299.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">As T5 Plus</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">W2 walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99 ($499.99)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 months</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T3S Pro and T3S</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Older compact models</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599.99 and $449.99, both sold out</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 months</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Where Yesoul is strong</h3>
+          <p>
+            The T5 series is where the brand looks best on paper. A 30% incline is far beyond the 12 to 15% most
+            home treadmills reach, the 20 by 60-inch deck is full running size, the 350 lb rating is generous,
+            and a published continuous motor figure is something many budget brands never give. On the T3S Plus,
+            the strength is the 21.5-inch screen that works with whatever is on your phone, at a price where most
+            treadmills have a small LCD.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Where to be careful</h3>
+          <p>
+            The T3S Plus is a walking and jogging machine. A 45.3-inch belt is short for running at pace, as our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">belt size guide</a> explains,
+            and 8.7 mph caps intervals. Its motor is rated only as 3.0 HP peak. Consumer Reports’ public spec
+            table for the same model lists different figures from Yesoul’s: a 12% maximum incline against
+            Yesoul’s 10%, a 1.25 hp motor, a 45 by 17.75-inch belt and a 128.5 lb weight. CR does not explain on
+            the public page how it arrives at those, and the motor figure may be measured on a different basis
+            from Yesoul’s peak rating, but the gap is a reason to read Yesoul’s own spec table rather than the
+            marketing headline. Our <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a> explains why peak and continuous ratings are not comparable.
+          </p>
+          <p>
+            The "regular" prices are the other thing to discount. The T3S Plus has carried a stated $1,199.99
+            while selling at $799.99, and Consumer Reports’ page showed it "from $699.99". Judge a Yesoul
+            against what comparable machines sell for, not against the crossed-out figure.
+          </p>
+        </div>
+
+        <div id="recalls-safety" class="scroll-mt-24">
+          <h2>Has Yesoul Had a Recall? What the CPSC Database Shows</h2>
+<p>
+            <strong>No. We searched the US Consumer Product Safety Commission’s recall database for "Yesoul" by
+            product name, recall title, manufacturer and description on 8 December 2026 and found no recall of
+            any Yesoul product.</strong> To make sure the search was working, we ran the same query for Peloton,
+            and it returned the 2021 Tread and Tread+ recalls and the later bike recalls, as expected.
+          </p>
+          <p>
+            For context, the treadmill recalls in the same database in recent years involve other brands:
+            Nautilus in June 2022, Horizon Fitness in October 2022, and Johnson Health Tech’s Matrix commercial
+            treadmills, a recall that was expanded in April 2024 and again in January 2026 to take in Matrix
+            retail and Vision treadmills. A clean record does not prove a product is safe, and a newer brand has
+            had less time to build a record either way, but it does mean there is no known safety action to
+            check before buying a Yesoul.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Safety points specific to Yesoul’s machines</h3>
+          <ul>
+            <li>The T5’s 30% incline raises the back of the deck well off the floor and makes the belt pull
+            harder against a stumble. Keep the area behind it clear and use the safety key every session.</li>
+            <li>The T5 Ultra’s -3% decline changes your footing; start slowly.</li>
+            <li>The T5 Max and Ultra have a camera; Yesoul fits a physical privacy shutter, so close it when you
+            are not training.</li>
+            <li>The warranty excludes damage from improper assembly. If you assemble a T5 yourself, follow the
+            video and check every bolt.</li>
+          </ul>
+          <p>
+            Our <a href="/treadmill-safety-tips/" class="text-[#0F62FE] font-medium">treadmill safety guide</a> covers children, pets and the rear roller. If you have a heart condition, joint problem or other
+            health concern, talk to your doctor before starting steep incline training.
+          </p>
+        </div>
+
+        <div id="reviews" class="scroll-mt-24">
+          <h2>Yesoul Treadmill Reviews: What Consumer Reports Shows</h2>
+<p>
+            Many people searching "is Yesoul a good brand" are really asking what Consumer Reports and other
+            reviewers say. Here is what is publicly visible, as read on 8 December 2026.
+          </p>
+          <ul>
+            <li><strong>Consumer Reports:</strong> CR has a review page for the Yesoul T3S Plus, filed under
+            budget folding treadmills. The page says the Overall Score is "derived from our expert lab test
+            results" and lists five scored areas: ergonomics, construction, ease of use, exercise range and user
+            safety. The scores themselves are for members only, and we have not seen them. CR’s site search
+            for "yesoul" returned only the T3S Plus, so we found no CR page for any T5 model.</li>
+            <li><strong>CR’s public spec table</strong> for the T3S Plus lists a 1-year labour and parts
+            warranty, no fan, no preset programs, no heart-rate programs, quick speed and incline controls and
+            "Paid subscription required: No".</li>
+            <li><strong>Yesoul’s own reviews:</strong> the T3S Plus page showed 13,124 reviews and the T5 Plus
+            page 426. Yesoul collects and displays those itself, so we do not treat them as independent, and we
+            do not quote them.</li>
+          </ul>
+          <p>
+            If you have a Consumer Reports membership, its T3S Plus page is the most independent evidence on
+            any Yesoul treadmill, because it comes from lab testing rather than a sponsored unit or the maker’s
+            own review widget. For the T5, there is no equivalent yet. That is normal for a line launched in
+            June 2026, but it means the 30-day trial and the warranty are doing the job that independent reviews
+            would normally do. Our main <a href="/yesoul-treadmills/#reviews-consumer-reports" class="text-[#0F62FE] font-medium">Yesoul treadmill reviews</a> section lists the other coverage we found, including one hands-on T5 Max account from a creator
+            who was sent the machine.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Complaints and Reddit threads</h3>
+          <p>
+            People also search for "Yesoul reviews and complaints" and "Yesoul treadmill Reddit". We have not
+            built this page on forum posts, because a handful of threads cannot tell you how common a problem
+            is. What the published terms do tell you is where complaints are most likely to come from: running
+            on the T3S Plus’s short belt, a phone that will not mirror, paying a restocking fee to return a
+            machine that was simply the wrong choice, discovering after a year that the T3S Plus warranty has
+            ended, and finding that a third-party purchase is not covered. Each is avoidable before you order.
+          </p>
+        </div>
+
+        <div id="who-should-buy" class="scroll-mt-24">
+          <h2>Who Should Buy a Yesoul, and Who Should Not</h2>
+<p>
+            <strong>Yesoul is a good choice if</strong> you want a big screen without a subscription, you are
+            happy to order direct and keep the box through the trial, and you are buying the line that matches
+            how you train: the T3S Plus for walking and jogging, a T5 for steep incline walking or running.
+          </p>
+          <p>
+            <strong>Look elsewhere if</strong> you want a long warranty on a sub-$1,000 treadmill, you want to
+            buy from a local store with a showroom and in-person service, you will only buy through Amazon or a
+            big-box retailer, or you want a model with years of independent reviews and owner reports behind it.
+            In those cases, the established brands on our <a href="/best-treadmill-under-1000-reviews/" class="text-[#0F62FE] font-medium">best treadmills under $1,000</a> list or our <a href="/best-incline-trainers/" class="text-[#0F62FE] font-medium">best incline trainers</a> guide are the safer starting point.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A five-step check before you order</h3>
+          <ol>
+            <li>Decide between the T3S Plus and a T5 on belt length and speed, not screen size.</li>
+            <li>Check your phone against Yesoul’s mirroring list if you are buying a T3S Plus or T5 Plus.</li>
+            <li>Order from yesoulfitness.com so the limited warranty applies, and keep the order number.</li>
+            <li>Film the unboxing, keep every piece of packaging and note the serial number.</li>
+            <li>Use the machine properly in the trial window: 14 days on the T3S Plus, 30 days on the T5.</li>
+          </ol>
+          <p>
+            Do those five things and most of the ways a Yesoul purchase can go wrong are covered. To compare a
+            Yesoul with other screen treadmills on equal terms, see our <a href="/best-smart-treadmills/" class="text-[#0F62FE] font-medium">best smart treadmills</a> list
+            and our full <a href="/yesoul-t3s-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S Plus review</a>.
+          </p>
+        </div>
+
+        <div id="current-model" class="scroll-mt-24">
+          <h2>The Yesoul You Can Buy on Amazon</h2>
+<p>
+            The T5 Plus, Max and Ultra were not on Amazon when we searched on 8 December 2026; Yesoul sells them
+            through its own store. The T3S Plus is the one Yesoul treadmill on Amazon, at the same $799.99 as
+            Yesoul’s store. Remember the warranty point above: Yesoul’s limited warranty, as written, covers
+            purchases from yesoulfitness.com, so check with the seller who covers a unit bought on Amazon before
+            you choose it for convenience.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Where People Go Wrong When Judging Yesoul</h2>
+          <p>Most bad Yesoul experiences trace back to one of these four decisions, each of which is easy to get right before ordering.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Buying from a reseller to save time</h3>
+              <p>Yesoul’s limited warranty covers only purchases from yesoulfitness.com. A unit from a marketplace or reseller can leave you with only the retailer’s return window. Buy direct, or get the seller’s warranty terms in writing first.</p>
+            </li>
+            <li>
+              <h3>Judging the brand on the T3S Plus alone</h3>
+              <p>The T3S Plus and the T5 are different classes of machine with different warranties: 12 months against 5 years on the frame and 3 on the motor. Judge the line you are actually buying, on its own belt size, speed and terms.</p>
+            </li>
+            <li>
+              <h3>Throwing the packaging away in week one</h3>
+              <p>Every approved return, even for a fault, needs the original box and internal packaging. Keep it until the 14 or 30-day trial ends, and film the unboxing as Yesoul recommends.</p>
+            </li>
+            <li>
+              <h3>Treating the crossed-out price as the real one</h3>
+              <p>Yesoul shows a higher stated price beside almost everything, and the T3S Plus has sold for $799.99 against a stated $1,199.99. Compare the price you pay with similar machines, not with the reference figure.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Our verdict</h2>
+          <p>
+            <strong class="text-white">Yesoul is a good brand for the buyer who orders direct and picks the right
+          line:</strong> its terms are published in full, its screens need no subscription, it sells spare parts,
+          and there is no Yesoul recall on the CPSC database. The T5 carries a 5-year frame and 3-year motor
+          warranty; the T3S Plus gets 12 months.
+          </p>
+          <p>
+            The weaknesses are a warranty that excludes resellers, change-of-mind returns that always cost money
+          after 24 hours, and little independent long-term evidence, especially for the T5. Buy from Yesoul’s
+          store, use the trial properly, and read our full <a href="/yesoul-treadmills/" class="text-[#5AA9FF] font-bold no-underline">Yesoul treadmill review</a> to choose the model.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/yesoul-treadmills/">Yesoul Treadmill Review</a></li>
+            <li><a href="/yesoul-t5-plus-treadmill/">Yesoul T5 Plus Review</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Is Yesoul a good brand for treadmills?</h3></summary>
+            <p class="faq-a">
+              Yes, with conditions. Yesoul publishes clear warranty and return terms, forces no subscription and has no recall on the CPSC database. The T5 series has a 5-year frame and 3-year motor warranty, but the T3S Plus has 12 months, the warranty covers only direct purchases, and independent long-term evidence is thin.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What do Yesoul treadmill reviews on Consumer Reports say?</h3></summary>
+            <p class="faq-a">
+              Consumer Reports has lab-tested the Yesoul T3S Plus and lists it under budget folding treadmills, scoring ergonomics, construction, ease of use, exercise range and user safety. The scores are for members only. We found no Consumer Reports page for any T5 model on 8 December 2026.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Where are Yesoul treadmills made?</h3></summary>
+            <p class="faq-a">
+              Yesoul’s US website and the Amazon listing we read do not state the country of manufacture, and the site does not name a parent company or headquarters. US orders ship from a warehouse in the United States. Check the country-of-origin label on the box or ask Yesoul support if it matters to you.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does Yesoul have a membership fee?</h3></summary>
+            <p class="faq-a">
+              No membership is required. Yesoul says wired mirroring on the T3S Plus and T5 Plus is free and unlimited, and the T5 Max and Ultra run streaming apps on the screen. We found no price for a paid Yesoul membership on its US store on 8 December 2026; third-party apps you mirror may charge their own fees.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is the Yesoul warranty valid if I buy on Amazon?</h3></summary>
+            <p class="faq-a">
+              Not as Yesoul’s warranty is written. It applies only to products bought from yesoulfitness.com and excludes third-party marketplaces, resellers and second-hand units. You keep the retailer’s return terms and your statutory rights, but ask the seller who honours the warranty before buying anywhere else.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Has Yesoul had a treadmill recall?</h3></summary>
+            <p class="faq-a">
+              No. A search of the US Consumer Product Safety Commission’s recall database on 8 December 2026 found no recall of any Yesoul product. Recent treadmill recalls in that database involve other brands, including Nautilus, Horizon and Matrix.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Where is Yesoul USA?</h3></summary>
+            <p class="faq-a">
+              Yesoul does not publish a US office address on its store. It sells through yesoulfitness.com, ships US orders by FedEx or UPS from a US warehouse, and handles support by ticket, email at support@yesoulfitness.com and live chat, Monday to Friday. Return addresses are given only through a support ticket.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Brands">
+          <h2 class="section-title">More in Brands</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/brands/" class="btn-ghost">See all Brands</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Yesoul and Brand Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/yesoul-treadmills/" class="card">
+            <div class="c-kicker">Brand Review</div>
+            <div class="c-title">Yesoul Treadmill Review</div>
+            <p class="c-blurb">The T3S Plus and T5 series compared, with prices, offers and the reviews we found.</p>
+          </a>
+          <a href="/yesoul-t5-plus-treadmill/" class="card">
+            <div class="c-kicker">Model Review</div>
+            <div class="c-title">Yesoul T5 Plus Review</div>
+            <p class="c-blurb">The 30% incline T5 Plus in detail: deck, motor, mirroring and terms.</p>
+          </a>
+          <a href="/yesoul-t3s-plus-treadmill/" class="card">
+            <div class="c-kicker">Model Review</div>
+            <div class="c-title">Yesoul T3S Plus Review</div>
+            <p class="c-blurb">The folding big-screen Yesoul, and who it suits.</p>
+          </a>
+          <a href="/yesoul-treadmill-troubleshooting/" class="card">
+            <div class="c-kicker">Fix It</div>
+            <div class="c-title">Yesoul Treadmill Troubleshooting</div>
+            <p class="c-blurb">Common Yesoul faults and what to try before opening a ticket.</p>
+          </a>
+          <a href="/treadmill-warranty-guide/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Treadmill Warranty Guide</div>
+            <p class="c-blurb">How to compare frame, motor, parts and labour terms across brands.</p>
+          </a>
+          <a href="/is-proform-a-good-brand/" class="card">
+            <div class="c-kicker">Brand Question</div>
+            <div class="c-title">Is ProForm a Good Brand?</div>
+            <p class="c-blurb">The same brand question asked of a subscription-led rival.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
