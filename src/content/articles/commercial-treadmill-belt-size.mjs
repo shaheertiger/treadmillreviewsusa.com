@@ -534,6 +534,12 @@ export default {
   relatedHeading: 'Related Belt and Commercial Treadmill Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Commercial Grade Treadmills Without Membership',
+      blurb: 'The 3G Cardio Elite Runner X needs no membership: 400 lb rating, 22 x 62 in.',
+      url: '/best-commercial-treadmills-without-subscription/',
+    },
+    {
       kicker: 'Parent guide',
       title: 'Treadmill Belt Size Guide',
       blurb: 'Deck length and width by height and pace, for home buyers.',

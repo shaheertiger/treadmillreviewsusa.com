@@ -545,6 +545,12 @@ export default {
   relatedHeading: 'Related NordicTrack Guides',
   related: [
     {
+      kicker: 'Compare',
+      title: 'NordicTrack Treadmills Without iFIT: 9 Models, What Each Loses',
+      blurb: 'No current NordicTrack treadmill ships without iFIT, but all 9 on Amazon run with no paid plan.',
+      url: '/nordictrack-treadmills-without-ifit/',
+    },
+    {
       kicker: 'The Brand',
       title: 'NordicTrack Treadmills',
       blurb: 'How the brand, iFIT and its sister company fit together.',

@@ -678,6 +678,12 @@ export default {
   relatedHeading: 'Related Belt Size Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'Treadmill Belt Length for Height: Chart From 5\'0" to 6\'6"',
+      blurb: 'Treadmill belt length for height: walkers to 5\'10" need 50-55 in., joggers 55 in., runners 5\'10"-6\'2" 60 x 20 in., and over 6\'2" 60-62 x…',
+      url: '/treadmill-belt-length-for-height/',
+    },
+    {
       kicker: 'Picks',
       title: 'Best 20-Inch Wide Treadmills',
       blurb: 'The Horizon 7.0 AT is the best 20-inch wide treadmill: a 20 x 60 in.',

@@ -529,6 +529,12 @@ export default {
   relatedHeading: 'Related Incline Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'What Is 40% Incline on a Treadmill?',
+      blurb: 'A 40% treadmill incline is 21.8 degrees, not 40: 40 feet of rise per 100 feet, about 1,961 feet per mile walked.',
+      url: '/what-is-40-incline-on-a-treadmill/',
+    },
+    {
       kicker: 'Cost',
       title: 'How Much Does an Incline Treadmill Cost?',
       blurb: 'About $500 to $3,000, typical near $1,100 (Dec 2026).',

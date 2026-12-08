@@ -469,6 +469,12 @@ export default {
   relatedHeading: 'Related Price Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Commercial Grade Treadmills Without Membership',
+      blurb: 'The 3G Cardio Elite Runner X needs no membership: 400 lb rating, 22 x 62 in.',
+      url: '/best-commercial-treadmills-without-subscription/',
+    },
+    {
       kicker: 'Cost',
       title: 'How Much Does a Heavy Duty Treadmill Cost?',
       blurb: '$250 to $4,250 by capacity tier (Dec 2026).',

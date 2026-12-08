@@ -398,7 +398,9 @@ export default {
             lose more without iFIT than an expensive one; it simply has less screen sitting idle.
             Our <a href="/best-nordictrack-treadmills/" class="text-[#0F62FE] font-medium">NordicTrack range guide</a>
             makes the same point and ranks the seven on the things that do not depend on a
-            membership: deck, incline, motor warranty and price.
+            membership: deck, incline, motor warranty and price. For a model-by-model table of
+            which plan each Amazon listing names and what each one loses with no plan, see our guide to
+            <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium">NordicTrack treadmills without iFIT</a>.
           </p>
           <p>
             <strong>What does differ by model is the hardware you keep.</strong> A T Series
@@ -589,6 +591,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Compare',
+      title: 'NordicTrack Treadmills Without iFIT: 9 Models, What Each Loses',
+      blurb: 'No current NordicTrack treadmill ships without iFIT, but all 9 on Amazon run with no paid plan.',
+      url: '/nordictrack-treadmills-without-ifit/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Smart Treadmills',

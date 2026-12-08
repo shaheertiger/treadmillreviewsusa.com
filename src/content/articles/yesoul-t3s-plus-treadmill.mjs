@@ -587,6 +587,12 @@ export default {
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
     {
+      kicker: 'Review',
+      title: 'Is Yesoul a Good Brand?',
+      blurb: 'Yes, if you buy direct: the T5 has a 5-year frame warranty, no Yesoul recall is on the CPSC list and no subscription is forced.',
+      url: '/is-yesoul-a-good-brand/',
+    },
+    {
       kicker: 'Brand',
       title: 'Yesoul Treadmill Review',
       blurb: 'The whole Yesoul range, from the T3S Plus to the T5 Ultra, with trials and warranty.',

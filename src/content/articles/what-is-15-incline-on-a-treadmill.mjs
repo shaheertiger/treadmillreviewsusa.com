@@ -599,6 +599,12 @@ export default {
   relatedHeading: 'Related Incline Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'What Is 40% Incline on a Treadmill?',
+      blurb: 'A 40% treadmill incline is 21.8 degrees, not 40: 40 feet of rise per 100 feet, about 1,961 feet per mile walked.',
+      url: '/what-is-40-incline-on-a-treadmill/',
+    },
+    {
       kicker: 'Reference',
       title: 'Treadmill Incline: Percent vs Degrees',
       blurb: 'The conversion maths and chart from 1% to 40%, and why consoles use percent.',
