@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'AssaultRunner Pro',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-14',
-  modified: '2026-12-02',
+  modified: '2026-12-08',
   socialProof: '1.9k',
   h1: ['AssaultRunner Pro', 'Treadmill Review'],
   standfirst:

@@ -216,8 +216,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-07',
+  modified: '2026-12-08',
   h1: ['Average Treadmill Belt Size', `The Median of ${N} Current Models`],
   standfirst: `Across ${N} treadmills and walking pads on sale on 7 December 2026, the median belt is ${fmt(ALL_W)} inches wide and ${fmt(ALL_L)} inches long (${cm(ALL_W)} x ${cm(ALL_L)} cm). That single number hides two different markets: walking pads cluster around ${fmt(P.mw)} x ${fmt(P.ml)} inches, while mid-range and better treadmills sit at 20 to 22 by 55 to 60 inches.`,
   ctas: [

@@ -7,9 +7,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.4k',
   h1: ['Incline Trainer vs', 'Treadmill'],
   standfirst:
@@ -41,7 +41,7 @@ export default {
             15% on most standard treadmills, and most also decline a few percent for downhill work. In
             exchange you pay a substantial price premium, accept a heavy machine that rarely folds,
             and need more ceiling height than a normal treadmill, because the front of the deck lifts
-            a long way at full grade. The <a href="/nordictrack-x9i-incline-trainer-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack X9i</a> is the value example, with the same -6% to 40% range as the <a href="/nordictrack-x22i-incline-trainer-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>X22i</a> and a smaller screen.
+            a long way at full grade. The <a href="/nordictrack-x9i-incline-trainer-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack X9i</a> is the value example, with the same -6% to 40% range as the <a href="/nordictrack-x22i-incline-trainer-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>X22i</a> and a smaller screen. For what that top grade means in degrees and effort, see <a href="/what-is-40-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 40% incline on a treadmill is</a>.
           </p>
           <p>
             Many incline trainers will also let you run, so it is not either-or for a runner who

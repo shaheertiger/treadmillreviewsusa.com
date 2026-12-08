@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.8k',
   h1: ['Is ProForm', 'a Good Brand?'],
   standfirst:

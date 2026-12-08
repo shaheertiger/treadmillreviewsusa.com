@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.4k',
   h1: ['Landice Treadmills:', 'Models, Warranty and Where to Buy'],
   standfirst:

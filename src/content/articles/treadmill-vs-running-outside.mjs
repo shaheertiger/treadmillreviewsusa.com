@@ -6,9 +6,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '2.6k',
   h1: ['Treadmill vs.', 'Running Outside'],
   standfirst:
@@ -184,7 +184,7 @@ export default {
             Deck size plays a part. On a short or narrow belt, people instinctively shorten their
             stride to stay safely within it, and taller runners feel this most. A deck long
             enough for your running stride — typically 60 inches for running, less for walking —
-            removes that constraint.
+            removes that constraint. Our chart of <a href="/treadmill-belt-length-for-height/" class="text-[#0F62FE] font-medium">belt length by height</a> shows which length fits your stride.
           </p>
           <p>
             Looking straight ahead rather than down, keeping off the handrails and running near

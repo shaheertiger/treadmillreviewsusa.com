@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-11-06',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '1.8k',
   h1: ['The Best', 'Incline Trainers'],
   standfirst:
@@ -107,7 +107,7 @@ export default {
             trainer, as opposed to an incline treadmill, with one exception: where the commercial
             machine we would have listed is not sold on Amazon, we show the nearest Amazon alternative
             and say how far short of 30% it falls. Every pick had to be sold on Amazon US, with a
-            price, on 6 November 2026. The <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul T5 series</a>, from $1,399.99 with a 30% incline on a 60-inch deck, is a newer machine that reaches the same line.
+            price, on 6 November 2026. The <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul T5 series</a>, from $1,399.99 with a 30% incline on a 60-inch deck, is a newer machine that reaches the same line. If Yesoul is new to you, our guide to <a href="/is-yesoul-a-good-brand/" class="text-[#0F62FE] font-medium">whether Yesoul is a good brand</a> covers the company behind it.
           </p>
           <p>
             We weighed incline range first, then whether the incline is powered, then the speed the

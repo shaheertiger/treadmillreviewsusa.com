@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   socialProof: '2.1k',
   h1: ['How Much Does a', 'NordicTrack Treadmill Cost?'],
   standfirst: `Most NordicTrack treadmills sell for $1,599 to $2,999 this Black Friday, against list prices of $1,999 to $4,299, and the touchscreen models add an iFIT Pro membership at $39 a month or $396 a year. Here is every current model, the real three- and five-year cost, and where each is cheapest.`,
@@ -209,7 +209,7 @@ export default {
             a sale price is better value than the 2450; if fast running is, the 2450's 14 mph top
             speed matters more than 40% incline. Note too that the X machines are heavy, tall when
             inclined and need ceiling clearance at the top of the grade, which is worth measuring
-            before you pay for one.
+            before you pay for one. Our guide to <a href="/what-is-40-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 40% incline on a treadmill means</a> puts the X Series grade in context.
           </p>`,
     },
     {

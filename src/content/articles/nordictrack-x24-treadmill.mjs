@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'NordicTrack X24 Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-11-05',
-  modified: '2026-12-03',
+  modified: '2026-12-08',
   socialProof: '1.9k',
   h1: ['NordicTrack X24', 'Treadmill Review'],
   standfirst:
@@ -87,7 +87,7 @@ export default {
             sale, and it is a very good machine for one kind of training: hard walking and hiking at
             grades no ordinary treadmill reaches.</strong> A -6% to 40% range, a 4.25 CHP motor, a
             400 lb rating and a 24-inch screen running iFIT are a strong combination, and both
-            independent reviews we read describe it as stable and solid at steep grades.
+            independent reviews we read describe it as stable and solid at steep grades. If you are wondering how steep the top setting really is, our guide to <a href="/what-is-40-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">40% incline on a treadmill</a> explains it.
           </p>
           <p>
             Three things temper that. The X24 is not a faster treadmill than a good running machine:

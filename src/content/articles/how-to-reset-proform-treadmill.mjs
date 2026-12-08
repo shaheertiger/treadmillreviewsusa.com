@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 8, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-08',
   h1: ['How to Reset a', 'ProForm Treadmill'],
   standfirst:
     'On a current ProForm, the "reset button" is the power switch on the frame beside the power cord: it has an off position and a reset position, and it pops out when it trips. Wait five minutes, press it back in, and most dead machines come back. Here is every ProForm reset the manuals actually describe, in the order to try them.',
