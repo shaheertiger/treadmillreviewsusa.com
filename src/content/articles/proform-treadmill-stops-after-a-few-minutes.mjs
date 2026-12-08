@@ -205,7 +205,7 @@ export default {
             the manuals warn that failing to use a properly functioning surge suppressor could damage the
             treadmill&rsquo;s control system, and that if the control system is damaged, the walking belt may
             slow, accelerate or stop unexpectedly. In other words, ProForm names a missing suppressor as a
-            cause of exactly the symptom on this page.
+            cause of exactly the symptom on this page. If the belt slows rather than stops, see our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm that won’t speed up</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

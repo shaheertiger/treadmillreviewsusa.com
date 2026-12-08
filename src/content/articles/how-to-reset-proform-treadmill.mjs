@@ -70,7 +70,7 @@ export default {
       html: `          <p>
             "Reset" means four different things on a ProForm, and they fix different problems. Doing
             the wrong one wastes time; doing the biggest one first (a factory reset) can cost you your
-            saved settings for no reason. Work down this table from the top.
+            saved settings for no reason. Work down this table from the top. If the real problem is a belt that will not go faster, our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a> is the better starting point.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

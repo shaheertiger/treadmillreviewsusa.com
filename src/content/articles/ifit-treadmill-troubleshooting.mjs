@@ -386,7 +386,7 @@ export default {
             In the same Personalized Training settings you can set a <strong>Max Treadmill Speed</strong>.
             iFIT says automatic adjustments stay within that limit while SmartAdjust or ActivePulse is on, so
             a trainer who calls for a faster pace will not get it. Raise or clear the limit if that is the
-            problem; you can still override by hand.
+            problem; you can still override by hand. On a ProForm, our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a> sets this limit alongside the hardware causes.
           </p>
           <h3 class="${h3}">4. ActivePulse is following your heart rate</h3>
           <p>

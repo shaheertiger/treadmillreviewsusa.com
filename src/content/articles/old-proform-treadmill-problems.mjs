@@ -253,7 +253,7 @@ export default {
             speed or distance, and many treadmill controllers shut the belt down when they see no speed
             signal, which is the general mechanism our
             <a href="/treadmill-speed-sensor/" class="text-[#0F62FE] font-medium">treadmill speed sensor</a>
-            guide explains.
+            guide explains. For speed problems on a current ProForm, our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a> goes through the checks in order.
           </p>
           <p>The XP 550s manual&rsquo;s procedure, which the 540s and Crosswalk 400e manuals repeat:</p>
           <ol>

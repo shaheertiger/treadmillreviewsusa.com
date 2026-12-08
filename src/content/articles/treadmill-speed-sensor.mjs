@@ -38,7 +38,7 @@ export default {
             classic symptoms are a belt that starts, runs for a few seconds and then stops with a
             speed-related error; a console that shows zero speed while the belt is plainly
             moving; or a belt that surges, hesitates or hunts between speeds without being
-            asked.
+            asked. If yours is a ProForm, our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a> lists the brand’s own checks.
           </p>
           <p>
             The causes, in rough order of likelihood, are: the <strong>magnet on the roller pulley

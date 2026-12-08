@@ -456,7 +456,7 @@ export default {
             then stops a few minutes into a run, read the parent
             <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm troubleshooting</a>
             guide&rsquo;s section on stopping before assuming the board: friction and the speed sensor are more
-            common causes.
+            common causes. If the symptom is a belt that will not go faster, start with our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a>.
           </p>`,
     },
     {

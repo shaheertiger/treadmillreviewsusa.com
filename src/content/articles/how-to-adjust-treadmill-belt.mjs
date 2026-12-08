@@ -383,7 +383,7 @@ export default {
             <a href="/treadmill-belt-slows-down-when-i-step-on-it/" class="text-[#0F62FE] font-medium">belt that slows down when you step on it</a>
             separates the two, and the
             <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">belt slipping guide</a>
-            covers the full symptom set.
+            covers the full symptom set. On a ProForm, belt tension is one of the checks in our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a>.
           </p>`,
     },
     {
