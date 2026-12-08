@@ -18,8 +18,9 @@ The daily run writes these six. Each engine's picks come from the page types tha
 
 - **PICK** `what-is-40-incline-on-a-treadmill`: health/fitness question, supports /treadmill-incline-percent-vs-degrees/ (SUPPORT.md)
 - **PICK** `is-yesoul-a-good-brand`: brand question, supports /yesoul-treadmills/ ("yesoul treadmill reviews consumer reports" 5 imp / 2 clk)
-- **PICK** `lifesmart-60ts-proflex-treadmill`: model page, supports /lifesmart-treadmills/ ("lifesmart 60ts proflex treadmill" 9 imp + variants)
+- **PICK** `proform-treadmill-wont-speed-up`: fix, supports /proform-treadmill-troubleshooting/ ("pro-form treadmill won't speed up why?", "proform treadmill runs then stops")
 - SKIP `who-makes-livestrong-treadmills`: /livestrong-treadmill/ already answers who made them and whether they're still sold
+- SKIP `lifesmart-60ts-proflex-treadmill`: no fetchable source confirmed the model's specs (Amazon had no listing, the maker site was unreachable, Costco returned 429); re-queue
 
 **DuckDuckGo** (322 visitors, 2026-12-01 to 2026-12-08; top types: brand 1.95x, roundup: treadmills & pads 1.48x, fix 1.23x, deals 1.20x)
 
