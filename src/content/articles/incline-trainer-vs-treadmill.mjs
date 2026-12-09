@@ -122,7 +122,7 @@ export default {
             15% for long periods and want more, your only option on a standard machine is to add speed,
             which turns a steep walk into a run. That is precisely the point at which an incline
             trainer starts to earn its price. The ceiling also matters if you are training for a
-            specific steep event and want to rehearse the actual grades.
+            specific steep event and want to rehearse the actual grades. If a grade around 30% is the target, see our picks of the <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best treadmills with a 30% incline</a>.
           </p>`,
     },
     {

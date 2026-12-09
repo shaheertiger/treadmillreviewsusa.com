@@ -174,7 +174,7 @@ export default {
       html: `          <p>
             Anything steeper than 15% is a high-incline treadmill, and the market has split in two. At the bottom are
             manual walking treadmills that prop the deck up to a fixed angle; at the top are powered machines that change
-            grade under you during a workout. Little sits in between.
+            grade under you during a workout. Little sits in between. Our picks of the <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a> cover both kinds of machine.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[700px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Machine</th><th class="${th}">Incline</th><th class="${th}">Price</th><th class="${th}">Key figures stated by the seller</th></tr></thead>

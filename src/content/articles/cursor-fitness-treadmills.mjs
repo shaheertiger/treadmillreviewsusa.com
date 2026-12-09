@@ -397,7 +397,7 @@ export default {
             <a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium">treadmills with the highest incline</a>
             described it that way. On 27 November the same listing said 32%, with five steps of 0, 8, 16, 24 and 32%, and
             the deck still 15 inches high at the top. Listings change; the figure that counts is the one on the page
-            when you order.
+            when you order. Our list of the <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a> puts the steep walker alongside powered alternatives.
           </p>`,
     },
     {

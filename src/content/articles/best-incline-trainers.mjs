@@ -204,7 +204,7 @@ export default {
             <strong>Degrees</strong> is the angle of the deck, which is always a smaller number: 15% is
             about 8.5 degrees, 30% about 16.7 degrees, 40% about 21.8 degrees and 45% about 24.2
             degrees. <strong>Levels</strong> are the maker's own steps, and they tell you nothing about
-            the actual grade unless the listing also gives a percentage.
+            the actual grade unless the listing also gives a percentage. For machines that sit between a standard treadmill and a full incline trainer, our roundup of the <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a> compares them grade by grade.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[420px] w-full text-sm border-collapse">
             <thead>

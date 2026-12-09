@@ -266,7 +266,7 @@ export default {
           <p>
             Up to 20% the shortcut is good to about a tenth of a degree, which is finer than any
             treadmill display. On an incline trainer at 30 to 40% it reads 0.4 to 1.1 degrees too high,
-            so use arctan there.
+            so use arctan there. To see which machines actually reach that range, read our guide to the <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a>.
           </p>
           <h3>Worked example: a hill you want to copy</h3>
           <p>

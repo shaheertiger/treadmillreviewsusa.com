@@ -269,7 +269,7 @@ export default {
             is a treadmill whose deck rises much higher than the usual 15%. Freemotion's two reach 30%, and
             both decline to -3%, according to TreadmillReviewGuru and Garage Gym Reviews. Steep walking raises
             heart rate quickly with far less impact than running, which is why incline trainers are popular
-            with walkers, hikers training for mountains and people who cannot run.
+            with walkers, hikers training for mountains and people who cannot run. For how the i11.9 compares with other steep machines, see our <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a> guide.
           </p>
           <p>
             The i22.9 is the flagship, with a 22-inch iFIT touchscreen and, according to TreadmillReviewGuru, a
