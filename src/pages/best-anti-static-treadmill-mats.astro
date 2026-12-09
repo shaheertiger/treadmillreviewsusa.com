@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "Static",
     category: "Best Anti-Static Mat for a Treadmill Overall",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=Static%20Care%20Anti-Fatigue%20ESD%20Floor%20Mat%202x3+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B08DL58N4H?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/414RfpExHsL._SL500_.jpg","width":500,"height":375},
     reviewUrl: null,
     priceRange: "About $60 (Amazon, 9 Dec 2026)",
     priceBounds: {"low":60,"high":60},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "NoTrax",
     category: "Best Budget Anti-Static Mat",
     badge: "Best Budget",
-    amazonUrl: "https://www.amazon.com/s?k=NoTrax%20825%20Cushion%20Stat%20Anti-Static%20Mat%202x3+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B00OCTXADY?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41pDosKQkSL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $35 (Amazon, 9 Dec 2026)",
     priceBounds: {"low":35,"high":35},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "Drydiet",
     category: "Best Cushioned Anti-Static Mat",
     badge: "Most Cushion",
-    amazonUrl: "https://www.amazon.com/s?k=Drydiet%20ESD%20Anti%20Fatigue%20Mat%20with%20Ground%20Wire%202x3+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FK4DM3Q1?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41oUj53xLML._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $60 (Amazon, 9 Dec 2026)",
     priceBounds: {"low":60,"high":60},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "BROAD",
     category: "Best Larger Anti-Static Mat",
     badge: "Bigger Step-Off Area",
-    amazonUrl: "https://www.amazon.com/s?k=BROAD%20I%20HOME%20ESD%20Anti-Fatigue%20Conductive%20Mat%203x5+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B09PYV7CJB?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/51EdISd-gLL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $147 (Amazon, 9 Dec 2026)",
     priceBounds: {"low":147,"high":147},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "Groundhug",
     category: "Best Large-Area Anti-Static Mat",
     badge: "Largest Coverage",
-    amazonUrl: "https://www.amazon.com/s?k=Groundhug%20ESD%20Anti%20Static%20Floor%20Mat%204x6+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0F2JBP45H?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41V1SxswoXL._SL500_.jpg","width":431,"height":500},
     reviewUrl: null,
     priceRange: "About $210 (Amazon, 9 Dec 2026)",
     priceBounds: {"low":210,"high":210},
@@ -148,9 +148,9 @@ const PRODUCTS = [
     brand: "Static",
     category: "Best Add-On for Running Shoes",
     badge: "Essential Add-On",
-    amazonUrl: "https://www.amazon.com/s?k=Static%20Care%20ESD%20Heel%20Grounder+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0849ZDS2K?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/311sB3MKoaL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $8 (Amazon, 9 Dec 2026)",
     priceBounds: {"low":8,"high":8},
@@ -174,9 +174,9 @@ const PRODUCTS = [
     brand: "Alphastat",
     category: "Best Grounding Kit for a Mat Without a Cord",
     badge: "Grounding Kit",
-    amazonUrl: "https://www.amazon.com/s?k=Alphastat%20Floor%20Mat%20Grounding%20Kit+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B089NZ48MQ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41RI3lph1XL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $12 (Amazon, 9 Dec 2026)",
     priceBounds: {"low":12,"high":12},
@@ -367,6 +367,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <p class="ed-disclosure">
         We may earn a commission when you buy through the links below. It costs you nothing and never decides a ranking. <a href="/editorial-standards/">How we review.</a>
       </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#static-care-esd-floor-mat"><img src="https://m.media-amazon.com/images/I/414RfpExHsL._SL500_.jpg" alt="Static Care Anti-Fatigue ESD Floor Mat 2x3" width="500" height="375" decoding="async" /></a>
+          <a href="#notrax-825-cushion-stat"><img src="https://m.media-amazon.com/images/I/41pDosKQkSL._SL500_.jpg" alt="NoTrax 825 Cushion Stat Anti-Static Mat 2x3" width="500" height="500" decoding="async" /></a>
+          <a href="#drydiet-esd-anti-fatigue"><img src="https://m.media-amazon.com/images/I/41oUj53xLML._SL500_.jpg" alt="Drydiet ESD Anti Fatigue Mat with Ground Wire 2x3" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>Static Care Anti-Fatigue ESD Floor Mat 2x3 · NoTrax 825 Cushion Stat Anti-Static Mat 2x3 · Drydiet ESD Anti Fatigue Mat with Ground Wire 2x3</figcaption>
+      </figure>
 
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">
