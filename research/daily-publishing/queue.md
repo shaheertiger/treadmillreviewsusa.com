@@ -121,7 +121,7 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 - [x] 2026-12-02 · `treadmill-console-replacement-cost`
 - [x] 2026-12-04 · `matrix-treadmill-troubleshooting`
 - [x] 2026-12-03 · `treadmill-incline-motor-replacement-cost`
-- [ ] `tempo-treadmill-troubleshooting` — Tempo Treadmill Troubleshooting: Won't Start, Belt and Console — /problems/ — link /horizon-treadmill-troubleshooting/ (Bing "tempo model 620 t treadmill turns on but wont start" 2 imp/1 click; Tempo Fitness is a Johnson Health Tech brand like Horizon; skip if no Tempo owner's manual can be found)
+- [ ] `tempo-treadmill-troubleshooting` — Tempo Treadmill Troubleshooting: Won't Start, Belt and Console — /problems/ — link /horizon-treadmill-troubleshooting/ (Bing "tempo model 620 t treadmill turns on but wont start" 2 imp/1 click; Tempo Fitness is a Johnson Health Tech brand like Horizon; skip if no Tempo owner's manual can be found) [9 Dec: skipped again, Horizon help centre has no Tempo articles and tempofitness.com redirects to a 403]
 - [x] 2026-12-03 · `how-much-does-a-heavy-duty-treadmill-cost`
 - [x] 2026-12-04 · `how-much-does-a-goplus-treadmill-cost`
 
