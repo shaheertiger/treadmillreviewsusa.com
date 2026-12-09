@@ -44,7 +44,7 @@ export default {
             <li><strong>Best budget mat:</strong> NoTrax 825 Cushion Stat, 2 x 3 ft, $35.29, 3/8-inch PVC sponge, ANSI/ESD S20.20 stated; the listing does not say a ground cord is included, so add the $11.99 Alphastat Floor Mat Grounding Kit.</li>
             <li><strong>Thickest cushion:</strong> Drydiet ESD Anti Fatigue Mat with Ground Wire, 2 x 3 ft, $59.99, 3/4 inch thick, 15-foot cord included.</li>
             <li><strong>Largest coverage:</strong> Groundhug ESD Anti Static Floor Mat, 4 x 6 ft, $210.00, thin dual-layer rubber with a grounding cable.</li>
-            <li><strong>The part most people miss:</strong> a heel grounder such as the Static Care ESD Heel Grounder ($8.34), because several of these listings say the mat needs conductive footwear or heel straps to work, and running shoes are insulators.</li>
+            <li><strong>The part most people miss:</strong> a heel grounder such as the Static Care ESD Heel Grounder ($8.34), because several of these listings say the mat needs conductive footwear or heel straps to work, and <a href="/best-running-shoes-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>running shoes</a> are insulators.</li>
           </ul>
           <p>
             A mat is one of three fixes, not the whole answer. Dry winter air and an ungrounded outlet cause most
@@ -114,7 +114,7 @@ export default {
             An ordinary rubber or PVC equipment mat does a real job, and treadmill makers recommend one: it puts a
             barrier between the machine and synthetic carpet, which removes one source of charge. Our guide on
             <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a>
-            quotes SOLE and Landice on exactly that. What it cannot do is drain the charge that is already on you.
+            quotes SOLE and <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Landice</a> on exactly that. What it cannot do is drain the charge that is already on you.
             The ESD Association's Part 3 is blunt about insulators: they "cannot lose their electrostatic charge by
             connection to ground." Plugging a ground wire into a rubber mat would achieve nothing.
           </p>

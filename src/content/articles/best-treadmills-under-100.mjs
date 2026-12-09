@@ -45,7 +45,7 @@ export default {
           <ul>
             <li><strong>Best overall:</strong> Viamotion Walking Pad with Incline and Handle Bar, $99.99: a folding handle, a stated "4-degree" incline, 0.6 to 3.8 mph and a one-year motor warranty.</li>
             <li><strong>Best with incline:</strong> Jexsurge Walking Pad Treadmill with 8% Incline, $94.99: 0 to 8% incline, a 38 by 90 cm (about 15 by 35.4 in.) deck and a stated 100 kg (220 lb) limit.</li>
-            <li><strong>Best for under a desk:</strong> THERUN Walking Pad Under Desk Treadmill, $99.99: no assembly, 0.6 to 3.8 mph, a 15-inch-wide belt and a 4.96-inch height.</li>
+            <li><strong>Best for under a desk:</strong> <a href="/therun-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>THERUN Walking Pad</a> Under Desk Treadmill, $99.99: no assembly, 0.6 to 3.8 mph, a 15-inch-wide belt and a 4.96-inch height.</li>
             <li><strong>Cheapest:</strong> DUMOS Walking Pad Treadmill, $65.95: 0.6 to 3.1 mph with a remote, and very little else stated.</li>
             <li><strong>No manual treadmills and no full-size motorized treadmills</strong> came in under $100 that day. The cheapest manual treadmill we found was $119.99.</li>
           </ul>
@@ -317,7 +317,7 @@ export default {
             <li><strong>Look for a belt size.</strong> Only Jexsurge and THERUN give one. A pad without a stated belt
             size may be shorter than you expect.</li>
             <li><strong>Decide whether you need a handle.</strong> If you want something to steady yourself while
-            stepping on, or you are new to treadmills, a handle pick such as Viamotion, Yagud, OLIXIS or OURPEACE
+            stepping on, or you are new to treadmills, a handle pick such as Viamotion, <a href="/yagud-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>Yagud</a>, OLIXIS or OURPEACE
             makes sense. For under-desk use, a handle can get in the way unless it folds.</li>
             <li><strong>Measure where it will live.</strong> Yagud gives full dimensions (44.69 by 18.9 by 4.41
             inches) and THERUN a 4.96-inch height. Measure the gap under your bed, sofa or desk before you rely on

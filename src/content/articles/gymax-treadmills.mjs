@@ -210,7 +210,7 @@ export default {
             walking and light jogging, but several listings leave out the weight limit or belt size, so
             check those before you buy.</strong> If you already know the
             <a href="/goplus-2-in-1-treadmill/" class="text-[#0F62FE] font-medium">Goplus 2 in 1 treadmill</a>,
-            the GYMAX 2-in-1 walking pad follows the same pattern: 2.25 HP, 0.6 to 7.5 mph and a 265 lb rating.
+            the GYMAX <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium" data-autolink>2-in-1 walking pad</a> follows the same pattern: 2.25 HP, 0.6 to 7.5 mph and a 265 lb rating.
           </p>
           <ul>
             <li><strong>Cheapest:</strong> the 3-in-1 walking pad and the 2-in-1 walking pad, both $119.99.</li>
@@ -518,7 +518,7 @@ export default {
             <strong>A GYMAX is a sensible buy</strong> if you want a cheap walking pad for under-desk walking,
             you weigh well under the stated limit, and you buy at the low end of the price range. The 3-in-1
             walking pad at $119.99 is the strongest case: it states a belt size, a 340 lb rating and a
-            brushless motor. The 3.75 HP incline treadmill at $429.99 is a fair choice if you want to run and
+            <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a>. The 3.75 HP incline treadmill at $429.99 is a fair choice if you want to run and
             walk uphill on a 52-inch belt.
           </p>
           <p>

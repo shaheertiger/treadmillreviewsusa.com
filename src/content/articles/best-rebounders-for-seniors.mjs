@@ -456,7 +456,7 @@ export default {
       html: `          <p>
             <strong>If standing balance is already poor</strong>, start with seated exercise. Our guide to the
             <a href="/best-exercise-bikes-for-seniors/" class="text-[#0F62FE] font-medium">best exercise bikes for seniors</a>
-            covers recumbent bikes with back support and step-through frames.
+            covers <a href="/best-recumbent-bikes/" class="text-[#0F62FE] font-medium" data-autolink>recumbent bikes</a> with back support and step-through frames.
           </p>
           <p>
             <strong>If walking is your main goal</strong>, a treadmill with long handrails trains the movement itself;
