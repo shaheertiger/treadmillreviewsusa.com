@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-09',
   socialProof: '1.1k',
   h1: ['What Is 15 Incline', 'on a Treadmill?'],
   standfirst:
@@ -181,7 +181,7 @@ export default {
             Going the other way, a 15-degree slope would be tan(15&deg;) &times; 100 = 26.8% grade.
             No mainstream home treadmill reaches that; you would need an incline trainer, and even
             a 30% machine is only 16.7 degrees at full tilt. Likewise 10 degrees is a 17.6% grade
-            and 5 degrees is 8.7%.
+            and 5 degrees is 8.7%. If you want to go well past 15%, our guide to the <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a> lists the machines that do.
           </p>
           <p>
             Why do makers use percent? Because it lines up with the outdoor world and with the

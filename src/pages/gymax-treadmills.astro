@@ -1,0 +1,981 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "GYMAX Treadmill Reviews (2026): 10 Models From $119.99 Checked";
+const description =
+  "GYMAX lists 10 treadmills on Amazon from $119.99 to $629.99 (9 Dec 2026): walking pads, a desk model and 15% incline folders. Specs, limits and gaps.";
+
+const PRODUCTS = [
+  {
+    id: "gymax-3-in-1-walking-pad-3hp",
+    name: "GYMAX 3-in-1 Walking Pad Treadmill (3HP, 340 lb)",
+    brand: "GYMAX",
+    category: "Best Value GYMAX Walking Pad",
+    badge: "Best Value",
+    amazonUrl: "https://www.amazon.com/dp/B0DY1CXVPC?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41dfE+IeelL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $119.99 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":119.99,"high":119.99},
+    specs: "0.6–7.6 mph · 15.7 x 39.4 in. belt · 340 lb capacity · 3 HP brushless motor · no incline · arrives assembled",
+    pros: [
+      "The highest weight rating of any GYMAX walking pad, 340 lb per the listing",
+      "A brushless motor and a stated noise level under 45 dB",
+      "Remote plus app control through the Gymax or Kinomap apps",
+      "Arrives fully assembled and folds between three modes",
+    ],
+    cons: [
+      "A 39.4-inch belt is walking-pad length, short for real running at 7.6 mph",
+      "No incline",
+      "The listing gives no warranty term",
+    ],
+    bottomLine: "The GYMAX to buy for under-desk walking and the odd jog, and the one heavier walkers should start with.",
+    description: "This is the newest-looking GYMAX walking pad and, at $119.99 on 9 December 2026, the cheapest. Its Amazon listing describes a 3-in-1 folding design with a speed range of 0.6 to 7.6 mph, split into working (0.6–1.5 mph), walking (0.6–3.8 mph) and running (0.6–7.6 mph) modes, a 3 HP brushless motor, a 340 lb capacity, a 15.7 by 39.4-inch seven-layer belt, an LED display, a remote, and app control through Gymax or Kinomap. It arrives fully assembled and has two wheels for moving it. The 340 lb rating is generous for a pad this size; leave a margin, as our weight-capacity guide explains.",
+  },
+  {
+    id: "gymax-2-in-1-walking-pad",
+    name: "GYMAX 2-in-1 Walking Pad (2.25HP)",
+    brand: "GYMAX",
+    category: "The Goplus 2-in-1 Twin",
+    badge: "Classic 2-in-1",
+    amazonUrl: "https://www.amazon.com/dp/B0823B4CB7?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41qLHpUtVSL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $119.99 navy or red, $169.99 white (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":119.99,"high":169.99},
+    specs: "0.6–2.5 mph rail down · up to 7.5 mph rail up · 2.25 HP · 265 lb (red listing) · app and remote · no incline",
+    pros: [
+      "The same 2.25 HP, 0.6–7.5 mph, 265 lb pattern as Costway’s own 2-in-1",
+      "A handrail that folds up for a faster mode and down for under-desk walking",
+      "No installation; wheels at the front",
+      "Navy and red were $119.99, $50 less than white, on the day",
+    ],
+    cons: [
+      "Only the red listing states the 265 lb limit; the navy and white ones do not",
+      "No belt size in these listings",
+      "The white listing’s “0.6MPH-25MPH” walking range is a typo for 2.5 mph",
+    ],
+    bottomLine: "Essentially the Goplus 2-in-1 under the GYMAX name; buy whichever colour is cheapest and assume 265 lb.",
+    description: "This is GYMAX’s long-running 2-in-1 walking pad, sold in navy, red and white under separate listings. All three describe a 2.25 HP motor, a top speed of 7.5 mph with the riser up and the armrests fitted, and 0.6 to 2.5 mph with the riser folded for under-desk walking, plus an LED display, a phone holder, a remote, a safety key and app control. The red listing gives a 265 lb load rating; the navy and white listings give none. Costway’s own 2-in-1, which tells buyers to use the Gymax app, listed the same 2.25 HP, 0.6–7.5 mph and 265 lb figures with a 39.3 by 16-inch running area on 9 December 2026.",
+  },
+  {
+    id: "gymax-treadmill-with-desk",
+    name: "GYMAX Treadmill with Desk (3-in-1)",
+    brand: "GYMAX",
+    category: "Best GYMAX for Working While Walking",
+    badge: "Built-In Desk",
+    amazonUrl: "https://www.amazon.com/dp/B09X343QYK?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/412DUtmzpgL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $259.99–$275.99 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":259.99,"high":275.99},
+    specs: "0.5–7.5 mph · 2.5 HP · removable 26.7 x 13 in. desktop · 12 programs · Bluetooth speaker · folds",
+    pros: [
+      "A 26.7 by 13-inch desktop that clips on, so you do not need a standing desk",
+      "Three modes: desk, handrails up for running, handrails folded for jogging",
+      "12 preset programs and a built-in speaker",
+    ],
+    cons: [
+      "The listing states no weight limit or belt size",
+      "It calls the belt both 7-layer and 5-layer",
+      "A small clip-on desktop is for a laptop, not a full desk setup",
+    ],
+    bottomLine: "The only GYMAX with its own desk; good for a laptop and light walking, but confirm the weight limit with the seller first.",
+    description: "GYMAX sells this treadmill in black ($275.99) and white ($259.99) under separate Amazon listings. Both describe a 26.7 by 13-inch removable tabletop, three modes (desk, running with handrails up, jogging with handrails folded), a 2.5 HP motor, 0.5 to 7.5 mph, 12 preset programs, an LED display showing speed, distance, time, calories and steps, Bluetooth audio, a device holder, a remote and a safety key. One heading calls the belt 7-layer and the text below calls it 5-layer. Neither listing gives a weight limit or a belt size, so ask before you buy if either matters to you.",
+  },
+  {
+    id: "gymax-walking-treadmill-for-seniors",
+    name: "GYMAX Walking Treadmill for Seniors (2.5HP)",
+    brand: "GYMAX",
+    category: "Best GYMAX With Full Handrails",
+    badge: "Most Support",
+    amazonUrl: "https://www.amazon.com/dp/B0FHK5KFDX?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41rRjtJiK-L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $275.99 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":275.99,"high":275.99},
+    specs: "0.5–7.5 mph · 300 lb capacity · 2.5 HP · long enclosed handrails · 15 programs · heart-rate sensor · ≤45 dB",
+    pros: [
+      "Extended, enclosed handrails to hold on both sides",
+      "A 300 lb capacity stated in the title",
+      "Seven-layer belt and six rubber shock absorbers, per the listing",
+      "Detachable handrails for storage",
+    ],
+    cons: [
+      "No belt size in the listing",
+      "No incline",
+      "Starts at 0.5 mph; check that suits a very slow walker",
+    ],
+    bottomLine: "The GYMAX for anyone who wants something to hold the whole time; check the belt length before buying.",
+    description: "This is GYMAX’s newest walking treadmill aimed at older users. Its Amazon listing on 9 December 2026 described extended, enclosed handrails, a safety key, a seven-layer anti-slip belt over six rubber shock absorbers, an LED display with speed, distance, time, calories, steps and heart rate, 15 preset programs, device and cup holders, a 2.5 HP motor, 0.5 to 7.5 mph, a noise level of 45 dB or less, detachable handrails and transport wheels, with a 300 lb capacity in the title. If you are buying for a parent, our seniors guide covers the speeds and handrail habits that matter.",
+  },
+  {
+    id: "gymax-3-75hp-incline-treadmill",
+    name: "GYMAX 3.75HP Folding Treadmill with 15% Incline",
+    brand: "GYMAX",
+    category: "Best GYMAX for Incline Walking",
+    badge: "Best Incline Value",
+    amazonUrl: "https://www.amazon.com/dp/B09BVTYSB8?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41xqvcLJf4L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $429.99 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":429.99,"high":429.99},
+    specs: "0.5–10 mph · 1–15% automatic incline · 52 x 17 in. belt · 265 lb capacity · 3.75 HP · 12 + 3 custom programs",
+    pros: [
+      "A 52-inch belt, long enough for running, which the walking pads lack",
+      "Automatic incline from 1 to 15%",
+      "Soft-drop folding and four transport wheels",
+      "Hand-grip heart-rate sensors and a 5-inch display",
+    ],
+    cons: [
+      "265 lb is the limit, lower than the cheaper walking pad’s 340 lb",
+      "10 mph top speed is modest for a running treadmill",
+      "No warranty term in the listing",
+    ],
+    bottomLine: "The GYMAX to buy for incline walking and steady running on a full-length deck.",
+    description: "This is the GYMAX to compare against other sub-$500 incline treadmills. Its listing on 9 December 2026 gave a 3.75 HP motor, a 52 by 17-inch five-layer cushioned belt, a 1 to 15% automatic incline, 0.5 to 10 mph, 12 preset and 3 user-defined programs with time, distance and calorie countdowns, a 5-inch LCD display, hand-grip heart-rate sensors, Gymax app control, a soft-drop folding system, four transport wheels and a 265 lb capacity. It is the cheapest GYMAX with both a powered incline and a belt long enough to run on.",
+  },
+  {
+    id: "gymax-4-75hp-voice-control-treadmill",
+    name: "GYMAX 4.75HP Folding Treadmill with Voice Control",
+    brand: "GYMAX",
+    category: "Best GYMAX Under $400 With Incline",
+    badge: "Cheapest Incline",
+    amazonUrl: "https://www.amazon.com/dp/B0B87337M6?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41Bq23rWTqL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $399.99 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":399.99,"high":399.99},
+    specs: "0.6–10.8 mph · 15% auto incline · 18 in. wide belt · 264.5 lb capacity · 4.75 HP · 20 programs · voice control",
+    pros: [
+      "The cheapest GYMAX with a powered 15% incline",
+      "An 18-inch-wide belt, wider than the 17-inch model above",
+      "Hydraulic unfolding and built-in wheels",
+      "Voice commands (“Hey Coco”) as well as app control",
+    ],
+    cons: [
+      "The listing gives the belt width but not its length",
+      "264.5 lb capacity",
+      "Voice control is a novelty more than a need",
+    ],
+    bottomLine: "A cheaper route to a GYMAX incline treadmill; confirm the deck length before you buy it to run.",
+    description: "On 9 December 2026 this listing described a 4.75 HP motor, 0.6 to 10.8 mph, a 15% automatic incline, 20 preset programs, a voice control knob that answers commands such as “Hey Coco, speed up”, Gymax app control over Bluetooth, an LED panel, pulse sensors in extra-long handrails, a Bluetooth speaker, an 18-inch-wide five-layer belt, a hydraulic unfolding mechanism, wheels and a 264.5 lb capacity. It undercuts the 3.75 HP model by $30, but its listing does not give the belt length, so the 3.75 HP model’s stated 52 inches is the safer bet for runners.",
+  },
+  {
+    id: "gymax-4-75hp-folding-treadmill-51in",
+    name: "GYMAX 4.75HP Folding Treadmill (51.2 in. Belt)",
+    brand: "GYMAX",
+    category: "Biggest GYMAX Running Deck",
+    badge: "Widest Deck",
+    amazonUrl: "https://www.amazon.com/dp/B0BKGJLZZS?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41+V72IwBEL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $629.99 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":629.99,"high":629.99},
+    specs: "0.6–12 mph · 1–15% auto incline · 51.2 x 19.2 in. belt · 265 lb capacity · 4.75 HP · 20 programs",
+    pros: [
+      "The widest belt GYMAX lists, 19.2 inches, and the fastest at 12 mph",
+      "Automatic 1–15% incline with shortcut keys",
+      "Four shock-absorbing cushions under a seven-layer belt",
+    ],
+    cons: [
+      "The most expensive GYMAX by $200",
+      "Still a 265 lb limit",
+      "Its 51.2-inch belt is slightly shorter than the $429.99 model’s 52 inches",
+    ],
+    bottomLine: "The GYMAX for a runner who wants a wider deck and 12 mph; at this price, compare it with established folding treadmills.",
+    description: "This is the top of GYMAX’s range on Amazon. Its listing on 9 December 2026 gave a 4.75 HP motor, 0.6 to 12 mph, a 1 to 15% automatic incline (0.5 to 6.7 degrees), a 51.2 by 19.2-inch seven-layer belt with four shock-absorbing cushions, a steel frame rated to 265 lb, five exercise modes and 20 preset programs, Gymax app control, an LED panel showing heart rate and steps, two Bluetooth speakers, hand-grip heart-rate sensors, hydraulic unfolding and built-in wheels. It is mostly pre-assembled. At $629.99 it competes with folding treadmills from longer-established brands with clearer warranties, so compare before you buy.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Brands", item: "https://www.treadmillreviewsusa.com/brands/" },
+        { "@type": "ListItem", position: 3, name: "GYMAX Treadmills", item: "https://www.treadmillreviewsusa.com/gymax-treadmills/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is GYMAX a good treadmill brand?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "GYMAX makes reasonable budget walking pads and folding treadmills for walking and light running. Its better listings, such as the 3-in-1 walking pad and 3.75 HP incline treadmill, state the belt size and weight limit; several others leave them out, and none of the Amazon listings we read on 9 December 2026 gave a warranty term.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Who makes GYMAX treadmills?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "GYMAX is linked to Costway, the company behind Goplus. The Gymax app that every GYMAX treadmill pairs with is published by Costway.com, Inc. on Apple’s App Store, and Costway’s own 2-in-1 treadmill tells buyers to use the Gymax app.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is the GYMAX 2-in-1 treadmill the same as the Goplus 2-in-1?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It follows the same design and figures: a 2.25 HP motor, 0.6 to 2.5 mph with the riser down, up to 7.5 mph with it up, and a 265 lb rating where stated. Costway’s own 2-in-1 gives the same figures with a 39.3 by 16-inch running area. Compare the price and warranty of each listing rather than the name.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much does a GYMAX treadmill cost?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On Amazon on 9 December 2026, GYMAX walking pads cost $119.99 to $169.99, the Treadmill with Desk $259.99 to $275.99, the seniors model $275.99, and the incline treadmills $399.99 to $629.99. Prices move often, so check on the day.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the weight limit on a GYMAX walking pad?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It depends on the model. The 3-in-1 walking pad lists 340 lb and the red 2-in-1 lists 265 lb; the navy and white 2-in-1 listings and the watch-remote pad give no figure. The incline treadmills are rated at 264.5 to 265 lb and the seniors model at 300 lb.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does GYMAX make a treadmill with incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes, three: a 3.75 HP folding treadmill with a 1–15% automatic incline ($429.99), a 4.75 HP voice-control model with 15% ($399.99) and a 4.75 HP model with a 51.2 by 19.2-inch belt and 1–15% ($629.99). None of the GYMAX walking pads has an incline.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I use a GYMAX treadmill on carpet?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "GYMAX says not to. Several listings warn against using the treadmill on carpet, especially long-pile carpet, because it can cause overheating. Use a hard floor or a treadmill mat.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-09",
+      dateModified: "2026-12-09",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 7,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/gymax-treadmills/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/gymax-treadmills/";
+const HUB = SECTIONS.find((s) => s.slug === "brands");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-09",
+    modifiedTime: "2026-12-09",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "gymax treadmill",
+      "gymax treadmill reviews",
+      "gymax walking pad",
+      "gymax 3 in 1 treadmill",
+      "gymax folding treadmill",
+      "gymax treadmill with desk",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Best Value: GYMAX 3-in-1 Walking Pad Treadmill (3HP, 340 lb)", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/brands/">Brands</a>
+        <span aria-hidden="true">›</span>
+        <span>Brand Guide</span>
+      </nav>
+      <h1 class="ed-title">GYMAX Treadmills: Every Model and Its Real Specs</h1>
+      <p class="ed-dek">
+        GYMAX is a budget treadmill brand tied to Costway, the company behind Goplus. On 9 December 2026 its Amazon listings ran from a $119.99 walking pad to a $629.99 folding treadmill with a 15% powered incline. They are fair buys for walking and light jogging if you check each listing’s weight limit and belt size, because several leave them out.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 9, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on the brand’s published specifications and warranty terms, retailer listings and owner reports.</span>
+        </div>
+        <a href="#top-picks" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Some links on this page are affiliate links: we may earn a commission at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#gymax-3-in-1-walking-pad-3hp"><img src="https://m.media-amazon.com/images/I/41dfE+IeelL._SL500_.jpg" alt="GYMAX 3-in-1 Walking Pad Treadmill (3HP, 340 lb)" width="500" height="500" decoding="async" /></a>
+          <a href="#gymax-2-in-1-walking-pad"><img src="https://m.media-amazon.com/images/I/41qLHpUtVSL._SL500_.jpg" alt="GYMAX 2-in-1 Walking Pad (2.25HP)" width="500" height="500" decoding="async" /></a>
+          <a href="#gymax-treadmill-with-desk"><img src="https://m.media-amazon.com/images/I/412DUtmzpgL._SL500_.jpg" alt="GYMAX Treadmill with Desk (3-in-1)" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>GYMAX 3-in-1 Walking Pad Treadmill (3HP, 340 lb) · GYMAX 2-in-1 Walking Pad (2.25HP) · GYMAX Treadmill with Desk (3-in-1)</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          GYMAX is one of those names you meet only on Amazon and in budget-treadmill searches: walking
+          pads at $119.99, a treadmill with a clip-on desktop, a walking treadmill with long handrails for
+          older users, and a few folding running treadmills with a 15% powered incline. It is not a stand-alone
+          fitness company. The GYMAX app that these machines pair with is published by Costway.com, Inc.,
+          the same company that sells Goplus treadmills, and Costway’s own treadmills tell buyers to use it.
+          This guide lists every GYMAX treadmill and walking pad we found on Amazon on 9 December 2026, with
+          the price, speed, incline, deck and weight rating each listing actually states, and says plainly
+          where a listing leaves a figure out.
+        </p>
+
+        <section id="top-picks" class="ed-toppicks not-prose">
+          <h2>Our top picks:</h2>
+          <ul>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best Value:</span> <a href="#gymax-3-in-1-walking-pad-3hp">GYMAX 3-in-1 Walking Pad Treadmill (3HP, 340 lb)</a></span>
+              <a href={PRODUCTS[0].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Classic 2-in-1:</span> <a href="#gymax-2-in-1-walking-pad">GYMAX 2-in-1 Walking Pad (2.25HP)</a></span>
+              <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Built-In Desk:</span> <a href="#gymax-treadmill-with-desk">GYMAX Treadmill with Desk (3-in-1)</a></span>
+              <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Most Support:</span> <a href="#gymax-walking-treadmill-for-seniors">GYMAX Walking Treadmill for Seniors (2.5HP)</a></span>
+              <a href={PRODUCTS[3].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best Incline Value:</span> <a href="#gymax-3-75hp-incline-treadmill">GYMAX 3.75HP Folding Treadmill with 15% Incline</a></span>
+              <a href={PRODUCTS[4].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Cheapest Incline:</span> <a href="#gymax-4-75hp-voice-control-treadmill">GYMAX 4.75HP Folding Treadmill with Voice Control</a></span>
+              <a href={PRODUCTS[5].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Widest Deck:</span> <a href="#gymax-4-75hp-folding-treadmill-51in">GYMAX 4.75HP Folding Treadmill (51.2 in. Belt)</a></span>
+              <a href={PRODUCTS[6].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+          </ul>
+        </section>
+
+        <nav class="ed-toc not-prose" aria-label="In this brand guide">
+          <h2>In this brand guide</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#who-makes-gymax">Who Makes GYMAX Treadmills? The Costway Connection</a></li>
+            <li><a href="#models">GYMAX Treadmills and Walking Pads: Our Picks</a></li>
+            <li><a href="#all-models">Every GYMAX Treadmill on Amazon: Specs Compared</a></li>
+            <li><a href="#walking-pads">GYMAX Walking Pads: 2-in-1 vs 3-in-1</a></li>
+            <li><a href="#desk-and-seniors">The GYMAX Treadmill With Desk and the Seniors Model</a></li>
+            <li><a href="#incline-treadmills">GYMAX Folding Treadmills With 15% Incline</a></li>
+            <li><a href="#gymax-vs-goplus">GYMAX vs Goplus vs Costway: Which Listing to Buy</a></li>
+            <li><a href="#app-and-features">The Gymax App, Remotes and Displays</a></li>
+            <li><a href="#warranty-recalls">GYMAX Warranty, Recalls and Support</a></li>
+            <li><a href="#who-should-buy">Who Should Buy a GYMAX Treadmill</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>GYMAX treadmills are budget walking pads and folding treadmills from the Costway
+            family, priced from $119.99 to $629.99 on Amazon on 9 December 2026; they are reasonable for
+            walking and light jogging, but several listings leave out the weight limit or belt size, so
+            check those before you buy.</strong> If you already know the <a href="/goplus-2-in-1-treadmill/" class="text-[#0F62FE] font-medium">Goplus 2 in 1 treadmill</a>,
+            the GYMAX <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium" data-autolink>2-in-1 walking pad</a> follows the same pattern: 2.25 HP, 0.6 to 7.5 mph and a 265 lb rating.
+          </p>
+          <ul>
+            <li><strong>Cheapest:</strong> the 3-in-1 walking pad and the 2-in-1 walking pad, both $119.99.</li>
+            <li><strong>Highest weight rating:</strong> the 3-in-1 walking pad, 340 lb, per its listing.</li>
+            <li><strong>With a desk:</strong> the Treadmill with Desk, $259.99–$275.99, with a 26.7 by 13-inch desktop.</li>
+            <li><strong>With full handrails:</strong> the Walking Treadmill for Seniors, $275.99, rated 300 lb.</li>
+            <li><strong>With incline:</strong> three folding treadmills at $399.99, $429.99 and $629.99, all with a 15% powered incline and a limit of about 265 lb.</li>
+          </ul>
+          <p>
+            The weak spots are the ones you see across budget marketplace brands: several listings give
+            no weight limit or deck size, one contradicts itself on the belt, and none of the Amazon
+            listings we read stated a warranty term. Costway’s own store gave a 365-day warranty on
+            its 2-in-1 on the same day. For a wider choice at these prices, see our <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium">best cheap walking pads</a>.
+          </p>
+        </div>
+
+        <div id="who-makes-gymax" class="scroll-mt-24">
+          <h2>Who Makes GYMAX Treadmills? The Costway Connection</h2>
+<p>
+            GYMAX does not run a separate fitness store of its own that we could reach: the gymax.com
+            addresses we tried did not load on 9 December 2026. Two things link it firmly to Costway.
+            First, Apple’s App Store lists the “Gymax” app, the one every GYMAX treadmill listing tells
+            you to pair with, as published by <strong>Costway.com, Inc.</strong> (version 1.3.2, updated
+            January 2026). Second, Costway’s own store sells a 2-in-1 folding treadmill under the Costway
+            name whose product page says “APP name is Gymax” and lists “compatible with Gymax app” among
+            its features.
+          </p>
+          <p>
+            Costway describes itself on its About page as a global home brand covering furniture, outdoor,
+            appliances, sports, wellness, baby, kids and pets. It sells treadmills under several names:
+            Costway itself, Goplus (whose 2-in-1 we review in detail on the <a href="/goplus-2-in-1-treadmill/" class="text-[#0F62FE] font-medium">Goplus 2-in-1 treadmill</a> page) and, on Amazon, GYMAX. Costway’s About page does not list its brands by name, so we
+            describe GYMAX as Costway-linked on the strength of the app publisher and the shared app,
+            rather than quoting a brand list.
+          </p>
+          <p>
+            What this means in practice: GYMAX, Goplus and Costway machines share an app, and at least
+            the 2-in-1 walking pads share the same headline figures. If you find a Goplus, Costway and
+            GYMAX version of what looks like the same machine, compare price, colour and the stated
+            weight limit, and buy whichever listing gives you the clearest warranty. Our <a href="/buying-a-treadmill-on-amazon/" class="text-[#0F62FE] font-medium">guide to buying a treadmill on Amazon</a> explains how the seller in the buy box decides your returns.
+          </p>
+        </div>
+
+        <div id="models" class="scroll-mt-24">
+          <h2>GYMAX Treadmills and Walking Pads: Our Picks</h2>
+<p>
+            These seven cards cover GYMAX’s range on Amazon on 9 December 2026, one card per distinct
+            machine. Where GYMAX sells the same machine in several colours at different prices, the card
+            gives the range. Every figure on a card is from that machine’s Amazon listing on the day; where
+            a listing leaves a figure out, the card says so rather than borrowing it from another source.
+            We did not test these machines hands-on; the picks are made from the listings, specs and the
+            Costway and Gymax app pages.
+          </p>
+          <p>
+            In short: the 3-in-1 walking pad for value and weight rating, the 2-in-1 if you want the
+            classic fold-up handrail, the desk model for laptop work, the seniors model for handrails,
+            and the 3.75 HP incline treadmill if you want to run.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="all-models" class="scroll-mt-24">
+          <h2>Every GYMAX Treadmill on Amazon: Specs Compared</h2>
+<p>
+            This table lists all ten GYMAX treadmills and walking pads we found on Amazon on
+            9 December 2026, with the 2-in-1 shown once for each of its three colour listings. “Not
+            stated” means the listing’s title and feature bullets do not give that figure.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model (Amazon listing)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3-in-1 Walking Pad, 3HP (blue)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$119.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–7.6 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15.7 x 39.4 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">340 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2-in-1 Walking Pad, 2.25HP (navy)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$119.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–2.5 / 7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2-in-1 Walking Pad, 2.25HP (white)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$169.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.5 mph max</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2-in-1 Walking Pad, 2.25HP (red)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$119.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–2.5 / 7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking Pad, 2.25HP (navy, km listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$119.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–4 / 1–12 km/h</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40 x 16 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2-in-1 Walking Pad, watch remote</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$139.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding Treadmill, 3.0HP, touch screen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated (3 and 5 mph shortcuts)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill with Desk, 3-in-1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$259.99–$275.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking Treadmill for Seniors, 2.5HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$275.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.75HP Folding Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$429.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–15% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">52 x 17 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.75HP Folding Treadmill, voice control</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–10.8 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18 in. wide</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">264.5 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.75HP Folding Treadmill, 51.2 in. belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$629.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–15% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51.2 x 19.2 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Prices are Amazon’s on 9 December 2026. The 2-in-1 rows are colour versions of one machine: the white
+            listing’s walking range reads “0.6MPH-25MPH”, which can only be a typo for 2.5 mph. The “km”
+            walking pad gives its speeds in kilometres per hour: 1 to 4 km/h is about 0.6 to 2.5 mph and
+            1 to 12 km/h about 0.6 to 7.5 mph, the same as the 2-in-1.
+          </p>
+          <p>
+            Three patterns stand out. Every machine without an incline is a walking pad or a short-deck
+            treadmill; the only belts long enough for real running (51 inches and up) are on the two
+            incline models that state a length. The weight ratings that are stated cluster at 265 lb,
+            with two exceptions: 300 lb on the seniors model and 340 lb on the 3-in-1 pad. And six of the
+            twelve rows give no weight limit at all, which is the main reason to message the seller
+            before you buy. Our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a> explains what length you need for your stride.
+          </p>
+        </div>
+
+        <div id="walking-pads" class="scroll-mt-24">
+          <h2>GYMAX Walking Pads: 2-in-1 vs 3-in-1</h2>
+<p>
+            GYMAX’s walking pads come in two designs, and the names are easy to confuse.
+          </p>
+          <p>
+            <strong>The 2-in-1</strong> is the older design and the one people searching “Gymax treadmill”
+            usually mean. It is a low pad with a handrail riser at the front. Fold the riser down and it
+            slides under a desk, with walking speeds of 0.6 to 2.5 mph (1 to 4 km/h on the kilometre
+            listing). Raise the riser and fit the armrests and it unlocks speeds up to 7.5 mph. The listings
+            give a 2.25 HP motor and, on the red version, a 265 lb load rating. These are the same figures
+            Costway’s own 2-in-1 gave on 9 December 2026, along with a 39.3 by 16-inch running area, a
+            net weight of 73 lb and a 5-inch folded height, which strongly suggests one design sold under
+            several labels. One newer 2-in-1 variant swaps the handheld remote for a watch-style remote,
+            caps speed at 4 mph and adds 12 programs and a silicone lubrication port, for $139.99.
+          </p>
+          <p>
+            <strong>The 3-in-1</strong> is the newer, 3 HP brushless pad. Its three modes are working,
+            walking and running speed bands (0.6–1.5, 0.6–3.8 and 0.6–7.6 mph) rather than three physical
+            positions, and the listing describes a “1s-folding” design for switching. It gives the most
+            complete spec sheet of any GYMAX pad: a 15.7 by 39.4-inch belt, a 340 lb capacity and noise
+            under 45 dB. At $119.99 on the day it cost the same as the navy 2-in-1, so unless you
+            specifically want the fold-up handrail, it is the better-documented choice.
+          </p>
+          <p>
+            Neither is a running machine. A belt around 39 to 40 inches long suits walking and an easy jog;
+            runners need at least 48 inches and usually more. For how the two formats compare in general,
+            see <a href="/walking-pad-vs-folding-treadmill/" class="text-[#0F62FE] font-medium">walking pad vs. folding treadmill</a>.
+          </p>
+        </div>
+
+        <div id="desk-and-seniors" class="scroll-mt-24">
+          <h2>The GYMAX Treadmill With Desk and the Seniors Model</h2>
+<p>
+            Two GYMAX machines are built around a specific use rather than a speed.
+          </p>
+          <p>
+            <strong>The Treadmill with Desk</strong> is the “3-in-1 desk” in GYMAX searches. It is a compact
+            treadmill with handrails and a removable 26.7 by 13-inch tabletop that sits across them. With
+            the desktop on, you walk and type; take it off and run with the handrails up, or fold the
+            handrails and jog. The listings give 0.5 to 7.5 mph, a 2.5 HP motor, 12 programs, an LED display
+            that counts steps, Bluetooth audio and a remote. A 26.7 by 13-inch surface fits a laptop and a
+            mouse, not a monitor and keyboard; if you want a proper workstation, pair a walking pad with a
+            standing desk instead, as our <a href="/best-walking-pads-with-desk/" class="text-[#0F62FE] font-medium">walking pads with desk</a> roundup and <a href="/standing-desk-height-for-walking-pad/" class="text-[#0F62FE] font-medium">standing desk height guide</a> explain.
+            The listing gives no weight limit or belt size.
+          </p>
+          <p>
+            <strong>The Walking Treadmill for Seniors</strong> is the GYMAX with the most to hold on to:
+            extended, enclosed handrails, a 300 lb capacity in its title, 0.5 to 7.5 mph, a 2.5 HP motor, 15
+            programs, a heart-rate sensor and a stated noise level of 45 dB or less. The handrails detach for
+            storage. The listing does not give a belt size, and long handrails are only as good as the deck
+            beneath them, so ask the seller for the running-area length. For speeds and safety habits, see our <a href="/best-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best treadmills for seniors</a> and <a href="/best-treadmills-with-handrails/" class="text-[#0F62FE] font-medium">treadmills with handrails</a> guides.
+            If you are buying for someone with a heart, balance or joint condition, talk to their doctor
+            or physical therapist about a safe starting speed first.
+          </p>
+        </div>
+
+        <div id="incline-treadmills" class="scroll-mt-24">
+          <h2>GYMAX Folding Treadmills With 15% Incline</h2>
+<p>
+            GYMAX’s three incline treadmills are where the brand stops being a walking-pad label. All three
+            fold, all three have a powered incline to 15%, and all three are rated at about 265 lb. They
+            differ on motor, belt and price.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Feature</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">3.75HP ($429.99)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">4.75HP voice ($399.99)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">4.75HP 51.2 in. ($629.99)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–10.8 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–12 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–15% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–15% auto</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">52 x 17 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18 in. wide (length not stated)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51.2 x 19.2 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">264.5 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 preset + 3 custom</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 preset</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 preset + 5 modes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Extras</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hand-grip heart rate, 5 in. LCD</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Voice control, speaker, pulse sensors</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Two speakers, pulse sensors</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Soft drop, 4 wheels</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hydraulic, wheels</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hydraulic, wheels</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The 3.75 HP model is the sensible one: it states a 52-inch belt, which is enough for steady
+            running at its 10 mph top speed, and its incline reaches 15% for steep walking. The 4.75 HP
+            voice-control model is $30 cheaper and a little faster, with a wider 18-inch belt, but its
+            listing does not say how long that belt is. The $629.99 model has the widest belt and the
+            highest top speed, yet its belt is slightly shorter than the cheaper model’s and its weight
+            rating is the same.
+          </p>
+          <p>
+            Two cautions apply to all three. Horsepower figures on budget treadmills are usually peak
+            ratings, and GYMAX publishes no continuous rating; our <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a> explains why that matters. And 15% is steep: if you are new to incline walking, start low. Our <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">walking pads with incline</a> roundup covers cheaper ways to add a slope.
+          </p>
+        </div>
+
+        <div id="gymax-vs-goplus" class="scroll-mt-24">
+          <h2>GYMAX vs Goplus vs Costway: Which Listing to Buy</h2>
+<p>
+            Because GYMAX, Goplus and Costway are linked, you will often see what looks like one machine at
+            three prices. On 9 December 2026 the clearest case was the 2-in-1 walking pad.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price seen</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Stated figures</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Warranty / returns shown</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GYMAX 2-in-1, Amazon (navy)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$119.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.25 HP, 0.6–2.5 / 7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated in listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GYMAX 2-in-1, Amazon (white)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$169.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.25 HP, 7.5 mph max</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated in listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costway 2-in-1, costway.com (white, 40 x 16 in.)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$186.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.25 HP, 0.6–7.5 mph, 265 lb, 39.3 x 16 in., 73 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">365-day warranty, 30-day returns</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The GYMAX navy listing was the cheapest by $67. Costway’s store charged more but was the only
+            one of the three to state a warranty and returns period on the page. If price is what matters,
+            the GYMAX listing wins; if you want written cover, buying from Costway directly gets you a
+            stated 365 days. Prices on all three change often, so compare on the day. For what these
+            machines cost across the Goplus range, see <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a>.
+          </p>
+        </div>
+
+        <div id="app-and-features" class="scroll-mt-24">
+          <h2>The Gymax App, Remotes and Displays</h2>
+<p>
+            Almost every GYMAX listing mentions the Gymax app. The App Store lists it as published by
+            Costway.com, Inc. According to the listings, it lets you start and change speed from your phone,
+            switch between miles and kilometres, record workouts, follow courses and, on the incline models,
+            join rankings and challenges. The 3-in-1 walking pad also lists Kinomap as an alternative app.
+            Our <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium">treadmills with Kinomap</a> guide explains what that adds.
+          </p>
+          <p>
+            You do not need the app to use any of these machines. The walking pads all ship with a remote
+            (the watch-style one straps to your wrist), and the treadmills have console buttons, shortcut
+            keys and, on the incline models, hand-grip pulse sensors. The 3.0 HP touch-screen folding
+            treadmill ($299.99) has 3 mph and 5 mph shortcuts but its listing does not give a speed range,
+            belt size or weight limit, which is why it has no card here.
+          </p>
+          <p>
+            One instruction appears in several GYMAX listings: do not use the treadmill on carpet,
+            especially long-pile carpet, to avoid overheating. That is a real warning, not boilerplate.
+            Carpet blocks airflow under a low pad and holds fibres that end up in the motor. Put it on a
+            hard floor or a mat; our guide to <a href="/treadmill-on-carpet/" class="text-[#0F62FE] font-medium">using a treadmill on carpet</a> covers the options.
+          </p>
+        </div>
+
+        <div id="warranty-recalls" class="scroll-mt-24">
+          <h2>GYMAX Warranty, Recalls and Support</h2>
+<p>
+            None of the GYMAX Amazon listings we read on 9 December 2026 stated a warranty term in its title
+            or feature bullets. Costway’s own store showed a 365-day warranty, free shipping and 30-day
+            returns on its 2-in-1 treadmill the same day, but we cannot confirm that Costway applies the same
+            term to a GYMAX machine bought on Amazon. Save the listing and your order confirmation, and ask
+            the seller in writing what the warranty is before the return window closes.
+          </p>
+          <p>
+            We searched the CPSC recall database on 9 December 2026. It has no recall with “Gymax” in the
+            title. It lists five Costway recalls, none for a treadmill: high chairs (2025 and 2026), a baby
+            stroller (2020) and Giantex and Costway portable steam saunas (2026). Check your model number on
+            the CPSC site before you buy.
+          </p>
+          <p>
+            The parts most likely to give trouble on any budget pad are the belt, the motor controller and
+            the remote. Lubricate the belt from the start (the watch-remote 2-in-1 even has a silicone filling
+            port), and if something goes wrong, our <a href="/goplus-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Goplus treadmill troubleshooting</a> guide covers the shared 2-in-1 design, and <a href="/how-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how to lubricate a walking pad</a> explains the routine.
+          </p>
+        </div>
+
+        <div id="who-should-buy" class="scroll-mt-24">
+          <h2>Who Should Buy a GYMAX Treadmill</h2>
+<p>
+            <strong>A GYMAX is a sensible buy</strong> if you want a cheap walking pad for under-desk walking,
+            you weigh well under the stated limit, and you buy at the low end of the price range. The 3-in-1
+            walking pad at $119.99 is the strongest case: it states a belt size, a 340 lb rating and a <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a>. The 3.75 HP incline treadmill at $429.99 is a fair choice if you want to run and
+            walk uphill on a 52-inch belt.
+          </p>
+          <p>
+            <strong>Look elsewhere</strong> if you weigh more than about 215 lb and want to run, since every
+            GYMAX running treadmill is rated at about 265 lb; our <a href="/best-treadmills-for-heavy-people/" class="text-[#0F62FE] font-medium">best treadmills for heavy people</a> covers sturdier frames. Look elsewhere too if you want a written warranty on the listing itself,
+            or if you are spending over $600, where established folding treadmills in our <a href="/best-folding-treadmills/" class="text-[#0F62FE] font-medium">best folding treadmills</a> roundup give you more documentation for the money. And if you are choosing a budget pad on price
+            alone, our <a href="/best-treadmills-under-300/" class="text-[#0F62FE] font-medium">best treadmills under $300</a> list compares GYMAX’s rivals.
+          </p>
+          <p>
+            Whichever you choose, apply the rule from our <a href="/treadmill-weight-capacity-guide/" class="text-[#0F62FE] font-medium">treadmill weight capacity guide</a>:
+            buy a machine rated at least 50 lb above your weight, and if the listing gives no rating, treat
+            that as a question to ask, not a sign there is no limit.
+          </p>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Before You Buy a GYMAX Treadmill: 4 Mistakes to Avoid</h2>
+          <p>These are the slips we see most often with GYMAX and other Costway-family listings, each with a simple fix.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Assuming a limit the listing does not give</h3>
+              <p>Six GYMAX listings give no weight limit. Ask the seller in writing, and until you have an answer, assume 265 lb like the sister listings.</p>
+            </li>
+            <li>
+              <h3>Buying a walking pad to run</h3>
+              <p>The 2-in-1 and 3-in-1 reach 7.5 to 7.6 mph on belts of about 39 to 40 inches. That is a jog for most people. Runners want the 52-inch incline model.</p>
+            </li>
+            <li>
+              <h3>Paying more for a colour</h3>
+              <p>The white 2-in-1 cost $50 more than the navy on 9 December 2026 for the same machine. Check every colour listing before you buy.</p>
+            </li>
+            <li>
+              <h3>Setting it on carpet</h3>
+              <p>GYMAX’s own listings warn that carpet can make the treadmill overheat. Put it on a hard floor or a firm mat from day one.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Our verdict on the brand</h2>
+          <p>
+            <strong class="text-white">GYMAX is a Costway-linked Amazon treadmill brand</strong>, linked to Goplus
+            by a shared app and shared designs, with ten models from $119.99 to $629.99 on 9 December 2026.
+            The 3-in-1 walking pad ($119.99, 340 lb, 39.4-inch belt) and the 3.75 HP incline treadmill
+            ($429.99, 52-inch belt, 15%) are the best-documented and the best buys.
+          </p>
+          <p>
+            Check the weight limit and belt size on the exact listing before you buy, because several leave them
+            out, and get the warranty in writing. If you want the same 2-in-1 with a stated warranty, compare
+            the <a href="/goplus-2-in-1-treadmill/" class="text-[#5AA9FF] font-bold no-underline">Goplus 2-in-1</a> and Costway’s own listing first.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/goplus-2-in-1-treadmill/">Goplus 2 in 1 Treadmill Review</a></li>
+            <li><a href="/how-much-does-a-goplus-treadmill-cost/">How Much Does a Goplus Treadmill Cost?</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Is GYMAX a good treadmill brand?</h3></summary>
+            <p class="faq-a">
+              GYMAX makes reasonable budget walking pads and folding treadmills for walking and light running. Its better listings, such as the 3-in-1 walking pad and 3.75 HP incline treadmill, state the belt size and weight limit; several others leave them out, and none of the Amazon listings we read on 9 December 2026 gave a warranty term.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Who makes GYMAX treadmills?</h3></summary>
+            <p class="faq-a">
+              GYMAX is linked to Costway, the company behind Goplus. The Gymax app that every GYMAX treadmill pairs with is published by Costway.com, Inc. on Apple’s App Store, and Costway’s own 2-in-1 treadmill tells buyers to use the Gymax app.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is the GYMAX 2-in-1 treadmill the same as the Goplus 2-in-1?</h3></summary>
+            <p class="faq-a">
+              It follows the same design and figures: a 2.25 HP motor, 0.6 to 2.5 mph with the riser down, up to 7.5 mph with it up, and a 265 lb rating where stated. Costway’s own 2-in-1 gives the same figures with a 39.3 by 16-inch running area. Compare the price and warranty of each listing rather than the name.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much does a GYMAX treadmill cost?</h3></summary>
+            <p class="faq-a">
+              On Amazon on 9 December 2026, GYMAX walking pads cost $119.99 to $169.99, the Treadmill with Desk $259.99 to $275.99, the seniors model $275.99, and the incline treadmills $399.99 to $629.99. Prices move often, so check on the day.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the weight limit on a GYMAX walking pad?</h3></summary>
+            <p class="faq-a">
+              It depends on the model. The 3-in-1 walking pad lists 340 lb and the red 2-in-1 lists 265 lb; the navy and white 2-in-1 listings and the watch-remote pad give no figure. The incline treadmills are rated at 264.5 to 265 lb and the seniors model at 300 lb.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does GYMAX make a treadmill with incline?</h3></summary>
+            <p class="faq-a">
+              Yes, three: a 3.75 HP folding treadmill with a 1–15% automatic incline ($429.99), a 4.75 HP voice-control model with 15% ($399.99) and a 4.75 HP model with a 51.2 by 19.2-inch belt and 1–15% ($629.99). None of the GYMAX walking pads has an incline.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can I use a GYMAX treadmill on carpet?</h3></summary>
+            <p class="faq-a">
+              GYMAX says not to. Several listings warn against using the treadmill on carpet, especially long-pile carpet, because it can cause overheating. Use a hard floor or a treadmill mat.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Brands">
+          <h2 class="section-title">More in Brands</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/brands/" class="btn-ghost">See all Brands</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Brand &amp; Buying Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/goplus-2-in-1-treadmill/" class="card">
+            <div class="c-kicker">Model Review</div>
+            <div class="c-title">Goplus 2 in 1 Treadmill Review</div>
+            <p class="c-blurb">The Costway sister brand’s SuperFit 2-in-1: confirmed specs, warranty conflict and who it suits.</p>
+          </a>
+          <a href="/how-much-does-a-goplus-treadmill-cost/" class="card">
+            <div class="c-kicker">Cost</div>
+            <div class="c-title">How Much Does a Goplus Treadmill Cost?</div>
+            <p class="c-blurb">Goplus and Costway treadmill prices model by model, for comparison with GYMAX.</p>
+          </a>
+          <a href="/goplus-treadmill-troubleshooting/" class="card">
+            <div class="c-kicker">Fix</div>
+            <div class="c-title">Goplus Treadmill Troubleshooting</div>
+            <p class="c-blurb">Fixes for the shared 2-in-1 design: remote, app, belt and error faults.</p>
+          </a>
+          <a href="/best-cheap-walking-pads/" class="card">
+            <div class="c-kicker">Best</div>
+            <div class="c-title">Best Cheap Walking Pads</div>
+            <p class="c-blurb">Budget walking pads compared, including the rivals GYMAX competes with.</p>
+          </a>
+          <a href="/best-walking-pads-with-desk/" class="card">
+            <div class="c-kicker">Best</div>
+            <div class="c-title">Best Walking Pads With Desk</div>
+            <p class="c-blurb">Walking pads and treadmills built for working while you walk.</p>
+          </a>
+          <a href="/umay-treadmills/" class="card">
+            <div class="c-kicker">Brand Guide</div>
+            <div class="c-title">UMAY Treadmills</div>
+            <p class="c-blurb">Another budget walking-pad brand checked model by model.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

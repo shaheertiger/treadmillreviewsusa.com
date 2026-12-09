@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   socialProof: '1.6k',
   h1: ['NordicTrack T Series', 'vs Commercial'],
   standfirst:
@@ -149,7 +149,7 @@ export default {
             That split does not follow the series names. It runs through the middle of the
             Commercial series, which means "T Series vs Commercial" is really two questions: T
             Series vs Commercial 1250, where the motor cover is the same, and T Series vs
-            Commercial 1750 or 2450, where it is not.
+            Commercial 1750 or 2450, where it is not. Within the Commercial series, our <a href="/nordictrack-commercial-le-vs-1250/" class="text-[#0F62FE] font-medium">Commercial LE vs 1250 comparison</a> sets the Commercial LE against the 1250.
           </p>
           <p>
             <strong>Why it matters more than a motor rating.</strong> Motor ratings are the most
@@ -410,6 +410,12 @@ export default {
   ],
   relatedHeading: 'Related NordicTrack Guides',
   related: [
+    {
+      kicker: 'Compare',
+      title: 'NordicTrack Commercial LE vs 1250',
+      blurb: 'Neither is proven quieter: no dB figure is published and both share a 22 x 60 in.',
+      url: '/nordictrack-commercial-le-vs-1250/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best NordicTrack Treadmills',

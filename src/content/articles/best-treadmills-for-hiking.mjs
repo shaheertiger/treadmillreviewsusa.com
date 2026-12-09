@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   socialProof: '1.6k',
   h1: ['Best Treadmills for Hiking', 'Incline and Decline for Trail Prep'],
   standfirst:
@@ -262,7 +262,7 @@ export default {
             and its retailers rather than on Amazon, and the Aviron covers the same ground. The
             <a href="/freemotion-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>FreeMotion</a> i11.9 incline trainer is listed on Amazon with 30% incline and decline, but
             the listing does not state how much decline, the top speed, the user weight or the
-            warranty, so we left it out.
+            warranty, so we left it out. Our roundup of the <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a> looks at that machine and the cheaper steep options around it.
           </p>`,
     },
     {

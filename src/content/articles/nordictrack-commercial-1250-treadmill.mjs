@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'NordicTrack Commercial 1250',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   socialProof: '1.4k',
   h1: ['NordicTrack Commercial 1250', 'Treadmill Review'],
   standfirst:
@@ -434,7 +434,7 @@ export default {
       heading: 'Commercial 1250 vs the 1750, the T Series and Others',
       html: `          <p>
             Most buyers who look at the 1250 are choosing between it and one neighbour. Here is what
-            separates them on the figures NordicTrack publishes now.
+            separates them on the figures NordicTrack publishes now. If the Commercial LE is the other machine on your list, our <a href="/nordictrack-commercial-le-vs-1250/" class="text-[#0F62FE] font-medium">Commercial LE vs 1250 comparison</a> sets the two side by side.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Against the Commercial 1750</h3>
           <p>
@@ -611,6 +611,12 @@ export default {
   ],
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
+    {
+      kicker: 'Compare',
+      title: 'NordicTrack Commercial LE vs 1250',
+      blurb: 'Neither is proven quieter: no dB figure is published and both share a 22 x 60 in.',
+      url: '/nordictrack-commercial-le-vs-1250/',
+    },
     {
       kicker: 'Comparison',
       title: 'NordicTrack Commercial 1250 vs 1750',

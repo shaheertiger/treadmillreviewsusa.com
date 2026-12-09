@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-11-27',
-  modified: '2026-12-01',
+  modified: '2026-12-09',
   h1: ['CURSOR FITNESS Treadmills:', 'Walking Pads, Specs and Warranty'],
   standfirst:
     'CURSOR FITNESS is an Amazon-first budget brand: fourteen walking pads and folding treadmills listed under its name, almost all sold by one storefront, RUNHOME, with a one-year warranty. On Black Friday, 27 November 2026, its pads cost $94.99 to $199.99 and its auto-incline treadmills $254.99 to $289.99. They are reasonable incline walkers with handles, but several listings contradict themselves, so this guide sets out which figures hold and what to check before you order.',
@@ -397,7 +397,7 @@ export default {
             <a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium">treadmills with the highest incline</a>
             described it that way. On 27 November the same listing said 32%, with five steps of 0, 8, 16, 24 and 32%, and
             the deck still 15 inches high at the top. Listings change; the figure that counts is the one on the page
-            when you order.
+            when you order. Our list of the <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a> puts the steep walker alongside powered alternatives.
           </p>`,
     },
     {

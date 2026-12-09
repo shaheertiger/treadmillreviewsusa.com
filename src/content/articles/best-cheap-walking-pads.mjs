@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-01',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   method:
     'How we chose: Amazon listings (titles and bullet points) read through Amazon’s product API on 1 Dec 2026, plus makers’ own pages where they loaded. Not tested hands-on.',
   h1: ['Best Cheap', 'Walking Pads'],
@@ -142,7 +142,7 @@ export default {
             almost the same title at three different prices on 1 December, and Goplus sells an older 2.25HP
             2-in-1 under the same "<a href="/goplus-2-in-1-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Goplus 2 in 1</a> Folding Treadmill" name. The ASIN in the table is the listing
             our card links to. If a different listing is cheaper, compare its title and bullets line by line
-            before assuming it is the same pad. Our guide to <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a> lists every Goplus listing we found on Amazon and Costway’s store on 4 December 2026, with its price.
+            before assuming it is the same pad. Our guide to <a href="/how-much-does-a-goplus-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Goplus treadmill costs</a> lists every Goplus listing we found on Amazon and Costway’s store on 4 December 2026, with its price. For another budget brand, our page on <a href="/gymax-treadmills/" class="text-[#0F62FE] font-medium">GYMAX walking pads and treadmills</a> does the same for GYMAX.
           </p>`,
     },
     {
@@ -791,6 +791,18 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad and Budget Guides',
   related: [
+    {
+      kicker: 'Review',
+      title: 'GYMAX Treadmill Reviews',
+      blurb: 'GYMAX lists 10 treadmills on Amazon from $119.99 to $629.99 (9 Dec 2026): walking pads, a desk model and 15% incline folders.',
+      url: '/gymax-treadmills/',
+    },
+    {
+      kicker: 'Cost',
+      title: 'Best Treadmills Under $100',
+      blurb: 'Yes, treadmills under $100 exist: on 9 Dec 2026 Amazon listed walking pads from $65.95 to $99.99.',
+      url: '/best-treadmills-under-100/',
+    },
     {
       kicker: 'Walking pads',
       title: 'Best Pink Walking Pads',

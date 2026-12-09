@@ -6,9 +6,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-10-14',
-  modified: '2026-12-08',
+  modified: '2026-12-09',
   socialProof: '1.9k',
   h1: ['The Treadmill With the Highest Incline', 'Every Grade From 40% Down to 15%'],
   standfirst:
@@ -528,6 +528,12 @@ export default {
   ],
   relatedHeading: 'Related Incline Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best 30% Incline Treadmills',
+      blurb: 'The FreeMotion i11.9 reaches 30% with decline for $2,875; the CURSOR hits 32% by hand for $209.99 (Amazon, 9 Dec 2026).',
+      url: '/best-30-percent-incline-treadmills/',
+    },
     {
       kicker: 'Guide',
       title: 'What Is 40% Incline on a Treadmill?',

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-04',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   h1: ['How Much Does a', 'Goplus Treadmill Cost?'],
   standfirst:
     'A Goplus treadmill cost $119.99 to $629.99 on Amazon on 4 December 2026, with a median of $259.99 across 33 Goplus listings, and $129.99 to $722.99 on Costway&rsquo;s own store, where the same family is sold under the Costway name. Walking pads were $139.99 to $149.99, the 2.25 HP SuperFit 2-in-1 $119.99 to $199.99, the 4.75 HP 2-in-1 $329.99, folding running treadmills $239.99 to $307.97 and auto-incline models $399.99 to $629.99. Below: every listing, what each price step buys, the same model at both sellers, running costs, warranty and how Goplus compares with UREVO and WELLFIT at the same money.',
@@ -69,7 +69,7 @@ export default {
             We grouped the 33 Goplus treadmill listings on Amazon and the 27 treadmills on Costway&rsquo;s store by what they
             are, not by the words in their titles, which are long and overlap. Several Amazon listings are the same machine in
             a different colour, so the count of listings is higher than the count of models: we found 17 distinct models on
-            Amazon. Prices exclude sales tax.
+            Amazon. Prices exclude sales tax. If you are also weighing the GYMAX name, our <a href="/gymax-treadmills/" class="text-[#0F62FE] font-medium">GYMAX treadmill guide</a> sets out that range model by model.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>

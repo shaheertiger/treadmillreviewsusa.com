@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   socialProof: '1.2k',
   h1: ['How to Ground', 'a Treadmill'],
   standfirst:
@@ -662,6 +662,12 @@ export default {
   ],
   relatedHeading: 'Related Treadmill Electrical Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Anti-Static Treadmill Mats',
+      blurb: 'The Static Care 2 x 3 ft ESD floor mat, $60 with a 15 ft ground cord, is the best anti-static mat beside a treadmill.',
+      url: '/best-anti-static-treadmill-mats/',
+    },
     {
       kicker: 'Parent guide',
       title: 'Treadmill Static Shock',

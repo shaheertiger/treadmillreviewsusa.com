@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-01',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   h1: ['How Much Does an', 'Incline Treadmill Cost?'],
   standfirst:
     'An incline treadmill costs about $500 to $3,000 in December 2026, and the middle of the 29 branded full-size models we priced sits at about $1,100. Manual 32% to 40% walking treadmills start at about $190, and NordicTrack&rsquo;s 40% incline trainers list at $3,699 to $4,299. Every price below is from Amazon or the maker&rsquo;s own store on 1 December 2026 unless another date is given, with what each extra dollar buys and what an incline treadmill costs to run.',
@@ -174,7 +174,7 @@ export default {
       html: `          <p>
             Anything steeper than 15% is a high-incline treadmill, and the market has split in two. At the bottom are
             manual walking treadmills that prop the deck up to a fixed angle; at the top are powered machines that change
-            grade under you during a workout. Little sits in between.
+            grade under you during a workout. Little sits in between. Our picks of the <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a> cover both kinds of machine.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[700px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Machine</th><th class="${th}">Incline</th><th class="${th}">Price</th><th class="${th}">Key figures stated by the seller</th></tr></thead>

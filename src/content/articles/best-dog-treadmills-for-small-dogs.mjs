@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Dog Treadmills for Small Dogs',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-11-05',
-  modified: '2026-11-30',
+  modified: '2026-12-09',
   socialProof: '1.5k',
   h1: ['Best Dog Treadmills for Small Dogs', 'Sized for Toy and Small Breeds'],
   standfirst:
@@ -195,7 +195,7 @@ export default {
           <p>
             <strong>Side panels.</strong> Panels along both sides keep a small dog centred and stop it stepping
             sideways off the belt. The GoPets are built with them; the GYMAX 2 HP’s are removable,
-            because its machine converts to a walking pad for a person. For a small dog, keep them on.
+            because its machine converts to a walking pad for a person. For a small dog, keep them on. For the rest of the brand’s line-up, see our guide to <a href="/gymax-treadmills/" class="text-[#0F62FE] font-medium">GYMAX treadmills</a>.
           </p>
           <p>
             <strong>A remote or a stop you can reach.</strong> You should be standing beside the dog, not

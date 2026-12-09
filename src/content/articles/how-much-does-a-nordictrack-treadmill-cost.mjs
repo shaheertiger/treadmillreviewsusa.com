@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-11-21',
-  modified: '2026-12-08',
+  modified: '2026-12-09',
   socialProof: '2.1k',
   h1: ['How Much Does a', 'NordicTrack Treadmill Cost?'],
   standfirst: `Most NordicTrack treadmills sell for $1,599 to $2,999 this Black Friday, against list prices of $1,999 to $4,299, and the touchscreen models add an iFIT Pro membership at $39 a month or $396 a year. Here is every current model, the real three- and five-year cost, and where each is cheapest.`,
@@ -301,7 +301,7 @@ export default {
             costs about as much as the machine: $1,980 is more than the Black Friday price of either
             T Series or the Commercial 1250, and within $20 of a Commercial 1750. And the gap between
             models shrinks once the membership is in: a Commercial 1750 costs 25% more than a 1250 to
-            buy, but only about 11% more to own for five years with iFIT.
+            buy, but only about 11% more to own for five years with iFIT. Our <a href="/nordictrack-commercial-le-vs-1250/" class="text-[#0F62FE] font-medium">Commercial LE vs 1250</a> comparison runs the same kind of ownership sums for those two machines.
           </p>
           <p>
             That second point cuts in favour of buying up a model. If you have already decided to pay

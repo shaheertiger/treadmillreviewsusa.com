@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-10-13',
-  modified: '2026-12-08',
+  modified: '2026-12-09',
   socialProof: '2.2k',
   h1: ['Best NordicTrack Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -297,7 +297,7 @@ export default {
             are mostly screen and speed: 10 inches tilting on the 1250, 16 pivoting on the 1750, 24
             pivoting and 14 mph on the 2450. Our
             <a href="/nordictrack-commercial-1250-vs-1750/" class="text-[#0F62FE] font-medium">1250 vs 1750 comparison</a>
-            works through the most common choice within the series.
+            works through the most common choice within the series. Our <a href="/nordictrack-commercial-le-vs-1250/" class="text-[#0F62FE] font-medium">NordicTrack Commercial LE vs 1250</a> guide does the same for the LE and the 1250.
           </p>
           <p>
             <strong>X Series: the incline tier.</strong> The X16 and X24 are incline trainers:

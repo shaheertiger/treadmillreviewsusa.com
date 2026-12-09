@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   socialProof: '1.2k',
   h1: ['Best Folding Treadmills With Incline', 'Real Treadmills That Climb, Then Fold Away'],
   standfirst:
@@ -376,7 +376,7 @@ export default {
             well-known 12% incline <a href="/treadmill-walking-workouts/" class="text-[#0F62FE] font-medium" data-autolink>walking workouts</a>, and 15% or more matters mainly to hikers training
             for steep trails or to walkers who want more effort without walking faster. If that is
             you, the THERUN 16% and the MERACH are the folding options; if you want steeper still,
-            that is incline-trainer territory, and those do not fold.
+            that is incline-trainer territory, and those do not fold. For the steeper end of the market, folding or not, see our roundup of the <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a>.
           </p>
           <p>
             Steep incline walking is hard work, so build up over weeks rather than starting at the

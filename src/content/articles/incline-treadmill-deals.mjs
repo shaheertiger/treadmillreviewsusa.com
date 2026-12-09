@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Re-checked 2 Dec 2026',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-11-30',
-  modified: '2026-12-02',
+  modified: '2026-12-09',
   h1: ['Incline Treadmill Deals', 'Cyber Monday 2026'],
   standfirst:
     'We read the price of every incline treadmill on this page on Cyber Monday, 30 November 2026, and again on Wednesday 2 December, after Amazon’s Cyber Monday deal labels had ended, from Amazon and from Sole’s and Horizon’s own stores. Two deals are still clearly better than anything we recorded before Cyber Monday: the NordicTrack Commercial LE (12% incline, -3% decline), still $999.99, and the 45% Sunny Health & Fitness Versatile, now $1,840.70. The budget THERUN and MERACH folders went back up by $70 to $180, while Sole’s and Horizon’s sale prices are unchanged and run to 5 and 6 December.',
@@ -182,7 +182,7 @@ export default {
             device shelf. At $999.99 it was $439.11 cheaper than the 1250 on Cyber Monday and $500 cheaper on
             2 December, when the 1250 had gone back up and the LE had not, and it is the cheapest treadmill on
             this page that offers both incline and decline. Its listing does not give a belt size,
-            motor rating or maximum user weight, so we have left those off.
+            motor rating or maximum user weight, so we have left those off. For how the LE stacks up against the Commercial 1250, see our <a href="/nordictrack-commercial-le-vs-1250/" class="text-[#0F62FE] font-medium">NordicTrack Commercial LE vs 1250</a> guide.
           </p>
           <p>
             <strong>Why the Sunny counts.</strong> Its $1,898 price was already there on Saturday 28 November

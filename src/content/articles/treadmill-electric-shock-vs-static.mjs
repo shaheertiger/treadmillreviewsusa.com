@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Safety',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   socialProof: '1.1k',
   h1: ['Treadmill Electric Shock', 'or Just Static?'],
   standfirst:
@@ -135,7 +135,7 @@ export default {
             not a reason to worry about your safety. The fixes (humidity, a mat between the machine and
             carpet, and a properly grounded outlet) are covered in full in the
             <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>
-            guide.
+            guide. If you want a mat made for the job, our list of the <a href="/best-anti-static-treadmill-mats/" class="text-[#0F62FE] font-medium">best anti-static treadmill mats</a> compares the options.
           </p>`,
     },
     {

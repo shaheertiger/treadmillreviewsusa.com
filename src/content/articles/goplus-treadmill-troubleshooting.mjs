@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-01',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   socialProof: '1.0k',
   h1: ['Goplus Treadmill Troubleshooting:', 'Power, Remote Pairing, Error Codes and Belt'],
   standfirst:
@@ -267,7 +267,7 @@ export default {
             The SP37514 manual&rsquo;s table &ldquo;Error messages on electronic meter and elimination
             methods&rdquo; lists seven codes and an abnormal-display entry. The causes and fixes below are
             Costway&rsquo;s own wording, lightly tidied. Other Goplus walking pads may use a different
-            controller, so if your manual has its own table, use that one.
+            controller, so if your manual has its own table, use that one. If your machine is sold under the GYMAX name instead, our <a href="/gymax-treadmills/" class="text-[#0F62FE] font-medium">GYMAX treadmill reviews</a> cover that range.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

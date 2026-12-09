@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-11-06',
-  modified: '2026-12-04',
+  modified: '2026-12-09',
   socialProof: '1.9k',
   h1: ['Best Treadmills', 'Under $200'],
   standfirst:
@@ -393,6 +393,12 @@ export default {
   ],
   relatedHeading: 'Related Budget Treadmill Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'Best Treadmills Under $100',
+      blurb: 'Yes, treadmills under $100 exist: on 9 Dec 2026 Amazon listed walking pads from $65.95 to $99.99.',
+      url: '/best-treadmills-under-100/',
+    },
     {
       kicker: 'By price',
       title: 'Best Treadmills Under $500',

@@ -75,6 +75,20 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-home/',
           },
           {
+            title: 'Best Rebounders for Seniors (2026): 7 Picks With Stability Bars',
+            description:
+              'The JumpSport 39" Premium is the best rebounder for seniors: arched legs, a 30-40 in. handlebar and a 275 lb rating for $429.99. Seven picks from $99.99.',
+            badge: 'Roundup',
+            url: '/best-rebounders-for-seniors/',
+          },
+          {
+            title: 'Best Anti-Static Treadmill Mats (2026): 7 Picks That Drain Static',
+            description:
+              'The Static Care 2 x 3 ft ESD floor mat, $60 with a 15 ft ground cord, is the best anti-static mat beside a treadmill. 7 picks from $8.34, 9 Dec 2026.',
+            badge: 'Roundup',
+            url: '/best-anti-static-treadmill-mats/',
+          },
+          {
             title: 'Best 4 HP Treadmills (2026): 7 Picks, Peak vs Continuous Checked',
             description:
               'Only 1 of 7 "4 HP" treadmills states its continuous rating: 2 HP. The 3G Cardio Elite Runner X ($4,250) is best overall; UREVO is best under $1,000.',
@@ -466,6 +480,13 @@ export const SECTIONS: Section[] = [
               'Steep-incline trainers for hill and trail-style training, from 12% to 40% grade.',
             badge: 'Incline',
             url: '/best-incline-treadmills/',
+          },
+          {
+            title: 'Best 30% Incline Treadmills (2026): 6 Picks From 25% to 32%',
+            description:
+              'The FreeMotion i11.9 reaches 30% with decline for $2,875; the CURSOR hits 32% by hand for $209.99 (Amazon, 9 Dec 2026). 30% is 16.7 degrees. Six picks.',
+            badge: 'Roundup',
+            url: '/best-30-percent-incline-treadmills/',
           },
           {
             title: 'Best Treadmills for 12-3-30 (2026): 7 Picks That Reach 12%',
@@ -996,6 +1017,13 @@ export const SECTIONS: Section[] = [
               'Typical US prices from walking pads to gym machines, what each tier buys, and the costs after checkout.',
             badge: 'Price tiers',
             url: '/how-much-does-a-treadmill-cost/',
+          },
+          {
+            title: 'Best Treadmills Under $100 (2026): 7 Walking Pads From $65.95',
+            description:
+              'Yes, treadmills under $100 exist: on 9 Dec 2026 Amazon listed walking pads from $65.95 to $99.99. 7 picks, and the limits on motor, capacity and warranty.',
+            badge: 'Cost guide',
+            url: '/best-treadmills-under-100/',
           },
           {
             title: 'Treadmill Drive Belt Replacement Cost (2026): $20-$40, Median $25',
@@ -1657,6 +1685,13 @@ export const SECTIONS: Section[] = [
             description: 'The full C-Series, Commercial Series and X Series lineup, explained.',
             badge: 'Brand guide',
             url: '/nordictrack/',
+          },
+          {
+            title: 'GYMAX Treadmill Reviews (2026): 10 Models From $119.99 Checked',
+            description:
+              'GYMAX lists 10 treadmills on Amazon from $119.99 to $629.99 (9 Dec 2026): walking pads, a desk model and 15% incline folders. Specs, limits and gaps.',
+            badge: 'Review',
+            url: '/gymax-treadmills/',
           },
           {
             title: 'XTERRA TR95H Hiker Treadmill Review (2026): Specs, Price, Desk',
@@ -2878,6 +2913,13 @@ export const SECTIONS: Section[] = [
               'The two lines compared on what NordicTrack confirms, and who each one suits.',
             badge: 'NordicTrack',
             url: '/nordictrack-t-series-vs-commercial/',
+          },
+          {
+            title: 'NordicTrack Commercial LE vs 1250 (2026): Which Is Quieter?',
+            description:
+              'Neither is proven quieter: no dB figure is published and both share a 22 x 60 in. deck. The LE is $500 less on Amazon; the 1250 adds a 10 in. touchscreen.',
+            badge: 'Comparison',
+            url: '/nordictrack-commercial-le-vs-1250/',
           },
           {
             title: 'Sole vs. NordicTrack',

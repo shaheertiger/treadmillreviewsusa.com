@@ -70,9 +70,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-09',
   h1: ['Treadmill Incline Chart', '0 to 40% in Degrees, Inches and Feet'],
   standfirst:
     'Every whole-number treadmill grade from 0% to 40%, converted to degrees, to inches of deck rise and to feet climbed per mile. 10% is 5.7 degrees, 15% is 8.5 degrees and 40% is 21.8 degrees, and a 60-inch belt at 15% lifts its front about 9 inches.',
@@ -266,7 +266,7 @@ export default {
           <p>
             Up to 20% the shortcut is good to about a tenth of a degree, which is finer than any
             treadmill display. On an incline trainer at 30 to 40% it reads 0.4 to 1.1 degrees too high,
-            so use arctan there.
+            so use arctan there. To see which machines actually reach that range, read our guide to the <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a>.
           </p>
           <h3>Worked example: a hill you want to copy</h3>
           <p>

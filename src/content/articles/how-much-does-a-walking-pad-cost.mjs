@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   h1: ['How Much Does', 'a Walking Pad Cost?'],
   standfirst: `Most walking pads cost between about $130 and $450, and pads with incline, a handrail or a fold-up running mode stretch the range to roughly $800. Here is what each type costs today, what the extra money buys, and what you will spend after checkout.`,
   ctas: [
@@ -368,7 +368,7 @@ export default {
           <p>
             <strong>Occasional walking, one user, average height: the budget tier.</strong> A flat
             pad at $130 to $250 does the job for a daily walk or an hour at a desk. Spend the savings
-            on a mat and lubricant, and keep to the weight limit.
+            on a mat and lubricant, and keep to the weight limit. To see what the very bottom of the market looks like, our roundup of the <a href="/best-treadmills-under-100/" class="text-[#0F62FE] font-medium">best treadmills under $100</a> goes through the pads at that price.
           </p>
           <p>
             <strong>Several hours a day at a desk, or a tall walker: the mid-range tier.</strong> A

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-10-18',
-  modified: '2026-12-04',
+  modified: '2026-12-09',
   socialProof: '1.4k',
   h1: ['Where to Buy Treadmills Cheap:', 'Ranked by What You Really Pay'],
   standfirst:
@@ -42,7 +42,7 @@ export default {
             full-size machine from an established brand, followed by model-year clearance and
             manufacturer-refurbished units. The cheapest new treadmills on Amazon and Walmart are
             cheap to buy but are mostly walking pads, and they are only the cheapest option if
-            walking is all you will ever do.</strong> The <a href="/treaflow-walking-pad/" class="text-[#0F62FE] font-medium">Treaflow walking pad</a>, at $110 to $160, is a typical example: a light under-desk pad sold mainly through third-party Amazon sellers.
+            walking is all you will ever do.</strong> The <a href="/treaflow-walking-pad/" class="text-[#0F62FE] font-medium">Treaflow walking pad</a>, at $110 to $160, is a typical example: a light under-desk pad sold mainly through third-party Amazon sellers. If your budget is tighter still, our list of the <a href="/best-treadmills-under-100/" class="text-[#0F62FE] font-medium">best treadmills under $100</a> shows what the cheapest pads offer and where they fall short.
           </p>
           <p>
             That ranking assumes two things: that you can inspect a machine properly, and that you

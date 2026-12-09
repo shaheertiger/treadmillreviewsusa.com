@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   socialProof: '1.1k',
   h1: ['Best Rebounders', 'for Heavy People'],
   standfirst:
@@ -649,6 +649,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Rebounders for Seniors',
+      blurb: 'The JumpSport 39" Premium is the best rebounder for seniors: arched legs, a 30-40 in.',
+      url: '/best-rebounders-for-seniors/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Rebounders',

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   socialProof: '3.1k',
   h1: ['Best Treadmills', 'Under $300'],
   standfirst:
@@ -280,7 +280,7 @@ export default {
       heading: 'Who Should Spend Differently',
       html: `          <p>
             A $300 pad is a good answer for indoor walking on a small budget. Several buyers should
-            put the money somewhere else. One more budget pad with a peg-set incline is covered in our <a href="/treaflow-walking-pad/" class="text-[#0F62FE] font-medium">TREAFLOW walking pad review</a>.
+            put the money somewhere else. One more budget pad with a peg-set incline is covered in our <a href="/treaflow-walking-pad/" class="text-[#0F62FE] font-medium">TREAFLOW walking pad review</a>. For buyers working with an even smaller budget, our picks for the <a href="/best-treadmills-under-100/" class="text-[#0F62FE] font-medium">best treadmills under $100</a> cover the lowest price band.
           </p>
           <p>
             <strong>If you want to run,</strong> save. Full-size treadmills with a 55-inch deck start
