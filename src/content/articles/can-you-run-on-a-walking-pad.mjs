@@ -1,8 +1,8 @@
 export default {
   slug: 'can-you-run-on-a-walking-pad',
-  title: 'Can You Run on a Walking Pad? Mostly No: Speeds and Limits',
+  title: 'Can You Run on a Walking Pad? Most Stop at 4 mph, a Few at 6',
   description:
-    'Mostly no: flat walking pads top out around 3.5 to 4 mph, and some 2-in-1 models reach about 6 mph for a light jog. What breaks if you run, and what to buy.',
+    'Mostly no: flat walking pads top out at 3.5 to 4 mph, and 2-in-1 models with a fold-up rail reach about 6 mph, enough for a light jog. What breaks if you run.',
   crumbLabel: 'Can You Run on a Walking Pad?',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
