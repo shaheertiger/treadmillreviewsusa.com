@@ -22,7 +22,8 @@ The daily run writes these six. Each engine's picks come from the page types tha
 
 **DuckDuckGo** (344 visitors, 2026-12-02 to 2026-12-09; top types: brand 1.76x, roundup: treadmills & pads 1.52x, fix 1.31x, guide/question 1.31x)
 
-- **PICK** `doaho-treadmills`: brand, supports /best-incline-treadmills/ ("doaho tredmaills inclines for women prices" 9 imp)
+- **PICK** `gymax-treadmills`: brand, supports /goplus-2-in-1-treadmill/ (roundup-queue item "Gymax treadmill"; brand is the top DuckDuckGo type)
+- SKIP `doaho-treadmills`: DOAHO sells only car tools on Amazon US; no treadmills exist to review
 - **PICK** `best-anti-static-treadmill-mats`: roundup, supports /treadmill-static-shock/ ("why rubber treadmill mat still generates static")
 - **PICK** `best-rebounders-for-seniors`: roundup, supports /best-rebounders/ ("best rebounders for seniors")
 - Not picked (already answered): Yesoul T5 vs T3S Plus (/yesoul-t5-plus-treadmill/), ProForm won't start (frozen parent), NordicTrack-without-iFIT, belt length and 40% incline queries (pages published 8 Dec)
