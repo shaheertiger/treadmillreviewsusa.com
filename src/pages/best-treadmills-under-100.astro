@@ -1,0 +1,1003 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Best Treadmills Under $100 (2026): 7 Walking Pads From $65.95";
+const description =
+  "Yes, treadmills under $100 exist: on 9 Dec 2026 Amazon listed walking pads from $65.95 to $99.99. 7 picks, and the limits on motor, capacity and warranty.";
+
+const PRODUCTS = [
+  {
+    id: "viamotion-incline-handle-bar",
+    name: "Viamotion Walking Pad with Incline and Handle Bar",
+    brand: "Viamotion",
+    category: "Best Treadmill Under $100 Overall",
+    badge: "Best Overall",
+    amazonUrl: "https://www.amazon.com/dp/B0GGLS9NQV?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41guRx7wD-L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $100 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":100,"high":100},
+    specs: "0.6–3.8 mph · \"4-degree\" adjustable incline · folding handle bar · brushless motor, 45 dB · LED display · 1 yr motor warranty (per the Amazon listing)",
+    pros: [
+      "The only listing under $100 that states a warranty: one year on the motor",
+      "A sturdy folding handle and an adjustable incline, per the listing",
+      "Up to 3.8 mph, enough for a brisk walk",
+      "Folds to store upright or slide under a bed or sofa",
+    ],
+    cons: [
+      "No maximum user weight stated",
+      "No belt size or dimensions stated",
+      "The incline is given only as \"4-degree\", with no percentage",
+    ],
+    bottomLine: "The sub-$100 walking pad that commits to the most in writing: a handle, an incline and a one-year motor warranty for $99.99. Ask the seller for the weight limit first.",
+    description: "The Viamotion Walking Pad with Incline and Handle Bar is our overall pick because it is the only listing under $100 that states a warranty term. Its Amazon listing describes sturdy handles for support while walking, a 4-degree adjustable incline, an LED display in the center of the deck that shows time, distance, speed and calories, real speed feedback and a speed range of 0.6 to 3.8 mph. It says the pad folds to store upright against a wall or under a bed or sofa, taking up less than 0.5 square meters, and runs on a brushless motor with noise reduction at about 45 dB. The listing offers a one-year motor warranty and 24-hour customer service. If the 4-degree figure means four degrees of angle, it is about a 7% grade. What the listing does not give is a maximum user weight, a belt size or overall dimensions, so check those with the seller before you order if you are tall or heavier. Amazon showed $99.99 on 9 December 2026.",
+  },
+  {
+    id: "jexsurge-8-incline",
+    name: "Jexsurge Walking Pad Treadmill with 8% Incline",
+    brand: "Jexsurge",
+    category: "Best Walking Pad Under $100 With Incline",
+    badge: "Best With Incline",
+    amazonUrl: "https://www.amazon.com/dp/B0HK7Y5RN4?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41dD-NY0EGL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $95 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":95,"high":95},
+    specs: "0–8% incline · 38 x 90 cm (about 15 x 35.4 in.) deck · 2.0 HP, 45 dB · 100 kg (220 lb) limit · 10.5 cm (4.1 in.) thick · 15.5 kg (34 lb) (per the Amazon listing)",
+    pros: [
+      "A stated 0 to 8% incline, the steepest figure under $100",
+      "The fullest spec sheet here: deck size, thickness, weight and capacity",
+      "Light at 15.5 kg (about 34 lb), with wheels for moving it",
+      "Remote, lubricant and hex wrench in the box",
+    ],
+    cons: [
+      "No speed range stated anywhere in the listing",
+      "A 220 lb limit rules out heavier walkers",
+      "No warranty term stated",
+    ],
+    bottomLine: "The pick if you want to walk uphill on a $95 budget, and the listing that gives the most measurements. Confirm the top speed with the seller.",
+    description: "The Jexsurge Walking Pad Treadmill with 8% Incline is the most fully described pad under $100. Its Amazon listing gives a 0 to 8% adjustable incline for switching between flat and ramp modes, a 38 by 90 cm deck (about 15 by 35.4 inches) with a 5-layer anti-slip belt that it says absorbs up to 92% of shock, a 2.0 HP motor running at 45 dB, a load limit of 100 kg (about 220 lb), a body 10.5 cm (about 4.1 inches) thick that slides under a bed or sofa, and a weight of 15.5 kg (about 34 lb) with wheels for moving it. It starts with one touch, shows speed, distance and calories on an LED screen and comes with a remote, lubricant, a hex wrench, the power cord and a manual. The shock-absorption figure is the seller's and is not repeated here as a fact. The odd gap is speed: the listing never states a speed range, so ask before you buy if pace matters to you. It also states no warranty term. Amazon showed $94.99 on 9 December 2026.",
+  },
+  {
+    id: "therun-under-desk",
+    name: "THERUN Walking Pad Under Desk Treadmill",
+    brand: "THERUN",
+    category: "Best Under-Desk Treadmill Under $100",
+    badge: "Best for Under a Desk",
+    amazonUrl: "https://www.amazon.com/dp/B0H152FSY6?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41lAifRSuTL._SL500_.jpg","width":500,"height":498},
+    reviewUrl: null,
+    priceRange: "About $100 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":100,"high":100},
+    specs: "0.6–3.8 mph · 2.5 HP · 15 x 35.5 in. belt (bullets) · 265 lb (bullets; title says 300 lb) · 4.96 in. tall · no assembly (per the Amazon listing)",
+    pros: [
+      "Ready to use out of the box, with no assembly, per the listing",
+      "A 15-inch-wide belt and 6 silicone shock absorbers",
+      "Up to 3.8 mph with a remote",
+      "At 4.96 inches tall, slides under many sofas and beds",
+    ],
+    cons: [
+      "Title and bullets disagree on capacity (300 lb vs 265 lb) and belt length (40 in. vs 35.5 in.)",
+      "No handle",
+      "No warranty term stated",
+    ],
+    bottomLine: "A no-fuss under-desk pad for $99.99. Plan around the lower figures in its listing: 265 lb and a 35.5-inch belt.",
+    description: "The THERUN Walking Pad Under Desk Treadmill is the pick for desk walking because it needs no assembly and is built around a slow under-desk mode and a walking mode. Its Amazon listing describes a speed range of 0.6 to 3.8 mph, a 2.5 HP motor, built-in front transport wheels, a height of 4.96 inches for storage under a sofa or bed, a 5-layer anti-slip belt and 6 silicone shock absorbers, with a remote and a smart LED display. The listing contradicts itself twice. Its title says 300 lb and a 40-inch belt; its bullets say the motor supports up to 265 pounds and the belt is 35.5 inches long and 15 inches wide. We would plan around the lower figures until the seller confirms otherwise. The listing states no warranty term. Amazon showed $99.99 on 9 December 2026.",
+  },
+  {
+    id: "yagud-incline-handle-bar",
+    name: "Yagud Incline Walking Pad with Handle Bar",
+    brand: "Yagud",
+    category: "Best Compact Walking Pad With Handles Under $100",
+    badge: "Dimensions Stated",
+    amazonUrl: "https://www.amazon.com/dp/B0DNZ3GPB8?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41RuKVIcURL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $99 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":99,"high":99},
+    specs: "0.6–3.8 mph · 220 lb limit · 44.69 x 18.9 x 4.41 in. · foldable handles · remote · 5-layer belt (per the Amazon listing)",
+    pros: [
+      "Full dimensions stated, so you can check it fits before buying",
+      "The lowest stated height here at 4.41 inches",
+      "Foldable handles plus a remote for speed and start/stop",
+      "Ready to use out of the box, per the listing",
+    ],
+    cons: [
+      "A 220 lb weight limit",
+      "Incline is in the title but no incline figure is given",
+      "No motor rating or warranty term stated",
+    ],
+    bottomLine: "A handle-equipped pad whose listing tells you exactly how much floor it needs. Fine for walkers under about 200 lb.",
+    description: "The Yagud Incline Walking Pad with Handle Bar is the pick for small rooms because its listing gives full dimensions: 44.69 by 18.9 by 4.41 inches, the lowest stated height on this page. Its Amazon listing describes a speed range of 0.6 to 3.8 mph, a 220 lb weight limit, an LED display showing speed, distance, time and calories, a remote to change speed and start or stop the belt, transport wheels, a 5-layer non-slip belt and silicone shock absorbers, and sturdy foldable handles. It says the pad is ready to use out of the box. The title mentions incline, but the bullets give no incline figure, so do not buy it for incline. The listing names no motor rating and no warranty term; it promises only that the Yagud team will help with problems. Amazon showed $98.99 on 9 December 2026.",
+  },
+  {
+    id: "ourpeace-mini-handle-bar",
+    name: "OURPEACE Mini Treadmill with Handle Bar",
+    brand: "OURPEACE",
+    category: "Highest Stated Capacity Under $100",
+    badge: "Highest Stated Capacity",
+    amazonUrl: "https://www.amazon.com/dp/B0HN1LMBRT?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41K7ajLzwcL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $76 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":76,"high":76},
+    specs: "0.6–7.6 mph · 350 lb limit · 3.0 HP · detachable handle rail · under 45 dB · 365-day after-sales support (per the Amazon listing)",
+    pros: [
+      "The highest stated weight limit under $100, at 350 lb",
+      "The widest stated speed range, 0.6 to 7.6 mph",
+      "A detachable rail turns it into a flat under-desk pad",
+      "Round-the-clock support for 365 days, per the listing",
+    ],
+    cons: [
+      "Unusually high claims for $75.99; get them confirmed in writing",
+      "No belt size, dimensions or incline figure stated",
+      "Support is promised, but no warranty term",
+    ],
+    bottomLine: "On paper the most capable pad here for $75.99. The listing is long on adjectives and short on measurements, so confirm capacity and belt size with the seller.",
+    description: "The OURPEACE Mini Treadmill with Handle Bar makes the biggest claims under $100. Its Amazon listing describes a 3.0 HP motor running under 45 dB, a 350 lb weight limit, speeds from 0.6 to 7.6 mph, a multi-layer anti-slip deck, and a handle rail that detaches to turn the machine into a low-profile walking pad for use under a desk. It mentions incline in its title and bullets but gives no incline figure, and it promises 365 days of round-the-clock after-sales assistance. Two things temper the pick. The listing gives no belt size, so the 7.6 mph top speed may not be usable for a jog on a short walking-pad belt, and 350 lb and 3.0 HP are high figures for $75.99 with no stated warranty behind them. If you need the capacity, ask the seller to confirm it before you buy. Amazon showed $75.99 on 9 December 2026.",
+  },
+  {
+    id: "olixis-folding-handle-bar",
+    name: "OLIXIS Folding Walking Pad Treadmill with Handle Bar",
+    brand: "OLIXIS",
+    category: "Best Walking Pad With a Handle Under $80",
+    badge: "Best Handle Under $80",
+    amazonUrl: "https://www.amazon.com/dp/B0H8RYNB2L?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41y6RwzEBDL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $80 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":80,"high":80},
+    specs: "0.6–3.0 mph · folding handle bar · LED display with steps · remote · safety key (E14 if missing) · front wheels (per the Amazon listing)",
+    pros: [
+      "A folding handle bar for under $80",
+      "The display counts steps as well as time, distance, speed and calories",
+      "A safety key that stops the belt, with its error code explained",
+      "Slim frame with front transport wheels",
+    ],
+    cons: [
+      "Tops out at 3.0 mph, the slowest here",
+      "No weight limit, motor rating or belt size stated",
+      "No warranty term stated",
+    ],
+    bottomLine: "A low-cost pad with a handle for slow walking and desk use. Not for brisk walkers, and the weight limit is unknown.",
+    description: "The OLIXIS Folding Walking Pad Treadmill with Handle Bar is the cheapest pick with a handle bar that folds away. Its Amazon listing describes a 3-in-1 design for desk use, walking and light jogging, a speed range of 0.6 to 3.0 mph, an LED display showing time, distance, speed, steps and estimated calories, a wireless remote, a low-profile frame with front transport wheels, and a safety key that clips to your clothing. The listing says the pad shows error code E14 and will not start if the key is missing or not fitted correctly. At 3.0 mph the top speed is a 20-minute mile, so the jogging mode is very gentle. The listing states no weight limit, motor rating, belt size or warranty term. Amazon showed $79.95 on 9 December 2026.",
+  },
+  {
+    id: "dumos-walking-pad",
+    name: "DUMOS Walking Pad Treadmill",
+    brand: "DUMOS",
+    category: "Cheapest Treadmill on Amazon",
+    badge: "Cheapest",
+    amazonUrl: "https://www.amazon.com/dp/B0HGQR2XGH?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/31z4Nz+9g2L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $66 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":66,"high":66},
+    specs: "0.6–3.1 mph in three zones · armless · remote · LED display · safety key (E14 if missing) · silicone lubricant included (per the Amazon listing)",
+    pros: [
+      "The lowest price we found for a motorized treadmill: $65.95",
+      "Clear speed zones for desk work, walking and a light jog",
+      "Remote and LED display for time, speed, distance and calories",
+      "Lubricant included",
+    ],
+    cons: [
+      "Tops out at 3.1 mph",
+      "No weight limit, motor rating, belt size or dimensions stated",
+      "No warranty term and no handle",
+    ],
+    bottomLine: "The answer to \"what is the cheapest treadmill?\" on 9 December 2026. Buy it for slow desk walking only, and keep the box for returns.",
+    description: "The DUMOS Walking Pad Treadmill was the cheapest motorized treadmill we found on Amazon on 9 December 2026, at $65.95. Its listing describes an armless pad with a speed range of 0.6 to 3.1 mph split into three zones: 0.6 to 1.5 mph for desk work, 0.6 to 2.5 for walking and 2.5 to 3.1 for what it calls light running. It has a remote, an LED display showing time, speed, distance and calories, and a quiet motor, and it comes with silicone lubricant. The listing says the treadmill runs only when the safety key is attached and shows error E14 if the key is not inserted correctly. That is close to everything it states: there is no weight limit, motor rating, belt size, dimension or warranty term. For slow walking at a desk it is the lowest-cost way in; for anything more, spend a little more.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "By Price", item: "https://www.treadmillreviewsusa.com/price/" },
+        { "@type": "ListItem", position: 3, name: "Best Treadmills Under $100", item: "https://www.treadmillreviewsusa.com/best-treadmills-under-100/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is there a treadmill that costs $85?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. On 9 December 2026 Amazon listed several motorized walking pads below $85, including the DUMOS Walking Pad Treadmill at $65.95, the OURPEACE Mini Treadmill with Handle Bar at $75.99 and the OLIXIS Folding Walking Pad with Handle Bar at $79.95. They are walking pads, not full-size treadmills, and prices on these listings change often.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the cheapest treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The cheapest motorized treadmill we found on Amazon on 9 December 2026 was the DUMOS Walking Pad Treadmill at $65.95, an armless walking pad that tops out at 3.1 mph. The cheapest manual treadmill we found the same day was $119.99.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Are there manual treadmills under $100?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Not on the day we checked. The cheapest manual treadmill in Amazon's results on 9 December 2026 was the AKLUER Dual Flywheel Manual Treadmill at $119.99, and the Sunny Health & Fitness Foldable Manual Walking Treadmill was $199.99. Every treadmill we found under $100 was a motorized walking pad.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can you run on a treadmill under $100?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No, not in any meaningful way. Five of our seven picks stop between 3.0 and 3.8 mph, a walking pace (Jexsurge states no speed), and the two that state a belt size give about 35.5 inches, which is short for a running stride. The OURPEACE listing claims 7.6 mph, but states no belt size or warranty to back it up.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much weight can a $100 treadmill hold?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It depends on the listing, and three of our seven picks do not say. Jexsurge and Yagud state 220 lb, THERUN states 265 lb in its bullets (300 lb in its title) and OURPEACE claims 350 lb. If you weigh more than about 200 lb, look for a machine with a clearly stated, higher rating; our weight capacity guide explains how much margin to leave.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the average treadmill price?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Most new home treadmills cost roughly $400 to $2,000, and most walking pads roughly $200 to $600, as our guide to how much a treadmill costs explains. The walking pads on this page, at $65.95 to $99.99 on 9 December 2026, sit below even the usual walking pad range.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is a walking pad under $100 worth buying?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For slow walking at a desk or at home, it can be, as long as you are within its weight limit and test it inside the return window. Only one of the seven listings here states a warranty, so if you can stretch to $150 to $200, a walking pad from a better-known brand is the safer buy.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-09",
+      dateModified: "2026-12-09",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 7,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/best-treadmills-under-100/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/best-treadmills-under-100/";
+const HUB = SECTIONS.find((s) => s.slug === "price");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-09",
+    modifiedTime: "2026-12-09",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "best treadmills under $100",
+      "treadmill under $100",
+      "treadmill under 100",
+      "cheap treadmill under 100 dollars",
+      "cheapest treadmill",
+      "walking pad under $100",
+      "treadmill for 85 dollars",
+      "cheap walking pad",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Best Overall: Viamotion Walking Pad with Incline and Handle Bar", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/price/">By Price</a>
+        <span aria-hidden="true">›</span>
+        <span>Buying Guide</span>
+      </nav>
+      <h1 class="ed-title">Best Treadmills Under $100</h1>
+      <p class="ed-dek">
+        Yes, you can buy a treadmill for $85, or even $66: on 9 December 2026 Amazon listed seven walking pads between $65.95 and $99.99. Every one is a small motorized walking pad from a marketplace brand, most top out between 3 and 3.8 mph, and only one states a warranty. Here is what each listing actually promises, and what $100 cannot buy.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 9, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">How we chose: makers’ published specifications and manuals, independent reviews and owner reports, cross-checked. Not tested hands-on.</span>
+        </div>
+        <a href="#top-picks" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        We may earn a commission when you buy through the links below. It costs you nothing and never decides a ranking. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#viamotion-incline-handle-bar"><img src="https://m.media-amazon.com/images/I/41guRx7wD-L._SL500_.jpg" alt="Viamotion Walking Pad with Incline and Handle Bar" width="500" height="500" decoding="async" /></a>
+          <a href="#jexsurge-8-incline"><img src="https://m.media-amazon.com/images/I/41dD-NY0EGL._SL500_.jpg" alt="Jexsurge Walking Pad Treadmill with 8% Incline" width="500" height="500" decoding="async" /></a>
+          <a href="#therun-under-desk"><img src="https://m.media-amazon.com/images/I/41lAifRSuTL._SL500_.jpg" alt="THERUN Walking Pad Under Desk Treadmill" width="500" height="498" decoding="async" /></a>
+        </div>
+        <figcaption>Viamotion Walking Pad with Incline and Handle Bar · Jexsurge Walking Pad Treadmill with 8% Incline · THERUN Walking Pad Under Desk Treadmill</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          Searches like "is there a treadmill that costs 85 dollars" have a straight answer: yes, several, and
+          all of them are walking pads. On Wednesday 9 December 2026 we went through Amazon's listings for the
+          cheapest treadmills we could find and read every feature bullet of the ones under $100. Seven made
+          the list, from $65.95 to $99.99. None of them is a running treadmill, none comes from a brand with a
+          long track record, and the gap between what the titles say and what the bullets state is often wide.
+          This guide sets out exactly what each listing promises, flags the figures that conflict or are
+          missing, and explains the trade-offs you accept at this price, so you can decide whether one of them
+          is enough for you or whether to wait, buy used, or stretch to $200.
+        </p>
+
+        <section id="top-picks" class="ed-toppicks not-prose">
+          <h2>Our top picks:</h2>
+          <ul>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best Overall:</span> <a href="#viamotion-incline-handle-bar">Viamotion Walking Pad with Incline and Handle Bar</a></span>
+              <a href={PRODUCTS[0].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best With Incline:</span> <a href="#jexsurge-8-incline">Jexsurge Walking Pad Treadmill with 8% Incline</a></span>
+              <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best for Under a Desk:</span> <a href="#therun-under-desk">THERUN Walking Pad Under Desk Treadmill</a></span>
+              <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Dimensions Stated:</span> <a href="#yagud-incline-handle-bar">Yagud Incline Walking Pad with Handle Bar</a></span>
+              <a href={PRODUCTS[3].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Highest Stated Capacity:</span> <a href="#ourpeace-mini-handle-bar">OURPEACE Mini Treadmill with Handle Bar</a></span>
+              <a href={PRODUCTS[4].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best Handle Under $80:</span> <a href="#olixis-folding-handle-bar">OLIXIS Folding Walking Pad Treadmill with Handle Bar</a></span>
+              <a href={PRODUCTS[5].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Cheapest:</span> <a href="#dumos-walking-pad">DUMOS Walking Pad Treadmill</a></span>
+              <a href={PRODUCTS[6].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+          </ul>
+        </section>
+
+        <nav class="ed-toc not-prose" aria-label="In this roundup">
+          <h2>In this roundup</h2>
+          <ol>
+            <li><a href="#short-answer">The short answer</a></li>
+            <li><a href="#quick-picks">Our Picks at a Glance</a></li>
+            <li><a href="#picks">The 7 picks</a></li>
+            <li><a href="#spec-table">Speed, Capacity, Deck and Warranty Compared</a></li>
+            <li><a href="#what-100-buys">What $100 buys</a></li>
+            <li><a href="#tredmill-85-dollars">A treadmill for $85?</a></li>
+            <li><a href="#average-price">Vs. the average price</a></li>
+            <li><a href="#how-to-choose">How to choose</a></li>
+            <li><a href="#make-it-last">Making it last</a></li>
+            <li><a href="#worth-it">Is it worth it?</a></li>
+            <li><a href="#price-notes">Price notes</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>Yes, there are treadmills under $100: on 9 December 2026 Amazon listed motorized walking pads
+            from $65.95 to $99.99, with a median of $94.99 across our seven picks. The best documented is the
+            Viamotion Walking Pad with Incline and Handle Bar at $99.99, the only one under $100 whose listing
+            states a warranty.</strong>
+          </p>
+          <ul>
+            <li><strong>Best overall:</strong> Viamotion Walking Pad with Incline and Handle Bar, $99.99: a folding handle, a stated "4-degree" incline, 0.6 to 3.8 mph and a one-year motor warranty.</li>
+            <li><strong>Best with incline:</strong> Jexsurge Walking Pad Treadmill with 8% Incline, $94.99: 0 to 8% incline, a 38 by 90 cm (about 15 by 35.4 in.) deck and a stated 100 kg (220 lb) limit.</li>
+            <li><strong>Best for under a desk:</strong> THERUN Walking Pad Under Desk Treadmill, $99.99: no assembly, 0.6 to 3.8 mph, a 15-inch-wide belt and a 4.96-inch height.</li>
+            <li><strong>Cheapest:</strong> DUMOS Walking Pad Treadmill, $65.95: 0.6 to 3.1 mph with a remote, and very little else stated.</li>
+            <li><strong>No manual treadmills and no full-size motorized treadmills</strong> came in under $100 that day. The cheapest manual treadmill we found was $119.99.</li>
+          </ul>
+          <p>
+            For where this fits in the wider market, our guide to <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a treadmill costs</a> covers every tier from walking pads to gym machines. If you can stretch your budget, the <a href="/best-treadmills-under-200/" class="text-[#0F62FE] font-medium">best treadmills under $200</a> buys you a better-known brand and, in some cases, a jogging mode.
+          </p>
+        </div>
+
+        <div id="quick-picks" class="scroll-mt-24">
+          <h2>Our Picks at a Glance</h2>
+<p>
+            Seven walking pads under $100, each chosen because its listing answers a different question better than
+            the others: the most stated features, the steepest incline, the highest stated weight limit, the lowest
+            price. Every price below is the one Amazon showed on Wednesday 9 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pick</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Best for</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price, 9 Dec</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Viamotion Walking Pad with Incline and Handle Bar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Most buyers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handle, incline, 0.6–3.8 mph, 1 yr motor warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$99.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Jexsurge Walking Pad with 8% Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking uphill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–8% incline, 15 x 35.4 in. deck, 220 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$94.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">THERUN Walking Pad Under Desk Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Desk walking</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No assembly, 2.5 HP, 0.6–3.8 mph, 15 in. belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$99.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yagud Incline Walking Pad with Handle Bar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Measuring your space</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Full dimensions stated, 220 lb, foldable handles</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$98.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">OURPEACE Mini Treadmill with Handle Bar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heavier walkers (on paper)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb and 0.6–7.6 mph stated, detachable rail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$75.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">OLIXIS Folding Walking Pad with Handle Bar</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A handle under $80</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding handle, step count, 0.6–3.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$79.95</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">DUMOS Walking Pad Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The lowest price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–3.1 mph, remote, armless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$65.95</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read the cards with one thing in mind: all of these figures are the sellers' own. Several listings
+            leave out the maximum user weight, the belt size or the warranty entirely, and where a title and its
+            bullets disagree we say so rather than pick the more flattering number.
+          </p>
+        </div>
+
+        <div id="picks" class="scroll-mt-24">
+          <h2>The 7 Best Treadmills Under $100</h2>
+<p>
+            Each card links to the Amazon listing matched to that model by its ASIN. Specifications come only from
+            each listing's title and feature bullets as read on 9 December 2026; none of these brands publishes a
+            fuller spec sheet we could find. Where a figure is not stated, the card says so. We have not tested
+            these walking pads. They were picked from listings, on stated speed range, weight limit, deck size,
+            incline, handle and warranty, and on how much each listing is willing to put in writing.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="spec-table" class="scroll-mt-24">
+          <h2>Speed, Capacity, Deck and Warranty Compared</h2>
+<p>
+            The first table puts the figures that decide whether a walking pad suits you side by side. A dash
+            means the listing does not state the figure. Pace is minutes per mile at the stated top speed, so you
+            can see what each machine actually allows.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed (mph)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fastest pace</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user weight</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Handle</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price, 9 Dec</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Viamotion</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–3.8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15:47/mile</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"4-degree"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$99.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Jexsurge</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">100 kg (220 lb)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$94.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">THERUN</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–3.8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15:47/mile</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb (bullet) / 300 lb (title)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$99.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yagud</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–3.8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15:47/mile</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">220 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In title, no figure</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$98.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">OURPEACE</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–7.6</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7:54/mile</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">In title, no figure</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Detachable</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$75.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">OLIXIS</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–3.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20:00/mile</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$79.95</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">DUMOS</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–3.1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19:21/mile</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None (armless)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$65.95</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The second table covers what decides how long a cheap walking pad lasts and how easy it is to live
+            with: the motor figure, the deck or belt size, the height for sliding it under furniture, and the
+            warranty. Here the gaps are the story. Only one listing gives a warranty term and only three give a
+            belt size.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Motor (as listed)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt or deck</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Height</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Noise claim</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Warranty stated</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Viamotion</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brushless, no HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">45 dB</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 yr motor</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Jexsurge</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.0 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">38 x 90 cm (15 x 35.4 in.)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.5 cm (4.1 in.)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">45 dB</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">THERUN</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 x 35.5 in. (bullet); title says 40 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.96 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"Quiet"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yagud</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unit 44.69 x 18.9 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.41 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"Quiet"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">OURPEACE</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Under 45 dB</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">– (365-day support)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">OLIXIS</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"Low noise"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">DUMOS</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"Whisper-quiet"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">–</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            None of the horsepower figures is labelled continuous or peak, so they cannot be compared with the
+            continuous-duty ratings on full-size treadmills. Our <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a> explains the difference and why a walking pad's headline figure says little about how it copes with
+            daily use.
+          </p>
+        </div>
+
+        <div id="what-100-buys" class="scroll-mt-24">
+          <h2>What $100 Actually Buys in a Treadmill</h2>
+<p>
+            Every listing under $100 on 9 December 2026 was the same kind of machine: a flat, low motorized belt
+            with no console tower, controlled by a small remote and an LED readout in the deck. Some add a short
+            handle that folds down. That is a walking pad, and for slow walking at home or under a standing desk it
+            can be enough. Here is what the listings show you give up at this price.
+          </p>
+          <h3>Speed: a walk, not a run</h3>
+          <p>
+            Five of the seven stop between 3.0 and 3.8 mph. At 3.8 mph you cover a mile in about 15 minutes 47
+            seconds, which is a brisk walk; at 3.0 mph a mile takes 20 minutes. The OURPEACE listing claims 7.6 mph,
+            which would be a jog of under 8 minutes a mile, but nothing else on the page (no belt length, no
+            warranty) suggests a machine built for running. Treat any sub-$100 pad as a walking machine.
+          </p>
+          <h3>Weight limit: low, or not stated at all</h3>
+          <p>
+            Only four of the seven listings give a maximum user weight, and two of those are 220 lb. The THERUN
+            listing says 300 lb in its title and 265 lb in its bullets; the safe reading is the lower one. OURPEACE
+            claims 350 lb, the highest here, but at $75.99 that is the figure we would most want confirmed in
+            writing. Viamotion, OLIXIS and DUMOS give no limit at all. If you weigh more than about 200 lb, our <a href="/treadmill-weight-capacity-guide/" class="text-[#0F62FE] font-medium">treadmill weight capacity guide</a> explains why the stated rating matters and how much margin to leave.
+          </p>
+          <h3>Deck: short and narrow</h3>
+          <p>
+            The two listings that give a belt size both describe about 15 by 35.5 inches. That is room for a
+            normal walking stride for most people, and too short for jogging. Full-size treadmills usually have
+            belts of 20 by 55 to 60 inches. If you are tall, or you tend to drift on a belt, a 15-inch width leaves
+            little room for error.
+          </p>
+          <h3>Motor: unlabelled figures</h3>
+          <p>
+            Three listings give a horsepower figure (2.0, 2.5 and 3.0 HP) and four give none. None says whether the
+            figure is continuous or peak. In practice, the motor in a sub-$100 walking pad is sized for walking, and
+            the best way to make it last is to keep within the speed and weight it was built for.
+          </p>
+          <h3>Warranty and support: mostly unstated</h3>
+          <p>
+            Viamotion is the only listing that states a warranty term, one year on the motor. OURPEACE promises
+            365 days of after-sales assistance, which is support, not a stated warranty. The others say nothing
+            about coverage. That is the biggest single difference between these pads and a $150 to $200 walking
+            pad from a brand such as UREVO or Goplus, and it is why our <a href="/best-treadmills-under-200/" class="text-[#0F62FE] font-medium">under-$200 guide</a> is cautious about this price bracket.
+          </p>
+          <h3>Incline: rare, and modest</h3>
+          <p>
+            Two listings give an incline figure: Jexsurge says 0 to 8% and Viamotion says "4-degree", which, if it
+            means four degrees of angle, is about a 7% grade. Two more mention incline in the title without a
+            number. A manual tilt on a walking pad is useful for adding effort at a slow speed, but it is not the
+            powered incline of a full-size machine.
+          </p>
+        </div>
+
+        <div id="tredmill-85-dollars" class="scroll-mt-24">
+          <h2>Is There a Treadmill That Costs $85?</h2>
+<p>
+            Yes. On 9 December 2026 three of our seven picks cost less than $85 on Amazon: the DUMOS at $65.95,
+            the OURPEACE at $75.99 and the OLIXIS at $79.95. Another four sat between $94.99 and $99.99. The
+            cheapest listing we saw that day was the DUMOS, at $65.95.
+          </p>
+          <p>
+            What you will not find at $84 or $85 is a manual treadmill or a full-size motorized treadmill with a
+            console and side rails. The same day, the cheapest manual treadmill in Amazon's results was the
+            AKLUER Dual Flywheel Manual Treadmill at $119.99, and the Sunny Health &amp; Fitness Foldable Manual
+            Walking Treadmill was $199.99. Curved manual treadmills, which are a different product altogether,
+            were well over $700. If a manual machine is what you want, see the <a href="/best-manual-treadmills/" class="text-[#0F62FE] font-medium">best manual treadmills</a> and our guide to <a href="/how-much-does-a-manual-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a manual treadmill costs</a>.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Type</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cheapest we found on Amazon, 9 Dec 2026</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Under $100?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad (armless)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">DUMOS Walking Pad Treadmill, $65.95</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad with handle</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">OURPEACE Mini Treadmill with Handle Bar, $75.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking pad with stated incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Jexsurge Walking Pad with 8% Incline, $94.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Flat manual treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AKLUER Dual Flywheel Manual Treadmill, $119.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manual treadmill with incline, known brand</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny Health &amp; Fitness Foldable Manual Walking Treadmill, $199.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Prices on marketplace walking pads move often, sometimes daily, and a listing that is $85 today can be
+            $110 next week or gone. Treat every figure here as a snapshot of 9 December 2026 and check the price at
+            the checkout.
+          </p>
+        </div>
+
+        <div id="average-price" class="scroll-mt-24">
+          <h2>How a $100 Treadmill Compares With the Average Treadmill Price</h2>
+<p>
+            A treadmill under $100 sits well below the typical price of a home treadmill. Our parent guide to <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">treadmill prices</a> puts most new home treadmills at roughly $400 to $2,000 and most walking pads at roughly $200 to $600.
+            The listings on this page are the floor of the market, below even the usual walking pad range, and the
+            gap shows in what they do not state.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Budget</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it typically buys</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where to read more</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Under $100</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Marketplace walking pad, 3–3.8 mph, little or no stated warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">This page</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$100–$200</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Known-brand walking pads, 2-in-1 pads with a jog mode, entry manual treadmills</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><a href="/best-treadmills-under-200/" class="text-[#0F62FE] font-medium">Under $200</a></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$200–$600</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Most walking pads, incline pads, small folding treadmills</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><a href="/how-much-does-a-walking-pad-cost/" class="text-[#0F62FE] font-medium">Walking pad cost</a></td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$400–$2,000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Most full-size home treadmills</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">Treadmill cost</a></td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Used is the other route. A full-size treadmill from a local listing can cost around this budget, and
+            you can try it before paying. Our guide to <a href="/how-much-does-a-used-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a used treadmill costs</a> sets out what to expect and what to check.
+          </p>
+        </div>
+
+        <div id="how-to-choose" class="scroll-mt-24">
+          <h2>How to Choose a Walking Pad Under $100</h2>
+<p>
+            At this price you are choosing between listings rather than between well-documented products, so the
+            most useful skill is reading a listing for what it commits to. Work through these steps before you
+            order.
+          </p>
+          <ol>
+            <li><strong>Find the maximum user weight in the bullets, not just the title.</strong> If the title and
+            bullets disagree, as THERUN's do (300 lb against 265 lb), use the lower figure. If there is no figure,
+            assume it is low and ask the seller through the listing's question feature before you buy.</li>
+            <li><strong>Check the top speed against how you will use it.</strong> For walking at a desk, 1 to 2 mph
+            is typical and any pad here covers it. For a brisk walk, look for 3.5 mph or more; OLIXIS and DUMOS stop
+            at 3.0 and 3.1.</li>
+            <li><strong>Look for a belt size.</strong> Only Jexsurge and THERUN give one. A pad without a stated belt
+            size may be shorter than you expect.</li>
+            <li><strong>Decide whether you need a handle.</strong> If you want something to steady yourself while
+            stepping on, or you are new to treadmills, a handle pick such as Viamotion, Yagud, OLIXIS or OURPEACE
+            makes sense. For under-desk use, a handle can get in the way unless it folds.</li>
+            <li><strong>Measure where it will live.</strong> Yagud gives full dimensions (44.69 by 18.9 by 4.41
+            inches) and THERUN a 4.96-inch height. Measure the gap under your bed, sofa or desk before you rely on
+            "slides under furniture".</li>
+            <li><strong>Read the warranty and return terms on the listing.</strong> Only Viamotion states a warranty.
+            For the others, the return window on the listing may be your only real protection, so test the pad
+            thoroughly as soon as it arrives.</li>
+          </ol>
+          <p>
+            If you are new to walking pads, our <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">guide to using a walking pad</a> covers starting speed, foot position and the safety key.
+          </p>
+        </div>
+
+        <div id="make-it-last" class="scroll-mt-24">
+          <h2>Making a Sub-$100 Walking Pad Last</h2>
+<p>
+            A cheap walking pad has less margin than a full-size treadmill, so the basics matter more. Several of
+            these listings point to the same routine.
+          </p>
+          <ul>
+            <li><strong>Lubricate the belt.</strong> The Jexsurge listing includes lubricant in the box and the DUMOS
+            listing includes silicone lubricant. Follow the manual's interval; our <a href="/how-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">walking pad lubrication guide</a> shows how.</li>
+            <li><strong>Keep the safety key in.</strong> The DUMOS and OLIXIS listings both say the pad shows error
+            code E14 and will not start if the safety key is missing or not seated properly. If you lose it, see <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">what to do about a lost safety key</a>.</li>
+            <li><strong>Stay inside the speed and weight it was built for.</strong> Running a walking motor at its top
+            speed for long sessions, or loading it near or past its limit, is the fastest way to wear it out.</li>
+            <li><strong>Use a flat, hard floor.</strong> Thick carpet can pull fluff into the belt and block airflow
+            under the motor. A mat helps.</li>
+            <li><strong>Plug it in properly.</strong> Many manuals ask for a wall outlet rather than an extension
+            lead; our <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium">treadmill surge protector</a> guide explains the options.</li>
+          </ul>
+          <p>
+            For more on stretching the life of a budget machine, read <a href="/how-to-make-a-cheap-treadmill-last-longer/" class="text-[#0F62FE] font-medium">how to make a cheap treadmill last longer</a>,
+            and if your pad stops working, the <a href="/walking-pad-not-working/" class="text-[#0F62FE] font-medium">walking pad not working</a> guide covers what you can check at home.
+          </p>
+        </div>
+
+        <div id="worth-it" class="scroll-mt-24">
+          <h2>Is a Treadmill Under $100 Worth It?</h2>
+<p>
+            It depends on what you expect. If you want to add slow walking to a workday, or to get some steps in at
+            home when the weather is bad, a sub-$100 walking pad does that job, and the price leaves little to lose
+            if it turns out you do not use it. If you want to jog, walk briskly for an hour a day, or you weigh more
+            than about 220 lb, these pads are a poor fit, and the money is better saved toward a $150 to $200 pad
+            from a better-known brand, a used treadmill, or a manual treadmill.
+          </p>
+          <p>
+            Our sister page on <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium">the best cheap walking pads</a> covers pads a little above this price with longer track records, and <a href="/are-walking-pads-worth-it/" class="text-[#0F62FE] font-medium">are walking pads worth it</a> looks at the category as a whole. Our view, which matches the under-$200 guide, is that a known-brand pad
+            is the safer buy when you can afford it; this page exists for readers for whom $100 is a hard limit, and
+            sets out which listings commit to the most.
+          </p>
+        </div>
+
+        <div id="price-notes" class="scroll-mt-24">
+          <h2>Price Notes: 9 December 2026</h2>
+<p>
+            All seven prices were read from Amazon on Wednesday 9 December 2026: DUMOS $65.95, OURPEACE $75.99,
+            OLIXIS $79.95, Jexsurge $94.99, Yagud $98.99, Viamotion $99.99 and THERUN $99.99. Marketplace
+            walking pads change price often, and several of these listings are recent, so expect the figures to
+            move. A pad that tips over $100 may well drop back under it in a sale.
+          </p>
+          <p>
+            Before you buy, check who the seller is, whether the listing is fulfilled by Amazon, and the return
+            terms shown on the page. On a pad with no stated warranty, those details are your protection.
+          </p>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Before You Buy a Treadmill Under $100: 4 Mistakes to Avoid</h2>
+          <p>Each of these comes from treating a sub-$100 walking pad as a cheaper version of a full-size treadmill, which it is not.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Trusting the title over the bullets</h3>
+              <p>Titles on cheap pads are written for search, and figures in them can conflict with the bullets: THERUN's title says 300 lb and a 40-inch belt, its bullets say 265 lb and 35.5 inches. Read the bullets and plan around the lower number.</p>
+            </li>
+            <li>
+              <h3>Buying one to run on</h3>
+              <p>Most pads under $100 stop at 3 to 3.8 mph and have belts around 35 inches long. If you want to jog, save toward a 2-in-1 pad or a folding treadmill with a longer belt instead of hoping a walking pad will cope.</p>
+            </li>
+            <li>
+              <h3>Ignoring a missing weight limit</h3>
+              <p>Three of the seven listings here give no maximum user weight. No figure is not the same as no limit. Ask the seller through the listing before you buy, and if you do not get an answer, choose a pad that states one.</p>
+            </li>
+            <li>
+              <h3>Missing the return window</h3>
+              <p>With no stated warranty on six of the seven, the return window is your real protection. Unbox it, set it up and walk on it at every speed within the first few days, and keep the box until you are sure.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The bottom line</h2>
+          <p>
+            Yes, you can buy a treadmill for under $100, and even under $85: on 9 December 2026 Amazon listed walking
+            pads from $65.95 to $99.99. Of those, the <strong class="text-white">Viamotion Walking Pad with Incline and
+            Handle Bar</strong> at $99.99 commits to the most, with a handle, an incline and the only stated warranty;
+            the <strong class="text-white">Jexsurge 8% Incline</strong> at $94.99 gives the fullest measurements, and the <strong class="text-white">DUMOS</strong> at $65.95 is the cheapest way to walk at a desk.
+          </p>
+          <p>
+            Buy one for slow walking, inside its weight limit, and test it hard within the return window. If you want to
+            jog, weigh more than about 220 lb, or want a warranty you can count on, stretch to the <a href="/best-treadmills-under-200/" class="text-[#5AA9FF] font-bold no-underline">best treadmills under $200</a>,
+            or see what each price tier buys in our guide to <a href="/how-much-does-a-treadmill-cost/" class="text-[#5AA9FF] font-bold no-underline">how much a treadmill costs</a>.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/how-much-does-a-treadmill-cost/">How Much Does a Treadmill Cost?</a></li>
+            <li><a href="/best-treadmills-under-200/">Best Treadmills Under $200</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Is there a treadmill that costs $85?</h3></summary>
+            <p class="faq-a">
+              Yes. On 9 December 2026 Amazon listed several motorized walking pads below $85, including the DUMOS Walking Pad Treadmill at $65.95, the OURPEACE Mini Treadmill with Handle Bar at $75.99 and the OLIXIS Folding Walking Pad with Handle Bar at $79.95. They are walking pads, not full-size treadmills, and prices on these listings change often.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the cheapest treadmill?</h3></summary>
+            <p class="faq-a">
+              The cheapest motorized treadmill we found on Amazon on 9 December 2026 was the DUMOS Walking Pad Treadmill at $65.95, an armless walking pad that tops out at 3.1 mph. The cheapest manual treadmill we found the same day was $119.99.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Are there manual treadmills under $100?</h3></summary>
+            <p class="faq-a">
+              Not on the day we checked. The cheapest manual treadmill in Amazon's results on 9 December 2026 was the AKLUER Dual Flywheel Manual Treadmill at $119.99, and the Sunny Health & Fitness Foldable Manual Walking Treadmill was $199.99. Every treadmill we found under $100 was a motorized walking pad.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can you run on a treadmill under $100?</h3></summary>
+            <p class="faq-a">
+              No, not in any meaningful way. Five of our seven picks stop between 3.0 and 3.8 mph, a walking pace (Jexsurge states no speed), and the two that state a belt size give about 35.5 inches, which is short for a running stride. The OURPEACE listing claims 7.6 mph, but states no belt size or warranty to back it up.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much weight can a $100 treadmill hold?</h3></summary>
+            <p class="faq-a">
+              It depends on the listing, and three of our seven picks do not say. Jexsurge and Yagud state 220 lb, THERUN states 265 lb in its bullets (300 lb in its title) and OURPEACE claims 350 lb. If you weigh more than about 200 lb, look for a machine with a clearly stated, higher rating; our weight capacity guide explains how much margin to leave.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the average treadmill price?</h3></summary>
+            <p class="faq-a">
+              Most new home treadmills cost roughly $400 to $2,000, and most walking pads roughly $200 to $600, as our guide to how much a treadmill costs explains. The walking pads on this page, at $65.95 to $99.99 on 9 December 2026, sit below even the usual walking pad range.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is a walking pad under $100 worth buying?</h3></summary>
+            <p class="faq-a">
+              For slow walking at a desk or at home, it can be, as long as you are within its weight limit and test it inside the return window. Only one of the seven listings here states a warranty, so if you can stretch to $150 to $200, a walking pad from a better-known brand is the safer buy.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in By Price">
+          <h2 class="section-title">More in By Price</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/price/" class="btn-ghost">See all By Price</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/how-much-does-a-treadmill-cost/" class="card">
+            <div class="c-kicker">Price Guide</div>
+            <div class="c-title">How Much Does a Treadmill Cost?</div>
+            <p class="c-blurb">What every price tier buys, from walking pads to gym machines.</p>
+          </a>
+          <a href="/best-treadmills-under-200/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Treadmills Under $200</div>
+            <p class="c-blurb">Known-brand walking pads, 2-in-1 pads and a manual pick.</p>
+          </a>
+          <a href="/best-cheap-walking-pads/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Cheap Walking Pads</div>
+            <p class="c-blurb">Budget walking pads a step above this price, with longer track records.</p>
+          </a>
+          <a href="/how-much-does-a-walking-pad-cost/" class="card">
+            <div class="c-kicker">Price Guide</div>
+            <div class="c-title">How Much Does a Walking Pad Cost?</div>
+            <p class="c-blurb">Typical walking pad prices and what the extra money buys.</p>
+          </a>
+          <a href="/best-manual-treadmills/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Manual Treadmills</div>
+            <p class="c-blurb">Non-motorized treadmills for walking without an outlet.</p>
+          </a>
+          <a href="/how-much-does-a-used-treadmill-cost/" class="card">
+            <div class="c-kicker">Price Guide</div>
+            <div class="c-title">How Much Does a Used Treadmill Cost?</div>
+            <p class="c-blurb">What used treadmills go for and what to check before buying.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

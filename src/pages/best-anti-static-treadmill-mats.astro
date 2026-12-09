@@ -1,0 +1,1009 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Best Anti-Static Treadmill Mats (2026): 7 Picks That Drain Static";
+const description =
+  "The Static Care 2 x 3 ft ESD floor mat, $60 with a 15 ft ground cord, is the best anti-static mat beside a treadmill. 7 picks from $8.34, 9 Dec 2026.";
+
+const PRODUCTS = [
+  {
+    id: "static-care-esd-floor-mat",
+    name: "Static Care Anti-Fatigue ESD Floor Mat 2x3",
+    brand: "Static",
+    category: "Best Anti-Static Mat for a Treadmill Overall",
+    badge: "Best Overall",
+    amazonUrl: "https://www.amazon.com/s?k=Static%20Care%20Anti-Fatigue%20ESD%20Floor%20Mat%202x3+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $60 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":60,"high":60},
+    specs: "2 x 3 ft · 3/8 in. closed-cell expanded PVC · beveled edges · snap kit and 15 ft ground cord included · meets or exceeds ANSI/ESD S20.20, STM7.1 recommendations (per listing)",
+    pros: [
+      "Ground cord and snap kit in the box, so it is ready to connect",
+      "States ANSI/ESD S20.20 compliance and a path to ground for charge",
+      "Low-profile ground cord and beveled edges, per the listing, to cut tripping hazards",
+      "Also sold in 3 x 5 ft ($110.00 on the day) for a larger step-off area",
+    ],
+    cons: [
+      "No resistance figure printed on the listing, only the standard",
+      "Made for workstations, not to carry a treadmill",
+      "Needs a heel grounder or conductive shoes to drain you in trainers",
+    ],
+    bottomLine: "The easiest complete anti-static mat to put beside a treadmill: certified, cushioned and supplied with everything it needs to connect, for $60.00.",
+    description: "The Static Care Anti-Fatigue ESD Floor Mat is the top pick because it arrives as a complete, groundable mat. Its Amazon listing, read on 9 December 2026, describes a 2 by 3-foot static-dissipative mat built from closed-cell expanded PVC, 3/8 inch thick, that \"provides path-to-ground for electrostatic charges\" and \"meets or exceeds requirements of ANSI/ESD S20.20 and the recommendations of ANSI/ESD STM7.1.\" The listing says it includes a snap kit and a 15-foot ground cord, and that beveled edges and a low-profile cord are there to reduce tripping hazards. That matters beside a treadmill, where you step down off a moving belt. It is made for workstations, so put it at the step-off point rather than under the machine, and pair it with a heel grounder if you train in ordinary running shoes. Amazon showed $60.00 on 9 December 2026, and $110.00 for the 3 by 5-foot size.",
+  },
+  {
+    id: "notrax-825-cushion-stat",
+    name: "NoTrax 825 Cushion Stat Anti-Static Mat 2x3",
+    brand: "NoTrax",
+    category: "Best Budget Anti-Static Mat",
+    badge: "Best Budget",
+    amazonUrl: "https://www.amazon.com/s?k=NoTrax%20825%20Cushion%20Stat%20Anti-Static%20Mat%202x3+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $35 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":35,"high":35},
+    specs: "2 x 3 ft · 3/8 in. static-dissipative PVC sponge · Dyna-Shield top surface · beveled edges on four sides · meets or exceeds ANSI/ESD S20.20, tested per ANSI/ESD STM7.1 · made in the USA (per listing)",
+    pros: [
+      "The cheapest certified mat here at $35.29",
+      "States ANSI/ESD S20.20 and testing per ANSI/ESD STM7.1",
+      "Pebble texture for traction, per the listing",
+      "Clear cleaning guidance: mild soap, no silicone cleaners",
+    ],
+    cons: [
+      "The listing does not say a ground cord is included; budget $11.99 for the Alphastat kit",
+      "No resistance figure on the listing",
+      "Made for dry industrial work areas, not treadmills",
+    ],
+    bottomLine: "The lowest-cost certified ESD floor mat on the list; add a grounding kit and a heel grounder and the whole setup is $55.62.",
+    description: "The NoTrax 825 Cushion Stat is the least expensive certified option here. Its Amazon listing describes static-dissipative PVC sponge that \"meets or exceeds ANSI/ESD S20.20 requirements and is tested per ANSI/ESD STM7.1,\" a 3/8-inch foam layer for standing comfort, a Dyna-Shield top surface manufactured into the mat for wear and tear resistance, a non-directional pebble texture, beveled edges on all four sides, and manufacture in the USA. The listing says to sweep or damp-mop it with mild soap and to avoid silicone-containing cleaners, which is worth noting near a treadmill, where silicone belt lubricant is common. What the listing does not say is that a ground cord comes with it, so we pair it with the Alphastat Floor Mat Grounding Kit. Amazon showed $35.29 for the 2 by 3-foot black and yellow mat and $82.95 for 3 by 5 feet on 9 December 2026.",
+  },
+  {
+    id: "drydiet-esd-anti-fatigue",
+    name: "Drydiet ESD Anti Fatigue Mat with Ground Wire 2x3",
+    brand: "Drydiet",
+    category: "Best Cushioned Anti-Static Mat",
+    badge: "Most Cushion",
+    amazonUrl: "https://www.amazon.com/s?k=Drydiet%20ESD%20Anti%20Fatigue%20Mat%20with%20Ground%20Wire%202x3+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $60 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":60,"high":60},
+    specs: "2 x 3 ft · 3/4 in. thick · anti-static PVC surface, EPDM sponge middle · 10^5 to 10^6 ohm surface resistance · diamond plate surface, non-slip backing · 15 ft grounding cord included (per listing)",
+    pros: [
+      "Twice the thickness of the 3/8-inch mats, at 3/4 inch",
+      "States a surface resistance in the dissipative range",
+      "15-foot grounding cord included",
+      "Waterproof surface and a 2 x 6 ft size for a full side-of-deck runner",
+    ],
+    cons: [
+      "States a resistance figure but no ESD standard",
+      "The listing says it needs conductive footwear or heel straps",
+      "A thick, soft mat is a step down from a treadmill deck, so place it with care",
+    ],
+    bottomLine: "The most cushioned mat here with its cord in the box, and the only one offered as a 2 x 6 ft runner that fits along a treadmill.",
+    description: "The Drydiet mat is the pick if you will stand on the mat for a while, for stretching or a cool-down, as well as step on and off it. Its Amazon listing describes a 3/4-inch high-density cushioning layer with an EPDM sponge middle and an anti-static PVC surface, a surface resistance printed as \"105-106 Ohms\" (10^5 to 10^6 ohms), a diamond plate surface, non-slip backing, beveled edges and a safety yellow border. A 15-foot grounding cord is included, and the listing is unusually candid that the mat \"requires proper grounding connection and conductive footwear or heel straps for ESD protection.\" That is the honest requirement for every mat on this page. Amazon showed $59.99 for the 2 by 3-foot mat on 9 December 2026, $129.99 for a 2 by 6-foot version that runs the length of a typical treadmill side, and $141.99 for 3 by 5 feet.",
+  },
+  {
+    id: "broad-i-home-esd-mat",
+    name: "BROAD I HOME ESD Anti-Fatigue Conductive Mat 3x5",
+    brand: "BROAD",
+    category: "Best Larger Anti-Static Mat",
+    badge: "Bigger Step-Off Area",
+    amazonUrl: "https://www.amazon.com/s?k=BROAD%20I%20HOME%20ESD%20Anti-Fatigue%20Conductive%20Mat%203x5+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $147 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":147,"high":147},
+    specs: "36 x 60 in. · 3/4 in. thick · RTT and RTG 10^5 to 10^6 ohms · nitricell sponge, diamond plate surface · 15 ft grounding cord included (per listing)",
+    pros: [
+      "A 3 x 5 ft area that covers the side and rear of a step-off",
+      "States both point-to-point and to-ground resistance",
+      "15-foot grounding cord included",
+      "Slip-resistant diamond plate surface, per the listing",
+    ],
+    cons: [
+      "The most expensive of the cushioned mats",
+      "Listing says heel grounders or conductive shoes are needed",
+      "No ESD standard named on the listing",
+    ],
+    bottomLine: "A bigger cushioned anti-static mat for owners who step off in different directions, with both resistance figures stated and its cord included.",
+    description: "The BROAD I HOME mat is the larger cushioned option, 36 by 60 inches and 3/4 inch thick according to its Amazon listing, which also states RTT and RTG of \"105-106 Ohms\" (10^5 to 10^6 ohms) for both resistance across the surface and resistance to ground. That second figure is useful: it describes the whole path, mat plus cord, rather than the surface alone. The listing describes a nitricell sponge with a slip-resistant diamond plate surface and yellow safety borders, and says a 15-foot grounding cord is included. It also says the mat must be used with a ground cord and that users \"should include heel grounders or conductive shoes.\" Amazon showed $146.99 on 9 December 2026. If one side of your treadmill is against a wall, a 2 by 6-foot runner is a cheaper way to cover the side you use.",
+  },
+  {
+    id: "groundhug-esd-floor-mat",
+    name: "Groundhug ESD Anti Static Floor Mat 4x6",
+    brand: "Groundhug",
+    category: "Best Large-Area Anti-Static Mat",
+    badge: "Largest Coverage",
+    amazonUrl: "https://www.amazon.com/s?k=Groundhug%20ESD%20Anti%20Static%20Floor%20Mat%204x6+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $210 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":210,"high":210},
+    specs: "4 x 6 ft · 0.08 in. dual-layer rubber · dissipative top 10^8 ohms/sq, conductive bottom under 10^5 ohms/sq · ESD Standard 20.20, 4.1 and others stated · grounding cable included (per listing)",
+    pros: [
+      "The largest area here, 4 by 6 feet",
+      "Thin and firm; the listing says it withstands cart traffic without peeling or curling",
+      "States both layers' resistance and several standards",
+      "Rubber that resists heat and chemicals, per the listing",
+    ],
+    cons: [
+      "No cushioning at 0.08 inch",
+      "The most expensive pick",
+      "Still not made to sit under a treadmill",
+    ],
+    bottomLine: "The pick for covering a wide area beside a treadmill with a thin, firm, flat mat; no cushion, but the most coverage.",
+    description: "Groundhug, from Scientific Americas, makes a thin rubber ESD mat rather than a sponge one. The Amazon listing describes a 0.08-inch dual-layer rubber mat with a dissipative top layer at 10^8 ohms per square and a conductive bottom layer under 10^5 ohms per square, and says it meets or exceeds ESD Standard 4.1, ESD Standard 20.20, EIA 625, MIL-HDBK-263 and MIL-STD-1686. It says the mat withstands PCB truck and cart traffic without peeling or curling and resists heat, chemicals and wear, and that a grounding cable is included. A thin, firm mat lies flat and does not change the step height down from the deck much, which suits a large area alongside the machine. Amazon showed $210.00 for 4 by 6 feet on 9 December 2026, $195.00 for a 4 by 5-foot version the listing says includes a heel strap, and $336.00 for 4 by 10 feet.",
+  },
+  {
+    id: "static-care-heel-grounder",
+    name: "Static Care ESD Heel Grounder",
+    brand: "Static",
+    category: "Best Add-On for Running Shoes",
+    badge: "Essential Add-On",
+    amazonUrl: "https://www.amazon.com/s?k=Static%20Care%20ESD%20Heel%20Grounder+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $8 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":8,"high":8},
+    specs: "One size fits all · conductive black outer layer, dissipative white inner layer · stretch hook-and-loop strap · reversible cup · single piece (per listing)",
+    pros: [
+      "The cheapest way to make a mat drain you while you wear trainers",
+      "One size for small and large shoes, per the listing",
+      "Reversible cup that the listing says doubles its life",
+    ],
+    cons: [
+      "Only works when you stand on a grounded mat, not on the belt",
+      "Sold singly; a pair needs two",
+      "A loose strap on a moving belt is a trip risk; fit it firmly",
+    ],
+    bottomLine: "The $8.34 part that turns any grounded ESD mat into a working static drain for someone in ordinary running shoes.",
+    description: "A heel grounder bridges the insulating sole of your shoe. The Static Care listing describes a one-size strap made of \"a highly durable ESD rubber\" with a conductive black outer layer and a dissipative white inner layer, fastened with stretch hook-and-loop, and a reversible cup design it says doubles the strap's life. It is sold for use \"with proper use of ESD mat or flooring material,\" which is the point: on its own it does nothing, and on a grounded mat it gives the charge on your body a route to the mat. Several of the mat listings on this page say they need heel straps or conductive footwear to work. Amazon showed $8.34 for a single strap on 9 December 2026.",
+  },
+  {
+    id: "alphastat-floor-mat-grounding-kit",
+    name: "Alphastat Floor Mat Grounding Kit",
+    brand: "Alphastat",
+    category: "Best Grounding Kit for a Mat Without a Cord",
+    badge: "Grounding Kit",
+    amazonUrl: "https://www.amazon.com/s?k=Alphastat%20Floor%20Mat%20Grounding%20Kit+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $12 (Amazon, 9 Dec 2026)",
+    priceBounds: {"low":12,"high":12},
+    specs: "Universal snap kit for mats up to 0.375 in. thick · 10 mm snap · 15 ft low-profile floor mat ground cord · buried 1 megohm resistor · ANSI ESD-S20.20 and ANSI/ESD S-6.1 stated (per listing)",
+    pros: [
+      "Grounds a mat sold without a cord, such as the NoTrax 825",
+      "Snap kit handles mats up to 3/8 inch thick, with two screw lengths",
+      "Built-in 1 megohm resistor, included for safety per the listing",
+    ],
+    cons: [
+      "Will not fit the 3/4-inch Drydiet or BROAD I HOME mats, which already include cords",
+      "Sold under the Static Care brand on Amazon, which can confuse searches",
+    ],
+    bottomLine: "The $11.99 kit that makes the budget NoTrax mat a complete anti-static setup.",
+    description: "The Alphastat kit exists for mats sold without grounding hardware. Its Amazon listing, where the brand shows as Static Care, describes a universal snap kit that installs a 10 mm snap or stud into mats up to 0.375 inch thick, with two screw lengths for thick or thin material, and a low-profile 15-foot floor mat ground cord that snaps on with a molded mushroom cap. It says \"a buried 1 meg resistor is included for safety,\" that ESD standards call for one ground point per mat or every 10 feet of matting, and that it meets or exceeds ANSI ESD-S20.20 and ANSI/ESD S-6.1. The 3/8-inch NoTrax 825 falls inside its thickness limit. Amazon showed $11.99 on 9 December 2026.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Best Treadmills", item: "https://www.treadmillreviewsusa.com/best/" },
+        { "@type": "ListItem", position: 3, name: "Best Anti-Static Treadmill Mats", item: "https://www.treadmillreviewsusa.com/best-anti-static-treadmill-mats/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Why does a rubber treadmill mat still generate static?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Rubber is an insulator. It separates the treadmill from carpet, which removes one source of charge, but it cannot drain the charge your shoes build on the belt. The ESD Association says insulators \"cannot lose their electrostatic charge by connection to ground.\" Draining it needs a static-dissipative mat with a ground cord, plus a grounded outlet and reasonable humidity.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does an anti-static mat stop treadmill static shock?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It can, if it is grounded and you have a conductive path to it. A grounded ESD mat beside the treadmill, used with a heel grounder or conductive shoes, bleeds charge from you as you step off. In ordinary running shoes, the insulating sole blocks most of that path, which is why several mat listings say heel straps or conductive footwear are required.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I put an anti-static mat under my treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "We would not. The ESD mats here are made for workstations and floors with foot or cart traffic, and none states a load rating for a treadmill. The anti-fatigue sponge types would compress under the machine's feet. Keep a dense equipment mat under the treadmill and put the anti-static mat where you step off.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do I stop treadmill static shock?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Work in order: confirm the outlet is grounded, raise indoor humidity if it is low, try different shoes and cotton clothing, put an equipment mat between the machine and carpet, then add a grounded anti-static mat at the step-off point. The ESD Association's walking figures fall from 35,000 V on carpet at 10% to 25% humidity to 1,500 V at 65% to 90%.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is an anti-static mat better than a humidifier for treadmill static?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "They do different jobs. A humidifier reduces how much charge builds in the first place; a grounded mat drains the charge that does build. Humidity is usually the bigger lever and costs less, so start there, and add a mat if shocks continue in a room that is no longer dry.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do I need to plug an anti-static mat into the wall?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It needs a connection to ground, made with the cord and hardware the mat maker supplies or specifies. ESD ground cords include a current-limiting resistor, 1 megohm on the Alphastat kit, for safety. If the outlet has no working ground, the mat cannot drain anything, so test the outlet first.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do heel grounders work on a treadmill belt?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. A heel grounder only works when you stand on a grounded mat or floor; the treadmill belt is not grounded. Wear it to step onto the mat, and make sure the strap is fastened flat and firm, or take it off for the workout, because a loose strap on a moving belt is a trip risk.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-09",
+      dateModified: "2026-12-09",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 7,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/best-anti-static-treadmill-mats/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/best-anti-static-treadmill-mats/";
+const HUB = SECTIONS.find((s) => s.slug === "best");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-09",
+    modifiedTime: "2026-12-09",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "best anti static treadmill mats",
+      "anti static mat for treadmill",
+      "treadmill static shock mat",
+      "esd floor mat treadmill",
+      "why rubber treadmill mat still generates static",
+      "treadmill static shock anti static mat humidifier",
+      "how to stop treadmill static shock",
+      "heel grounder",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Best Overall: Static Care Anti-Fatigue ESD Floor Mat 2x3", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/best/">Best Treadmills</a>
+        <span aria-hidden="true">›</span>
+        <span>Buying Guide</span>
+      </nav>
+      <h1 class="ed-title">Best Anti-Static Treadmill Mats</h1>
+      <p class="ed-dek">
+        An ordinary rubber treadmill mat cannot stop static, because rubber is an insulator and holds charge rather than draining it. A grounded, static-dissipative ESD floor mat placed where you step off the treadmill can, and the Static Care 2 by 3-foot anti-fatigue ESD mat is the best fit: $60.00 on Amazon on 9 December 2026, with its snap kit and 15-foot ground cord in the box.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 9, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">How we chose: makers’ published specifications and manuals, independent reviews and owner reports, cross-checked. Not tested hands-on.</span>
+        </div>
+        <a href="#top-picks" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        We may earn a commission when you buy through the links below. It costs you nothing and never decides a ranking. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          If your treadmill zaps you every winter and the rubber mat under it has not helped, the mat is doing
+          exactly what rubber does: insulating. Stopping the shock takes something that gives the charge on your body
+          a controlled way to earth. Below are five static-dissipative floor mats and two grounding accessories, from
+          $8.34 to $210.00 on Amazon on 9 December 2026, with what each listing states about resistance, grounding and
+          footwear, where each one belongs around a treadmill, and why none of them should be the only fix you try.
+        </p>
+
+        <section id="top-picks" class="ed-toppicks not-prose">
+          <h2>Our top picks:</h2>
+          <ul>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best Overall:</span> <a href="#static-care-esd-floor-mat">Static Care Anti-Fatigue ESD Floor Mat 2x3</a></span>
+              <a href={PRODUCTS[0].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best Budget:</span> <a href="#notrax-825-cushion-stat">NoTrax 825 Cushion Stat Anti-Static Mat 2x3</a></span>
+              <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Most Cushion:</span> <a href="#drydiet-esd-anti-fatigue">Drydiet ESD Anti Fatigue Mat with Ground Wire 2x3</a></span>
+              <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Bigger Step-Off Area:</span> <a href="#broad-i-home-esd-mat">BROAD I HOME ESD Anti-Fatigue Conductive Mat 3x5</a></span>
+              <a href={PRODUCTS[3].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Largest Coverage:</span> <a href="#groundhug-esd-floor-mat">Groundhug ESD Anti Static Floor Mat 4x6</a></span>
+              <a href={PRODUCTS[4].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Essential Add-On:</span> <a href="#static-care-heel-grounder">Static Care ESD Heel Grounder</a></span>
+              <a href={PRODUCTS[5].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Grounding Kit:</span> <a href="#alphastat-floor-mat-grounding-kit">Alphastat Floor Mat Grounding Kit</a></span>
+              <a href={PRODUCTS[6].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+          </ul>
+        </section>
+
+        <nav class="ed-toc not-prose" aria-label="In this roundup">
+          <h2>In this roundup</h2>
+          <ol>
+            <li><a href="#short-answer">The short answer</a></li>
+            <li><a href="#quick-picks">Our Picks at a Glance</a></li>
+            <li><a href="#why-rubber-fails">Why rubber mats fail</a></li>
+            <li><a href="#humidity-numbers">Humidity and walking voltage</a></li>
+            <li><a href="#picks">The 7 picks</a></li>
+            <li><a href="#spec-table">Specs compared</a></li>
+            <li><a href="#footwear">Footwear and heel grounders</a></li>
+            <li><a href="#placement">Where the mat goes</a></li>
+            <li><a href="#how-we-chose">How We Chose These Seven</a></li>
+            <li><a href="#mat-alternatives">Fixes before a mat</a></li>
+            <li><a href="#care">Keeping an ESD Mat Working</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>The best anti-static mat for a treadmill is a grounded, static-dissipative ESD floor mat placed
+            where you step off the machine, not under it, and the Static Care Anti-Fatigue ESD Floor Mat (2 x 3 ft,
+            $60.00 on Amazon on 9 December 2026) is the easiest one to set up because the snap kit and 15-foot ground
+            cord come with it.</strong>
+          </p>
+          <ul>
+            <li><strong>Best overall:</strong> Static Care Anti-Fatigue ESD Floor Mat, 2 x 3 ft, $60.00, 3/8-inch closed-cell PVC, ground cord included, ANSI/ESD S20.20 stated.</li>
+            <li><strong>Best budget mat:</strong> NoTrax 825 Cushion Stat, 2 x 3 ft, $35.29, 3/8-inch PVC sponge, ANSI/ESD S20.20 stated; the listing does not say a ground cord is included, so add the $11.99 Alphastat Floor Mat Grounding Kit.</li>
+            <li><strong>Thickest cushion:</strong> Drydiet ESD Anti Fatigue Mat with Ground Wire, 2 x 3 ft, $59.99, 3/4 inch thick, 15-foot cord included.</li>
+            <li><strong>Largest coverage:</strong> Groundhug ESD Anti Static Floor Mat, 4 x 6 ft, $210.00, thin dual-layer rubber with a grounding cable.</li>
+            <li><strong>The part most people miss:</strong> a heel grounder such as the Static Care ESD Heel Grounder ($8.34), because several of these listings say the mat needs conductive footwear or heel straps to work, and running shoes are insulators.</li>
+          </ul>
+          <p>
+            A mat is one of three fixes, not the whole answer. Dry winter air and an ungrounded outlet cause most
+            treadmill shocks, and our main guide to <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a> covers humidity, shoes and grounding in order. If the shock feels like a buzz or tingle rather than a
+            single snap, read <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a> first: no mat fixes an electrical fault.
+          </p>
+        </div>
+
+        <div id="quick-picks" class="scroll-mt-24">
+          <h2>Our Picks at a Glance</h2>
+<p>
+            Seven products, each chosen to answer a different question: the easiest complete kit, the cheapest
+            certified mat, the most cushion, the most floor area, and the two small parts that make any of the mats
+            actually drain your charge. Every price is the one Amazon showed on Wednesday 9 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pick</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Best for</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Static Care Anti-Fatigue ESD Floor Mat, 2 x 3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Most treadmill owners</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Snap kit and 15 ft ground cord included; ANSI/ESD S20.20 stated; $60.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NoTrax 825 Cushion Stat, 2 x 3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lowest price for a certified mat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3/8 in. PVC sponge, ANSI/ESD S20.20 stated, made in the USA; $35.29</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drydiet ESD Anti Fatigue Mat, 2 x 3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Standing comfort</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3/4 in. thick, 15 ft cord included; $59.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">BROAD I HOME ESD Anti-Fatigue Conductive Mat, 3 x 5 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A bigger step-off area</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 x 60 in., 3/4 in., 15 ft cord included; $146.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Groundhug ESD Anti Static Floor Mat, 4 x 6 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Covering the whole side of a machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dual-layer rubber, grounding cable included; $210.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Static Care ESD Heel Grounder</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Making any mat work in trainers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One size, conductive rubber, hook-and-loop strap; $8.34</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Alphastat Floor Mat Grounding Kit</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Grounding a mat sold without a cord</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Snap kit plus 15 ft cord with a 1 megohm resistor; $11.99</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            None of these is sold as a treadmill accessory. They are electrostatic discharge (ESD) mats made for
+            electronics benches, warehouses and labs, which is where static-dissipative flooring comes from. That
+            matters for how you use them, which the sections below cover. If what you actually need is a mat to go
+            under the machine for floor protection, see the <a href="/best-treadmill-mats/" class="text-[#0F62FE] font-medium">best treadmill mats</a>.
+          </p>
+        </div>
+
+        <div id="why-rubber-fails" class="scroll-mt-24">
+          <h2>Why a Rubber Treadmill Mat Still Lets Static Build</h2>
+<p>
+            This is the question that sends most people looking for an anti-static mat, so it is worth being exact
+            about it. Static on a treadmill comes from what the ESD Association calls triboelectric charging. Its
+            "Fundamentals of ESD, Part 1", read on 9 December 2026, puts it plainly: "Creating electrostatic charge
+            by contact and separation of materials is known as triboelectric charging. It involves the transfer of
+            electrons between materials." Every footstep is a contact and a separation between your shoe and the
+            belt, thousands of them in a workout, and the belt slides over the deck and rollers the whole time.
+          </p>
+          <p>
+            The same page explains why the charge stays put. On an insulator, it says, "a considerable amount of
+            charge can be generated on the surface" and the charges "may remain in place for a very long time." On a
+            conductor, the charge spreads out, but "as long as the conductor is isolated from other conductors or
+            ground, the static charge will remain on the conductor." Your body is a conductor. Rubber shoe soles and
+            a rubber mat isolate it. So the charge you build on the belt stays on you until your hand reaches the
+            grounded console or frame, and that is the snap you feel.
+          </p>
+          <p>
+            An ordinary rubber or PVC equipment mat does a real job, and treadmill makers recommend one: it puts a
+            barrier between the machine and synthetic carpet, which removes one source of charge. Our guide on <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a> quotes SOLE and Landice on exactly that. What it cannot do is drain the charge that is already on you.
+            The ESD Association's Part 3 is blunt about insulators: they "cannot lose their electrostatic charge by
+            connection to ground." Plugging a ground wire into a rubber mat would achieve nothing.
+          </p>
+          <p>
+            A static-dissipative mat is built differently. Its surface is resistive rather than insulating, within a
+            band the ESD Association defines in Part 3 as a surface resistance "greater than 1 × 10<sup>4</sup> ohm
+            but less than 1 × 10<sup>11</sup> ohm". Charge moves through it slowly and, with a ground cord fitted,
+            reaches earth. Slowly is the point: a controlled bleed rather than a spark.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Mat type</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it does to static</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Needs a ground cord?</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where it goes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rubber or PVC equipment mat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Separates the machine from carpet; does not drain charge</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No; a cord would do nothing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Under the whole treadmill</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Static-dissipative ESD floor mat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bleeds charge from a person to earth, slowly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, to work at all</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Beside the treadmill, where you step off</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Conductive grounding mat (bare-feet "earthing" type)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Made for bare skin, not shoes; not built as floor matting</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not a treadmill product; left off this list</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+
+        <div id="humidity-numbers" class="scroll-mt-24">
+          <h2>How Much Static Walking Makes, and Why Humidity Matters More</h2>
+<p>
+            The ESD Association's Part 1 includes a table of typical voltages a person builds while walking, at two
+            humidity bands. It is the clearest published illustration of why treadmill static is a winter problem.
+            We read the figures on 9 December 2026; the page itself notes that "static charge generation still occurs
+            even at high relative humidity", just far less of it.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Activity (ESD Association)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">10% to 25% relative humidity</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">65% to 90% relative humidity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking across carpet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">35,000 V</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,500 V</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking across vinyl tile</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12,000 V</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">250 V</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things follow for a treadmill owner. First, dry air multiplies the charge many times over, which is
+            why the same machine zaps you in January and not in July. Raising indoor humidity, covered in our <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a> guide,
+            attacks the problem at the source and costs less than any mat on this page. Second, the surface under
+            your feet changes the result: carpet charges far more than a hard floor. That is why the rubber mat under
+            the machine helps a little, and why a dissipative mat at the step-off point helps more.
+          </p>
+          <p>
+            A treadmill belt is not carpet or vinyl tile, and the ESD Association does not publish a treadmill
+            figure, so treat the table as an illustration of scale, not a measurement of your machine. The direction
+            is what matters: dry air and insulating surfaces make the charge; humidity and a path to ground take it
+            away.
+          </p>
+          <p>
+            <strong>Fix order that costs least.</strong> Check the outlet is grounded, measure the room's humidity
+            and raise it if it is low, try different shoes, then add a dissipative mat if shocks continue. Spending
+            $60 to $210 on a mat while the room sits at 20% humidity treats the symptom and leaves the cause.
+          </p>
+        </div>
+
+        <div id="picks" class="scroll-mt-24">
+          <h2>The 7 Best Anti-Static Mats and Grounding Products for a Treadmill</h2>
+<p>
+            Each card links to the Amazon listing matched by its ASIN. Specifications come only from the listing's
+            title and feature bullets, read on 9 December 2026. Where a listing does not state something, such as
+            whether a ground cord is in the box, the card says so rather than filling the gap. We have not tested
+            these products; they were picked on stated static-control standard or resistance, grounding hardware,
+            size, thickness and price.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="spec-table" class="scroll-mt-24">
+          <h2>Size, Thickness, Resistance and Grounding Compared</h2>
+<p>
+            The table sets out what decides whether an ESD mat will work beside a treadmill: whether a ground cord
+            comes with it, what static-control standard or resistance the listing states, and how big and thick it
+            is. A dash means the listing does not give the figure.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Mat</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Size</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Thickness</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Stated standard or resistance</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Ground cord</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price, 9 Dec</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Static Care Anti-Fatigue ESD</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 x 3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3/8 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ANSI/ESD S20.20; STM7.1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Included, 15 ft, with snap kit</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$60.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NoTrax 825 Cushion Stat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 x 3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3/8 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ANSI/ESD S20.20; tested per STM7.1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$35.29</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drydiet ESD Anti Fatigue</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 x 3 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3/4 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10<sup>5</sup> to 10<sup>6</sup> ohm surface</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Included, 15 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$59.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">BROAD I HOME ESD Conductive</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 x 5 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3/4 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">RTT and RTG 10<sup>5</sup> to 10<sup>6</sup> ohm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Included, 15 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$146.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Groundhug ESD Floor Mat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 x 6 ft</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.08 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10<sup>8</sup> ohm/sq top; under 10<sup>5</sup> bottom; S20.20 and others</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Grounding cable included</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$210.00</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Some listings print resistance with the exponent flattened, so "105-106 Ohms" on the Drydiet and BROAD I
+            HOME pages reads as 10<sup>5</sup> to 10<sup>6</sup> ohms, which sits inside the dissipative band the ESD
+            Association defines. RTT is resistance from point to point on the surface; RTG is resistance to ground
+            through the cord.
+          </p>
+          <p>
+            <strong>Other sizes on the day.</strong> The same mats come larger, and a longer mat can run along the
+            side of the treadmill rather than sit at the back. On 9 December 2026 Amazon showed the Static Care in
+            3 x 5 ft for $110.00, the NoTrax 825 in 3 x 5 ft for $82.95, the Drydiet in 2 x 6 ft for $129.99 and in
+            3 x 5 ft for $141.99, and the Groundhug in 4 x 10 ft for $336.00. A 4 x 5 ft Groundhug that the listing
+            says comes with a heel strap was $195.00.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Setup</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What you buy</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Total, 9 Dec 2026</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cheapest complete setup</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NoTrax 825 2 x 3 ft + Alphastat grounding kit + heel grounder</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$55.62</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Simplest complete setup</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Static Care 2 x 3 ft (cord included) + heel grounder</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$68.34</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Most cushion</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drydiet 2 x 3 ft (cord included) + heel grounder</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$68.33</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Long side-of-treadmill runner</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drydiet 2 x 6 ft (ground wire in its title) + heel grounder</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$138.33</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Widest area</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Groundhug 4 x 6 ft + heel grounder</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$218.34</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            One heel grounder is priced in each row. Static Care sells it as a single piece, and two-packs from
+            other brands were $10.99 to $13.23 on the day; wearing one on each shoe keeps contact when you lift a
+            foot.
+          </p>
+        </div>
+
+        <div id="footwear" class="scroll-mt-24">
+          <h2>Why the Mat Needs Heel Grounders or Conductive Shoes</h2>
+<p>
+            This is the detail that decides whether an anti-static mat does anything for a treadmill user, and most
+            buyers never see it. A dissipative mat drains charge from whatever conducts it to the mat. Running shoes
+            have rubber or foam soles, which are insulators. Stand on a grounded ESD mat in ordinary trainers and
+            there is still an insulating layer between your body and the path to ground.
+          </p>
+          <p>
+            The listings say so themselves. Drydiet's states that its mat "requires proper grounding connection and
+            conductive footwear or heel straps for ESD protection". BROAD I HOME's says the mat "must use a ground
+            cord, and employees should include heel grounders or conductive shoes." The ESD Association's Part 3,
+            describing how factories ground people through the floor, calls it "a Flooring/Footwear System achieved
+            by using ESD control flooring systems in conjunction with ESD control footwear", and says "insulative
+            footwear, casters, or wheels must be avoided."
+          </p>
+          <p>
+            A heel grounder is the cheap way round it. The Static Care strap, per its listing, is "made of a highly
+            durable ESD rubber" with a conductive outer layer and a dissipative inner layer, held on with stretch
+            hook-and-loop, and sold for use "with proper use of ESD mat or flooring material." Its job is to bridge
+            the insulating sole, so fit it as its instructions show. When you step off the belt onto the mat, the
+            charge then has a route from your body, through the strap, through the mat and down the cord.
+          </p>
+          <p>
+            <strong>Two cautions.</strong> First, the heel grounder does nothing on the belt itself, because the belt
+            is not a grounded surface; it only works when you are standing on the grounded mat. Second, check the
+            strap sits flat under the sole and is fastened firmly before you walk. A loose tab on a moving belt is a
+            trip risk, so if it will not stay put, take it off for the workout and put it on before you step down.
+          </p>
+          <p>
+            <strong>Without a heel grounder.</strong> Bare feet on a grounded mat give the charge a path too, but
+            that means taking your shoes off after every workout before you touch anything. For most people the
+            $8.34 strap is easier. Our guide to <a href="/best-walking-shoes-for-treadmill/" class="text-[#0F62FE] font-medium">walking shoes for the treadmill</a> covers the shoes themselves.
+          </p>
+        </div>
+
+        <div id="placement" class="scroll-mt-24">
+          <h2>Where to Put an Anti-Static Mat Around a Treadmill</h2>
+<p>
+            None of these mats is made to carry a treadmill. The listings describe electronics workstations,
+            assembly lines, labs and warehouses, and none gives a load rating for a 200 to 300 lb machine with a
+            running user on it. Anti-fatigue sponge mats like the Static Care, NoTrax, Drydiet and BROAD I HOME are
+            soft by design; under a treadmill's feet they would compress unevenly. Our parent guide makes the same
+            point: these mats are not designed to sit under a running treadmill.
+          </p>
+          <ol>
+            <li><strong>Keep the equipment mat under the machine.</strong> A dense rubber or PVC treadmill mat stays under the whole frame, as SOLE and Landice advise, to separate the machine from carpet. See <a href="/how-thick-should-a-treadmill-mat-be/" class="text-[#0F62FE] font-medium">how thick a treadmill mat should be</a>.</li>
+            <li><strong>Put the ESD mat where you step down.</strong> Most people dismount to one side or straight off the back. A 2 x 3 ft mat fits one side; a 2 x 6 ft runner covers the whole side of a full-size deck.</li>
+            <li><strong>Leave the safety zone clear.</strong> Treadmill manuals ask for clear space behind the deck. A beveled-edge mat lying flat in that space is fine; a curled edge or a cord across it is not.</li>
+            <li><strong>Route the ground cord along the wall.</strong> Keep it clear of the belt, the rollers, the incline mechanism and the treadmill's own power cord, and out of the path you walk.</li>
+            <li><strong>Connect the cord the way the mat maker says.</strong> Use only the grounding hardware supplied or specified by the mat maker. ESD cords carry a current-limiting resistor (1 megohm on the Alphastat kit) for safety; never improvise a bare-wire connection to an outlet.</li>
+          </ol>
+          <p>
+            <strong>On carpet.</strong> A thin mat such as the 0.08-inch Groundhug lies flatter on low-pile carpet than
+            a thick sponge mat, but on deep pile any loose mat can creep. Our guide to <a href="/treadmill-on-carpet/" class="text-[#0F62FE] font-medium">using a treadmill on carpet</a> covers the machine side of that.
+          </p>
+          <p>
+            <strong>Where the ground goes.</strong> An ESD ground cord needs a real earth connection. If the outlet in
+            your treadmill room is a two-slot outlet, or a three-slot outlet that tests as having an open ground, the
+            mat has nowhere to send the charge, and the treadmill has the same problem. Test the outlet first; the <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">grounding guide</a> shows how.
+          </p>
+        </div>
+
+        <div id="how-we-chose" class="scroll-mt-24">
+          <h2>How We Chose These Seven</h2>
+<p>
+            We searched Amazon on 9 December 2026 for anti-static, ESD and static-dissipative floor mats and the
+            grounding parts that go with them, read the listings, and kept products that met all of these:
+          </p>
+          <ul>
+            <li><strong>A named brand and a clear static claim.</strong> Each mat states an ESD standard (ANSI/ESD S20.20) or a resistance figure in the dissipative range, not just the word "anti-static".</li>
+            <li><strong>A way to ground it.</strong> Either a ground cord in the box or, for the NoTrax, a matching grounding kit on the list.</li>
+            <li><strong>Floor use.</strong> Sold as floor or standing matting, or stated to withstand cart traffic, not only as a bench-top mat.</li>
+            <li><strong>Genuinely different.</strong> Each pick leads on one thing: completeness, price, cushion, area or coverage.</li>
+          </ul>
+          <p>
+            <strong>Left out.</strong> The DESCO 42557 Statfree Z2 3-layer vinyl mat ($274.24) is a well-known ESD
+            brand, but its listing describes it as a work-surface table mat, shelf liner or cart liner, not floor
+            matting. Bare-feet "grounding" or "earthing" pads, sold for desks and beds, were left out because they
+            are not built for shoes or for floor traffic, and their listings make health claims we have no basis to
+            repeat. Bench-top ESD kits with wrist straps were left out because a wrist cord tethers you, which has no
+            place near a moving belt.
+          </p>
+        </div>
+
+        <div id="mat-alternatives" class="scroll-mt-24">
+          <h2>Cheaper Fixes to Try Before Buying a Mat</h2>
+<p>
+            A grounded ESD mat with a heel grounder is the most complete static fix you can add beside a treadmill,
+            but it is also the most fiddly. These cost less and solve the problem for many owners:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fix</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it does</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Rough cost</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Outlet tester</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Confirms the treadmill's outlet has a working ground</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $10</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hygrometer and a humidifier</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cuts the charge at source; the biggest single factor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">From about $13 for the hygrometer</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Touching the frame with a key on the way off</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lets the spark jump from metal, not your fingertip</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cotton clothing, different shoes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Changes the materials rubbing together</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rubber equipment mat under the machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Removes carpet as a charge source</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About $40 to $90</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The tester and hygrometer prices come from our grounding guide's Amazon check on 7 December 2026, and the
+            mat range from our parent guide; see <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a> and <a href="/do-you-need-a-treadmill-mat/" class="text-[#0F62FE] font-medium">do you need a treadmill mat</a> for the detail. If you have done all of these and still get zapped, the ESD mat and heel grounder are the
+            next step, and the cheapest complete setup on this page is $55.62.
+          </p>
+        </div>
+
+        <div id="care" class="scroll-mt-24">
+          <h2>Keeping an ESD Mat Working</h2>
+<p>
+            A dissipative mat stops working if its surface gets coated with something insulating or its ground
+            connection comes loose. Three habits keep it doing its job:
+          </p>
+          <ul>
+            <li><strong>Clean it the way the maker says.</strong> The NoTrax listing says to "sweep or damp-mop with mild soap or detergent to avoid silicone-containing cleaners." Silicone sprays are common around treadmills as belt lubricant, so keep lube drips and overspray off the mat. Our <a href="/treadmill-belt-lubrication/" class="text-[#0F62FE] font-medium">belt lubrication guide</a> covers applying it without mess.</li>
+            <li><strong>Check the snap and cord.</strong> The Alphastat kit snaps on with a molded mushroom cap; a snap that has pulled out of a thick sponge mat leaves the mat floating. Its listing notes ESD practice of one ground point per mat or every 10 feet of matting.</li>
+            <li><strong>Do not stack it on another mat.</strong> An ESD mat laid on top of a rubber mat still works through its own cord, but a rubber mat laid on top of the ESD mat insulates it completely.</li>
+          </ul>
+          <p>
+            None of these mats is a medical device, and none of their listings makes a health claim. If you have an
+            implanted medical device and are concerned about static or grounding near exercise equipment, talk to
+            your doctor or the device maker.
+          </p>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Mistakes to Avoid With Anti-Static Mats and Treadmills</h2>
+          <p>Each of these comes from treating an ESD mat like an ordinary mat, when it only works as part of a path to ground.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Leaving the ground cord off</h3>
+              <p>A dissipative mat with no cord connected is just another mat: the charge has nowhere to go. Fit the snap and cord the maker supplies, connect it the way the maker says, and check the snap stays seated.</p>
+            </li>
+            <li>
+              <h3>Expecting it to work through running shoes</h3>
+              <p>Rubber and foam soles insulate you from the mat. Several listings say heel grounders or conductive shoes are required. A single $8.34 heel grounder fixes it.</p>
+            </li>
+            <li>
+              <h3>Putting the ESD mat under the treadmill</h3>
+              <p>None of these mats states a load rating for a treadmill, and sponge mats compress. Keep a dense equipment mat under the machine and use the ESD mat at the step-off point.</p>
+            </li>
+            <li>
+              <h3>Buying a mat before fixing the air and the outlet</h3>
+              <p>Dry air and an ungrounded outlet cause most treadmill shocks. Test the outlet and measure humidity first; a mat beside a treadmill in a 20% humidity room treats the symptom, not the cause.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The bottom line</h2>
+          <p>
+            An ordinary rubber mat cannot stop treadmill static, because rubber holds charge instead of draining it. A
+            grounded, static-dissipative ESD mat at the step-off point can, and the <strong class="text-white">Static Care Anti-Fatigue ESD Floor Mat</strong> is the easiest to set up, with its
+            cord in the box for $60.00. The <strong class="text-white">NoTrax 825 Cushion Stat</strong> plus the Alphastat
+            grounding kit is the cheapest complete route, and the <strong class="text-white">Drydiet</strong> gives the most
+            cushion and a 2 by 6-foot runner size.
+          </p>
+          <p>
+            Whichever mat you buy, add a heel grounder if you train in running shoes, keep the ESD mat beside the machine
+            rather than under it, and connect it only with the maker's grounding hardware. Before you spend anything,
+            fix the two bigger causes, dry air and an ungrounded outlet, as our <a href="/treadmill-static-shock/" class="text-[#5AA9FF] font-bold no-underline">treadmill static shock</a> guide explains, and keep a proper equipment mat under the treadmill from the <a href="/best-treadmill-mats/" class="text-[#5AA9FF] font-bold no-underline">best treadmill mats</a>.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/treadmill-static-shock/">Treadmill Static Shock</a></li>
+            <li><a href="/how-to-ground-a-treadmill/">How to Ground a Treadmill</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Why does a rubber treadmill mat still generate static?</h3></summary>
+            <p class="faq-a">
+              Rubber is an insulator. It separates the treadmill from carpet, which removes one source of charge, but it cannot drain the charge your shoes build on the belt. The ESD Association says insulators "cannot lose their electrostatic charge by connection to ground." Draining it needs a static-dissipative mat with a ground cord, plus a grounded outlet and reasonable humidity.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does an anti-static mat stop treadmill static shock?</h3></summary>
+            <p class="faq-a">
+              It can, if it is grounded and you have a conductive path to it. A grounded ESD mat beside the treadmill, used with a heel grounder or conductive shoes, bleeds charge from you as you step off. In ordinary running shoes, the insulating sole blocks most of that path, which is why several mat listings say heel straps or conductive footwear are required.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can I put an anti-static mat under my treadmill?</h3></summary>
+            <p class="faq-a">
+              We would not. The ESD mats here are made for workstations and floors with foot or cart traffic, and none states a load rating for a treadmill. The anti-fatigue sponge types would compress under the machine's feet. Keep a dense equipment mat under the treadmill and put the anti-static mat where you step off.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How do I stop treadmill static shock?</h3></summary>
+            <p class="faq-a">
+              Work in order: confirm the outlet is grounded, raise indoor humidity if it is low, try different shoes and cotton clothing, put an equipment mat between the machine and carpet, then add a grounded anti-static mat at the step-off point. The ESD Association's walking figures fall from 35,000 V on carpet at 10% to 25% humidity to 1,500 V at 65% to 90%.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is an anti-static mat better than a humidifier for treadmill static?</h3></summary>
+            <p class="faq-a">
+              They do different jobs. A humidifier reduces how much charge builds in the first place; a grounded mat drains the charge that does build. Humidity is usually the bigger lever and costs less, so start there, and add a mat if shocks continue in a room that is no longer dry.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Do I need to plug an anti-static mat into the wall?</h3></summary>
+            <p class="faq-a">
+              It needs a connection to ground, made with the cord and hardware the mat maker supplies or specifies. ESD ground cords include a current-limiting resistor, 1 megohm on the Alphastat kit, for safety. If the outlet has no working ground, the mat cannot drain anything, so test the outlet first.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Do heel grounders work on a treadmill belt?</h3></summary>
+            <p class="faq-a">
+              No. A heel grounder only works when you stand on a grounded mat or floor; the treadmill belt is not grounded. Wear it to step onto the mat, and make sure the strap is fastened flat and firm, or take it off for the workout, because a loose strap on a moving belt is a trip risk.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Best Treadmills">
+          <h2 class="section-title">More in Best Treadmills</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/best/" class="btn-ghost">See all Best Treadmills</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/treadmill-static-shock/" class="card">
+            <div class="c-kicker">Problems</div>
+            <div class="c-title">Treadmill Static Shock</div>
+            <p class="c-blurb">Why your treadmill shocks you and how to stop it: humidity, mats, shoes and grounding.</p>
+          </a>
+          <a href="/how-to-ground-a-treadmill/" class="card">
+            <div class="c-kicker">Problems</div>
+            <div class="c-title">How to Ground a Treadmill</div>
+            <p class="c-blurb">Six steps from the makers' manuals, plus outlet tests and why static persists.</p>
+          </a>
+          <a href="/treadmill-electric-shock-vs-static/" class="card">
+            <div class="c-kicker">Safety</div>
+            <div class="c-title">Treadmill Electric Shock vs Static</div>
+            <p class="c-blurb">Five signs a shock is an electrical fault, not static, and what to do.</p>
+          </a>
+          <a href="/best-treadmill-mats/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Treadmill Mats</div>
+            <p class="c-blurb">Equipment mats to go under the machine, by size and thickness.</p>
+          </a>
+          <a href="/do-you-need-a-treadmill-mat/" class="card">
+            <div class="c-kicker">Guide</div>
+            <div class="c-title">Do You Need a Treadmill Mat?</div>
+            <p class="c-blurb">What a mat under the machine does and when you can skip it.</p>
+          </a>
+          <a href="/treadmill-on-carpet/" class="card">
+            <div class="c-kicker">Guide</div>
+            <div class="c-title">Treadmill on Carpet</div>
+            <p class="c-blurb">Dust, cooling and stability when the machine sits on carpet.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
