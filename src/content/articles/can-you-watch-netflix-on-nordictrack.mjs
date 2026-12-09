@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-10-20',
-  modified: '2026-12-08',
+  modified: '2026-12-09',
   socialProof: '1.4k',
   h1: ['Can You Watch Netflix', 'on a NordicTrack?'],
   standfirst:
@@ -206,6 +206,77 @@ export default {
           </p>`,
     },
     {
+      id: 'netflix-plan-and-wifi',
+      heading: 'Which Netflix Plan and What Internet Speed You Need',
+      navLabel: 'Netflix Plan and Wi-Fi',
+      html: `          <p>
+            iFIT Pro puts the Netflix app on the console, but the Netflix side of the bill is
+            separate, and so are its rules about how many screens can play at once. Netflix's own
+            Help Center sets these out, and they apply to the treadmill the same way they apply to
+            a television or a phone.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Netflix plan (US)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price, 9 Dec 2026</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Screens at once</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Best quality</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Standard with ads</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$8.99 a month</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1080p (Full HD), most titles</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Standard</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$19.99 a month</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1080p (Full HD)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Premium</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$26.99 a month</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4K (Ultra HD) and HDR</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Any current plan will do.</strong> We found nothing in iFIT's or Netflix's
+            material that ties the treadmill to a particular Netflix plan, and Netflix says it bills
+            monthly only, with no annual plans, and that the old Basic plan has been discontinued.
+            The prices above are Netflix's US list prices on 9 December 2026, before tax; Netflix
+            notes that they can differ if you get Netflix through a package or another provider.
+          </p>
+          <p>
+            <strong>Count the treadmill as a screen.</strong> Standard and Standard with ads allow
+            two devices to watch at the same time, Premium four. In a busy household, a run on the
+            treadmill while someone else watches in the living room and a child watches on a tablet
+            is three streams, one more than a Standard plan allows. Netflix also says an account
+            cannot be shared outside the household, which it defines as the devices connected to the
+            internet at the main residence where you watch. A treadmill at home on the home Wi-Fi
+            sits inside that; a treadmill in an office or a second property is a question to put to
+            Netflix, not one this page can settle.
+          </p>
+          <p>
+            <strong>A 4K plan is not needed for a 10- or 16-inch screen.</strong> Premium's extra is
+            Ultra HD and four screens. On a console screen viewed from a running stride, the
+            practical case for Premium is the number of screens, not the picture.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Internet speed at the treadmill</h3>
+          <p>
+            Netflix recommends a stable connection of <strong>3 Mbps or more for HD (720p), 5 Mbps
+            or more for Full HD (1080p) and 15 Mbps or more for 4K</strong>. The number that matters
+            is the speed at the treadmill, not the speed your provider advertises, and garages and
+            basements are where home Wi-Fi is usually weakest. Two simple checks help:
+          </p>
+          <ul>
+            <li><strong>Test where the treadmill stands.</strong> Netflix suggests Fast.com on a
+            phone or tablet. Run it standing next to the console, not on the sofa.</li>
+            <li><strong>Remember the workout is streaming too.</strong> iFIT's classes are video
+            as well, which iFIT's April 2026 update gave video-on-demand playback controls. A film over an iFIT workout is two jobs for the same connection, so leave some
+            headroom above Netflix's figure.</li>
+            <li><strong>If it buffers, lower the quality before blaming the machine.</strong> Netflix
+            says that lowering the video-quality setting can give a steadier stream where the
+            connection is limited. A mesh point or a wired access point near the treadmill is the
+            longer-term fix.</li>
+          </ul>
+          <p>
+            iFIT's own footnotes add that Wi-Fi is required to operate its equipment in the first
+            place, so a weak signal at the treadmill is a problem for the classes and updates as
+            well as the films.
+          </p>`,
+    },
+    {
       id: 'how-to-turn-on',
       heading: 'How to Turn On Netflix on a NordicTrack',
       navLabel: 'How to Turn It On',
@@ -295,6 +366,106 @@ export default {
             Bluetooth audio is handled varies between consoles. Our guide to
             <a href="/best-headphones-for-treadmill-running/" class="text-[#0F62FE] font-medium">headphones for treadmill running</a>
             covers which kinds stay put at running pace.
+          </p>`,
+    },
+    {
+      id: 'missing-apps',
+      heading: 'Why the Netflix App Can Be Missing, Even After an Update',
+      navLabel: 'Missing Apps',
+      html: `          <p>
+            The most frustrating version of this question comes from owners who pay for iFIT Pro,
+            install every update, and still see no Netflix. iFIT's own release notes explain most
+            of those cases. The short version is that a machine can run the new iFIT software and
+            still not have the hardware iFIT requires for third-party apps.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Some machines get the new software but not the apps</h3>
+          <p>
+            iFIT rolled out its new operating system in stages. Its October 2024 release notes
+            extended it to select machines with touchscreens of 10 inches or more "mostly built
+            between 2019-2021", and said plainly: "Due to hardware limitations, third party
+            streaming services are not available as part of this update." Later notes, for updates
+            in November 2024 and March 2025, describe the streaming features as available for
+            machines "mostly built after 2021", and the March 2025 notes speak of "a treadmill that
+            has third-party app functionality", which tells you not every treadmill on the new
+            software has it.
+          </p>
+          <p>
+            So a large touchscreen and the new iFIT look are not proof that Netflix will appear.
+            A 2019 to 2021 machine can have both and still be one of the models iFIT left out for
+            hardware reasons. If yours is in that age range, ask iFIT Member Care to confirm before
+            renewing iFIT Pro for the apps.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How to check your machine's generation</h3>
+          <p>
+            iFIT now groups its consoles by generation, and in November 2026 it published how to
+            read it on the screen: tap the gear icon in the top left corner to open Settings, tap
+            Equipment, then About, and scroll to Equipment Info. The first line is labeled
+            Generation. iFIT uses that number as the first check for newer features; its page on
+            its Tailor AI coach, for example, requires Gen 7 or higher plus a named model. iFIT has
+            not published a generation cut-off for the streaming apps, so treat the number as
+            something to quote to Member Care rather than an answer in itself.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Where the apps live on the newer software</h3>
+          <p>
+            On machines that have streaming, iFIT's November 2024 notes moved every downloaded
+            streaming app into an "Apps" button on the bottom bar, and added a "Manage apps" option
+            in that tray for installing and uninstalling the apps available on the machine. If
+            Netflix is not on the bottom bar, look there first: it may simply not be installed.
+            iFIT's March 2025 notes add a useful detail: if the machine is low on storage, you may
+            need to uninstall another app to install a new one. Those same notes describe Ergatta, the app behind iFIT's game-based races, being installed the same way, which is a reminder that the list on
+            each console is whatever iFIT offers for it, not a fixed set.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">When an update has not arrived yet</h3>
+          <p>
+            iFIT's release notes say each update rolls out over several days, installs itself when
+            the machine is powered on or wakes from sleep, and can be checked by hand under Settings
+            (gear icon), Equipment, Software Update, where an available update shows as "Update
+            available". If the screen shows nothing, iFIT says the machine has not received the
+            update yet and will within the next few days. iFIT's older how-to guide puts the same
+            check under Settings, Maintenance, Update, which matches older consoles and manuals. Two other changes trip people up after
+            an update: iFIT's November 2024 notes made QR-code or web-address sign-in mandatory on
+            the latest software, so after a big update the first step may be signing in again, and the April 2026 update made iHeartRadio download automatically while
+            YouTube TV appeared for US members only.
+          </p>
+          <p>
+            If you have checked the generation, the Apps tray, the update screen and the sign-in,
+            and Netflix is still absent, the remaining cause is usually the model itself, which only
+            iFIT can confirm. Our <a href="/best-ifit-treadmills/" class="text-[#0F62FE] font-medium">best iFIT treadmills</a>
+            guide covers the current machines that do carry the apps.
+          </p>`,
+    },
+    {
+      id: 'sound',
+      heading: 'Getting the Sound Right: Bluetooth Headphones and Volume',
+      navLabel: 'Headphones and Sound',
+      html: `          <p>
+            A belt, a motor and a cooling fan make a treadmill a noisy place to follow dialogue, so
+            the sound is worth sorting out before the first film. iFIT has published how its
+            consoles handle it.
+          </p>
+          <ul>
+            <li><strong>Pairing headphones.</strong> iFIT's guide to Bluetooth headphone connectivity
+            describes a "Connect to headphones" button in four places: the warm-up screen, the
+            pause screen, next to the volume slider during a workout, and the cool-down screen. You
+            put the headphones in pairing mode and choose them from the on-screen list.</li>
+            <li><strong>Expect it to start quietly.</strong> The same guide says the volume is set
+            to 5% automatically when headphones connect, so a silent film at first is the setting,
+            not a fault. Raise it with the on-screen slider.</li>
+            <li><strong>Two volume controls on current software.</strong> iFIT's April 2026 update
+            split the sound into Media Volume, for music, apps and workout video, and Trainer
+            Volume, for the coach's voice. To hear a film over a workout, turn Media up and Trainer
+            down. The update also says headphones now reconnect with their previous settings, and
+            it moved the master volume into the support interface.</li>
+            <li><strong>Connection notices.</strong> Since iFIT's December 2024 update, a
+            notification shows when a Bluetooth device such as headphones, a heart-rate monitor or
+            a watch connects or disconnects, which makes a dropped pair easier to spot.</li>
+          </ul>
+          <p>
+            iFIT's March 2025 notes listed fixes for headphone connections dropping and for audio
+            playing through the speakers and the headphones at once, so a console that has missed
+            updates may show those older faults. If the sound misbehaves, update first. For
+            choosing a pair that stays put at running pace, see our guide to
+            <a href="/best-headphones-for-treadmill-running/" class="text-[#0F62FE] font-medium">headphones for treadmill running</a>.
           </p>`,
     },
     {
@@ -531,6 +702,18 @@ export default {
     {
       q: 'Can you watch Netflix on a ProForm treadmill?',
       a: 'Yes, on the same terms. ProForm runs the same iFIT software, iFIT Pro is made for ProForm touchscreens too, and independent reviewers report Netflix and Prime Video on ProForm machines with iFIT and a touchscreen. ProForm models that use your own phone or tablet instead of a built-in screen rely on that device.',
+    },
+    {
+      q: 'Why is Netflix not showing on my NordicTrack after an update?',
+      a: 'Check the Apps button on the bottom bar and its Manage apps option, where iFIT says the streaming apps are installed and removed. Then check for updates under Settings, Equipment, Software Update, and sign in again. iFIT’s October 2024 notes say some 2019 to 2021 machines got the new software without streaming because of hardware limitations, so Member Care may need to confirm your model.',
+    },
+    {
+      q: 'How do I find out which generation my NordicTrack is?',
+      a: 'iFIT’s November 2026 instructions: tap the gear icon at the top left, tap Equipment, then About, and scroll to Equipment Info. The first line is Generation. iFIT has not published a generation cut-off for the streaming apps, so quote the number and model to Member Care if the apps are missing.',
+    },
+    {
+      q: 'What internet speed do I need to watch Netflix on a NordicTrack?',
+      a: 'Netflix recommends a stable 3 Mbps for HD, 5 Mbps for Full HD and 15 Mbps for 4K. Measure it where the treadmill stands, for example with Fast.com on a phone, and leave headroom, because an iFIT workout running underneath is streaming video too.',
     },
   ],
   mistakesHeading: 'Common Mistakes About Streaming on a NordicTrack',

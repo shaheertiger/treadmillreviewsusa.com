@@ -18,7 +18,8 @@ The daily run writes these six. Each engine's picks come from the page types tha
 
 - **PICK** `best-treadmills-under-100`: roundup, supports /how-much-does-a-treadmill-cost/ ("are there a tredmill what cost 85 dollars", pos 1)
 - **PICK** `best-30-percent-incline-treadmills`: roundup, supports /best-incline-treadmills/ ("treadmills with 30% incline", "best 25 percent incline treadmill")
-- **PICK** `tempo-treadmill-troubleshooting`: fix, supports /horizon-treadmill-troubleshooting/ (queue.md; Bing "tempo model 620 t treadmill turns on but wont start")
+- **PICK** `nordictrack-commercial-le-vs-1250`: compare, supports /nordictrack-t-series-vs-commercial/ (Bing "commercial le or commercial 1250 - which is more quiet" 5 imp / 1 click)
+- SKIP `tempo-treadmill-troubleshooting`: no Tempo manual or maker support page fetchable (Horizon help centre has no Tempo articles); stays parked in queue.md
 - SKIP `lifesmart-tm2000c-treadmill`: no TM2000C listing on Amazon on 9 Dec and the LifeSmart site was unreachable; the frozen parent already has a TM2000C section
 
 **DuckDuckGo** (344 visitors, 2026-12-02 to 2026-12-09; top types: brand 1.76x, roundup: treadmills & pads 1.52x, fix 1.31x, guide/question 1.31x)
