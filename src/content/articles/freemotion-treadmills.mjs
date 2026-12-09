@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-11-05',
-  modified: '2026-12-03',
+  modified: '2026-12-09',
   socialProof: '1.2k',
   h1: ['Freemotion Treadmills:', 'A Buyer’s Guide to the Reflex Range'],
   standfirst:

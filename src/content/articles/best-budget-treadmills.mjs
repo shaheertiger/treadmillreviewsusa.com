@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-10-15',
-  modified: '2026-12-04',
+  modified: '2026-12-09',
   socialProof: '2.2k',
   h1: ['Best Affordable Treadmills:', 'Budget Picks Under $300, $500 and $1,000'],
   standfirst:

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-11-06',
-  modified: '2026-12-08',
+  modified: '2026-12-09',
   socialProof: '1.8k',
   h1: ['The Best', 'Incline Trainers'],
   standfirst:

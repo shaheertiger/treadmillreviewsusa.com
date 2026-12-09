@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-08',
-  modified: '2026-12-08',
+  modified: '2026-12-09',
   socialProof: '1.2k',
   h1: ['NordicTrack Treadmills', 'Without iFIT'],
   standfirst:
@@ -437,7 +437,7 @@ export default {
             costs. If you will not pay, the right comparison is the left-hand price column alone,
             and the question becomes which hardware is worth that price with its screen idle. On
             that reading the LCD models and the Commercial LE look strongest, and the 16- and
-            24-inch screens look weakest.
+            24-inch screens look weakest. For how the LE compares with the touchscreen Commercial 1250, see our <a href="/nordictrack-commercial-le-vs-1250/" class="text-[#0F62FE] font-medium">Commercial LE vs 1250 comparison</a>.
           </p>
           <p>
             The touchscreen models can technically run Train-tier features through the iFIT app

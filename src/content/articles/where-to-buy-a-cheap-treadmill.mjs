@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-10-18',
-  modified: '2026-12-04',
+  modified: '2026-12-09',
   socialProof: '1.4k',
   h1: ['Where to Buy Treadmills Cheap:', 'Ranked by What You Really Pay'],
   standfirst:

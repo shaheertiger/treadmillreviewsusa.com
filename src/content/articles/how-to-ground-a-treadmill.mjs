@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   socialProof: '1.2k',
   h1: ['How to Ground', 'a Treadmill'],
   standfirst:

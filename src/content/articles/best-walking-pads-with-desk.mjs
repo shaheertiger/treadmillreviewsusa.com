@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-09',
   socialProof: '1.1k',
   h1: ['Best Walking Pads', 'With Desk'],
   standfirst:
@@ -301,7 +301,7 @@ export default {
             ways to use the same machine: a flat walking pad with the handlebar folded down, a small treadmill with the
             handlebar up, and a walking desk with the desktop fitted. The GYMAX listing describes it exactly that way:
             work at the desk, remove it to run with the handrails up, or fold the handrails and jog. The UREVO calls
-            itself "4-in-1" and the RUNIMON and HomeTro "6 in 1" for the same idea with more uses counted.
+            itself "4-in-1" and the RUNIMON and HomeTro "6 in 1" for the same idea with more uses counted. Our roundup of <a href="/gymax-treadmills/" class="text-[#0F62FE] font-medium">every GYMAX treadmill</a> looks at the desk model alongside the rest of the range.
           </p>
           <p>
             Two listings use "3 in 1" with no desk at all. The <strong>Superun</strong> 9% auto incline pad ($199.99 on

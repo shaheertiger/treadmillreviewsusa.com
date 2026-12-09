@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-11-06',
-  modified: '2026-12-03',
+  modified: '2026-12-09',
   socialProof: '1.8k',
   h1: ['Best Treadmills With', 'Bluetooth Speakers'],
   standfirst:
@@ -156,7 +156,7 @@ export default {
             at $299.99. Its bullets describe a 3.0 HP motor, speeds from 0.6 to 8 mph with two preset
             buttons for 3 and 5 mph, an HD touch screen, the Gymax app, a retractable <a href="/best-treadmill-phone-holders/" class="text-[#0F62FE] font-medium" data-autolink>phone holder</a>, a
             Bluetooth speaker, a knob-operated fold that stands up on its own without leaning on a wall,
-            and transport wheels. It arrives without assembly.
+            and transport wheels. It arrives without assembly. Our <a href="/gymax-treadmills/" class="text-[#0F62FE] font-medium">GYMAX treadmill guide</a> covers the brand’s other models.
           </p>
           <p>
             Similar phrases also return other brands that use "3HP" and "Bluetooth speaker" in long

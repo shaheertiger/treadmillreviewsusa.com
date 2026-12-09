@@ -70,9 +70,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-09',
   h1: ['Treadmill Incline Chart', '0 to 40% in Degrees, Inches and Feet'],
   standfirst:
     'Every whole-number treadmill grade from 0% to 40%, converted to degrees, to inches of deck rise and to feet climbed per mile. 10% is 5.7 degrees, 15% is 8.5 degrees and 40% is 21.8 degrees, and a 60-inch belt at 15% lifts its front about 9 inches.',

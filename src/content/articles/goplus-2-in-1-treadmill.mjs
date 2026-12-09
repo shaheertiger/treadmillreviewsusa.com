@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Goplus 2-in-1 Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 9, 2026',
   published: '2026-10-14',
-  modified: '2026-12-04',
+  modified: '2026-12-09',
   socialProof: '2.1k',
   h1: ['Goplus 2-in-1 Treadmill', 'Review: The SuperFit'],
   standfirst:
@@ -97,7 +97,7 @@ export default {
             Gymax, and Goplus uses the SuperFit name for this line; one independent reviewer describes Costway as Goplus’s parent and
             lists Gymax, Slickblue and Tangkula alongside it. Costway sells the same 2-in-1 under its
             own name on its store, under Goplus on Amazon, and through drop-shipping partners who copy
-            its listing title word for word.
+            its listing title word for word. For the GYMAX-branded machines, our guide to <a href="/gymax-treadmills/" class="text-[#0F62FE] font-medium">GYMAX treadmills</a> lists each model and the specs its listing states.
           </p>
           <p>
             That is why you will find “<a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium" data-autolink>2-in-1 Folding Treadmill</a> with RC Bluetooth Speaker LED Display”
