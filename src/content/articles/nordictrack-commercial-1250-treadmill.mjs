@@ -612,6 +612,12 @@ export default {
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
     {
+      kicker: 'Compare',
+      title: 'NordicTrack Commercial LE vs 1250',
+      blurb: 'Neither is proven quieter: no dB figure is published and both share a 22 x 60 in.',
+      url: '/nordictrack-commercial-le-vs-1250/',
+    },
+    {
       kicker: 'Comparison',
       title: 'NordicTrack Commercial 1250 vs 1750',
       blurb: 'The choice most 1250 buyers are really making, laid out side by side.',

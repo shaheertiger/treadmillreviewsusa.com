@@ -650,6 +650,12 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Rebounders for Seniors',
+      blurb: 'The JumpSport 39" Premium is the best rebounder for seniors: arched legs, a 30-40 in.',
+      url: '/best-rebounders-for-seniors/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Rebounders',
       blurb: 'Six rebounders for every user, bungee vs springs, and the recalls.',

@@ -529,6 +529,12 @@ export default {
   relatedHeading: 'Related Incline Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best 30% Incline Treadmills',
+      blurb: 'The FreeMotion i11.9 reaches 30% with decline for $2,875; the CURSOR hits 32% by hand for $209.99 (Amazon, 9 Dec 2026).',
+      url: '/best-30-percent-incline-treadmills/',
+    },
+    {
       kicker: 'Guide',
       title: 'What Is 40% Incline on a Treadmill?',
       blurb: 'A 40% treadmill incline is 21.8 degrees, not 40: 40 feet of rise per 100 feet, about 1,961 feet per mile walked.',

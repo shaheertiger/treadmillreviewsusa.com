@@ -633,6 +633,12 @@ export default {
   relatedHeading: 'Related Incline Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best 30% Incline Treadmills',
+      blurb: 'The FreeMotion i11.9 reaches 30% with decline for $2,875; the CURSOR hits 32% by hand for $209.99 (Amazon, 9 Dec 2026).',
+      url: '/best-30-percent-incline-treadmills/',
+    },
+    {
       kicker: 'Reference',
       title: 'Treadmill Incline: Percent vs Degrees',
       blurb: 'The conversion maths and chart from 1% to 40%, and why consoles use percent.',

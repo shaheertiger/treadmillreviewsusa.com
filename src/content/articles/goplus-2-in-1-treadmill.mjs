@@ -430,6 +430,12 @@ export default {
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
     {
+      kicker: 'Review',
+      title: 'GYMAX Treadmill Reviews',
+      blurb: 'GYMAX lists 10 treadmills on Amazon from $119.99 to $629.99 (9 Dec 2026): walking pads, a desk model and 15% incline folders.',
+      url: '/gymax-treadmills/',
+    },
+    {
       kicker: 'Cost Guide',
       title: 'How Much Does a Goplus Treadmill Cost?',
       blurb: 'Every Goplus treadmill and walking pad priced on Amazon and Costway, 4 Dec 2026.',

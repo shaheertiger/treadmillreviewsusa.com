@@ -411,6 +411,12 @@ export default {
   relatedHeading: 'Related NordicTrack Guides',
   related: [
     {
+      kicker: 'Compare',
+      title: 'NordicTrack Commercial LE vs 1250',
+      blurb: 'Neither is proven quieter: no dB figure is published and both share a 22 x 60 in.',
+      url: '/nordictrack-commercial-le-vs-1250/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best NordicTrack Treadmills',
       blurb: 'The whole current range ranked, with confirmed figures and caveats.',

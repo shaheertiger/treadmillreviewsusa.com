@@ -394,6 +394,12 @@ export default {
   relatedHeading: 'Related Budget Treadmill Guides',
   related: [
     {
+      kicker: 'Cost',
+      title: 'Best Treadmills Under $100',
+      blurb: 'Yes, treadmills under $100 exist: on 9 Dec 2026 Amazon listed walking pads from $65.95 to $99.99.',
+      url: '/best-treadmills-under-100/',
+    },
+    {
       kicker: 'By price',
       title: 'Best Treadmills Under $500',
       blurb: 'Where real folding treadmills with longer decks and incline begin.',

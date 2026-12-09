@@ -792,6 +792,18 @@ export default {
   relatedHeading: 'Related Walking Pad and Budget Guides',
   related: [
     {
+      kicker: 'Review',
+      title: 'GYMAX Treadmill Reviews',
+      blurb: 'GYMAX lists 10 treadmills on Amazon from $119.99 to $629.99 (9 Dec 2026): walking pads, a desk model and 15% incline folders.',
+      url: '/gymax-treadmills/',
+    },
+    {
+      kicker: 'Cost',
+      title: 'Best Treadmills Under $100',
+      blurb: 'Yes, treadmills under $100 exist: on 9 Dec 2026 Amazon listed walking pads from $65.95 to $99.99.',
+      url: '/best-treadmills-under-100/',
+    },
+    {
       kicker: 'Walking pads',
       title: 'Best Pink Walking Pads',
       blurb: 'Eight pink pads from $59.90, specs compared.',

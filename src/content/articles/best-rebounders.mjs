@@ -589,6 +589,12 @@ export default {
   related: [
     {
       kicker: 'Picks',
+      title: 'Best Rebounders for Seniors',
+      blurb: 'The JumpSport 39" Premium is the best rebounder for seniors: arched legs, a 30-40 in.',
+      url: '/best-rebounders-for-seniors/',
+    },
+    {
+      kicker: 'Picks',
       title: 'Best Rebounders for Heavy People',
       blurb: 'The BCAN BT4 is the best rebounder for heavy people: 500 lb rating, adjustable bungees and a handle for $299.99 on 7 Dec 2026.',
       url: '/best-rebounders-for-heavy-people/',

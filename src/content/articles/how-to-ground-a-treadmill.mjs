@@ -663,6 +663,12 @@ export default {
   relatedHeading: 'Related Treadmill Electrical Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Anti-Static Treadmill Mats',
+      blurb: 'The Static Care 2 x 3 ft ESD floor mat, $60 with a 15 ft ground cord, is the best anti-static mat beside a treadmill.',
+      url: '/best-anti-static-treadmill-mats/',
+    },
+    {
       kicker: 'Parent guide',
       title: 'Treadmill Static Shock',
       blurb: 'Why the zap happens, the full fix list and when it is not static.',
