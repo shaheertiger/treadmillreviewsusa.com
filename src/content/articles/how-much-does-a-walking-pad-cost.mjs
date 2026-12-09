@@ -368,7 +368,7 @@ export default {
           <p>
             <strong>Occasional walking, one user, average height: the budget tier.</strong> A flat
             pad at $130 to $250 does the job for a daily walk or an hour at a desk. Spend the savings
-            on a mat and lubricant, and keep to the weight limit.
+            on a mat and lubricant, and keep to the weight limit. To see what the very bottom of the market looks like, our roundup of the <a href="/best-treadmills-under-100/" class="text-[#0F62FE] font-medium">best treadmills under $100</a> goes through the pads at that price.
           </p>
           <p>
             <strong>Several hours a day at a desk, or a tall walker: the mid-range tier.</strong> A

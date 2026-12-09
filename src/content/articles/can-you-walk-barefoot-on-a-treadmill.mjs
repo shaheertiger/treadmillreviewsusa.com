@@ -201,7 +201,7 @@ export default {
             reliably fixing it, and socks — particularly synthetic ones — rub on the belt and can
             add a source of their own. If static shocks are the reason you are considering bare
             feet, the real fixes are humidity, a mat and proper grounding, covered in our guide to
-            <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>.
+            <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>. If a mat is the fix you want to try first, our roundup of <a href="/best-anti-static-treadmill-mats/" class="text-[#0F62FE] font-medium">anti-static treadmill mats</a> walks through the choices.
           </p>`,
     },
     {

@@ -182,7 +182,7 @@ export default {
             into a properly grounded outlet, and following the manufacturer's advice on grounding. Our guide
             to <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>
             covers the fixes in order. Do not use an anti-static spray on the belt itself unless the treadmill's
-            maker says it is safe, because some sprays affect belt grip. If the shocks do not fit the static pattern, our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a> lists the signs to look for.
+            maker says it is safe, because some sprays affect belt grip. If the shocks do not fit the static pattern, our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a> lists the signs to look for. For mats designed specifically to deal with static, see our guide to the <a href="/best-anti-static-treadmill-mats/" class="text-[#0F62FE] font-medium">best anti-static treadmill mats</a>.
           </p>
           <p>
             <strong>Lint.</strong> Here a mat does help, by covering the carpet under and around the machine so

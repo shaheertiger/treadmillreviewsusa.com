@@ -157,7 +157,7 @@ export default {
             walking it can be genuinely good. Our guide to the
             <a href="/best-treadmills-under-300/" class="text-[#0F62FE] font-medium">best treadmills under $300</a>
             covers five of them, including the cheapest pad we could verify. For budget folding walkers with a
-            handle bar, our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> reads one brand’s listings line by line.
+            handle bar, our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> reads one brand’s listings line by line. If even that is more than you want to spend, see our guide to the <a href="/best-treadmills-under-100/" class="text-[#0F62FE] font-medium">best treadmills under $100</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Around $300 to $500: a compact folding machine</h3>
           <p>

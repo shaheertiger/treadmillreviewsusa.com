@@ -135,7 +135,7 @@ export default {
             not a reason to worry about your safety. The fixes (humidity, a mat between the machine and
             carpet, and a properly grounded outlet) are covered in full in the
             <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>
-            guide.
+            guide. If you want a mat made for the job, our list of the <a href="/best-anti-static-treadmill-mats/" class="text-[#0F62FE] font-medium">best anti-static treadmill mats</a> compares the options.
           </p>`,
     },
     {
