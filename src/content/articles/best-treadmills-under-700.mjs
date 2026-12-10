@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Treadmills by Budget', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.1k',
   h1: ['Best Treadmills Under $700', '12% Incline or More, and 12 mph'],
   standfirst:
@@ -131,7 +131,7 @@ export default {
             <a href="/best-treadmills-under-600/" class="text-[#0F62FE] font-medium">best treadmills under $600</a>
             page, and the NordicTrack T Series machines and Horizon T101 on the under-$800 page, are all reasonable
             buys, but they are covered there. This page is more useful if it shows you the machines that only start
-            to make sense once your budget reaches $650 or $700.
+            to make sense once your budget reaches $650 or $700. For the brand’s full line-up at every price, see our <a href="/borgusi-treadmills/" class="text-[#0F62FE] font-medium">BORGUSI treadmill guide</a>.
           </p>
           <p>
             Because the searches that bring most readers here ask for incline of 12% or more, we gave the most weight

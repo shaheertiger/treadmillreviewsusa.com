@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.9k',
   h1: ['Best Walking Pads', 'With Handrail'],
   standfirst:
@@ -109,7 +109,7 @@ export default {
             so we have not repeated it here. If you already own a TM037, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide covers its error codes, remote pairing and belt care. Several low-cost 2-in-1 pads sold under many brand
             names had capacities and belt sizes that changed from one listing to the next, and
             Mobvoi's handrail models were described so differently across regions that we could
-            not be sure which one a US buyer would receive.
+            not be sure which one a US buyer would receive. For a marketplace brand read listing by listing, see our <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmills guide</a>.
           </p>`,
     },
     {

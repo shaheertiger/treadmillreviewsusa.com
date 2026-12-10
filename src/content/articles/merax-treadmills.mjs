@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-29',
-  modified: '2026-12-01',
+  modified: '2026-12-10',
   h1: ['Merax Treadmills:', 'Models, Prices and What to Check'],
   standfirst:
     'Merax is a Los Angeles-area home-goods brand whose Amazon treadmills are budget folding machines and walking pads with handle bars, 3.0 or 3.5 HP motors, 300 or 350 lb ratings and a manual incline. On 29 November 2026 the ten Merax-branded listings we found cost $99.99 to $249.99, every one sold by the same storefront, Lepus, and two carried a Cyber Monday Deal label. Several listings sell what looks like the same machine at different prices, and the warranty wording ranges from three months to five years, so this guide sets out what each listing states and what to check before you order.',
@@ -610,7 +610,7 @@ export default {
             Amazon as the seller, for about the price of the 3.5 HP Merax, but with a lower top speed and no stated belt
             size or capacity. Our guides to
             <a href="/merach-treadmills/" class="text-[#0F62FE] font-medium">MERACH treadmills</a> and
-            <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium">UREVO treadmills</a> cover both ranges.
+            <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium">UREVO treadmills</a> cover both ranges. For an Amazon brand focused on walkers with long rails, see our guide to <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmills</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Merax and MERACH are different brands</h3>
           <p>

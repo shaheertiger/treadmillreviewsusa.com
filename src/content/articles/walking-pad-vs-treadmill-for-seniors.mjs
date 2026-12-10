@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-23',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.1k',
   h1: ['Walking Pad vs Treadmill', 'for Seniors: Which Is Safer?'],
   standfirst:
@@ -271,7 +271,7 @@ export default {
             Exerpeutic Senior Fitness Treadmill at $339.15, the Sunny Treadpad 7% Auto Incline at $504.11
             and the Sunny Low Deck Treadmill with Extended Safety Handrails at $645.96. Flat walking pads
             with no rail start far lower, but they are the ones least suited to an older walker. Our guide to
-            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers a lower-cost rehab walking treadmill with long handrails.
+            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers a lower-cost rehab walking treadmill with long handrails. Our guide to <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmills</a> covers a second Amazon brand of rail walkers.
           </p>
           <ul>
             <li><strong>Walking pads with a handlebar:</strong> roughly $200 to $1,000 depending on brand,

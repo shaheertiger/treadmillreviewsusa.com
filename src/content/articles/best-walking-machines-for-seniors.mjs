@@ -73,7 +73,7 @@ export default {
             full-size machines, and our ${A('/best-treadmills-with-handrails/', 'treadmills with handrails')}
             roundup covers five rail treadmills sold on Amazon. Our guide to <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers a
             budget Amazon brand built around a rehab walking treadmill with long handrails. This page sits above both: it is for the
-            reader who has not yet decided what kind of machine to buy. If you already know you want a plain treadmill, see our picks for the <a href="/best-basic-treadmills-for-walking/" class="text-[#0F62FE] font-medium">best basic treadmills for walking</a>.
+            reader who has not yet decided what kind of machine to buy. If you already know you want a plain treadmill, see our picks for the <a href="/best-basic-treadmills-for-walking/" class="text-[#0F62FE] font-medium">best basic treadmills for walking</a>. Our guide to <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmills</a> covers another Amazon brand with several long-rail walkers.
           </p>`,
     },
     {

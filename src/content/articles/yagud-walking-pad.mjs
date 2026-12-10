@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-30',
-  modified: '2026-12-01',
+  modified: '2026-12-10',
   h1: ['Yagud Walking Pad Review:', 'Four Models, Checked'],
   standfirst:
     'Yagud is an Amazon home-fitness brand that sells four walking pads, from $93.49 to $339 on Cyber Monday, 30 November 2026. The $135.99 folding model with handrails is the one to consider: it is the only cheap Yagud that states its belt size, 300 lb capacity and top speed. The $339 auto-incline pad lists the same 12%, 450 lb and app features as rival listings costing $162 to $265.',
@@ -356,7 +356,7 @@ export default {
             The Yagud 12% Auto Incline Walking Pad’s feature list is unusually specific: nine <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline levels</a> to 12%, a
             450 lb steel frame, a Bluetooth speaker, an RGB display, the FitYo app with no subscription, a three-year warranty
             and 24/7 support. Searching Amazon for those features on 30 November 2026 turned up several other brands’ pads
-            with the same list.
+            with the same list. Our guide to the <a href="/best-walking-pads-with-speakers/" class="text-[#0F62FE] font-medium">best walking pads with speakers</a> compares several of those pads side by side.
           </p>
           ${table(640, ['Listing', 'Amazon, 30 Nov 2026', 'Incline', 'Max user', 'Motor (as stated)', 'App', 'Warranty'], [
             ['Yagud 12% Auto Incline Walking Pad', '$339.00', '9 levels, 12%', '450 lb', '3.0 HP (bullets), 2.5 HP (title)', 'FitYo', '3 years'],

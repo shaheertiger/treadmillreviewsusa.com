@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-26',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   h1: ['YPOO Treadmills:', 'Is YPOO a Good Brand?'],
   standfirst:
     'YPOO is a real Chinese fitness brand with a US store, a US phone line and a spare-parts shop, and its treadmills are cheap incline walking pads with side handlebars rather than running machines. On Amazon on 26 November 2026 its pads ran from $116.84 to $203.99 and its one folding treadmill was $199.99, rated 300 to 350 lb, with a one-year warranty in every listing. Several listings contradict themselves, so this guide sets out which figures hold, which do not, and what to check before you order.',
@@ -527,7 +527,7 @@ export default {
             them on belt, speed, capacity and folded size. For the closest look-alike brand, read our
             <a href="/rhythm-fun-treadmill/" class="text-[#0F62FE] font-medium">RHYTHM FUN guide</a>, and for another
             budget brand read the same way, our guide to
-            <a href="/serenelife-treadmills/" class="text-[#0F62FE] font-medium">SereneLife treadmills</a>.
+            <a href="/serenelife-treadmills/" class="text-[#0F62FE] font-medium">SereneLife treadmills</a>. Our <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmills</a> page does the same for another Amazon brand.
           </p>
           <p>
             <a href="/treadmill-black-friday-deals/" class="text-[#0F62FE] font-medium" data-autolink>Black Friday</a> falls on 27 November 2026, and YPOO listings already showed cuts of $21 to $70 against their list

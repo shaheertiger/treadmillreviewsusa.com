@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.1k',
   h1: ['Treadmill Motor Size', 'for Heavy People'],
   standfirst:
@@ -264,7 +264,7 @@ export default {
             4.5 HP for $255 to $640, on belts as short as 42.5 inches, and none of them says whether
             that horsepower is peak or continuous. By the conversion above, a 4.0 HP figure of
             unknown type is worth about 2.0 CHP for planning purposes, which is short of what a 300
-            lb walker needs and well short of what a 400 lb user needs.
+            lb walker needs and well short of what a 400 lb user needs. For the BORGUSI in the table, our <a href="/borgusi-treadmills/" class="text-[#0F62FE] font-medium">guide to BORGUSI treadmills</a> sets out what each of its listings does and does not state.
           </p>
           <p>
             None of this proves the cheaper machines will fail. It means the listing does not give

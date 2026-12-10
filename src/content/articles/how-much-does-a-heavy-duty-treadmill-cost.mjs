@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-12-03',
-  modified: '2026-12-08',
+  modified: '2026-12-10',
   h1: ['How Much Does a', 'Heavy Duty Treadmill Cost?'],
   standfirst:
     'A heavy duty treadmill costs about $250 to $900 for an Amazon-brand listing that claims a 400 to 500 lb capacity, and about $1,200 to $4,250 for a machine from Sole, Horizon, BowFlex, Spirit or 3G Cardio rated 350 lb or more. The median of the 17 established-brand models we priced at 350 lb and up was $2,299; the median of the 13 Amazon-brand 400 lb-plus listings was $569.99. Every price below is from Amazon or the maker on 3 December 2026, with delivery, running and repair costs added.',
@@ -203,7 +203,7 @@ export default {
             machines in bold weigh 278 to 386 lb themselves, more than twice the 122 lb MERACH in the tier above, and that
             steel is a large part of what the extra $2,000 buys. The next section lines the two groups up spec by spec. Our
             <a href="/best-treadmills-for-heavy-runners/" class="${lk}">best treadmills for heavy runners</a> picks from this
-            tier for people who run rather than walk.
+            tier for people who run rather than walk. The BORGUSI in the table is one of the models covered in our <a href="/borgusi-treadmills/" class="text-[#0F62FE] font-medium">BORGUSI treadmill reviews</a>.
           </p>`,
     },
     {

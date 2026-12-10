@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-28',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   h1: ['Ksports Treadmills:', 'Rehab, Folding and Walking Pad Models'],
   standfirst:
     'Ksports is a small Amazon brand selling a rehab walking treadmill with long handrails, two folding home treadmills, a treadmill bundle and four walking pads, every one sold by the same storefront, Spreetail, with a one-year warranty. On 28 November 2026 they cost $112.99 to $419.99, and the rehab treadmill carried a Cyber Monday Deal price of $211.99. They are budget walking machines with app support, not running treadmills, and several listings leave out the figures you most need, so this guide sets out what each one states and what to check.',
@@ -197,7 +197,7 @@ export default {
             doctor or physical therapist what speed and support they want first. Then compare the Ksports rehab model with
             the machines in our guide to the
             <a href="/best-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best treadmills for seniors</a>,
-            several of which state a longer belt and a higher capacity.
+            several of which state a longer belt and a higher capacity. For another Amazon brand built around long-rail walkers, see our guide to <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmills</a>.
           </p>`,
     },
     {

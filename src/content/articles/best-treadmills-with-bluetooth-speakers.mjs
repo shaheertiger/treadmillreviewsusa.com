@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-06',
-  modified: '2026-12-09',
+  modified: '2026-12-10',
   socialProof: '1.8k',
   h1: ['Best Treadmills With', 'Bluetooth Speakers'],
   standfirst:
@@ -123,7 +123,7 @@ export default {
             fit the space and the budget. They are fine for a podcast at walking pace and for music at
             an easy jog. At running pace they compete with three sources of noise that sit much closer
             to them than to you: the motor under the hood, the belt slapping over the deck, and your
-            own footfalls. On a budget pad with the speaker in the motor cover, the belt is inches away.
+            own footfalls. On a budget pad with the speaker in the motor cover, the belt is inches away. If you want that speaker on a walking pad anyway, our roundup of <a href="/best-walking-pads-with-speakers/" class="text-[#0F62FE] font-medium">walking pads with Bluetooth speakers</a> looks at the options.
           </p>
           <p>
             That does not make the speaker pointless. It means it is best thought of as a convenience
@@ -164,7 +164,7 @@ export default {
             listings state more figures than Goplus does, but they come from sellers with a shorter
             track record, and we have not included them. If you are comparing one, look for the same
             essentials as for any treadmill: a stated belt length of at least 50 inches if you plan to
-            run, a stated weight limit with a margin, and a warranty you can read before you pay. <a href="/serenelife-treadmills/" class="text-[#0F62FE] font-medium">SereneLife</a>, a sister brand of Pyle audio, is one example to read that way: its listings give a one-year warranty and most are rated to about 265 lb.
+            run, a stated weight limit with a margin, and a warranty you can read before you pay. <a href="/serenelife-treadmills/" class="text-[#0F62FE] font-medium">SereneLife</a>, a sister brand of Pyle audio, is one example to read that way: its listings give a one-year warranty and most are rated to about 265 lb. BORGUSI can be read the same way, and our <a href="/borgusi-treadmills/" class="text-[#0F62FE] font-medium">BORGUSI treadmill guide</a> does that model by model.
           </p>
           <p>
             The colour in the search phrase is only the finish. Prices for different colours of the same

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-29',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.1k',
   h1: ['Treadmill Bluetooth', 'Not Connecting?'],
   standfirst:
@@ -125,7 +125,7 @@ export default {
           <p>
             One rule of thumb covers almost every brand: <strong>apps and heart-rate straps pair in the app or on the
             console; speakers pair in the phone&rsquo;s Bluetooth menu.</strong> When a manual says otherwise for your
-            model, follow the manual.
+            model, follow the manual. If you are still choosing a pad with built-in audio, our guide to <a href="/best-walking-pads-with-speakers/" class="text-[#0F62FE] font-medium">walking pads with speakers</a> covers what to look for.
           </p>`,
     },
     {
