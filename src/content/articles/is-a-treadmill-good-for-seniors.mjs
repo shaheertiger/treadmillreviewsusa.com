@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-17',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.4k',
   h1: ['Is a Treadmill Good', 'for Seniors?'],
   standfirst:
@@ -355,7 +355,7 @@ export default {
             full-length side handrails, a low step-up height, a large, easy-to-reach stop button
             and a clip-on safety key. Speed buttons in 0.1 mph steps are better than big jumps.
             Clear, large console numbers help people with less sharp eyesight. Our guide to
-            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers a budget rehab model built around long, multi-grip handrails.
+            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers a budget rehab model built around long, multi-grip handrails. Our <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmills guide</a> looks at another Amazon brand aimed at older walkers.
           </p>
           <p>
             <strong>The room.</strong> Leave the clearance behind the treadmill that your manual

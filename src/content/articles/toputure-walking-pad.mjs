@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-12-01',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   h1: ['Toputure Walking Pad Review:', 'Five Models, Checked'],
   standfirst:
     'Toputure sells five walking pads on Amazon US, listed seven times, from $164.99 to $399.99 on 1 December 2026. The $164.99 10% incline pad is the best value: a 3.0 HP brushless motor, 300 lb, 6.2 mph and a stated belt size. The $269.99 model is the one to buy for a powered 15% incline. Every listing that states a warranty says one year.',
@@ -466,7 +466,7 @@ export default {
             possibly the same suppliers, so a Toputure is not a unique design you can only get from Toputure. On the
             handlebar pads, the Rayspace claims more capacity and more motor for $80 to $90 less, and the Toputure claims a
             stated belt and a faster top speed. On the 15% pads, the Toputure’s advantages are its 6.2 mph top speed and a
-            stated 17.3 by 41.3-inch belt; the Rayspace’s are price and a 450 lb rating.
+            stated 17.3 by 41.3-inch belt; the Rayspace’s are price and a 450 lb rating. Rayspace also appears in our roundup of <a href="/best-walking-pads-with-speakers/" class="text-[#0F62FE] font-medium">walking pads with Bluetooth speakers</a>.
           </p>
           <p>
             For a slow desk walker who will rarely go above 3 mph, the cheaper listings are hard to argue against. For

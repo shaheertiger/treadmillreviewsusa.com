@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.2k',
   h1: ['Best Walking Pads With an App', 'What Each App Actually Does'],
   standfirst:
@@ -494,6 +494,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Walking Pads With Bluetooth Speakers',
+      blurb: 'The MERACH W60 (about $350) is the best walking pad with a Bluetooth speaker; CHAOKE’s is cheapest at $160 and Rayspace’s $171 pad holds…',
+      url: '/best-walking-pads-with-speakers/',
+    },
     {
       kicker: 'Walking Pads',
       title: 'Best Walking Pads',

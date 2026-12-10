@@ -18,9 +18,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-17',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   h1: ['Best Walking Machines', 'for Seniors'],
   standfirst:
     'The best walking machine for an older person depends less on the machine than on the walker: how steady they are, how high they can step and whether they need something to hold. Here are six machines across four types, from a full-rail treadmill to a seated stepper, and a simple table for choosing between them.',
@@ -73,7 +73,7 @@ export default {
             full-size machines, and our ${A('/best-treadmills-with-handrails/', 'treadmills with handrails')}
             roundup covers five rail treadmills sold on Amazon. Our guide to <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers a
             budget Amazon brand built around a rehab walking treadmill with long handrails. This page sits above both: it is for the
-            reader who has not yet decided what kind of machine to buy. If you already know you want a plain treadmill, see our picks for the <a href="/best-basic-treadmills-for-walking/" class="text-[#0F62FE] font-medium">best basic treadmills for walking</a>.
+            reader who has not yet decided what kind of machine to buy. If you already know you want a plain treadmill, see our picks for the <a href="/best-basic-treadmills-for-walking/" class="text-[#0F62FE] font-medium">best basic treadmills for walking</a>. Our guide to <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmills</a> covers another Amazon brand with several long-rail walkers.
           </p>`,
     },
     {
@@ -771,6 +771,12 @@ export default {
   ],
   relatedHeading: 'Related Senior Fitness Guides',
   related: [
+    {
+      kicker: 'Guide',
+      title: 'What Is a Walking Machine?',
+      blurb: 'A walking machine is usually a walking treadmill or walking pad (about $76-$800 on Amazon); the name also covers manual treadmills,…',
+      url: '/what-is-a-walking-machine/',
+    },
     {
       kicker: 'Treadmills',
       title: 'Best Treadmills for Seniors',

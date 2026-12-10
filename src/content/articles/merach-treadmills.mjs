@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   h1: ['Merach Treadmills:', 'Are They Any Good?'],
   standfirst:
     'Merach treadmills are decent value for walking, not for serious running. Its US store sells two incline walking pads at $299.99 and four compact T12 treadmills from $369.99 to $599.99, all topping out at 7.5 mph or below, with a one-year warranty that becomes two years if you register. This guide sets out every current model, which published figures disagree, and which Merach, if any, to buy.',
@@ -377,7 +377,7 @@ export default {
             The W50 Lite trades the TrekPad's motor and capacity for a Bluetooth speaker and less weight: 350 lb and 10%
             incline in its Amazon title, and 0.75 HP continuous by independent figures. That is still a reasonable
             walking pad, but it is not sold on Merach's US store, so Merach's own 30-day returns do not cover it, and it
-            usually makes sense only when it is noticeably cheaper than the W50 or W60 Plus.
+            usually makes sense only when it is noticeably cheaper than the W50 or W60 Plus. For how MERACH’s speaker pads compare with other brands’, see our <a href="/best-walking-pads-with-speakers/" class="text-[#0F62FE] font-medium">walking pads with speakers</a> guide.
           </p>
           <p>
             For how Merach's pads compare with UREVO, WalkingPad and the rest, see our

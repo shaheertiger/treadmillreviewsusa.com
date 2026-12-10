@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.1k',
   h1: ['Best 20-Inch Wide', 'Treadmills'],
   standfirst:
@@ -415,7 +415,7 @@ export default {
             bullets, and the makers' sites did not load for us. We also left out a second BORGUSI listing (50 by 20
             inches, 350 lb, $633.99) because it is close to the 400 lb BORGUSI on the list, and the WELLFIT 2-level
             treadmill ($449.99), whose 45 by 20-inch belt and manual 0 to 5% incline suit walking only, though it is
-            the cheapest 20-inch belt we found and is rated for 450 lb.
+            the cheapest 20-inch belt we found and is rated for 450 lb. Every BORGUSI listing we found is set out in our <a href="/borgusi-treadmills/" class="text-[#0F62FE] font-medium">BORGUSI treadmill guide</a>.
           </p>
           <p>
             Prices move daily on Amazon. Every price on this page is the one we saw on 7 December 2026; check the

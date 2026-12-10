@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'SereneLife Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-25',
-  modified: '2026-11-29',
+  modified: '2026-12-10',
   h1: ['SereneLife Treadmills:', 'Models, Specs and What to Check'],
   standfirst:
     'SereneLife is a real brand, owned by Sound Around, Inc. of Brooklyn, the company behind Pyle, and its treadmills are cheap compact walkers rather than running machines. On Amazon on 25 November 2026 its folding treadmills ran from $237.89 to $314.91 and its walking pads from $167.29, nearly all rated to about 265 lb, with a one-year warranty in the listing details. This guide sets out every current model, which listing figures disagree, and what to check before you order.',
@@ -526,7 +526,7 @@ export default {
             SereneLife pad, with a 265 lb rating, a 4.1-inch profile and an app. It stops at 4 mph and has a narrower
             15-inch belt. Our <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium">UREVO treadmills</a> guide
             covers the rest of that range and its warranty. If you want long handrails instead, our guide to
-            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers a budget rehab walking treadmill that also names Kinomap.
+            <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers a budget rehab walking treadmill that also names Kinomap. Our <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmill guide</a> covers another Amazon range with long-rail walkers.
           </p>
           <p>
             If you want to run, no SereneLife will do. The Sunny Health &amp; Fitness SF-T723016 costs more than twice as

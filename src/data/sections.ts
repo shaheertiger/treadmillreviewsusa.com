@@ -379,6 +379,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads/',
           },
           {
+            title: 'Best Walking Pads With Bluetooth Speakers (2026): 7 From $160',
+            description:
+              'The MERACH W60 (about $350) is the best walking pad with a Bluetooth speaker; CHAOKE’s is cheapest at $160 and Rayspace’s $171 pad holds 450 lb.',
+            badge: 'Roundup',
+            url: '/best-walking-pads-with-speakers/',
+          },
+          {
             title: 'Best Walking Pads With Incline',
             description:
               'Walking pads that add a powered or fixed incline, and how much grade a pad can realistically give you.',
@@ -1687,6 +1694,20 @@ export const SECTIONS: Section[] = [
             url: '/nordictrack/',
           },
           {
+            title: 'BORGUSI Treadmill Reviews (2026): 7 Models From $389.99 Checked',
+            description:
+              'BORGUSI listed 9 folding incline treadmills on Amazon on 10 Dec 2026, $389.99 to $849.99, rated 300 to 400 lb. What each listing states, and what it leaves out.',
+            badge: 'Review',
+            url: '/borgusi-treadmills/',
+          },
+          {
+            title: 'FYC Treadmill Reviews (2026): Walking Pads and Folding Models',
+            description:
+              'FYC sells 7 treadmills on Amazon from $239.99 to $579.99 (10 Dec 2026): long-handrail walkers for seniors, two folding incline models and a 15% walking pad.',
+            badge: 'Review',
+            url: '/fyc-treadmills/',
+          },
+          {
             title: 'GYMAX Treadmill Reviews (2026): 10 Models From $119.99 Checked',
             description:
               'GYMAX lists 10 treadmills on Amazon from $119.99 to $629.99 (9 Dec 2026): walking pads, a desk model and 15% incline folders. Specs, limits and gaps.',
@@ -2799,6 +2820,13 @@ export const SECTIONS: Section[] = [
             url: '/walking-pad-vs-treadmill/',
           },
           {
+            title: 'Spring vs Bungee Rebounders: Bounce, Noise, Parts and Price',
+            description:
+              'Spring vs bungee rebounders: bungees sink deeper and run quieter but cords wear out (bellicon: 1.5-2 years); springs are firmer and cheaper, from $53.',
+            badge: 'Comparison',
+            url: '/spring-vs-bungee-rebounders/',
+          },
+          {
             title: 'Sole F63 vs F65 (2026): Motor, Deck and the $200 Price Gap',
             description:
               'Sole F63 vs F65: same 20 x 60 in. deck, 12 mph and 15% incline; the F65 adds a 3.25 HP motor and 350 lb rating for $200 more (Sole, 7 Dec 2026).',
@@ -3030,6 +3058,13 @@ export const SECTIONS: Section[] = [
               'Motor power, deck size, folding vs. fixed and budget tiers — everything to check before comparing models.',
             badge: 'Pillar guide',
             url: '/treadmill-buying-guide-2026/',
+          },
+          {
+            title: 'What Is a Walking Machine? 6 Types, Prices and Who Each Suits',
+            description:
+              'A walking machine is usually a walking treadmill or walking pad (about $76-$800 on Amazon); the name also covers manual treadmills, ellipticals and air walkers.',
+            badge: 'Guide',
+            url: '/what-is-a-walking-machine/',
           },
           {
             title: 'Bosch Treadmill Motor: 3 Brands That Use It, How Long It Lasts',
@@ -4858,6 +4893,13 @@ export const SECTIONS: Section[] = [
               'mph to minutes per mile to km/h, and what each incline grade is worth in flat-running effort.',
             badge: 'Conversions',
             url: '/treadmill-pace-and-speed-chart/',
+          },
+          {
+            title: 'What Does Speed 10 Mean on a Treadmill? 6:00 or 9:39 a Mile',
+            description:
+              'Speed 10 on a US treadmill is 10 mph, a 6:00 mile. On a km/h console it is 10 km/h: 6.2 mph, a 9:39 mile. Chart of speeds 1 to 12 in both units.',
+            badge: 'Training guide',
+            url: '/what-does-speed-10-mean-on-a-treadmill/',
           },
           {
             title: 'What Is a Good Mile Time on a Treadmill? By Age and Level',

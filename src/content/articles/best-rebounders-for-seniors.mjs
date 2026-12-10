@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-12-09',
-  modified: '2026-12-09',
+  modified: '2026-12-10',
   socialProof: '1.1k',
   h1: ['Best Rebounders', 'for Seniors'],
   standfirst:
@@ -690,6 +690,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Compare',
+      title: 'Spring vs Bungee Rebounders: Bounce, Noise, Parts and Price',
+      blurb: 'Spring vs bungee rebounders: bungees sink deeper and run quieter but cords wear out (bellicon: 1.5-2 years); springs are firmer and…',
+      url: '/spring-vs-bungee-rebounders/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Rebounders',

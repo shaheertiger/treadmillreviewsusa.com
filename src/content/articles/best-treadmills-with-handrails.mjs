@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-06',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.7k',
   h1: ['The Best Treadmills', 'With Handrails'],
   standfirst:
@@ -110,7 +110,7 @@ export default {
           <p>
             We gave little weight to apps, programs and <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium" data-autolink>motor horsepower</a>, which matter less at walking
             speeds. We also left out machines whose listings describe "long handrails" but show only a
-            single front bar, or whose photos and text did not agree on the rail design.
+            single front bar, or whose photos and text did not agree on the rail design. For one Amazon brand whose range is built around long-rail walkers, see our guide to <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmills</a>.
           </p>`,
     },
     {

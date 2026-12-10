@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-10-18',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '2.4k',
   h1: ['What Is the Best', 'Walking Pad?'],
   standfirst:
@@ -67,10 +67,13 @@ export default {
             <a href="/best-quiet-walking-pads/" class="text-[#0F62FE] font-medium">quiet walking pads for apartments</a>,
             <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">walking pads with incline</a>,
             <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium">walking pads with a handrail</a>,
-            <a href="/best-walking-pads-for-heavy-people/" class="text-[#0F62FE] font-medium">walking pads for heavy people</a>
+            <a href="/best-walking-pads-for-heavy-people/" class="text-[#0F62FE] font-medium">walking pads for heavy people</a>,
+            <a href="/best-walking-pads-with-speakers/" class="text-[#0F62FE] font-medium">walking pads with Bluetooth speakers</a>
             and
             <a href="/best-walking-pads-for-tall-people/" class="text-[#0F62FE] font-medium">walking pads for tall people</a>.
-            This page is the general answer for everyone else.
+            This page is the general answer for everyone else. If you are cross-shopping budget Amazon
+            brands, our <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmill reviews</a>
+            cover a range of long-rail walkers and incline pads from $239.99 (10 December 2026).
           </p>`,
     },
     {
@@ -560,6 +563,18 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad Guides',
   related: [
+    {
+      kicker: 'Review',
+      title: 'FYC Treadmill Reviews',
+      blurb: 'FYC sells 7 treadmills on Amazon from $239.99 to $579.99 (10 Dec 2026): long-handrail walkers for seniors, two folding incline models…',
+      url: '/fyc-treadmills/',
+    },
+    {
+      kicker: 'Picks',
+      title: 'Best Walking Pads With Bluetooth Speakers',
+      blurb: 'The MERACH W60 (about $350) is the best walking pad with a Bluetooth speaker; CHAOKE’s is cheapest at $160 and Rayspace’s $171 pad holds…',
+      url: '/best-walking-pads-with-speakers/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Walking Pad Buying Guide',

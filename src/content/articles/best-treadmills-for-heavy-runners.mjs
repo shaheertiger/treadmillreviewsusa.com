@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.2k',
   h1: ['Best Treadmills for Heavy Runners', '350 lb+ Capacity at 12 mph'],
   standfirst:
@@ -541,6 +541,12 @@ export default {
   ],
   relatedHeading: 'Related Guides for Heavier Users and Runners',
   related: [
+    {
+      kicker: 'Review',
+      title: 'BORGUSI Treadmill Reviews',
+      blurb: 'BORGUSI listed 9 folding incline treadmills on Amazon on 10 Dec 2026, $389.99 to $849.99, rated 300 to 400 lb.',
+      url: '/borgusi-treadmills/',
+    },
     {
       kicker: 'Heavy users',
       title: 'Best Treadmills for Heavy People',

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-10-19',
-  modified: '2026-12-09',
+  modified: '2026-12-10',
   socialProof: '1.1k',
   h1: ['Best Rebounders', 'for Home Cardio, Checked Against the Recalls'],
   standfirst:
@@ -126,6 +126,10 @@ export default {
             The mat is held to the frame either by elastic bungee cords (or bungee rings) or by
             steel coil springs. This is the biggest decision, because it sets the feel, the noise and
             the maintenance.
+          </p>
+          <p>
+            For the full breakdown of bounce feel, noise, replacement parts and running costs, see our
+            <a href="/spring-vs-bungee-rebounders/" class="text-[#0F62FE] font-medium">spring vs bungee rebounders</a> comparison.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Bungee cords</h3>
           <p>
@@ -587,6 +591,12 @@ export default {
   ],
   relatedHeading: 'Related Home Gym Guides',
   related: [
+    {
+      kicker: 'Compare',
+      title: 'Spring vs Bungee Rebounders: Bounce, Noise, Parts and Price',
+      blurb: 'Spring vs bungee rebounders: bungees sink deeper and run quieter but cords wear out (bellicon: 1.5-2 years); springs are firmer and…',
+      url: '/spring-vs-bungee-rebounders/',
+    },
     {
       kicker: 'Picks',
       title: 'Best Rebounders for Seniors',

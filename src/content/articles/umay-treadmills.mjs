@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-05',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.5k',
   h1: ['UMAY Treadmills:', 'What the Figures Really Say'],
   standfirst:
@@ -383,6 +383,12 @@ export default {
   ],
   relatedHeading: 'Related Brand &amp; Buying Guides',
   related: [
+    {
+      kicker: 'Review',
+      title: 'FYC Treadmill Reviews',
+      blurb: 'FYC sells 7 treadmills on Amazon from $239.99 to $579.99 (10 Dec 2026): long-handrail walkers for seniors, two folding incline models…',
+      url: '/fyc-treadmills/',
+    },
     {
       kicker: 'Cost',
       title: 'How Much Does a UMAY Treadmill Cost?',

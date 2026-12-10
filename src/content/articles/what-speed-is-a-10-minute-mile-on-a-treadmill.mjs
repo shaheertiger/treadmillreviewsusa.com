@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.0k',
   h1: ['What Speed Is a 10-Minute Mile', 'On a Treadmill?'],
   standfirst:
@@ -451,6 +451,12 @@ export default {
   ],
   relatedHeading: 'Related Training Guides',
   related: [
+    {
+      kicker: 'Training',
+      title: 'What Does Speed 10 Mean on a Treadmill?',
+      blurb: 'Speed 10 on a US treadmill is 10 mph, a 6:00 mile.',
+      url: '/what-does-speed-10-mean-on-a-treadmill/',
+    },
     {
       kicker: 'Reference',
       title: 'Treadmill Pace & Speed Chart',

@@ -18,9 +18,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-17',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   h1: ['Best Walking Pads', 'for Seniors'],
   standfirst:
     'A walking pad sits only a few inches off the floor, which makes it easier to step onto than any full-size treadmill. For an older walker that is a real advantage, but only on a pad with something to hold. Here are five pads with a handrail, what to check before you buy, and when a pad is the wrong machine.',
@@ -88,7 +88,7 @@ export default {
             We have not tested these pads hands-on. Where a figure is missing from the card, it is
             because the sources we checked did not agree or did not give one, and the description says
             so. Check the exact listing before you buy: several of these pads are sold alongside
-            near-identical models with lower ratings or no rail. Marketplace brands such as <a href="/ancheer-treadmills/" class="text-[#0F62FE] font-medium">ANCHEER</a> show the risk, with one listing giving both a 320 lb and a 350 lb limit.
+            near-identical models with lower ratings or no rail. Marketplace brands such as <a href="/ancheer-treadmills/" class="text-[#0F62FE] font-medium">ANCHEER</a> show the risk, with one listing giving both a 320 lb and a 350 lb limit. Our guide to <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmills</a> flags similar listing conflicts for another Amazon brand.
           </p>`,
     },
     {

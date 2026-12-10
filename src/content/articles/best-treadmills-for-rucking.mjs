@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-12-03',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'for Rucking'],
   standfirst:
@@ -185,7 +185,7 @@ export default {
             for that exact model, not a figure from a similar model or a reseller's description. Where the Amazon
             listing and the maker's site agree, as they do for the Horizon 7.4 AT (350 lb) and the SOLE F83 (350 lb),
             you can rely on it. Where only one source gives it, as with the WELLFIT and BORGUSI, ask the seller to
-            confirm it in writing before you order.
+            confirm it in writing before you order. Our guide to <a href="/borgusi-treadmills/" class="text-[#0F62FE] font-medium">BORGUSI treadmills</a> lists what each of that brand’s listings states.
           </p>
           <p>
             <strong>Step 3: leave room to progress.</strong> Rucking is built on adding weight over time. GORUCK's

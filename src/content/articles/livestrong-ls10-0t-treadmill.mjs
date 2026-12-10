@@ -4,16 +4,16 @@ const a = 'text-[#0F62FE] font-medium';
 
 export default {
   slug: 'livestrong-ls10-0t-treadmill',
-  title: 'LiveStrong LS10.0T Treadmill (2026): Specs, Size, Warranty',
+  title: 'LiveStrong LS10.0T Treadmill: Specs, Parts Prices, 4 Versions',
   description:
-    'The LiveStrong LS10.0T has a 2.75 CHP motor, a 325 lb limit and folds to 35 x 43 in. Warranty: lifetime frame and motor, 3 yr parts, 1 yr labour. Discontinued.',
+    'LiveStrong LS10.0T treadmill: 2.75 CHP motor, 325 lb limit, folds to 35 x 43 in. Discontinued; belt from $125, controller $428 (7 Dec 2026), 4 versions.',
   crumbLabel: 'LiveStrong LS10.0T Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.6k',
   h1: ['LiveStrong LS10.0T', 'Treadmill: Specs, Size and Warranty'],
   standfirst:

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Headphones for Treadmill Running',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-12-10',
   socialProof: '1.7k',
   h1: ['Best Headphones', 'for Treadmill Running'],
   standfirst:
@@ -337,7 +337,7 @@ export default {
             can also pair with Bluetooth headphones directly to play their own audio; check your
             manual, because console Bluetooth audio varies a lot between machines. If you also
             watch video on a tablet, multipoint pairing — supported on the OpenRun Pro 2 — lets
-            the headphones stay connected to two devices at once. If you would rather skip headphones, our <a href="/best-treadmills-with-bluetooth-speakers/" class="text-[#0F62FE] font-medium">treadmills with Bluetooth speakers</a> guide explains how much a built-in speaker can do over a running belt.
+            the headphones stay connected to two devices at once. If you would rather skip headphones, our <a href="/best-treadmills-with-bluetooth-speakers/" class="text-[#0F62FE] font-medium">treadmills with Bluetooth speakers</a> guide explains how much a built-in speaker can do over a running belt. Walkers who want the same on a desk pad can turn to our pick of <a href="/best-walking-pads-with-speakers/" class="text-[#0F62FE] font-medium">walking pads with Bluetooth speakers</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Heart rate from the earbuds</h3>
           <p>

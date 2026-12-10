@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-17',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.4k',
   h1: ['What Speed Should a Senior', 'Walk on a Treadmill?'],
   standfirst:
@@ -187,7 +187,7 @@ export default {
             <a href="/how-to-get-on-and-off-a-treadmill-safely/" class="text-[#0F62FE] font-medium">how to get on and off a treadmill safely</a>
             goes through both methods. If you are shopping for a slow, rail-assisted machine, our guide to
             <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers the
-            brand&rsquo;s rehab walking treadmill with long handrails.
+            brand&rsquo;s rehab walking treadmill with long handrails. Our <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">guide to FYC treadmills</a> covers another range of slow-start rail walkers.
           </p>
           <p>
             <strong>Sessions one to three: 1 to 1.5 mph for 5 to 10 minutes.</strong> Hold the

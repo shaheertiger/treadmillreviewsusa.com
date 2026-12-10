@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-10-09',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.6k',
   h1: ['What Is a', 'Walking Pad?'],
   standfirst:
@@ -444,6 +444,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad Guides',
   related: [
+    {
+      kicker: 'Guide',
+      title: 'What Is a Walking Machine?',
+      blurb: 'A walking machine is usually a walking treadmill or walking pad (about $76-$800 on Amazon); the name also covers manual treadmills,…',
+      url: '/what-is-a-walking-machine/',
+    },
     {
       kicker: 'Buying',
       title: 'Walking Pad Buying Guide',
