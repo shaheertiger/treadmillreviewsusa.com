@@ -251,7 +251,7 @@ export default {
             In practice, that means your protection when you buy a BORGUSI comes from Amazon’s returns policy
             and whatever the listing promises, so check who the seller and shipper are before you order. Our
             <a href="/buying-a-treadmill-on-amazon/" class="text-[#0F62FE] font-medium">guide to buying a treadmill on Amazon</a>
-            explains why the seller in the buy box matters for a 150 lb-plus box with a motor in it, and how
+            explains why the seller in the buy box matters for a large, heavy delivery with a motor in it, and how
             to get support promises in writing through Amazon’s messaging before you pay.
           </p>`,
     },
@@ -356,8 +356,8 @@ export default {
             hill; it will still raise the effort of a walk a lot, but it is not a 20% grade.
           </p>
           <p>
-            If 15% is not enough, no BORGUSI will do. The parent query behind this page, “best 25 percent
-            incline treadmill”, needs a different class of machine, and our
+            If 15% is not enough, no BORGUSI will do. A 25 percent incline treadmill is a different class of
+            machine, and our
             <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a>
             roundup covers the models that reach 25 to 32%. For 12-3-30 style walking, by contrast, every
             BORGUSI that states 15% reaches the 12% the workout calls for.
@@ -433,7 +433,7 @@ export default {
             reminder to compare every BORGUSI listing before you click buy.
           </p>
           <p>
-            A 20-inch belt is generous at this price: most budget folding treadmills are 16 to 18 inches wide.
+            A 20-inch belt is generous at this price: BORGUSI’s own sub-$400 models are 16.5 to 17.5 inches wide.
             The extra width helps broader walkers and anyone who drifts sideways when tired, and it is the
             reason this BORGUSI appears in our
             <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch wide treadmills</a>
@@ -537,13 +537,13 @@ export default {
       heading: 'Assembly, Folding and Space',
       html: `          <p>
             Every BORGUSI arrives mostly assembled, and the listings compete on how little you have to do:
-            90% pre-assembled and about 20 minutes on the 3.0 HP and 3.5 HP app models, 95% and 10 to 15
+            90% pre-assembled and about 20 minutes on the 3.0 HP model, 90% on the 3.5 HP app model, 95% and 10 to 15
             minutes on the 40 dB and 20-inch models, and 99% and 5 minutes on the $599.99 brushless model. The
             Heavy Duty claims a 15-minute setup. In each case the work is attaching the uprights and console
             with a few bolts; you will still want a second person to lift the box and stand the uprights up.
           </p>
           <p>
-            All seven machines fold. The 3.0 HP, 20-inch and wide 350 lb models describe a soft-drop system,
+            All seven machines fold. The 3.0 HP and 350 lb 20-inch models describe a soft-drop system,
             and the 400 lb 20-inch model a hydraulic one, which lowers the deck slowly instead of letting it
             fall. The $599.99 brushless model folds to stand upright against a wall, and its listing adds a note
             to make sure it is placed securely because it is heavy. If you have children or pets, store any
@@ -551,8 +551,8 @@ export default {
           </p>
           <p>
             The listings we read did not give folded or unfolded dimensions in their titles or bullets, so get
-            those from the product details on the live listing before you measure your room. As a rule, allow
-            the deck length plus about 2 feet behind the treadmill and a little room either side; for an incline
+            those from the product details on the live listing before you measure your room. Leave the clear
+            space the manual asks for behind and beside the deck; for an incline
             treadmill, also check ceiling height, because the deck rises at the front and you rise with it.
           </p>`,
     },
@@ -563,7 +563,8 @@ export default {
             <strong>Buy a BORGUSI if</strong> you want a folding treadmill with a powered incline for walking
             and jogging, you value a high weight rating or a 20-inch belt for the money, and you are comfortable
             buying from an Amazon-first brand whose support runs through Amazon messages. The 20-inch 400 lb
-            model in particular gives more deck width and capacity at $639.99 than most rivals in our
+            model in particular pairs a 20-inch belt with a 400 lb rating at $639.99; see how that stacks up
+            against other mid-budget machines in our
             <a href="/best-treadmills-under-700/" class="text-[#0F62FE] font-medium">best treadmills under $700</a>
             roundup.
           </p>

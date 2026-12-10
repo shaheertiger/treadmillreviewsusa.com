@@ -1,0 +1,1021 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "BORGUSI Treadmill Reviews (2026): 7 Models From $389.99 Checked";
+const description =
+  "BORGUSI listed 9 folding incline treadmills on Amazon on 10 Dec 2026, $389.99 to $849.99, rated 300 to 400 lb. What each listing states, and what it leaves out.";
+
+const PRODUCTS = [
+  {
+    id: "borgusi-3hp-auto-incline-treadmill",
+    name: "BORGUSI 3.0HP Auto Incline Folding Treadmill (300 lb)",
+    brand: "BORGUSI",
+    category: "Cheapest BORGUSI With Incline",
+    badge: "Best Budget",
+    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%203.0HP%20Auto%20Incline%20Folding%20Treadmill%20(300%20lb)+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $389.99 (Amazon, 10 Dec 2026)",
+    priceBounds: {"low":389.99,"high":389.99},
+    specs: "3.0 HP · up to 8.5 mph · 15% auto incline · 45.3 x 17.5 in. belt · 300 lb capacity · 15 programs · 1-year parts plan per listing",
+    pros: [
+      "The cheapest BORGUSI, and one of only two BORGUSI listings that states a warranty term (a 1-year parts protection plan)",
+      "A 15% automatic incline with quick keys on the handrails",
+      "About 90% pre-assembled, with a soft-drop fold and transport wheels",
+      "Hand-grip pulse sensors and a Bluetooth speaker",
+    ],
+    cons: [
+      "A 45.3-inch belt is short for running; this is a walking and easy-jog machine",
+      "8.5 mph top speed, the lowest in the range",
+      "A second listing for what looks like the same machine says “36 Programs” in its title but 15 in its bullets",
+    ],
+    bottomLine: "The BORGUSI for incline walking on a budget, and the safest bet on paper because its listing states a parts warranty.",
+    description: "BORGUSI sells this machine under two Amazon listings, both $389.99 on 10 December 2026. Both describe a 3.0 HP motor, a top speed of 8.5 mph, a 15% automatic incline with handrail quick keys, a 45.3 by 17.5-inch belt, a 300 lb capacity, an LCD showing time, speed, distance, calories, incline and pulse, 15 preset programs (P1–P15), a Bluetooth speaker, a soft-drop folding system and transport wheels, and say it arrives 90% assembled. One listing adds 10 shock absorbers under the deck. Both say buyers get a 1-year parts protection plan, the only warranty terms we found on any BORGUSI listing. Its 45.3-inch deck is a walking length, so read our belt size guide before you buy it to run.",
+  },
+  {
+    id: "borgusi-3-5hp-320lb-quiet-treadmill",
+    name: "BORGUSI 3.5HP 15% Auto Incline Treadmill (320 lb, 40 dB)",
+    brand: "BORGUSI",
+    category: "Best BORGUSI for Quiet Walking",
+    badge: "Quietest Claim",
+    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%203.5HP%2015%25%20Auto%20Incline%20Treadmill%20(320%20lb%2C%2040%20dB)+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $399.99 (Amazon, 10 Dec 2026)",
+    priceBounds: {"low":399.99,"high":399.99},
+    specs: "3.5 HP · up to 8.5 mph · 0–15% auto incline · 45.3 x 17.5 in. belt · 320 lb capacity · 12 shock absorbers · 40 dB claim",
+    pros: [
+      "Spells out “0–15% automatic gradient”, the clearest incline wording in the range",
+      "A 320 lb capacity, 20 lb more than the $389.99 model for $10 more",
+      "12 shock absorbers under the deck and a stated 40 dB noise level",
+      "95% pre-assembled, with a 15-minute setup claim",
+    ],
+    cons: [
+      "Same 45.3-inch belt and 8.5 mph ceiling as the cheapest model",
+      "The title says 36 programs; the bullets do not list them",
+      "No warranty term in the listing",
+    ],
+    bottomLine: "The pick for walkers who want a little more capacity and the least noise, provided they do not plan to run.",
+    description: "This listing, $399.99 on 10 December 2026, is BORGUSI’s newest take on its 45-inch deck. It gives a 3.5 HP motor that supports speeds up to 8.5 mph, a 0–15% automatic incline, a 320 lb capacity on an alloy steel frame, 12 shock absorbers, a 45.3 by 17.5-inch belt, a backlit LCD, handlebar heart-rate sensors, a Bluetooth speaker and a fold-and-roll design, and claims operation as quiet as 40 decibels. It is aimed at seniors in its title. The listing also claims the cushioning reduces joint impact “by up to 40%”; it gives no source for that figure, so treat it as marketing. If you are buying for an older parent with a heart, balance or joint condition, talk to their doctor about a safe starting speed and incline first.",
+  },
+  {
+    id: "borgusi-3-5hp-320lb-app-treadmill",
+    name: "BORGUSI 3.5HP Auto Incline Treadmill (320 lb, 10 mph, App)",
+    brand: "BORGUSI",
+    category: "Best BORGUSI Under $400 for Jogging",
+    badge: "Fastest Under $400",
+    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%203.5HP%20Auto%20Incline%20Treadmill%20(320%20lb%2C%2010%20mph%2C%20App)+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $399.99 (Amazon, 10 Dec 2026)",
+    priceBounds: {"low":399.99,"high":399.99},
+    specs: "3.5 HP · up to 10 mph · 15 auto incline levels · 45.5 x 16.5 in. belt · 320 lb capacity · 36 programs · Bluetooth app",
+    pros: [
+      "10 mph, 1.5 mph faster than the other two sub-$400 BORGUSIs",
+      "Bluetooth app support and 36 preset programs",
+      "A 320 lb capacity and 90% pre-assembly",
+    ],
+    cons: [
+      "The narrowest belt BORGUSI lists: 16.5 inches",
+      "Says “max 15 levels” of incline rather than 15%, so the true grade is unconfirmed",
+      "Short bullets: no shock-absorber count, display details or warranty term",
+    ],
+    bottomLine: "The cheapest BORGUSI that reaches 10 mph; worth it if you want app tracking, but the narrow belt suits smaller walkers best.",
+    description: "At $399.99 on 10 December 2026, this listing is priced the same as the 40 dB model but describes a different machine: a 3.5 HP motor with speeds up to 10 mph, a 45.5 by 16.5-inch running track, a 320 lb capacity, Bluetooth app connectivity, 36 preset programs, an upgraded LCD panel and an auto incline of “max 15 levels”. It is 90% pre-assembled and folds for storage. The listing is thinner than BORGUSI’s others: it does not describe the deck cushioning, the display readouts or any warranty. A 16.5-inch belt is narrower than the 17.5 to 20 inches elsewhere in the range, which matters if you are broad-shouldered or tend to drift sideways when tired.",
+  },
+  {
+    id: "borgusi-20-inch-wide-350lb-treadmill",
+    name: "BORGUSI 15% Auto Incline Treadmill (20 in. Wide, 350 lb)",
+    brand: "BORGUSI",
+    category: "Best BORGUSI Wide Deck for 350 lb",
+    badge: "Wide Deck",
+    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%2015%25%20Auto%20Incline%20Treadmill%20(20%20in.%20Wide%2C%20350%20lb)+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $633.99–$699.99 (Amazon, 10 Dec 2026)",
+    priceBounds: {"low":633.99,"high":699.99},
+    specs: "3.5 HP · up to 10 mph · 15% auto incline · 50 x 20 in. belt · 350 lb capacity · 15 programs · 7 in. LCD (one listing)",
+    pros: [
+      "A 20 by 50-inch belt, the widest in the range and long enough to jog on",
+      "A 350 lb capacity on a tubular steel frame",
+      "95% pre-assembled with a soft-drop fold",
+    ],
+    cons: [
+      "The two listings for this machine were $66 apart on the same day",
+      "One listing calls the incline “15 levels” in its bullets and 15% in its title",
+      "The 400 lb 20-inch model below cost only $6 more than the cheaper listing",
+    ],
+    bottomLine: "A sound wide-deck walker, but on 10 December 2026 the 400 lb 20-inch model was the better buy for almost the same money.",
+    description: "BORGUSI sells this machine under two listings: $633.99 and $699.99 on 10 December 2026. Both describe a 3.5 HP motor, a top speed of 10 mph, a 15% automatic incline, a 20 by 50-inch multi-layer, shock-absorbing belt, a 350 lb capacity, an LCD with 15 preset programs, a Bluetooth speaker, a soft-drop fold, transport wheels and 95% pre-assembly. The cheaper listing names a 7-inch display and handrail pulse sensors. Its bullets also call the incline “15 levels”, against “15%” in its title. If you want a 20-inch deck, compare it with the 400 lb version first, which was $639.99 that day with a 4.0 HP motor.",
+  },
+  {
+    id: "borgusi-20-inch-wide-400lb-treadmill",
+    name: "BORGUSI 20 Inch Wide Folding Treadmill",
+    brand: "BORGUSI",
+    category: "Best BORGUSI Overall",
+    badge: "Best Overall",
+    amazonUrl: "https://www.amazon.com/dp/B0HGR5WWZB?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41pfwWmnhXL._SL500_.jpg","width":400,"height":500},
+    reviewUrl: null,
+    priceRange: "About $639.99 (Amazon, 10 Dec 2026)",
+    priceBounds: {"low":639.99,"high":639.99},
+    specs: "4.0 HP · 0.6–10 mph · 15% auto incline (title) · 50 x 20 in. belt · 400 lb capacity · 36 programs · hydraulic soft-drop",
+    pros: [
+      "A 400 lb rating on a 20-inch-wide, 50-inch-long belt",
+      "A 4.0 HP motor, up from 3.5 HP on the 350 lb wide model",
+      "36 preset programs, a 7-inch LCD and handrail pulse sensors",
+      "Arrives 95% assembled with a hydraulic soft-drop fold",
+    ],
+    cons: [
+      "The listing gives the incline as 15% (title), “15 levels” and “18 levels”",
+      "No warranty term; the listing promises 24/7 support instead",
+      "10 mph and a 50-inch deck still make it a jogging, not running, treadmill",
+    ],
+    bottomLine: "The BORGUSI most buyers should start with: the widest deck and a 400 lb rating for $639.99.",
+    description: "This is the BORGUSI we pick in our under-$600 and 20-inch-wide roundups, and on 10 December 2026 it was $639.99 on Amazon. Its listing gives a 4.0 HP motor, 0.6 to 10 mph, a 50 by 20-inch anti-slip belt with multi-layer shock absorption, a 400 lb frame rating, a hydraulic soft-drop fold, transport wheels, a 7-inch LCD showing time, speed, distance, calories, incline and pulse, handrail heart-rate grips and 36 preset programs (P1–P36). The incline is the weak spot in the listing: the title says “15% Auto Incline”, a bullet heading says “15 Auto Incline Levels” and the text beneath says “18 auto-incline levels”. Assume a top grade of about 15% unless the seller tells you otherwise in writing.",
+  },
+  {
+    id: "borgusi-400lb-brushless-foldable-treadmill",
+    name: "BORGUSI Foldable Treadmill with Auto Incline (400 lb, Brushless)",
+    brand: "BORGUSI",
+    category: "Best BORGUSI for Running Under $600",
+    badge: "Best for Running",
+    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%20Foldable%20Treadmill%20with%20Auto%20Incline%20(400%20lb%2C%20Brushless)+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $599.99 (Amazon, 10 Dec 2026)",
+    priceBounds: {"low":599.99,"high":599.99},
+    specs: "4.0 HP brushless · 0.6–12 mph · “20%” auto incline, up to 5.2° · 51.2 x 18.9 in. belt · 400 lb capacity · touch console · 99% assembled",
+    pros: [
+      "The cheapest BORGUSI with 12 mph, a brushless motor and a 400 lb rating",
+      "A 51.2-inch belt, the longest in the range",
+      "Arrives 99% assembled; the listing says it is ready in 5 minutes",
+      "Full-touch console and a Bluetooth app",
+    ],
+    cons: [
+      "The “20% auto incline” is given as “up to 5.2 degrees”, which is about a 9% grade",
+      "No program count and no warranty term in the listing",
+      "It stores standing upright against a wall; the listing itself warns to place it securely",
+    ],
+    bottomLine: "The BORGUSI for runners on a budget, as long as you treat the incline as about 9%, not 20%.",
+    description: "On 10 December 2026 this listing was $599.99, $40 less than the 20-inch model, and describes a different kind of machine. It gives a 4.0 HP brushless motor, 0.6 to 12 mph, a 51.2 by 18.9-inch running surface, a 400 lb capacity, a backlit LED knob display with a full-touch console, a Bluetooth app and built-in speakers, and says it arrives 99% assembled and folds to stand against a wall. It describes the incline as “20% auto incline (up to 5.2 degrees)”. Those two figures do not agree: 5.2 degrees is a grade of about 9.1%, and a true 20% grade is about 11.3 degrees. The “20” is most likely the number of incline levels. If you want real hill walking, the 15% models go steeper.",
+  },
+  {
+    id: "borgusi-heavy-duty-treadmill-400lb",
+    name: "BORGUSI Heavy Duty Treadmill (400 lb, 12 mph)",
+    brand: "BORGUSI",
+    category: "Best BORGUSI Heavy-Duty Model",
+    badge: "Most Features",
+    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%20Heavy%20Duty%20Treadmill%20(400%20lb%2C%2012%20mph)+Treadmill&tag=sktiger-20",
+    amazonLabel: "Check Price on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "About $849.99 (Amazon, 10 Dec 2026)",
+    priceBounds: {"low":849.99,"high":849.99},
+    specs: "4.0 HP brushless · up to 12 mph · 20 incline levels, up to 6.5° · 51.2 x 18.9 in. belt · 400 lb capacity · 7-layer belt · 12-point shock system",
+    pros: [
+      "A 7-layer belt and a 12-point shock-absorption system on a 51.2-inch deck",
+      "A 4.0 HP brushless motor and 12 mph",
+      "States its incline honestly as 20 levels up to 6.5 degrees",
+      "Bluetooth app and speakers; 15-minute setup claim",
+    ],
+    cons: [
+      "The most expensive BORGUSI by $210",
+      "6.5 degrees is about an 11% grade, less than the cheaper 15% models",
+      "No warranty term, program count or speed floor in the listing",
+    ],
+    bottomLine: "The top of the range for heavier runners, but at $849.99 compare it with established brands that publish a motor warranty.",
+    description: "This is BORGUSI’s most expensive treadmill: $849.99 on 10 December 2026. Its listing describes a 400 lb capacity, a 4.0 HP brushless motor, speeds up to 12 mph, 20 levels of auto incline up to 6.5 degrees, a 51.2 by 18.9-inch running surface with a 7-layer belt and a 12-point shock-absorption system, quick-button console controls, Bluetooth app syncing and built-in speakers, and a 15-minute setup; it folds. Six and a half degrees is a grade of about 11.4%, so it climbs a little higher than the $599.99 brushless model but not as high as BORGUSI’s 15% machines. At this price it competes with long-established brands that state a frame and motor warranty, which this listing does not.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Brands", item: "https://www.treadmillreviewsusa.com/brands/" },
+        { "@type": "ListItem", position: 3, name: "BORGUSI Treadmills", item: "https://www.treadmillreviewsusa.com/borgusi-treadmills/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is BORGUSI a good treadmill brand?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "BORGUSI makes good-value budget folding treadmills for incline walking and jogging, with high weight ratings and 20-inch belts for the price. Its weaknesses are thin warranty terms (only two of nine listings state one, a 1-year parts plan) and listings that contradict themselves on incline and program counts.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much does a BORGUSI treadmill cost?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On Amazon on 10 December 2026, BORGUSI treadmills cost $389.99 to $849.99: $389.99 to $399.99 for the 300 to 320 lb models, $599.99 to $699.99 for the 20-inch and brushless 400 lb models, and $849.99 for the Heavy Duty. Prices change often, so check on the day.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the weight limit on a BORGUSI treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It depends on the model: 300 lb for the 3.0 HP model, 320 lb for the two 3.5 HP sub-$400 models, 350 lb for the 3.5 HP 20-inch model and 400 lb for the 4.0 HP 20-inch model and both brushless models. Buy about 50 lb over your weight to walk and more to run.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the BORGUSI treadmill have a 15% incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Most do, by their listings: the 300 lb, 320 lb 40 dB, 350 lb and 400 lb 20-inch models all say 15%. The 320 lb app model says “15 levels” instead, and the two brushless 400 lb models give 5.2 and 6.5 degrees, which are about 9% and 11% grades.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a BORGUSI treadmill with 20% or 25% incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Not as a true grade. One BORGUSI listing says “20% auto incline” but also “up to 5.2 degrees”, which is about 9%; the Heavy Duty gives 20 levels up to 6.5 degrees, about 11%. For 25% and above, look at dedicated high-incline treadmills.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What warranty does BORGUSI offer?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On 10 December 2026, only the two 3.0 HP, 300 lb listings stated a term: a 1-year parts protection plan. The other listings gave none, and we found no BORGUSI maker website to check. Ask the seller for frame, motor and parts terms in writing before you buy.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Which BORGUSI treadmill is best for running?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The $599.99 Foldable Treadmill with Auto Incline: a 4.0 HP brushless motor, 0.6 to 12 mph, a 51.2 by 18.9-inch belt and a 400 lb rating. The $849.99 Heavy Duty has the same motor, speed and deck with more cushioning.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-10",
+      dateModified: "2026-12-10",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 7,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/borgusi-treadmills/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/borgusi-treadmills/";
+const HUB = SECTIONS.find((s) => s.slug === "brands");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-10",
+    modifiedTime: "2026-12-10",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "borgusi treadmill",
+      "borgusi treadmill reviews",
+      "borgusi incline treadmill",
+      "borgusi 400 lb treadmill",
+      "borgusi 20 inch wide treadmill",
+      "borgusi heavy duty treadmill",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Best Budget: BORGUSI 3.0HP Auto Incline Folding Treadmill (300 lb)", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/brands/">Brands</a>
+        <span aria-hidden="true">›</span>
+        <span>Brand Guide</span>
+      </nav>
+      <h1 class="ed-title">BORGUSI Treadmills: Every Model and Its Real Specs</h1>
+      <p class="ed-dek">
+        BORGUSI sells only folding treadmills with a powered incline, all on Amazon. On 10 December 2026 its nine listings, seven distinct machines, ran from $389.99 for a 300 lb, 3.0 HP model to $849.99 for a 400 lb, 12 mph heavy-duty one. They are good value for incline walking and jogging, but the “15%” and “20%” incline claims, the program counts and the warranty need checking listing by listing.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 10, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on the brand’s published specifications and warranty terms, retailer listings and owner reports.</span>
+        </div>
+        <a href="#top-picks" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Some links on this page are affiliate links: we may earn a commission at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#borgusi-20-inch-wide-400lb-treadmill"><img src="https://m.media-amazon.com/images/I/41pfwWmnhXL._SL500_.jpg" alt="BORGUSI 20 Inch Wide Folding Treadmill" width="400" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>BORGUSI 20 Inch Wide Folding Treadmill</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          BORGUSI is an Amazon-first treadmill brand with an unusually tight range: every machine it
+          listed on 10 December 2026 was a folding treadmill with an automatic incline, a Bluetooth
+          speaker and a weight rating of at least 300 lb. There are no walking pads in the line-up. That
+          makes BORGUSI a natural shortlist name for anyone searching for a home treadmill with incline
+          under $700, and it is why the brand already appears in several of our budget and heavy-user
+          roundups. This guide lists all nine BORGUSI treadmill listings we found on Amazon on 10 December
+          2026, groups them into the seven machines they actually describe, and gives the price, motor,
+          speed, incline, deck and weight rating each listing states. Where a listing contradicts itself,
+          or leaves a figure out, we say so rather than fill the gap.
+        </p>
+
+        <section id="top-picks" class="ed-toppicks not-prose">
+          <h2>Our top picks:</h2>
+          <ul>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best Budget:</span> <a href="#borgusi-3hp-auto-incline-treadmill">BORGUSI 3.0HP Auto Incline Folding Treadmill (300 lb)</a></span>
+              <a href={PRODUCTS[0].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Quietest Claim:</span> <a href="#borgusi-3-5hp-320lb-quiet-treadmill">BORGUSI 3.5HP 15% Auto Incline Treadmill (320 lb, 40 dB)</a></span>
+              <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Fastest Under $400:</span> <a href="#borgusi-3-5hp-320lb-app-treadmill">BORGUSI 3.5HP Auto Incline Treadmill (320 lb, 10 mph, App)</a></span>
+              <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Wide Deck:</span> <a href="#borgusi-20-inch-wide-350lb-treadmill">BORGUSI 15% Auto Incline Treadmill (20 in. Wide, 350 lb)</a></span>
+              <a href={PRODUCTS[3].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best Overall:</span> <a href="#borgusi-20-inch-wide-400lb-treadmill">BORGUSI 20 Inch Wide Folding Treadmill</a></span>
+              <a href={PRODUCTS[4].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best for Running:</span> <a href="#borgusi-400lb-brushless-foldable-treadmill">BORGUSI Foldable Treadmill with Auto Incline (400 lb, Brushless)</a></span>
+              <a href={PRODUCTS[5].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Most Features:</span> <a href="#borgusi-heavy-duty-treadmill-400lb">BORGUSI Heavy Duty Treadmill (400 lb, 12 mph)</a></span>
+              <a href={PRODUCTS[6].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+          </ul>
+        </section>
+
+        <nav class="ed-toc not-prose" aria-label="In this brand guide">
+          <h2>In this brand guide</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#who-is-borgusi">Who Is BORGUSI, and Where Is It Sold?</a></li>
+            <li><a href="#models">BORGUSI Treadmills: Our Picks</a></li>
+            <li><a href="#all-models">Every BORGUSI Treadmill on Amazon: Specs Compared</a></li>
+            <li><a href="#incline-claims">How Steep Do BORGUSI Treadmills Really Go? The 15% and 20% Claims</a></li>
+            <li><a href="#sub-400-models">The Three BORGUSIs Under $400: Which One?</a></li>
+            <li><a href="#wide-deck-models">BORGUSI 20-Inch-Wide Treadmills: 350 lb vs 400 lb</a></li>
+            <li><a href="#brushless-models">The 400 lb Brushless BORGUSIs: $599.99 vs $849.99</a></li>
+            <li><a href="#weight-ratings">BORGUSI Weight Limits: 300, 320, 350 and 400 lb</a></li>
+            <li><a href="#warranty-support">BORGUSI Warranty and Customer Support</a></li>
+            <li><a href="#setup-and-space">Assembly, Folding and Space</a></li>
+            <li><a href="#who-should-buy">Who Should Buy a BORGUSI Treadmill, and Who Should Not</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>BORGUSI treadmills are budget folding treadmills with a powered incline, priced from
+            $389.99 to $849.99 on Amazon on 10 December 2026 and rated for 300 to 400 lb; the 20-inch-wide,
+            400 lb model at $639.99 is the one most buyers should start with.</strong> If you are still
+            choosing between brands, our <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium">best incline treadmills</a> guide compares BORGUSI’s price band with machines that climb to 40% and more.
+          </p>
+          <ul>
+            <li><strong>Cheapest:</strong> the 3.0 HP, 300 lb model at $389.99, which also states a 1-year parts plan.</li>
+            <li><strong>Best overall:</strong> the 20 Inch Wide Folding Treadmill, $639.99, with a 20 by 50-inch belt and a 400 lb rating.</li>
+            <li><strong>For running:</strong> the 400 lb brushless foldable model, $599.99, with 12 mph and a 51.2-inch belt.</li>
+            <li><strong>Heaviest-duty:</strong> the Heavy Duty Treadmill, $849.99, 400 lb, 12 mph, 7-layer belt.</li>
+            <li><strong>Incline:</strong> the 300 to 350 lb models and the 20-inch 400 lb model say 15%; the two brushless 400 lb models say “20%” or 20 levels but give 5.2 and 6.5 degrees, about 9% and 11%.</li>
+          </ul>
+          <p>
+            The weak spots are the ones we see across Amazon-first brands: listings that disagree with
+            themselves on the incline and the program count, no warranty term on seven of the nine
+            listings, and no maker website we could reach. BORGUSI is already a pick in our <a href="/best-treadmills-under-600/" class="text-[#0F62FE] font-medium">best treadmills under $600</a> and <a href="/best-treadmills-for-heavy-runners/" class="text-[#0F62FE] font-medium">best treadmills for heavy runners</a> guides, where it is compared directly with its rivals.
+          </p>
+        </div>
+
+        <div id="who-is-borgusi" class="scroll-mt-24">
+          <h2>Who Is BORGUSI, and Where Is It Sold?</h2>
+<p>
+            BORGUSI is a brand you meet on Amazon rather than in a showroom. Every treadmill in this guide is
+            an Amazon listing with BORGUSI as the brand, and its feature bullets are where the brand speaks
+            for itself: “please email us via Amazon and we will get back to you within 12 business hours”
+            on one, “reply to your message within 24 hours” on another, and “24/7 fast-response customer
+            service to assist with assembly, troubleshooting, or parts” on the 400 lb 20-inch model.
+          </p>
+          <p>
+            We looked for a maker website to check warranty and support terms against. On 10 December 2026,
+            borgusi.com showed a domain-for-sale page from a domain marketplace, not a treadmill store, and
+            we found no other official BORGUSI site to check. That leaves the Amazon listing as the only
+            first-hand source for each machine, and it shapes how we have written this guide: every figure
+            below comes from a listing’s title or bullets on 10 December 2026, and nothing is borrowed from
+            one listing to fill a gap in another.
+          </p>
+          <p>
+            In practice, that means your protection when you buy a BORGUSI comes from Amazon’s returns policy
+            and whatever the listing promises, so check who the seller and shipper are before you order. Our <a href="/buying-a-treadmill-on-amazon/" class="text-[#0F62FE] font-medium">guide to buying a treadmill on Amazon</a> explains why the seller in the buy box matters for a large, heavy delivery with a motor in it, and how
+            to get support promises in writing through Amazon’s messaging before you pay.
+          </p>
+        </div>
+
+        <div id="models" class="scroll-mt-24">
+          <h2>BORGUSI Treadmills: Our Picks</h2>
+<p>
+            These seven cards cover every distinct BORGUSI treadmill we found on Amazon on 10 December 2026.
+            Two machines are sold under two listings each; their cards give the price range and note any
+            differences between the listings. Every figure on a card is from that machine’s Amazon listing on
+            the day. We did not test these treadmills hands-on: the picks are made from the listings, their
+            specs and how each compares with the rest of the range.
+          </p>
+          <p>
+            In short: the $389.99 model for cheap incline walking with a stated warranty, the 20-inch 400 lb
+            model as the all-rounder, the $599.99 brushless model for running, and the $849.99 Heavy Duty for
+            heavier runners who want the most cushioning BORGUSI lists.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="all-models" class="scroll-mt-24">
+          <h2>Every BORGUSI Treadmill on Amazon: Specs Compared</h2>
+<p>
+            This table lists all nine BORGUSI treadmill listings we found on Amazon on 10 December 2026, ordered
+            by price. “Not stated” means the listing’s title and feature bullets do not give that figure. The
+            incline column quotes the listing’s own wording, because the wording is where the listings differ.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Listing</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Motor</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline (as listed)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0HP Auto Incline, 300 lb (listing A)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$389.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">45.3 x 17.5 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0HP Auto Incline, 300 lb, “36 Programs” (listing B)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$389.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">45.3 x 17.5 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5HP 320 lb, 40 dB, “for Seniors”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 8.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">45.3 x 17.5 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">320 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5HP 320 lb, 10 mph, Bluetooth app</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Max 15 levels”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">45.5 x 16.5 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">320 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Foldable, 400 lb, brushless, 51.2 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“20%”, up to 5.2°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51.2 x 18.9 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% Auto Incline, 20 in. wide, 350 lb (listing A)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$633.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% (title); 15 levels (bullets)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">50 x 20 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 in. Wide, 400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$639.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% (title); 15 and 18 levels (bullets)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">50 x 20 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% Auto Incline, 20 in. wide, 350 lb (listing B)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$699.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–15% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 50 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heavy Duty, 400 lb, 12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$849.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 12 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 levels, up to 6.5°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51.2 x 18.9 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Prices are Amazon’s on 10 December 2026 and move often; the 20-inch 400 lb model was listed at
+            about $570 when we checked it for our under-$600 roundup in November, so it is worth watching. Three
+            patterns stand out. First, every BORGUSI has a powered incline and a Bluetooth speaker, so you are
+            choosing between deck size, weight rating and top speed, not between features. Second, the decks
+            fall into three sizes: about 45 by 17 inches on the sub-$400 machines, 50 by 20 inches on the
+            wide models and 51.2 by 18.9 inches on the two brushless models. Third, only the two brushless
+            models reach 12 mph; the rest stop at 8.5 or 10 mph.
+          </p>
+          <p>
+            None of the listings gives a continuous-duty (CHP) motor rating; the horsepower figures are as
+            listed. Our <a href="/treadmill-motor-size-for-heavy-people/" class="text-[#0F62FE] font-medium">motor size guide for heavy users</a> explains why an unqualified “HP” figure is usually a peak rating, and how much continuous power a
+            heavier walker or jogger really needs.
+          </p>
+        </div>
+
+        <div id="incline-claims" class="scroll-mt-24">
+          <h2>How Steep Do BORGUSI Treadmills Really Go? The 15% and 20% Claims</h2>
+<p>
+            Incline is the reason most people look at BORGUSI, and it is also where the listings are least
+            consistent. Treadmill incline is a percentage grade: the rise divided by the run, times 100. A 15%
+            grade is about 8.5 degrees; a 20% grade is about 11.3 degrees. When a listing gives a figure in
+            degrees, you can check its percentage claim, and on two BORGUSIs the check fails.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">BORGUSI model</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the listing says</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What that means as a grade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0HP 300 lb (both listings)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“15% auto incline”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 15% (about 8.5°), taken at face value</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5HP 320 lb, 40 dB</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“0–15% automatic gradient”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 15%, the clearest wording in the range</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5HP 320 lb, 10 mph, app</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Auto incline max 15 levels”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Levels, not percent; top grade not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 in. wide, 350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% (titles); “15 levels” (one listing’s bullets)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Probably 15%; one listing mixes the terms</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 in. wide, 400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% (title); “15 Auto Incline Levels”; “18 auto-incline levels”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Assume about 15%; ask the seller</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Foldable 400 lb, brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“20% auto incline (up to 5.2 degrees)”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.2° is about 9.1%; “20” is likely levels</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heavy Duty 400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“20 levels auto incline (up to 6.5°)”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.5° is about 11.4%</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The conversions use the standard formula, grade % = tan(degrees) × 100, which our <a href="/treadmill-incline-chart/" class="text-[#0F62FE] font-medium">treadmill incline chart</a> sets out with the deck rise in inches for every grade from 0 to 40%. The practical point is simple:
+            if you want the steepest BORGUSI, the cheaper 15% machines climb higher than the two premium
+            brushless models, despite the “20%” on one of their titles. A 5.2-degree maximum is a moderate
+            hill; it will still raise the effort of a walk a lot, but it is not a 20% grade.
+          </p>
+          <p>
+            If 15% is not enough, no BORGUSI will do. A 25 percent incline treadmill is a different class of
+            machine, and our <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a> roundup covers the models that reach 25 to 32%. For 12-3-30 style walking, by contrast, every
+            BORGUSI that states 15% reaches the 12% the workout calls for.
+          </p>
+        </div>
+
+        <div id="sub-400-models" class="scroll-mt-24">
+          <h2>The Three BORGUSIs Under $400: Which One?</h2>
+<p>
+            Three BORGUSI machines sat between $389.99 and $399.99 on 10 December 2026, and at a glance they
+            look almost the same. They are not.
+          </p>
+          <p>
+            <strong>The 3.0 HP, 300 lb model ($389.99)</strong> is the oldest-looking design and the best
+            documented. Its two listings agree on 3.0 HP, 8.5 mph, a 15% incline, a 45.3 by 17.5-inch belt, a
+            300 lb rating and 15 programs, and both promise a 1-year parts protection plan. One listing’s title
+            says “36 Programs”, but its own bullets describe 15 preset programs, so trust 15. Buy it for
+            walking and incline walking if you weigh under about 250 lb.
+          </p>
+          <p>
+            <strong>The 3.5 HP, 320 lb, 40 dB model ($399.99)</strong> keeps the same 45.3 by 17.5-inch belt
+            and 8.5 mph ceiling but adds half a horsepower, 20 lb of capacity, 12 shock absorbers and the
+            clearest incline wording in the range (0–15%). It is the one to buy for quiet walking in a flat or
+            an upstairs room, with the caveat that “40 dB” is BORGUSI’s claim, not a figure we or anyone we
+            could find has measured.
+          </p>
+          <p>
+            <strong>The 3.5 HP, 320 lb, app model ($399.99)</strong> is the only one of the three that reaches
+            10 mph, and the only one that mentions a Bluetooth app. In exchange, its belt is the narrowest
+            BORGUSI lists at 16.5 inches, and it describes its incline as 15 levels rather than 15%. If you
+            want to jog at 6 to 7 mph and track sessions on your phone, it is the better buy; if you walk,
+            the 40 dB model’s wider belt is more comfortable.
+          </p>
+          <p>
+            All three decks are about 45 inches long. That is a walking length: our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a> explains how stride length grows with pace, and why most runners want 55 inches or more. For a
+            wider choice in this price band, see our <a href="/best-treadmills-under-400/" class="text-[#0F62FE] font-medium">best treadmills under $400</a>.
+          </p>
+        </div>
+
+        <div id="wide-deck-models" class="scroll-mt-24">
+          <h2>BORGUSI 20-Inch-Wide Treadmills: 350 lb vs 400 lb</h2>
+<p>
+            The 20-inch-wide BORGUSIs are the ones people mean when they say “BORGUSI treadmill” in heavy-user
+            and wide-belt threads, and the comparison between them is lopsided on 10 December 2026 prices.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Feature</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">20 in. wide, 350 lb</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">20 in. wide, 400 lb</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price (Amazon, 10 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$633.99 or $699.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$639.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–10 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">50 x 20 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">50 x 20 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 (P1–P15)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 (P1–P36)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Soft-drop</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hydraulic soft-drop</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Assembly claim</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">95% pre-assembled, 15 minutes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">95% pre-assembled, 10 minutes</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            For $6 more than the cheaper 350 lb listing, the 400 lb model adds half a horsepower, 50 lb of
+            rated capacity and 21 more programs on the same 20 by 50-inch belt and the same 10 mph ceiling.
+            Unless the 350 lb listing drops well below it, the 400 lb model is the one to buy. The more
+            expensive 350 lb listing, at $699.99, was $60 more than the 400 lb model for less machine, a
+            reminder to compare every BORGUSI listing before you click buy.
+          </p>
+          <p>
+            A 20-inch belt is generous at this price: BORGUSI’s own sub-$400 models are 16.5 to 17.5 inches wide.
+            The extra width helps broader walkers and anyone who drifts sideways when tired, and it is the
+            reason this BORGUSI appears in our <a href="/best-20-inch-wide-treadmills/" class="text-[#0F62FE] font-medium">best 20-inch wide treadmills</a> roundup. The 50-inch length is the limit: comfortable for walking and an easy jog, short for a
+            full running stride. If you are a heavier runner rather than a walker, read the brushless models
+            section next.
+          </p>
+        </div>
+
+        <div id="brushless-models" class="scroll-mt-24">
+          <h2>The 400 lb Brushless BORGUSIs: $599.99 vs $849.99</h2>
+<p>
+            BORGUSI’s two brushless treadmills share a 4.0 HP brushless motor, 12 mph, a 51.2 by 18.9-inch
+            running surface and a 400 lb rating, and both come with a Bluetooth app and speakers. They differ in
+            price by $250.
+          </p>
+          <p>
+            <strong>The Foldable Treadmill with Auto Incline ($599.99)</strong> is the better value on paper.
+            It arrives 99% assembled, with the listing claiming it is ready in five minutes, it has a backlit
+            LED knob display and a full-touch console, and it folds to stand upright against a wall. Its
+            incline is the catch: “20% auto incline (up to 5.2 degrees)” works out at about a 9% grade. The
+            listing also gives no program count and no warranty term.
+          </p>
+          <p>
+            <strong>The Heavy Duty Treadmill ($849.99)</strong> adds the most cushioning detail BORGUSI lists,
+            a 7-layer belt over a 12-point shock-absorption system, and a slightly steeper incline, 20 levels up
+            to 6.5 degrees, about 11.4%. It describes quick-button console controls rather than a touch panel
+            and a 15-minute setup. It gives no speed floor, program count or warranty.
+          </p>
+          <p>
+            Brushless motors are generally quieter and need less maintenance than brushed ones because they
+            have no carbon brushes to wear, which is why they are showing up on more budget treadmills; our <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium">best treadmills with brushless motors</a> roundup compares the field. For a runner up to about 300 lb who wants 12 mph on a 51-inch deck,
+            the $599.99 model is the BORGUSI to buy. The Heavy Duty earns its extra $250 only if you value the
+            extra cushioning and a couple of percent more incline; at $849.99 it is also within reach of
+            machines from established brands with published motor warranties, which is worth weighing.
+          </p>
+        </div>
+
+        <div id="weight-ratings" class="scroll-mt-24">
+          <h2>BORGUSI Weight Limits: 300, 320, 350 and 400 lb</h2>
+<p>
+            Every BORGUSI listing states a weight rating, which is more than many Amazon-first brands manage.
+            The ratings fall into four steps, and they map neatly onto the deck sizes:
+          </p>
+          <ul>
+            <li><strong>300 lb:</strong> the 3.0 HP model, 45.3 by 17.5-inch belt, $389.99.</li>
+            <li><strong>320 lb:</strong> both 3.5 HP sub-$400 models, 45.3 by 17.5 or 45.5 by 16.5-inch belts, $399.99.</li>
+            <li><strong>350 lb:</strong> the 3.5 HP 20-inch-wide model, 50 by 20-inch belt, $633.99–$699.99.</li>
+            <li><strong>400 lb:</strong> the 4.0 HP 20-inch-wide model and both brushless models, $599.99–$849.99.</li>
+          </ul>
+          <p>
+            A stated maximum is not a comfortable working weight. The usual guidance, which our <a href="/treadmill-weight-capacity-guide/" class="text-[#0F62FE] font-medium">treadmill weight limit guide</a> explains in detail, is to buy a treadmill rated about 50 lb over your weight if you walk and 75 to
+            100 lb over if you run, because a running stride loads the deck at several times body weight. On that
+            rule, the 300 and 320 lb BORGUSIs suit walkers up to roughly 250 to 270 lb, and the 400 lb models
+            suit walkers up to about 350 lb and runners up to about 300 to 325 lb.
+          </p>
+          <p>
+            That is why BORGUSI turns up in our heavy-user roundups: a 400 lb rating for $599.99 to $639.99 is
+            hard to find from bigger brands. Before you rely on it, though, remember that the rating is the
+            seller’s figure, with no published frame warranty behind it. For heavier users, our <a href="/best-treadmills-for-heavy-people/" class="text-[#0F62FE] font-medium">best treadmills for heavy people</a> guide sets BORGUSI against machines with longer, published warranties.
+          </p>
+        </div>
+
+        <div id="warranty-support" class="scroll-mt-24">
+          <h2>BORGUSI Warranty and Customer Support</h2>
+<p>
+            This is the weakest part of the BORGUSI offer, and the part to sort out before you buy. On 10
+            December 2026:
+          </p>
+          <ul>
+            <li>The two 3.0 HP, 300 lb listings each stated a <strong>1-year parts protection plan</strong>. One promised a reply via Amazon messages within 12 business hours; the other within 24 hours.</li>
+            <li>The 20-inch, 400 lb listing promised <strong>24/7 customer service</strong> for assembly, troubleshooting and parts, but gave no warranty term.</li>
+            <li>The other six listings gave <strong>no warranty term</strong> in their titles or bullets.</li>
+            <li>We could not find a BORGUSI maker website to check terms against: borgusi.com showed a domain-for-sale page.</li>
+          </ul>
+          <p>
+            A “parts protection plan” is not the same as a full warranty. Established treadmill brands usually
+            split their cover into frame, motor, parts and labour, often with a long frame and motor term and a
+            shorter parts and labour term, as our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> sets out. A one-year parts plan covers the first year’s failures, which is when assembly faults and
+            dead-on-arrival parts show up, but leaves the motor and frame uncovered after that.
+          </p>
+          <p>
+            What to do: before you order, message the seller through Amazon and ask three questions. How long is
+            the warranty on the frame, the motor and parts? Who pays return shipping on a faulty unit? Can you
+            buy replacement parts such as the safety key, belt or motor control board after year one? Keep the
+            reply. If warranty matters more to you than capacity per dollar, our <a href="/best-treadmills-with-long-warranty/" class="text-[#0F62FE] font-medium">best treadmills with long warranties</a> roundup lists machines with published multi-year terms.
+          </p>
+        </div>
+
+        <div id="setup-and-space" class="scroll-mt-24">
+          <h2>Assembly, Folding and Space</h2>
+<p>
+            Every BORGUSI arrives mostly assembled, and the listings compete on how little you have to do:
+            90% pre-assembled and about 20 minutes on the 3.0 HP model, 90% on the 3.5 HP app model, 95% and 10 to 15
+            minutes on the 40 dB and 20-inch models, and 99% and 5 minutes on the $599.99 brushless model. The
+            Heavy Duty claims a 15-minute setup. In each case the work is attaching the uprights and console
+            with a few bolts; you will still want a second person to lift the box and stand the uprights up.
+          </p>
+          <p>
+            All seven machines fold. The 3.0 HP and 350 lb 20-inch models describe a soft-drop system,
+            and the 400 lb 20-inch model a hydraulic one, which lowers the deck slowly instead of letting it
+            fall. The $599.99 brushless model folds to stand upright against a wall, and its listing adds a note
+            to make sure it is placed securely because it is heavy. If you have children or pets, store any
+            upright-folding treadmill where it cannot be pulled over, and keep the safety key out of reach.
+          </p>
+          <p>
+            The listings we read did not give folded or unfolded dimensions in their titles or bullets, so get
+            those from the product details on the live listing before you measure your room. Leave the clear
+            space the manual asks for behind and beside the deck; for an incline
+            treadmill, also check ceiling height, because the deck rises at the front and you rise with it.
+          </p>
+        </div>
+
+        <div id="who-should-buy" class="scroll-mt-24">
+          <h2>Who Should Buy a BORGUSI Treadmill, and Who Should Not</h2>
+<p>
+            <strong>Buy a BORGUSI if</strong> you want a folding treadmill with a powered incline for walking
+            and jogging, you value a high weight rating or a 20-inch belt for the money, and you are comfortable
+            buying from an Amazon-first brand whose support runs through Amazon messages. The 20-inch 400 lb
+            model in particular pairs a 20-inch belt with a 400 lb rating at $639.99; see how that stacks up
+            against other mid-budget machines in our <a href="/best-treadmills-under-700/" class="text-[#0F62FE] font-medium">best treadmills under $700</a> roundup.
+          </p>
+          <p>
+            <strong>Look elsewhere if</strong> you need more than a 15% grade, you plan to run fast on a long
+            deck, or you want a long published motor and frame warranty with a service network behind it. For
+            runners on a budget, our <a href="/best-budget-treadmills-for-running/" class="text-[#0F62FE] font-medium">best budget treadmills for running</a> guide sets the BORGUSI against longer-deck options, and if you mainly want music while you train,
+            BORGUSI’s built-in speakers are compared with the field in our <a href="/best-treadmills-with-bluetooth-speakers/" class="text-[#0F62FE] font-medium">treadmills with Bluetooth speakers</a> roundup.
+          </p>
+          <p>
+            One more check for anyone buying for health reasons: if you have a heart condition, high blood
+            pressure, joint problems or balance concerns, or are buying for an older relative who does, talk to
+            a doctor before starting incline walking, and begin at a low grade and speed. A treadmill’s marketing
+            claims about joint protection are not medical advice.
+          </p>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Before You Buy a BORGUSI Treadmill: 4 Mistakes to Avoid</h2>
+          <p>These are the slips that the BORGUSI listings make easy, each with a simple fix.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Taking “20% incline” at face value</h3>
+              <p>The listing that says 20% also says “up to 5.2 degrees”, about a 9% grade. If you want steep walking, the cheaper 15% BORGUSIs climb higher.</p>
+            </li>
+            <li>
+              <h3>Paying more for the same machine</h3>
+              <p>The 20-inch 350 lb model was $633.99 on one listing and $699.99 on another, and the better-equipped 400 lb model was $639.99. Compare every listing first.</p>
+            </li>
+            <li>
+              <h3>Buying a 45-inch deck to run</h3>
+              <p>The three sub-$400 BORGUSIs have belts of about 45 inches, fine for walking and easy jogging but short for a running stride. Runners want the 51.2-inch models.</p>
+            </li>
+            <li>
+              <h3>Assuming a warranty that is not written down</h3>
+              <p>Seven of nine listings state no warranty term. Message the seller through Amazon before you order and keep the reply.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Our verdict on the brand</h2>
+          <p>
+            <strong class="text-white">BORGUSI is an Amazon-first brand that sells only folding incline treadmills</strong>,
+            nine listings and seven machines from $389.99 to $849.99 on 10 December 2026, rated for 300 to
+            400 lb. The 20 Inch Wide Folding Treadmill ($639.99, 20 by 50-inch belt, 400 lb) is the best
+            all-rounder, the $599.99 brushless model is the one for running, and the $389.99 3.0 HP model is the
+            cheapest way in with a stated parts plan.
+          </p>
+          <p>
+            Read the incline as about 15% at most, whatever a title says, check that the belt length suits your
+            pace, and get the warranty in writing before you buy, because most listings do not state one. If you
+            need a steeper grade, start with our <a href="/best-incline-treadmills/" class="text-[#5AA9FF] font-bold no-underline">best incline treadmills</a> guide instead.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/best-incline-treadmills/">Best Incline Treadmills</a></li>
+            <li><a href="/best-treadmills-under-600/">Best Treadmills Under $600</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Is BORGUSI a good treadmill brand?</h3></summary>
+            <p class="faq-a">
+              BORGUSI makes good-value budget folding treadmills for incline walking and jogging, with high weight ratings and 20-inch belts for the price. Its weaknesses are thin warranty terms (only two of nine listings state one, a 1-year parts plan) and listings that contradict themselves on incline and program counts.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much does a BORGUSI treadmill cost?</h3></summary>
+            <p class="faq-a">
+              On Amazon on 10 December 2026, BORGUSI treadmills cost $389.99 to $849.99: $389.99 to $399.99 for the 300 to 320 lb models, $599.99 to $699.99 for the 20-inch and brushless 400 lb models, and $849.99 for the Heavy Duty. Prices change often, so check on the day.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the weight limit on a BORGUSI treadmill?</h3></summary>
+            <p class="faq-a">
+              It depends on the model: 300 lb for the 3.0 HP model, 320 lb for the two 3.5 HP sub-$400 models, 350 lb for the 3.5 HP 20-inch model and 400 lb for the 4.0 HP 20-inch model and both brushless models. Buy about 50 lb over your weight to walk and more to run.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the BORGUSI treadmill have a 15% incline?</h3></summary>
+            <p class="faq-a">
+              Most do, by their listings: the 300 lb, 320 lb 40 dB, 350 lb and 400 lb 20-inch models all say 15%. The 320 lb app model says “15 levels” instead, and the two brushless 400 lb models give 5.2 and 6.5 degrees, which are about 9% and 11% grades.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is there a BORGUSI treadmill with 20% or 25% incline?</h3></summary>
+            <p class="faq-a">
+              Not as a true grade. One BORGUSI listing says “20% auto incline” but also “up to 5.2 degrees”, which is about 9%; the Heavy Duty gives 20 levels up to 6.5 degrees, about 11%. For 25% and above, look at dedicated high-incline treadmills.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What warranty does BORGUSI offer?</h3></summary>
+            <p class="faq-a">
+              On 10 December 2026, only the two 3.0 HP, 300 lb listings stated a term: a 1-year parts protection plan. The other listings gave none, and we found no BORGUSI maker website to check. Ask the seller for frame, motor and parts terms in writing before you buy.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Which BORGUSI treadmill is best for running?</h3></summary>
+            <p class="faq-a">
+              The $599.99 Foldable Treadmill with Auto Incline: a 4.0 HP brushless motor, 0.6 to 12 mph, a 51.2 by 18.9-inch belt and a 400 lb rating. The $849.99 Heavy Duty has the same motor, speed and deck with more cushioning.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Brands">
+          <h2 class="section-title">More in Brands</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/brands/" class="btn-ghost">See all Brands</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Brand &amp; Buying Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/best-incline-treadmills/" class="card">
+            <div class="c-kicker">Best</div>
+            <div class="c-title">Best Incline Treadmills</div>
+            <p class="c-blurb">Six incline treadmills from 12% to a 45% grade, for when BORGUSI’s 15% is not enough.</p>
+          </a>
+          <a href="/best-treadmills-under-600/" class="card">
+            <div class="c-kicker">Best</div>
+            <div class="c-title">Best Treadmills Under $600</div>
+            <p class="c-blurb">Where BORGUSI’s 20-inch, 400 lb model is the pick for heavier users.</p>
+          </a>
+          <a href="/best-20-inch-wide-treadmills/" class="card">
+            <div class="c-kicker">Best</div>
+            <div class="c-title">Best 20-Inch Wide Treadmills</div>
+            <p class="c-blurb">Wide-belt treadmills without 22-inch prices, BORGUSI included.</p>
+          </a>
+          <a href="/best-treadmills-for-heavy-runners/" class="card">
+            <div class="c-kicker">Best</div>
+            <div class="c-title">Best Treadmills for Heavy Runners</div>
+            <p class="c-blurb">High-capacity treadmills for running, compared on deck, motor and limit.</p>
+          </a>
+          <a href="/treadmill-incline-chart/" class="card">
+            <div class="c-kicker">Guide</div>
+            <div class="c-title">Treadmill Incline Chart</div>
+            <p class="c-blurb">Convert any incline from percent to degrees, and check a listing’s claim.</p>
+          </a>
+          <a href="/gymax-treadmills/" class="card">
+            <div class="c-kicker">Brand Guide</div>
+            <div class="c-title">GYMAX Treadmills</div>
+            <p class="c-blurb">Another Amazon-first brand checked model by model.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
