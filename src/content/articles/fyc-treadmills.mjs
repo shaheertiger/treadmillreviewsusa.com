@@ -215,14 +215,14 @@ export default {
             showed “FYC” as its brand in Amazon’s product data. Beyond that, FYC says very little about itself.
             The listings do not name a parent company or a factory, and we could not reach an FYC maker
             website: the obvious addresses we tried on 10 December 2026 did not respond. That puts FYC in the
-            same position as many marketplace treadmill brands: Amazon is the shop window, and the listing
+            same position as many marketplace <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium" data-autolink>treadmill brands</a>: Amazon is the shop window, and the listing
             is the only official description of each machine.
           </p>
           <p>
             What the listings do say is how FYC supports buyers. The senior walkers promise a customer service
             team described as “6*24-hour” on one listing and “online 24/7” on another, and two of them offer a
             two-year guarantee on parts. The cheapest model gives a one-year warranty with free parts
-            replacement. Every FYC we read works with the Fitshow app, which some listings call FYC’s own and which the
+            replacement. Every FYC we read works with the <a href="/best-treadmills-with-fitshow/" class="text-[#0F62FE] font-medium" data-autolink>Fitshow app</a>, which some listings call FYC’s own and which the
             listings describe as offering virtual tracks, outdoor scenes, training courses, calorie logging and
             treadmill control. You do not need the app: every model has buttons and a display.
           </p>
@@ -230,7 +230,7 @@ export default {
             Several FYC models have more than one Amazon listing, either by colour or with small differences in
             the title. The 330 lb folding treadmill is sold as separate green and orange listings at different
             prices; the 15% walking pad has two listings at the same price; and the 2.5 HP extended-handrail
-            walker has a twin at $319.99 that adds “heart rate monitor” to its title. When you compare FYC
+            walker has a twin at $319.99 that adds “<a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>heart rate monitor</a>” to its title. When you compare FYC
             machines, compare the figures and photos, not the listing title, and buy the cheapest listing of
             the machine you actually want.
           </p>`,
@@ -425,7 +425,7 @@ export default {
             The motor and capacity conflicts matter most. A treadmill used near its weight limit works its
             motor, belt and deck harder, so take the lower figure and leave a margin of at least 50 lb; a user
             near 300 lb should look at the Q23L or the auto-incline model, both rated at 400 lb. Motor figures
-            on budget treadmills are usually peak ratings, as FYC’s cheapest listing says outright, and a peak
+            on <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>budget treadmills</a> are usually peak ratings, as FYC’s cheapest listing says outright, and a peak
             figure says little about how a motor copes with an hour at walking speed. Our
             <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a>
             explains why the motor’s warranty term is often a better guide than its horsepower.

@@ -41,7 +41,7 @@ export default {
             <strong>Buy the MERACH UltraWalk W60 if you want the best-supported walking pad with a speaker; buy the
             Rayspace 15% auto-incline pad if you want the most capacity for the money; buy the CHAOKE 10% incline pad
             if you want a speaker, an app and a remote for the least.</strong> The TOPUTURE 4-in-1 is the one to jog
-            on, the Cozygym has the steepest incline, the MERACH W50 Lite is the mid-price auto-incline pad, and the
+            on, the Cozygym has the steepest incline, the <a href="/merach-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>MERACH W50</a> Lite is the mid-price auto-incline pad, and the
             TRAILVIBER pairs a 450 lb rating with a three-year warranty. These are a narrow slice of our
             <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium">best walking pads</a> guide, which ranks
             the wider field with or without a speaker.
@@ -165,7 +165,7 @@ export default {
             fitness app without naming it in the bullets. Rayspace’s listing names a remote and a speaker but no
             app, and Cozygym names a remote and a touch panel. If the app matters more to you than the speaker, our
             <a href="/best-walking-pads-with-app/" class="text-[#0F62FE] font-medium">best walking pads with an app</a>
-            guide ranks pads on that instead, including which ones work with Zwift and Kinomap.
+            guide ranks pads on that instead, including which ones work with Zwift and <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium" data-autolink>Kinomap</a>.
           </p>
           <p>
             One thing none of these listings mentions is a microphone. A speaker pad is not a speakerphone, so it
@@ -250,7 +250,7 @@ export default {
           <p>
             Keep the phone close to the pad while you walk. Bluetooth range is rarely the problem in one room, but a
             phone in a back pocket, with your body between it and a receiver at floor level, can drop the audio for a
-            second at a time. A desk or a phone holder within a few feet of the pad is the better place for it.
+            second at a time. A desk or a <a href="/best-treadmill-phone-holders/" class="text-[#0F62FE] font-medium" data-autolink>phone holder</a> within a few feet of the pad is the better place for it.
           </p>`,
     },
     {
@@ -342,7 +342,7 @@ export default {
             <li><strong>TOPUTURE 4-in-1:</strong> touch controls, remote or app, and hand-grip heart rate sensors on the handlebar.</li>
             <li><strong>CHAOKE 10% Incline:</strong> remote and app; the listing says the 12 HIIT programs and three countdown modes are reached from the remote.</li>
             <li><strong>MERACH W50 Lite:</strong> incline adjusted from the remote; MERACH app for tracking.</li>
-            <li><strong>Rayspace 15% Auto Incline:</strong> remote, with incline levels operated from it; no app named.</li>
+            <li><strong>Rayspace 15% Auto Incline:</strong> remote, with <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline levels</a> operated from it; no app named.</li>
             <li><strong>TRAILVIBER 12% Auto Incline:</strong> one-button incline and the FitYo app.</li>
           </ul>
           <p>

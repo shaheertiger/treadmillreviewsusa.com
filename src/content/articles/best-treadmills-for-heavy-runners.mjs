@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2026-12-10',
   socialProof: '1.2k',
   h1: ['Best Treadmills for Heavy Runners', '350 lb+ Capacity at 12 mph'],
   standfirst:

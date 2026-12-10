@@ -359,7 +359,7 @@ export default {
             If 15% is not enough, no BORGUSI will do. A 25 percent incline treadmill is a different class of
             machine, and our
             <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a>
-            roundup covers the models that reach 25 to 32%. For 12-3-30 style walking, by contrast, every
+            roundup covers the models that reach 25 to 32%. For <a href="/12-3-30-treadmill-workout/" class="text-[#0F62FE] font-medium" data-autolink>12-3-30</a> style walking, by contrast, every
             BORGUSI that states 15% reaches the 12% the workout calls for.
           </p>`,
     },
@@ -465,7 +465,7 @@ export default {
           </p>
           <p>
             Brushless motors are generally quieter and need less maintenance than brushed ones because they
-            have no carbon brushes to wear, which is why they are showing up on more budget treadmills; our
+            have no <a href="/treadmill-motor-brushes/" class="text-[#0F62FE] font-medium" data-autolink>carbon brushes</a> to wear, which is why they are showing up on more budget treadmills; our
             <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium">best treadmills with brushless motors</a>
             roundup compares the field. For a runner up to about 300 lb who wants 12 mph on a 51-inch deck,
             the $599.99 model is the BORGUSI to buy. The Heavy Duty earns its extra $250 only if you value the
@@ -516,7 +516,7 @@ export default {
             <li>We could not find a BORGUSI maker website to check terms against: borgusi.com showed a domain-for-sale page.</li>
           </ul>
           <p>
-            A “parts protection plan” is not the same as a full warranty. Established treadmill brands usually
+            A “parts protection plan” is not the same as a full warranty. Established <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium" data-autolink>treadmill brands</a> usually
             split their cover into frame, motor, parts and labour, often with a long frame and motor term and a
             shorter parts and labour term, as our
             <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a>

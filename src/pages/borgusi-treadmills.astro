@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "BORGUSI",
     category: "Cheapest BORGUSI With Incline",
     badge: "Best Budget",
-    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%203.0HP%20Auto%20Incline%20Folding%20Treadmill%20(300%20lb)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0B3J7135P?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41vVxzOI2OL._SL500_.jpg","width":400,"height":500},
     reviewUrl: null,
     priceRange: "About $389.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":389.99,"high":389.99},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "BORGUSI",
     category: "Best BORGUSI for Quiet Walking",
     badge: "Quietest Claim",
-    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%203.5HP%2015%25%20Auto%20Incline%20Treadmill%20(320%20lb%2C%2040%20dB)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HDYWPXH2?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/413EpzSvbaL._SL500_.jpg","width":400,"height":500},
     reviewUrl: null,
     priceRange: "About $399.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":399.99,"high":399.99},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "BORGUSI",
     category: "Best BORGUSI Under $400 for Jogging",
     badge: "Fastest Under $400",
-    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%203.5HP%20Auto%20Incline%20Treadmill%20(320%20lb%2C%2010%20mph%2C%20App)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GZVYQ5QJ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41rDJm8-aIL._SL500_.jpg","width":400,"height":500},
     reviewUrl: null,
     priceRange: "About $399.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":399.99,"high":399.99},
@@ -93,9 +93,9 @@ const PRODUCTS = [
     brand: "BORGUSI",
     category: "Best BORGUSI Wide Deck for 350 lb",
     badge: "Wide Deck",
-    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%2015%25%20Auto%20Incline%20Treadmill%20(20%20in.%20Wide%2C%20350%20lb)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0B19N5F2C?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41DLHy86fSL._SL500_.jpg","width":400,"height":500},
     reviewUrl: null,
     priceRange: "About $633.99–$699.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":633.99,"high":699.99},
@@ -146,9 +146,9 @@ const PRODUCTS = [
     brand: "BORGUSI",
     category: "Best BORGUSI for Running Under $600",
     badge: "Best for Running",
-    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%20Foldable%20Treadmill%20with%20Auto%20Incline%20(400%20lb%2C%20Brushless)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DQ4VZPXX?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/418AO14UM3L._SL500_.jpg","width":400,"height":500},
     reviewUrl: null,
     priceRange: "About $599.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":599.99,"high":599.99},
@@ -173,9 +173,9 @@ const PRODUCTS = [
     brand: "BORGUSI",
     category: "Best BORGUSI Heavy-Duty Model",
     badge: "Most Features",
-    amazonUrl: "https://www.amazon.com/s?k=BORGUSI%20Heavy%20Duty%20Treadmill%20(400%20lb%2C%2012%20mph)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HP157CJH?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41V02Md4x6L._SL500_.jpg","width":400,"height":500},
     reviewUrl: null,
     priceRange: "About $849.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":849.99,"high":849.99},
@@ -369,9 +369,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 
       <figure class="ed-hero">
         <div class="ed-hero-collage">
-          <a href="#borgusi-20-inch-wide-400lb-treadmill"><img src="https://m.media-amazon.com/images/I/41pfwWmnhXL._SL500_.jpg" alt="BORGUSI 20 Inch Wide Folding Treadmill" width="400" height="500" decoding="async" /></a>
+          <a href="#borgusi-3hp-auto-incline-treadmill"><img src="https://m.media-amazon.com/images/I/41vVxzOI2OL._SL500_.jpg" alt="BORGUSI 3.0HP Auto Incline Folding Treadmill (300 lb)" width="400" height="500" decoding="async" /></a>
+          <a href="#borgusi-3-5hp-320lb-quiet-treadmill"><img src="https://m.media-amazon.com/images/I/413EpzSvbaL._SL500_.jpg" alt="BORGUSI 3.5HP 15% Auto Incline Treadmill (320 lb, 40 dB)" width="400" height="500" decoding="async" /></a>
+          <a href="#borgusi-3-5hp-320lb-app-treadmill"><img src="https://m.media-amazon.com/images/I/41rDJm8-aIL._SL500_.jpg" alt="BORGUSI 3.5HP Auto Incline Treadmill (320 lb, 10 mph, App)" width="400" height="500" decoding="async" /></a>
         </div>
-        <figcaption>BORGUSI 20 Inch Wide Folding Treadmill</figcaption>
+        <figcaption>BORGUSI 3.0HP Auto Incline Folding Treadmill (300 lb) · BORGUSI 3.5HP 15% Auto Incline Treadmill (320 lb, 40 dB) · BORGUSI 3.5HP Auto Incline Treadmill (320 lb, 10 mph, App)</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -641,7 +643,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
           <p>
             If 15% is not enough, no BORGUSI will do. A 25 percent incline treadmill is a different class of
-            machine, and our <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a> roundup covers the models that reach 25 to 32%. For 12-3-30 style walking, by contrast, every
+            machine, and our <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 30% incline treadmills</a> roundup covers the models that reach 25 to 32%. For <a href="/12-3-30-treadmill-workout/" class="text-[#0F62FE] font-medium" data-autolink>12-3-30</a> style walking, by contrast, every
             BORGUSI that states 15% reaches the 12% the workout calls for.
           </p>
         </div>
@@ -742,7 +744,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
           <p>
             Brushless motors are generally quieter and need less maintenance than brushed ones because they
-            have no carbon brushes to wear, which is why they are showing up on more budget treadmills; our <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium">best treadmills with brushless motors</a> roundup compares the field. For a runner up to about 300 lb who wants 12 mph on a 51-inch deck,
+            have no <a href="/treadmill-motor-brushes/" class="text-[#0F62FE] font-medium" data-autolink>carbon brushes</a> to wear, which is why they are showing up on more budget treadmills; our <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium">best treadmills with brushless motors</a> roundup compares the field. For a runner up to about 300 lb who wants 12 mph on a 51-inch deck,
             the $599.99 model is the BORGUSI to buy. The Heavy Duty earns its extra $250 only if you value the
             extra cushioning and a couple of percent more incline; at $849.99 it is also within reach of
             machines from established brands with published motor warranties, which is worth weighing.
@@ -787,7 +789,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li>We could not find a BORGUSI maker website to check terms against: borgusi.com showed a domain-for-sale page.</li>
           </ul>
           <p>
-            A “parts protection plan” is not the same as a full warranty. Established treadmill brands usually
+            A “parts protection plan” is not the same as a full warranty. Established <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium" data-autolink>treadmill brands</a> usually
             split their cover into frame, motor, parts and labour, often with a long frame and motor term and a
             shorter parts and labour term, as our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> sets out. A one-year parts plan covers the first year’s failures, which is when assembly faults and
             dead-on-arrival parts show up, but leaves the motor and frame uncovered after that.

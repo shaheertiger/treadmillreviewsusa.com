@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "MERACH",
     category: "Best walking pad with a Bluetooth speaker overall",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=MERACH%20UltraWalk%20W60%20Walking%20Pad+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H1WZJX6S?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41sUqeSw53L._SL500_.jpg","width":500,"height":500},
     reviewUrl: "/merach-treadmills/",
     priceRange: "About $350 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":350,"high":350},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "Rayspace",
     category: "Best value walking pad with a speaker",
     badge: "Best Value",
-    amazonUrl: "https://www.amazon.com/s?k=Rayspace%20Walking%20Pad%20with%2015%25%20Auto%20Incline%20and%20Bluetooth%20Speaker+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HMWZFS6R?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41iqVHL9iAL._SL500_.jpg","width":463,"height":500},
     reviewUrl: null,
     priceRange: "About $171 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":171,"high":171},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "CHAOKE",
     category: "Best budget walking pad with a speaker",
     badge: "Best Budget",
-    amazonUrl: "https://www.amazon.com/s?k=CHAOKE%20Walking%20Pad%20with%2010%25%20Incline%20and%20Built-in%20Speaker+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H1VGGPQZ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41GxmQC0lrL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $160 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":160,"high":160},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "TOPUTURE",
     category: "Best walking pad with a speaker for jogging",
     badge: "Best for Jogging",
-    amazonUrl: "https://www.amazon.com/s?k=TOPUTURE%204-in-1%20Walking%20Pad%20with%2012%25%20Incline%20and%20Handle%20Bar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HHH6JX8B?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41y3YMHR8aL._SL500_.jpg","width":461,"height":500},
     reviewUrl: "/toputure-walking-pad/",
     priceRange: "About $300 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":300,"high":300},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "Cozygym",
     category: "Steepest incline with a speaker",
     badge: "Steepest Incline",
-    amazonUrl: "https://www.amazon.com/s?k=Cozygym%20Walking%20Pad%20with%2018%25%20Incline%20and%20Handle%20Bar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HB4J2MCR?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41u0-G8pZhL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $180 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":180,"high":180},
@@ -148,9 +148,9 @@ const PRODUCTS = [
     brand: "MERACH",
     category: "Best mid-price auto-incline pad with a speaker",
     badge: "Best Mid-Price",
-    amazonUrl: "https://www.amazon.com/s?k=MERACH%20W50%20Lite%20Walking%20Pad%20with%2010%25%20Auto%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HJZQGPW5?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41otnmoQLpL._SL500_.jpg","width":500,"height":500},
     reviewUrl: "/merach-treadmills/",
     priceRange: "About $210 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":210,"high":210},
@@ -175,9 +175,9 @@ const PRODUCTS = [
     brand: "TRAILVIBER",
     category: "Best warranty at 450 lb",
     badge: "Best Warranty",
-    amazonUrl: "https://www.amazon.com/s?k=TRAILVIBER%20Walking%20Pad%20with%2012%25%20Auto%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GZ3BLFY5?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31MiJ04R1dL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $279 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":279,"high":279},
@@ -362,6 +362,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         We may earn a commission when you buy through the links below. It costs you nothing and never decides a ranking. <a href="/editorial-standards/">How we review.</a>
       </p>
 
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#merach-ultrawalk-w60"><img src="https://m.media-amazon.com/images/I/41sUqeSw53L._SL500_.jpg" alt="MERACH UltraWalk W60 Walking Pad" width="500" height="500" decoding="async" /></a>
+          <a href="#rayspace-15-auto-incline-speaker"><img src="https://m.media-amazon.com/images/I/41iqVHL9iAL._SL500_.jpg" alt="Rayspace Walking Pad with 15% Auto Incline and Bluetooth Speaker" width="463" height="500" decoding="async" /></a>
+          <a href="#chaoke-10-incline-speaker-walking-pad"><img src="https://m.media-amazon.com/images/I/41GxmQC0lrL._SL500_.jpg" alt="CHAOKE Walking Pad with 10% Incline and Built-in Speaker" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>MERACH UltraWalk W60 Walking Pad · Rayspace Walking Pad with 15% Auto Incline and Bluetooth Speaker · CHAOKE Walking Pad with 10% Incline and Built-in Speaker</figcaption>
+      </figure>
+
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">
           A built-in Bluetooth speaker used to be a treadmill feature, set into a console at chest height.
@@ -433,7 +442,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <strong>Buy the MERACH UltraWalk W60 if you want the best-supported walking pad with a speaker; buy the
             Rayspace 15% auto-incline pad if you want the most capacity for the money; buy the CHAOKE 10% incline pad
             if you want a speaker, an app and a remote for the least.</strong> The TOPUTURE 4-in-1 is the one to jog
-            on, the Cozygym has the steepest incline, the MERACH W50 Lite is the mid-price auto-incline pad, and the
+            on, the Cozygym has the steepest incline, the <a href="/merach-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>MERACH W50</a> Lite is the mid-price auto-incline pad, and the
             TRAILVIBER pairs a 450 lb rating with a three-year warranty. These are a narrow slice of our <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium">best walking pads</a> guide, which ranks
             the wider field with or without a speaker.
           </p>
@@ -606,7 +615,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             MERACH app, with Apple Health and Google Fit syncing; TRAILVIBER uses its FitYo app, which its listing
             says offers more than 100 subscription-free coach-led courses; CHAOKE and TOPUTURE name a compatible
             fitness app without naming it in the bullets. Rayspace’s listing names a remote and a speaker but no
-            app, and Cozygym names a remote and a touch panel. If the app matters more to you than the speaker, our <a href="/best-walking-pads-with-app/" class="text-[#0F62FE] font-medium">best walking pads with an app</a> guide ranks pads on that instead, including which ones work with Zwift and Kinomap.
+            app, and Cozygym names a remote and a touch panel. If the app matters more to you than the speaker, our <a href="/best-walking-pads-with-app/" class="text-[#0F62FE] font-medium">best walking pads with an app</a> guide ranks pads on that instead, including which ones work with Zwift and <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium" data-autolink>Kinomap</a>.
           </p>
           <p>
             One thing none of these listings mentions is a microphone. A speaker pad is not a speakerphone, so it
@@ -686,7 +695,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <p>
             Keep the phone close to the pad while you walk. Bluetooth range is rarely the problem in one room, but a
             phone in a back pocket, with your body between it and a receiver at floor level, can drop the audio for a
-            second at a time. A desk or a phone holder within a few feet of the pad is the better place for it.
+            second at a time. A desk or a <a href="/best-treadmill-phone-holders/" class="text-[#0F62FE] font-medium" data-autolink>phone holder</a> within a few feet of the pad is the better place for it.
           </p>
         </div>
 
@@ -770,7 +779,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><strong>TOPUTURE 4-in-1:</strong> touch controls, remote or app, and hand-grip heart rate sensors on the handlebar.</li>
             <li><strong>CHAOKE 10% Incline:</strong> remote and app; the listing says the 12 HIIT programs and three countdown modes are reached from the remote.</li>
             <li><strong>MERACH W50 Lite:</strong> incline adjusted from the remote; MERACH app for tracking.</li>
-            <li><strong>Rayspace 15% Auto Incline:</strong> remote, with incline levels operated from it; no app named.</li>
+            <li><strong>Rayspace 15% Auto Incline:</strong> remote, with <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline levels</a> operated from it; no app named.</li>
             <li><strong>TRAILVIBER 12% Auto Incline:</strong> one-button incline and the FitYo app.</li>
           </ul>
           <p>

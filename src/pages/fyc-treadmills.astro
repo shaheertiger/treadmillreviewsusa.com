@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "FYC",
     category: "Wide-Belt Senior Walker With Full-Length Handrails",
     badge: "Best FYC for Seniors",
-    amazonUrl: "https://www.amazon.com/s?k=FYC%20Q23L%20Treadmill%20for%20Seniors+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0861LD9JX?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41edO0RlBdL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $359.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":359.99,"high":359.99},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "FYC",
     category: "The Most Capable FYC: Powered Incline, 8.5 mph, 400 lb",
     badge: "Best FYC for Incline Walking",
-    amazonUrl: "https://www.amazon.com/s?k=FYC%20Folding%20Treadmill%20With%2015-Level%20Auto%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GGRC1SSK?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/418TetFo5JL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $579.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":579.99,"high":579.99},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "FYC",
     category: "Budget Folding Treadmill With Three Manual Incline Settings",
     badge: "Best FYC Folding Treadmill",
-    amazonUrl: "https://www.amazon.com/s?k=FYC%20Folding%20Treadmill%20With%20Incline%20330%20lb+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BXPDMK17?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41hfTcPzzqL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "$369.99–$399.99 by colour (Amazon, 10 Dec 2026)",
     priceBounds: {"low":369.99,"high":399.99},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "FYC",
     category: "Flat Walking Pad With a Powered Incline and Remote",
     badge: "Best FYC Walking Pad",
-    amazonUrl: "https://www.amazon.com/s?k=FYC%20Walking%20Pad%20With%2015%25%20Auto%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HG4VMGWJ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41Kjlu+1O3L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $299.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":299.99,"high":299.99},
@@ -120,9 +120,9 @@ const PRODUCTS = [
     brand: "FYC",
     category: "Folding Senior Walker With Detachable Long Armrests",
     badge: "Best-Value FYC Senior Walker",
-    amazonUrl: "https://www.amazon.com/s?k=FYC%20Walking%20Treadmill%20With%20Extended%20Handrails%202.5%20HP+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DRRSG659?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/411MbpLu-wL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $287.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":287.99,"high":287.99},
@@ -147,9 +147,9 @@ const PRODUCTS = [
     brand: "FYC",
     category: "The Cheapest FYC: Compact Folding Walker",
     badge: "Cheapest FYC",
-    amazonUrl: "https://www.amazon.com/s?k=FYC%20Foldable%20Treadmill%20With%20Handles%203%20HP+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DRRC6HR6?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41MMXwYKZ9L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $239.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":239.99,"high":239.99},
@@ -174,9 +174,9 @@ const PRODUCTS = [
     brand: "FYC",
     category: "Low-Profile Senior Walker With 12 Programs",
     badge: "Senior Walker, Fewer Figures",
-    amazonUrl: "https://www.amazon.com/s?k=FYC%20Walking%20Treadmill%20for%20Seniors%20With%20Extended%20Handrails%20and%20Deck+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DRRTBWSW?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41c4K6WO2sL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $399.99 (Amazon, 10 Dec 2026)",
     priceBounds: {"low":399.99,"high":399.99},
@@ -359,6 +359,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         Some links on this page are affiliate links: we may earn a commission at no cost to you. <a href="/editorial-standards/">How we review.</a>
       </p>
 
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#fyc-q23l"><img src="https://m.media-amazon.com/images/I/41edO0RlBdL._SL500_.jpg" alt="FYC Q23L Treadmill for Seniors" width="500" height="500" decoding="async" /></a>
+          <a href="#fyc-auto-incline-folding-treadmill"><img src="https://m.media-amazon.com/images/I/418TetFo5JL._SL500_.jpg" alt="FYC Folding Treadmill With 15-Level Auto Incline" width="500" height="500" decoding="async" /></a>
+          <a href="#fyc-folding-treadmill-330lb"><img src="https://m.media-amazon.com/images/I/41hfTcPzzqL._SL500_.jpg" alt="FYC Folding Treadmill With Incline 330 lb" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>FYC Q23L Treadmill for Seniors · FYC Folding Treadmill With 15-Level Auto Incline · FYC Folding Treadmill With Incline 330 lb</figcaption>
+      </figure>
+
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">
           FYC is not a name most people know before they meet it on Amazon, usually while looking for a
@@ -454,14 +463,14 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             showed “FYC” as its brand in Amazon’s product data. Beyond that, FYC says very little about itself.
             The listings do not name a parent company or a factory, and we could not reach an FYC maker
             website: the obvious addresses we tried on 10 December 2026 did not respond. That puts FYC in the
-            same position as many marketplace treadmill brands: Amazon is the shop window, and the listing
+            same position as many marketplace <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium" data-autolink>treadmill brands</a>: Amazon is the shop window, and the listing
             is the only official description of each machine.
           </p>
           <p>
             What the listings do say is how FYC supports buyers. The senior walkers promise a customer service
             team described as “6*24-hour” on one listing and “online 24/7” on another, and two of them offer a
             two-year guarantee on parts. The cheapest model gives a one-year warranty with free parts
-            replacement. Every FYC we read works with the Fitshow app, which some listings call FYC’s own and which the
+            replacement. Every FYC we read works with the <a href="/best-treadmills-with-fitshow/" class="text-[#0F62FE] font-medium" data-autolink>Fitshow app</a>, which some listings call FYC’s own and which the
             listings describe as offering virtual tracks, outdoor scenes, training courses, calorie logging and
             treadmill control. You do not need the app: every model has buttons and a display.
           </p>
@@ -469,7 +478,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             Several FYC models have more than one Amazon listing, either by colour or with small differences in
             the title. The 330 lb folding treadmill is sold as separate green and orange listings at different
             prices; the 15% walking pad has two listings at the same price; and the 2.5 HP extended-handrail
-            walker has a twin at $319.99 that adds “heart rate monitor” to its title. When you compare FYC
+            walker has a twin at $319.99 that adds “<a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>heart rate monitor</a>” to its title. When you compare FYC
             machines, compare the figures and photos, not the listing title, and buy the cheapest listing of
             the machine you actually want.
           </p>
@@ -716,7 +725,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             The motor and capacity conflicts matter most. A treadmill used near its weight limit works its
             motor, belt and deck harder, so take the lower figure and leave a margin of at least 50 lb; a user
             near 300 lb should look at the Q23L or the auto-incline model, both rated at 400 lb. Motor figures
-            on budget treadmills are usually peak ratings, as FYC’s cheapest listing says outright, and a peak
+            on <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>budget treadmills</a> are usually peak ratings, as FYC’s cheapest listing says outright, and a peak
             figure says little about how a motor copes with an hour at walking speed. Our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> explains why the motor’s warranty term is often a better guide than its horsepower.
           </p>
           <p>
