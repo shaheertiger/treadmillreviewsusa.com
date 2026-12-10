@@ -495,6 +495,12 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Walking Pads With Bluetooth Speakers',
+      blurb: 'The MERACH W60 (about $350) is the best walking pad with a Bluetooth speaker; CHAOKE’s is cheapest at $160 and Rayspace’s $171 pad holds…',
+      url: '/best-walking-pads-with-speakers/',
+    },
+    {
       kicker: 'Walking Pads',
       title: 'Best Walking Pads',
       blurb: 'The walking pads worth buying, ranked on belt, capacity and build rather than the app.',

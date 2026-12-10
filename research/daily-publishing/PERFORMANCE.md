@@ -16,14 +16,21 @@ The daily run writes these six. Each engine's picks come from the page types tha
 
 **Bing (also Yahoo, MSN, Copilot)** (165 visitors, 2026-12-03 to 2026-12-10; top types: health/fitness question 2.50x, roundup: treadmills & pads 1.54x, fix 1.53x, compare 1.43x)
 
-- **PICK** `best-walking-pads-with-speakers`: roundup: treadmills & pads (roundup-queue.md)
-- **PICK** `tempo-treadmill-troubleshooting`: fix (queue.md)
-- **PICK** `lifesmart-60ts-proflex-treadmill`: model review (queue.md)
+- **PICK** `what-does-speed-10-mean-on-a-treadmill`: health/fitness question → parent /treadmill-pace-and-speed-chart/ (FROZEN; Bing "what speed is the 10 on the tread mill", "what pace is a 12 mph on a treadmill")
+- **PICK** `best-walking-pads-with-speakers`: roundup: treadmills & pads (roundup-queue.md) → parent /best-walking-pads/
+- **PICK** `borgusi-treadmills`: brand (roundup-queue.md) → parent /best-incline-treadmills/ (FROZEN; 439 Bing imp/28d)
+- SKIP `how-to-calculate-treadmill-incline`: covered by /treadmill-incline-chart/#formulas
+- SKIP `tempo-treadmill-troubleshooting`: no Tempo manual fetchable (skipped 9 Dec)
+- SKIP `lifesmart-60ts-proflex-treadmill`: unverifiable (Costco-only; skipped 8 Dec)
 
 **DuckDuckGo** (325 visitors, 2026-12-03 to 2026-12-10; top types: brand 1.77x, guide/question 1.59x, roundup: treadmills & pads 1.47x, model review 1.16x)
 
-- **PICK** `fyc-treadmills`: brand (roundup-queue.md)
-- **PICK** `how-much-does-a-famistar-treadmill-cost`: cost/price (queue.md)
+- **PICK** `what-is-a-walking-machine`: guide/question → parent /best-walking-treadmills/ (FROZEN; 16 DDG visitors; "read more about walking machine" 96 imp pos 3)
+- **PICK** `spring-vs-bungee-rebounders`: compare → parent /best-rebounders/ (9 DDG visitors; "best rebounder with springs", "worst mini rebounder?")
+- **PICK** `fyc-treadmills`: brand (roundup-queue.md) → parent /best-walking-pads/
+- SKIP `how-much-does-a-famistar-treadmill-cost`: parent covers prices (skipped 7 Dec)
+
+Also today: CTR fix on /livestrong-ls10-0t-treadmill/ ("livestrong treadmill ls10.0t" 1693 imp, pos 3, 0 clicks); expanded riser /best-foot-pods-for-treadmill/ (0 → 6 search visitors; +~1,440 words, calibration-by-watch section and table).
 
 ### Queue order (for reference)
 

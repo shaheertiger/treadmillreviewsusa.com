@@ -542,6 +542,12 @@ export default {
   relatedHeading: 'Related Guides for Heavier Users and Runners',
   related: [
     {
+      kicker: 'Review',
+      title: 'BORGUSI Treadmill Reviews',
+      blurb: 'BORGUSI listed 9 folding incline treadmills on Amazon on 10 Dec 2026, $389.99 to $849.99, rated 300 to 400 lb.',
+      url: '/borgusi-treadmills/',
+    },
+    {
       kicker: 'Heavy users',
       title: 'Best Treadmills for Heavy People',
       blurb: 'Machines chosen for heavier walkers and joggers, beyond the weight-capacity number.',

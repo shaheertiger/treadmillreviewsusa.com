@@ -588,6 +588,12 @@ export default {
   relatedHeading: 'Related Home Gym Guides',
   related: [
     {
+      kicker: 'Compare',
+      title: 'Spring vs Bungee Rebounders: Bounce, Noise, Parts and Price',
+      blurb: 'Spring vs bungee rebounders: bungees sink deeper and run quieter but cords wear out (bellicon: 1.5-2 years); springs are firmer and…',
+      url: '/spring-vs-bungee-rebounders/',
+    },
+    {
       kicker: 'Picks',
       title: 'Best Rebounders for Seniors',
       blurb: 'The JumpSport 39" Premium is the best rebounder for seniors: arched legs, a 30-40 in.',

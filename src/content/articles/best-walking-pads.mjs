@@ -561,6 +561,18 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Review',
+      title: 'FYC Treadmill Reviews',
+      blurb: 'FYC sells 7 treadmills on Amazon from $239.99 to $579.99 (10 Dec 2026): long-handrail walkers for seniors, two folding incline models…',
+      url: '/fyc-treadmills/',
+    },
+    {
+      kicker: 'Picks',
+      title: 'Best Walking Pads With Bluetooth Speakers',
+      blurb: 'The MERACH W60 (about $350) is the best walking pad with a Bluetooth speaker; CHAOKE’s is cheapest at $160 and Rayspace’s $171 pad holds…',
+      url: '/best-walking-pads-with-speakers/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Walking Pad Buying Guide',
       blurb: 'How to judge any pad: belt length, motor ratings, weight limits and warranty.',

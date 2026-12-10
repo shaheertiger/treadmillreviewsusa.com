@@ -452,6 +452,12 @@ export default {
   relatedHeading: 'Related Training Guides',
   related: [
     {
+      kicker: 'Training',
+      title: 'What Does Speed 10 Mean on a Treadmill?',
+      blurb: 'Speed 10 on a US treadmill is 10 mph, a 6:00 mile.',
+      url: '/what-does-speed-10-mean-on-a-treadmill/',
+    },
+    {
       kicker: 'Reference',
       title: 'Treadmill Pace & Speed Chart',
       blurb: 'Every speed from walking to sprinting, in mph, pace and km/h, plus incline equivalents.',

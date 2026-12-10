@@ -384,6 +384,12 @@ export default {
   relatedHeading: 'Related Brand &amp; Buying Guides',
   related: [
     {
+      kicker: 'Review',
+      title: 'FYC Treadmill Reviews',
+      blurb: 'FYC sells 7 treadmills on Amazon from $239.99 to $579.99 (10 Dec 2026): long-handrail walkers for seniors, two folding incline models…',
+      url: '/fyc-treadmills/',
+    },
+    {
       kicker: 'Cost',
       title: 'How Much Does a UMAY Treadmill Cost?',
       blurb: 'A UMAY treadmill costs $129.49 to $499.99 on Amazon and $159.99 to $599.99 on UMAY’s store (7 Dec 2026); most models sell for about $240…',

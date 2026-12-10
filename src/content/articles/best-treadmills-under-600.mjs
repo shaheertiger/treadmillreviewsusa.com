@@ -534,6 +534,12 @@ export default {
   relatedHeading: 'Related Budget Treadmill Guides',
   related: [
     {
+      kicker: 'Review',
+      title: 'BORGUSI Treadmill Reviews',
+      blurb: 'BORGUSI listed 9 folding incline treadmills on Amazon on 10 Dec 2026, $389.99 to $849.99, rated 300 to 400 lb.',
+      url: '/borgusi-treadmills/',
+    },
+    {
       kicker: 'Under $500',
       title: 'Best Treadmills Under $500',
       blurb: 'What this budget actually buys, and why a walking pad is often the better product below it.',

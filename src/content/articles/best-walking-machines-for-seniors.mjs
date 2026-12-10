@@ -772,6 +772,12 @@ export default {
   relatedHeading: 'Related Senior Fitness Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'What Is a Walking Machine?',
+      blurb: 'A walking machine is usually a walking treadmill or walking pad (about $76-$800 on Amazon); the name also covers manual treadmills,…',
+      url: '/what-is-a-walking-machine/',
+    },
+    {
       kicker: 'Treadmills',
       title: 'Best Treadmills for Seniors',
       blurb: 'Full-size treadmills chosen for rails, legible consoles and stable frames.',

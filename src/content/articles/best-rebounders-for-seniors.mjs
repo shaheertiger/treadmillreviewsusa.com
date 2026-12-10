@@ -691,6 +691,12 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Compare',
+      title: 'Spring vs Bungee Rebounders: Bounce, Noise, Parts and Price',
+      blurb: 'Spring vs bungee rebounders: bungees sink deeper and run quieter but cords wear out (bellicon: 1.5-2 years); springs are firmer and…',
+      url: '/spring-vs-bungee-rebounders/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Rebounders',
       blurb: 'Six rebounders for every user, bungee vs springs, and the recalls.',
