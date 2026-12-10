@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Foot Pods for Treadmill',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 10, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-12-10',
   socialProof: '1.7k',
   h1: ['Best Foot Pods', 'for Treadmill Running'],
   standfirst:
@@ -272,6 +272,161 @@ export default {
           </p>`,
     },
     {
+      id: 'calibrate-by-watch',
+      heading: 'How to Calibrate a Foot Pod on Garmin, COROS, Polar and Suunto Watches',
+      html: `          <p>
+            <strong>On most watches you calibrate a foot pod by entering a calibration factor or a
+            known distance in the watch's sensor settings, and the watch then scales every pace and
+            distance figure the pod sends.</strong> The menus differ by brand, so the steps below come
+            from each maker's own manual or help centre, read on 10 December 2026. Menu names vary by
+            model and firmware, so check your own watch's manual if a label does not match.
+          </p>
+          <p>
+            One step comes before all of them. Decide what you are calibrating against. A measured
+            track or a treadmill whose belt you have actually checked is a reference; an unchecked
+            console is not. Our
+            <a href="/treadmill-calibration/" class="text-[#0F62FE] font-medium">treadmill calibration guide</a>
+            shows how to time the belt with a mark and a stopwatch before you touch the watch.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Working out the factor</h3>
+          <p>
+            Stryd's help centre gives the arithmetic that most watches use. Divide the true distance
+            by the distance the pod reported. Garmin and COROS watches express the result as a number
+            around 100, so you multiply by 100; the Stryd phone app and Stryd's Apple Watch app use a
+            number around 1. Stryd's own example: 10,000 metres actually run against 9,980 metres
+            reported gives a factor of 100.2 on Garmin or COROS and 1.002 in the Stryd apps. Stryd
+            also says to set the factor to the default (100, or 1.000) and turn GPS off while you run
+            the test, so that the watch is not blending in a satellite estimate.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Garmin</h3>
+          <p>
+            Garmin's manuals describe a foot pod as self-calibrating after a few outdoor GPS runs;
+            the Forerunner 745 manual suggests waiting five minutes outside with a clear view of the
+            sky, then running on a track for ten minutes without stopping and saving the run. If you already know your factor, you set it by hand:
+          </p>
+          <ol>
+            <li>Pair the pod with the watch first.</li>
+            <li>From the watch face, open the settings menu and select <strong>Settings &gt; Sensors &amp; Accessories</strong>.</li>
+            <li>Select your foot pod, then <strong>Cal. Factor &gt; Set Value</strong>.</li>
+            <li>Increase the factor if your distance reads too low; decrease it if it reads too high.</li>
+          </ol>
+          <p>
+            For a Stryd, Stryd's path on Garmin is <strong>Settings &gt; Sensors and Accessories &gt;
+            FP</strong> (followed by the pod's number). Confirm that speed and distance are set to come
+            from the Stryd, then scroll to the calibration factor and enter your value.
+          </p>
+          <p>
+            Garmin's HRM 600 and HRM-Fit work differently, because there is no pod to set a factor
+            on. Garmin's watch manuals instead describe a treadmill distance calibration: start a
+            treadmill activity, run at least 2.4 km (1.5 miles), stop the timer, then select
+            <strong>Save</strong> the first time (the watch prompts you to calibrate) or
+            <strong>Calibrate &amp; Save &gt; Yes</strong> after that, and enter the distance shown on
+            the treadmill. Garmin adds that if you use different treadmills you should calibrate each
+            one, or calibrate after each run. That method copies whatever the console says, which is
+            why a belt check comes first.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">COROS</h3>
+          <p>
+            The COROS POD 2 needs nothing from you: COROS says it calibrates itself by measuring your
+            stride. A Stryd on a COROS watch does take a manual factor. Stryd's path is
+            <strong>System &gt; Accessories &gt; Added List &gt; Stryd</strong>; check the Distance
+            Setting there, then select <strong>Calibration Factor</strong> and enter a number on the
+            same 100-based scale as Garmin.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Polar</h3>
+          <p>
+            Polar's support article covers its own stride sensor on the Grit X, Pacer, Vantage and
+            Street X families, and it describes three routes, all from the running sport profile:
+          </p>
+          <ul>
+            <li><strong>Automatic:</strong> the watch calibrates in the background using GPS. It
+            starts after 100 metres and uses a 500-metre stretch that needs at least six satellites,
+            a speed of at least 7 km/h with no walking or stopping, and less than 30 metres of climb
+            or descent. Polar says the watch does not tell you when it has happened.</li>
+            <li><strong>By running a known distance:</strong> press LIGHT for the Quick menu, choose
+            <strong>Calibrate stride sensor &gt; Calibrate by running</strong>, run a known distance
+            of more than 400 metres, press OK to take a lap, then enter the distance you ran.</li>
+            <li><strong>By typing a factor:</strong> Quick menu, <strong>Calibrate stride sensor &gt;
+            Calibration factor</strong>, enter the value and press OK.</li>
+          </ul>
+          <p>
+            For treadmill running Polar adds a fourth method. In Polar Flow, set the Treadmill
+            running profile's GPS to High accuracy and sync; then do two outdoor runs in that
+            treadmill profile, each at least 500 metres at a steady 7 km/h or faster on flat ground,
+            and save them; then turn GPS off in that profile again and sync. The treadmill profile
+            keeps the calibration it learned outside. Polar's article names only its own sensor, and
+            Stryd's guide gives no Polar menu path, so if you pair a Stryd with a Polar watch, check
+            Stryd's Polar help pages for your model.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Suunto</h3>
+          <p>
+            The Suunto Race user guide says the watch calibrates a foot pod automatically with GPS
+            as soon as you pair it, and recommends leaving it that way. For the first calibration,
+            choose a sport mode that uses the pod, set GPS accuracy to Best, and run at your normal
+            average pace on level ground for at least 15 minutes, then stop the recording; the
+            calibration is ready next time. The watch recalibrates whenever GPS speed is available,
+            and you can switch automatic calibration off in the pod's settings under
+            <strong>Connectivity &gt; Paired devices</strong>. The guide we read describes no
+            manual factor, so a treadmill-only Suunto runner should do that first calibration run
+            outdoors.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Watch</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Automatic calibration</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Manual route</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th>
+            </tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin + foot pod</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, after outdoor GPS runs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cal. Factor &gt; Set Value (around 100)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin manuals, Stryd help</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin + HRM 600 or HRM-Fit</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Through the watch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Calibrate &amp; Save after 2.4 km or more</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin manuals</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS + POD 2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, from your stride</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None needed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS + Stryd</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Accessories &gt; Stryd &gt; Calibration Factor (around 100)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd help</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Polar (Grit X, Pacer, Vantage, Street X)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, GPS, 500 m stretch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Calibrate by running (400 m+) or type a factor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Polar support</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Suunto Race</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, GPS, on by default</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None described; 15-minute first run outdoors</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Suunto Race user guide</td></tr>
+            </tbody>
+          </table></div>`,
+    },
+    {
+      id: 'pod-vs-treadmill',
+      heading: 'Why the Pod and the Treadmill Disagree, and Which to Believe',
+      html: `          <p>
+            <strong>A small, steady gap between a foot pod and the treadmill console is normal, and
+            it is not always the pod that is wrong.</strong> Stryd's treadmill help page separates
+            three different speeds that runners tend to treat as one:
+          </p>
+          <ul>
+            <li><strong>The console speed</strong> is what the treadmill is trying to run the belt
+            at. Stryd puts it bluntly: the treadmill is not a constant, accurate or consistent pace
+            machine, and a worn motor or poor motor control means the belt may not run at the speed
+            on the display.</li>
+            <li><strong>The real belt speed</strong> is closer to your speed but still moves around.
+            Stryd explains that the belt slows briefly each time a foot lands and loads the motor,
+            then speeds up again while you are in the air, and the treadmill counts that recovery
+            even though you never run on it.</li>
+            <li><strong>Your actual running speed</strong> is what a foot pod tries to measure,
+            and Stryd argues its pod is the better guide to it.</li>
+          </ul>
+          <p>
+            Stryd is the maker, so weigh that accordingly, but the point about consoles matches our
+            <a href="/is-my-treadmill-speed-accurate/" class="text-[#0F62FE] font-medium">treadmill speed accuracy guide</a>.
+            Stryd gives runners four choices when the numbers differ. Its recommendation
+            is to trust the pod. The second is to verify it outside on a measured track, since Stryd
+            says the pod keeps the same accuracy indoors and out. The third is to set a factor so
+            the pod matches the console, which Stryd says will almost certainly make the pod less
+            accurate on the treadmill and must be undone before your next outdoor run. The last is
+            an indoor test, which Stryd calls fairly difficult.
+          </p>
+          <p>
+            Our practical reading: if you only ever run on one home treadmill and want the watch and
+            the console to agree for logging, matching them is a reasonable personal choice, as long
+            as you know you are copying the console. If you also run outdoors or race, leave the pod
+            alone, check the belt, and treat the console dial as an effort setting rather than a pace
+            you must hit. Either way, record in the watch's treadmill or indoor mode, which Stryd
+            notes keeps GPS off for the run file.
+          </p>`,
+    },
+    {
       id: 'battery',
       heading: 'Batteries, Charging and Living With a Sensor',
       html: `          <p>
@@ -520,6 +675,10 @@ export default {
     {
       q: 'Do I need to calibrate a foot pod on a treadmill?',
       a: `It depends on the pod. Stryd says its pod is accurate out of the box and most users need no calibration factor, and COROS says the POD 2 calibrates itself. Zwift still recommends calibrating any footpod before use. Whatever you do, check the treadmill's real belt speed first, because calibrating to a console that reads fast copies its error.`,
+    },
+    {
+      q: 'How do I calibrate a Stryd foot pod on a Garmin watch?',
+      a: `Stryd says most runners should leave the factor alone, because the pod is accurate out of the box. If you do calibrate, divide the true distance by the distance Stryd reported and multiply by 100 (10,000 m against 9,980 m gives 100.2), then enter it under Settings, Sensors and Accessories, the Stryd's FP entry, Calibration factor. Run the test against a measured track or a checked belt, never an unchecked console.`,
     },
     {
       q: 'Can I use a foot pod with an Apple Watch?',
