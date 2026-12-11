@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "Gorilla",
     category: "Best Resistance Band Bar Kit Overall",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=Gorilla%20Bow%20Original%20All-in-One%20Home%20Gym%20System%20(Heavy%20Bundle)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B07KY5J7WM?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41xY6IFyBSL._SL500_.jpg","width":496,"height":500},
     reviewUrl: null,
     priceRange: "About $230 (Amazon, 11 Dec 2026)",
     priceBounds: {"low":230,"high":230},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "Synergee",
     category: "Best Budget Resistance Bow",
     badge: "Best Budget",
-    amazonUrl: "https://www.amazon.com/s?k=Synergee%20Resistance%20Bow+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B086R2CG48?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41OePZzdLKL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $55 (Amazon, 11 Dec 2026)",
     priceBounds: {"low":55,"high":55},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "Gorilla",
     category: "Best Resistance Band Bar for Travel",
     badge: "Best for Travel",
-    amazonUrl: "https://www.amazon.com/s?k=Gorilla%20Bow%20Travel%20All-in-One%20Portable%20Home%20Gym%20System+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B08Z2XNQPD?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41wjHms3ytL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $250 (Amazon, 11 Dec 2026)",
     priceBounds: {"low":250,"high":250},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "Gorilla",
     category: "Best Lightweight Resistance Bow",
     badge: "Lightest Bow",
-    amazonUrl: "https://www.amazon.com/s?k=Gorilla%20Bow%20Lite%20All-in-One%20Home%20Gym%20System%20(Base%20Bundle)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0829DGFYJ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41OWwbz8XuL._SL500_.jpg","width":497,"height":500},
     reviewUrl: null,
     priceRange: "About $100 (Amazon, 11 Dec 2026)",
     priceBounds: {"low":100,"high":100},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "Tribe",
     category: "Closest Amazon Match to GymProLuxe",
     badge: "Closest to GymProLuxe",
-    amazonUrl: "https://www.amazon.com/s?k=Tribe%20Lifting%20Tube%20Resistance%20Bands%20Set%20with%20Handles%20%26%20Bar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DXL5BHWL?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/51fMUImChlL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $60 (Amazon, 11 Dec 2026)",
     priceBounds: {"low":60,"high":60},
@@ -148,9 +148,9 @@ const PRODUCTS = [
     brand: "HPYGN",
     category: "Best Heavy Tube Bar Kit",
     badge: "Heaviest Tubes",
-    amazonUrl: "https://www.amazon.com/s?k=HPYGN%20Pilates%20Equipment%20with%20Squat%20Bar%2C%20330%20lb%20Heavy%20Duty%20Resistance%20Bands+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DRRY5NTV?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/51Frf99X95L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $68 (Amazon, 11 Dec 2026)",
     priceBounds: {"low":68,"high":68},
@@ -175,9 +175,9 @@ const PRODUCTS = [
     brand: "DASKING",
     category: "Highest-Rated Band Bar",
     badge: "Highest Bar Rating",
-    amazonUrl: "https://www.amazon.com/s?k=DASKING%20500LB%20Resistance%20Band%20Bar%20Set%20with%204%20Stackable%20Bands+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B092MKCD7S?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/51FFUJ+T5rL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $64 (Amazon, 11 Dec 2026)",
     priceBounds: {"low":64,"high":64},
@@ -362,6 +362,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <p class="ed-disclosure">
         We may earn a commission when you buy through the links below. It costs you nothing and never decides a ranking. <a href="/editorial-standards/">How we review.</a>
       </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#gorilla-bow-original-heavy"><img src="https://m.media-amazon.com/images/I/41xY6IFyBSL._SL500_.jpg" alt="Gorilla Bow Original All-in-One Home Gym System (Heavy Bundle)" width="496" height="500" decoding="async" /></a>
+          <a href="#synergee-resistance-bow"><img src="https://m.media-amazon.com/images/I/41OePZzdLKL._SL500_.jpg" alt="Synergee Resistance Bow" width="500" height="500" decoding="async" /></a>
+          <a href="#gorilla-bow-travel"><img src="https://m.media-amazon.com/images/I/41wjHms3ytL._SL500_.jpg" alt="Gorilla Bow Travel All-in-One Portable Home Gym System" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>Gorilla Bow Original All-in-One Home Gym System (Heavy Bundle) · Synergee Resistance Bow · Gorilla Bow Travel All-in-One Portable Home Gym System</figcaption>
+      </figure>
 
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">
@@ -797,7 +806,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
           <h3 class="text-xl font-black text-gray-900 mt-8 mb-3">A band "leg press"</h3>
           <p>
-            A machine leg press is not possible with a bar, but a lying version is: lie on your back, put the band or a
+            A machine <a href="/best-leg-press-machines/" class="text-[#0F62FE] font-medium" data-autolink>leg press</a> is not possible with a bar, but a lying version is: lie on your back, put the band or a
             foot strap round the soles of your feet, hold the bar or handles at your chest and press your feet away. The
             straight-bar kits with foot straps (Tribe Lifting and HPYGN) suit this best. It loads the same muscles as a
             leg press, at the low resistance a single or double band gives.

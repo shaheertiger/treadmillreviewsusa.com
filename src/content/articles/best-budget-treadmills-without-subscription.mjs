@@ -41,10 +41,10 @@ export default {
           </p>
           <ul>
             <li><strong>Best overall:</strong> <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium">Horizon T202</a>, $835.08, the longest deck and highest top speed here with the strongest frame and motor warranty.</li>
-            <li><strong>Best value for a 60-inch deck:</strong> Schwinn SFT4.3, $768.65, the same 20 by 60-inch deck, 12 mph, 12% and 325 lb, with a 10-year frame and motor warranty and a maker page that says "zero subscriptions required".</li>
-            <li><strong>Most explicit "no monthly subscription":</strong> SOLE F50, $999.99, 12 programs, a 2.0 HP brushless motor and a free SOLE+ app; SOLE's page prints "No Monthly Subscription" next to the price.</li>
+            <li><strong>Best value for a 60-inch deck:</strong> <a href="/schwinn-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Schwinn SFT4.3</a>, $768.65, the same 20 by 60-inch deck, 12 mph, 12% and 325 lb, with a 10-year frame and motor warranty and a maker page that says "zero subscriptions required".</li>
+            <li><strong>Most explicit "no monthly subscription":</strong> SOLE F50, $999.99, 12 programs, a 2.0 HP <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a> and a free SOLE+ app; SOLE's page prints "No Monthly Subscription" next to the price.</li>
             <li><strong>Best for walkers under $750:</strong> <a href="/horizon-t101-treadmill/" class="text-[#0F62FE] font-medium">Horizon T101 Connect</a>, $739.99, 20 by 55 inches, 10 mph, 300 lb and the same lifetime frame and motor cover.</li>
-            <li><strong>Cheapest, most programs:</strong> XTERRA TRX1400, $542.00, with 24 preset programs and a heart rate program on the console and an app XTERRA calls "free for life".</li>
+            <li><strong>Cheapest, most programs:</strong> <a href="/xterra-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>XTERRA</a> TRX1400, $542.00, with 24 preset programs and a heart rate program on the console and an app XTERRA calls "free for life".</li>
           </ul>
           <p>
             This page is the budget answer to our main guide to the
@@ -300,7 +300,7 @@ export default {
             are both free to use, and there is no paid tier to upsell. This is the cleanest answer to "treadmills
             that do not require a monthly subscription". Our page on
             <a href="/does-sole-treadmill-require-a-subscription/" class="text-[#0F62FE] font-medium">whether a Sole treadmill requires a subscription</a>
-            covers the whole SOLE range.</li>
+            covers the whole <a href="/best-sole-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>SOLE range</a>.</li>
             <li><strong>"Free app" or "free for life".</strong> Horizon (atZone), XTERRA (XF Connect, tied to your
             serial number) and Sunny (SunnyFit) all describe a free app. Free means free to download and use for
             what the maker describes; it does not promise that every feature is free forever, so read the app's own

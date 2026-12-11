@@ -386,7 +386,7 @@ export default {
             covers the general checks.
           </p>
           <p>
-            One thing the manual does cover is related: its E15 code (&ldquo;servo motor failure&rdquo;) leaves the treadmill
+            One thing the manual does cover is related: its E15 code (&ldquo;servo <a href="/how-long-do-treadmill-motors-last/" class="text-[#0F62FE] font-medium" data-autolink>motor failure</a>&rdquo;) leaves the treadmill
             running but disables both incline and folding, which the manual puts down to incorrect positioning. If the console shows
             E15, the manual gives a recalibration routine, set out in the error-code table below. It does not say that E15
             causes the rear to lift, so treat it as a separate check, not a diagnosis.

@@ -126,7 +126,7 @@ export default {
             One more point from the ProForm manual worth knowing before you start: it says never to remove
             the motor hood unless an authorised service representative tells you to, and that servicing
             beyond the procedures in the manual should be done by an authorised technician. Several causes
-            below live under that hood. On a ProForm or NordicTrack, the owner&rsquo;s part of the job is the
+            below live under that hood. On a <a href="/nordictrack-vs-proform/" class="text-[#0F62FE] font-medium" data-autolink>ProForm or NordicTrack</a>, the owner&rsquo;s part of the job is the
             checks you can do from the outside; the sensor and board are support&rsquo;s.
           </p>`,
     },
@@ -566,7 +566,7 @@ export default {
           </p>
           <ul>
             <li>ProForm user&rsquo;s manual, model PFTL16925.1 (iFIT touchscreen), PDF hosted by Lowe&rsquo;s.</li>
-            <li>ProForm user&rsquo;s manual, model PFTL59721.0 (LCD console), PDF hosted by Costco.</li>
+            <li>ProForm user&rsquo;s manual, model PFTL59721.0 (LCD console), PDF hosted by <a href="/buying-a-treadmill-at-costco/" class="text-[#0F62FE] font-medium" data-autolink>Costco</a>.</li>
             <li>ProForm user&rsquo;s manual, model PFTL30012.0, PDF in the Internet Archive.</li>
             <li>Sole F80 owner&rsquo;s manual, 2026 version, PDF on soletreadmills.com.</li>
           </ul>

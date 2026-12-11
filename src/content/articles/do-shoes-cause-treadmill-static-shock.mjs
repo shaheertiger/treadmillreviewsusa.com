@@ -45,7 +45,7 @@ export default {
             <li><strong>What the shoes do:</strong> the ESD Association describes charge building
             "as shoe soles contact and then separate from the floor surface". A belt does that to
             your soles continuously.</li>
-            <li><strong>What makes a pair worse:</strong> Landice says worn-down shoes
+            <li><strong>What makes a pair worse:</strong> <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Landice</a> says worn-down shoes
             "dramatically increase the chance of static buildup", and Johnson Health Tech lists
             trying a different pair of shoes among its static fixes.</li>
             <li><strong>What matters more:</strong> humidity. The ESD Association's own figures
@@ -218,7 +218,7 @@ export default {
       html: `          <p>
             The trick of pulling cotton socks over your shoes turns up as advice for icy pavements
             and, now and then, for static. On a treadmill it is a bad idea for a simple reason:
-            socks on a moving belt slip. The JLL T350 treadmill manual is typical of the safety
+            socks on a moving <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium" data-autolink>belt slip</a>. The JLL T350 treadmill manual is typical of the safety
             pages in treadmill manuals: "Use sports clothes and gym shoes," and "DO NOT use with
             bare feet." A sock over a shoe gives you the grip of a sock with the bulk of a shoe.
           </p>
@@ -319,7 +319,7 @@ export default {
       navLabel: 'Rubber mats',
       html: `          <p>
             One of the most common follow-up questions is why shocks continue after buying a rubber
-            treadmill mat. The mat does a real job, just not the shoe job. Landice says a treadmill
+            <a href="/do-you-need-a-treadmill-mat/" class="text-[#0F62FE] font-medium" data-autolink>treadmill mat</a>. The mat does a real job, just not the shoe job. Landice says a treadmill
             on carpet is "far more prone to static build up" and recommends a rubber mat underneath
             to reduce it. Johnson Health Tech gives the same advice for carpet-borne static. Both
             are about separating the machine from the carpet.
@@ -422,7 +422,7 @@ export default {
             that behaves like current. SOLE lists the signs that point to an internal electrical
             problem instead: shocks "even when standing still on the belt", a shock that "feels
             continuous rather than like a single zap", circuit breakers that trip repeatedly when
-            the treadmill runs, and a burning smell or scorch marks near the motor or console. Its
+            the treadmill runs, and a <a href="/treadmill-burning-smell/" class="text-[#0F62FE] font-medium" data-autolink>burning smell</a> or scorch marks near the motor or console. Its
             instruction for any of those is to unplug the treadmill and stop using it.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">

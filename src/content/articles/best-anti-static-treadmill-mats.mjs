@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-09',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '1.2k',
   h1: ['Best Anti-Static', 'Treadmill Mats'],
   standfirst:

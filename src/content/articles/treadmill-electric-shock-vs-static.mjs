@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Safety',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-07',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '1.1k',
   h1: ['Treadmill Electric Shock', 'or Just Static?'],
   standfirst:

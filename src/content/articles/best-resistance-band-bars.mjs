@@ -349,7 +349,7 @@ export default {
           </p>
           <h3 class="text-xl font-black text-gray-900 mt-8 mb-3">A band "leg press"</h3>
           <p>
-            A machine leg press is not possible with a bar, but a lying version is: lie on your back, put the band or a
+            A machine <a href="/best-leg-press-machines/" class="text-[#0F62FE] font-medium" data-autolink>leg press</a> is not possible with a bar, but a lying version is: lie on your back, put the band or a
             foot strap round the soles of your feet, hold the bar or handles at your chest and press your feet away. The
             straight-bar kits with foot straps (Tribe Lifting and HPYGN) suit this best. It loads the same muscles as a
             leg press, at the low resistance a single or double band gives.

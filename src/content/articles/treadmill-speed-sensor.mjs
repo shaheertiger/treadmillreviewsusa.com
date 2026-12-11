@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-08',
-  modified: '2026-12-08',
+  modified: '2026-12-11',
   socialProof: '1.8k',
   h1: ['Treadmill Speed Sensor', 'Not Working? Symptoms, Tests and Fixes'],
   standfirst:

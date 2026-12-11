@@ -343,7 +343,7 @@ export default {
           </table></div>
           <p>
             <strong>On these figures the 20% model is the better buy.</strong> For $60 more it adds eight points
-            of incline in finer steps, 50 lb of capacity, half a horsepower and a brushless motor, plus the light
+            of incline in finer steps, 50 lb of capacity, half a horsepower and a <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a>, plus the light
             strip and the presence detection that stops the belt when you step away. The 12% model makes sense
             only if Amazon’s price gap widens, or if you specifically want the heavier, 86 lb platform its listing
             describes and never walk steeper than 12%.
@@ -406,7 +406,7 @@ export default {
           </p>
           <p>
             Both have a 4 mph ceiling, which is plenty for walking at a desk, where most people settle between
-            1.5 and 3 mph, but rules out brisk walking intervals above 4 mph. Our guide to
+            1.5 and 3 mph, but rules out brisk <a href="/treadmill-walking-workouts/" class="text-[#0F62FE] font-medium" data-autolink>walking intervals</a> above 4 mph. Our guide to
             <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a>
             covers typical desk and fitness speeds.
           </p>`,

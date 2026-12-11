@@ -167,7 +167,7 @@ export default {
           <p>
             Every KASSADIN listing opens with the same line: “A higher investment in your health deserves an
             unwavering foundation. Built with commercial-grade materials”. That is marketing copy, not a
-            specification. Commercial treadmills are rated for hours of daily use in gyms and usually come with
+            specification. <a href="/commercial-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Commercial treadmills</a> are rated for hours of daily use in gyms and usually come with
             long, itemised warranties; a $99 walking pad with no stated warranty term is not in that category,
             whatever its frame is made of.
           </p>`,
@@ -325,7 +325,7 @@ export default {
             If you want a pad that tilts and tells you by how much, our guide to the
             <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with incline</a>
             compares manual risers and powered decks with stated grades. On our cheap pad list, the Superun pad
-            states a 6% incline, the Cybergoing T10 a fixed 7% and the UREVO Strol 2E Pro 12%, all from listings
+            states a 6% incline, the <a href="/cybergoing-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>Cybergoing T10</a> a fixed 7% and the UREVO Strol 2E Pro 12%, all from listings
             that give a figure.
           </p>`,
     },
@@ -414,7 +414,7 @@ export default {
           </p>
           <ul>
             <li><strong>Against the cheapest pads</strong>, such as the AKLUER pad we list at $69.99 (Amazon, 1 Dec 2026) with a stated 36 by 14.57-inch running area, KASSADIN costs more and does not tell you its belt size.</li>
-            <li><strong>Against the UREVO Smart Walking Pad</strong> ($132.99 on Amazon on 11 December 2026), KASSADIN is a little cheaper, but UREVO states a 39.8 by 15-inch belt and a modest 265 lb limit, has its own app and is a much larger brand with its own support.</li>
+            <li><strong>Against the UREVO Smart Walking Pad</strong> ($132.99 on Amazon on 11 December 2026), KASSADIN is a little cheaper, but <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a> states a 39.8 by 15-inch belt and a modest 265 lb limit, has its own app and is a much larger brand with its own support.</li>
             <li><strong>Against the MERACH W50 Lite</strong> on our list at $199.99 (1 Dec 2026), KASSADIN is half the price but offers none of what MERACH gives: a stated powered incline, a published continuous motor rating and a two-year warranty from the maker.</li>
           </ul>
           <p>

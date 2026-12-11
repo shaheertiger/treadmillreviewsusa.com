@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'GymProLuxe Review',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Product Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-16',
-  modified: '2026-11-28',
+  modified: '2026-12-11',
   socialProof: '1.7k',
   h1: ["GymProLuxe Review:", "Is It Legit, and Is It Any Good?"],
   standfirst:
@@ -157,6 +157,11 @@ export default {
             not establish exactly which parts of the app the purchase unlocks, so ask before you buy
             if the app is part of why you want the kit — and check the current price of any
             subscription rather than relying on a figure from an advert.
+          </p>
+          <p>
+            If you would rather buy a bar-and-band kit through Amazon, our guide to the
+            <a href="/best-resistance-band-bars/" class="text-[#0F62FE] font-medium">best resistance band bars</a>
+            compares seven alternatives, including the Gorilla Bow.
           </p>`,
     },
     {
