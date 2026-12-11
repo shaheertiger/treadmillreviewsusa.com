@@ -372,8 +372,8 @@ export default {
             covers symptoms, the safe inspection and replacement, and its rule is the right one here: a belt that
             surges is not a fault to live with. Remember that on a ProForm or NordicTrack, reaching the sensor means
             removing the motor hood, which the manual reserves for when an authorised service representative tells
-            you to. Many owners describe the symptom to Member Care, who can then talk them through the check or
-            send a part.
+            you to. Describe the symptom to Member Care first and let them decide whether you or a technician
+            should open it.
           </p>`,
     },
     {
@@ -475,12 +475,6 @@ export default {
             fault. Pull the key, unplug the treadmill and leave it unplugged. Do not try to diagnose it by plugging in
             and watching. Contact the maker with the model and serial number and a description of what happened.
             Keep children and pets away from it, and keep the key somewhere separate, until it has been repaired.
-          </p>
-          <p>
-            <strong>The belt drifts when you stand on a stopped treadmill.</strong> On some folding treadmills, the
-            belt can creep a little under your weight when the motor is off, especially with the deck inclined. That
-            is the belt moving under you, not the motor running; it is still a reason to step on and off from the
-            side rails with the belt stopped.
           </p>`,
     },
     {

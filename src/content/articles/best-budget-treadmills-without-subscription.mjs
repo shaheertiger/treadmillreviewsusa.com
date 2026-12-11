@@ -309,7 +309,7 @@ export default {
             listing and the Schwinn SFT4.3 page, refers to third-party services such as JRNY, Peloton and Zwift. It
             means the treadmill can talk to those apps, not that it needs them.</li>
             <li><strong>"Subscription required" for one feature.</strong> Watch for listings that attach a
-            subscription to a single feature. Schwinn's older 810, for example, says its global routes need an
+            subscription to a single feature. Schwinn's 810 listing, for example, says its global routes need an
             "Explore the World subscription". The treadmill still works; that one feature does not. It is why the
             SFT4.3, whose maker page promises zero subscriptions, is the Schwinn on this list.</li>
           </ul>
@@ -540,7 +540,7 @@ export default {
         'The most console programs here: 24 presets, a heart rate program and manual',
         'XF Connect app "free for life with your serial number", per XTERRA',
         'Bluetooth FTMS for apps such as Zwift and Kinomap, per XTERRA',
-        'The lowest price and lightest frame here, at 123.5 lb',
+        'The lowest price and the lightest stated machine weight here, 123.5 lb',
       ],
       cons: [
         '90 days on parts and labor, the shortest cover on the page',

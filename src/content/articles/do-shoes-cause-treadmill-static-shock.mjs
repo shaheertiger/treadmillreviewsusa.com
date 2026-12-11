@@ -375,9 +375,9 @@ export default {
             carpet, put a rubber mat under the machine.</li>
           </ol>
           <p>
-            Notice what is not on the list: buying special shoes. Static-dissipative safety
-            footwear exists for workplaces, but it is designed to be used with grounded floors, and
-            it is not built as running or walking shoes. G&amp;G Fitness mentions static dissipating
+            Notice what is not on the list: buying special shoes. ESD footwear exists for
+            workplaces, but the ESD Association describes it as one half of a flooring/footwear
+            system, designed to work with grounded floors, not with a treadmill belt. G&amp;G Fitness mentions static dissipating
             shoes "that have enough shock absorption" as an option, which is the catch: comfort
             and cushioning for treadmill miles come first, and the fixes above work without them.
           </p>`,
@@ -453,9 +453,8 @@ export default {
       heading: 'Choosing Treadmill Shoes With Static in Mind',
       navLabel: 'Choosing shoes',
       html: `          <p>
-            Because every common running and walking sole is an insulator, there is no mainstream
-            trainer that eliminates static, and no shoe brand we found makes that claim for its
-            running shoes. What you can control is condition and consistency.
+            Because the common sole materials are insulators, changing brands or foams is unlikely
+            to eliminate static on its own. What you can control is condition and consistency.
           </p>
           <ul>
             <li><strong>Keep a clean treadmill pair.</strong> The JLL manual asks owners to check
