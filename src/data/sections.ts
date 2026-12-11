@@ -75,6 +75,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-home/',
           },
           {
+            title: 'Best Resistance Band Bars (2026): 7 Bar and Band Kits Compared',
+            description:
+              'The Gorilla Bow Original is the best resistance band bar kit: a 56 in. bow and 8 bands up to 330 lb, $229.99 on Amazon on 11 Dec 2026. Seven kits from $54.95.',
+            badge: 'Roundup',
+            url: '/best-resistance-band-bars/',
+          },
+          {
             title: 'Best Rebounders for Seniors (2026): 7 Picks With Stability Bars',
             description:
               'The JumpSport 39" Premium is the best rebounder for seniors: arched legs, a 30-40 in. handlebar and a 275 lb rating for $429.99. Seven picks from $99.99.',
@@ -581,6 +588,13 @@ export const SECTIONS: Section[] = [
               'What each machine becomes when you stop paying, and the five-year cost of the ones that need a fee.',
             badge: 'No fees',
             url: '/best-treadmills-without-subscriptions/',
+          },
+          {
+            title: 'Best Budget Treadmills Without Subscription (2026): 6 Under $1K',
+            description:
+              'The Horizon T202 is the best budget treadmill without a subscription: 20 x 60 in. deck, 6 programs, $835.08 on Amazon (11 Dec 2026). Six picks from $542.',
+            badge: 'Roundup',
+            url: '/best-budget-treadmills-without-subscription/',
           },
           {
             title: 'Commercial Grade Treadmills Without Membership (2026): 6 Picks',
@@ -1692,6 +1706,20 @@ export const SECTIONS: Section[] = [
             description: 'The full C-Series, Commercial Series and X Series lineup, explained.',
             badge: 'Brand guide',
             url: '/nordictrack/',
+          },
+          {
+            title: 'Vitalwalk Walking Pad Review (2026): 4 Pads and 4 Treadmills',
+            description:
+              'Vitalwalk sells 4 walking pads on Amazon from $314.99 to $599.99 (11 Dec 2026), all with auto incline of 12% to 20%, plus 4 Apollo 11 folding treadmills.',
+            badge: 'Review',
+            url: '/vitalwalk-walking-pad/',
+          },
+          {
+            title: 'KASSADIN Walking Pad Review (2026): Is KASSADIN a Good Brand?',
+            description:
+              'KASSADIN sells 4 near-identical handlebar walking pads on Amazon for $98.99 to $129.99 (11 Dec 2026), but its 10 mph, 3.5 HP and 400 lb claims do not add up.',
+            badge: 'Review',
+            url: '/kassadin-walking-pad/',
           },
           {
             title: 'BORGUSI Treadmill Reviews (2026): 7 Models From $389.99 Checked',
@@ -3791,6 +3819,13 @@ export const SECTIONS: Section[] = [
             url: '/proform-treadmill-troubleshooting/',
           },
           {
+            title: 'Treadmill Speeds Up on Its Own? 7 Causes and How to Stop It',
+            description:
+              'A treadmill that speeds up on its own is usually 1 of 7 things: a workout, iFIT smart adjust, a stuck button, power, the speed sensor, belt slip or the board.',
+            badge: 'Fix guide',
+            url: '/treadmill-speeds-up-on-its-own/',
+          },
+          {
             title: 'ProForm Treadmill Won\'t Speed Up: 8 Fixes From ProForm Manuals',
             description:
               'A ProForm that won\'t speed up is usually an iFIT setting, a 10 mph top speed, metric units or a tight belt. 8 checks from ProForm manuals, in order.',
@@ -4166,6 +4201,13 @@ export const SECTIONS: Section[] = [
               'Why belt friction, dry air and carpet zap you, how grounding fixes it, and when a shock isn’t static.',
             badge: 'Static',
             url: '/treadmill-static-shock/',
+          },
+          {
+            title: 'Do Shoes Cause Treadmill Static Shock? Soles, Socks and 6 Fixes',
+            description:
+              'Yes: rubber and foam soles charge against the belt and keep the charge on you. Humidity of 30% to 50%, a grounded outlet and 4 other fixes help most.',
+            badge: 'Fix guide',
+            url: '/do-shoes-cause-treadmill-static-shock/',
           },
           {
             title: 'How to Ground a Treadmill: 6 Steps From the Makers\' Manuals',

@@ -565,6 +565,18 @@ export default {
   related: [
     {
       kicker: 'Review',
+      title: 'Vitalwalk Walking Pad Review',
+      blurb: 'Vitalwalk sells 4 walking pads on Amazon from $314.99 to $599.99 (11 Dec 2026), all with auto incline of 12% to 20%, plus 4 Apollo 11…',
+      url: '/vitalwalk-walking-pad/',
+    },
+    {
+      kicker: 'Review',
+      title: 'KASSADIN Walking Pad Review',
+      blurb: 'KASSADIN sells 4 near-identical handlebar walking pads on Amazon for $98.99 to $129.99 (11 Dec 2026), but its 10 mph, 3.5 HP and 400 lb…',
+      url: '/kassadin-walking-pad/',
+    },
+    {
+      kicker: 'Review',
       title: 'FYC Treadmill Reviews',
       blurb: 'FYC sells 7 treadmills on Amazon from $239.99 to $579.99 (10 Dec 2026): long-handrail walkers for seniors, two folding incline models…',
       url: '/fyc-treadmills/',

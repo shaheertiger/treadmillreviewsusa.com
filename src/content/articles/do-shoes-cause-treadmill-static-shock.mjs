@@ -6,7 +6,7 @@ export default {
   slug: 'do-shoes-cause-treadmill-static-shock',
   title: 'Do Shoes Cause Treadmill Static Shock? Soles, Socks and 6 Fixes',
   description:
-    'Yes, shoes are half of it: rubber and foam soles charge against the belt and keep the charge on you. Humidity of 30% to 50% and 5 other fixes help more than socks.',
+    'Yes: rubber and foam soles charge against the belt and keep the charge on you. Humidity of 30% to 50%, a grounded outlet and 4 other fixes help most.',
   crumbLabel: 'Do Shoes Cause Static Shock?',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',

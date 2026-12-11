@@ -629,6 +629,12 @@ export default {
   relatedHeading: 'Related Electrical and Safety Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Do Shoes Cause Treadmill Static Shock?',
+      blurb: 'Yes: rubber and foam soles charge against the belt and keep the charge on you.',
+      url: '/do-shoes-cause-treadmill-static-shock/',
+    },
+    {
       kicker: 'Parent guide',
       title: 'Why Does My Treadmill Shock Me?',
       blurb: 'Static shock causes and fixes: humidity, mats and grounding.',

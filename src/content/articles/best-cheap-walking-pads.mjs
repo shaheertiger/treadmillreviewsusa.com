@@ -793,6 +793,12 @@ export default {
   related: [
     {
       kicker: 'Review',
+      title: 'KASSADIN Walking Pad Review',
+      blurb: 'KASSADIN sells 4 near-identical handlebar walking pads on Amazon for $98.99 to $129.99 (11 Dec 2026), but its 10 mph, 3.5 HP and 400 lb…',
+      url: '/kassadin-walking-pad/',
+    },
+    {
+      kicker: 'Review',
       title: 'GYMAX Treadmill Reviews',
       blurb: 'GYMAX lists 10 treadmills on Amazon from $119.99 to $629.99 (9 Dec 2026): walking pads, a desk model and 15% incline folders.',
       url: '/gymax-treadmills/',

@@ -16,14 +16,20 @@ The daily run writes these six. Each engine's picks come from the page types tha
 
 **Bing (also Yahoo, MSN, Copilot)** (184 visitors, 2026-12-04 to 2026-12-11; top types: health/fitness question 2.91x, roundup: treadmills & pads 1.63x, fix 1.42x, compare 1.38x)
 
-- **PICK** `best-walking-pads-with-decline`: roundup: treadmills & pads (roundup-queue.md)
-- **PICK** `tempo-treadmill-troubleshooting`: fix (queue.md)
-- **PICK** `lifesmart-60ts-proflex-treadmill`: model review (queue.md)
+- **PICK** `best-resistance-band-bars`: roundup → parent /gymproluxe-review/ (22 search visitors, 9 Bing; "curl bar vs gymproluxe", "gymproluxe kit actually work")
+- **PICK** `best-budget-treadmills-without-subscription`: roundup → parent /best-treadmills-without-subscriptions/ (FROZEN; "best treadmill without monthly subscription" 9 imp, pos 7.7)
+- **PICK** `treadmill-speeds-up-on-its-own`: fix → parent /proform-treadmill-troubleshooting/ (FROZEN; "what cause proform treadmill running on its own", 2 clicks)
+- SKIP `nordictrack-commercial-2450-treadmill`: hand-written review already exists; "without iFIT" answered on /nordictrack-treadmills-without-ifit/
+- SKIP `best-walking-pads-with-decline`: only 3 decline models (skipped 7 Dec); `tempo-treadmill-troubleshooting`, `lifesmart-60ts-proflex-treadmill`: unverifiable (earlier skips)
 
 **DuckDuckGo** (349 visitors, 2026-12-04 to 2026-12-11; top types: guide/question 1.55x, roundup: treadmills & pads 1.51x, brand 1.41x, fix 1.31x)
 
-- **PICK** `vitalwalk-walking-pad`: brand (roundup-queue.md)
-- **PICK** `how-much-does-a-famistar-treadmill-cost`: cost/price (queue.md)
+- **PICK** `vitalwalk-walking-pad`: brand (roundup-queue.md) → parent /best-walking-pads/ (9 DDG visitors)
+- **PICK** `do-shoes-cause-treadmill-static-shock`: guide → parent /treadmill-static-shock/ (FROZEN; 9 DDG visitors; "do my trainers charge me up and give me static shocks", "cotton socks over shoes treadmill static shock")
+- **PICK** `kassadin-walking-pad`: brand (roundup-queue.md fallback) → parent /best-cheap-walking-pads/
+- SKIP `how-much-does-a-famistar-treadmill-cost`: parent covers prices (earlier skip)
+
+Also today: CTR fix on /best-walking-machines-for-seniors/ ("best walking machines for seniors" 526 imp, pos 7, 0 clicks); expanded riser /lifesmart-tm6500-treadmill/ (0 → 5 search visitors; +~1,900 words from the owner's manual: setup/power, error codes, maintenance; incline settled at -3% to 15%).
 
 ### Queue order (for reference)
 

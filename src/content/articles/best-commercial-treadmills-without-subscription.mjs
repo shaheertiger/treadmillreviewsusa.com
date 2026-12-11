@@ -612,6 +612,12 @@ export default {
   relatedHeading: 'Related Buying Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Budget Treadmills Without Subscription',
+      blurb: 'The Horizon T202 is the best budget treadmill without a subscription: 20 x 60 in.',
+      url: '/best-budget-treadmills-without-subscription/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Treadmills Without Subscriptions',
       blurb: 'Six treadmills that work unpaid at every price, and what each membership costs.',

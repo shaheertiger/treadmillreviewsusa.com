@@ -552,6 +552,12 @@ export default {
   related: [
     {
       kicker: 'Fix',
+      title: 'Treadmill Speeds Up on Its Own?',
+      blurb: 'A treadmill that speeds up on its own is usually 1 of 7 things: a workout, iFIT smart adjust, a stuck button, power, the speed sensor,…',
+      url: '/treadmill-speeds-up-on-its-own/',
+    },
+    {
+      kicker: 'Fix',
       title: 'Treadmill Won\'t Speed Up',
       blurb: 'Eight causes, from speed caps to the motor board.',
       url: '/treadmill-wont-speed-up/',

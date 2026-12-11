@@ -5,7 +5,7 @@ export default {
   slug: 'treadmill-speeds-up-on-its-own',
   title: 'Treadmill Speeds Up on Its Own? 7 Causes and How to Stop It',
   description:
-    "A treadmill that speeds up on its own is usually 1 of 7 things: a workout, iFIT SmartAdjust, a stuck button, power, the speed sensor, belt slip or the control board.",
+    "A treadmill that speeds up on its own is usually 1 of 7 things: a workout, iFIT smart adjust, a stuck button, power, the speed sensor, belt slip or the board.",
   crumbLabel: 'Treadmill Speeds Up on Its Own',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',

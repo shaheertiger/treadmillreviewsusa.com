@@ -494,6 +494,12 @@ export default {
   relatedHeading: 'Related Fault Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'Treadmill Speeds Up on Its Own?',
+      blurb: 'A treadmill that speeds up on its own is usually 1 of 7 things: a workout, iFIT smart adjust, a stuck button, power, the speed sensor,…',
+      url: '/treadmill-speeds-up-on-its-own/',
+    },
+    {
       kicker: 'Electrical',
       title: 'Treadmill Tripping the Breaker',
       blurb: 'Start-up surges, shared circuits, GFCI trips and when it is a real fault.',

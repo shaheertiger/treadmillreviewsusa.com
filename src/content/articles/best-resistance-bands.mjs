@@ -619,6 +619,12 @@ export default {
   relatedHeading: 'Related Home Gym Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Resistance Band Bars',
+      blurb: 'The Gorilla Bow Original is the best resistance band bar kit: a 56 in.',
+      url: '/best-resistance-band-bars/',
+    },
+    {
       kicker: 'Strength',
       title: 'Best Adjustable Dumbbells',
       blurb: 'When bands run out of resistance for squats and lunges, the dumbbells worth buying, and the recalls to check.',

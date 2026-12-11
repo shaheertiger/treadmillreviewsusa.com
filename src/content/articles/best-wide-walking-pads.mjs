@@ -577,6 +577,12 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Review',
+      title: 'Vitalwalk Walking Pad Review',
+      blurb: 'Vitalwalk sells 4 walking pads on Amazon from $314.99 to $599.99 (11 Dec 2026), all with auto incline of 12% to 20%, plus 4 Apollo 11…',
+      url: '/vitalwalk-walking-pad/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Walking Pads for Jogging',
       blurb: 'Eight pads that reach 6 to 7.6 mph, ranked by belt length, with the limits of jogging on one.',
