@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-21',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   h1: ['How Much Does', 'a Walking Pad Cost?'],
   standfirst: `Most walking pads cost between about $130 and $450, and pads with incline, a handrail or a fold-up running mode stretch the range to roughly $800. Here is what each type costs today, what the extra money buys, and what you will spend after checkout.`,
   ctas: [
@@ -165,7 +165,7 @@ export default {
             $449, is rated for 300 lb, while its $359 Z1R is rated for 242 lb, and Goplus sells a
             walking pad titled with a 340 lb capacity for $179.99 on its own store (checked November
             2026). A higher rating is worth paying for if you are near the limit of a cheaper pad, but
-            a high number on a cheap pad deserves a close look at the motor and frame behind it. If you need more than a pad, the folding machines in our <a href="/best-treadmills-under-400/" class="text-[#0F62FE] font-medium">under-$400 roundup</a> carry 250 to 400 lb ratings. Our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a> covers what higher-rated full treadmills cost.
+            a high number on a cheap pad deserves a close look at the motor and frame behind it. If you need more than a pad, the folding machines in our <a href="/best-treadmills-under-400/" class="text-[#0F62FE] font-medium">under-$400 roundup</a> carry 250 to 400 lb ratings. Our guide to <a href="/how-much-does-a-heavy-duty-treadmill-cost/" class="text-[#0F62FE] font-medium">heavy-duty treadmill costs</a> covers what higher-rated full treadmills cost. For a cheap pad whose headline figures deserve that close look, read our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">review of KASSADIN walking pads</a>.
           </p>
           <p>
             <strong>The motor.</strong> Almost every walking pad advertises horsepower, and almost

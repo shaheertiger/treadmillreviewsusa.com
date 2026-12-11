@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Shoes for Walking on Treadmill',
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-11',
   socialProof: '2.1k',
   h1: ['Best Shoes for Walking on Treadmill', 'Six Current Picks'],
   standfirst:
@@ -235,7 +235,7 @@ export default {
             <strong>Socks.</strong> Cotton holds sweat against the skin, and wet skin blisters. Thin
             synthetic or wool athletic socks stay drier on a warm belt, and a sock of the same
             thickness each time keeps the fit of the shoe consistent. If you buy shoes in the
-            afternoon, bring the socks you walk in.
+            afternoon, bring the socks you walk in. If your treadmill zaps you in some pairs and not others, our guide to <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">shoes and treadmill static shock</a> explains why.
           </p>
           <p>
             <strong>Insoles.</strong> If you use a custom orthotic or an over-the-counter insert,

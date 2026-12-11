@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-29',
-  modified: '2026-12-10',
+  modified: '2026-12-11',
   h1: ['Merax Treadmills:', 'Models, Prices and What to Check'],
   standfirst:
     'Merax is a Los Angeles-area home-goods brand whose Amazon treadmills are budget folding machines and walking pads with handle bars, 3.0 or 3.5 HP motors, 300 or 350 lb ratings and a manual incline. On 29 November 2026 the ten Merax-branded listings we found cost $99.99 to $249.99, every one sold by the same storefront, Lepus, and two carried a Cyber Monday Deal label. Several listings sell what looks like the same machine at different prices, and the warranty wording ranges from three months to five years, so this guide sets out what each listing states and what to check before you order.',
@@ -292,7 +292,7 @@ export default {
             for word: a 40.94 by 14.17-inch walking pad with a handle bar. The $128.47 folding treadmill gives the same belt,
             speed and size without a handle bar in its title. Four listings from $169.99 to $189.99 describe a 43.31 by
             15.75-inch folding treadmill rated to 300 lb. And three 350 lb machines reach 10 mph with a hydraulic fold: one
-            with a 3.5 HP motor and a 41.73-inch belt, and two with a 3.0 HP motor and a 43.31-inch belt.
+            with a 3.5 HP motor and a 41.73-inch belt, and two with a 3.0 HP motor and a 43.31-inch belt. For another budget handle-bar brand with similar headline figures, see our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a>.
           </p>
           <p>
             The cards below cover four Merax models that between them span the range, from the <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>cheapest walking pad</a> to the

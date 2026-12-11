@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-09',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '1.4k',
   h1: ['Can You Run on', 'a Walking Pad?'],
   standfirst:
@@ -189,7 +189,7 @@ export default {
             Many pad listings quote a <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium" data-autolink>peak horsepower</a> figure. Peak is a brief maximum, not what the
             motor can sustain. A continuous rating is the honest measure of sustained work, and for
             running it matters more than for walking. A motor running near its limit for long periods
-            gets hot, and heat is what shortens motor and controller life.
+            gets hot, and heat is what shortens motor and controller life. For a cheap pad whose speed and motor claims are worth reading with this in mind, see our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Duty cycles</h3>
           <p>

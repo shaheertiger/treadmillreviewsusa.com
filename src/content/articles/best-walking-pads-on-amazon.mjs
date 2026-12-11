@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-16',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '2.1k',
   h1: ['Best Walking Pads', 'on Amazon'],
   standfirst:
@@ -128,7 +128,7 @@ export default {
             horsepower and decibel figures, which are the numbers walking pad listings disagree on most,
             and none at all to star ratings, for the reasons in the reviews section below. Where a
             maker publishes a continuous motor rating, as MERACH does for the W50, we said so, because
-            that figure says more about long sessions than the peak number in a listing title.
+            that figure says more about long sessions than the peak number in a listing title. Our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad guide</a> checks one cheap brand’s listing titles against what a walking pad can actually do.
           </p>
           <p>
             Prices on this page come from the dated checks in our other guides, and they are a

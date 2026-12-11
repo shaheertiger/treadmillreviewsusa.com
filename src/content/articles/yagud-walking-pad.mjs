@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-30',
-  modified: '2026-12-10',
+  modified: '2026-12-11',
   h1: ['Yagud Walking Pad Review:', 'Four Models, Checked'],
   standfirst:
     'Yagud is an Amazon home-fitness brand that sells four walking pads, from $93.49 to $339 on Cyber Monday, 30 November 2026. The $135.99 folding model with handrails is the one to consider: it is the only cheap Yagud that states its belt size, 300 lb capacity and top speed. The $339 auto-incline pad lists the same 12%, 450 lb and app features as rival listings costing $162 to $265.',
@@ -227,7 +227,7 @@ export default {
             about itself.</strong> On 30 November 2026 a search of Amazon US for “Yagud” returned, besides its walking pads,
             Yagud under-desk elliptical leg exercisers at $50.99, a Yagud adjustable dumbbell set at $216.59, an <a href="/best-adjustable-kettlebells/" class="text-[#0F62FE] font-medium" data-autolink>adjustable
             kettlebell</a> and a two-in-one hip abductor machine. That pattern, a wide catalogue of compact home equipment sold
-            mainly through Amazon, is typical of the brands that now fill Amazon’s walking pad results.
+            mainly through Amazon, is typical of the brands that now fill Amazon’s walking pad results. Our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a> looks at another name from those results.
           </p>
           <p>
             We tried to read Yagud’s own website, yagud.com, on 30 November 2026. It returned a “verifying your connection”

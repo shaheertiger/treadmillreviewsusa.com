@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Best Treadmill Mats for Carpet',
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-06',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '2.1k',
   h1: ['Best Treadmill Mats', 'for Carpet'],
   standfirst:
@@ -172,7 +172,7 @@ export default {
       heading: 'Static, Lint and Airflow',
       html: `          <p>
             Two complaints come up again and again from people running on carpet: static shocks, and dust
-            and fibres collecting around the machine. A mat helps with one more than the other.
+            and fibres collecting around the machine. A mat helps with one more than the other. Footwear is the other half of the static story, which our guide to <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">shoes and treadmill static shock</a> covers.
           </p>
           <p>
             <strong>Static.</strong> Static builds up as the belt slides over the deck and your shoes strike

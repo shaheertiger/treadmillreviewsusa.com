@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-11',
   socialProof: '2.3k',
   h1: ['Best Walking Pads', 'for Heavy People'],
   standfirst:
@@ -109,7 +109,7 @@ export default {
             out on LifeSpan's own store. WalkingPad's A1 Pro is sold in both 230 lb and 300 lb
             versions under the same name, and the 300 lb version was not reliably in stock. Pads
             from little-known brands advertising 440 or 450 lb ratings had no manufacturer page or
-            independent coverage we could check them against.
+            independent coverage we could check them against. For another budget brand whose capacity claim calls for the same caution, see our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a>.
           </p>`,
     },
     {

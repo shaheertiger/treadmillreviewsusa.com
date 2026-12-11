@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-07',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '1.2k',
   h1: ['How to Ground', 'a Treadmill'],
   standfirst:
@@ -407,7 +407,7 @@ export default {
             striking the belt thousands of times, and held on your body because rubber soles
             insulate you from the floor. When your hand reaches the grounded console, that
             charge jumps to it. A well-grounded frame can even make the snap more noticeable,
-            because it is an excellent place for your charge to go.
+            because it is an excellent place for your charge to go. For the footwear side of the problem, see <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">do shoes cause treadmill static shock</a>.
           </p>
           <p>
             So if your outlet tests correct, the plug is in directly and the assembly ground

@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-11',
   h1: ['Sole Treadmill Troubleshooting:', 'Console, Belt, Speed and Error Codes'],
   standfirst: `Most Sole faults come down to five things: a safety key that is not in, a tripped breaker on the front of the frame, a deck that is due its 90-hour lube, a belt that needs a quarter-turn of tension or tracking, or a circuit shared with something else. Here is the order to check them in, what Sole's own manuals say to do, and what to have ready before you call Sole on 866-780-7653.`,
   ctas: [
@@ -442,7 +442,7 @@ export default {
             console can crash the computer if the treadmill is not grounded. The fix is a properly
             grounded outlet, as described in the grounding instructions at the front of the
             manual, not a new console. In very dry winter air an anti-static mat under the
-            treadmill can also help. If what you feel is more than a static snap, see our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a>. Our guide on <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a> explains how to confirm the grounding.
+            treadmill can also help. If what you feel is more than a static snap, see our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">treadmill electric shock vs static</a>. Our guide on <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a> explains how to confirm the grounding. For the part your soles and socks play, see our guide to <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">whether shoes cause treadmill static shock</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Incline stuck or wrong</h3>
           <p>

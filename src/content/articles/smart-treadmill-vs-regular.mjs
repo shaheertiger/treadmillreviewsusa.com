@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-06',
-  modified: '2026-12-08',
+  modified: '2026-12-11',
   socialProof: '2.1k',
   h1: ['Smart Treadmill vs', 'Regular Treadmill'],
   standfirst:
