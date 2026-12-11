@@ -63,7 +63,7 @@ export default {
       bottomLine:
         'Worth it for a Costco member who wants a big screen and a self-folding deck and values Costco’s returns more than a long warranty.',
       description:
-        'The TM6500 is the Costco version of LifeSmart’s top PowerTouch treadmill. Costco’s listing gives a 22-inch HD pivoting touchscreen with casting technology, a 4.0 HP quiet brushless motor, a 14 mph top speed, a 20 by 60-inch two-ply commercial-grade belt, 30 programs, a 325 lb maximum user weight and a 231 lb machine weight. Its highlights give 10% incline and -3% decline; its specification table gives a 15% maximum incline. The TM6500 manual describes the PowerTouch automatic folding system and carries a one-year limited warranty. It is a Costco Direct item delivered to the door or a ground-floor room. Costco’s page could not be checked for a price on 7 or 11 December 2026.',
+        'The TM6500 is the Costco version of LifeSmart’s top PowerTouch treadmill. Costco’s listing gives a 22-inch HD pivoting touchscreen with casting technology, a 4.0 HP quiet brushless motor, a 14 mph top speed, a 20 by 60-inch two-ply commercial-grade belt, 30 programs, a 325 lb maximum user weight and a 231 lb machine weight. Its highlights give 10% incline and -3% decline; its specification table gives a 15% maximum incline, and the TM6500 manual gives an incline range of -3% to 15%. The TM6500 manual describes the PowerTouch automatic folding system and carries a one-year limited warranty. It is a Costco Direct item delivered to the door or a ground-floor room. Costco’s page could not be checked for a price on 7 or 11 December 2026.',
     },
     {
       id: 'lifesmart-tm5000',
@@ -167,8 +167,8 @@ export default {
             15 Percent&rdquo; in its specification table. Both cannot be right for the same machine. <strong>The TM6500
             operating manual answers it: &ldquo;Incline range: -3% to 15%.&rdquo;</strong> Its quick-incline keys run -3, 0, 2,
             4, 6, 10, 12 and 15, which only makes sense on a machine that reaches 15%. That matches the TM5000, its closest
-            relative, which Amazon lists at 15% and -3%; the 10% figure in Costco&rsquo;s highlights looks like a carry-over
-            from the TM4500 and TM4000C, both listed at 10% and -3%. If incline walking is the reason you are buying,
+            relative, which Amazon lists at 15% and -3%; we cannot say where the 10% figure in Costco&rsquo;s highlights came
+            from, but it matches the TM4500 and TM4000C, both listed at 10% and -3%. If incline walking is the reason you are buying,
             check the incline keys on the console when the treadmill arrives; it is still within Costco&rsquo;s return window
             if it is not what you were sold.
           </p>
@@ -495,7 +495,7 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How the TM6500 goes together</h3>
           <p>
-            The manual sets out eight assembly steps, and the base and deck arrive as one piece. You fit the right and then
+            The manual sets out eight assembly steps. You fit the right and then
             the left upright tube to the base, connecting the signal wires as you go; mount the handlebar set and fully
             tighten its bolts; attach the console with four M8 by 15 mm bolts and connect its wires; tighten the upright
             bolts; insert the safety key; then plug in, raise the incline to its highest position and fit the upright
@@ -505,8 +505,8 @@ export default {
             <li><strong>Pre-tighten first.</strong> The manual has you leave the upright bolts loose until the handlebar is
             on, then tighten everything. Fully tightening early makes the later holes hard to line up.</li>
             <li><strong>Watch the wires.</strong> The signal cables run up through the uprights, and the manual&rsquo;s tip is
-            to make sure none is pinched. A pinched cable is a likely cause of the &ldquo;display not working&rdquo; and E12
-            communication faults in its troubleshooting table.</li>
+            to make sure none is pinched. Its troubleshooting table traces a blank display to a loose wire and, for the E12
+            communication fault, has you check these same cables for damage.</li>
             <li><strong>Lubricate before first use.</strong> The manual says so twice. It is easy to miss if Costco&rsquo;s
             White Glove crew assembles it, so ask them or do it yourself before the first walk.</li>
             <li><strong>Two people.</strong> The manual says not to lift the treadmill and that proper lifting and moving is
@@ -634,7 +634,7 @@ export default {
           <ul>
             <li>You are a Costco member and want a 22-inch touchscreen you can cast your own content to.</li>
             <li>You want a deck that folds and unfolds itself, without lifting.</li>
-            <li>You want decline as well as incline, and can confirm the incline figure with Costco first.</li>
+            <li>You want decline as well as incline: the manual gives -3% to 15%.</li>
             <li>You weigh up to 325 lb and want a LifeSmart rated for it.</li>
             <li>You value Costco&rsquo;s returns policy more than a long maker warranty.</li>
           </ul>
@@ -656,23 +656,23 @@ export default {
   faqs: [
     {
       q: 'What are the LifeSmart TM6500 PowerTouch treadmill specs?',
-      a: `Costco lists a 22-inch HD pivoting touchscreen with casting, a 4.0 HP brushless motor, 14 mph, a 20 by 60-inch two-ply belt, 30 programs, a 325 lb capacity and a 231 lb machine weight, with PowerTouch automatic folding. Its page gives incline both as 10% with -3% decline and as 15%, so confirm it before buying.`,
+      a: `Costco lists a 22-inch HD pivoting touchscreen with casting, a 4.0 HP brushless motor, 14 mph, a 20 by 60-inch two-ply belt, 30 programs, a 325 lb capacity and a 231 lb machine weight, with PowerTouch automatic folding. Costco's page gives incline both as 10% and as 15%, but the TM6500 manual gives a range of -3% to 15% and a speed range of 0.6 to 14 mph.`,
     },
     {
       q: 'How much is the LifeSmart TM6500 at Costco?',
-      a: `We could not confirm it. Costco's page showed us no price on 5 or 30 November 2026 and refused our requests on 7 and 11 December 2026, so check Costco.com for the current price. For comparison, the TM5000 was $1,699 on Amazon on 11 December 2026, and Costco's TM22X was recorded at $1,599.99 delivered in January 2026.`,
+      a: `We could not confirm it. Costco's page showed us no price on 5 or 30 November 2026 and refused our requests on 7 and 11 December 2026, so check Costco.com for the current price; it is not sold on Amazon. For comparison, the TM5000 was $1,699 on Amazon on 11 December 2026, and Costco's TM22X was recorded at $1,599.99 delivered in January 2026.`,
     },
     {
       q: 'Is the LifeSmart TM6500 a good treadmill?',
-      a: `On paper it is LifeSmart's best-equipped model: the TM5000's motor, speed and belt with a larger 22-inch screen and a 325 lb rating. Its weaknesses are a one-year warranty and a conflicting incline figure. It suits Costco members who value the screen and the self-folding deck and will rely on Costco's returns.`,
+      a: `On paper it is LifeSmart's best-equipped model: the TM5000's motor, speed and belt with a larger 22-inch screen and a 325 lb rating. Its weaknesses are a one-year, parts-only warranty and a Costco listing that gives incline two ways (the manual says -3% to 15%). It suits Costco members who value the screen and the self-folding deck and will rely on Costco's returns.`,
     },
     {
       q: 'What is the difference between the LifeSmart TM6500 and TM4500?',
       a: `The TM6500 adds a 22-inch pivoting touchscreen, a 4.0 HP motor against 3.5 HP and a clear 325 lb rating. Both have a 20 by 60-inch belt, 14 mph and PowerTouch folding. The TM4500 is discontinued, and LifeSmart names the TM4000C as its replacement.`,
     },
     {
-      q: 'Is the LifeSmart TM6500 sold on Amazon?',
-      a: `No. On 7 December 2026 Amazon's search for the TM6500 returned other LifeSmart models. The closest Amazon sells is the TM5000 at $1,699, with a 16-inch screen, 15% incline, -3% decline and a 310 lb rating.`,
+      q: 'What does error E15 mean on a LifeSmart TM6500?',
+      a: `The TM6500 manual lists E15 as a servo motor fault caused by incorrect positioning: the treadmill still runs, but incline and folding are disabled. To recalibrate, remove the safety key, hold Incline- and Speed- together for 3 seconds, release at the beep and wait for recalibration to finish. If it returns, contact Costco.`,
     },
     {
       q: 'What warranty does the LifeSmart TM6500 have?',
@@ -684,11 +684,11 @@ export default {
     },
   ],
   mistakesHeading: 'Common Mistakes Buying a LifeSmart TM6500',
-  mistakesIntro: 'Most of these come from trusting a single figure on a listing that gives two.',
+  mistakesIntro: 'Most of these come from trusting the listing over the manual, or skipping what the manual asks for.',
   mistakes: [
     {
-      title: 'Assuming 15% incline',
-      body: 'Costco’s page gives 10% with -3% decline in one place and 15% in another. If incline walking is the reason you are buying, get the figure confirmed in writing first.',
+      title: 'Plugging into the wrong outlet',
+      body: 'The TM6500 manual says never to use a GFCI outlet, a generator, a UPS or an adaptor. Plug it straight into a properly grounded wall socket, and leave 240 cm behind and 60 cm each side.',
     },
     {
       title: 'Lifting the deck by hand',
@@ -740,8 +740,8 @@ export default {
     `<strong class="text-white">The LifeSmart TM6500 is LifeSmart&rsquo;s biggest-screen PowerTouch treadmill, sold only
             through Costco</strong>: a 22-inch pivoting
             touchscreen, 4.0 HP brushless motor, 14 mph, a 20 by 60-inch belt, a 325 lb rating and a deck that folds itself.`,
-    `Its weak points are the one-year warranty and an incline figure Costco gives two ways, so buy it through Costco,
-            confirm the incline, and lean on Costco&rsquo;s returns. If you do not need the screen, the TM4000C is cheaper; for
+    `Its weak points are the one-year, parts-only warranty and a Costco listing that gives incline two ways (the manual
+            says -3% to 15%), so buy it through Costco, check the incline keys on delivery, and lean on Costco&rsquo;s returns. If you do not need the screen, the TM4000C is cheaper; for
             the full range, see our
             <a href="/lifesmart-treadmills/" class="text-[#5AA9FF] font-bold no-underline">LifeSmart treadmills guide</a>.`,
   ],
