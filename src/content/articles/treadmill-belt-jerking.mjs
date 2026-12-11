@@ -79,7 +79,7 @@ export default {
             <strong>If the speed rises and falls with no relationship to the tape or your
             feet</strong> — a surge every so often, a slow hunting up and down, or a change that
             happens while you are standing still on the rails — it is the electronics deciding to
-            change speed. That is the pattern that ends the investigation.
+            change speed. That is the pattern that ends the investigation. Our guide to a <a href="/treadmill-speeds-up-on-its-own/" class="text-[#0F62FE] font-medium">treadmill that speeds up on its own</a> sets out how to stop the belt safely and what to check next.
           </p>
           <p>
             One complication: a fast, rhythmic shudder rather than a distinct jerk usually comes

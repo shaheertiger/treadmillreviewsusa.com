@@ -70,7 +70,7 @@ export default {
             pay for, and the Commercial LE is the one that keeps decline and a 12 mph motor. If
             you want a treadmill with no platform at all, our list of the
             <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">best treadmills without subscriptions</a>
-            covers brands built that way.
+            covers brands built that way. For lower-priced options, our guide to <a href="/best-budget-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">budget treadmills that need no subscription</a> narrows that list down.
           </p>`,
     },
     {

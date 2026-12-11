@@ -61,7 +61,7 @@ export default {
             covers machines built with no platform at all. If you are comparing the sister brand,
             our answer to
             <a href="/can-you-use-nordictrack-without-ifit/" class="text-[#0F62FE] font-medium">whether you can use a NordicTrack without iFIT</a>
-            reaches the same conclusion on the same platform.
+            reaches the same conclusion on the same platform. If keeping the cost down matters as much as skipping the app, see our shortlist of the <a href="/best-budget-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best budget treadmills without a subscription</a>.
           </p>`,
     },
     {

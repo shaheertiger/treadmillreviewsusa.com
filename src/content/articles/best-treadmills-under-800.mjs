@@ -295,7 +295,7 @@ export default {
             several times a year — take it instead without hesitation. It is a materially better
             machine than anything that lists here, with a heavier frame, a hydraulic fold and no
             subscription. Watching for that reduction is the highest-return thing you can do at
-            this budget.
+            this budget. If a no-membership console is your priority, our roundup of <a href="/best-budget-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">budget treadmills without a subscription</a> is a useful companion to this page.
           </p>
           <p>
             And if you intend to run rather than jog, this tier cannot do it. Either save toward

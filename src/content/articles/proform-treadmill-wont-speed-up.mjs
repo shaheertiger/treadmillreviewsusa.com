@@ -147,7 +147,7 @@ export default {
             one-minute segments and says that if a segment&rsquo;s speed is too high or too low you can override it
             with the Speed buttons, &ldquo;however, when the current segment of the workout ends, the treadmill will
             automatically adjust to the speed and incline settings for the next segment.&rdquo; If you speed up and the
-            treadmill drops back a minute later, that is the workout, not a fault.
+            treadmill drops back a minute later, that is the workout, not a fault. If the belt instead gets faster when you have not asked it to, our page on a <a href="/treadmill-speeds-up-on-its-own/" class="text-[#0F62FE] font-medium">treadmill speeding up on its own</a> covers that symptom.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">2. You overrode the trainer, or SmartAdjust scaled you</h3>
           <p>

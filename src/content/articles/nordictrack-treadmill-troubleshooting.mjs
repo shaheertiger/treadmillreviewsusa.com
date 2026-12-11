@@ -120,7 +120,7 @@ export default {
             treadmill to follow the trainer or the terrain, and newer iFIT features adjust further: NordicTrack&rsquo;s
             product listings describe SmartAdjust as scaling a workout to your history and ActivePulse as
             changing speed and incline to keep your heart rate in a target zone. To the person on the belt, either can
-            feel like the machine acting on its own.
+            feel like the machine acting on its own. Our guide to a <a href="/treadmill-speeds-up-on-its-own/" class="text-[#0F62FE] font-medium">treadmill that speeds up on its own</a> helps separate a workout from a genuine fault.
           </p>
           <ul>
             <li><strong>Check what is running.</strong> If a class, route or programme is on screen, the

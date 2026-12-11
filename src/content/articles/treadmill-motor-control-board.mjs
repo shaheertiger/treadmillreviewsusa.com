@@ -157,7 +157,7 @@ export default {
             sensor and a slipping drive belt all do the same, and they are far more common, so this sign only
             counts once those are cleared. Our guide to a
             <a href="/proform-treadmill-stops-after-a-few-minutes/" class="text-[#0F62FE] font-medium">ProForm treadmill that stops after a few minutes</a>
-            sorts cut-outs by timing.
+            sorts cut-outs by timing. If the belt gains speed rather than cutting out, our guide to a <a href="/treadmill-speeds-up-on-its-own/" class="text-[#0F62FE] font-medium">treadmill that speeds up on its own</a> works through the causes in a safe order.
           </p>
           <p>
             <strong>5. Nothing lights at all.</strong> On many machines the console is powered from the

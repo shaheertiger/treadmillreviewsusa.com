@@ -345,7 +345,7 @@ export default {
           </ul>
           <p>
             Our guide to the <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">best treadmills without subscriptions</a>
-            covers machines at every price that do not lock features behind a membership.
+            covers machines at every price that do not lock features behind a membership. For the lower end of that range, see our guide to the <a href="/best-budget-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best budget treadmills without a subscription</a>.
           </p>`,
     },
     {

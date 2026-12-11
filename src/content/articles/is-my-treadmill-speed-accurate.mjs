@@ -67,7 +67,7 @@ export default {
             software: how many pulses equal one revolution, the circumference of the front roller,
             and, if the sensor is on the motor, the ratio between motor pulley and roller pulley.
             It holds the speed you selected by adjusting motor power to keep the pulse rate where
-            it should be.
+            it should be. When that control loop goes wrong, the result can be a <a href="/treadmill-speeds-up-on-its-own/" class="text-[#0F62FE] font-medium">treadmill that speeds up on its own</a>, which has its own guide.
           </p>
           <p>
             That design has a consequence that explains almost every accuracy problem: the
