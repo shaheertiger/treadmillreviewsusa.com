@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-30',
-  modified: '2026-12-04',
+  modified: '2026-12-11',
   socialProof: '1.1k',
   h1: ['Best Wide', 'Walking Pads'],
   standfirst:
@@ -576,6 +576,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad Guides',
   related: [
+    {
+      kicker: 'Review',
+      title: 'Vitalwalk Walking Pad Review',
+      blurb: 'Vitalwalk sells 4 walking pads on Amazon from $314.99 to $599.99 (11 Dec 2026), all with auto incline of 12% to 20%, plus 4 Apollo 11…',
+      url: '/vitalwalk-walking-pad/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Walking Pads for Jogging',

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-08',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '1.2k',
   h1: ['NordicTrack Treadmills', 'Without iFIT'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             pay for, and the Commercial LE is the one that keeps decline and a 12 mph motor. If
             you want a treadmill with no platform at all, our list of the
             <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">best treadmills without subscriptions</a>
-            covers brands built that way.
+            covers brands built that way. For lower-priced options, our guide to <a href="/best-budget-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">budget treadmills that need no subscription</a> narrows that list down.
           </p>`,
     },
     {

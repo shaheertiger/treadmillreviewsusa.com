@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-21',
-  modified: '2026-12-01',
+  modified: '2026-12-11',
   h1: ['AKLUER Treadmill Reviews:', 'Models and What to Check'],
   standfirst:
     'AKLUER is a real brand selling budget walking pads on Amazon, not a scam, and its pads are a reasonable buy for slow desk walking. Every current model is rated for 330 lb, most stop at 4 mph, the motor is given only as "2.5 HP", and the one-year warranty has to be activated on AKLUER’s own site. This guide lists each model on Amazon, who sells it, and what to check before you order.',
@@ -445,7 +445,7 @@ export default {
             Every motorised AKLUER on Amazon is listed at 2.5 HP, from the $70 pad to the $360 H1-B. That uniformity is
             the first sign that the figure is a peak rating, not a continuous one. A walking-pad comparison site that
             catalogues AKLUER's specs says no continuous rating, wattage or amperage is published for the 480L-A or the
-            H1-B, so 2.5 HP cannot be compared with brands that do publish a continuous figure.
+            H1-B, so 2.5 HP cannot be compared with brands that do publish a continuous figure. The same question comes up in our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a>.
           </p>
           <p>
             For walking at 1 to 3 mph, that rarely matters: a light walker on a flat pad asks little of any motor.

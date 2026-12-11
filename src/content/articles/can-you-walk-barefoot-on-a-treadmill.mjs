@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-09',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '1.3k',
   h1: ['Can You Walk Barefoot', 'on a Treadmill?'],
   standfirst:
@@ -201,7 +201,7 @@ export default {
             reliably fixing it, and socks — particularly synthetic ones — rub on the belt and can
             add a source of their own. If static shocks are the reason you are considering bare
             feet, the real fixes are humidity, a mat and proper grounding, covered in our guide to
-            <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>. If a mat is the fix you want to try first, our roundup of <a href="/best-anti-static-treadmill-mats/" class="text-[#0F62FE] font-medium">anti-static treadmill mats</a> walks through the choices.
+            <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>. If a mat is the fix you want to try first, our roundup of <a href="/best-anti-static-treadmill-mats/" class="text-[#0F62FE] font-medium">anti-static treadmill mats</a> walks through the choices. Before you take your shoes off, our guide to <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">how shoes affect treadmill static</a> covers which soles and socks matter.
           </p>`,
     },
     {

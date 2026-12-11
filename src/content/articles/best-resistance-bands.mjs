@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Resistance Bands',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-11',
   socialProof: '1.9k',
   h1: ['Best Resistance Bands', 'for Every Kind of Home Workout'],
   standfirst:
@@ -618,6 +618,12 @@ export default {
   ],
   relatedHeading: 'Related Home Gym Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Resistance Band Bars',
+      blurb: 'The Gorilla Bow Original is the best resistance band bar kit: a 56 in.',
+      url: '/best-resistance-band-bars/',
+    },
     {
       kicker: 'Strength',
       title: 'Best Adjustable Dumbbells',

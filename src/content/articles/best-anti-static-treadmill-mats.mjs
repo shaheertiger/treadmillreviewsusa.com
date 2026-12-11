@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-09',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '1.2k',
   h1: ['Best Anti-Static', 'Treadmill Mats'],
   standfirst:
@@ -268,7 +268,7 @@ export default {
             This is the detail that decides whether an anti-static mat does anything for a treadmill user, and most
             buyers never see it. A dissipative mat drains charge from whatever conducts it to the mat. Running shoes
             have rubber or foam soles, which are insulators. Stand on a grounded ESD mat in ordinary trainers and
-            there is still an insulating layer between your body and the path to ground.
+            there is still an insulating layer between your body and the path to ground. Our guide to <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">whether shoes cause treadmill static shock</a> looks at soles, socks and insoles in more detail.
           </p>
           <p>
             The listings say so themselves. Drydiet's states that its mat "requires proper grounding connection and
@@ -618,6 +618,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Do Shoes Cause Treadmill Static Shock?',
+      blurb: 'Yes: rubber and foam soles charge against the belt and keep the charge on you.',
+      url: '/do-shoes-cause-treadmill-static-shock/',
+    },
     {
       kicker: 'Problems',
       title: 'Treadmill Static Shock',

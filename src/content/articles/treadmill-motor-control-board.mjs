@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-11',
   socialProof: '1.1k',
   h1: ['Treadmill Motor Control Board:', '8 Signs It Has Failed'],
   standfirst:
@@ -157,7 +157,7 @@ export default {
             sensor and a slipping drive belt all do the same, and they are far more common, so this sign only
             counts once those are cleared. Our guide to a
             <a href="/proform-treadmill-stops-after-a-few-minutes/" class="text-[#0F62FE] font-medium">ProForm treadmill that stops after a few minutes</a>
-            sorts cut-outs by timing.
+            sorts cut-outs by timing. If the belt gains speed rather than cutting out, our guide to a <a href="/treadmill-speeds-up-on-its-own/" class="text-[#0F62FE] font-medium">treadmill that speeds up on its own</a> works through the causes in a safe order.
           </p>
           <p>
             <strong>5. Nothing lights at all.</strong> On many machines the console is powered from the

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-08',
-  modified: '2026-12-08',
+  modified: '2026-12-11',
   socialProof: '1.1k',
   h1: ['Commercial Grade Treadmills', 'Without Membership'],
   standfirst:
@@ -611,6 +611,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Budget Treadmills Without Subscription',
+      blurb: 'The Horizon T202 is the best budget treadmill without a subscription: 20 x 60 in.',
+      url: '/best-budget-treadmills-without-subscription/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Treadmills Without Subscriptions',

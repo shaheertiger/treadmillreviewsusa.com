@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-11',
   h1: ['Superun Treadmill Reviews:', 'Walking Pads, Specs, Warranty'],
   standfirst:
     'Superun is a real, low-cost walking pad brand, not a scam, and its 6% incline pad at about $94 on Amazon is a fair buy for slow desk walking. Expect a 12-month warranty, listings that contradict each other on incline and capacity, and a brand that is cheap rather than well documented.',
@@ -298,7 +298,7 @@ export default {
             $249.99 Walk&amp;Run. Second, the store's 2-in-1s are rated at 300 lb and 3.0 HP, while the Amazon 2-in-1
             listings claim 400 lb and 3.5 HP. That may mean the Amazon machines are newer or heavier-built versions. It may
             equally mean the Amazon copy is more generous than the engineering. We cannot tell from the outside, and
-            Superun does not publish a spec sheet that would settle it. The <a href="/ajoosos-treadmills/" class="text-[#0F62FE] font-medium">AJOOSOS 2-in-1</a> has the same problem in a sharper form: its listing title gives a 2.0 HP motor, and we found no other figure we could confirm.
+            Superun does not publish a spec sheet that would settle it. The <a href="/ajoosos-treadmills/" class="text-[#0F62FE] font-medium">AJOOSOS 2-in-1</a> has the same problem in a sharper form: its listing title gives a 2.0 HP motor, and we found no other figure we could confirm. Our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad guide</a> weighs similar claims on another brand’s handle-bar pads.
           </p>
           <p>
             Our advice is to treat the store figures as the floor. If you need 400 lb, ask the seller to confirm it for the

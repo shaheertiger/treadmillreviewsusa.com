@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Safety',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-07',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '1.1k',
   h1: ['Treadmill Electric Shock', 'or Just Static?'],
   standfirst:
@@ -115,7 +115,7 @@ export default {
             you are carrying a small charge at a high voltage but with almost no energy behind it. When
             your fingertip approaches the console, a heart-rate grip or the metal rail, that charge jumps
             the last fraction of an inch as a spark. You feel one sharp prick, you may hear a click, and
-            in a dark room you may see a blue flash. Then it is over.
+            in a dark room you may see a blue flash. Then it is over. If you suspect your trainers play a part, our page on <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">shoes and treadmill static shock</a> explains how soles hold the charge.
           </p>
           <p>
             That pattern has four fingerprints, and genuine static nearly always shows all of them:
@@ -628,6 +628,12 @@ export default {
   ],
   relatedHeading: 'Related Electrical and Safety Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Do Shoes Cause Treadmill Static Shock?',
+      blurb: 'Yes: rubber and foam soles charge against the belt and keep the charge on you.',
+      url: '/do-shoes-cause-treadmill-static-shock/',
+    },
     {
       kicker: 'Parent guide',
       title: 'Why Does My Treadmill Shock Me?',

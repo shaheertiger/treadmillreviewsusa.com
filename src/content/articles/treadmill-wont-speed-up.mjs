@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-02',
-  modified: '2026-12-08',
+  modified: '2026-12-11',
   socialProof: '1.2k',
   h1: ["Treadmill Won't Speed Up:", 'Speed Caps, Power, Belt Drag and Electronics'],
   standfirst:
@@ -124,7 +124,7 @@ export default {
             set,&rdquo; and that you can override it at any time during a workout. So if a class seems to stop
             speeding up at the same figure every time, check that setting before anything else. iFIT also says
             SmartAdjust is not available for manual workouts, which is a quick test: if the speed rises normally in
-            manual mode, the hardware is fine.
+            manual mode, the hardware is fine. For the opposite problem, see our guide to a <a href="/treadmill-speeds-up-on-its-own/" class="text-[#0F62FE] font-medium">treadmill that speeds up by itself</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Program peak speeds and heart-rate programs (Sole)</h3>
           <p>

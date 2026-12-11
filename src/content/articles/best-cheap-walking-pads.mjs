@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-01',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   method:
     'How we chose: Amazon listings (titles and bullet points) read through Amazon’s product API on 1 Dec 2026, plus makers’ own pages where they loaded. Not tested hands-on.',
   h1: ['Best Cheap', 'Walking Pads'],
@@ -88,6 +88,8 @@ export default {
             pad's Amazon title and bullet points as they read on 1 December 2026, or from the maker's own page
             where it says so. Motor horsepower appears in a card's specifications only where the listing gives it,
             and the cons flag the cases where the figure looks like a peak rating dressed up as a working one.
+            For one budget brand whose listings make big claims, see our
+            <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a>.
           </p>`,
     },
     {
@@ -791,6 +793,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad and Budget Guides',
   related: [
+    {
+      kicker: 'Review',
+      title: 'KASSADIN Walking Pad Review',
+      blurb: 'KASSADIN sells 4 near-identical handlebar walking pads on Amazon for $98.99 to $129.99 (11 Dec 2026), but its 10 mph, 3.5 HP and 400 lb…',
+      url: '/kassadin-walking-pad/',
+    },
     {
       kicker: 'Review',
       title: 'GYMAX Treadmill Reviews',

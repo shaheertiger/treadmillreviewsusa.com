@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-08',
-  modified: '2026-12-08',
+  modified: '2026-12-11',
   socialProof: '1.9k',
   h1: ['Treadmill Calibration:', 'The Machine, the Watch and Which to Trust'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             the belt slips on the roller, the display stays confident while your feet go slower.
             Our guide to the
             <a href="/treadmill-speed-sensor/" class="text-[#0F62FE] font-medium">treadmill speed sensor</a>
-            explains how that sensor works and how it fails.
+            explains how that sensor works and how it fails. If the speed climbs without any input from you, read our guide to a <a href="/treadmill-speeds-up-on-its-own/" class="text-[#0F62FE] font-medium">treadmill that speeds up by itself</a> before recalibrating anything.
           </p>
           <p>
             <strong>Distance is just speed multiplied by time.</strong> There is no separate

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2026-12-11',
   socialProof: '1.2k',
   h1: ['XTERRA Treadmill Troubleshooting:', 'Power, Belt, Error Codes and Console'],
   standfirst:
@@ -186,7 +186,7 @@ export default {
             because the treadmill may not be grounded. A grounded outlet and a humidifier in a dry room
             help; our guide to
             <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>
-            covers mats and other fixes.
+            covers mats and other fixes. If you wonder whether your footwear is to blame, read <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">do shoes cause treadmill static shock</a>.
           </p>`,
     },
     {

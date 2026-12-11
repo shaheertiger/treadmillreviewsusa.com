@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-21',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '1.2k',
   h1: ['Best Folding Treadmills With Incline', 'Real Treadmills That Climb, Then Fold Away'],
   standfirst:
@@ -434,7 +434,7 @@ export default {
           <p>
             And if your real constraint is that the machine must slide under a sofa or bed, no
             folding treadmill on this page will do it; that is a walking pad’s job, and incline on
-            walking pads is usually a few per cent.
+            walking pads is usually a few per cent. Our <a href="/vitalwalk-walking-pad/" class="text-[#0F62FE] font-medium">Vitalwalk walking pad guide</a> looks at one brand that sells both incline walking pads and folding treadmills.
           </p>`,
     },
   ],

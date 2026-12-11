@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-21',
-  modified: '2026-12-01',
+  modified: '2026-12-11',
   h1: ['LONTEK Walking Pad Review:', '15% and 32% Incline Checked'],
   standfirst:
     'A LONTEK walking pad is a cheap, credible choice for incline walking at home if you buy the right listing: the 15% and 32% figures belong to two different machines, both set by hand with fold-out legs rather than a motor, and the listing warranty is one year. This page reads every current LONTEK listing on Amazon and says which figures hold together and which do not.',
@@ -216,7 +216,7 @@ export default {
             Five LONTEK machines stood out on Amazon on 21 November 2026 as distinct products with complete bullets: two
             versions of the "15%/32%" pad, a vibration pad, and two folding treadmills with handles. Prices below are
             what Amazon showed that day and change often. Specifications are the listing's own claims; LONTEK publishes
-            nothing elsewhere that we could check them against.
+            nothing elsewhere that we could check them against. We take the same listing-by-listing approach in our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a>.
           </p>
           <p>
             Read the cards with one rule in mind: on LONTEK's variation listings, the colour you pick decides the

@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-01',
-  modified: '2026-12-10',
+  modified: '2026-12-11',
   h1: ['Toputure Walking Pad Review:', 'Five Models, Checked'],
   standfirst:
     'Toputure sells five walking pads on Amazon US, listed seven times, from $164.99 to $399.99 on 1 December 2026. The $164.99 10% incline pad is the best value: a 3.0 HP brushless motor, 300 lb, 6.2 mph and a stated belt size. The $269.99 model is the one to buy for a powered 15% incline. Every listing that states a warranty says one year.',
@@ -248,7 +248,7 @@ export default {
             <strong>Toputure is a real Amazon seller brand that specialises in incline walking pads, but it publishes very
             little about itself outside its listings.</strong> A search of Amazon US for “Toputure” on 1 December 2026
             returned seven walking pad listings carrying the brand, and nothing else: no ellipticals, dumbbells or
-            accessories, which makes it narrower than most Amazon-first fitness brands.
+            accessories, which makes it narrower than most Amazon-first fitness brands. Our <a href="/vitalwalk-walking-pad/" class="text-[#0F62FE] font-medium">Vitalwalk walking pad review</a> covers another Amazon brand selling incline pads.
           </p>
           <p>
             We tried the brand’s website, toputure.com, on 1 December 2026. It answered with a “verifying your connection”
@@ -264,7 +264,7 @@ export default {
             stronger spring, and rubber pads”, appear almost word for word on Rayspace’s 12% handlebar pads, while the
             exact warranty paragraph (“We promise to provide a one-year warranty… click Contact Seller”) also appears on a
             HomeTro pad. Shared listing copy is common on Amazon and does not prove shared hardware, but it is a reason to
-            compare those pads side by side.
+            compare those pads side by side. Our guide to <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pads</a> lines up another brand’s near-identical handle-bar listings in the same way.
           </p>
           <p>
             Is it legit? Yes, in the sense that the products exist, are sold through Amazon’s normal checkout with a stated

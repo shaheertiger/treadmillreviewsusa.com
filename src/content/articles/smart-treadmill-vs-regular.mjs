@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-06',
-  modified: '2026-12-08',
+  modified: '2026-12-11',
   socialProof: '2.1k',
   h1: ['Smart Treadmill vs', 'Regular Treadmill'],
   standfirst:
@@ -40,7 +40,7 @@ export default {
             value.</strong> The money a large touchscreen adds to the price, plus the membership, buys
             a stronger motor, a longer deck or better cushioning instead — the parts that decide how
             the machine feels and how long it lasts. A tablet on a shelf and a third-party app can
-            cover most of what the built-in screen does, often without locking you to one brand. If sturdier mechanicals are the priority, our list of <a href="/best-commercial-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">heavy-duty treadmills that need no subscription</a> is a good place to start.
+            cover most of what the built-in screen does, often without locking you to one brand. If sturdier mechanicals are the priority, our list of <a href="/best-commercial-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">heavy-duty treadmills that need no subscription</a> is a good place to start. If budget is the tighter limit, start with our picks for the <a href="/best-budget-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best budget treadmills without a subscription</a> instead.
           </p>
           <p>
             The middle ground is wider than the marketing suggests. Many regular treadmills now

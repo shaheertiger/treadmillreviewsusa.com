@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-11',
   socialProof: '1.1k',
   h1: ['Best Basic Treadmills', 'for Walking'],
   standfirst:
@@ -345,7 +345,7 @@ export default {
           </ul>
           <p>
             Our guide to the <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">best treadmills without subscriptions</a>
-            covers machines at every price that do not lock features behind a membership.
+            covers machines at every price that do not lock features behind a membership. For the lower end of that range, see our guide to the <a href="/best-budget-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best budget treadmills without a subscription</a>.
           </p>`,
     },
     {

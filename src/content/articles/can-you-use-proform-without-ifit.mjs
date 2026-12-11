@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-11',
   h1: ['Can You Use a ProForm', 'Without iFIT?'],
   standfirst:
     'Yes. Every ProForm treadmill runs in manual mode with no paid iFIT membership: the belt, the speed and incline buttons and the full hardware range all work. What you lose is the class library, the automatic trainer control and, on the touchscreen models, the streaming apps.',
@@ -61,7 +61,7 @@ export default {
             covers machines built with no platform at all. If you are comparing the sister brand,
             our answer to
             <a href="/can-you-use-nordictrack-without-ifit/" class="text-[#0F62FE] font-medium">whether you can use a NordicTrack without iFIT</a>
-            reaches the same conclusion on the same platform.
+            reaches the same conclusion on the same platform. If keeping the cost down matters as much as skipping the app, see our shortlist of the <a href="/best-budget-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best budget treadmills without a subscription</a>.
           </p>`,
     },
     {

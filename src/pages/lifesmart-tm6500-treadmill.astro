@@ -17,7 +17,7 @@ const PRODUCTS = [
     amazonLabel: "Shop Similar on Amazon",
     image: null,
     reviewUrl: null,
-    priceRange: "Check Costco: price could not be checked on 7 Dec 2026",
+    priceRange: "Check Costco: price could not be checked on 11 Dec 2026",
     priceBounds: null,
     specs: "22 in. pivoting touchscreen · 4.0 HP brushless · up to 14 mph · 20 x 60 in. belt · 325 lb · 30 programs · PowerTouch auto-fold · 1 yr warranty",
     pros: [
@@ -28,12 +28,12 @@ const PRODUCTS = [
     ],
     cons: [
       "One-year limited warranty, per the TM6500 manual and LifeSmart’s warranty page",
-      "Costco’s page gives two incline figures, 10% (with -3% decline) and 15%",
+      "Costco’s page gives two incline figures; the manual says -3% to 15%",
       "Not sold on Amazon or on LifeSmart’s own store; Costco Direct, online only",
       "LifeSmart does not say whether 4.0 HP is a continuous or a peak rating",
     ],
     bottomLine: "Worth it for a Costco member who wants a big screen and a self-folding deck and values Costco’s returns more than a long warranty.",
-    description: "The TM6500 is the Costco version of LifeSmart’s top PowerTouch treadmill. Costco’s listing gives a 22-inch HD pivoting touchscreen with casting technology, a 4.0 HP quiet brushless motor, a 14 mph top speed, a 20 by 60-inch two-ply commercial-grade belt, 30 programs, a 325 lb maximum user weight and a 231 lb machine weight. Its highlights give 10% incline and -3% decline; its specification table gives a 15% maximum incline. The TM6500 manual describes the PowerTouch automatic folding system and carries a one-year limited warranty. It is a Costco Direct item delivered to the door or a ground-floor room. Costco’s page could not be checked for a price on 7 December 2026.",
+    description: "The TM6500 is the Costco version of LifeSmart’s top PowerTouch treadmill. Costco’s listing gives a 22-inch HD pivoting touchscreen with casting technology, a 4.0 HP quiet brushless motor, a 14 mph top speed, a 20 by 60-inch two-ply commercial-grade belt, 30 programs, a 325 lb maximum user weight and a 231 lb machine weight. Its highlights give 10% incline and -3% decline; its specification table gives a 15% maximum incline, and the TM6500 manual gives an incline range of -3% to 15%. The TM6500 manual describes the PowerTouch automatic folding system and carries a one-year limited warranty. It is a Costco Direct item delivered to the door or a ground-floor room. Costco’s page could not be checked for a price on 7 or 11 December 2026.",
   },
   {
     id: "lifesmart-tm5000",
@@ -45,7 +45,7 @@ const PRODUCTS = [
     amazonLabel: "Check Price on Amazon",
     image: {"url":"https://m.media-amazon.com/images/I/4105NgoIU0L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
-    priceRange: "About $1,699 (Amazon, 7 Dec 2026)",
+    priceRange: "About $1,699 (Amazon, 11 Dec 2026)",
     priceBounds: {"low":1699,"high":1699},
     specs: "16 in. touchscreen · 4.0 HP brushless · 0.6–14 mph · 15% incline, -3% decline · 20 x 60 in. belt · PowerTouch auto-fold",
     pros: [
@@ -60,7 +60,7 @@ const PRODUCTS = [
       "The same one-year LifeSmart warranty, and Amazon delivery is to the curb",
     ],
     bottomLine: "The pick if you want the TM6500’s motor, speed and self-folding deck from Amazon rather than Costco, and can live with a smaller screen.",
-    description: "The TM5000 is the nearest LifeSmart to the TM6500 that Amazon sells. Its Amazon listing, checked on 7 December 2026 at $1,699, gives a 4.0 HP brushless motor, 0.6 to 14 mph, 15% power incline and -3% power decline, a 20 by 60-inch embossed two-ply belt on a cushioned deck, aluminium side rails, a 16-inch full-colour touchscreen with smart-device mirroring, Bluetooth for apps such as Kinomap and Zwift, USB, USB-C and wireless charging, dual fans and Bluetooth speakers, with the PowerTouch automatic fold. LifeSmart rates it for 310 lb.",
+    description: "The TM5000 is the nearest LifeSmart to the TM6500 that Amazon sells. Its Amazon listing, checked on 11 December 2026 at $1,699, gives a 4.0 HP brushless motor, 0.6 to 14 mph, 15% power incline and -3% power decline, a 20 by 60-inch embossed two-ply belt on a cushioned deck, aluminium side rails, a 16-inch full-colour touchscreen with smart-device mirroring, Bluetooth for apps such as Kinomap and Zwift, USB, USB-C and wireless charging, dual fans and Bluetooth speakers, with the PowerTouch automatic fold. LifeSmart rates it for 310 lb.",
   },
 ];
 
@@ -83,7 +83,7 @@ const schema = {
           name: "What are the LifeSmart TM6500 PowerTouch treadmill specs?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Costco lists a 22-inch HD pivoting touchscreen with casting, a 4.0 HP brushless motor, 14 mph, a 20 by 60-inch two-ply belt, 30 programs, a 325 lb capacity and a 231 lb machine weight, with PowerTouch automatic folding. Its page gives incline both as 10% with -3% decline and as 15%, so confirm it before buying.",
+            text: "Costco lists a 22-inch HD pivoting touchscreen with casting, a 4.0 HP brushless motor, 14 mph, a 20 by 60-inch two-ply belt, 30 programs, a 325 lb capacity and a 231 lb machine weight, with PowerTouch automatic folding. Costco's page gives incline both as 10% and as 15%, but the TM6500 manual gives a range of -3% to 15% and a speed range of 0.6 to 14 mph.",
           },
         },
         {
@@ -91,7 +91,7 @@ const schema = {
           name: "How much is the LifeSmart TM6500 at Costco?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "We could not confirm it. Costco's page showed us no price on 5 or 30 November 2026 and refused our requests on 7 December 2026, so check Costco.com for the current price. For comparison, the TM5000 was $1,699 on Amazon on 7 December 2026, and Costco's TM22X was recorded at $1,599.99 delivered in January 2026.",
+            text: "We could not confirm it. Costco's page showed us no price on 5 or 30 November 2026 and refused our requests on 7 and 11 December 2026, so check Costco.com for the current price; it is not sold on Amazon. For comparison, the TM5000 was $1,699 on Amazon on 11 December 2026, and Costco's TM22X was recorded at $1,599.99 delivered in January 2026.",
           },
         },
         {
@@ -99,7 +99,7 @@ const schema = {
           name: "Is the LifeSmart TM6500 a good treadmill?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "On paper it is LifeSmart's best-equipped model: the TM5000's motor, speed and belt with a larger 22-inch screen and a 325 lb rating. Its weaknesses are a one-year warranty and a conflicting incline figure. It suits Costco members who value the screen and the self-folding deck and will rely on Costco's returns.",
+            text: "On paper it is LifeSmart's best-equipped model: the TM5000's motor, speed and belt with a larger 22-inch screen and a 325 lb rating. Its weaknesses are a one-year, parts-only warranty and a Costco listing that gives incline two ways (the manual says -3% to 15%). It suits Costco members who value the screen and the self-folding deck and will rely on Costco's returns.",
           },
         },
         {
@@ -112,10 +112,10 @@ const schema = {
         },
         {
           "@type": "Question",
-          name: "Is the LifeSmart TM6500 sold on Amazon?",
+          name: "What does error E15 mean on a LifeSmart TM6500?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. On 7 December 2026 Amazon's search for the TM6500 returned other LifeSmart models. The closest Amazon sells is the TM5000 at $1,699, with a 16-inch screen, 15% incline, -3% decline and a 310 lb rating.",
+            text: "The TM6500 manual lists E15 as a servo motor fault caused by incorrect positioning: the treadmill still runs, but incline and folding are disabled. To recalibrate, remove the safety key, hold Incline- and Speed- together for 3 seconds, release at the beep and wait for recalibration to finish. If it returns, contact Costco.",
           },
         },
         {
@@ -142,7 +142,7 @@ const schema = {
       description: description,
       author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
       datePublished: "2026-12-07",
-      dateModified: "2026-12-07",
+      dateModified: "2026-12-11",
       publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
     },
     ...PRODUCTS.map((product) => ({
@@ -194,7 +194,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
   ogType="article"
   article={{
     publishedTime: "2026-12-07",
-    modifiedTime: "2026-12-07",
+    modifiedTime: "2026-12-11",
     author: "Shaheer Ali Khan",
     section: "Fitness Equipment",
     tags: [
@@ -227,7 +227,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
         <div class="ed-byline-text">
           By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
-          Updated December 7, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          Updated December 11, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
           <span class="ed-method">Based on the maker’s specification sheet and manual, retailer listings and owner reports. Not tested hands-on.</span>
         </div>
         <a href="#lifesmart-tm6500" class="btn-ghost">View products</a>
@@ -248,9 +248,10 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           The LifeSmart TM6500 PowerTouch is a motorised folding treadmill sold online by Costco (item 1975952). Costco&rsquo;s
           listing gives a 22-inch HD pivoting touchscreen with casting, a 4.0 HP brushless motor, a top speed of 14 mph, a
           20 by 60-inch two-ply belt, 30 programs and a 325 lb maximum user weight, with LifeSmart&rsquo;s PowerTouch
-          automatic fold. The same Costco page gives two incline figures, 10% with a -3% decline and 15%, so treat incline as
-          unconfirmed. We could not check Costco&rsquo;s price: its page did not show us one on 5 or 30 November 2026,
-          and refused our requests on 7 December 2026, so check the current Costco price before you buy. We have not tested the TM6500 hands-on. Every figure here comes from Costco&rsquo;s listing, the TM6500
+          automatic fold. The same Costco page gives two incline figures, 10% with a -3% decline and 15%; the TM6500
+          operating manual settles it with an incline range of -3% to 15% and a speed range of 0.6 to 14 mph. We could not
+          check Costco&rsquo;s price: its page did not show us one on 5 or 30 November 2026, and refused our requests on
+          7 and 11 December 2026, so check the current Costco price before you buy. We have not tested the TM6500 hands-on. Every figure here comes from Costco&rsquo;s listing, the TM6500
           operating manual, LifeSmart&rsquo;s own pages as our LifeSmart guide recorded them, or Amazon, with the date given.
         </p>
 
@@ -267,7 +268,9 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><a href="#powertouch">PowerTouch Folding, and the Back Lifting on Incline</a></li>
             <li><a href="#warranty">TM6500 Warranty and Costco Returns</a></li>
             <li><a href="#how-to-buy">How to Buy a TM6500: Costco, Amazon or the Maker</a></li>
-            <li><a href="#space-power">Space, Power and Setting It Up</a></li>
+            <li><a href="#space-power">TM6500 Assembly, Space and Power Requirements</a></li>
+            <li><a href="#error-codes">LifeSmart TM6500 Error Codes and Troubleshooting</a></li>
+            <li><a href="#maintenance">TM6500 Maintenance: Lubrication and Belt Care</a></li>
             <li><a href="#reviews">LifeSmart TM6500 Reviews: What to Look For</a></li>
             <li><a href="#who-should-buy">Who Should Buy the LifeSmart TM6500</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
@@ -280,16 +283,16 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <strong>The LifeSmart TM6500 is a good buy for a Costco member who wants a 22-inch touchscreen and a deck that
             folds itself, and who is comfortable relying on Costco&rsquo;s returns rather than a long warranty.</strong> On paper
             it matches LifeSmart&rsquo;s best Amazon model, the TM5000, on motor, speed and belt, and adds a larger, pivoting
-            screen and a higher 325 lb rating. Against it stand a one-year warranty and an incline figure that Costco&rsquo;s own
-            page gives two ways.
+            screen and a higher 325 lb rating. Against it stand a one-year warranty and a Costco listing that gives incline two ways,
+            though the TM6500 manual settles it at -3% to 15%.
           </p>
           <ul>
-            <li><strong>Price:</strong> Costco&rsquo;s page could not be checked on 7 December 2026; check the current Costco
-            price. For comparison, the TM5000 was $1,699 on Amazon that day.</li>
-            <li><strong>Key figures (Costco):</strong> 22 in. pivoting touchscreen, 4.0 HP brushless, 14 mph, 20 x 60 in. belt, 325 lb, 30 programs, 231 lb.</li>
+            <li><strong>Price:</strong> Costco&rsquo;s page could not be checked on 7 or 11 December 2026; check the current Costco
+            price. For comparison, the TM5000 was $1,699 on Amazon on 11 December 2026.</li>
+            <li><strong>Key figures (Costco):</strong> 22 in. pivoting touchscreen, 4.0 HP brushless, 14 mph, 20 x 60 in. belt, 325 lb, 30 programs, 231 lb. The manual adds an incline range of -3% to 15%.</li>
             <li><strong>Warranty:</strong> one-year limited, per the TM6500 manual and LifeSmart&rsquo;s warranty page.</li>
             <li><strong>Where to buy:</strong> Costco.com only (Costco Direct). Not on Amazon or LifeSmart&rsquo;s store.</li>
-            <li><strong>Status:</strong> we found no discontinuation notice for the TM6500 on 7 December 2026; the discontinued model is the TM4500.</li>
+            <li><strong>Status:</strong> we found no discontinuation notice for the TM6500 on 7 or 11 December 2026; the discontinued model is the TM4500.</li>
           </ul>
           <p>
             This page goes deeper on one model. For the full range, see our guide to <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmills</a>; for every model priced side by side, our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a LifeSmart treadmill costs</a>.
@@ -366,8 +369,8 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Model / item</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM6500 PowerTouch; Costco item 1975952</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Screen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 in. HD pivoting touchscreen with casting technology</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP quiet brushless (continuous or peak not stated)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Top speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline / decline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% incline and -3% decline (highlights); 15% maximum incline (spec table)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco, conflicting</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Top speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6 to 14 mph, in 0.1 mph steps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco; TM6500 manual</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline / decline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3% to 15% (manual); Costco gives 10% / -3% in its highlights and 15% in its spec table</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM6500 manual; Costco conflicting</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in., two-ply commercial-grade</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 built-in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco</td></tr>
@@ -401,11 +404,13 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Incline: 10% or 15%?</h3>
           <p>
             Costco&rsquo;s listing gives &ldquo;10% Incline / -3% Decline&rdquo; in its highlights and &ldquo;Maximum Incline:
-            15 Percent&rdquo; in its specification table. Both cannot be right for the same machine. The closest LifeSmart sold
-            elsewhere, the TM5000, is listed on Amazon at 15% incline and -3% decline, and the TM4000C and discontinued
-            TM4500 at 10% and -3%. The TM6500 could plausibly be either. If incline walking is the main reason you are buying,
-            ask Costco&rsquo;s customer service to confirm the figure in writing, or check the label and manual on delivery and
-            return it inside Costco&rsquo;s policy if it is not what you were sold.
+            15 Percent&rdquo; in its specification table. Both cannot be right for the same machine. <strong>The TM6500
+            operating manual answers it: &ldquo;Incline range: -3% to 15%.&rdquo;</strong> Its quick-incline keys run -3, 0, 2,
+            4, 6, 10, 12 and 15, which only makes sense on a machine that reaches 15%. That matches the TM5000, its closest
+            relative, which Amazon lists at 15% and -3%; we cannot say where the 10% figure in Costco&rsquo;s highlights came
+            from, but it matches the TM4500 and TM4000C, both listed at 10% and -3%. If incline walking is the reason you are buying,
+            check the incline keys on the console when the treadmill arrives; it is still within Costco&rsquo;s return window
+            if it is not what you were sold.
           </p>
           <p>
             The -3% decline is worth having either way. It is one of the few things a LifeSmart offers that most rivals at
@@ -425,7 +430,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <h2>LifeSmart TM6500 Price at Costco</h2>
 <p>
             Costco is the only seller of a new TM6500 we found, and its page has been hard to read. On 5 and 30 November
-            2026 it loaded without a price, as our LifeSmart guide and cost guide record, and on 7 December 2026 Costco&rsquo;s
+            2026 it loaded without a price, as our LifeSmart guide and cost guide record, and on 7 and 11 December 2026 Costco&rsquo;s
             servers refused our requests (&ldquo;too many requests&rdquo;). <strong>We therefore have no TM6500 price we can
             stand behind; check the current price on Costco.com.</strong> The table sets out the dated prices we do hold for
             the TM6500 and the LifeSmarts nearest to it, so you can judge a Costco price when you see one.
@@ -433,16 +438,16 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
             <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model and seller</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source and date</th></tr></thead>
             <tbody>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM6500, Costco</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not shown to us</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco, 5 and 30 Nov 2026; page unavailable 7 Dec 2026</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM6500, Costco</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not shown to us</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco, 5 and 30 Nov 2026; page unavailable 7 and 11 Dec 2026</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM6500, open-box reseller</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$900, sold out</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reseller page, 7 Dec 2026: &ldquo;like new&rdquo;, no return policy, delivery quoted separately</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM5000, Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, 7 Dec 2026</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM5000, Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, 11 Dec 2026 (also $1,699 on 7 Dec)</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM22X, Costco</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,599.99 delivered</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Slickdeals post, January 2026, as recorded in our LifeSmart guide</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM4000C, LifeSmart / Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LifeSmart, 5 Nov 2026; Amazon, 30 Nov 2026 (our cost guide)</td></tr>
             </tbody>
           </table></div>
           <p>
             The useful benchmarks are the TM5000 and TM22X. The TM5000 has the same motor rating, speed and belt with a
-            smaller 16-inch screen, at $1,699 on Amazon on 7 December 2026; the TM22X has the same 22-inch screen and 325 lb
+            smaller 16-inch screen, at $1,699 on Amazon on 11 December 2026; the TM22X has the same 22-inch screen and 325 lb
             rating. A Costco price well below those figures is good value for the TM6500&rsquo;s specification; one above
             them buys you mainly Costco&rsquo;s returns policy and delivery. Costco runs member promotions on fitness
             equipment, so if you are not in a hurry it can pay to check its page over a few weeks.
@@ -466,11 +471,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <tbody>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Status</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Listed at Costco</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Discontinued (LifeSmart)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Current</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Listed at Costco</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Current</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Where sold</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco online</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Formerly Costco, LifeSmart</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, LifeSmart</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco online</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LifeSmart, retailers, Amazon</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check Costco (not shown to us 5 and 30 Nov; page unavailable 7 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Was $999.99 at Costco (Sole&rsquo;s blog); $1,699 last at LifeSmart</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699 (Amazon, 7 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,599.99 delivered (Costco, January 2026, via Slickdeals)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199 (LifeSmart, 5 Nov; Amazon, 30 Nov 2026)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check Costco (not shown to us 5 and 30 Nov; page unavailable 7 and 11 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Was $999.99 at Costco (Sole&rsquo;s blog); $1,699 last at LifeSmart</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699 (Amazon, 11 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,599.99 delivered (Costco, January 2026, via Slickdeals)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199 (LifeSmart, 5 Nov; Amazon, 30 Nov 2026)</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Screen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 in. pivoting touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LED console</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 in. touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 in. pivoting touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LED console</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 HP brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.5 HP brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 HP brushless</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;14 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14 mph</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline / decline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% / -3%, or 15% (Costco gives both)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% / -3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% / -3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%; no decline stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% / -3%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline / decline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3% to 15% (manual; Costco also shows 10%)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% / -3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% / -3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%; no decline stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% / -3%</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Quoted as 300, 325 and 350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">310 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td></tr>
@@ -502,11 +507,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><strong>The capacity.</strong> The TM6500 has one clear 325 lb figure. The TM4500&rsquo;s was quoted as 300, 325
             and 350 lb in different places, and LifeSmart&rsquo;s page did not state one.</li>
             <li><strong>The price.</strong> Costco sold the TM4500 for $999.99, according to Sole&rsquo;s blog. We could not
-            check the TM6500&rsquo;s Costco price on 7 December 2026, but expect the big screen to cost noticeably more; the
-            TM5000, its nearest relative, was $1,699 on Amazon that day.</li>
+            check the TM6500&rsquo;s Costco price on 7 or 11 December 2026, but expect the big screen to cost noticeably more; the
+            TM5000, its nearest relative, was $1,699 on Amazon on 11 December 2026.</li>
           </ul>
           <p>
-            What stays the same: a 20 by <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch belt</a>, 14 mph, the -3% decline (if Costco&rsquo;s 10% figure is the right one),
+            What stays the same: a 20 by <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch belt</a>, 14 mph, the -3% decline,
             the PowerTouch fold and the one-year warranty. If you liked the TM4500 for its deck and speed and do not want a
             touchscreen, the TM4000C at $1,199 is the closer match. If you want the screen, the TM6500 is the Costco way to
             get it.
@@ -530,19 +535,42 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><strong>Casting</strong> means you show what is on your own phone or tablet on the 22-inch screen. That is
             how you would watch a streaming service or a class app on it: through your device, not a built-in app store.</li>
             <li><strong>No named subscription.</strong> Costco&rsquo;s listing does not tie the TM6500 to a paid class
-            platform the way NordicTrack ties its screens to <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium" data-autolink>iFIT</a>. That keeps running costs down, but it also means there is no
-            built-in automatic control of speed and incline by a class.</li>
+            platform the way NordicTrack ties its screens to <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium" data-autolink>iFIT</a>. That keeps running costs down, but there is no built-in class library that
+            changes speed and incline for you.</li>
           </ul>
           <p>
-            For apps, LifeSmart&rsquo;s Amazon listing for the sister TM5000 names Bluetooth compatibility with Kinomap and
-            Zwift. Costco&rsquo;s TM6500 listing, as we could read it, does not list apps by name, so we cannot confirm that
-            the TM6500 works with the same ones. If app control matters, ask Costco or LifeSmart before buying; our <a href="/best-treadmills-for-zwift/" class="text-[#0F62FE] font-medium">best treadmills for Zwift</a> explains what &ldquo;compatible&rdquo; usually
-            means on a non-branded treadmill. For other big-screen machines, see our <a href="/best-treadmills-with-screens/" class="text-[#0F62FE] font-medium">best treadmills with screens</a>.
+            The TM6500 operating manual fills in what Costco&rsquo;s listing leaves out. It gives three ways to put your own
+            device on the screen: <strong>AirPlay</strong> for Apple devices, <strong>Miracast</strong> for compatible
+            Android devices, and <strong>USB CAST</strong>, a wired connection using a casting cable the manual says is
+            included. Android phones are prompted to download a mirroring app. The manual also warns that some third-party
+            apps restrict screen sharing &ldquo;due to app-specific policies, not a treadmill malfunction&rdquo;, so a streaming
+            service that blocks mirroring will show a blank or black screen however the TM6500 is set up.
           </p>
           <p>
-            Costco&rsquo;s description and retailer copies of it also list 30 built-in programs, a <a href="/best-treadmills-with-fan/" class="text-[#0F62FE] font-medium" data-autolink>cooling fan</a> and a heart-rate
-            monitor. The listing does not name the programs or say whether heart rate is read through hand grips or a
-            strap, so we do not either.
+            For apps, the manual names two. <strong>Kinomap</strong> connects over Bluetooth FTMS (you choose the device whose
+            name begins &ldquo;TM6500&rdquo;), and <strong>Zwift</strong> pairs under Run Speed. That is the same pair the
+            TM5000&rsquo;s Amazon listing names. Our <a href="/best-treadmills-for-zwift/" class="text-[#0F62FE] font-medium">best treadmills for Zwift</a> explains what &ldquo;compatible&rdquo; usually
+            means on a non-branded treadmill. For other big-screen machines, see our <a href="/best-treadmills-with-screens/" class="text-[#0F62FE] font-medium">best treadmills with screens</a>.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Console feature</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the TM6500 manual says</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Screen casting</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AirPlay, Miracast and wired USB CAST; casting cable included</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Screen orientation</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">An on-screen button rotates the display between portrait and landscape; the console itself rotates</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wi-Fi and account</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Connect to Wi-Fi and log in to save workouts to the cloud; a My Data page shows history</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Kinomap (Bluetooth FTMS) and Zwift; default music and video apps; USB drive media</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Beginner, Fat-Burning, HIIT and Climbing groups, each program 16 segments; custom programs; goal mode (time, distance or calories); heart-rate control</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heart rate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hand-pulse sensors on the handlebar, or a Bluetooth heart-rate monitor within 5 m (16 ft)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Quick keys</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline -3, 0, 2, 4, 6, 10, 12, 15; speed 2, 4, 6, 8, 10, 12, 13, 14 mph; plus a speed knob</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Other</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Three-setting fan (high, low, off), USB charging, wireless charging pad, magnetic safety key</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Costco&rsquo;s description gives 30 built-in programs; the manual lists the program groups but not a count, so we
+            take 30 from Costco. The heart-rate control mode is the one feature worth singling out: set a target heart rate,
+            a maximum speed and a maximum incline, and the treadmill works within them. It needs a Bluetooth heart-rate monitor or
+            wearable with heart-rate broadcast turned on, which the manual notes is often off by default. The hand-grip
+            sensors are, in the manual&rsquo;s words, &ldquo;for reference only, not medical use.&rdquo;
           </p>
         </div>
 
@@ -556,6 +584,22 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             warranty. That last point is the one owners most need to know: <strong>never force the deck up or down by
             hand</strong>, even if it seems stuck.
           </p>
+          <p>The manual&rsquo;s folding pages add detail you will not find on Costco&rsquo;s listing:</p>
+          <ul>
+            <li><strong>One button.</strong> FOLD/UNFOLD sits on the right side of the console. A short press starts the
+            fold or unfold; the display shows FOLDING or UNFOLDING, then FOLD or standby when it finishes.</li>
+            <li><strong>Pause and resume.</strong> Pressing the button mid-move pauses it (FOLDPAUSE). Below a 30-degree
+            fold angle, a second press carries on folding; above 30 degrees, the manual&rsquo;s sequence takes a further
+            press to finish.</li>
+            <li><strong>Infrared sensor.</strong> If a person or pet is in the sensor&rsquo;s detection area while the deck
+            unfolds, the treadmill sounds a warning and pauses, then carries on 2 to 4 seconds after the area is clear. If
+            something obstructs the deck while it folds, it stops or returns to the unfolded position.</li>
+            <li><strong>Forced unfold.</strong> Holding the button for 2 seconds while the deck is folding makes it unfold
+            instead. If the fold does not respond at all, the manual says to press and hold the button rather than
+            moving the deck by hand.</li>
+            <li><strong>Noise.</strong> Some noise while folding is normal. Unusual noise after long use means the actuator
+            shaft may need lubricating with mechanical oil, done with the treadmill folded.</li>
+          </ul>
           <p>
             At 231 lb the TM6500 is heavy for a folding treadmill, and the fold is there to save floor space, not to make it
             portable. Plan where it will live before delivery. Our <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">treadmill dimensions guide</a> sets out the clearance to leave
@@ -571,6 +615,12 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             and locked in the running position, and then contact the retailer: LifeSmart&rsquo;s warranty is claimed through
             the place of purchase, which for a TM6500 is Costco. Do not try to correct it by lifting or pressing on the deck,
             which the manual warns against. Our guide to <a href="/treadmill-incline-not-working/" class="text-[#0F62FE] font-medium">treadmill incline problems</a> covers the general checks.
+          </p>
+          <p>
+            One thing the manual does cover is related: its E15 code (&ldquo;servo <a href="/how-long-do-treadmill-motors-last/" class="text-[#0F62FE] font-medium" data-autolink>motor failure</a>&rdquo;) leaves the treadmill
+            running but disables both incline and folding, which the manual puts down to incorrect positioning. If the console shows
+            E15, the manual gives a recalibration routine, set out in the error-code table below. It does not say that E15
+            causes the rear to lift, so treat it as a separate check, not a diagnosis.
           </p>
         </div>
 
@@ -596,7 +646,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             The rival column is a general description, not a specific machine. For named examples, the
             Horizon 7-series gives lifetime frame and motor cover, and our <a href="/best-treadmills-with-long-warranty/" class="text-[#0F62FE] font-medium">best treadmills with the longest warranty</a> ranks the rest. A
             touchscreen, a folding motor and a brushless drive controller are three more things to fail than a basic
-            treadmill has, so one year is short for a $1,550 machine.
+            treadmill has, so one year is short for a machine at this price.
           </p>
           <p>
             Costco&rsquo;s returns policy is the counterweight. It is the main reason to buy a LifeSmart at Costco rather than
@@ -626,7 +676,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             includes, and <a href="/how-to-move-a-treadmill/" class="text-[#0F62FE] font-medium">how to move a treadmill</a> covers stairs and doorways.
           </p>
           <p>
-            <strong>If you are not a Costco member</strong>, the TM5000 on Amazon ($1,699 on 7 December 2026) is the closest
+            <strong>If you are not a Costco member</strong>, the TM5000 on Amazon ($1,699 on 11 December 2026) is the closest
             LifeSmart: same motor rating, speed and belt, a 16-inch screen, 15% incline and 310 lb. Amazon&rsquo;s TM5000
             listing delivers to the curb, so budget for help getting it indoors. For a broader set of alternatives with
             longer warranties, see our <a href="/best-treadmills-with-decline/" class="text-[#0F62FE] font-medium">best treadmills with decline</a> and the <a href="/nordictrack-t-series-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack T Series</a>, whose 16-inch model matches the TM6500&rsquo;s
@@ -639,26 +689,133 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         </div>
 
         <div id="space-power" class="scroll-mt-24">
-          <h2>Space, Power and Setting It Up</h2>
+          <h2>TM6500 Assembly, Space and Power Requirements</h2>
 <p>
             Costco&rsquo;s listing gives the TM6500&rsquo;s weight, 231 lb, but we could not confirm its assembled or folded
-            dimensions from Costco or LifeSmart, so measure generously. A 20 by 60-inch belt treadmill with a console and
-            rails needs a footprint well beyond the belt itself, plus clearance behind it in case you come off the back. Our <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">treadmill space guide</a> gives the clearances safety guidance
-            recommends.
+            dimensions from Costco, LifeSmart or the manual, so measure generously. What the TM6500 operating manual does
+            give is the clearance to leave, the power it needs and how it goes together.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Requirement</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM6500 manual</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it means in practice</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Space behind</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">At least 240 cm free</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 7 ft 10 in. behind the deck: more than many rooms allow</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Space each side</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">60 cm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 2 ft on both sides, plus room for the fold to move</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Surface</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Solid, flat, level, with a mat or floor cover</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Do not place it where the surface blocks the air openings</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Outlet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Properly grounded, matching the plug; no adaptor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">If the plug does not fit, have an electrician fit a proper outlet</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GFCI</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Never use a GFCI wall outlet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rules out many bathroom, garage and basement outlets</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Backup power</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Never a generator or UPS</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Plug it straight into the wall socket</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Duty cycle</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power off for 10 minutes every 2 hours; fully off when not in use</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fine for home sessions; not for all-day walking-desk use</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Environment</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Indoor, cool and dry; not outdoors, near pools or in high humidity</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">An unheated garage or damp basement is a poor home for it</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The manual does not state a voltage, amperage or dedicated-circuit requirement in the copy we read; it says only
+            that the treadmill is for use on a nominal circuit and must be grounded. Check the rating label on the frame
+            before choosing an outlet, and if the same circuit also runs a space heater or freezer, consider a different
+            one. Our <a href="/treadmill-gfci-outlet/" class="text-[#0F62FE] font-medium">treadmill GFCI outlet guide</a> explains why treadmill makers warn
+            against GFCI outlets, and our <a href="/treadmill-electricity-usage/" class="text-[#0F62FE] font-medium">treadmill electricity guide</a> covers
+            circuits.
+          </p>
+          <p>
+            Ceiling height is the other limit. Add your height, the step-up height of the deck and the extra height that
+            15% incline brings to the front of the deck; low basement ceilings are the usual problem. Our <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">treadmill space guide</a> shows how to measure it.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How the TM6500 goes together</h3>
+          <p>
+            The manual sets out eight assembly steps. You fit the right and then
+            the left upright tube to the base, connecting the signal wires as you go; mount the handlebar set and fully
+            tighten its bolts; attach the console with four M8 by 15 mm bolts and connect its wires; tighten the upright
+            bolts; insert the safety key; then plug in, raise the incline to its highest position and fit the upright
+            covers. The parts list includes the 5 and 6 Allen keys used throughout, and a bottle of lubricating oil.
           </p>
           <ul>
-            <li><strong>Ceiling height:</strong> add your height, the step-up height of the deck and the extra height
-            incline brings to the front of the deck; low basement ceilings are the usual problem.</li>
-            <li><strong>Floor:</strong> firm and level. A mat protects the floor and helps keep the machine stable; uneven
-            floors are a common cause of rocking and of frame movement under incline.</li>
-            <li><strong>Power:</strong> a motorised fold, a large touchscreen and an incline motor all draw power. Follow the
-            electrical requirements in the TM6500 manual, use a properly grounded outlet and avoid extension leads; our <a href="/treadmill-electricity-usage/" class="text-[#0F62FE] font-medium">treadmill electricity guide</a> explains circuits.</li>
-            <li><strong>Clearance for the fold:</strong> the deck needs room to rise and fall, and PowerTouch&rsquo;s sensors
-            will stop it if anything is in the way.</li>
+            <li><strong>Pre-tighten first.</strong> The manual has you leave the upright bolts loose until the handlebar is
+            on, then tighten everything. Fully tightening early makes the later holes hard to line up.</li>
+            <li><strong>Watch the wires.</strong> The signal cables run up through the uprights, and the manual&rsquo;s tip is
+            to make sure none is pinched. Its troubleshooting table traces a blank display to a loose wire and, for the E12
+            communication fault, has you check these same cables for damage.</li>
+            <li><strong>Lubricate before first use.</strong> The manual says so twice. It is easy to miss if Costco&rsquo;s
+            White Glove crew assembles it, so ask them or do it yourself before the first walk.</li>
+            <li><strong>Two people.</strong> The manual says not to lift the treadmill and that proper lifting and moving is
+            required; at 231 lb, the base needs two people to position, using its transport wheels.</li>
           </ul>
           <p>
-            Keep the manual and the box labels. On a brand whose model numbers change often, the exact model (TM6500) and
-            the serial number are what get the right part sent if the screen or fold motor needs replacing.
+            Keep the manual and the box labels. The manual asks for your model and serial number when you call support,
+            and on a brand whose model numbers change often, the exact model (TM6500) is what gets the right part sent.
+            The manual&rsquo;s cover gives a technical support line and email for Supply Chain Sources LLC, which owns the
+            LifeSmart trademark.
+          </p>
+        </div>
+
+        <div id="error-codes" class="scroll-mt-24">
+          <h2>LifeSmart TM6500 Error Codes and Troubleshooting</h2>
+<p>
+            &ldquo;Common complaints and issues&rdquo; is one of the searches that brings people to this page. We cannot tell
+            you how often TM6500s fail, but the manual&rsquo;s troubleshooting pages list the faults LifeSmart expects and what
+            to do about each. This is the manual&rsquo;s table, condensed.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Code or symptom</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Manual&rsquo;s cause</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Manual&rsquo;s fix</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Will not start; console shows &ldquo;---- ----&rdquo;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not plugged in, or safety key not inserted</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Plug in; insert the safety key</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt drifts to one side</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Uneven belt tension</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Adjust the rear roller bolts on both sides</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Display not working</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Loose wire connection</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check wires between the console board and control board</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E01, E02</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Software or hardware overcurrent</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power off and restart; then replace control board</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E03</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Control board overheating protection</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power off and restart; then replace control board</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E04, E05</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Input voltage too low or too high</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Restart; check the incoming voltage; then control board</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E06 to E09</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor or motor wiring fault, or a stuck moving part</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power off for 1 minute; check motor wires, moving parts and for a burning smell; lubricate; motor or board if needed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E10</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Overload (electrical overcurrent)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power off and restart; then control board or motor</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E12</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Communication failure between systems</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Restart; check console-to-control-board wires; then board</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">E15</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Servo motor fault from incorrect positioning; runs, but incline and fold disabled</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Recalibrate (below)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>The E15 recalibration</strong> is the one fix an owner can safely do. Per the manual: remove the safety
+            key, press and hold the Incline&minus; and Speed&minus; buttons together for 3 seconds, release at the beep, and wait
+            for the servo to finish recalibrating before using the treadmill again.
+          </p>
+          <p>
+            Read the rest of the table with the warranty in mind. Most fixes end in &ldquo;replace control board&rdquo; or
+            &ldquo;replace the motor&rdquo;, and the one-year warranty supplies parts only: the manual says the purchaser
+            prepays shipping both ways. Inside the first year, contact Costco before opening covers yourself; the manual also
+            says never to remove a cover without first disconnecting power. E04 and E05 point at the power supply, so check
+            you are not on an extension lead, generator or UPS before blaming the treadmill. Our <a href="/treadmill-error-codes/" class="text-[#0F62FE] font-medium">treadmill error codes guide</a> covers how these codes compare across brands.
+          </p>
+        </div>
+
+        <div id="maintenance" class="scroll-mt-24">
+          <h2>TM6500 Maintenance: Lubrication and Belt Care</h2>
+<p>
+            The manual&rsquo;s maintenance pages are short, and worth following because a one-year warranty excludes
+            &ldquo;normal wear&rdquo;. Unplug the treadmill before any of it.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Use</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Lubricate the deck (manual)</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Before first use</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Required</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Light: under 3 hours a week</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every six months</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Medium: 3 to 5 hours a week</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every three months</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heavy: over 5 hours a week</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every two months</td></tr>
+            </tbody>
+          </table></div>
+          <ul>
+            <li><strong>Lubricating:</strong> lift the belt on one side, apply lubricant to the running deck and wipe it
+            over with a rag, then repeat on the other side. The parts list includes lubricating oil and lubrication
+            pipes.</li>
+            <li><strong>Belt tension:</strong> the manual&rsquo;s target is a belt that pulls 50 to 75 mm (about 2 to 3 in.)
+            away from the running board. Too loose and your foot slips; too tight and the motor works harder. Tighten by
+            turning both rear bolts one full turn clockwise, equally, and rechecking.</li>
+            <li><strong>Centering:</strong> run the belt at 3.7 to 5.6 mph on level ground. If it drifts right, turn the right
+            bolt a quarter turn clockwise and the left a quarter turn counter-clockwise; reverse for a drift left. Repeat
+            until it tracks centrally.</li>
+            <li><strong>Cleaning:</strong> dust regularly, wipe the belt with a damp cloth, clean both sides of the belt so
+            dust does not build up underneath, and keep your shoes clean.</li>
+            <li><strong>Bolts:</strong> inspect and tighten them regularly; the manual links loose or abnormal moving parts
+            to safety.</li>
+          </ul>
+          <p>
+            Our <a href="/treadmill-maintenance/" class="text-[#0F62FE] font-medium">treadmill maintenance guide</a> explains each job in more depth, and <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">treadmill belt slipping</a> covers what to do if tensioning does not cure a
+            slip.
           </p>
         </div>
 
@@ -670,9 +827,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             What it can do is tell you which questions owner reviews on Costco&rsquo;s page are most useful for answering,
             because the published figures leave them open.
           </p>
+          <p>
+            We tried to read the owner reviews on Costco&rsquo;s TM6500 page on 7 and 11 December 2026, and Costco refused our
+            requests both times. We found no other retailer page carrying TM6500 owner reviews; the LifeSmart reviews on
+            other retailers&rsquo; sites belong to different models. So rather than summarise reviews we could not read, here
+            is what to look for when you read them yourself.
+          </p>
           <ul>
-            <li><strong>Incline:</strong> does the owner say 10% or 15%? An owner quoting the display is better evidence than
-            either Costco figure.</li>
+            <li><strong>Incline:</strong> the manual gives -3% to 15%, so a review saying the machine stops at 10% would be
+            a red flag worth checking against the console&rsquo;s quick-incline keys.</li>
             <li><strong>The fold:</strong> how often it is used, how long it takes, and whether the sensors stop it
             unexpectedly.</li>
             <li><strong>The screen:</strong> how casting works in practice from an iPhone or an Android phone, and whether the
@@ -695,7 +858,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <ul>
             <li>You are a Costco member and want a 22-inch touchscreen you can cast your own content to.</li>
             <li>You want a deck that folds and unfolds itself, without lifting.</li>
-            <li>You want decline as well as incline, and can confirm the incline figure with Costco first.</li>
+            <li>You want decline as well as incline: the manual gives -3% to 15%.</li>
             <li>You weigh up to 325 lb and want a LifeSmart rated for it.</li>
             <li>You value Costco&rsquo;s returns policy more than a long maker warranty.</li>
           </ul>
@@ -716,11 +879,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <!-- Common mistakes -->
         <div id="common-mistakes" class="scroll-mt-24">
           <h2>4 Mistakes People Make Buying a LifeSmart TM6500</h2>
-          <p>Most of these come from trusting a single figure on a listing that gives two.</p>
+          <p>Most of these come from trusting the listing over the manual, or skipping what the manual asks for.</p>
           <ol class="ed-mistakes not-prose">
             <li>
-              <h3>Assuming 15% incline</h3>
-              <p>Costco’s page gives 10% with -3% decline in one place and 15% in another. If incline walking is the reason you are buying, get the figure confirmed in writing first.</p>
+              <h3>Plugging into the wrong outlet</h3>
+              <p>The TM6500 manual says never to use a GFCI outlet, a generator, a UPS or an adaptor. Plug it straight into a properly grounded wall socket, and leave 240 cm behind and 60 cm each side.</p>
             </li>
             <li>
               <h3>Lifting the deck by hand</h3>
@@ -728,7 +891,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             </li>
             <li>
               <h3>Not checking the price against the TM5000</h3>
-              <p>The TM5000 on Amazon ($1,699 on 7 Dec 2026) has the same motor rating, speed and belt. Compare the Costco price with it, and with the TM22X, before ordering.</p>
+              <p>The TM5000 on Amazon ($1,699 on 11 Dec 2026) has the same motor rating, speed and belt. Compare the Costco price with it, and with the TM22X, before ordering.</p>
             </li>
             <li>
               <h3>Buying open-box without a return</h3>
@@ -746,8 +909,8 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             touchscreen, 4.0 HP brushless motor, 14 mph, a 20 by 60-inch belt, a 325 lb rating and a deck that folds itself.
           </p>
           <p>
-            Its weak points are the one-year warranty and an incline figure Costco gives two ways, so buy it through Costco,
-            confirm the incline, and lean on Costco&rsquo;s returns. If you do not need the screen, the TM4000C is cheaper; for
+            Its weak points are the one-year, parts-only warranty and a Costco listing that gives incline two ways (the manual
+            says -3% to 15%), so buy it through Costco, check the incline keys on delivery, and lean on Costco&rsquo;s returns. If you do not need the screen, the TM4000C is cheaper; for
             the full range, see our <a href="/lifesmart-treadmills/" class="text-[#5AA9FF] font-bold no-underline">LifeSmart treadmills guide</a>.
           </p>
         </div>
@@ -766,19 +929,19 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <details open>
             <summary><h3>What are the LifeSmart TM6500 PowerTouch treadmill specs?</h3></summary>
             <p class="faq-a">
-              Costco lists a 22-inch HD pivoting touchscreen with casting, a 4.0 HP brushless motor, 14 mph, a 20 by 60-inch two-ply belt, 30 programs, a 325 lb capacity and a 231 lb machine weight, with PowerTouch automatic folding. Its page gives incline both as 10% with -3% decline and as 15%, so confirm it before buying.
+              Costco lists a 22-inch HD pivoting touchscreen with casting, a 4.0 HP brushless motor, 14 mph, a 20 by 60-inch two-ply belt, 30 programs, a 325 lb capacity and a 231 lb machine weight, with PowerTouch automatic folding. Costco's page gives incline both as 10% and as 15%, but the TM6500 manual gives a range of -3% to 15% and a speed range of 0.6 to 14 mph.
             </p>
           </details>
           <details>
             <summary><h3>How much is the LifeSmart TM6500 at Costco?</h3></summary>
             <p class="faq-a">
-              We could not confirm it. Costco's page showed us no price on 5 or 30 November 2026 and refused our requests on 7 December 2026, so check Costco.com for the current price. For comparison, the TM5000 was $1,699 on Amazon on 7 December 2026, and Costco's TM22X was recorded at $1,599.99 delivered in January 2026.
+              We could not confirm it. Costco's page showed us no price on 5 or 30 November 2026 and refused our requests on 7 and 11 December 2026, so check Costco.com for the current price; it is not sold on Amazon. For comparison, the TM5000 was $1,699 on Amazon on 11 December 2026, and Costco's TM22X was recorded at $1,599.99 delivered in January 2026.
             </p>
           </details>
           <details>
             <summary><h3>Is the LifeSmart TM6500 a good treadmill?</h3></summary>
             <p class="faq-a">
-              On paper it is LifeSmart's best-equipped model: the TM5000's motor, speed and belt with a larger 22-inch screen and a 325 lb rating. Its weaknesses are a one-year warranty and a conflicting incline figure. It suits Costco members who value the screen and the self-folding deck and will rely on Costco's returns.
+              On paper it is LifeSmart's best-equipped model: the TM5000's motor, speed and belt with a larger 22-inch screen and a 325 lb rating. Its weaknesses are a one-year, parts-only warranty and a Costco listing that gives incline two ways (the manual says -3% to 15%). It suits Costco members who value the screen and the self-folding deck and will rely on Costco's returns.
             </p>
           </details>
           <details>
@@ -788,9 +951,9 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             </p>
           </details>
           <details>
-            <summary><h3>Is the LifeSmart TM6500 sold on Amazon?</h3></summary>
+            <summary><h3>What does error E15 mean on a LifeSmart TM6500?</h3></summary>
             <p class="faq-a">
-              No. On 7 December 2026 Amazon's search for the TM6500 returned other LifeSmart models. The closest Amazon sells is the TM5000 at $1,699, with a 16-inch screen, 15% incline, -3% decline and a 310 lb rating.
+              The TM6500 manual lists E15 as a servo motor fault caused by incorrect positioning: the treadmill still runs, but incline and folding are disabled. To recalibrate, remove the safety key, hold Incline- and Speed- together for 3 seconds, release at the beep and wait for recalibration to finish. If it returns, contact Costco.
             </p>
           </details>
           <details>

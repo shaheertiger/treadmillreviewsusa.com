@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-06',
-  modified: '2026-12-08',
+  modified: '2026-12-11',
   socialProof: '1.9k',
   h1: ['Is My Treadmill', 'Speed Accurate?'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             software: how many pulses equal one revolution, the circumference of the front roller,
             and, if the sensor is on the motor, the ratio between motor pulley and roller pulley.
             It holds the speed you selected by adjusting motor power to keep the pulse rate where
-            it should be.
+            it should be. When that control loop goes wrong, the result can be a <a href="/treadmill-speeds-up-on-its-own/" class="text-[#0F62FE] font-medium">treadmill that speeds up on its own</a>, which has its own guide.
           </p>
           <p>
             That design has a consequence that explains almost every accuracy problem: the

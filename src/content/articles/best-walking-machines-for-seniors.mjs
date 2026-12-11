@@ -11,16 +11,16 @@ const A = (href, text) => `<a href="${href}" class="text-[#0F62FE] font-medium">
 
 export default {
   slug: 'best-walking-machines-for-seniors',
-  title: 'Best Walking Machines for Seniors (2026): 6 Picks by Balance',
+  title: 'Best Walking Machines for Seniors (2026): 6 Picks From $339',
   description:
-    'The Exerpeutic Senior Fitness Treadmill ($339 on Amazon, 28 Nov; 0.3 mph start, full-length rails) suits most seniors; a seated stepper suits poor balance.',
+    'Best walking machine for most seniors: Exerpeutic Senior Fitness Treadmill ($339, Amazon, 28 Nov; 0.3 mph start, full rails). Poor balance? A seated stepper.',
   crumbLabel: 'Best Walking Machines for Seniors',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-17',
-  modified: '2026-12-10',
+  modified: '2026-12-11',
   h1: ['Best Walking Machines', 'for Seniors'],
   standfirst:
     'The best walking machine for an older person depends less on the machine than on the walker: how steady they are, how high they can step and whether they need something to hold. Here are six machines across four types, from a full-rail treadmill to a seated stepper, and a simple table for choosing between them.',

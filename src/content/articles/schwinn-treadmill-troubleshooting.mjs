@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-25',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '1.1k',
   h1: ['Schwinn Treadmill Troubleshooting:', 'Power, Error Codes, Belt and Console'],
   standfirst:
@@ -475,7 +475,7 @@ export default {
             else fails, use an anti-static spray or mat. A single snap is static. A continuous shock from the
             frame is not, and Schwinn&rsquo;s guides treat it as an issue for urgent escalation. Our guide to
             <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>
-            goes into more detail. If you settle on a mat, our guide to the <a href="/best-anti-static-treadmill-mats/" class="text-[#0F62FE] font-medium">best anti-static mats for a treadmill</a> helps you pick one.
+            goes into more detail. If you settle on a mat, our guide to the <a href="/best-anti-static-treadmill-mats/" class="text-[#0F62FE] font-medium">best anti-static mats for a treadmill</a> helps you pick one. If the shocks seem to follow one pair of trainers, read <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">do shoes cause treadmill static shock</a>.
           </p>`,
     },
     {

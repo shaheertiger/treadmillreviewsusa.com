@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-09',
-  modified: '2026-12-09',
+  modified: '2026-12-11',
   socialProof: '1.1k',
   h1: ['Best Treadmills', 'Under $100'],
   standfirst:
@@ -165,7 +165,7 @@ export default {
             continuous-duty ratings on full-size treadmills. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a>
             explains the difference and why a walking pad's headline figure says little about how it copes with
-            daily use.
+            daily use. Our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a> applies that reading to one budget brand’s motor claims.
           </p>`,
     },
     {

@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-11',
   socialProof: '1.6k',
   h1: ['LIVESTRONG Treadmill Troubleshooting:', 'LUBE, E1, Belt and Incline Faults'],
   standfirst: `Most LIVESTRONG treadmill faults are a LUBE message that stops the belt until it is cleared, a slipping or drifting belt that needs a quarter turn on the rear bolts, or an E1 code that means the control board has lost the speed signal. Here is how to work through each one using Johnson Health Tech’s own LIVESTRONG service manuals, and which parts have run out.`,
@@ -533,7 +533,7 @@ export default {
             guide covers the rest, and
             <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">electric shock
             versus static</a> explains when a shock is a wiring fault that means you should stop using the
-            machine.
+            machine. Our guide to <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">whether your shoes cause treadmill static</a> covers the footwear side.
           </p>`,
     },
     {

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2026-12-11',
   socialProof: '1.2k',
   h1: ['Peloton Tread Troubleshooting:', 'Power, Safety Key, Screen, Knobs and Belt'],
   standfirst:
@@ -203,7 +203,7 @@ export default {
             poorly grounded outlet can also show up as shocks from the rails or screen, especially in dry
             winter air on carpet. Our guide to
             <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium">treadmill static shock</a>
-            covers mats and humidity; the outlet comes first. Our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">electric shock vs static</a> explains when a shock points to a fault instead. To check the outlet, see <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a>.
+            covers mats and humidity; the outlet comes first. Our guide to <a href="/treadmill-electric-shock-vs-static/" class="text-[#0F62FE] font-medium">electric shock vs static</a> explains when a shock points to a fault instead. To check the outlet, see <a href="/how-to-ground-a-treadmill/" class="text-[#0F62FE] font-medium">how to ground a treadmill</a>. Whether your trainers are part of the problem is covered in our guide to <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">shoes and treadmill static shock</a>.
           </p>`,
     },
     {

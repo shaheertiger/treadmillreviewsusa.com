@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-06',
-  modified: '2026-12-10',
+  modified: '2026-12-11',
   socialProof: '2.4k',
   h1: ['Buying a Treadmill', 'on Amazon'],
   standfirst:
@@ -48,7 +48,7 @@ export default {
             is and whose return policy applies. Second, confirm the continuous motor rating, deck
             size and maximum user weight against the manufacturer's own published figures. Third,
             read the delivery and return terms on that specific listing, because for an oversized
-            item they are not the same as for a book. To see these checks applied to one Amazon brand, read our <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmill reviews</a>.
+            item they are not the same as for a book. To see these checks applied to one Amazon brand, read our <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmill reviews</a>. Our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a> runs the same checks on a cheaper walking pad brand.
           </p>`,
     },
     {

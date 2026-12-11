@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-11',
   socialProof: '2.4k',
   h1: ['Treadmill Shuts Off', 'by Itself?'],
   standfirst:
@@ -493,6 +493,12 @@ export default {
   ],
   relatedHeading: 'Related Fault Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'Treadmill Speeds Up on Its Own?',
+      blurb: 'A treadmill that speeds up on its own is usually 1 of 7 things: a workout, iFIT smart adjust, a stuck button, power, the speed sensor,…',
+      url: '/treadmill-speeds-up-on-its-own/',
+    },
     {
       kicker: 'Electrical',
       title: 'Treadmill Tripping the Breaker',

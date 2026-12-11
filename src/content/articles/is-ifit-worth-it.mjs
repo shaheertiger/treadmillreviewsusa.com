@@ -7,9 +7,9 @@ export default {
   kicker: 'Ownership Cost',
   breadcrumb: { name: 'By Price', url: '/price/' },
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-06',
-  modified: '2026-12-08',
+  modified: '2026-12-11',
   socialProof: '3.2k',
   h1: ['Is iFIT', 'Worth It?'],
   standfirst:
@@ -31,7 +31,7 @@ export default {
             <strong>iFIT is worth it if</strong> you are motivated by instructors, you will use
             classes or guided workouts several times a week, you like the machine changing speed
             and incline for you, and you have priced the membership into what the treadmill
-            really costs. For that person it does something a plain console cannot. It can also catch owners out: our <a href="/nordictrack-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">NordicTrack treadmill troubleshooting</a> guide explains when a speed or incline change is a workout rather than a fault.
+            really costs. For that person it does something a plain console cannot. It can also catch owners out: our <a href="/nordictrack-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">NordicTrack treadmill troubleshooting</a> guide explains when a speed or incline change is a workout rather than a fault. For other brands too, our guide to a <a href="/treadmill-speeds-up-on-its-own/" class="text-[#0F62FE] font-medium">treadmill that speeds up on its own</a> covers the same question.
           </p>
           <p>
             <strong>iFIT is probably not worth it if</strong> you mostly set a speed and run, you
@@ -49,7 +49,7 @@ export default {
             If you are still choosing a machine, our guide to
             <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">treadmills without subscriptions</a>
             is the companion to this page, and covers the machines that work fully without any
-            recurring fee.
+            recurring fee. Shoppers on a tighter budget can go straight to our list of <a href="/best-budget-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">cheaper treadmills with no subscription</a>.
           </p>`,
     },
     {

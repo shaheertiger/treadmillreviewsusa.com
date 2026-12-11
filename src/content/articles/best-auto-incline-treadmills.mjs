@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-11-06',
-  modified: '2026-12-07',
+  modified: '2026-12-11',
   socialProof: '1.9k',
   h1: ['The Best', 'Auto Incline Treadmills'],
   standfirst:
@@ -187,7 +187,7 @@ export default {
             For under-desk use specifically, check the deck height at full incline against the range of
             your desk. Our
             <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">walking pads with incline</a>
-            roundup covers that in detail.
+            roundup covers that in detail. For one brand’s auto-incline pads listed side by side, read our <a href="/vitalwalk-walking-pad/" class="text-[#0F62FE] font-medium">Vitalwalk walking pad review</a>.
           </p>`,
     },
     {

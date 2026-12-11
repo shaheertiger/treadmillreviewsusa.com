@@ -5,10 +5,10 @@ export default {
     'Seven current running and walking shoes that suit a treadmill belt — daily trainers, a tempo shoe, a stability shoe and an incline-walking pick — with what changes indoors.',
   crumbLabel: 'Best Running Shoes for Treadmill',
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-11',
   socialProof: '2.8k',
   h1: ['Best Running Shoes for Treadmill', 'Seven Current Models'],
   standfirst:
@@ -127,7 +127,7 @@ export default {
             indoors. You still need a proper rubber outsole — socks and bare feet are a poor idea on
             a moving belt, as our article on
             <a href="/can-you-walk-barefoot-on-a-treadmill/" class="text-[#0F62FE] font-medium">walking barefoot on a treadmill</a>
-            explains — but grip is rarely the deciding factor.
+            explains — but grip is rarely the deciding factor. Outsole material also bears on static, which our guide to <a href="/do-shoes-cause-treadmill-static-shock/" class="text-[#0F62FE] font-medium">whether shoes cause treadmill static shock</a> covers.
           </p>
           <p>
             <strong>Outsoles wear slowly.</strong> A treadmill belt is far kinder to rubber than

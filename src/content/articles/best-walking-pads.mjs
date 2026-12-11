@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 11, 2026',
   published: '2026-10-18',
-  modified: '2026-12-10',
+  modified: '2026-12-11',
   socialProof: '2.4k',
   h1: ['What Is the Best', 'Walking Pad?'],
   standfirst:
@@ -73,7 +73,9 @@ export default {
             <a href="/best-walking-pads-for-tall-people/" class="text-[#0F62FE] font-medium">walking pads for tall people</a>.
             This page is the general answer for everyone else. If you are cross-shopping budget Amazon
             brands, our <a href="/fyc-treadmills/" class="text-[#0F62FE] font-medium">FYC treadmill reviews</a>
-            cover a range of long-rail walkers and incline pads from $239.99 (10 December 2026).
+            cover a range of long-rail walkers and incline pads from $239.99 (10 December 2026), and our
+            <a href="/vitalwalk-walking-pad/" class="text-[#0F62FE] font-medium">Vitalwalk walking pad</a> review
+            compares that brand's four steep-incline pads.
           </p>`,
     },
     {
@@ -563,6 +565,18 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad Guides',
   related: [
+    {
+      kicker: 'Review',
+      title: 'Vitalwalk Walking Pad Review',
+      blurb: 'Vitalwalk sells 4 walking pads on Amazon from $314.99 to $599.99 (11 Dec 2026), all with auto incline of 12% to 20%, plus 4 Apollo 11…',
+      url: '/vitalwalk-walking-pad/',
+    },
+    {
+      kicker: 'Review',
+      title: 'KASSADIN Walking Pad Review',
+      blurb: 'KASSADIN sells 4 near-identical handlebar walking pads on Amazon for $98.99 to $129.99 (11 Dec 2026), but its 10 mph, 3.5 HP and 400 lb…',
+      url: '/kassadin-walking-pad/',
+    },
     {
       kicker: 'Review',
       title: 'FYC Treadmill Reviews',
