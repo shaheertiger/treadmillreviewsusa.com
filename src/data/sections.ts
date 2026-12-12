@@ -496,6 +496,13 @@ export const SECTIONS: Section[] = [
             url: '/best-incline-treadmills/',
           },
           {
+            title: 'Best Heavy Duty Incline Treadmills (2026): 7 Picks, 330-500 lb',
+            description:
+              'The Spirit XT685 is the best heavy-duty incline treadmill: 425 lb rating, 15 incline levels, 4.0 HP, $2,899 on 12 Dec 2026. Six more picks rated 330 to 500 lb.',
+            badge: 'Roundup',
+            url: '/best-heavy-duty-incline-treadmills/',
+          },
+          {
             title: 'Best 30% Incline Treadmills (2026): 6 Picks From 25% to 32%',
             description:
               'The FreeMotion i11.9 reaches 30% with decline for $2,875; the CURSOR hits 32% by hand for $209.99 (Amazon, 9 Dec 2026). 30% is 16.7 degrees. Six picks.',
@@ -1708,6 +1715,20 @@ export const SECTIONS: Section[] = [
             url: '/nordictrack/',
           },
           {
+            title: 'Acezoe Treadmill Reviews (2026): 2-in-1 and 3-in-1 Walking Pads',
+            description:
+              'Acezoe walking pads cost about $170 to $344 on Amazon (12 Dec 2026), all rated 300 lb with 10-15% incline. Which model to buy and which claims to doubt.',
+            badge: 'Review',
+            url: '/acezoe-treadmills/',
+          },
+          {
+            title: 'FOUSAE Walking Pad Review (2026): 6.2 MPH and 10% Incline Checked',
+            description:
+              'FOUSAE walking pads cost $149.99 to $199.99 on Amazon on 12 Dec 2026. The $159.99 pad lists 6.2 mph, a 10% manual incline and 350 lb; none states a warranty.',
+            badge: 'Review',
+            url: '/fousae-walking-pad/',
+          },
+          {
             title: 'Vitalwalk Walking Pad Review (2026): 4 Pads and 4 Treadmills',
             description:
               'Vitalwalk sells 4 walking pads on Amazon from $314.99 to $599.99 (11 Dec 2026), all with auto incline of 12% to 20%, plus 4 Apollo 11 folding treadmills.',
@@ -2848,6 +2869,13 @@ export const SECTIONS: Section[] = [
             url: '/walking-pad-vs-treadmill/',
           },
           {
+            title: 'Resistance Band Bar vs Curl Bar: Cost, Max Load, Which to Buy',
+            description:
+              'A band bar kit costs $55 to $230 and packs into a bag; an EZ curl bar with 35 to 75 lb of plates costs about $99 to $141 and loads in exact 5 lb steps.',
+            badge: 'Comparison',
+            url: '/resistance-band-bar-vs-curl-bar/',
+          },
+          {
             title: 'Spring vs Bungee Rebounders: Bounce, Noise, Parts and Price',
             description:
               'Spring vs bungee rebounders: bungees sink deeper and run quieter but cords wear out (bellicon: 1.5-2 years); springs are firmer and cheaper, from $53.',
@@ -3086,6 +3114,13 @@ export const SECTIONS: Section[] = [
               'Motor power, deck size, folding vs. fixed and budget tiers — everything to check before comparing models.',
             badge: 'Pillar guide',
             url: '/treadmill-buying-guide-2026/',
+          },
+          {
+            title: 'Can You Use a NordicTrack Bike Without iFIT? Bikes and Rowers',
+            description:
+              'Yes. NordicTrack bikes and rowers have a Manual Start mode that needs no membership; resistance and incline still work. iFIT Pro ($39/mo) adds classes.',
+            badge: 'Guide',
+            url: '/can-you-use-a-nordictrack-bike-without-ifit/',
           },
           {
             title: 'What Is a Walking Machine? 6 Types, Prices and Who Each Suits',
@@ -3817,6 +3852,13 @@ export const SECTIONS: Section[] = [
               'Resetting the console, iFIT screens that freeze, belt and incline faults, and what to have ready for support.',
             badge: 'ProForm',
             url: '/proform-treadmill-troubleshooting/',
+          },
+          {
+            title: 'ProForm Treadmill Display Not Working: 8 Fixes, Key to Console',
+            description:
+              'A blank ProForm display is usually 1 of 4 things: dead AA batteries, the safety key or tripped switch, a loose upright wire, or a frozen iFIT screen.',
+            badge: 'Fix guide',
+            url: '/proform-treadmill-display-not-working/',
           },
           {
             title: 'Treadmill Speeds Up on Its Own? 7 Causes and How to Stop It',

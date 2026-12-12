@@ -629,6 +629,12 @@ export default {
   relatedHeading: 'Related NordicTrack and iFIT Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'Can You Use a NordicTrack Bike Without iFIT?',
+      blurb: 'Yes.',
+      url: '/can-you-use-a-nordictrack-bike-without-ifit/',
+    },
+    {
       kicker: 'Parent Guide',
       title: 'Can You Use a NordicTrack Without iFIT?',
       blurb: 'Manual mode, the free account, cancelling and what still works.',

@@ -651,6 +651,12 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Compare',
+      title: 'Resistance Band Bar vs Curl Bar: Cost, Max Load, Which to Buy',
+      blurb: 'A band bar kit costs $55 to $230 and packs into a bag; an EZ curl bar with 35 to 75 lb of plates costs about $99 to $141 and loads in…',
+      url: '/resistance-band-bar-vs-curl-bar/',
+    },
+    {
       kicker: 'Product Review',
       title: 'GymProLuxe Review',
       blurb: 'Is GymProLuxe legit and is its band and bar kit any good? The checks and the fine print.',

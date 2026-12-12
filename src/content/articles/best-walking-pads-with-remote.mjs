@@ -541,6 +541,12 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Review',
+      title: 'FOUSAE Walking Pad Review',
+      blurb: 'FOUSAE walking pads cost $149.99 to $199.99 on Amazon on 12 Dec 2026.',
+      url: '/fousae-walking-pad/',
+    },
+    {
       kicker: 'Walking pads',
       title: 'Best Pink Walking Pads',
       blurb: 'Eight pink pads from $59.90, specs compared.',

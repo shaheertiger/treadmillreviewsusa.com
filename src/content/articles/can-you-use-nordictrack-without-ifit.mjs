@@ -592,6 +592,12 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'Can You Use a NordicTrack Bike Without iFIT?',
+      blurb: 'Yes.',
+      url: '/can-you-use-a-nordictrack-bike-without-ifit/',
+    },
+    {
       kicker: 'Compare',
       title: 'NordicTrack Treadmills Without iFIT: 9 Models, What Each Loses',
       blurb: 'No current NordicTrack treadmill ships without iFIT, but all 9 on Amazon run with no paid plan.',

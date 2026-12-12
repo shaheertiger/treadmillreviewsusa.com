@@ -425,6 +425,12 @@ export default {
   related: [
     {
       kicker: 'Fix',
+      title: 'ProForm Treadmill Display Not Working: 8 Fixes, Key to Console',
+      blurb: 'A blank ProForm display is usually 1 of 4 things: dead AA batteries, the safety key or tripped switch, a loose upright wire, or a frozen…',
+      url: '/proform-treadmill-display-not-working/',
+    },
+    {
+      kicker: 'Fix',
       title: 'Freemotion Treadmill Troubleshooting',
       blurb: 'Ten manual-backed fixes for treadmills and incline trainers.',
       url: '/freemotion-treadmill-troubleshooting/',

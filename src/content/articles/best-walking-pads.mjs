@@ -567,6 +567,18 @@ export default {
   related: [
     {
       kicker: 'Review',
+      title: 'Acezoe Treadmill Reviews',
+      blurb: 'Acezoe walking pads cost about $170 to $344 on Amazon (12 Dec 2026), all rated 300 lb with 10-15% incline.',
+      url: '/acezoe-treadmills/',
+    },
+    {
+      kicker: 'Review',
+      title: 'FOUSAE Walking Pad Review',
+      blurb: 'FOUSAE walking pads cost $149.99 to $199.99 on Amazon on 12 Dec 2026.',
+      url: '/fousae-walking-pad/',
+    },
+    {
+      kicker: 'Review',
       title: 'Vitalwalk Walking Pad Review',
       blurb: 'Vitalwalk sells 4 walking pads on Amazon from $314.99 to $599.99 (11 Dec 2026), all with auto incline of 12% to 20%, plus 4 Apollo 11…',
       url: '/vitalwalk-walking-pad/',

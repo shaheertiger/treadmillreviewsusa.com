@@ -507,6 +507,12 @@ export default {
   relatedHeading: 'Related Home Gym Guides',
   related: [
     {
+      kicker: 'Compare',
+      title: 'Resistance Band Bar vs Curl Bar: Cost, Max Load, Which to Buy',
+      blurb: 'A band bar kit costs $55 to $230 and packs into a bag; an EZ curl bar with 35 to 75 lb of plates costs about $99 to $141 and loads in…',
+      url: '/resistance-band-bar-vs-curl-bar/',
+    },
+    {
       kicker: 'Picks',
       title: 'Best Resistance Band Bars',
       blurb: 'The Gorilla Bow Original is the best resistance band bar kit: a 56 in.',

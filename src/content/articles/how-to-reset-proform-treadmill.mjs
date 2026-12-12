@@ -551,6 +551,12 @@ export default {
   relatedHeading: 'Related ProForm and Reset Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'ProForm Treadmill Display Not Working: 8 Fixes, Key to Console',
+      blurb: 'A blank ProForm display is usually 1 of 4 things: dead AA batteries, the safety key or tripped switch, a loose upright wire, or a frozen…',
+      url: '/proform-treadmill-display-not-working/',
+    },
+    {
       kicker: 'Parent Guide',
       title: 'ProForm Treadmill Troubleshooting',
       blurb: 'Belts, incline, iFIT screens and breakers, sorted by symptom.',
