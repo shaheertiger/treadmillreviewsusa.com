@@ -364,7 +364,7 @@ export default {
           <p>
             For a ProForm with an iFIT touchscreen, add one more category: anything to do with the console
             software, activation or account. Those are support questions rather than repairs, and an
-            independent technician may not be able to help with them at all.
+            independent technician may not be able to help with them at all. If the problem is a blank or frozen screen rather than a broken part, start with our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a>.
           </p>`,
     },
     {

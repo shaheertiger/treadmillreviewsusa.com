@@ -119,7 +119,7 @@ export default {
       heading: 'How to Start a ProForm in Manual Mode',
       html: `          <p>
             The exact screens differ by model and software version, so treat this as the general
-            pattern and check your owner's manual for the button names on your console.
+            pattern and check your owner's manual for the button names on your console. If the console will not light or freezes, see our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm display not working</a>.
           </p>
           <ol>
             <li><strong>Insert the safety key.</strong> No ProForm will start the belt without it,

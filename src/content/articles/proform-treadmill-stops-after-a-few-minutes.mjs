@@ -336,7 +336,7 @@ export default {
           <p>
             The test is simple: start a manual-mode session and walk past the point where it usually stops.
             If it runs on, the earlier stops were the programme. If the belt stops in manual mode with the key
-            in, or the whole console goes dark, it is one of the power, circuit or belt causes on this page.
+            in, or the whole console goes dark, it is one of the power, circuit or belt causes on this page. When the console stays dark from the start, our guide to <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm display problems</a> covers that case.
           </p>`,
     },
     {

@@ -93,7 +93,7 @@ export default {
             What you see with no key depends on the model. Some consoles stay dark until the key is
             inserted. Others light up and show a message such as "insert key", "safety key off" or a
             short code, and refuse to start the belt. Some let you browse menus but will not run a
-            workout. In every case the motor stays off, which is correct.
+            workout. In every case the motor stays off, which is correct. If you own a ProForm and the screen stays blank, our guide to <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm console display problems</a> explains what to check.
           </p>
           <p>
             Makers say this plainly. Peloton's own replacement-key page, for example, describes the

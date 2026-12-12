@@ -276,7 +276,7 @@ export default {
             console will not turn off and the display will not reset when you finish. If your displays stay lit after
             the key comes out, the manuals say demo mode is on. Turn it off in the settings mode (<strong>Doff</strong> on
             the PFTL59721.0) before you troubleshoot anything else, because a console in demo mode does not behave
-            normally. On the older PFTL99909.0, holding Stop for a few seconds turns it off.
+            normally. On the older PFTL99909.0, holding Stop for a few seconds turns it off. For a console that is blank, dim or showing the wrong numbers, see <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">our ProForm display troubleshooting guide</a>.
           </p>`,
     },
     {

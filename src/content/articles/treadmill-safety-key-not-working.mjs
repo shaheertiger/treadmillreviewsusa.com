@@ -105,7 +105,7 @@ export default {
             Owners are sometimes surprised that removing a small plastic key does more than stop the
             belt — on many machines the console goes blank, the incline will not move and nothing
             responds at all. That is a deliberate choice by the manufacturer, and it varies between
-            models.
+            models. ProForm owners with a dark screen can follow our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a>.
           </p>
           <p>
             Some treadmills treat a missing key as "stopped": the console stays lit, shows a prompt

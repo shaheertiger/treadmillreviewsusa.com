@@ -252,7 +252,7 @@ export default {
             Two warnings in the current manual are easy to miss. If the treadmill has been in the cold, let
             it warm to room temperature before turning on the console, or you may damage electrical
             components. And the screen is not pressure-sensitive: pressing harder will not wake a frozen
-            screen.
+            screen. Our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a> sorts blank screens by console type.
           </p>
           <h3 class="${h3}">A screen that stays lit, or asks for a passcode</h3>
           <p>

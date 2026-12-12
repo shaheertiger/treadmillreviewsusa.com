@@ -114,7 +114,7 @@ export default {
             Each step below comes from the manual named. If your model number is not here, find it on the sticker on the
             frame, which is not the name on the console, and check your own manual before pressing anything. The
             sequences look alike, but they are not interchangeable. On some consoles the same menu also holds speed
-            calibration and factory reset.
+            calibration and factory reset. If the console itself is blank or frozen, see our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a> first.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Method 1: iFIT touchscreen consoles</h3>
           <ol>
