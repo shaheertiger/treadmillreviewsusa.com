@@ -255,7 +255,7 @@ export default {
           </p>
           <p>
             We read fousae.com on 12 December 2026. It describes the brand as making “walking pads, treadmills and
-            ellipticals for home” and lists eleven models under four headings: Walking Pads, Folding Treadmills,
+            ellipticals for home” and lists eleven models under four headings: Walking Pads, <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Folding Treadmills</a>,
             Dual-Display Treadmills and Ellipticals. Each model has a FOUSAE model number, such as FO-X381PA, and each
             product card links to one Amazon store: Amazon UK, Germany, Spain, France, Italy or Canada. None linked to
             Amazon US that day. The site’s FAQ sends price, delivery and return questions to “the chosen Amazon listing”
@@ -517,7 +517,7 @@ export default {
       heading: 'Living With a FOUSAE Walking Pad',
       navLabel: 'Care and Use',
       html: `          <p>
-            None of the US FOUSAE listings gives a lubrication interval or a maximum session length, so follow the model’s
+            None of the US FOUSAE listings gives a <a href="/how-often-to-lubricate-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>lubrication interval</a> or a maximum session length, so follow the model’s
             manual and the general practice for budget pads. For comparison, UREVO tells Strol 2E Pro owners to lubricate
             every 125 miles; at three miles a day that is about every six weeks.
           </p>

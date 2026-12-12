@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '2.1k',
   h1: ['Treadmill Console', 'Not Working?'],
   standfirst:
@@ -163,7 +163,7 @@ export default {
             to trap or pinch the cable. On <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>folding treadmills</a> the cable flexes at every fold. And
             on any machine it is vibrated at every session for years. A connector that has worked
             partly loose gives an intermittent console, one that flickers when you lean on the
-            handrails, or one that died the first time the machine was folded or moved.
+            handrails, or one that died the first time the machine was folded or moved. On a ProForm, a blank screen is often three flat AA batteries or an upright wire that never clicked home; see our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a>.
           </p>
           <p>
             With the treadmill unplugged, check the manual's assembly diagram for where that

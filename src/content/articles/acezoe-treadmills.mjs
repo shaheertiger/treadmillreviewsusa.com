@@ -200,7 +200,7 @@ export default {
             you want to run.</strong>
           </p>
           <ul>
-            <li><strong>Manual-incline 2-in-1 pads:</strong> $169.99 to $247.05, 10% or 12% incline set by hand, 6.2 to
+            <li><strong>Manual-incline 2-in-1 pads:</strong> $169.99 to $247.05, 10% or <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% incline</a> set by hand, 6.2 to
             6.6 mph, 2.5 HP, 300 lb, per the Amazon listings.</li>
             <li><strong>3-in-1 with a desk:</strong> $249.96, 0 to 10% manual incline, removable desk, no speed range
             stated.</li>
@@ -372,7 +372,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            None of this makes Acezoe unusual. Most Amazon walking pad brands publish peak motor ratings, borrow
+            None of this makes Acezoe unusual. Most <a href="/best-walking-pads-on-amazon/" class="text-[#0F62FE] font-medium" data-autolink>Amazon walking pad</a> brands publish peak motor ratings, borrow
             calorie figures and describe the same machine in different words on different listings. What it does mean is
             that the safest way to buy an Acezoe is on the figures every listing agrees on: the 300 lb rating, the belt
             size and the speed range. Everything else is a bonus if it turns out to be true. Our
@@ -406,7 +406,7 @@ export default {
             length in writing, naming the listing.</li>
             <li>Keep the order confirmation and a screenshot of the listing bullets as they read on the day you buy.</li>
             <li>Test the machine at every speed and incline level within Amazon's return window, not after it.</li>
-            <li>If anything feels wrong (a slipping belt, a smell of burning, an incline that will not hold), return it
+            <li>If anything feels wrong (a <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium" data-autolink>slipping belt</a>, a smell of burning, an incline that will not hold), return it
             through Amazon rather than wait for a warranty repair.</li>
           </ul>
           <p>
@@ -430,7 +430,7 @@ export default {
             7.6 mph. Only the folding treadmill reaches 10 mph.
           </p>
           <p>
-            Belt length matters more than top speed once you jog. Your stride lengthens as you speed up, and a 40-inch
+            <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium" data-autolink>Belt length</a> matters more than top speed once you jog. Your stride lengthens as you speed up, and a 40-inch
             belt leaves little room before your foot lands on the motor hood. The 43.5-inch belt on the larger auto
             incline model is the most forgiving Acezoe for jogging; the 41-inch belt on the 10 mph model is short for
             real running. For more on where a pad stops being suitable, see

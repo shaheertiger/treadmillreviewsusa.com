@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '1.2k',
   h1: ['Best Walking Pads With a Remote', 'and What to Do If It Goes Missing'],
   standfirst:
@@ -42,8 +42,7 @@ export default {
             C2 if the pad has to fold in half and slide under a bed.</strong> The Goplus pad is the simple
             choice for people who never want an app, the FOUSAE pad carries the highest weight limit here
             for under $150, and the Cybergoing T10 is the one whose listing explains exactly how to pair its
-            remote. If a WELLFIT remote stops responding, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide covers fresh AAA batteries and re-pairing. If the incline is the problem, see <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a>. Our page on <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">WELLFIT treadmill prices</a> shows where that pad sits in the brand’s range.
-          </p>
+            remote. If a WELLFIT remote stops responding, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide covers fresh AAA batteries and re-pairing. If the incline is the problem, see <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a>. Our page on <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">WELLFIT treadmill prices</a> shows where that pad sits in the brand’s range. FOUSAE pads list a 10% incline for about $160, but it is a manual setting; our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a> checks every model's speed, capacity and warranty.</p>
           <ul>
             <li><strong>Price band:</strong> about $133 to $363 on Amazon on 24 November 2026.</li>
             <li><strong>Remote:</strong> all six listings say a remote is included; none states the remote type or battery.</li>

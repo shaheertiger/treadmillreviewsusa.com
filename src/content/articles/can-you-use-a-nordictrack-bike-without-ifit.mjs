@@ -150,7 +150,7 @@ export default {
           <p>
             The T Series 9 Bike and the G LE Upright Bike are a different kind of NordicTrack. Their
             listings describe a small LCD that shows live stats, a device shelf for your own phone or
-            tablet, and digital resistance changed with buttons (the G LE listing mentions single-press
+            tablet, and <a href="/best-smart-home-gyms/" class="text-[#0F62FE] font-medium" data-autolink>digital resistance</a> changed with buttons (the G LE listing mentions single-press
             resistance buttons). Using them without iFIT is as simple as an exercise bike gets: pedal,
             press the resistance buttons, read the LCD. The iFIT app on your tablet is the part that
             needs a paid plan.
@@ -161,7 +161,7 @@ export default {
       heading: 'What Stops Working Without a Membership',
       html: `          <p>
             NordicTrack’s current Amazon listings mark each connected feature with the plan it needs.
-            Reading across the S22i, the 10 Recumbent Bike, the RW700 and RW900 rowers and the
+            Reading across the S22i, the 10 <a href="/best-recumbent-bikes/" class="text-[#0F62FE] font-medium" data-autolink>Recumbent Bike</a>, the RW700 and RW900 rowers and the
             AirGlide 16 elliptical (all checked 12 December 2026), the features marked as needing an
             iFIT Pro membership are:
           </p>

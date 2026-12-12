@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-10-18',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   socialProof: '2.4k',
   h1: ['What Is the Best', 'Walking Pad?'],
   standfirst:
@@ -43,8 +43,7 @@ export default {
             our guide to <a href="/how-much-does-a-merach-treadmill-cost/" class="text-[#0F62FE] font-medium">what MERACH treadmills cost</a> lists it with the rest of the range.
             UREVO's CyberPad adds a powered incline to 14% for about $430. And Sunny's Treadpad with
             7% auto incline is the one to pick if you want a fold-up handlebar and the option of a
-            short, easy jog.
-          </p>
+            short, easy jog. If an Acezoe is on your shortlist, our <a href="/acezoe-treadmills/" class="text-[#0F62FE] font-medium">Acezoe treadmill reviews</a> sort its seven Amazon models by incline type, speed and belt size.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead>
               <tr>

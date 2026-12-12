@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Best Treadmills for Heavy People',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-09-08',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '3.4k',
   h1: ['Best Treadmills for', 'Heavy People'],
   standfirst:
@@ -113,8 +113,7 @@ export default {
             Motor heat deserves particular attention. A DC motor under sustained heavy load, such
             as long daily incline walks at a higher body weight, builds heat, and heat is the
             single most common reason machines in this category fail early. That is a problem a
-            showroom visit cannot surface, which is why motor type weighs heavily in the ranking.
-          </p>`,
+            showroom visit cannot surface, which is why motor type weighs heavily in the ranking. If you need a machine that carries 350 lb or more up a 15% grade every day, see our <a href="/best-heavy-duty-incline-treadmills/" class="text-[#0F62FE] font-medium">best heavy-duty incline treadmills</a>.</p>`,
     },
     {
       id: 'picks',

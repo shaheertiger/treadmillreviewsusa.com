@@ -70,8 +70,7 @@ export default {
             and independent coverage broadly agrees on what it is good at: upper-body pressing,
             pulling and curling in a small space, with load you can change in seconds. The same
             coverage agrees on its limits: lower-body training is harder to load, and some reviewers
-            found the belt pad and handles uncomfortable on particular lifts.
-          </p>
+            found the belt pad and handles uncomfortable on particular lifts. If you are torn between a band kit and iron, our <a href="/resistance-band-bar-vs-curl-bar/" class="text-[#0F62FE] font-medium">resistance band bar vs curl bar</a> comparison prices both setups side by side.</p>
           <p>
             The real caution is in the paperwork. The brand's refund policy, its product pages and
             its warranty page describe returns and replacements in ways that do not line up, almost

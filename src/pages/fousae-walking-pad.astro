@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "FOUSAE",
     category: "The Third-Generation FOUSAE: 6.2 mph, 10% and 350 lb",
     badge: "Best FOUSAE Walking Pad",
-    amazonUrl: "https://www.amazon.com/s?k=FOUSAE%204-in-1%20Walking%20Pad%20Treadmill%20with%2010%25%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HRYFKT47?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/417pgNP-foL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $160 (Amazon, 12 Dec 2026)",
     priceBounds: {"low":160,"high":160},
@@ -41,9 +41,9 @@ const PRODUCTS = [
     brand: "FOUSAE",
     category: "The Fastest FOUSAE, With a Folding Handrail and a 400 lb Rating",
     badge: "Fastest and Highest Capacity",
-    amazonUrl: "https://www.amazon.com/s?k=FOUSAE%205-in-1%20Foldable%20Treadmill%20(7.5%20MPH%2C%20400%20lb)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HKMZHC5W?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/21zxJmseHzL._SL500_.jpg","width":280,"height":270},
     reviewUrl: null,
     priceRange: "About $163 (Amazon, 12 Dec 2026)",
     priceBounds: {"low":163,"high":163},
@@ -69,9 +69,9 @@ const PRODUCTS = [
     brand: "FOUSAE",
     category: "The Earlier 10% FOUSAE, With a Double Frame",
     badge: "Previous Version",
-    amazonUrl: "https://www.amazon.com/s?k=FOUSAE%20Double%20Frame%20Walking%20Pad%20with%2010%25%20Incline%20(2.75%20HP)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H5VXCJWN?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41olV7bFitL._SL500_.jpg","width":466,"height":500},
     reviewUrl: null,
     priceRange: "About $170 (Amazon, 12 Dec 2026)",
     priceBounds: {"low":170,"high":170},
@@ -96,9 +96,9 @@ const PRODUCTS = [
     brand: "FOUSAE",
     category: "The Cheapest FOUSAE: 9%, 2.5 HP and 330 lb",
     badge: "Cheapest FOUSAE",
-    amazonUrl: "https://www.amazon.com/s?k=FOUSAE%20Walking%20Pad%20with%209%25%20Incline%20(330%20lb)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FB2YYNLS?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41jahdYbGRL._SL500_.jpg","width":471,"height":500},
     reviewUrl: null,
     priceRange: "About $150 (Amazon, 12 Dec 2026)",
     priceBounds: {"low":150,"high":150},
@@ -371,11 +371,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 
       <figure class="ed-hero">
         <div class="ed-hero-collage">
-          <a href="#urevo-strol-2e-pro"><img src="https://m.media-amazon.com/images/I/410e3-vj4nL._SL500_.jpg" alt="UREVO Strol 2E Pro" width="500" height="500" decoding="async" /></a>
-          <a href="#merach-w50-lite"><img src="https://m.media-amazon.com/images/I/41otnmoQLpL._SL500_.jpg" alt="MERACH W50 Lite Walking Pad with 10% Auto Incline" width="500" height="500" decoding="async" /></a>
-          <a href="#cybergoing-t10"><img src="https://m.media-amazon.com/images/I/3199lhGtOBL._SL500_.jpg" alt="Cybergoing T10 Walking Pad" width="500" height="500" decoding="async" /></a>
+          <a href="#fousae-4-in-1-walking-pad-10-incline"><img src="https://m.media-amazon.com/images/I/417pgNP-foL._SL500_.jpg" alt="FOUSAE 4-in-1 Walking Pad Treadmill with 10% Incline" width="500" height="500" decoding="async" /></a>
+          <a href="#fousae-5-in-1-foldable-treadmill-7-5-mph"><img src="https://m.media-amazon.com/images/I/21zxJmseHzL._SL500_.jpg" alt="FOUSAE 5-in-1 Foldable Treadmill (7.5 MPH, 400 lb)" width="280" height="270" decoding="async" /></a>
+          <a href="#fousae-double-frame-walking-pad-10-incline"><img src="https://m.media-amazon.com/images/I/41olV7bFitL._SL500_.jpg" alt="FOUSAE Double Frame Walking Pad with 10% Incline (2.75 HP)" width="466" height="500" decoding="async" /></a>
         </div>
-        <figcaption>UREVO Strol 2E Pro · MERACH W50 Lite Walking Pad with 10% Auto Incline · Cybergoing T10 Walking Pad</figcaption>
+        <figcaption>FOUSAE 4-in-1 Walking Pad Treadmill with 10% Incline · FOUSAE 5-in-1 Foldable Treadmill (7.5 MPH, 400 lb) · FOUSAE Double Frame Walking Pad with 10% Incline (2.75 HP)</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -488,7 +488,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
           <p>
             We read fousae.com on 12 December 2026. It describes the brand as making “walking pads, treadmills and
-            ellipticals for home” and lists eleven models under four headings: Walking Pads, Folding Treadmills,
+            ellipticals for home” and lists eleven models under four headings: Walking Pads, <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Folding Treadmills</a>,
             Dual-Display Treadmills and Ellipticals. Each model has a FOUSAE model number, such as FO-X381PA, and each
             product card links to one Amazon store: Amazon UK, Germany, Spain, France, Italy or Canada. None linked to
             Amazon US that day. The site’s FAQ sends price, delivery and return questions to “the chosen Amazon listing”
@@ -826,7 +826,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <div id="care" class="scroll-mt-24">
           <h2>Living With a FOUSAE Walking Pad</h2>
 <p>
-            None of the US FOUSAE listings gives a lubrication interval or a maximum session length, so follow the model’s
+            None of the US FOUSAE listings gives a <a href="/how-often-to-lubricate-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>lubrication interval</a> or a maximum session length, so follow the model’s
             manual and the general practice for budget pads. For comparison, UREVO tells Strol 2E Pro owners to lubricate
             every 125 miles; at three miles a day that is about every six weeks.
           </p>

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-11',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   socialProof: '1.1k',
   h1: ['Best Resistance', 'Band Bars'],
   standfirst:
