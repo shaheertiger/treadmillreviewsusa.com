@@ -1,14 +1,14 @@
 export default {
   slug: 'gymproluxe-review',
-  title: "GymProLuxe Review (2026): Is It Any Good? Legit, With Caveats",
-  description: "Is GymProLuxe any good? It is a real UK company; its $133 band-and-bar kit suits upper-body work, but its 30-day and 100-day return terms conflict.",
+  title: "GymProLuxe Review (2026): Legit UK Seller, $133 Kit, 1 Big Catch",
+  description: "GymProLuxe is legit: a real UK company selling a $133 band-and-bar kit that suits upper-body work. The catch: its 30-day and 100-day return terms conflict.",
   crumbLabel: 'GymProLuxe Review',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Product Review',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-10-16',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   socialProof: '1.7k',
   h1: ["GymProLuxe Review:", "Is It Legit, and Is It Any Good?"],
   standfirst:
