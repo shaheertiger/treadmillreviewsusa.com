@@ -24,7 +24,8 @@ The daily run writes these six. Each engine's picks come from the page types tha
 **DuckDuckGo** (288 visitors, 2026-12-05 to 2026-12-12; top types: roundup: treadmills & pads 1.72x, brand 1.46x, guide/question 1.39x, model review 1.32x)
 
 - **PICK** `fousae-walking-pad`: brand → parent /best-walking-pads-with-incline/ (FROZEN; top DuckDuckGo page, 27 DDG visitors) (roundup-queue.md)
-- **PICK** `liveup-mini-trampoline`: brand → parent /best-rebounders/ ("liveup sports mini trampoline rebounder reviews", "best mini trampoline")
+- **PICK** `acezoe-treadmills`: brand → parent /best-walking-pads/ (roundup-queue.md)
+- SKIP `liveup-mini-trampoline`: no LiveUp listing on Amazon (7 searches, 12 Dec); maker site is a B2B catalog with no retail specs. Query already answered in the /best-folding-rebounders/ FAQ
 - **PICK** `resistance-band-bar-vs-curl-bar`: guide/compare → parent /gymproluxe-review/ (24 search visitors, rising; "curl bar vs gymproluxe")
 - SKIP `how-much-does-a-famistar-treadmill-cost` (no verifiable price list, earlier skip); `best-rebounders-for-heavy-people`, `is-yesoul-a-good-brand` (pages exist)
 - CTR fix: /gymproluxe-review/ ("gymproluxe" 53 imp, pos 7, 0 clicks). Expansion: /how-to-connect-apple-watch-to-treadmill/ (rising 6 → 10)
