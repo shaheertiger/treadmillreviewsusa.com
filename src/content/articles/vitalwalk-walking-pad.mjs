@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-11',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   socialProof: '1.1k',
   h1: ['Vitalwalk Walking Pad:', 'Every Model and Its Listed Specs'],
   standfirst:
@@ -548,7 +548,7 @@ export default {
       heading: 'Vitalwalk vs Other Amazon Walking Pad Brands',
       html: `          <p>
             Vitalwalk competes with a crowd of marketplace brands that sell walking pads with incline on Amazon.
-            Three comparisons help place it.
+            Three comparisons help place it. FOUSAE is one of those brands, and our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a> covers its models.
           </p>
           <p>
             <strong>Against typical budget pads</strong>, Vitalwalk costs more and gives more. Many pads under

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   h1: ['How to Reset a Treadmill:', 'Breaker, Power Cycle, Console and Factory Reset'],
   standfirst:
     'Resetting a treadmill means one of four things: pressing a tripped breaker back in, a full power cycle with the plug out, a console reset, or a factory reset of a touchscreen. Most problems clear with the first two. Here is how to do each one properly, how to tell which one you need, and when a reset will not help.',

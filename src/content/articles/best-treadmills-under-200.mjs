@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-06',
-  modified: '2026-12-09',
+  modified: '2026-12-12',
   socialProof: '1.9k',
   h1: ['Best Treadmills', 'Under $200'],
   standfirst:
@@ -123,7 +123,7 @@ export default {
             listed at $113.99 — not under $100, but near enough that it is worth watching for a sale.
             UREVO's flat <a href="/best-walking-pads-with-app/" class="text-[#0F62FE] font-medium" data-autolink>Smart Walking Pad</a> was $134.99. Both have dropped and risen by tens of dollars in
             the past, so setting a price alert is a better strategy than buying an unknown brand to save
-            $25. The <a href="/ajoosos-treadmills/" class="text-[#0F62FE] font-medium">AJOOSOS 2-in-1</a> is a case in point: a listing we could not open, from a brand whose own store sells no treadmills. Our guide to <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers another thinly documented Amazon brand with cheap walking pads.
+            $25. The <a href="/ajoosos-treadmills/" class="text-[#0F62FE] font-medium">AJOOSOS 2-in-1</a> is a case in point: a listing we could not open, from a brand whose own store sells no treadmills. Our guide to <a href="/ksports-treadmills/" class="text-[#0F62FE] font-medium">Ksports treadmills</a> covers another thinly documented Amazon brand with cheap walking pads. For an Amazon brand selling 2-in-1 pads with incline, see our <a href="/acezoe-treadmills/" class="text-[#0F62FE] font-medium">Acezoe walking pad guide</a>.
           </p>
           <p>
             If $100 is a hard limit, three alternatives give more exercise for the money than an

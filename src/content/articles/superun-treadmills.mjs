@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-21',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   h1: ['Superun Treadmill Reviews:', 'Walking Pads, Specs, Warranty'],
   standfirst:
     'Superun is a real, low-cost walking pad brand, not a scam, and its 6% incline pad at about $94 on Amazon is a fair buy for slow desk walking. Expect a 12-month warranty, listings that contradict each other on incline and capacity, and a brand that is cheap rather than well documented.',
@@ -185,7 +185,7 @@ export default {
             <strong>Superun is a real brand selling real machines, and nothing we found suggests a scam.</strong> It runs
             its own store at superuntreadmill.com, sells on Amazon and through marketplace listings elsewhere, and has a
             US support line and email address. What it does not do is tell you much about itself, and that is the honest
-            limit of what any review can say about it.
+            limit of what any review can say about it. Our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a> looks at another walking pad brand that sells mainly on Amazon.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What the brand says about itself</h3>
           <p>

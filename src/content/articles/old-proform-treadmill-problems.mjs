@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-12',
   socialProof: '1.0k',
   h1: ['Old ProForm Treadmill Problems:', 'XP, Crosswalk and 500-Series Fixes, Manuals and Parts'],
   standfirst:

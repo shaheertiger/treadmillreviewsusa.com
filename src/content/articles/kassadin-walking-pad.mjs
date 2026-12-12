@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-11',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   socialProof: '1.1k',
   h1: ['KASSADIN Walking Pads:', 'Every Model and What the Listings Really Say'],
   standfirst:
@@ -235,7 +235,7 @@ export default {
             Most people who search the brand by name are asking one question: can a $99 walking
             pad really do 10 mph, carry 400 lb and run a 3.5 HP motor? The listings repeat those figures in the
             title and again in the bullets, so they do not contradict themselves. The problem is that the figures
-            contradict what the listings leave out, and what a pad this size can do.
+            contradict what the listings leave out, and what a pad this size can do. Our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a> checks another brand’s speed and incline claims listing by listing.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>

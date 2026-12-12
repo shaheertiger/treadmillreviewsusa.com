@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-10-13',
-  modified: '2026-12-04',
+  modified: '2026-12-12',
   socialProof: '1.8k',
   h1: ['Best Horizon Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -401,7 +401,7 @@ export default {
           <p>
             <strong>The 7.8 AT, for most people.</strong> It shares its speed, incline, deck size
             and warranty with the 7.4 AT. Unless you need the extra 25 lb of capacity or will run
-            on it every day, the 7.4 AT is the same machine for less.
+            on it every day, the 7.4 AT is the same machine for less. Our guide to the <a href="/best-heavy-duty-incline-treadmills/" class="text-[#0F62FE] font-medium">best heavy-duty incline treadmills</a> shows how the 7.4 AT compares with Spirit, Sole and BowFlex.
           </p>
           <p>
             <strong>The T202, if you run often.</strong> Its one-year parts cover and thinner belt

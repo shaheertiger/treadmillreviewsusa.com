@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '1.2k',
   h1: ['Treadmill Error Codes:', 'What E1, E2, E5 and E7 Mean on Each Brand'],
   standfirst:

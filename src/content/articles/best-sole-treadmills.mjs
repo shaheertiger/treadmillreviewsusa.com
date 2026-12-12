@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '2.4k',
   h1: ['Best Sole Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -425,7 +425,7 @@ export default {
             lb at most on Sole's current figures, and a rating is a ceiling rather than a
             comfortable operating point. Our
             <a href="/best-treadmills-for-heavy-people/" class="text-[#0F62FE] font-medium">high-capacity guide</a>
-            covers machines with more margin.
+            covers machines with more margin. For a shortlist that weighs incline alongside capacity, see the <a href="/best-heavy-duty-incline-treadmills/" class="text-[#0F62FE] font-medium">best heavy-duty incline treadmills</a>.
           </p>
           <p>
             <strong>If you want a curved trainer and the C80's warranty worries you.</strong> Our

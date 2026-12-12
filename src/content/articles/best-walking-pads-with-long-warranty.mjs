@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '1.1k',
   h1: ['Best Walking Pads With', 'Long Warranty'],
   standfirst:
@@ -218,7 +218,7 @@ export default {
             Check who the seller is, too. MERACH's and <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a>'s warranty pages both limit cover to their own
             channels and authorized retailers. A pad bought from a third-party marketplace seller can fall outside
             the maker's warranty even when the product is genuine, so check the "Sold by" line on Amazon before
-            you buy.
+            you buy. Our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a> checks what one Amazon-first brand’s listings say about warranty cover.
           </p>`,
     },
     {

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'With Manual Incline'],
   standfirst:
@@ -296,7 +296,7 @@ export default {
       navLabel: 'Treadmill or walking pad',
       html: `          <p>
             Four of the seven picks are walking pads or pad-style frames. They are cheaper and fold flatter, but the
-            belt and speed tell you what each is for.
+            belt and speed tell you what each is for. For another walking pad with a hand-set incline, see our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a>.
           </p>
           <ul>
             <li><strong>Belt length.</strong> The Sunny's 50-inch belt is the longest here and the only one long enough for an easy jog for most adults. The MERACH (43.5 in.), THERUN (43.3 in.) and ApexNexus (42 in.) suit walking and slow jogging. The LONTEK's 38.6-inch belt is a walking belt; its listing suggests its tall handrails for users 5 feet 7 inches and up, but a long stride on a short belt at a steep grade needs care.</li>

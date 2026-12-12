@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-26',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '1.1k',
   h1: ['Why Does My Treadmill', 'Keep Beeping?'],
   standfirst:

@@ -17,9 +17,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   h1: ['Lost Your Treadmill Safety Key?', 'What to Do, Step by Step'],
   standfirst:
     'A treadmill is built not to run without its safety key, so a lost key means a stopped machine until a matching replacement arrives. Search the usual places, read your model number off the frame, order the key for that model (most cost $6 to $24), and test that it stops the belt before you run.',
