@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-09',
-  modified: '2026-12-09',
+  modified: '2026-12-12',
   socialProof: '1.2k',
   h1: ['Best 30% Incline', 'Treadmills'],
   standfirst:
@@ -574,6 +574,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Heavy Duty Incline Treadmills',
+      blurb: 'The Spirit XT685 is the best heavy-duty incline treadmill: 425 lb rating, 15 incline levels, 4.0 HP, $2,899 on 12 Dec 2026.',
+      url: '/best-heavy-duty-incline-treadmills/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Incline Treadmills',

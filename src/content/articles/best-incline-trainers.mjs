@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-06',
-  modified: '2026-12-09',
+  modified: '2026-12-12',
   socialProof: '1.8k',
   h1: ['The Best', 'Incline Trainers'],
   standfirst:
@@ -115,7 +115,7 @@ export default {
             can expect from the seller. We gave little weight to screens and app features, which age
             faster than the frame and the incline motor. Where a listing left out a figure that
             matters — belt length on the Sunny, the weight rating on the FreeMotion i11.9 — we say so
-            on the card rather than fill the gap from a less reliable source.
+            on the card rather than fill the gap from a less reliable source. If you need a higher weight rating more than a steeper grade, our guide to <a href="/best-heavy-duty-incline-treadmills/" class="text-[#0F62FE] font-medium">heavy-duty incline treadmills</a> covers that trade-off.
           </p>`,
     },
     {

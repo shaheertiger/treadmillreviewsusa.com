@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair and Service',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-21',
-  modified: '2026-12-08',
+  modified: '2026-12-12',
   socialProof: '1.4k',
   h1: ['ProForm Treadmill Repair:', 'Warranty Service, Technicians, Parts and Cost'],
   standfirst: `A ProForm still inside its warranty is repaired through iFIT, ProForm's parent company, after a pre-authorised claim, usually for no more than a small handling or trip charge. Out of warranty, you pay for parts and labour: tens of dollars for the jobs an owner can do, and commonly $350 to $700 when a technician replaces a motor control board or drive motor.`,
@@ -364,7 +364,7 @@ export default {
           <p>
             For a ProForm with an iFIT touchscreen, add one more category: anything to do with the console
             software, activation or account. Those are support questions rather than repairs, and an
-            independent technician may not be able to help with them at all.
+            independent technician may not be able to help with them at all. If the problem is a blank or frozen screen rather than a broken part, start with our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a>.
           </p>`,
     },
     {

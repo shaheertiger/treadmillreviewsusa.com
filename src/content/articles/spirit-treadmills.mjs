@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-10-14',
-  modified: '2026-12-08',
+  modified: '2026-12-12',
   socialProof: '1.6k',
   h1: ['Spirit Treadmills:', 'The XT Range, Warranty and Apps'],
   standfirst:
@@ -384,7 +384,7 @@ export default {
       html: `          <p>
             <strong>Most buyers: the XT485 or the XT685.</strong> They are the two models with the
             strongest figures and the most independent coverage. Choose the XT685 for a permanent
-            space and heavy use, the XT485 if it must fold.
+            space and heavy use, the XT485 if it must fold. Our roundup of the <a href="/best-heavy-duty-incline-treadmills/" class="text-[#0F62FE] font-medium">best heavy-duty incline treadmills</a> sets the XT685 against six other high-capacity climbers.
           </p>
           <p>
             <strong>Walkers on a tighter budget: the XT285 or XT385.</strong> The XT385 keeps the

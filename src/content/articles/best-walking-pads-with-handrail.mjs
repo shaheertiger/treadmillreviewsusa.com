@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-10-13',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   socialProof: '1.9k',
   h1: ['Best Walking Pads', 'With Handrail'],
   standfirst:
@@ -92,7 +92,7 @@ export default {
             allows. The second was <strong>agreement on the basics</strong> — belt size, speed range
             and, where possible, weight capacity — between the manufacturer and at least one source
             that does not sell the product. The third was <strong>a reachable seller with written
-            warranty terms</strong>. That third test is why a heavily searched 2-in-1 such as the <a href="/ajoosos-treadmills/" class="text-[#0F62FE] font-medium">AJOOSOS under desk treadmill</a> has no card: on 5 November 2026 its Amazon listing would not open, and AJOOSOS’s own store sold no treadmills. The budget handle-bar pads in our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> struggle with the same test in a different way: the warranty term changes from one listing to the next.
+            warranty terms</strong>. That third test is why a heavily searched 2-in-1 such as the <a href="/ajoosos-treadmills/" class="text-[#0F62FE] font-medium">AJOOSOS under desk treadmill</a> has no card: on 5 November 2026 its Amazon listing would not open, and AJOOSOS’s own store sold no treadmills. The budget handle-bar pads in our guide to <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium">Merax treadmills</a> struggle with the same test in a different way: the warranty term changes from one listing to the next. Our <a href="/acezoe-treadmills/" class="text-[#0F62FE] font-medium">Acezoe treadmill reviews</a> look at another 2-in-1 brand whose listings need the same line-by-line reading.
           </p>
           <p>
             We also searched the US Consumer Product Safety Commission's notices for every brand on

@@ -17,9 +17,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   h1: ['Lost Your Treadmill Safety Key?', 'What to Do, Step by Step'],
   standfirst:
     'A treadmill is built not to run without its safety key, so a lost key means a stopped machine until a matching replacement arrives. Search the usual places, read your model number off the frame, order the key for that model (most cost $6 to $24), and test that it stops the belt before you run.',
@@ -93,7 +93,7 @@ export default {
             What you see with no key depends on the model. Some consoles stay dark until the key is
             inserted. Others light up and show a message such as "insert key", "safety key off" or a
             short code, and refuse to start the belt. Some let you browse menus but will not run a
-            workout. In every case the motor stays off, which is correct.
+            workout. In every case the motor stays off, which is correct. If you own a ProForm and the screen stays blank, our guide to <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm console display problems</a> explains what to check.
           </p>
           <p>
             Makers say this plainly. Peloton's own replacement-key page, for example, describes the

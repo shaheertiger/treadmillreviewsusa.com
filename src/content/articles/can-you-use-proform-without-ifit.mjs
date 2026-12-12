@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   h1: ['Can You Use a ProForm', 'Without iFIT?'],
   standfirst:
     'Yes. Every ProForm treadmill runs in manual mode with no paid iFIT membership: the belt, the speed and incline buttons and the full hardware range all work. What you lose is the class library, the automatic trainer control and, on the touchscreen models, the streaming apps.',
@@ -119,7 +119,7 @@ export default {
       heading: 'How to Start a ProForm in Manual Mode',
       html: `          <p>
             The exact screens differ by model and software version, so treat this as the general
-            pattern and check your owner's manual for the button names on your console.
+            pattern and check your owner's manual for the button names on your console. If the console will not light or freezes, see our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm display not working</a>.
           </p>
           <ol>
             <li><strong>Insert the safety key.</strong> No ProForm will start the belt without it,

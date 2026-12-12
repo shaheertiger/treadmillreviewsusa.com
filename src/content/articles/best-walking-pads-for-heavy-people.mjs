@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-10-13',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   socialProof: '2.3k',
   h1: ['Best Walking Pads', 'for Heavy People'],
   standfirst:
@@ -147,7 +147,7 @@ export default {
             its FoldiMix 5L page quotes 400 lb "for normal operation at regular speed" and 300 lb
             for its maximum-speed test. Most brands give a single number and leave you to guess.
             If a pad offers a running mode, assume the safe load at running speed is lower than the
-            headline capacity, and check the manual for a separate figure.
+            headline capacity, and check the manual for a separate figure. Our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a> reads one budget brand’s capacity claims with that in mind.
           </p>
           <p>
             Then there is the question of whether the number is real at all. In this category the

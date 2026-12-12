@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-24',
-  modified: '2026-12-10',
+  modified: '2026-12-12',
   socialProof: '1.2k',
   h1: ['Best Treadmills for Heavy Runners', '350 lb+ Capacity at 12 mph'],
   standfirst:
@@ -316,7 +316,7 @@ export default {
             and use a cheaper treadmill for walking and incline work. Our
             <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium">best incline treadmills</a>
             guide covers machines for that steep-walking approach, which many heavier exercisers find easier on
-            the joints than running.
+            the joints than running. If you want that steep walking on a machine built for a bigger load, our <a href="/best-heavy-duty-incline-treadmills/" class="text-[#0F62FE] font-medium">heavy-duty incline treadmill picks</a> narrow the field.
           </p>
           <p>
             Two of the picks also suit buyers who want to avoid paid subscriptions: Spirit’s console has its own built-in programs (Spirit’s spec sheet lists more than a dozen), and

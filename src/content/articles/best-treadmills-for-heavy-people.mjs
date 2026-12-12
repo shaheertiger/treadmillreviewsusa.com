@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Best Treadmills for Heavy People',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-09-08',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '3.4k',
   h1: ['Best Treadmills for', 'Heavy People'],
   standfirst:
@@ -113,8 +113,7 @@ export default {
             Motor heat deserves particular attention. A DC motor under sustained heavy load, such
             as long daily incline walks at a higher body weight, builds heat, and heat is the
             single most common reason machines in this category fail early. That is a problem a
-            showroom visit cannot surface, which is why motor type weighs heavily in the ranking.
-          </p>`,
+            showroom visit cannot surface, which is why motor type weighs heavily in the ranking. If you need a machine that carries 350 lb or more up a 15% grade every day, see our <a href="/best-heavy-duty-incline-treadmills/" class="text-[#0F62FE] font-medium">best heavy-duty incline treadmills</a>.</p>`,
     },
     {
       id: 'picks',
@@ -446,6 +445,12 @@ export default {
   ],
   relatedHeading: 'Related Durability &amp; Ownership Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Heavy Duty Incline Treadmills',
+      blurb: 'The Spirit XT685 is the best heavy-duty incline treadmill: 425 lb rating, 15 incline levels, 4.0 HP, $2,899 on 12 Dec 2026.',
+      url: '/best-heavy-duty-incline-treadmills/',
+    },
     {
       kicker: 'Cost',
       title: 'How Much Does a Heavy Duty Treadmill Cost?',

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-10-09',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '1.3k',
   h1: ['How Do You Turn On', 'a Treadmill?'],
   standfirst:
@@ -146,7 +146,7 @@ export default {
             clip at the other end — sits in a slot on the console, and when it is removed the
             machine stops the belt. Depending on the design, a treadmill without its key may show
             nothing at all, may light the console but refuse to start, or may display a message
-            asking for the key. All three are normal behaviour, not faults.
+            asking for the key. All three are normal behaviour, not faults. If a ProForm console still shows nothing with the key in, see our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a>.
           </p>
           <p>
             The key works as an emergency stop. You clip the cord to your clothing at the waist;

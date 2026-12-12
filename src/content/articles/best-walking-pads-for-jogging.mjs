@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-04',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '1.1k',
   h1: ['Best Walking Pads', 'for Jogging'],
   standfirst:
@@ -262,7 +262,7 @@ export default {
             WalkingPad); the G1 and Cybergoing say only &ldquo;brushless&rdquo; and &ldquo;Bosch&rdquo;. None of the
             listings says whether its figure is continuous or peak. A peak figure is a brief maximum, not what the motor
             sustains through a 20-minute jog, so a larger number on a listing does not prove a larger motor. What you can
-            rely on more is the running-mode speed range and the weight limit the maker is willing to state.
+            rely on more is the running-mode speed range and the weight limit the maker is willing to state. To see every FOUSAE listing side by side, read our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">5. Shock absorption, as stated</h3>
           <p>
@@ -324,7 +324,7 @@ export default {
             A 2-in-1 pad makes sense when most of your time on it will be walking, at a desk or in front of a TV, and the
             jog is an occasional extra. It makes much less sense when jogging is the main use. Then you are paying for the
             compromises of a pad, a short belt, a walking motor and a light rail, without needing the thing those
-            compromises buy you, which is the ability to slide it under a sofa.
+            compromises buy you, which is the ability to slide it under a sofa. If you are weighing a budget 2-in-1 with incline, our <a href="/acezoe-treadmills/" class="text-[#0F62FE] font-medium">Acezoe treadmill reviews</a> go through each model.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
             <thead>

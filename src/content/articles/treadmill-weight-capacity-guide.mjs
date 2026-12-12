@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Treadmill Weight Capacity Guide',
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '2.4k',
   h1: ['Treadmill Weight Capacity:', 'What Limit Do You Need?'],
   standfirst:
@@ -187,7 +187,7 @@ export default {
             bearings, much of the load. Budget machines commonly use rollers under 2 inches;
             better home machines around 2.5 inches; commercial machines 3 inches or more. Larger
             rollers spread the load, flex the belt less sharply and spin more slowly for the same
-            belt speed, all of which help under a heavier user.
+            belt speed, all of which help under a heavier user. For incline machines picked on exactly these figures, see our guide to the <a href="/best-heavy-duty-incline-treadmills/" class="text-[#0F62FE] font-medium">best heavy-duty incline treadmills</a>.
           </p>
           <p>
             <strong>Deck thickness and support.</strong> The deck is the board the belt slides

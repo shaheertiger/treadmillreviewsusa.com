@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-30',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   h1: ['Yagud Walking Pad Review:', 'Four Models, Checked'],
   standfirst:
     'Yagud is an Amazon home-fitness brand that sells four walking pads, from $93.49 to $339 on Cyber Monday, 30 November 2026. The $135.99 folding model with handrails is the one to consider: it is the only cheap Yagud that states its belt size, 300 lb capacity and top speed. The $339 auto-incline pad lists the same 12%, 450 lb and app features as rival listings costing $162 to $265.',
@@ -244,7 +244,7 @@ export default {
             Is it legit? Yes, in the sense that the products exist, are sold through Amazon’s normal checkout and are covered
             by Amazon’s return terms. What Yagud does not offer, on the evidence available, is the support infrastructure of a
             bigger pad brand: no readable warranty page, no published manuals we could find, and warranty terms on only one
-            listing. Buy on that understanding.
+            listing. Buy on that understanding. For another Amazon-first incline pad brand, see our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a>.
           </p>`,
     },
     {

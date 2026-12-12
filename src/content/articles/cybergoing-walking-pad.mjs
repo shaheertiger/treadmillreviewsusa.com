@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-25',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   h1: ['Cybergoing Walking Pad Review:', 'The Bosch-Motor T10'],
   standfirst:
     'Cybergoing is a real but very new walking pad brand, and its T10, at about $142 on Amazon, is a fair buy for slow under-desk walking if you are well under 300 lb and want a built-in incline. The Bosch motor is a listing claim with no power figure behind it, and the warranty is 12 months.',
@@ -218,7 +218,7 @@ export default {
             Buying a Cybergoing is no riskier than buying any other new budget walking pad brand, provided you buy where a
             return is easy. On Amazon that means checking who the listing says ships and sells the machine before you order,
             because that decides who handles a return in the first weeks. After that, the warranty runs through Cybergoing's
-            support email, and the quality of that support is the part nobody can yet vouch for.
+            support email, and the quality of that support is the part nobody can yet vouch for. If you are weighing another Amazon-first pad brand, our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad guide</a> covers its range.
           </p>`,
     },
     {

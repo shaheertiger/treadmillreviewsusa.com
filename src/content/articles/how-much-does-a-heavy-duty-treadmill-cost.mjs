@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-03',
-  modified: '2026-12-10',
+  modified: '2026-12-12',
   h1: ['How Much Does a', 'Heavy Duty Treadmill Cost?'],
   standfirst:
     'A heavy duty treadmill costs about $250 to $900 for an Amazon-brand listing that claims a 400 to 500 lb capacity, and about $1,200 to $4,250 for a machine from Sole, Horizon, BowFlex, Spirit or 3G Cardio rated 350 lb or more. The median of the 17 established-brand models we priced at 350 lb and up was $2,299; the median of the 13 Amazon-brand 400 lb-plus listings was $569.99. Every price below is from Amazon or the maker on 3 December 2026, with delivery, running and repair costs added.',
@@ -136,7 +136,7 @@ export default {
       html: `          <p>
             This is the busiest heavy-duty tier. Almost every premium folding treadmill from Sole, Horizon and BowFlex is
             rated 350 or 375 lb, and Spirit&rsquo;s entry XT models start here too. Two Amazon brands also list 350 lb at
-            well under $1,000.
+            well under $1,000. If incline matters as much as capacity, our list of the <a href="/best-heavy-duty-incline-treadmills/" class="text-[#0F62FE] font-medium">best heavy-duty incline treadmills</a> compares the strongest climbers.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Model</th><th class="${th}">Price</th><th class="${th}">Max user</th><th class="${th}">Deck</th><th class="${th}">Motor, as stated</th></tr></thead>

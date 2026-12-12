@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-01',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   h1: ['Toputure Walking Pad Review:', 'Five Models, Checked'],
   standfirst:
     'Toputure sells five walking pads on Amazon US, listed seven times, from $164.99 to $399.99 on 1 December 2026. The $164.99 10% incline pad is the best value: a 3.0 HP brushless motor, 300 lb, 6.2 mph and a stated belt size. The $269.99 model is the one to buy for a powered 15% incline. Every listing that states a warranty says one year.',
@@ -270,7 +270,7 @@ export default {
             Is it legit? Yes, in the sense that the products exist, are sold through Amazon’s normal checkout with a stated
             one-year warranty and are covered by Amazon’s return terms. What Toputure does not offer, on the evidence
             available, is the support infrastructure of a bigger pad brand: no readable website, no published manuals we
-            could find, and a warranty handled through Amazon’s “Contact Seller” button. Buy on that understanding.
+            could find, and a warranty handled through Amazon’s “Contact Seller” button. Buy on that understanding. Our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">review of FOUSAE walking pads</a> looks at another Amazon brand selling walking pads with incline.
           </p>`,
     },
     {

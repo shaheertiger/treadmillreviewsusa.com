@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-16',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   socialProof: '2.1k',
   h1: ['Best Walking Pads', 'on Amazon'],
   standfirst:
@@ -146,7 +146,7 @@ export default {
             Amazon or by the brand’s own Amazon storefront comes with the maker’s warranty and Amazon’s
             return process. The risks are a reseller you cannot trace, a listing that describes a
             different version of the pad, and a brand with no way to reach it once the return window
-            has closed. None of those is about the marketplace itself.
+            has closed. None of those is about the marketplace itself. For one Amazon-first brand checked listing by listing, see our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Read the seller line first</h3>
           <p>

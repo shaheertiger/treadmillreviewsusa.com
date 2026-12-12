@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '1.2k',
   h1: ['Treadmill Error Codes:', 'What E1, E2, E5 and E7 Mean on Each Brand'],
   standfirst:
@@ -248,7 +248,7 @@ export default {
             for pulses from the sensor on the front roller, sees none, and stops for safety. A code at power-up, before
             anything moves, fits a console that cannot talk to the base. If your E1 comes eight to ten seconds after Start,
             the speed sensor and the motor circuit are the first places to look; if it is on the screen as soon as the
-            console lights, check the cable up the upright.
+            console lights, check the cable up the upright. ProForm owners can find the console-specific checks in our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a>.
           </p>
           <p>
             Both checks start the same way: unplug the treadmill, remove the motor hood and look for a lead that has worked

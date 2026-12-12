@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-02',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   socialProof: '1.2k',
   h1: ['Treadmill Console Replacement Cost:', 'Consoles, Boards, Cables and Labor'],
   standfirst: `A complete replacement console for a home treadmill cost $300 to $900 in most of the 27 listings we checked on 2 December 2026, with a median of $585; touchscreen consoles ran up to $1,299 and more. Before you buy one, rule out the cheaper parts that blank a display: a $10 to $120 console cable or a $110 to $340 lower motor control board.`,
@@ -144,7 +144,7 @@ export default {
             the console control board or display board) sits inside the console and runs the screen and
             buttons. The <strong>lower board</strong> (the motor control board, MCB or controller) sits under
             the motor hood, takes mains power, drives the motor and usually feeds low-voltage power up a cable
-            to the console. Either can leave you with a dark display, and their prices overlap.
+            to the console. Either can leave you with a dark display, and their prices overlap. On a ProForm, work through our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm display that is not working</a> before ordering anything.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Upper console boards</h3>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">

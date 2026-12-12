@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-10-13',
-  modified: '2026-12-08',
+  modified: '2026-12-12',
   socialProof: '2.1k',
   h1: ['Can You Use a NordicTrack', 'Without iFIT?'],
   standfirst:
@@ -39,8 +39,7 @@ export default {
             membership, where you start the belt and set speed and incline yourself.</strong> What
             goes without a paid membership is the trainer-led workout library, the automatic speed
             and incline control that follows those workouts, and the streaming and entertainment
-            features on the screen. Paid yearly, iFIT Pro adds $396 to a treadmill that costs $1,999 to $4,299 at NordicTrack’s list prices, as our <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">guide to NordicTrack treadmill prices</a> shows. Our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">what a smart treadmill costs</a> sets the same sums out across brands.
-          </p>
+            features on the screen. Paid yearly, iFIT Pro adds $396 to a treadmill that costs $1,999 to $4,299 at NordicTrack’s list prices, as our <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">guide to NordicTrack treadmill prices</a> shows. Our guide to <a href="/how-much-does-a-smart-treadmill-cost/" class="text-[#0F62FE] font-medium">what a smart treadmill costs</a> sets the same sums out across brands. NordicTrack bikes and rowers work the same way; our guide on <a href="/can-you-use-a-nordictrack-bike-without-ifit/" class="text-[#0F62FE] font-medium">using a NordicTrack bike without iFIT</a> walks through Manual Start on the S22i and RW900.</p>
           <p>
             NordicTrack's own iFIT FAQ puts it plainly: you can always use the treadmill in manual
             mode, the subscription is not mandatory to purchase, and if you do not renew you keep
@@ -591,6 +590,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Guide',
+      title: 'Can You Use a NordicTrack Bike Without iFIT?',
+      blurb: 'Yes.',
+      url: '/can-you-use-a-nordictrack-bike-without-ifit/',
+    },
     {
       kicker: 'Compare',
       title: 'NordicTrack Treadmills Without iFIT: 9 Models, What Each Loses',

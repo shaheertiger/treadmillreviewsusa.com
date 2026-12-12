@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-21',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   h1: ['LONTEK Walking Pad Review:', '15% and 32% Incline Checked'],
   standfirst:
     'A LONTEK walking pad is a cheap, credible choice for incline walking at home if you buy the right listing: the 15% and 32% figures belong to two different machines, both set by hand with fold-out legs rather than a motor, and the listing warranty is one year. This page reads every current LONTEK listing on Amazon and says which figures hold together and which do not.',
@@ -416,7 +416,7 @@ export default {
       heading: 'LONTEK Alternatives Worth Cross-Shopping',
       html: `          <p>
             Most LONTEK buyers are comparing it with other Amazon-era walking pad brands at $100 to $300. Three
-            alternatives cover the main reasons to look elsewhere.
+            alternatives cover the main reasons to look elsewhere. For one more brand in that crowd, see our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a>.
           </p>
           <ul>
             <li><strong>Powered incline on a pad:</strong> the MERACH NovaWalk W50 TrekPad has a motorised incline, a

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-12',
   h1: ['ProForm Treadmill Stops After a Few Minutes:', 'Why It Runs, Then Quits, and What the Manual Says to Do'],
   standfirst:
     'When a ProForm runs for a few minutes and then stops, ProForm&rsquo;s own manuals point to a short list: the power switch beside the cord has tripped, the key has been pulled or is not seated, the circuit or surge suppressor is wrong for the treadmill, the workout simply ended, or the belt is so tight it is loading the motor. Here is each one, with the exact fix the manual gives and the point at which iFIT Member Care takes over.',
@@ -336,7 +336,7 @@ export default {
           <p>
             The test is simple: start a manual-mode session and walk past the point where it usually stops.
             If it runs on, the earlier stops were the programme. If the belt stops in manual mode with the key
-            in, or the whole console goes dark, it is one of the power, circuit or belt causes on this page.
+            in, or the whole console goes dark, it is one of the power, circuit or belt causes on this page. When the console stays dark from the start, our guide to <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm display problems</a> covers that case.
           </p>`,
     },
     {

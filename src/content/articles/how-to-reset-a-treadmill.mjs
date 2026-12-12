@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-12',
   h1: ['How to Reset a Treadmill:', 'Breaker, Power Cycle, Console and Factory Reset'],
   standfirst:
     'Resetting a treadmill means one of four things: pressing a tripped breaker back in, a full power cycle with the plug out, a console reset, or a factory reset of a touchscreen. Most problems clear with the first two. Here is how to do each one properly, how to tell which one you need, and when a reset will not help.',
@@ -241,7 +241,7 @@ export default {
             screen without cutting the power. On most simple LCD consoles the basic version is built into
             normal use: pressing Stop once pauses the belt, and pressing it again, or removing the safety
             key, ends the workout and clears the numbers. Many manuals add a longer press of Stop, or a
-            button held during power-up, for a deeper reset.
+            button held during power-up, for a deeper reset. For ProForm consoles that are dark, dim or frozen, our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a> sets out the steps by model type.
           </p>
           <p>
             The exact sequences are where brands and even models part company, and this is where generic

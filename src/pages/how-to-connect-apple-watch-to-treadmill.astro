@@ -68,6 +68,14 @@ const schema = {
             text: "Only if that treadmill supports GymKit, which few home machines do. Otherwise, record an Indoor Run or Indoor Walk on the watch, which works on any treadmill. For heart rate on the console, a Bluetooth chest strap is usually the most compatible option, since the watch does not generally broadcast heart rate as a standard sensor.",
           },
         },
+        {
+          "@type": "Question",
+          name: "How do I calibrate my Apple Watch for treadmill runs?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Calibrate outdoors, not on the treadmill. Make sure Location Services and Motion Calibration & Distance are on in your iPhone's settings, then record an Outdoor Walk or Outdoor Run on flat, open ground for about 20 minutes. Apple advises 20 minutes at each speed you use, so do separate sessions at walking and running pace. The watch uses what it learns about your stride for later Indoor Run and Indoor Walk workouts.",
+          },
+        },
       ],
     },
     {
@@ -76,7 +84,7 @@ const schema = {
       description: description,
       author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
       datePublished: "2026-10-06",
-      dateModified: "2026-12-02",
+      dateModified: "2026-12-12",
       publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
     },
   ],
@@ -99,7 +107,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
   ogType="article"
   article={{
     publishedTime: "2026-10-06",
-    modifiedTime: "2026-12-02",
+    modifiedTime: "2026-12-12",
     author: "Shaheer Ali Khan",
     section: "Fitness Equipment",
     tags: [
@@ -130,7 +138,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
         <div class="ed-byline-text">
           By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
-          Updated December 2, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          Updated December 12, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
           <span class="ed-method">Based on manufacturer specifications and manuals, and independent sources.</span>
         </div>
         <a href="#gymkit" class="btn-ghost">Using GymKit</a>
@@ -155,8 +163,12 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><a href="#which-treadmills">Which Treadmills Support GymKit?</a></li>
             <li><a href="#indoor-run">No GymKit? Use an Indoor Run or Indoor Walk</a></li>
             <li><a href="#accuracy">Why the Watch and the Treadmill Disagree About Distance</a></li>
+            <li><a href="#calibrate">How to Calibrate Your Apple Watch for Treadmill Distance</a></li>
+            <li><a href="#which-number">Watch vs Treadmill Console: Which Distance and Calorie Number to Trust</a></li>
+            <li><a href="#fix-by-symptom">Fix by Symptom: Apple Watch Treadmill Problems</a></li>
             <li><a href="#heart-rate">Getting Your Heart Rate onto the Treadmill Console</a></li>
             <li><a href="#strava">Does Strava Work on a Treadmill?</a></li>
+            <li><a href="#strava-sync">Why a Treadmill Workout Will Not Sync to Strava</a></li>
             <li><a href="#virtual-running">Zwift-Style Apps, Footpods and Smart Treadmills</a></li>
             <li><a href="#tips">Practical Tips for Cleaner Treadmill Data</a></li>
             <li><a href="#buying">If You Are Buying a Treadmill With Apple Watch in Mind</a></li>
@@ -302,6 +314,142 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
         </div>
 
+        <div id="calibrate" class="scroll-mt-24">
+          <h2>How to Calibrate Your Apple Watch for Treadmill Distance</h2>
+<p>
+            Calibration is the single biggest lever on Indoor Run and Indoor Walk accuracy, and it
+            happens outdoors, not on the treadmill. Apple's support article on calibrating the watch
+            (checked 12 Dec 2026) says calibration improves distance, pace and calorie measurements,
+            and helps the watch learn your fitness level and stride, which is what it relies on when
+            GPS is limited or unavailable &mdash; exactly the situation on a treadmill.
+          </p>
+          <p>
+            <strong>Step 1: check two iPhone settings.</strong> Apple's steps start on the iPhone, not
+            the watch. Open Settings, tap Privacy &amp; Security, then Location Services, and make sure
+            Location Services is on. Then scroll down to System Services and make sure Motion
+            Calibration &amp; Distance is turned on. If either is off, the watch cannot gather the data
+            it needs to learn your stride, and outdoor sessions will not improve your indoor numbers.
+          </p>
+          <p>
+            <strong>Step 2: walk or run outdoors for about 20 minutes.</strong> Wearing the watch, go to
+            a flat, open area with good GPS reception and clear skies, open the Workout app and start an
+            Outdoor Walk or Outdoor Run. Move at your normal pace for about 20 minutes. Apple says the 20
+            minutes can be split across several outdoor sessions if you are short of time.
+          </p>
+          <p>
+            <strong>Step 3: repeat at each speed you use.</strong> This is the step most people skip.
+            Apple advises calibrating for 20 minutes at each of the speeds you walk or run, because the
+            watch learns your stride length at different speeds. If your treadmill sessions mix a brisk
+            walk with running intervals, an outdoor walk alone teaches the watch nothing about your
+            running stride. Do one outdoor session at your walking pace and another at your running pace.
+          </p>
+          <p>
+            <strong>Step 4: keep it up.</strong> According to Apple, every outdoor walk or run recorded
+            this way keeps calibrating the accelerometer. The same article says calibration can also
+            improve calorie figures in the Workout app and the calorie, distance, Move and Exercise
+            figures in the Activity app, so the benefit is not limited to distance.
+          </p>
+          <p>
+            <strong>Keep your personal details current.</strong> Apple notes that your height, weight,
+            gender and age are among the inputs the watch uses to calculate calories. If those are out of
+            date in the Health or Watch app, calorie totals will be off however well the stride is
+            calibrated.
+          </p>
+          <p>
+            <strong>When to reset calibration.</strong> If your indoor distances were once reasonable and
+            have drifted badly, or the watch has passed to a different person, you can start again. On
+            the iPhone, open the Watch app, go to the My Watch tab, tap Privacy, then tap Reset Fitness
+            Calibration Data. Expect indoor estimates to be rougher until you have done fresh outdoor
+            sessions.
+          </p>
+          <p>
+            <strong>A note on which GPS the watch uses.</strong> Apple's article says Apple Watch Ultra
+            and later, Series 8 and later, and SE (2nd generation) use their own built-in GPS even when
+            the iPhone is nearby, while older models use the iPhone's GPS when it is available to save
+            battery (checked 12 Dec 2026). On an older watch, carrying the phone on calibration walks is
+            fine; the watch can use its location.
+          </p>
+        </div>
+
+        <div id="which-number" class="scroll-mt-24">
+          <h2>Watch vs Treadmill Console: Which Distance and Calorie Number to Trust</h2>
+<p>
+            Once both devices are set up as well as they can be, they will still rarely agree to the
+            tenth of a mile. Which figure you keep depends on what each one is actually measuring.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Measure</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Apple Watch (Indoor Run/Walk)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill console</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Usually the better pick</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Distance</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Estimated from arm motion and a learned stride model</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Calculated from belt speed and time</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console, if the belt is not slipping and speed looks right against a pace chart</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pace</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Follows the watch&rsquo;s distance estimate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Follows the set belt speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console; the belt speed is the pace you were actually held to</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heart rate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Measured at the wrist throughout</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pulse grips only while held, or a paired chest strap</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Watch, or a chest strap for hard intervals</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Calories</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Uses your heart rate plus your height, weight, age and gender</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Often based on speed, incline and a weight you may or may not have entered</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Watch, provided your personal details are current</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline effect</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not measured directly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Known exactly from the console setting</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console, for logging what you set</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Distance and pace: lean towards the console.</strong> A treadmill knows its belt
+            speed, and distance is just speed over time. Its weak points are calibration drift and belt
+            slip, both of which you can check. The watch is inferring distance from your arm, so it is
+            the more likely of the two to be off on any single session, especially at incline or when you
+            change stride for intervals. That is why the usual advice is to correct the watch to the
+            console, not the other way round.
+          </p>
+          <p>
+            <strong>Calories: lean towards the watch, loosely.</strong> The watch has your heart rate for
+            the whole session and the personal details Apple says it uses for the calculation. Many
+            consoles either ask for your weight at the start or assume a default, and do not see your
+            heart rate unless you hold the grips or pair a strap. Neither figure is precise; treat both as
+            a rough guide to effort rather than a number to plan meals around.
+          </p>
+          <p>
+            <strong>Pick one and be consistent.</strong> For tracking progress, the trend matters more
+            than the absolute figure. If you always keep the console distance, or always keep the watch
+            distance after the same correction, week-on-week comparisons stay meaningful even if both are
+            a few percent away from the true figure.
+          </p>
+        </div>
+
+        <div id="fix-by-symptom" class="scroll-mt-24">
+          <h2>Fix by Symptom: Apple Watch Treadmill Problems</h2>
+<p>
+            The quickest way to sort a tracking problem is to match what you see to the likely cause.
+            GymKit steps vary by equipment maker, so for a machine that will not pair at all, the
+            console's manual or the gym staff remain the final word.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Symptom</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Likely cause</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What to try</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Watch does nothing when held to a GymKit console</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Gym-equipment detection off, or the treadmill already started</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Turn detection on in the watch&rsquo;s Workout settings, end any session on the machine, and tap again before pressing start</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill has no &ldquo;Connects to Apple Watch&rdquo; logo</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not a GymKit machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing to pair; start an Indoor Run or Indoor Walk on the watch</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Indoor distance far too low</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Holding the rails, hand on the console, or little outdoor calibration</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Swing your arms where safe; do 20-minute outdoor sessions at your usual speeds</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Indoor distance good when walking, poor when running</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Watch calibrated at one speed only</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Calibrate outdoors at your running pace as well, per Apple&rsquo;s guidance</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Outdoor runs do not improve indoor accuracy</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Location Services or Motion Calibration &amp; Distance switched off on the iPhone</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Turn both on (Settings &gt; Privacy &amp; Security &gt; Location Services &gt; System Services)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Indoor distance suddenly much worse than before</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Calibration data no longer matches your stride</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reset Fitness Calibration Data in the iPhone Watch app, then recalibrate outdoors</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Calories look wrong</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Out-of-date height, weight or age</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Update your personal details; check whether the console used a default weight</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Watch and console differ by a few percent</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Normal estimate error on one or both</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Correct the watch to the console where offered; check the belt speed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Workout will not appear in Strava</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Older than 30 days, recorded by a third-party app, or a duplicate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">See the Strava sync section below</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            If the console itself is the problem &mdash; it will not pair with anything, or drops
+            Bluetooth connections to every device &mdash; our guide to a <a href="/treadmill-bluetooth-not-connecting/" class="text-[#0F62FE] font-medium">treadmill Bluetooth not connecting</a> goes through the console side of the fault.
+          </p>
+        </div>
+
         <div id="heart-rate" class="scroll-mt-24">
           <h2>Getting Your Heart Rate onto the Treadmill Console</h2>
 <p>
@@ -357,6 +505,52 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             Strava has also offered a way to correct the distance of a treadmill activity after it is
             uploaded, so it matches the belt; where available, it is in the activity's edit options.
             Pace on Strava follows whichever distance is saved, so fixing the distance fixes the pace.
+          </p>
+        </div>
+
+        <div id="strava-sync" class="scroll-mt-24">
+          <h2>Why a Treadmill Workout Will Not Sync to Strava</h2>
+<p>
+            When an Indoor Run recorded on the watch never shows up in Strava, the cause is usually one
+            of a handful of rules on Strava's side. Strava's help article on Apple Health
+            (checked 12 Dec 2026) sets them out.
+          </p>
+          <p>
+            <strong>Connect Apple Health first.</strong> In the Strava app, tap the settings icon on the
+            You tab, then Manage Apps and Devices, then Health, and tap the plus icon and Connect. On the
+            Health Access page that follows, enable Workouts &amp; Routes. You can change the permissions
+            later in the Health app under Sources, then Strava.
+          </p>
+          <p>
+            <strong>Turn on Automatic Uploads.</strong> In the same Health screen in Strava, toggle
+            Automatic Uploads on so new Workout app sessions are sent without you having to import each
+            one. You can also switch on notifications for new workouts, so Strava tells you when a
+            session is waiting.
+          </p>
+          <p>
+            <strong>Only native Apple Workout app sessions sync this way.</strong> Strava says only
+            activities recorded with Apple's own Workout app sync from Apple Health. A workout written to
+            Health by another company's app will not come across by this route, so a treadmill session
+            recorded in a third-party app needs that app's own Strava connection instead.
+          </p>
+          <p>
+            <strong>There is a 30-day window.</strong> Strava says only Workout app activities from the
+            past 30 days can sync. An old treadmill session you forgot about cannot be pulled in through
+            Apple Health once that window has passed.
+          </p>
+          <p>
+            <strong>Duplicates are blocked.</strong> If a session shows as imported but is not in your
+            feed, Strava says it may be a duplicate, because Strava does not allow two activities with the
+            same date and time. This is common when a treadmill app and the watch both record the same
+            run. Find the other copy, delete the one you do not want, and import again.
+          </p>
+          <p>
+            <strong>Nothing to import at all?</strong> Strava's suggested fix is a permissions refresh:
+            in Strava, go to Settings, Manage Apps and Devices, Health and tap Connect with Health; then in
+            the iPhone's Settings, go to Apps, Health, Data Access and Devices, Strava and switch on the
+            permissions it needs. Back in Strava's Health screen, the activity should now be listed with
+            an Import button. Once it is in, mark it as a treadmill run and correct the distance as
+            described above.
           </p>
         </div>
 
@@ -516,6 +710,12 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <summary><h3>Can I connect my Apple Watch to a home treadmill?</h3></summary>
             <p class="faq-a">
               Only if that treadmill supports GymKit, which few home machines do. Otherwise, record an Indoor Run or Indoor Walk on the watch, which works on any treadmill. For heart rate on the console, a Bluetooth chest strap is usually the most compatible option, since the watch does not generally broadcast heart rate as a standard sensor.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How do I calibrate my Apple Watch for treadmill runs?</h3></summary>
+            <p class="faq-a">
+              Calibrate outdoors, not on the treadmill. Make sure Location Services and Motion Calibration & Distance are on in your iPhone's settings, then record an Outdoor Walk or Outdoor Run on flat, open ground for about 20 minutes. Apple advises 20 minutes at each speed you use, so do separate sessions at walking and running pace. The watch uses what it learns about your stride for later Indoor Run and Indoor Walk workouts.
             </p>
           </details>
         </section>

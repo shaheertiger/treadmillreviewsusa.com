@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-11-06',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   socialProof: '1.9k',
   h1: ['The Best', 'Auto Incline Treadmills'],
   standfirst:
@@ -261,7 +261,7 @@ export default {
             <strong>Check the weight rating with a margin.</strong> A treadmill used near its limit
             works both motors harder. Choose one rated comfortably above your weight, and check the
             figure on the exact listing, since the same model is sometimes listed with different
-            ratings.
+            ratings. Heavier users can start with our <a href="/best-heavy-duty-incline-treadmills/" class="text-[#0F62FE] font-medium">heavy-duty incline treadmill picks</a>.
           </p>
           <p>
             <strong>Plug into a grounded wall outlet.</strong> Starting the belt and the incline motor

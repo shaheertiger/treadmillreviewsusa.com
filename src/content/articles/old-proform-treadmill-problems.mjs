@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-12',
   socialProof: '1.0k',
   h1: ['Old ProForm Treadmill Problems:', 'XP, Crosswalk and 500-Series Fixes, Manuals and Parts'],
   standfirst:
@@ -51,7 +51,7 @@ export default {
             breaker on the frame near the power cord (if it sticks out, wait five minutes and press it
             in), and make sure the treadmill is on a grounded, non-GFCI outlet through a single-outlet
             surge suppressor.</strong> Those three steps are the first answer in every original ProForm
-            manual checked for this guide. If the problem survives them, match the symptom below.
+            manual checked for this guide. If the problem survives them, match the symptom below. For a console that stays dark on an older model, our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm display that won’t work</a> walks through the checks in order.
           </p>
           <ul>
             <li><strong>Dead or cuts out:</strong> the reset/off breaker has tripped, the key is not fully

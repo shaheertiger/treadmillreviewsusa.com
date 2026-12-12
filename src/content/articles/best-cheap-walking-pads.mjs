@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 12, 2026',
   published: '2026-12-01',
-  modified: '2026-12-11',
+  modified: '2026-12-12',
   method:
     'How we chose: Amazon listings (titles and bullet points) read through Amazon’s product API on 1 Dec 2026, plus makers’ own pages where they loaded. Not tested hands-on.',
   h1: ['Best Cheap', 'Walking Pads'],
@@ -344,7 +344,7 @@ export default {
             <strong>Incline claims need a percentage and a type.</strong> "Incline walking pad" in a title can mean
             a powered tilt, a pair of feet you flip out by hand, or a deck built at a permanent angle, and some
             listings, like the AKLUER above, do not agree with themselves. Before buying a cheap pad for its
-            incline, find the percentage and how it is set in the bullets, not only the title.
+            incline, find the percentage and how it is set in the bullets, not only the title. Our <a href="/fousae-walking-pad/" class="text-[#0F62FE] font-medium">FOUSAE walking pad review</a> reads one budget brand’s incline listings this way.
           </p>`,
     },
     {
