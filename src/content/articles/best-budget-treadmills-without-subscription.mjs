@@ -603,6 +603,12 @@ export default {
   relatedHeading: 'Related Buying Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Incline Treadmills Without Subscription',
+      blurb: 'The Horizon 7.4 AT is the best incline treadmill without a subscription: 0-15%, 11 built-in programs, $1,499.99 on 13 Dec 2026.',
+      url: '/best-incline-treadmills-without-subscription/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Treadmills Without Subscriptions',
       blurb: 'Six machines at every price that work fully with nothing paid.',

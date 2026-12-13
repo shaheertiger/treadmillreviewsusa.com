@@ -431,6 +431,12 @@ export default {
   related: [
     {
       kicker: 'Review',
+      title: 'Goplus Treadmill Reviews',
+      blurb: 'Goplus sold 13 treadmills on Amazon on 13 Dec 2026, from $119.99 to $659.99: SuperFit 2-in-1 pads, a 300 lb senior model and 15% incline…',
+      url: '/goplus-treadmills/',
+    },
+    {
+      kicker: 'Review',
       title: 'GYMAX Treadmill Reviews',
       blurb: 'GYMAX lists 10 treadmills on Amazon from $119.99 to $629.99 (9 Dec 2026): walking pads, a desk model and 15% incline folders.',
       url: '/gymax-treadmills/',

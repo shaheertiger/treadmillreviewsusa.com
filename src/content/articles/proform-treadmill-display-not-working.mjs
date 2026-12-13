@@ -593,6 +593,12 @@ export default {
   relatedHeading: 'Related ProForm and Console Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'ProForm Treadmill Won\'t Turn On: Safety Key, Breaker, Outlet',
+      blurb: 'A ProForm that won\'t turn on is usually 1 of 3 things: the outlet or surge suppressor, a tripped power switch by the cord (wait 5…',
+      url: '/proform-treadmill-wont-turn-on/',
+    },
+    {
       kicker: 'Parent guide',
       title: 'ProForm Treadmill Troubleshooting',
       blurb: 'Every ProForm fault, from the safety key to the incline, in the order worth checking.',

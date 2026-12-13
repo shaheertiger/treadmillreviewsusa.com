@@ -412,6 +412,12 @@ export default {
   relatedHeading: 'Related Running &amp; Buying Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Running Treadmills Without Subscription',
+      blurb: 'The SOLE F65 is the best running treadmill without a subscription: 12 mph, a 20 x 60 in.',
+      url: '/best-running-treadmills-without-subscription/',
+    },
+    {
       kicker: 'Flagship Guide',
       title: 'Best Treadmills for Home Use',
       blurb: 'The general home ranking, across walking, jogging and running use.',

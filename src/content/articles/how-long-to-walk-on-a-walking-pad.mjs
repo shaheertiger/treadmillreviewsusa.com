@@ -627,6 +627,12 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'How Long Can a Treadmill Run Continuously?',
+      blurb: 'Stated limits run from 30 minutes to 4 hours per session; 2 hours then a 10-30 minute rest is the most common.',
+      url: '/how-long-can-a-treadmill-run-continuously/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Walking Pads With Incline',
       blurb: 'Pads ranked by grade, from fixed 5% decks to 12% models.',

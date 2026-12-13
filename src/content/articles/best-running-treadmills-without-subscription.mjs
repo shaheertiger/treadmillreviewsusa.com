@@ -332,7 +332,7 @@ export default {
           <p>
             One labelling point: SOLE and Horizon describe incline in levels on their own pages, while the Amazon
             listings for the SOLE F65 and Horizon 7.4 AT say 0 to 15%. The picks were not chosen on the steepest
-            grade. If incline is your main reason for buying, a sister guide covers machines that climb past 15%,
+            grade. If incline is your main reason for buying, our sister guide to the <a href="/best-incline-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best incline treadmills without subscription</a> covers machines that climb past 15%,
             and our <a href="/treadmill-pace-chart-with-incline/" class="text-[#0F62FE] font-medium">pace chart with incline</a>
             shows how each grade changes the effort at a given speed.
           </p>`,

@@ -400,6 +400,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads-with-incline/',
           },
           {
+            title: 'Best 15% Incline Walking Pads (2026): 7 Picks From $130 to $330',
+            description:
+              'The Trisomy 15% auto-incline pad with handle bar is our top pick: 12 levels, 450 lb, $249.99 on 13 Dec 2026. Seven 15%-plus pads compared.',
+            badge: 'Roundup',
+            url: '/best-15-percent-incline-walking-pads/',
+          },
+          {
             title: 'Best Walking Pads With Long Warranty (2026): 6 Picks to 10 Years',
             description:
               'The LifeSpan TX6 has the longest walking pad warranty we found: 10 years on the frame and 2 on parts, $1,299. Most pads get 1 to 2 years. 6 picks compared.',
@@ -595,6 +602,20 @@ export const SECTIONS: Section[] = [
               'What each machine becomes when you stop paying, and the five-year cost of the ones that need a fee.',
             badge: 'No fees',
             url: '/best-treadmills-without-subscriptions/',
+          },
+          {
+            title: 'Best Running Treadmills Without Subscription (2026): 7 at 12 MPH',
+            description:
+              'The SOLE F65 is the best running treadmill without a subscription: 12 mph, a 20 x 60 in. deck and a free app for $1,399.99 (13 Dec 2026). 7 picks from $627.',
+            badge: 'Roundup',
+            url: '/best-running-treadmills-without-subscription/',
+          },
+          {
+            title: 'Best Incline Treadmills Without Subscription (2026): 7 Picks 15%+',
+            description:
+              'The Horizon 7.4 AT is the best incline treadmill without a subscription: 0-15%, 11 built-in programs, $1,499.99 on 13 Dec 2026. Seven picks, 15% to 25%.',
+            badge: 'Roundup',
+            url: '/best-incline-treadmills-without-subscription/',
           },
           {
             title: 'Best Budget Treadmills Without Subscription (2026): 6 Under $1K',
@@ -1713,6 +1734,13 @@ export const SECTIONS: Section[] = [
             description: 'The full C-Series, Commercial Series and X Series lineup, explained.',
             badge: 'Brand guide',
             url: '/nordictrack/',
+          },
+          {
+            title: 'Goplus Treadmill Reviews (2026): 13 Models, Is It a Good Brand?',
+            description:
+              'Goplus sold 13 treadmills on Amazon on 13 Dec 2026, from $119.99 to $659.99: SuperFit 2-in-1 pads, a 300 lb senior model and 15% incline folders.',
+            badge: 'Review',
+            url: '/goplus-treadmills/',
           },
           {
             title: 'Acezoe Treadmill Reviews (2026): 2-in-1 and 3-in-1 Walking Pads',
@@ -3116,6 +3144,13 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-buying-guide-2026/',
           },
           {
+            title: 'How Long Can a Treadmill Run Continuously? 30 Min to 4 Hours',
+            description:
+              'Stated limits run from 30 minutes to 4 hours per session; 2 hours then a 10-30 minute rest is the most common. Some desk models list 6-9 hours a day.',
+            badge: 'Guide',
+            url: '/how-long-can-a-treadmill-run-continuously/',
+          },
+          {
             title: 'Can You Use a NordicTrack Bike Without iFIT? Bikes and Rowers',
             description:
               'Yes. NordicTrack bikes and rowers have a Manual Start mode that needs no membership; resistance and incline still work. iFIT Pro ($39/mo) adds classes.',
@@ -3852,6 +3887,13 @@ export const SECTIONS: Section[] = [
               'Resetting the console, iFIT screens that freeze, belt and incline faults, and what to have ready for support.',
             badge: 'ProForm',
             url: '/proform-treadmill-troubleshooting/',
+          },
+          {
+            title: 'ProForm Treadmill Won\'t Turn On: Safety Key, Breaker, Outlet',
+            description:
+              'A ProForm that won\'t turn on is usually 1 of 3 things: the outlet or surge suppressor, a tripped power switch by the cord (wait 5 minutes), or the safety key.',
+            badge: 'Fix guide',
+            url: '/proform-treadmill-wont-turn-on/',
           },
           {
             title: 'ProForm Treadmill Display Not Working: 8 Fixes, Key to Console',
