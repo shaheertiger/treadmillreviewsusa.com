@@ -195,10 +195,10 @@ export default {
               </tr>
             </thead>
             <tbody>
-              <tr><td class="${td}">Type</td><td class="${td}">Single-outlet surge suppressor, UL 1449 listed as a TVSS</td><td class="${td}">520, 380 E, Pro 2000</td></tr>
+              <tr><td class="${td}">Type</td><td class="${td}">Single-outlet surge suppressor, UL 1449 listed as a TVSS</td><td class="${td}">520, 380 E (UL 1449 also in Pro 2000, 505 CST, Carbon Pro 9000)</td></tr>
               <tr><td class="${td}">Suppressed voltage rating</td><td class="${td}">400 volts or less</td><td class="${td}">520, 380 E, Pro 2000, Carbon Pro 9000</td></tr>
               <tr><td class="${td}">Surge dissipation</td><td class="${td}">At least 450 joules</td><td class="${td}">520, 380 E, Pro 2000, Carbon Pro 9000</td></tr>
-              <tr><td class="${td}">Electrical rating</td><td class="${td}">120 volts AC and 15 amps</td><td class="${td}">All we read</td></tr>
+              <tr><td class="${td}">Electrical rating</td><td class="${td}">120 volts AC and 15 amps</td><td class="${td}">520, 380 E, 505 CST, Pro 2000, Carbon Pro 9000</td></tr>
               <tr><td class="${td}">Monitoring light</td><td class="${td}">Must have one, to show it is working</td><td class="${td}">520, 380 E, Pro 2000, Carbon Pro 9000</td></tr>
               <tr><td class="${td}">Other devices</td><td class="${td}">Nothing else on the suppressor or circuit except low-power devices</td><td class="${td}">505 CST, Pro 2000, Carbon Pro 9000</td></tr>
             </tbody>
@@ -237,14 +237,14 @@ export default {
       html: `          <p>
             This is the check most owners miss, because the switch does not look like a breaker. On every
             ProForm we looked at, there is a single switch on the treadmill frame, near where the power cord
-            enters, usually at the front of the base under the motor hood area. Older manuals call it the
+            enters. Older manuals call it the
             &ldquo;reset/off circuit breaker&rdquo;; newer ones call it the &ldquo;power switch&rdquo;. It is
             both your on/off switch and the machine&rsquo;s own circuit breaker.
           </p>
           <p>
-            It has two normal positions, off and reset (on). When it trips, it does not drop all the way to
-            off; it protrudes. The manuals show a drawing of a switch standing proud of its housing and say:
-            if it protrudes, it has tripped. A tripped switch kills power to everything, so the machine is
+            In normal use you press it into the off position or the reset position, which is on. When it
+            trips, it protrudes: the manuals show a drawing of the switch standing proud of its housing and
+            say that if it protrudes, it has tripped. A tripped switch kills power to everything, so the machine is
             completely dead even though the house power is fine.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How to reset it, step by step</h3>
@@ -450,7 +450,7 @@ export default {
             wall inwards, are:
           </p>
           <ul>
-            <li><strong>The power switch itself.</strong> It is a mechanical part and can fail. The newer manuals list it in the parts list as &ldquo;Power Switch&rdquo;.</li>
+            <li><strong>The power switch itself.</strong> It is a mechanical part and can fail; the Carbon Pro 9000 manual lists it as its own part, &ldquo;Power Switch&rdquo;, in the parts list.</li>
             <li><strong>Wiring inside the motor hood.</strong> A connector that has worked loose or a wire that has chafed.</li>
             <li><strong>The motor controller board.</strong> The board in the base that takes mains power and runs the motor and console. When it fails completely, the machine can be dead even with power arriving at the switch.</li>
           </ul>
@@ -458,7 +458,7 @@ export default {
             This is where a home fix stops. ProForm&rsquo;s manuals say never to remove the motor hood unless
             instructed to do so by an authorized service representative, and that servicing other than the
             procedures in the manual should be done by an authorized service representative only. There is
-            mains voltage under that hood, and the controller can hold charge after the cord is out. Our guide
+            mains voltage under that hood. Our guide
             to the <a href="/treadmill-motor-control-board/" class="text-[#0F62FE] font-medium">treadmill motor control board</a>
             explains what the board does and how technicians diagnose it, and our
             <a href="/proform-treadmill-repair/" class="text-[#0F62FE] font-medium">ProForm treadmill repair</a>
@@ -498,9 +498,8 @@ export default {
           </table></div>
           <p>
             Describing exactly what happens when you press the switch, and whether the switch trips, tells a
-            support agent far more than &ldquo;it&rsquo;s dead&rdquo;. If the treadmill is still under warranty,
-            do not open it yourself before you call: removing the hood without being told to can complicate a
-            claim.
+            support agent far more than &ldquo;it&rsquo;s dead&rdquo;. Call before you open anything: the manuals
+            reserve work under the motor hood for an authorized service representative.
           </p>`,
     },
     {
@@ -521,7 +520,7 @@ export default {
             </thead>
             <tbody>
               <tr><td class="${td}">380 E</td><td class="${td}">PFTL39508.0</td><td class="${td}">Reset/off breaker, GFCI, surge suppressor, start-up order</td></tr>
-              <tr><td class="${td}">520</td><td class="${td}">PFTL59022</td><td class="${td}">Power checks, surge suppressor specs, GFCI, key</td></tr>
+              <tr><td class="${td}">520</td><td class="${td}">PFTL59022 (as listed by ManualsLib)</td><td class="${td}">Power checks, surge suppressor specs, GFCI, key</td></tr>
               <tr><td class="${td}">540S</td><td class="${td}">Not stated on the page</td><td class="${td}">Power checks, reset/off breaker</td></tr>
               <tr><td class="${td}">505 CST</td><td class="${td}">PFTL59420.0</td><td class="${td}">Circuit rating, power switch, start-up, power off during use</td></tr>
               <tr><td class="${td}">Pro 2000</td><td class="${td}">PFTL13011.0</td><td class="${td}">Power checks, GFCI and AFCI, demo mode, damaged cord, motor hood warning</td></tr>
@@ -584,7 +583,7 @@ export default {
     },
     {
       title: 'Taking the motor hood off to look',
-      body: 'Mains voltage and a controller that can hold charge sit under the hood, and ProForm says not to remove it unless an authorized service representative tells you to. Finish every outside check first, then call Member Care with the model and serial number.',
+      body: 'Mains voltage sits under the hood, and ProForm says not to remove it unless an authorized service representative tells you to. Finish every outside check first, then call Member Care with the model and serial number.',
     },
   ],
   relatedHeading: 'Related ProForm and Power Guides',
