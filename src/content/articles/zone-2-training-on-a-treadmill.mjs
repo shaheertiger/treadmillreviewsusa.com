@@ -109,14 +109,10 @@ export default {
             to 85% (checked 13 Dec 2026).</li>
           </ul>
           <p>
-            Put together, zone 2 is the upper half of what the guidelines call moderate: a 5 rather
-            than a 6 on the 0 to 10 scale on a fresh day, comfortably inside the "talk, but not sing"
-            description. That matters for two practical reasons. First, every zone 2 minute counts
-            toward the CDC's recommendation that adults get 150 minutes of moderate-intensity
-            activity a week, alongside at least two days of muscle-strengthening work. Second, if
-            you have been told by a doctor to keep exercise "moderate", a properly easy zone 2
-            session is usually what that looks like on a treadmill — but your own clinician's
-            instructions come first.
+            Put together, zone 2 is the upper half of what the guidelines call moderate: about a 5
+            on the 0 to 10 scale on a fresh day, comfortably inside "talk, but not sing". So every
+            zone 2 minute counts toward the CDC's recommendation of 150 minutes of moderate-intensity
+            activity a week, alongside at least two days of muscle-strengthening work.
           </p>
           <p>
             <strong>On medication.</strong> The AHA notes that "some drugs and medications affect
@@ -190,12 +186,10 @@ export default {
             meaning the match was less reliable for any one individual.
           </p>
           <p>
-            <strong>What that means on a treadmill.</strong> On average, the moment speech starts
-            to get choppy sits close to the top of zone 2, which is exactly why the step test further
-            down this page stops at that point and backs off one step. The cardiac-patient result is
-            the honest caveat: for a given person on a given day, the talk test is a good estimate,
-            not a measurement. Using it alongside a heart-rate monitor — and checking that the two
-            roughly agree over several sessions — gives a better answer than either alone.
+            <strong>What that means on a treadmill.</strong> On average, the moment speech gets
+            choppy sits close to the top of zone 2, which is why the step test below stops there
+            and backs off one step. For any one person on any one day it is a good estimate, not a
+            measurement, so use it alongside a heart-rate monitor and check the two roughly agree.
           </p>`,
     },
     {
@@ -331,12 +325,6 @@ export default {
             says. Use them, if at all, for an occasional spot check on the flat: grip, note the
             number, let go. If your console shows a chest-strap reading, pairing a strap gives you
             the number hands-free.
-          </p>
-          <p>
-            <strong>A simple accuracy check.</strong> Whatever you wear, compare its reading with the
-            talk test for the first few sessions. If the monitor says you are well above zone 2 while
-            you can chat easily (or the reverse), suspect the reading — a loose band, a dry strap or
-            cadence lock — before you change the treadmill.
           </p>`,
     },
     {
@@ -378,34 +366,6 @@ export default {
             <a href="/what-incline-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline to walk on</a>
             covers grade choice in more depth, including the calf and Achilles load at steeper
             settings.
-          </p>`,
-    },
-    {
-      id: 'walk-or-jog',
-      heading: 'Zone 2 Walking on an Incline vs Slow Jogging',
-      html: `          <p>
-            Both work. The heart does not know whether the effort comes from a grade or from speed;
-            what matters is that you stay conversational. The choice is about what you can hold
-            comfortably for 30 to 60 minutes.
-          </p>
-          <ul>
-            <li><strong>Incline walking suits</strong> newer exercisers, heavier people, anyone
-            returning from a running injury, and runners whose slowest comfortable jog already
-            pushes them into zone 3. It keeps impact low and lets you fine-tune effort one percent
-            at a time.</li>
-            <li><strong>Slow jogging suits</strong> runners who need the session to transfer to
-            running, and fitter people who would need a very steep grade to get out of zone 1 at a
-            walk — steep enough to load the calves and Achilles hard over an hour.</li>
-            <li><strong>Alternating</strong> is fine too: some people walk on an incline for most of
-            the week and keep one easy jog. Keep the ceiling the same for both.</li>
-          </ul>
-          <p>
-            A useful sign you are on the wrong side of the line: if a slow jog has you breathing too
-            hard to speak in sentences, walk on a grade instead, even if it feels like a demotion.
-            If an incline walk needs the rails or leaves your calves aching, drop the grade and add
-            a little speed. Our
-            <a href="/incline-walking-vs-running/" class="text-[#0F62FE] font-medium">incline walking vs running</a>
-            comparison covers impact, calories and muscle use in more depth.
           </p>`,
     },
     {
@@ -548,42 +508,19 @@ export default {
             hydration, so look at the trend over several sessions rather than any one.
           </p>
           <p>
+            <strong>Hold the speed or hold the heart rate?</strong> A treadmill study in the
+            <em>European Journal of Sport Science</em> (Staunton and colleagues, January 2027 issue,
+            online in 2026) had 12 well-trained runners do 90-minute runs at easy-to-moderate
+            targets, once at constant speed and once at constant heart rate. At constant speed,
+            heart rate and oxygen uptake rose; at constant heart rate, speed had to fall, and
+            oxygen uptake and mechanical load fell with it. They are different sessions, not right
+            and wrong ones: fixed settings keep the work constant, a heart-rate ceiling keeps the
+            internal effort constant. Note which you used so you compare like with like.
+          </p>
+          <p>
             If your heart rate is unusually high at your normal easy settings, that is often
             information about the day — poor sleep, illness, stress, heat — rather than lost
             fitness. Make the session easier and move on.
-          </p>`,
-    },
-    {
-      id: 'hold-speed-or-hr',
-      heading: 'Hold the Speed or Hold the Heart Rate?',
-      html: `          <p>
-            Drift forces a choice in any long session: keep the treadmill settings fixed and let
-            heart rate climb, or keep heart rate fixed and let the treadmill slow down. A treadmill
-            study published in the <em>European Journal of Sport Science</em> (Staunton and
-            colleagues, January 2027 issue, online in 2026) compared exactly that. Twelve
-            well-trained runners did 90-minute treadmill runs at easy-to-moderate targets (derived
-            from 55 to 70% of VO2max), once at a constant speed and once at a constant heart rate.
-          </p>
-          <ul>
-            <li><strong>At constant speed</strong>, heart rate and oxygen uptake rose over the run
-            even though nothing on the treadmill changed — drift, measured.</li>
-            <li><strong>At constant heart rate</strong>, speed had to fall to keep heart rate steady,
-            and oxygen uptake and the accelerometer measures of mechanical load fell with it.</li>
-          </ul>
-          <p>
-            The study does not say one strategy is better; it shows that they are genuinely
-            different sessions. Holding the settings keeps the mechanical work the same and lets the
-            internal effort creep up. Holding the heart rate caps the internal effort and lets the
-            work drop. These were trained runners on 90-minute runs, so the details will not
-            transfer exactly to a 45-minute incline walk, but the trade-off does.
-          </p>
-          <p>
-            <strong>A practical rule for the treadmill:</strong> for sessions under about 45
-            minutes in a cool room, hold the settings and let the talk test confirm you stay easy.
-            For longer sessions, in a warm room, or if the point is strictly to stay under a
-            ceiling, hold the heart rate — lower the grade by half a percent to a percent when you
-            reach your ceiling, rather than nudging the machine every minute. Either way, note which
-            approach you used, so you compare like with like when you look back at your progress.
           </p>`,
     },
     {

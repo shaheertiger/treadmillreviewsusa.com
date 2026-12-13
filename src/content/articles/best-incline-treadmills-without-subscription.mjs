@@ -301,8 +301,8 @@ export default {
             None of these needs a payment to run the treadmill.
           </p>
           <p>
-            <strong>Third-party apps.</strong> The THERUN 20% lists Zwift, FitShow and Kinomap; Horizon's page names
-            Peloton, Zwift and Kinomap as apps the 7.4 AT can share metrics with. Those are separate services with their
+            <strong>Third-party apps.</strong> The THERUN 20% lists Zwift, FitShow and Kinomap; Horizon's 7.4 AT page names
+            Peloton and Zwift among the apps it can share metrics with. Those are separate services with their
             own terms and pricing, set by them, not by the treadmill maker. Connecting to one is optional. If you never
             install it, nothing changes about how the console runs the belt and the incline. Our guides to
             <a href="/best-treadmills-for-zwift/" class="text-[#0F62FE] font-medium">treadmills for Zwift</a> and
@@ -356,8 +356,8 @@ export default {
           </p>
           <ul>
             <li><strong>A stated top incline of at least 15%</strong> in the Amazon listing or on the maker's site. That ruled out the Horizon 7.0 AT for a card: Horizon lists it with "15 levels" of incline, but neither its Amazon listing nor the Horizon page we read gives a percentage.</li>
-            <li><strong>Speed and incline controls on the machine.</strong> Every pick has console, handrail or roller controls for both, per the listing or maker. Machines whose listings described app-only incline were left out.</li>
-            <li><strong>Nothing in the listing or maker page that ties core features to a paid plan.</strong> That ruled out iFIT-led machines for this list, which are covered in our <a href="/best-ifit-treadmills/" class="text-[#0F62FE] font-medium">best iFIT treadmills</a> guide instead.</li>
+            <li><strong>Speed and incline controls on the machine.</strong> Every pick has console, handrail or roller controls for both, per the listing or maker.</li>
+            <li><strong>Nothing in the listing or maker page that ties core features to a paid plan.</strong> We left iFIT-led machines off this list; they are covered in our <a href="/best-ifit-treadmills/" class="text-[#0F62FE] font-medium">best iFIT treadmills</a> guide instead.</li>
             <li><strong>A named brand with clear specs,</strong> and picks that are genuinely different from one another on grade, deck or price.</li>
           </ul>
           <p>
@@ -395,9 +395,10 @@ export default {
           <p>
             Over five years, the price on the tag is the whole cost of every machine here. That is the point of the
             category: our parent guide works through how a membership in the region of $39 a month adds roughly $2,350
-            over five years to a connected treadmill, which is more than the cost of any machine on this list except
-            none. The SOLEs and the Horizon ship by freight; check the delivery terms and the return policy before you
-            order, because a 250 to 320 lb treadmill is expensive to send back.
+            over five years to a connected treadmill, which is more than the price of any machine on this list. Both
+            SOLE listings say they ship by freight, curbside only; check the delivery terms and the return policy
+            before you order, because a treadmill that can weigh 318 lb (Horizon's figure for the 7.4 AT) is expensive
+            to send back.
           </p>`,
     },
   ],
@@ -579,7 +580,7 @@ export default {
     },
     {
       q: 'Can you use an incline treadmill without an app?',
-      a: `Yes, on every machine on this page. Each has speed and incline controls on the console, handrails or roller dials, per its listing or maker. What you may lose without an app is workout history or scenic video; you do not lose the incline itself. Check a listing for machine-side incline controls before buying, because a few compact models put incline in the app.`,
+      a: `Yes, on every machine on this page. Each has speed and incline controls on the console, handrails or roller dials, per its listing or maker. What you may lose without an app is workout history or scenic video; you do not lose the incline itself. Check any other listing for machine-side incline controls before buying, because the listing is the only way to be sure.`,
     },
     {
       q: 'Do treadmills under $500 require paid apps or subscriptions for basic workouts?',
@@ -591,7 +592,7 @@ export default {
     },
     {
       q: 'Does the Horizon 7.4 AT need a subscription?',
-      a: `No. Its Amazon listing states "No subscription required!", and Horizon lists 11 built-in programs, incline quick keys and QuickDial speed and incline controls on the console. It can share metrics with apps like Peloton, Zwift and Kinomap, which are optional services with their own pricing.`,
+      a: `No. Its Amazon listing states "No subscription required!", and Horizon lists 11 built-in programs, incline quick keys and QuickDial speed and incline controls on the console. It can share metrics with apps like Peloton and Zwift, which are optional services with their own pricing.`,
     },
   ],
   mistakesHeading: 'Common Mistakes Buying an Incline Treadmill Without a Subscription',
