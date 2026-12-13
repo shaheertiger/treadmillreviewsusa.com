@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-12-08',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   h1: ["ProForm Treadmill Won't Speed Up:", 'iFIT Limits, Top Speed, Power, Belt and Sensor'],
   standfirst:
     "When a ProForm treadmill will not go faster, check the settings before the hardware. An iFIT workout, SmartAdjust's Max Treadmill Speed, the model's top speed or a console switched to km/h can all hold the number down. If the belt slows when you step on it, ProForm's manuals point to the surge suppressor and an over-tight belt. A speed reading that drops out points to the speed sensor.",
@@ -288,7 +288,7 @@ export default {
             advice, and owners tend to skip it because the treadmill runs fine without one. The manuals explain why it
             matters. The PFTL16925.1 manual says voltage surges, spikes and noise interference can come from weather or
             from other appliances switching on and off, and that &ldquo;failure to use a properly functioning surge
-            suppressor could result in damage to the control system of the treadmill and serious injury to users.&rdquo;
+            suppressor could result in damage to the control system of the treadmill and serious injury to users.&rdquo; The same suppressor is one of the first checks in our guide to a <a href="/proform-treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t turn on</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

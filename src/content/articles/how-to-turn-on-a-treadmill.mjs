@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-10-09',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   socialProof: '1.3k',
   h1: ['How Do You Turn On', 'a Treadmill?'],
   standfirst:
@@ -152,7 +152,7 @@ export default {
             The key works as an emergency stop. You clip the cord to your clothing at the waist;
             if you fall or drift too far back, the key pulls out and the belt stops. That is why
             the treadmill cares so much about it, and why a missing or badly seated key is one of
-            the commonest reasons a perfectly good treadmill "will not turn on".
+            the commonest reasons a perfectly good treadmill "will not turn on". On a ProForm, our guide to a <a href="/proform-treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t turn on</a> covers where the key goes and what to check next.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Getting the key right</h3>
           <ul>

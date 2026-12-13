@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-12-07',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   h1: ['ProForm Treadmill Incline Not Working:', 'Calibration, Stuck Levels, Decline and iFIT'],
   standfirst:
     'Every ProForm manual we read gives the same fix for an incline that will not move, sticks at one level or reads wrong: calibrate the incline system. How you start the calibration depends on your console, and there are three ways in. If calibration does not work, the cause is mechanical or electrical: the incline motor, its frame and pins, the upright wire or the controller.',
@@ -242,7 +242,7 @@ export default {
             If the incline reached a level and will not leave it in either direction, check the key first, then calibrate.
             If the console shows an incline number your model cannot reach, its position count is wrong. Current ProForm
             listings on Amazon give ranges of 0&ndash;10%, 0&ndash;12% or &minus;3% to 12% (see the decline section). Do not
-            keep pressing the buttons. Calibrate. If calibration will not start, see the section on calibration failures.
+            keep pressing the buttons. Calibrate. If calibration will not start, see the section on calibration failures. If the console will not power up at all, start with our guide to a <a href="/proform-treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t turn on</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Will not go up all the way</h3>
           <p>

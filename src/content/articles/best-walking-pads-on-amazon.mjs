@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-11-16',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   socialProof: '2.1k',
   h1: ['Best Walking Pads', 'on Amazon'],
   standfirst:

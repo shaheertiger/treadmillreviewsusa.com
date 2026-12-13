@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair and Service',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-11-21',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   socialProof: '1.4k',
   h1: ['ProForm Treadmill Repair:', 'Warranty Service, Technicians, Parts and Cost'],
   standfirst: `A ProForm still inside its warranty is repaired through iFIT, ProForm's parent company, after a pre-authorised claim, usually for no more than a small handling or trip charge. Out of warranty, you pay for parts and labour: tens of dollars for the jobs an owner can do, and commonly $350 to $700 when a technician replaces a motor control board or drive motor.`,
@@ -169,7 +169,7 @@ export default {
             so build in time, particularly around the holiday season. A machine that runs but behaves
             oddly is usually safe to leave waiting; one with a <a href="/treadmill-burning-smell/" class="text-[#0F62FE] font-medium" data-autolink>burning smell</a>, a belt that will not stop
             when the key is pulled or a breaker that trips at start-up should stay unplugged until it
-            is seen.
+            is seen. If the machine shows no sign of power at all, run through our checks for a <a href="/proform-treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t turn on</a> before you book a visit.
           </p>`,
     },
     {

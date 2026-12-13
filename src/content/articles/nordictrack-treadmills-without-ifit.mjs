@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-12-08',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   socialProof: '1.2k',
   h1: ['NordicTrack Treadmills', 'Without iFIT'],
   standfirst:

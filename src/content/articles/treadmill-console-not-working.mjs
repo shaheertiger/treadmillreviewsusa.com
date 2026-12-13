@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-10-06',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   socialProof: '2.1k',
   h1: ['Treadmill Console', 'Not Working?'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             reset breaker near the inlet. Those are covered properly in the won't-turn-on guide and
             in our guide to a
             <a href="/treadmill-trips-breaker/" class="text-[#0F62FE] font-medium">treadmill tripping the breaker</a>,
-            and they should be ruled out before anyone suspects the console.
+            and they should be ruled out before anyone suspects the console. On a ProForm, those checks are set out in our guide to a <a href="/proform-treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t turn on</a>.
           </p>
           <p>
             <strong>Some signs of life but a blank console</strong> means power is reaching the

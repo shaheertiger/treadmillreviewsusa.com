@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-11-06',
-  modified: '2026-12-07',
+  modified: '2026-12-13',
   socialProof: '1.1k',
   h1: ['Best Treadmill Safety Keys', 'and How to Match One'],
   standfirst:
@@ -143,7 +143,7 @@ export default {
             use a round magnetic key. That is why so many universal keys name this list of brands.
             Some older models used a different key, which is what the TreadLife part 160695 key on
             this page is for. If your <a href="/nordictrack-vs-proform/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack or ProForm</a> key is lost, a round universal magnet
-            is a reasonable first try, and the test below will tell you whether it works.
+            is a reasonable first try, and the test below will tell you whether it works. If a ProForm still shows no power with the key in, our guide to a <a href="/proform-treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t turn on</a> covers the next checks.
           </p>
           <p>
             <strong>Horizon, AFG, Merit, Tempo, Triumph and Vision.</strong> These brands turn up

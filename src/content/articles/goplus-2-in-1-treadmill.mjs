@@ -127,7 +127,7 @@ export default {
             The rest of this review covers the 2.25 HP SuperFit 2-in-1 in its single-display forms.
             If you buy through a reseller, match the model number and the speed figures to these
             before you pay, and buy from Costway or the GoplusUS Amazon storefront if you want the
-            brand to stand behind it.
+            brand to stand behind it. For the rest of the range, see our overview of <a href="/goplus-treadmills/" class="text-[#0F62FE] font-medium">Goplus treadmills</a>.
           </p>`,
     },
     {

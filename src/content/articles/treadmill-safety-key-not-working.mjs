@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-10-06',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   socialProof: '2.6k',
   h1: ['Treadmill Safety Key', 'Not Working or Lost?'],
   standfirst:
@@ -111,7 +111,7 @@ export default {
             Some treadmills treat a missing key as "stopped": the console stays lit, shows a prompt
             to insert the key, and refuses to start the belt. Others go further and cut power to
             the console entirely, so the machine looks dead. Many also stop the incline motor,
-            because a deck moving up or down unexpectedly is its own hazard.
+            because a deck moving up or down unexpectedly is its own hazard. For a ProForm that looks completely dead, our guide to a <a href="/proform-treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t turn on</a> shows where the key goes on each console type.
           </p>
           <p>
             The second behaviour is why a missing or poorly seated key is the single most common
