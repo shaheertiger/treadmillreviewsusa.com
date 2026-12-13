@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-12-08',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   socialProof: '1.2k',
   h1: ['NordicTrack Treadmills', 'Without iFIT'],
   standfirst:
@@ -118,7 +118,7 @@ export default {
             they are opposite answers to this question. The T10 gives you a touchscreen that
             mostly sits idle without Pro; the LE gives you decline and a runner's deck and expects
             you to bring your own screen. If iFIT is the thing you are avoiding, that pairing is
-            the most useful comparison on the page, and we come back to it below.
+            the most useful comparison on the page, and we come back to it below. Our roundup of <a href="/best-running-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">running treadmills that need no subscription</a> covers runner’s machines from brands with no platform to cancel.
           </p>
           <p>
             NordicTrack also sells X Series incline trainers. iFIT's equipment-compatibility page

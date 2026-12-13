@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-11-16',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   socialProof: '2.1k',
   h1: ['Best Walking Pads', 'on Amazon'],
   standfirst:
@@ -248,7 +248,7 @@ export default {
             around 4 mph. Once a brisk 4 mph walk feels easy, raising the grade is the only way to make a
             flat-capped pad harder. That is why the incline pads cost more than flat ones, and why they
             are worth it for anyone who will use a pad for exercise rather than only for slow walking
-            at a desk. Our guide to <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a> covers desk and workout speeds side by side.
+            at a desk. Our guide to <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium">what speed to walk on a walking pad</a> covers desk and workout speeds side by side. If you want the grade to go as high as a pad allows, see our list of the <a href="/best-15-percent-incline-walking-pads/" class="text-[#0F62FE] font-medium">best 15% incline walking pads</a>.
           </p>
           <p>
             Read the incline line on a listing carefully. Levels are not percent, percent is not

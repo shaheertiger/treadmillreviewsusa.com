@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-11-21',
-  modified: '2026-12-11',
+  modified: '2026-12-13',
   socialProof: '1.2k',
   h1: ['Best Folding Treadmills With Incline', 'Real Treadmills That Climb, Then Fold Away'],
   standfirst:
@@ -334,7 +334,7 @@ export default {
             money. A motor lets you change the grade mid-walk with a button, follow interval
             programs that raise and lower the deck, and on the NordicTrack machines let an app run
             the hill for you. That is how most people actually use incline: a few minutes up, a few
-            minutes down, rather than one grade for the whole session.
+            minutes down, rather than one grade for the whole session. If you want powered incline without paying for an app to run it, our guide to <a href="/best-incline-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">incline treadmills without a subscription</a> covers that question.
           </p>
           <p>
             Manual incline still has a place. It is far cheaper, as the $220 THERUN shows, and it has

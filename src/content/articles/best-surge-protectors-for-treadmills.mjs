@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-10-15',
-  modified: '2026-12-07',
+  modified: '2026-12-13',
   socialProof: '1.7k',
   h1: ['Best Surge Protectors', 'for Treadmills'],
   standfirst:
@@ -336,7 +336,7 @@ export default {
             protection is spent, which is by design. Our guide to a
             <a href="/treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">treadmill that will not turn on</a>
             covers the safety key, the reset switch, the outlet and the breaker before anything
-            more expensive.
+            more expensive. For a ProForm, our guide to a <a href="/proform-treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t turn on</a> follows the order in ProForm’s own manuals.
           </p>`,
     },
     {

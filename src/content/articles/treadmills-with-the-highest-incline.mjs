@@ -6,9 +6,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-10-14',
-  modified: '2026-12-09',
+  modified: '2026-12-13',
   socialProof: '1.9k',
   h1: ['The Treadmill With the Highest Incline', 'Every Grade From 40% Down to 15%'],
   standfirst:
@@ -173,7 +173,7 @@ export default {
             <strong>The treadmill with the highest incline you can currently buy for home use, among
             the machines we could confirm, is the NordicTrack X Series: the X16 and X24 both reach
             40%, about 21.8 degrees.</strong> Below them, TRUE's commercial Alpine Runner reaches 30%,
-            and almost every other established treadmill stops at 15%. Those 40% machines are not cheap: a home incline trainer costs about $2,875 to $4,299, as our <a href="/how-much-does-an-incline-trainer-cost/" class="text-[#0F62FE] font-medium">guide to incline trainer costs</a> sets out.
+            and almost every other established treadmill stops at 15%. Those 40% machines are not cheap: a home incline trainer costs about $2,875 to $4,299, as our <a href="/how-much-does-an-incline-trainer-cost/" class="text-[#0F62FE] font-medium">guide to incline trainer costs</a> sets out. If you want that 15% grade in a pad that slides under a desk, our guide to the <a href="/best-15-percent-incline-walking-pads/" class="text-[#0F62FE] font-medium">best 15% incline walking pads</a> covers those.
           </p>
           <p>
             For most buyers the choice is between two very different machines. An incline trainer
@@ -469,7 +469,7 @@ export default {
           <p>
             <strong>Buyers who want to avoid subscriptions.</strong> The NordicTrack X Series is built
             around iFIT, which moves the deck automatically during workouts; that needs a paid
-            membership. The Horizon and Bowflex machines here need nothing beyond the treadmill.
+            membership. The Horizon and Bowflex machines here need nothing beyond the treadmill. Our guide to the <a href="/best-incline-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best incline treadmills without a subscription</a> rounds up more steep machines that work this way.
           </p>
           <p>
             <strong>Buyers who mainly want comfort underfoot.</strong> Grade and cushioning are

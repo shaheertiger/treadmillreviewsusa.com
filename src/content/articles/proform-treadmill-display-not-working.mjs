@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-12-12',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   h1: ['ProForm Treadmill Display Not Working:', 'Blank, Dim, Wrong or Frozen Console Fixes'],
   standfirst:
     'Most ProForm displays that "won\'t work" are not broken. Older consoles such as the 485 PI run on three AA batteries, newer ones stay dark until the safety key is in and the frame switch is reset, and touchscreens freeze until they are factory reset. Here is the order to check, taken from ProForm\'s own manuals, and the point where it really is a part.',
@@ -181,7 +181,7 @@ export default {
             On every ProForm without a battery console, the display gets its power from the treadmill, so a
             dark screen is first a power question. ProForm&rsquo;s manuals for the Carbon TLX (PFTL90924.1)
             and Trainer 8.0 (PFTL59721.0) give the same order under &ldquo;The power does not turn on&rdquo;,
-            and it is worth following exactly.
+            and it is worth following exactly. If the belt and the console are both dead, our guide to a <a href="/proform-treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t turn on</a> takes each of those checks in turn.
           </p>
           <ol>
             <li><strong>The outlet and surge suppressor.</strong> The power cord should go into a surge
@@ -592,6 +592,12 @@ export default {
   ],
   relatedHeading: 'Related ProForm and Console Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'ProForm Treadmill Won\'t Turn On: Safety Key, Breaker, Outlet',
+      blurb: 'A ProForm that won\'t turn on is usually 1 of 3 things: the outlet or surge suppressor, a tripped power switch by the cord (wait 5…',
+      url: '/proform-treadmill-wont-turn-on/',
+    },
     {
       kicker: 'Parent guide',
       title: 'ProForm Treadmill Troubleshooting',

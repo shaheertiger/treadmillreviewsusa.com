@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Goplus 2-in-1 Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-10-14',
-  modified: '2026-12-09',
+  modified: '2026-12-13',
   socialProof: '2.1k',
   h1: ['Goplus 2-in-1 Treadmill', 'Review: The SuperFit'],
   standfirst:
@@ -127,7 +127,7 @@ export default {
             The rest of this review covers the 2.25 HP SuperFit 2-in-1 in its single-display forms.
             If you buy through a reseller, match the model number and the speed figures to these
             before you pay, and buy from Costway or the GoplusUS Amazon storefront if you want the
-            brand to stand behind it.
+            brand to stand behind it. For the rest of the range, see our overview of <a href="/goplus-treadmills/" class="text-[#0F62FE] font-medium">Goplus treadmills</a>.
           </p>`,
     },
     {
@@ -429,6 +429,12 @@ export default {
   ],
   relatedHeading: 'Related Reviews &amp; Guides',
   related: [
+    {
+      kicker: 'Review',
+      title: 'Goplus Treadmill Reviews',
+      blurb: 'Goplus sold 13 treadmills on Amazon on 13 Dec 2026, from $119.99 to $659.99: SuperFit 2-in-1 pads, a 300 lb senior model and 15% incline…',
+      url: '/goplus-treadmills/',
+    },
     {
       kicker: 'Review',
       title: 'GYMAX Treadmill Reviews',

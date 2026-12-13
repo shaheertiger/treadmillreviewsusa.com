@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-12-01',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   h1: ['How Much Does an', 'Incline Treadmill Cost?'],
   standfirst:
     'An incline treadmill costs about $500 to $3,000 in December 2026, and the middle of the 29 branded full-size models we priced sits at about $1,100. Manual 32% to 40% walking treadmills start at about $190, and NordicTrack&rsquo;s 40% incline trainers list at $3,699 to $4,299. Every price below is from Amazon or the maker&rsquo;s own store on 1 December 2026 unless another date is given, with what each extra dollar buys and what an incline treadmill costs to run.',
@@ -378,7 +378,7 @@ export default {
             The point of the table is the membership column. A $486 NordicTrack with iFIT Train ends up costing about the
             same over five years as a $1,200 Sole F65 whose listing names no membership, and a 1750 with iFIT Pro costs more than twice a
             Horizon 7.4 AT. If you will use the classes every week, that may be money well spent; if not, buy a machine whose
-            price is the whole price.
+            price is the whole price. Our shortlist of <a href="/best-incline-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">incline treadmills that need no subscription</a> starts there.
           </p>`,
     },
     {

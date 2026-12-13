@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Tall Runners',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-09-08',
-  modified: '2026-12-08',
+  modified: '2026-12-13',
   socialProof: '2.9k',
   h1: ['Best Treadmills for', 'Tall Runners'],
   standfirst:
@@ -233,7 +233,7 @@ export default {
             For most tall runners the <strong>NordicTrack Commercial 1750</strong> is the answer:
             60 x 22 inches, a tilting screen, and a
             frame heavy enough to stay planted at 10 mph. The console pushes a subscription and
-            the hardware underneath is the right hardware.
+            the hardware underneath is the right hardware. If you would rather not have a console built around a membership, see our guide to <a href="/best-running-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">running treadmills without a subscription</a>.
           </p>
           <p>
             If you want the same deck without an ecosystem attached, the <strong>Sole F65</strong>

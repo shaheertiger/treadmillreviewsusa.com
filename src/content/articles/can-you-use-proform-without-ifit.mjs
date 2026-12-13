@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-12-07',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   h1: ['Can You Use a ProForm', 'Without iFIT?'],
   standfirst:
     'Yes. Every ProForm treadmill runs in manual mode with no paid iFIT membership: the belt, the speed and incline buttons and the full hardware range all work. What you lose is the class library, the automatic trainer control and, on the touchscreen models, the streaming apps.',
@@ -99,7 +99,7 @@ export default {
             watch. If that is how you exercise, the absence of iFIT costs you very little in
             practice. Our guide to
             <a href="/smart-treadmill-vs-regular/" class="text-[#0F62FE] font-medium">smart versus regular treadmills</a>
-            is the place to decide whether the connected features are worth anything to you at all.
+            is the place to decide whether the connected features are worth anything to you at all. If a steep grade is the main thing you want, compare our list of <a href="/best-incline-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">incline treadmills with no subscription</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Are there speed or incline limits in manual mode?</h3>
           <p>

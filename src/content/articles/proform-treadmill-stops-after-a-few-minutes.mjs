@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-12-07',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   h1: ['ProForm Treadmill Stops After a Few Minutes:', 'Why It Runs, Then Quits, and What the Manual Says to Do'],
   standfirst:
     'When a ProForm runs for a few minutes and then stops, ProForm&rsquo;s own manuals point to a short list: the power switch beside the cord has tripped, the key has been pulled or is not seated, the circuit or surge suppressor is wrong for the treadmill, the workout simply ended, or the belt is so tight it is loading the motor. Here is each one, with the exact fix the manual gives and the point at which iFIT Member Care takes over.',
@@ -110,7 +110,7 @@ export default {
             &ldquo;reset/off circuit breaker&rdquo;, but the sequence is the same: check the breaker and wait five
             minutes before resetting it, unplug the cord for five minutes, remove and reinsert the key. The
             PFTL94105.0 manual adds one more line worth doing: confirm that the reset/off circuit breaker is
-            actually in the on position after you have reset it.
+            actually in the on position after you have reset it. If the treadmill will not come on at all, see our guide to a <a href="/proform-treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t turn on</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

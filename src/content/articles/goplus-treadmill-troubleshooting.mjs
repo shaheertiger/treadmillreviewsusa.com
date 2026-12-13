@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-12-01',
-  modified: '2026-12-09',
+  modified: '2026-12-13',
   socialProof: '1.0k',
   h1: ['Goplus Treadmill Troubleshooting:', 'Power, Remote Pairing, Error Codes and Belt'],
   standfirst:
@@ -50,7 +50,7 @@ export default {
       html: `          <p>
             <strong>Push the safety key fully onto its magnet, check the power switch beside the cord at the
             front of the base, put a fresh CR2032 battery in the remote and re-pair it, then plug the treadmill
-            straight into a grounded wall outlet on its own circuit.</strong> That clears most Goplus treadmills
+            straight into a grounded wall outlet on its own circuit.</strong> That clears most <a href="/goplus-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Goplus treadmills</a>
             that will not start. If it does not, match your symptom below.
           </p>
           <ul>

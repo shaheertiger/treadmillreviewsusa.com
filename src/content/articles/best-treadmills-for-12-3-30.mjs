@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-13',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'for 12-3-30'],
   standfirst:
@@ -645,6 +645,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best 15% Incline Walking Pads',
+      blurb: 'The Trisomy 15% auto-incline pad with handle bar is our top pick: 12 levels, 450 lb, $249.99 on 13 Dec 2026.',
+      url: '/best-15-percent-incline-walking-pads/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Incline Treadmills',

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-10-13',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   socialProof: '2.1k',
   h1: ['Can You Use a NordicTrack', 'Without iFIT?'],
   standfirst:
@@ -95,7 +95,7 @@ export default {
             Our guide to
             <a href="/smart-treadmill-vs-regular/" class="text-[#0F62FE] font-medium">smart versus regular treadmills</a>
             is the place to decide whether the connected features are worth anything to you at
-            all.
+            all. If you mainly run, our guide to the <a href="/best-running-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best running treadmills without a subscription</a> lists machines built to work that way from the start.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What about built-in programmes?</h3>
           <p>

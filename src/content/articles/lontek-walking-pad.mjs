@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-11-21',
-  modified: '2026-12-12',
+  modified: '2026-12-13',
   h1: ['LONTEK Walking Pad Review:', '15% and 32% Incline Checked'],
   standfirst:
     'A LONTEK walking pad is a cheap, credible choice for incline walking at home if you buy the right listing: the 15% and 32% figures belong to two different machines, both set by hand with fold-out legs rather than a motor, and the listing warranty is one year. This page reads every current LONTEK listing on Amazon and says which figures hold together and which do not.',
@@ -434,7 +434,7 @@ export default {
           <p>
             If steep incline is what draws you to LONTEK, compare like with like. A 32% manual pad is cheaper than any
             powered alternative, but a 10 to 15% powered pad lets you vary the climb without stopping, and for most
-            people that is the more useful feature day to day.
+            people that is the more useful feature day to day. We compare the manual and powered options side by side in our roundup of the <a href="/best-15-percent-incline-walking-pads/" class="text-[#0F62FE] font-medium">best 15% incline walking pads</a>.
           </p>`,
     },
   ],
