@@ -469,7 +469,7 @@ export default {
           <p>
             <strong>Buyers who want to avoid subscriptions.</strong> The NordicTrack X Series is built
             around iFIT, which moves the deck automatically during workouts; that needs a paid
-            membership. The Horizon and Bowflex machines here need nothing beyond the treadmill.
+            membership. The Horizon and Bowflex machines here need nothing beyond the treadmill. Our guide to the <a href="/best-incline-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best incline treadmills without a subscription</a> rounds up more steep machines that work this way.
           </p>
           <p>
             <strong>Buyers who mainly want comfort underfoot.</strong> Grade and cushioning are

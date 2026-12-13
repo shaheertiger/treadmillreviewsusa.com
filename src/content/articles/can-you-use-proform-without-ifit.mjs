@@ -99,7 +99,7 @@ export default {
             watch. If that is how you exercise, the absence of iFIT costs you very little in
             practice. Our guide to
             <a href="/smart-treadmill-vs-regular/" class="text-[#0F62FE] font-medium">smart versus regular treadmills</a>
-            is the place to decide whether the connected features are worth anything to you at all.
+            is the place to decide whether the connected features are worth anything to you at all. If a steep grade is the main thing you want, compare our list of <a href="/best-incline-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">incline treadmills with no subscription</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Are there speed or incline limits in manual mode?</h3>
           <p>

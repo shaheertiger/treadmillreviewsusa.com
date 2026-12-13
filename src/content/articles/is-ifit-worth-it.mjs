@@ -36,7 +36,7 @@ export default {
           <p>
             <strong>iFIT is probably not worth it if</strong> you mostly set a speed and run, you
             watch your own content while you train, you would use it once a week at most, or the
-            membership is the difference between a machine you can afford and one you cannot.
+            membership is the difference between a machine you can afford and one you cannot. If that sounds like you, start with our list of <a href="/best-running-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">running treadmills without a subscription</a>.
           </p>
           <p>
             <strong>Can you use a NordicTrack without iFIT?</strong> Yes. On the machines we are

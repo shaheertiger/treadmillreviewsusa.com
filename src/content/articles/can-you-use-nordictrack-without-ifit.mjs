@@ -95,7 +95,7 @@ export default {
             Our guide to
             <a href="/smart-treadmill-vs-regular/" class="text-[#0F62FE] font-medium">smart versus regular treadmills</a>
             is the place to decide whether the connected features are worth anything to you at
-            all.
+            all. If you mainly run, our guide to the <a href="/best-running-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best running treadmills without a subscription</a> lists machines built to work that way from the start.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What about built-in programmes?</h3>
           <p>

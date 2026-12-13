@@ -322,7 +322,7 @@ export default {
             Two of the picks also suit buyers who want to avoid paid subscriptions: Spirit’s console has its own built-in programs (Spirit’s spec sheet lists more than a dozen), and
             3G Cardio says plainly that no membership is required. If ongoing fees matter, our
             <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">treadmills without subscriptions</a>
-            page lists more.
+            page lists more. Runners who want speed and deck length first can go to our list of the <a href="/best-running-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best running treadmills without a subscription</a>.
           </p>`,
     },
     {

@@ -363,7 +363,7 @@ export default {
             separate subscription; the THERUN works with Zwift, FitShow and <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium" data-autolink>Kinomap</a>; the Sunny and the SOLE pair
             with their makers' free apps (SunnyFit and SOLE+). Over three years, a $39 monthly membership adds
             about $1,400 to the price of the NordicTrack, which is worth counting before you compare it with a
-            $799.99 Horizon.
+            $799.99 Horizon. If you would rather skip the membership entirely, see our picks for the <a href="/best-incline-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best incline treadmills without a subscription</a>.
           </p>`,
     },
     {

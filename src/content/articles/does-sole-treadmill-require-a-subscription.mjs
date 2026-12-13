@@ -41,7 +41,7 @@ export default {
             every one of its nine treadmills with “No Monthly Subscription” and a “Free SOLE+ App”,
             and the console runs speed, incline and programs with no app at all.</strong> That
             was true on each product page we read on 7 December 2026, from the $899.99 F50 to the
-            $2,899.99 TT8.
+            $2,899.99 TT8. For how Sole compares with other runner’s machines on the same terms, see our <a href="/best-running-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best running treadmills without a subscription</a>.
           </p>
           <ul>
             <li><strong>The treadmill itself:</strong> no fee, ever. You press start and set speed
