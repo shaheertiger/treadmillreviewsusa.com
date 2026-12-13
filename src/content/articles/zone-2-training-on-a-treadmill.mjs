@@ -280,11 +280,8 @@ export default {
             estimated maximum of 170 and a resting heart rate of 65: the reserve is 105 beats, so 60%
             of reserve is 65 + 63 = 128 and 70% is 65 + 74 = 139. That is 20 to 26 beats higher
             than the 102 to 119 from percentage of maximum — a reminder that "60 to 70%" means very
-            different things depending on what it is a percentage of. A 2025 study by Liu and
-            colleagues in <em>Scientific Reports</em>, comparing formula targets with lab-measured
-            first ventilatory threshold in people with metabolic syndrome, found the closest match
-            at a much lower 35% of reserve (with the Fox, 220-minus-age, estimate of maximum) — one
-            group of patients, but another sign that no single percentage fits everyone. For the
+            different things depending on what it is a percentage of.
+            For the
             AHA's own table of ranges by age, see our
             <a href="/treadmill-heart-rate-zones/" class="text-[#0F62FE] font-medium">treadmill heart rate zones</a> page.
           </p>`,

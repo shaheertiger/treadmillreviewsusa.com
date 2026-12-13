@@ -7,7 +7,7 @@ export default {
   slug: 'how-long-can-a-treadmill-run-continuously',
   title: 'How Long Can a Treadmill Run Continuously? 30 Min to 4 Hours',
   description:
-    'Stated limits run from 30 minutes to 4 hours per session; 2 hours then a 10-30 minute rest is the most common. Under-desk models are rated 6-9 hours a day.',
+    'Stated limits run from 30 minutes to 4 hours per session; 2 hours then a 10-30 minute rest is the most common. Some desk models list 6-9 hours a day.',
   crumbLabel: 'How Long Can a Treadmill Run?',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Guide',
