@@ -423,7 +423,7 @@ export default {
             none of the listings gives a continuous rating, which is the figure that tells you how the motor copes with
             long sessions. Our <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a>
             explains the difference. And a bigger motor matters less than the belt under it: the 3 HP machines are still on
-            short decks, so they are walking machines with a jog in reserve, not running treadmills.
+            short decks, so they are <a href="/what-is-a-walking-machine/" class="text-[#0F62FE] font-medium" data-autolink>walking machines</a> with a jog in reserve, not running treadmills.
           </p>
           <p>
             Two of the 3 HP-class pads, the $119.99 340 lb pad and the $149.99 2.5 HP pad, use brushless motors, which the
@@ -441,7 +441,7 @@ export default {
           <p>
             <strong>The 340 lb pad with handle bar ($119.99)</strong> is the newest and the best value. Despite “2 in 1” in its
             Amazon title, its bullets describe three speed bands up to 7.6 mph, a 3 HP brushless motor, a 340 lb capacity
-            and a folded height of 5.7 inches, and it lists Zwift as well as Gymax and Kinomap. Costway’s matching page
+            and a folded height of 5.7 inches, and it lists Zwift as well as Gymax and <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium" data-autolink>Kinomap</a>. Costway’s matching page
             gives a 39.4 by 15.7-inch belt and a 62 lb net weight, and includes a bottle of lubricant. One discrepancy:
             Costway gives its speed range as 1.6 to 7.6 mph, Amazon as 0.6 to 7.6 mph.
           </p>

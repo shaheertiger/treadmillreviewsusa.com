@@ -43,8 +43,8 @@ export default {
             <li><strong>Best overall:</strong> <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium">Horizon 7.4 AT</a>, $1,499.99. Incline quick keys, a Hill Climb program and QuickDial controls all run from the console.</li>
             <li><strong>Best LED console:</strong> <a href="/sole-f65-treadmill/" class="text-[#0F62FE] font-medium">Sole F65</a>, $1,399.99. 0 to 15% with Hill, Interval and Strength programs on the console; SOLE lists its app as "no subscription".</li>
             <li><strong>Best with a touchscreen:</strong> Sole F83, $1,799.99. A 10.1-inch screen, 20+ programs and video classes, which SOLE says come "with no subscription to use it".</li>
-            <li><strong>Steepest grade:</strong> TREAFLOW 25% Auto Incline, $439.99, 0 to 25% from handrail buttons.</li>
-            <li><strong>Cheapest past 15%:</strong> CURSOR FITNESS 2-20% Auto Incline, $284.99, 20 levels to 20% and a 400 lb rating.</li>
+            <li><strong>Steepest grade:</strong> <a href="/treaflow-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>TREAFLOW</a> 25% Auto Incline, $439.99, 0 to 25% from handrail buttons.</li>
+            <li><strong>Cheapest past 15%:</strong> <a href="/cursor-fitness-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>CURSOR FITNESS</a> 2-20% Auto Incline, $284.99, 20 levels to 20% and a 400 lb rating.</li>
           </ul>
           <p>
             If you strictly need <em>more</em> than 15%, the four budget picks go further: 18% (MERACH), 20% (THERUN and
@@ -214,7 +214,7 @@ export default {
             Several Bing searches behind this page ask for treadmills that incline <em>more than</em> 15%. That
             distinction matters, because 15% is where most home treadmills from the established brands stop. Horizon's
             7.0, 7.4 and 7.8 AT all list "15 levels" of incline on Horizon's comparison table; SOLE's F63, F65, F80, F83
-            and F85 all stop at 15%. Going higher in this price band means going to the direct-to-consumer brands that
+            and <a href="/sole-f85-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F85</a> all stop at 15%. Going higher in this price band means going to the direct-to-consumer brands that
             sell mainly on Amazon.
           </p>
           <p>
@@ -355,7 +355,7 @@ export default {
             the incline lineups on Horizon's and SOLE's own stores. Each candidate had to clear four bars.
           </p>
           <ul>
-            <li><strong>A stated top incline of at least 15%</strong> in the Amazon listing or on the maker's site. That ruled out the Horizon 7.0 AT for a card: Horizon lists it with "15 levels" of incline, but neither its Amazon listing nor the Horizon page we read gives a percentage.</li>
+            <li><strong>A stated top incline of at least 15%</strong> in the Amazon listing or on the maker's site. That ruled out the <a href="/horizon-7-0-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.0 AT</a> for a card: Horizon lists it with "15 levels" of incline, but neither its Amazon listing nor the Horizon page we read gives a percentage.</li>
             <li><strong>Speed and incline controls on the machine.</strong> Every pick has console, handrail or roller controls for both, per the listing or maker.</li>
             <li><strong>Nothing in the listing or maker page that ties core features to a paid plan.</strong> We left iFIT-led machines off this list; they are covered in our <a href="/best-ifit-treadmills/" class="text-[#0F62FE] font-medium">best iFIT treadmills</a> guide instead.</li>
             <li><strong>A named brand with clear specs,</strong> and picks that are genuinely different from one another on grade, deck or price.</li>

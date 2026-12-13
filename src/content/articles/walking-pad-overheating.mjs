@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-11-27',
-  modified: '2026-12-07',
+  modified: '2026-12-13',
   socialProof: '1.1k',
   h1: ['Walking Pad Overheating?', 'Why It Stops and How to Cool It'],
   standfirst:

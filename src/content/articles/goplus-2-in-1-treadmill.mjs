@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Goplus 2-in-1 Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-10-14',
-  modified: '2026-12-09',
+  modified: '2026-12-13',
   socialProof: '2.1k',
   h1: ['Goplus 2-in-1 Treadmill', 'Review: The SuperFit'],
   standfirst:

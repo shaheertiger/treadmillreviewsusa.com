@@ -56,7 +56,7 @@ export default {
             <li><strong>Budget folding treadmills and pads sold on Amazon:</strong> several
             manuals (CHAOKE X380S, an XBD400 and an HM5) give the same rule: turn off after 2
             hours of continuous use and rest for 10 minutes.</li>
-            <li><strong>Desk treadmills with a higher rating:</strong> UREVO says its Foldi 3S
+            <li><strong>Desk treadmills with a higher rating:</strong> <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a> says its Foldi 3S
             motor gives reliable performance for up to 4 hours of continuous use.</li>
             <li><strong>All-day under-desk treadmills:</strong> LifeSpan lists a recommended use of
             6, 7 or 9 hours per day on its GlowUp under-desk models. That is a daily figure, not a
@@ -110,7 +110,7 @@ export default {
             The LifeSpan figures are a different kind of number. &ldquo;Recommended use: 9 hours per
             day&rdquo; tells you the machine is built for a working day of desk walking. It does not
             say the motor can run for 9 hours without stopping, and LifeSpan&rsquo;s pages do not state
-            a per-session limit either way. Two cautions on those pages: the TR1200 Pro GlowUp page
+            a per-session limit either way. Two cautions on those pages: the <a href="/lifespan-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>TR1200</a> Pro GlowUp page
             describes its motor as both &ldquo;3.0 HP Continuous-Duty&rdquo; and &ldquo;3.5 HP Peak
             Brushless&rdquo; in different places, and its top speed can be capped at 2.0 mph if you
             want. Prices are LifeSpan&rsquo;s own sale prices on 13 December 2026.
@@ -243,14 +243,14 @@ export default {
             stopping. Based only on what makers state:
           </p>
           <ul>
-            <li><strong>Rated for 2 hours per session:</strong> the WalkingPad C2, MC21, G1 and X21
+            <li><strong>Rated for 2 hours per session:</strong> the <a href="/walkingpad-c2-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad C2</a>, MC21, G1 and X21
             (per its help centre), the CHAOKE Walking Pad X380S, the XBD400 treadmill and the HM5
             foldable treadmill (per their manuals). Each should then rest: 15 to 30 minutes for
             the WalkingPad models, 10 minutes for the others.</li>
             <li><strong>Rated for more than 2 hours per session:</strong> the UREVO Foldi 3S (up to
             4 hours of continuous use, per urevo.com).</li>
             <li><strong>Rated for long daily use:</strong> the LifeSpan TR1200 Pro GlowUp (6 hours a
-            day), TX6 GlowUp (7 hours a day) and TR5000 Pro Plus GlowUp (9 hours a day). A
+            day), <a href="/lifespan-tx6-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>TX6</a> GlowUp (7 hours a day) and TR5000 Pro Plus GlowUp (9 hours a day). A
             daily rating of 6 hours or more implies a 2-hour walk is well within design use, but
             LifeSpan does not state a single-session limit.</li>
             <li><strong>Rated for less:</strong> walking-only WalkingPad machines per the FAQ (1 hour

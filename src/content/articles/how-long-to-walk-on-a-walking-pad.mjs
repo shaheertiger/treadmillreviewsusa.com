@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-13',
   socialProof: '1.1k',
   h1: ['How Long to Walk', 'on a Walking Pad'],
   standfirst:

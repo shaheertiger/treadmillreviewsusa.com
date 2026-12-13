@@ -102,7 +102,7 @@ export default {
             level of effort of 5 or 6 on a scale of 0 to 10", where 0 is sitting and 10 is maximal,
             with vigorous effort starting at 7 or 8.</li>
             <li><strong>Walking speed.</strong> The CDC lists walking briskly at 2.5 mph or faster as
-            a moderate-intensity example, and defines moderate activity as roughly 3 to 5.9 METs
+            a moderate-intensity example, and defines moderate activity as roughly 3 to 5.9 <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>METs</a>
             (multiples of resting energy use).</li>
             <li><strong>Heart rate.</strong> The American Heart Association's target heart rate page
             gives moderate intensity as "about 50-70% of maximum heart rate" and vigorous as about 70
@@ -299,7 +299,7 @@ export default {
           <ul>
             <li><strong>Chest strap:</strong> the Polar H7 strap agreed most closely with the ECG
             across all conditions (concordance 0.996 — near perfect).</li>
-            <li><strong>Wrist devices:</strong> agreement ranged from 0.92 for the Apple Watch down
+            <li><strong>Wrist devices:</strong> agreement ranged from 0.92 for the <a href="/best-treadmills-for-apple-watch/" class="text-[#0F62FE] font-medium" data-autolink>Apple Watch</a> down
             to 0.67 for the Fitbit Blaze across all activities. On the treadmill specifically most
             wrist devices did reasonably well (0.88 to 0.93), with the Fitbit Blaze lower at
             0.76.</li>

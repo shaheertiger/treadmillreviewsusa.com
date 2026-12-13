@@ -41,7 +41,7 @@ export default {
           <ul>
             <li><strong>Best overall:</strong> <a href="/sole-f65-treadmill/" class="text-[#0F62FE] font-medium">SOLE F65</a>, $1,399.99, speed and incline quick keys on the console and a lifetime frame and motor warranty.</li>
             <li><strong>Best value 60-inch deck:</strong> <a href="/horizon-7-0-at-treadmill/" class="text-[#0F62FE] font-medium">Horizon 7.0 AT</a>, $934.99, 12 mph, 20 by 60 inches, 8 built-in programs and a lifetime frame and motor warranty from Horizon.</li>
-            <li><strong>Most built-in programs:</strong> XTERRA TR75, $999.99, 25 console programs, direct speed buttons up to 12 mph and an app XTERRA calls "free for life".</li>
+            <li><strong>Most built-in programs:</strong> <a href="/xterra-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>XTERRA</a> TR75, $999.99, 25 console programs, direct speed buttons up to 12 mph and an app XTERRA calls "free for life".</li>
             <li><strong>Best for tall or fast runners:</strong> <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium">Horizon 7.4 AT</a>, $1,499.99, a 22 by 60-inch deck, a 3.5 CHP continuous-duty motor and "No subscription required!" on its listing.</li>
             <li><strong>Best budget running treadmill:</strong> Aeriflo X-T510A, $626.99, 12 mph, 3.5 HP, a 55 by 20-inch belt and a stated 5-year motor and 2-year machine warranty.</li>
           </ul>
@@ -307,7 +307,7 @@ export default {
           </ul>
           <p>
             What you can compare is the warranty behind the motor, because a maker that expects its motor to
-            last says so in writing. SOLE, Horizon and XTERRA each give a lifetime motor warranty on their picks
+            last says so in writing. SOLE, Horizon and XTERRA each give a <a href="/best-treadmills-with-long-warranty/" class="text-[#0F62FE] font-medium" data-autolink>lifetime motor warranty</a> on their picks
             here, Aeriflo's listing states 5 years on the motor, Sunny covers parts other than the frame for 180
             days, and THERUN's listing states no term. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a>
@@ -320,14 +320,14 @@ export default {
       navLabel: 'Incline and decline',
       html: `          <p>
             Most runners use a treadmill's incline in a narrow band. A small setting is often used to make the
-            effort feel closer to outdoor running, and steeper settings come out for hill repeats. The picks here
+            effort feel closer to outdoor running, and steeper settings come out for <a href="/treadmill-hill-workout/" class="text-[#0F62FE] font-medium" data-autolink>hill repeats</a>. The picks here
             cover three different approaches.
           </p>
           <ul>
             <li><strong>15 levels on a 60-inch deck:</strong> the SOLE F65, Horizon 7.0 AT and Horizon 7.4 AT. SOLE gives quick keys at 0, 5, 10 and 15. For hill repeats at running speed, this range is plenty.</li>
             <li><strong>12 levels:</strong> the XTERRA TR75, with direct incline buttons at 0, 1, 2, 3, 4, 5, 6, 8, 10 and 12, which makes small adjustments for a steady run very easy.</li>
             <li><strong>Up to 20%:</strong> the Aeriflo and THERUN. That grade is steep, and most runners will use it for powerful uphill walking rather than running.</li>
-            <li><strong>Decline:</strong> the Sunny Excel is the only pick that goes downhill, to -5%, with 22 combined levels. Sunny's listing notes that decline mode supports speeds up to 5 mph, so it is for downhill walking and controlled descents, not fast downhill running.</li>
+            <li><strong>Decline:</strong> the Sunny Excel is the only pick that goes downhill, to -5%, with 22 combined levels. Sunny's listing notes that decline mode supports speeds up to 5 mph, so it is for downhill walking and controlled descents, not fast <a href="/what-is-treadmill-decline-good-for/" class="text-[#0F62FE] font-medium" data-autolink>downhill running</a>.</li>
           </ul>
           <p>
             One labelling point: SOLE and Horizon describe incline in levels on their own pages, while the Amazon

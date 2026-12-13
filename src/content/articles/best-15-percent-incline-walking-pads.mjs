@@ -183,7 +183,7 @@ export default {
           </p>
           <p>
             <strong>Manual incline</strong> means you change the grade with the pad stopped. The LONTEK 15% has fold-out
-            legs for 10% and red risers you place under the front legs for 15%. The YPOO has three manual levels to
+            legs for 10% and red risers you place under the front legs for 15%. The <a href="/ypoo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>YPOO</a> has three manual levels to
             15%. The LONTEK 32% has five settings, 0%, 8%, 16%, 24% and 32%. Nothing can break in the lift, the pads
             are cheaper, and if you walk at one grade the whole session, you lose nothing. What you cannot do is
             ease into the grade or come off it mid-walk. Our guide to
@@ -224,8 +224,8 @@ export default {
             belt travel.
           </p>
           <p>
-            Two Bing searches on our parent page ask about steeper pads: "12 degree incline walking pad" and "highest
-            incline on walking pad". Degrees and percent are easy to mix up, and the table shows why it matters. A
+            Two Bing searches on our parent page ask about steeper pads: "12 degree incline walking pad" and "<a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium" data-autolink>highest
+            incline</a> on walking pad". Degrees and percent are easy to mix up, and the table shows why it matters. A
             12-degree slope is a grade of about 21%, which none of the 15% pads reach. The only pad here that goes
             past it is the LONTEK 32%, whose top setting is about 17.7 degrees by calculation; LONTEK's listing says
             "roughly 17 degrees", with the deck raised about 15 inches at the front.
@@ -294,7 +294,7 @@ export default {
           </table></div>
           <p>
             For a tall walker who wants 15%, the JOGWELL is the pick here: the longest stated belt at 40 inches, a 16-inch
-            width, auto incline and a 3.0 HP brushless motor, which answers that Bing search almost word for word.
+            width, auto incline and a 3.0 HP <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a>, which answers that Bing search almost word for word.
             The LONTEK 32% is the alternative if you want handrails at a height the listing says suits users 5 feet 7
             inches and up. Ask Trisomy for the belt length before ordering either Trisomy pad if you are tall.
           </p>
@@ -310,7 +310,7 @@ export default {
       heading: 'Capacity and Motor Claims: Reading "450 lb" and "3.5 HP"',
       navLabel: 'Capacity and motor',
       html: `          <p>
-            Budget walking pad listings lean on two big numbers, and both need reading with care.
+            <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>Budget walking pad</a> listings lean on two big numbers, and both need reading with care.
           </p>
           <p>
             <strong>Weight capacity.</strong> Both Trisomy pads list 450 lb, the Garvee 400 lb, the JOGWELL and both
