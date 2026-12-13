@@ -16,7 +16,8 @@ The daily run writes these six. Each engine's picks come from the page types tha
 
 **Bing (also Yahoo, MSN, Copilot)** (241 visitors, 2026-12-06 to 2026-12-13; top types: health/fitness question 2.80x, roundup: treadmills & pads 1.61x, guide/question 1.57x, model review 1.37x)
 
-- **PICK** `yesoul-walking-pad`: brand → parent /yesoul-treadmills/ (FROZEN; 23 search visitors, 12 Bing; "yesoul walking pad reviews")
+- **PICK** `best-running-treadmills-without-subscription`: roundup → parent /best-treadmills-without-subscriptions/ (FROZEN; 9 Bing visitors; "treadmills for running no app needed") (roundup-queue.md)
+- SKIP `yesoul-walking-pad`: only 1 Yesoul walking pad on Amazon (9 searches, 13 Dec; no price shown); the parent already lists the W2 and Flip X1
 - **PICK** `proform-treadmill-wont-turn-on`: fix → parent /proform-treadmill-troubleshooting/ (FROZEN; 31 search visitors, 16 Bing; "proform treadmill won't turn on where the safety key go", pos 1)
 - **PICK** `how-long-can-a-treadmill-run-continuously`: health/guide question → parent /best-walking-treadmills/ (FROZEN; "what treadmills are rated for 2 hours continuous walking" pos 1, "can we use treadmill for 2 hours daily")
 - SKIP `best-walking-pads-with-decline`, `lifesmart-60ts-proflex-treadmill`, `tempo-treadmill-troubleshooting` (unverifiable / too few models, earlier skips); `lifesmart-tm4500-treadmill`, `what-is-15-incline-on-a-treadmill`, `what-is-40-incline-on-a-treadmill`, `best-basic-treadmills-for-walking`, `is-yesoul-a-good-brand` (pages exist)
