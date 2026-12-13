@@ -1,3 +1,6 @@
+const th = 'text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4';
+const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
+
 export default {
   slug: 'zone-2-training-on-a-treadmill',
   title: "How to Get to Zone 2 on a Treadmill: 3–3.8 mph, 3–10% Incline",
@@ -6,9 +9,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 13, 2026',
   published: '2026-10-06',
-  modified: '2026-12-01',
+  modified: '2026-12-13',
   socialProof: '2.1k',
   h1: ["How to Get to Zone 2", "on a Treadmill"],
   standfirst: "For most people, zone 2 on a treadmill is a brisk walk at 3 to 3.8 mph on a 3 to 10% incline: easy enough to talk in full sentences, held for 30 to 60 minutes. Here is how to find your own settings, how long to stay there and how to tell it is working.",
@@ -83,6 +86,50 @@ export default {
           </p>`,
     },
     {
+      id: 'guidelines',
+      heading: 'Zone 2 and "Moderate Intensity": What the Official Guidelines Say',
+      html: `          <p>
+            Public-health bodies do not use the phrase "zone 2". They talk about moderate-intensity
+            activity, and their descriptions overlap heavily with a zone 2 session. Reading them side
+            by side is the easiest way to see where zone 2 sits.
+          </p>
+          <ul>
+            <li><strong>The talk test.</strong> The CDC's page on measuring intensity says that "a
+            person doing moderate-intensity aerobic activity can talk, but not sing", while at
+            vigorous intensity a person "cannot say more than a few words without pausing for a
+            breath" (checked 13 Dec 2026).</li>
+            <li><strong>Perceived effort.</strong> The same CDC page puts moderate intensity at "a
+            level of effort of 5 or 6 on a scale of 0 to 10", where 0 is sitting and 10 is maximal,
+            with vigorous effort starting at 7 or 8.</li>
+            <li><strong>Walking speed.</strong> The CDC lists walking briskly at 2.5 mph or faster as
+            a moderate-intensity example, and defines moderate activity as roughly 3 to 5.9 METs
+            (multiples of resting energy use).</li>
+            <li><strong>Heart rate.</strong> The American Heart Association's target heart rate page
+            gives moderate intensity as "about 50-70% of maximum heart rate" and vigorous as about 70
+            to 85% (checked 13 Dec 2026).</li>
+          </ul>
+          <p>
+            Put together, zone 2 is the upper half of what the guidelines call moderate: a 5 rather
+            than a 6 on the 0 to 10 scale on a fresh day, comfortably inside the "talk, but not sing"
+            description. That matters for two practical reasons. First, every zone 2 minute counts
+            toward the CDC's recommendation that adults get 150 minutes of moderate-intensity
+            activity a week, alongside at least two days of muscle-strengthening work. Second, if
+            you have been told by a doctor to keep exercise "moderate", a properly easy zone 2
+            session is usually what that looks like on a treadmill — but your own clinician's
+            instructions come first.
+          </p>
+          <p>
+            <strong>On medication.</strong> The AHA notes that "some drugs and medications affect
+            heart rate, meaning you may have a lower maximum heart rate and target zone", and advises
+            anyone with a heart condition or on medication to ask a health care professional what
+            their heart rate should be. In that situation the talk test and perceived effort are
+            the gauges to use, not any formula on this page. This site reviews equipment; it does not
+            give medical advice. If you are managing blood pressure, our page on
+            <a href="/treadmill-walking-for-high-blood-pressure/" ${L}>treadmill walking for high blood pressure</a>
+            covers that case.
+          </p>`,
+    },
+    {
       id: 'talk-test',
       heading: 'The Talk Test: Free and Often Better',
       html: `          <p>
@@ -114,6 +161,41 @@ export default {
             Our <a href="/treadmill-heart-rate-zones/" class="text-[#0F62FE] font-medium">heart rate zones guide</a>
             covers the talk test across all five zones. For most people training for general
             fitness, it is all the measurement a zone 2 session needs.
+          </p>`,
+    },
+    {
+      id: 'talk-test-evidence',
+      heading: 'How Accurate Is the Talk Test? What the Studies Found',
+      html: `          <p>
+            The talk test sounds too simple to be scientific, but it has been studied against lab
+            measurements. In those studies, people read a standard passage aloud at the end of each
+            stage of an exercise test and say whether they could speak comfortably. The last stage
+            where the answer is a clear "yes" (the "last positive" stage) is then compared with the
+            first ventilatory threshold — the point where breathing starts to rise faster than
+            effort, which is one of the lab definitions of the top of zone 2.
+          </p>
+          <p>
+            <strong>In recreational athletes.</strong> A 2026 validation study by Festino and
+            colleagues in the <em>International Journal of Sports Physiology and Performance</em>
+            tested 14 recreational athletes. At the last positive stage, heart rate, perceived
+            exertion and speed did not differ from the ventilatory threshold, and the correlations
+            were strong (r = 0.74 for heart rate and r = 0.92 for speed).
+          </p>
+          <p>
+            <strong>In cardiac patients.</strong> A 2020 study by Sørensen, Larsen and Petersen in
+            the <em>Journal of Cardiopulmonary Rehabilitation and Prevention</em>, in 20 cardiac
+            patients, found that heart rate at the last positive and the "equivocal" stage did not
+            differ significantly from heart rate at the ventilatory threshold, while the first
+            negative stage was clearly above it. The authors also reported wide limits of agreement,
+            meaning the match was less reliable for any one individual.
+          </p>
+          <p>
+            <strong>What that means on a treadmill.</strong> On average, the moment speech starts
+            to get choppy sits close to the top of zone 2, which is exactly why the step test further
+            down this page stops at that point and backs off one step. The cardiac-patient result is
+            the honest caveat: for a given person on a given day, the talk test is a good estimate,
+            not a measurement. Using it alongside a heart-rate monitor — and checking that the two
+            roughly agree over several sessions — gives a better answer than either alone.
           </p>`,
     },
     {
@@ -159,6 +241,105 @@ export default {
           </p>`,
     },
     {
+      id: 'worked-example',
+      heading: 'Worked Example: Zone 2 Heart Rate by Age, Two Formulas Side by Side',
+      html: `          <p>
+            The 220-minus-age formula is not the only published estimate of maximum heart rate. A
+            widely cited 2001 meta-analysis by Tanaka, Monahan and Seals in the <em>Journal of the
+            American College of Cardiology</em> pooled 351 studies (18,712 people) and cross-checked
+            the result in a lab study of 514 healthy adults. It arrived at <strong>208 minus 0.7 ×
+            age</strong>, found no difference by sex or activity level, and concluded that 220 minus
+            age underestimates maximum heart rate in older adults.
+          </p>
+          <p>
+            The table applies the common 60 to 70% of maximum zone 2 band to both formulas. The
+            numbers are simple arithmetic from the formulas, rounded to the nearest beat — not
+            measurements, and not personal targets.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Age</th>
+                <th class="${th}">Max HR (220 − age)</th>
+                <th class="${th}">Zone 2 at 60–70%</th>
+                <th class="${th}">Max HR (208 − 0.7 × age)</th>
+                <th class="${th}">Zone 2 at 60–70%</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}"><strong>30</strong></td><td class="${td}">190</td><td class="${td}">114–133</td><td class="${td}">187</td><td class="${td}">112–131</td></tr>
+              <tr><td class="${td}"><strong>40</strong></td><td class="${td}">180</td><td class="${td}">108–126</td><td class="${td}">180</td><td class="${td}">108–126</td></tr>
+              <tr><td class="${td}"><strong>50</strong></td><td class="${td}">170</td><td class="${td}">102–119</td><td class="${td}">173</td><td class="${td}">104–121</td></tr>
+              <tr><td class="${td}"><strong>60</strong></td><td class="${td}">160</td><td class="${td}">96–112</td><td class="${td}">166</td><td class="${td}">100–116</td></tr>
+              <tr><td class="${td}"><strong>70</strong></td><td class="${td}">150</td><td class="${td}">90–105</td><td class="${td}">159</td><td class="${td}">95–111</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things stand out. Below about 40 the formulas barely disagree; above it they drift
+            apart, and by 70 the Tanaka estimate puts the top of zone 2 about six beats higher.
+            And both are population averages: individuals still scatter widely either side, which is
+            why a personal ceiling from the step test beats either column.
+          </p>
+          <p>
+            <strong>The heart-rate reserve version.</strong> If you apply percentages to your heart-rate
+            reserve instead, resting heart rate changes the answer. Take a 50-year-old with an
+            estimated maximum of 170 and a resting heart rate of 65: the reserve is 105 beats, so 60%
+            of reserve is 65 + 63 = 128 and 70% is 65 + 74 = 139. That is roughly 20 beats higher
+            than the 102 to 119 from percentage of maximum — a reminder that "60 to 70%" means very
+            different things depending on what it is a percentage of. A 2025 study by Liu and
+            colleagues in <em>Scientific Reports</em>, comparing formula targets with lab-measured
+            first ventilatory threshold in people with metabolic syndrome, found the closest match
+            at a much lower 35% of reserve (with the Fox, 220-minus-age, estimate of maximum) — one
+            group of patients, but another sign that no single percentage fits everyone. For the
+            AHA's own table of ranges by age, see our
+            <a href="/treadmill-heart-rate-zones/" ${L}>treadmill heart rate zones</a> page.
+          </p>`,
+    },
+    {
+      id: 'monitors',
+      heading: 'Chest Strap, Wrist or Handgrips: Which Monitor for Zone 2?',
+      html: `          <p>
+            Because zone 2 has a narrow ceiling, a monitor that reads ten beats out is the difference
+            between the right session and the wrong one. The best-known independent comparison is a
+            2017 Cleveland Clinic study by Gillinov and colleagues in <em>Medicine and Science in
+            Sports and Exercise</em>, which checked wearables against an ECG during treadmill,
+            cycling and elliptical exercise.
+          </p>
+          <ul>
+            <li><strong>Chest strap:</strong> the Polar H7 strap agreed most closely with the ECG
+            across all conditions (concordance 0.996 — near perfect).</li>
+            <li><strong>Wrist devices:</strong> agreement ranged from 0.92 for the Apple Watch down
+            to 0.67 for the Fitbit Blaze across all activities. On the treadmill specifically most
+            wrist devices did reasonably well (0.88 to 0.93), with the Fitbit Blaze lower at
+            0.76.</li>
+          </ul>
+          <p>
+            Those are specific models from 2017, and wrist sensors have changed since, so treat the
+            study as a pattern rather than a ranking: <strong>a chest strap is the reference
+            choice</strong>, and a good wrist sensor worn snugly is usually close enough for a steady
+            zone 2 walk, where heart rate changes slowly. Our comparison of
+            <a href="/chest-strap-vs-wrist-heart-rate/" ${L}>chest strap vs wrist heart rate</a>
+            goes through fit, lag and the classic wrist error of locking onto your step rate, and
+            our roundup of
+            <a href="/best-heart-rate-monitors-for-treadmill/" ${L}>heart rate monitors for treadmills</a>
+            covers specific straps.
+          </p>
+          <p>
+            <strong>Treadmill handgrip sensors</strong> are the weakest option for this job. To get a
+            reading you have to hold the metal pads, which means holding the frame — and on an
+            incline that takes work off your legs and makes the session easier than the console
+            says. Use them, if at all, for an occasional spot check on the flat: grip, note the
+            number, let go. If your console shows a chest-strap reading, pairing a strap gives you
+            the number hands-free.
+          </p>
+          <p>
+            <strong>A simple accuracy check.</strong> Whatever you wear, compare its reading with the
+            talk test for the first few sessions. If the monitor says you are well above zone 2 while
+            you can chat easily (or the reverse), suspect the reading — a loose band, a dry strap or
+            cadence lock — before you change the treadmill.
+          </p>`,
+    },
+    {
       id: 'incline-walking',
       heading: 'Zone 2 Walking: Why Incline Is the Treadmill\'s Advantage',
       html: `          <p>
@@ -200,6 +381,34 @@ export default {
           </p>`,
     },
     {
+      id: 'walk-or-jog',
+      heading: 'Zone 2 Walking on an Incline vs Slow Jogging',
+      html: `          <p>
+            Both work. The heart does not know whether the effort comes from a grade or from speed;
+            what matters is that you stay conversational. The choice is about what you can hold
+            comfortably for 30 to 60 minutes.
+          </p>
+          <ul>
+            <li><strong>Incline walking suits</strong> newer exercisers, heavier people, anyone
+            returning from a running injury, and runners whose slowest comfortable jog already
+            pushes them into zone 3. It keeps impact low and lets you fine-tune effort one percent
+            at a time.</li>
+            <li><strong>Slow jogging suits</strong> runners who need the session to transfer to
+            running, and fitter people who would need a very steep grade to get out of zone 1 at a
+            walk — steep enough to load the calves and Achilles hard over an hour.</li>
+            <li><strong>Alternating</strong> is fine too: some people walk on an incline for most of
+            the week and keep one easy jog. Keep the ceiling the same for both.</li>
+          </ul>
+          <p>
+            A useful sign you are on the wrong side of the line: if a slow jog has you breathing too
+            hard to speak in sentences, walk on a grade instead, even if it feels like a demotion.
+            If an incline walk needs the rails or leaves your calves aching, drop the grade and add
+            a little speed. Our
+            <a href="/incline-walking-vs-running/" ${L}>incline walking vs running</a>
+            comparison covers impact, calories and muscle use in more depth.
+          </p>`,
+    },
+    {
       id: 'finding-it',
       heading: 'Finding Your Zone 2 Settings in One Session',
       html: `          <p>
@@ -236,6 +445,42 @@ export default {
             repeating the test every couple of months is a simple way to see progress (below). If
             you prefer jogging, run the same test with a fixed gentle grade of about 1% and raise the
             speed by 0.2 to 0.3 mph every three minutes instead.
+          </p>`,
+    },
+    {
+      id: 'adjust-table',
+      heading: 'Reading Your Numbers: What to Change Mid-Session',
+      html: `          <p>
+            Once you have a personal ceiling from the step test, most sessions come down to reading
+            two signals — heart rate and how talking feels — and making one small change. This table
+            turns that into rules rather than paces, because the right speed and grade are personal.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Heart rate vs your ceiling</th>
+                <th class="${th}">Talk test</th>
+                <th class="${th}">What it usually means</th>
+                <th class="${th}">Change</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">10+ beats below</td><td class="${td}">Could sing</td><td class="${td}">Zone 1: too easy</td><td class="${td}">Raise grade 1%, wait three minutes</td></tr>
+              <tr><td class="${td}">Within 10 beats below</td><td class="${td}">Full sentences, deeper breathing</td><td class="${td}">Zone 2</td><td class="${td}">Nothing. Hold it</td></tr>
+              <tr><td class="${td}">At or just over</td><td class="${td}">Still full sentences</td><td class="${td}">Normal drift, or a ceiling set slightly low</td><td class="${td}">Hold, or lower grade 0.5–1%</td></tr>
+              <tr><td class="${td}">Over</td><td class="${td}">Short phrases only</td><td class="${td}">Zone 3</td><td class="${td}">Lower grade 1–2% (or speed 0.2–0.3 mph)</td></tr>
+              <tr><td class="${td}">Well over</td><td class="${td}">Chatting easily</td><td class="${td}">Probably a bad reading</td><td class="${td}">Check the monitor before the machine</td></tr>
+              <tr><td class="${td}">Well under</td><td class="${td}">Struggling to talk</td><td class="${td}">Bad reading, or medication, illness or heat</td><td class="${td}">Go by the talk test and ease off</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two habits make the table work. <strong>Change one thing at a time</strong> — grade or
+            speed, not both — and <strong>give each change about three minutes</strong> before
+            judging it, since heart rate lags behind a change in effort. And prefer adjusting the
+            grade at a walk: it shifts effort without changing your stride. If you would rather
+            settle on a walking speed first, our guide to
+            <a href="/what-speed-should-i-walk-on-a-treadmill/" ${L}>what speed to walk on a treadmill</a>
+            covers typical ranges.
           </p>`,
     },
     {
@@ -306,6 +551,39 @@ export default {
             If your heart rate is unusually high at your normal easy settings, that is often
             information about the day — poor sleep, illness, stress, heat — rather than lost
             fitness. Make the session easier and move on.
+          </p>`,
+    },
+    {
+      id: 'hold-speed-or-hr',
+      heading: 'Hold the Speed or Hold the Heart Rate?',
+      html: `          <p>
+            Drift forces a choice in any long session: keep the treadmill settings fixed and let
+            heart rate climb, or keep heart rate fixed and let the treadmill slow down. A treadmill
+            study published in the <em>European Journal of Sport Science</em> (Staunton and
+            colleagues, January 2027 issue, online in 2026) compared exactly that. Twelve
+            well-trained runners did 90-minute treadmill runs at easy-to-moderate targets (derived
+            from 55 to 70% of VO2max), once at a constant speed and once at a constant heart rate.
+          </p>
+          <ul>
+            <li><strong>At constant speed</strong>, heart rate and oxygen uptake rose over the run
+            even though nothing on the treadmill changed — drift, measured.</li>
+            <li><strong>At constant heart rate</strong>, speed had to fall to keep heart rate steady,
+            and oxygen uptake and the accelerometer measures of mechanical load fell with it.</li>
+          </ul>
+          <p>
+            The study does not say one strategy is better; it shows that they are genuinely
+            different sessions. Holding the settings keeps the mechanical work the same and lets the
+            internal effort creep up. Holding the heart rate caps the internal effort and lets the
+            work drop. These were trained runners on 90-minute runs, so the details will not
+            transfer exactly to a 45-minute incline walk, but the trade-off does.
+          </p>
+          <p>
+            <strong>A practical rule for the treadmill:</strong> for sessions under about 45
+            minutes in a cool room, hold the settings and let the talk test confirm you stay easy.
+            For longer sessions, in a warm room, or if the point is strictly to stay under a
+            ceiling, hold the heart rate — lower the grade by half a percent to a percent when you
+            reach your ceiling, rather than nudging the machine every minute. Either way, note which
+            approach you used, so you compare like with like when you look back at your progress.
           </p>`,
     },
     {
@@ -452,6 +730,10 @@ export default {
     {
       q: 'Why does my heart rate keep rising during zone 2?',
       a: `That is cardiac drift: over a long steady session, rising body temperature and fluid loss raise heart rate at unchanged settings, and a five-to-ten-beat rise over an hour is common. It is worse indoors without airflow. Use a fan, and either accept the drift while the talk test says easy or lower the grade slightly.`,
+    },
+    {
+      q: 'Is zone 2 the same as moderate intensity?',
+      a: `Roughly, it is the upper part of it. The CDC describes moderate intensity as an effort where you can talk but not sing, about 5 or 6 on a 0 to 10 scale, and the AHA puts it at about 50 to 70% of maximum heart rate. A zone 2 treadmill session sits inside that, so it counts toward the 150 minutes a week of moderate activity the CDC recommends.`,
     },
   ],
   mistakesHeading: 'Common Mistakes With Zone 2 on a Treadmill',
