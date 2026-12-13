@@ -125,7 +125,7 @@ export default {
             their heart rate should be. In that situation the talk test and perceived effort are
             the gauges to use, not any formula on this page. This site reviews equipment; it does not
             give medical advice. If you are managing blood pressure, our page on
-            <a href="/treadmill-walking-for-high-blood-pressure/" ${L}>treadmill walking for high blood pressure</a>
+            <a href="/treadmill-walking-for-high-blood-pressure/" class="text-[#0F62FE] font-medium">treadmill walking for high blood pressure</a>
             covers that case.
           </p>`,
     },
@@ -284,7 +284,7 @@ export default {
             <strong>The heart-rate reserve version.</strong> If you apply percentages to your heart-rate
             reserve instead, resting heart rate changes the answer. Take a 50-year-old with an
             estimated maximum of 170 and a resting heart rate of 65: the reserve is 105 beats, so 60%
-            of reserve is 65 + 63 = 128 and 70% is 65 + 74 = 139. That is roughly 20 beats higher
+            of reserve is 65 + 63 = 128 and 70% is 65 + 74 = 139. That is 20 to 26 beats higher
             than the 102 to 119 from percentage of maximum — a reminder that "60 to 70%" means very
             different things depending on what it is a percentage of. A 2025 study by Liu and
             colleagues in <em>Scientific Reports</em>, comparing formula targets with lab-measured
@@ -292,7 +292,7 @@ export default {
             at a much lower 35% of reserve (with the Fox, 220-minus-age, estimate of maximum) — one
             group of patients, but another sign that no single percentage fits everyone. For the
             AHA's own table of ranges by age, see our
-            <a href="/treadmill-heart-rate-zones/" ${L}>treadmill heart rate zones</a> page.
+            <a href="/treadmill-heart-rate-zones/" class="text-[#0F62FE] font-medium">treadmill heart rate zones</a> page.
           </p>`,
     },
     {
@@ -301,9 +301,9 @@ export default {
       html: `          <p>
             Because zone 2 has a narrow ceiling, a monitor that reads ten beats out is the difference
             between the right session and the wrong one. The best-known independent comparison is a
-            2017 Cleveland Clinic study by Gillinov and colleagues in <em>Medicine and Science in
-            Sports and Exercise</em>, which checked wearables against an ECG during treadmill,
-            cycling and elliptical exercise.
+            2017 study by Gillinov and colleagues in <em>Medicine and Science in Sports and
+            Exercise</em>, which checked a chest strap and several wrist wearables against an ECG
+            during aerobic exercise, including on a treadmill.
           </p>
           <ul>
             <li><strong>Chest strap:</strong> the Polar H7 strap agreed most closely with the ECG
@@ -318,10 +318,10 @@ export default {
             study as a pattern rather than a ranking: <strong>a chest strap is the reference
             choice</strong>, and a good wrist sensor worn snugly is usually close enough for a steady
             zone 2 walk, where heart rate changes slowly. Our comparison of
-            <a href="/chest-strap-vs-wrist-heart-rate/" ${L}>chest strap vs wrist heart rate</a>
+            <a href="/chest-strap-vs-wrist-heart-rate/" class="text-[#0F62FE] font-medium">chest strap vs wrist heart rate</a>
             goes through fit, lag and the classic wrist error of locking onto your step rate, and
             our roundup of
-            <a href="/best-heart-rate-monitors-for-treadmill/" ${L}>heart rate monitors for treadmills</a>
+            <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium">heart rate monitors for treadmills</a>
             covers specific straps.
           </p>
           <p>
@@ -404,7 +404,7 @@ export default {
             hard to speak in sentences, walk on a grade instead, even if it feels like a demotion.
             If an incline walk needs the rails or leaves your calves aching, drop the grade and add
             a little speed. Our
-            <a href="/incline-walking-vs-running/" ${L}>incline walking vs running</a>
+            <a href="/incline-walking-vs-running/" class="text-[#0F62FE] font-medium">incline walking vs running</a>
             comparison covers impact, calories and muscle use in more depth.
           </p>`,
     },
@@ -479,7 +479,7 @@ export default {
             judging it, since heart rate lags behind a change in effort. And prefer adjusting the
             grade at a walk: it shifts effort without changing your stride. If you would rather
             settle on a walking speed first, our guide to
-            <a href="/what-speed-should-i-walk-on-a-treadmill/" ${L}>what speed to walk on a treadmill</a>
+            <a href="/what-speed-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what speed to walk on a treadmill</a>
             covers typical ranges.
           </p>`,
     },
