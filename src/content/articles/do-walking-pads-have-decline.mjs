@@ -159,7 +159,7 @@ export default {
             need. Incline, by contrast, is the one way to make a slow walk harder, which is why
             incline pads are common and decline pads are not. Our
             <a href="/walking-pad-buying-guide/" class="text-[#0F62FE] font-medium">walking pad buying guide</a>
-            covers the features that matter more for everyday desk walking.
+            covers the features that matter more for everyday desk walking. For the steepest climbs a walking pad offers, our guide to <a href="/best-15-percent-incline-walking-pads/" class="text-[#0F62FE] font-medium">15% incline walking pads</a> compares the current options.
           </p>`,
     },
     {

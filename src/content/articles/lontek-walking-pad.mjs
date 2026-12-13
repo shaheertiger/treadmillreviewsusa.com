@@ -434,7 +434,7 @@ export default {
           <p>
             If steep incline is what draws you to LONTEK, compare like with like. A 32% manual pad is cheaper than any
             powered alternative, but a 10 to 15% powered pad lets you vary the climb without stopping, and for most
-            people that is the more useful feature day to day.
+            people that is the more useful feature day to day. We compare the manual and powered options side by side in our roundup of the <a href="/best-15-percent-incline-walking-pads/" class="text-[#0F62FE] font-medium">best 15% incline walking pads</a>.
           </p>`,
     },
   ],

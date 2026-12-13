@@ -173,7 +173,7 @@ export default {
             <strong>The treadmill with the highest incline you can currently buy for home use, among
             the machines we could confirm, is the NordicTrack X Series: the X16 and X24 both reach
             40%, about 21.8 degrees.</strong> Below them, TRUE's commercial Alpine Runner reaches 30%,
-            and almost every other established treadmill stops at 15%. Those 40% machines are not cheap: a home incline trainer costs about $2,875 to $4,299, as our <a href="/how-much-does-an-incline-trainer-cost/" class="text-[#0F62FE] font-medium">guide to incline trainer costs</a> sets out.
+            and almost every other established treadmill stops at 15%. Those 40% machines are not cheap: a home incline trainer costs about $2,875 to $4,299, as our <a href="/how-much-does-an-incline-trainer-cost/" class="text-[#0F62FE] font-medium">guide to incline trainer costs</a> sets out. If you want that 15% grade in a pad that slides under a desk, our guide to the <a href="/best-15-percent-incline-walking-pads/" class="text-[#0F62FE] font-medium">best 15% incline walking pads</a> covers those.
           </p>
           <p>
             For most buyers the choice is between two very different machines. An incline trainer
