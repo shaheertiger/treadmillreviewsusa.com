@@ -68,6 +68,22 @@ const schema = {
             text: "Per minute, considerably more, because you cover more ground and each stride costs more. Per mile, the gap is smaller: a running mile costs roughly half as much again as a walking mile on the flat for the same person. Incline walking can close the per-minute gap while keeping impact low, which is why steep walks are popular.",
           },
         },
+        {
+          "@type": "Question",
+          name: "How many calories do you burn walking on a treadmill for an hour?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For a 160 lb person, the ACSM walking equation gives roughly 240 calories for an hour at 3.0 mph on the flat, about 295 at 4.0 mph, and about 540 at 3.0 mph on a 10% incline. About 73 of each hour is what that person would burn resting anyway. Scale by your weight divided by 160. Compendium MET values put brisk flat walking higher than the equation does.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How many extra calories does each 1% of treadmill incline burn?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "At 3.0 mph, the ACSM walking equation adds about 15 calories per half hour for each 1% of grade for a 160 lb person, or roughly 5 calories per 1% for every mph of belt speed. Going from 0% to 2% at 3 mph adds about as much as speeding up from 3 to 4 mph on the flat. The extra only counts if you keep your hands off the rails.",
+          },
+        },
       ],
     },
     {
@@ -76,7 +92,7 @@ const schema = {
       description: description,
       author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
       datePublished: "2026-10-08",
-      dateModified: "2026-11-28",
+      dateModified: "2026-12-14",
       publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
     },
   ],
@@ -99,7 +115,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
   ogType="article"
   article={{
     publishedTime: "2026-10-08",
-    modifiedTime: "2026-11-28",
+    modifiedTime: "2026-12-14",
     author: "Shaheer Ali Khan",
     section: "Fitness Equipment",
     tags: [
@@ -130,7 +146,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
         <div class="ed-byline-text">
           By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
-          Updated November 28, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          Updated December 14, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
           <span class="ed-method">Based on published exercise guidance. General information, not medical advice.</span>
         </div>
         <a href="#estimate-table" class="btn-ghost">The Estimate Table</a>
@@ -156,11 +172,20 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><a href="#what-drives-the-number">What Actually Determines Calories Burned on a Treadmill</a></li>
             <li><a href="#estimate-table">Calories Burned in 30 Minutes: An Estimate Table</a></li>
             <li><a href="#the-method">How These Estimates Are Calculated</a></li>
+            <li><a href="#the-formulas">The formulas, written out</a></li>
+            <li><a href="#by-weight">Calories by body weight</a></li>
+            <li><a href="#one-hour">Calories in one hour</a></li>
+            <li><a href="#your-own-number">Work out your own number</a></li>
+            <li><a href="#slow-speeds">Calories at slow speeds</a></li>
             <li><a href="#incline">Why Incline Changes the Number So Much</a></li>
+            <li><a href="#by-incline">Calories by incline level</a></li>
             <li><a href="#handrails">Why Holding the Rails Reduces It</a></li>
             <li><a href="#console">Why the Treadmill Console Is Often Wrong</a></li>
+            <li><a href="#calculators-disagree">Why calculators disagree</a></li>
             <li><a href="#heart-rate">Heart-Rate Monitors and the Fat-Burning Zone</a></li>
             <li><a href="#walking-vs-running">Walking Versus Running: Per Minute and Per Mile</a></li>
+            <li><a href="#per-mile">Calories per mile</a></li>
+            <li><a href="#treadmill-vs-outside">Treadmill vs outside</a></li>
             <li><a href="#worked-examples">Three Worked Examples</a></li>
             <li><a href="#using-the-numbers">How to Use the Numbers Sensibly</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
@@ -328,6 +353,177 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
         </div>
 
+        <div id="the-formulas" class="scroll-mt-24">
+          <h2>The Formulas Behind the Table, Written Out</h2>
+<p>
+            If you want to check our arithmetic or run your own numbers, here are the two equations
+            and the conversions we used. They are the American College of Sports Medicine (ACSM)
+            metabolic equations for treadmill walking and running, as set out in the supplementary
+            table of a 2025 study in the <em>Turkish Journal of Medical Sciences</em> (Karataş and
+            colleagues). That table states that oxygen uptake (VO₂) is in mL per kg per minute,
+            speed is in metres per minute and grade is a fraction (10% = 0.10).
+          </p>
+          <ul>
+            <li><strong>Walking:</strong> VO₂ = 3.5 + (0.1 × speed) + (1.8 × speed × grade)</li>
+            <li><strong>Running:</strong> VO₂ = 3.5 + (0.2 × speed) + (0.9 × speed × grade)</li>
+          </ul>
+          <p>
+            A 2025 paper in <em>Medicine &amp; Science in Sports &amp; Exercise</em> that used the
+            walking equation (Matthews and colleagues) describes the three terms as "the resting,
+            horizontal, and vertical components, respectively". The conversions come from the unit
+            conversion page of the Compendium of Physical Activities: 1 mph = 26.8 m/min, 1 MET =
+            3.5 mL/kg/min, 1 MET = 1 kcal/kg/hour, and 1 kg = 2.2046 lb.
+          </p>
+          <p><strong>Worked example: 160 lb, walking 3.0 mph at 10% for 30 minutes.</strong></p>
+          <ol>
+            <li>Speed: 3.0 × 26.8 = 80.4 m/min. Grade: 0.10.</li>
+            <li>VO₂: 3.5 + (0.1 × 80.4) + (1.8 × 80.4 × 0.10) = 3.5 + 8.04 + 14.47 = 26.01 mL/kg/min.</li>
+            <li>METs: 26.01 ÷ 3.5 = 7.43.</li>
+            <li>Body mass: 160 ÷ 2.2046 = 72.6 kg.</li>
+            <li>Calories: 7.43 × 72.6 × 0.5 hours = about 270.</li>
+          </ol>
+          <p>
+            <strong>Worked example: the same person running 6.0 mph on the flat.</strong> Speed is
+            6.0 × 26.8 = 160.8 m/min. VO₂ = 3.5 + (0.2 × 160.8) = 35.66 mL/kg/min, which is 10.19
+            METs, and 10.19 × 72.6 × 0.5 = about 370 calories in 30 minutes. Both answers match
+            the 160 lb column of the table above.
+          </p>
+          <p>
+            One small wrinkle. The same Compendium page also gives a per-minute shortcut: METs ×
+            3.5 × body weight in kg ÷ 200. Because 3.5 × 60 ÷ 200 = 1.05, that version comes out
+            about 5% higher than METs × kg × hours — 126 rather than 120 calories for a 160 lb
+            person walking 3 mph on the flat for half an hour. Neither is wrong; they simply round
+            the oxygen-to-calorie conversion differently. We use the 1 kcal/kg/hour form
+            throughout this page.
+          </p>
+        </div>
+
+        <div id="by-weight" class="scroll-mt-24">
+          <h2>Calories Burned by Body Weight: A Per-Pound Multiplier</h2>
+<p>
+            Because body mass multiplies everything in the formula, the simplest way to get a figure
+            for your own weight is a per-pound rate. The table below gives calories per pound of
+            body weight for 30 minutes, then applies it to four heavier weights that the main
+            table does not cover. For any other weight, multiply the per-pound figure by your
+            weight; for an hour, double it. Totals were worked out before rounding the per-pound
+            figure, so multiplying the rounded rate may differ by a calorie or two.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Activity, 30 minutes</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">METs</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Per lb</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">180 lb</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">220 lb</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">250 lb</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">300 lb</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walk 2.0 mph, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.53</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.57</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~103</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~126</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~144</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~172</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walk 3.0 mph, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.30</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.75</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~135</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~165</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~187</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~224</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walk 3.5 mph, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.68</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.84</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~150</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~184</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~209</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~250</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walk 4.0 mph, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.06</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.92</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~166</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~203</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~230</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~276</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walk 3.0 mph, 5% incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.36</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.22</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~219</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~268</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~304</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~365</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walk 3.0 mph, 10% incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.43</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.69</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~303</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~371</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~421</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~506</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walk 3.0 mph, 12% incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.26</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.87</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~337</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~412</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~468</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~562</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Run 5.0 mph, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.66</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.96</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~353</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~432</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~491</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~589</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Run 6.0 mph, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.19</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.31</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~416</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~508</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~578</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~693</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Run 8.0 mph, flat</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13.25</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.01</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~541</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~661</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~751</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~902</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The per-pound figure is simply METs ÷ 2.2046 × 0.5 hours. For the 3 mph flat walk,
+            3.30 ÷ 2.2046 × 0.5 = 0.75 calories per pound per half hour, so a 180 lb walker burns
+            about 0.75 × 180 = 135.
+          </p>
+          <p>
+            Two notes for heavier users. First, the measured evidence suggests the walking equation
+            can run high at harder efforts in this group. In the E-MECHANIC study of 103 sedentary
+            adults with overweight or obesity, Matthews and colleagues found the equation almost
+            exact at 2 mph on the flat (0.44% overestimation at baseline) but 9.2% high at their
+            prescribed training workloads and 20.3% high at maximal workloads, with overestimation
+            greater after 24 weeks of training. Second, the Compendium's page on "corrected METs"
+            notes that the standard 3.5 mL/kg/min resting value misclassifies intensity "with
+            greater misclassification in individuals that are overweight, older, low fit, or
+            women". That is about how hard a session is relative to your own resting rate; it does
+            not add calories to the table.
+          </p>
+        </div>
+
+        <div id="one-hour" class="scroll-mt-24">
+          <h2>Calories Burned in One Hour on a Treadmill</h2>
+<p>
+            For a continuous hour at a single setting, double the 30-minute figure. Using the same
+            equations, a 160 lb person burns roughly:
+          </p>
+          <ul>
+            <li><strong>Walking 2.0 mph, flat:</strong> about 184 calories (2.53 × 72.6 × 1).</li>
+            <li><strong>Walking 3.0 mph, flat:</strong> about 239 calories.</li>
+            <li><strong>Walking 3.5 mph, flat:</strong> about 267 calories.</li>
+            <li><strong>Walking 4.0 mph, flat:</strong> about 295 calories.</li>
+            <li><strong>Walking 3.0 mph at 10%:</strong> about 539 calories.</li>
+            <li><strong>Walking 3.0 mph at 12%:</strong> about 599 calories.</li>
+            <li><strong>Running 6.0 mph, flat:</strong> about 739 calories.</li>
+          </ul>
+          <p>
+            Each figure includes the 1 MET you would burn at rest anyway: 1 × 72.6 × 1 = about 73
+            calories an hour at 160 lb. Subtract that if you want the extra cost of the session,
+            which makes an hour of 3 mph flat walking about 166 calories above sitting. In
+            practice few people hold one setting for an hour, so add up blocks as in the worked
+            examples further down.
+          </p>
+        </div>
+
+        <div id="your-own-number" class="scroll-mt-24">
+          <h2>Work Out Your Own Number in Five Steps</h2>
+<p>
+            The tables cover common settings, but your session may not match any row. The
+            equations work for any speed, grade and weight, and the sum takes about a minute on a
+            phone calculator. Here it is for a 220 lb walker at 2.8 mph on a 7% incline for 40
+            minutes.
+          </p>
+          <ol>
+            <li><strong>Convert speed to metres per minute:</strong> 2.8 × 26.8 = 75.04.</li>
+            <li><strong>Work out VO₂</strong> with the walking equation (use the running one if you
+            jog): 3.5 + (0.1 × 75.04) + (1.8 × 75.04 × 0.07) = 3.5 + 7.50 + 9.46 = 20.46 mL/kg/min.</li>
+            <li><strong>Convert to METs:</strong> 20.46 ÷ 3.5 = 5.85.</li>
+            <li><strong>Convert weight to kilograms:</strong> 220 ÷ 2.2046 = 99.8 kg.</li>
+            <li><strong>Multiply by time in hours:</strong> 5.85 × 99.8 × (40 ÷ 60) = about 389
+            calories. Subtract 1 MET (99.8 × 0.67 = about 67) for the extra cost above resting:
+            about 322.</li>
+          </ol>
+          <p>
+            Two checks keep the answer sensible. Use the walking equation for walking and the
+            running equation for running, even at overlapping speeds such as 4 to 5 mph, because
+            the horizontal coefficient doubles from 0.1 to 0.2 when you start to jog. And enter the
+            grade as a fraction: 7% is 0.07, not 7, or the answer comes out a hundred times too
+            steep.
+          </p>
+        </div>
+
+        <div id="slow-speeds" class="scroll-mt-24">
+          <h2>Slow Speeds and Walking Pads: Calories Under 2 mph</h2>
+<p>
+            Under-desk walking pads are often used at 1 to 2 mph, below the speeds the main table
+            covers. For these speeds we use the 2024 Compendium's treadmill entries directly,
+            because they list values for slow treadmill walking on the flat:
+            2.1 METs below 1.0 mph (code 17340), 2.3 METs at 1.0 mph (17343), 2.8 METs at 1.2 to
+            1.9 mph (17346) and 3.0 METs at 2.0 to 2.4 mph (17349).
+          </p>
+          <p>
+            For a 160 lb (72.6 kg) person, an hour at 1.0 mph is 2.3 × 72.6 = about 167 calories,
+            and an hour at 1.5 mph is 2.8 × 72.6 = about 203. Subtract the resting 1 MET and the
+            extra over sitting is about 94 and 131 calories an hour respectively. That is why
+            desk walking adds up over a working day without ever feeling like exercise: two hours at
+            1.5 mph comes to roughly 260 calories above sitting for this person, a little more than
+            the extra cost of 30 minutes at 3 mph on a 10% incline ((7.43 − 1) × 72.6 × 0.5 = about
+            233). For a different weight, multiply by your weight and divide by 160. At 2 mph and
+            above, the flat rows of the tables earlier on this page apply.
+          </p>
+        </div>
+
         <div id="incline" class="scroll-mt-24">
           <h2>Why Incline Changes the Number So Much</h2>
 <p>
@@ -357,6 +553,62 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             says 10% may be delivering somewhat less or more, so the number is a way to repeat your
             own sessions rather than an absolute. The second is that the extra cost only arrives if
             you do the extra work yourself — which brings us to the handrails.
+          </p>
+        </div>
+
+        <div id="by-incline" class="scroll-mt-24">
+          <h2>Calories Burned by Incline Level, 0% to 15%</h2>
+<p>
+            The main table shows three incline settings. This one fills in the rest, at four
+            walking speeds, for a 160 lb walker over 30 minutes, using the ACSM walking equation
+            written out above. For another weight, multiply by your weight and divide by 160.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline, 160 lb, 30 min</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">2.5 mph</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">3.0 mph</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">3.5 mph</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">4.0 mph</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~106</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~120</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~134</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~147</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~118</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~135</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~151</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~167</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~131</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~150</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~169</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~187</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~143</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~165</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~186</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~207</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~156</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~180</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~204</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~227</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~168</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~195</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~221</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~247</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~181</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~210</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~239</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~267</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~206</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~240</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~274</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~307</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~231</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~270</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~309</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~347</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~256</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~300</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~344</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~388</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~293</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~345</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~396</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~448</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>The rule of thumb hiding in the table.</strong> In the walking equation, each
+            extra 1% of grade adds 1.8 × speed × 0.01 to oxygen uptake. At 3.0 mph that is 1.8 ×
+            80.4 × 0.01 = 1.45 mL/kg/min, or 0.41 MET, which for a 160 lb person over 30 minutes is
+            0.41 × 72.6 × 0.5 = about 15 calories. The step scales with speed: about 12.5 calories
+            per 1% per half hour at 2.5 mph, 17.5 at 3.5 mph and 20 at 4.0 mph — roughly 5 calories
+            per 1% for every mph of belt speed, at 160 lb.
+          </p>
+          <p>
+            Read across the rows and the case for incline is plain. Going from 3.0 to 4.0 mph on the
+            flat adds about 27 calories per half hour (120 to 147); keeping 3.0 mph and raising the
+            deck from 0% to 2% adds 30. By the equation, 3.5 mph at 15% (about 396) out-burns a 5
+            mph run on the flat (about 314 at the same weight).
+          </p>
+          <p>
+            <strong>Running on an incline</strong> uses the running equation, where the vertical
+            term is 0.9 rather than 1.8 × speed × grade. At 6.0 mph, each 1% adds 0.9 × 160.8 × 0.01
+            = 1.45 mL/kg/min — the same 15 calories per half hour at 160 lb as a 1% step when
+            walking at 3 mph. So a 6 mph run at 2% comes to about 370 + 30 = 400 calories. The
+            Compendium of Physical Activities lists "Running uphill, 6.0 mph, 5% incline" at 13.3
+            METs; the equation gives 12.26 METs for the same setting, so the two sources are close
+            but not identical. All of these figures assume your hands are off the rails.
           </p>
         </div>
 
@@ -436,6 +688,72 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             margin, and the error is worst for lighter users, slower sessions and people who hold
             the rails. Our dedicated guide on <a href="/are-treadmill-calories-accurate/" class="text-[#0F62FE] font-medium">treadmill calorie accuracy</a> goes through how to improve the figure on your own machine, starting with entering
             your weight.
+          </p>
+        </div>
+
+        <div id="calculators-disagree" class="scroll-mt-24">
+          <h2>Why Calorie Calculators Give Different Numbers</h2>
+<p>
+            If two online calculators gave you two answers, the usual reason is that one uses the
+            ACSM equations and the other uses MET values from the Compendium of Physical
+            Activities, a catalogue of energy costs whose 2024 adult edition (Herrmann and
+            colleagues, <em>Journal of Sport and Health Science</em>) lists treadmill walking by
+            speed band. The two do not agree, particularly for brisk walking. The table compares
+            them for a 160 lb person over 30 minutes; the equation column uses the lower end of
+            each Compendium speed band.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Activity (Compendium code)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Compendium METs</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Equation METs</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Compendium kcal</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Equation kcal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill walk 2.0–2.4 mph, 0% (17349)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.53</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~109</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~92</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill walk 3.0–3.4 mph, 0% (17355)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.30</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~138</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~120</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill walk 3.5–3.9 mph, 0% (17358)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.68</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~174</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~134</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill walk 4.0–4.4 mph, 0% (17361)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.06</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~210</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~147</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running 5.0–5.2 mph (12030)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.66</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~308</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~314</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running 6–6.3 mph (12050)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9.3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10.19</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~337</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~370</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running 7 mph (12070)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11.72</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~399</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~425</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running 8 mph (12090)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">13.25</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~435</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~481</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            For walking, the Compendium is higher, and the gap widens with speed: about 15% at 3
+            mph and about 43% at 4 mph. For running it goes the other way, with the equation
+            higher by roughly 2% to 11%. The walking equation is a straight line in speed, and the
+            E-MECHANIC authors point to "the speed limits in the walking equation" as one reason
+            its accuracy fell at higher workloads. So for flat walking at 3.5 mph and faster,
+            treat our main table as the conservative end of the range. Whichever source you use,
+            stick with it, so your sessions stay comparable.
+          </p>
+          <p>
+            <strong>How close do the equations get to measured values?</strong> Closer than the
+            console, on the studies we could read:
+          </p>
+          <ul>
+            <li>Hall and colleagues (<em>Medicine &amp; Science in Sports &amp; Exercise</em>,
+            2004) measured 24 people covering 1,600 m by walking and running. The ACSM equations'
+            total errors were 20 kJ and 14.4 kJ — under 5 calories each — and the authors
+            concluded the ACSM equations closely predicted both.</li>
+            <li>Bernard and colleagues (<em>Industrial Health</em>, 2024) found the ACSM walking
+            method had "good accuracy (low bias)" on treadmill walks at 0.45 to 1.7 m/s and grades
+            up to 6%, with a typical error (root mean square error) of about 7%.</li>
+            <li>Matthews and colleagues (2025), described above, found overestimation that grew
+            with workload, from 0.44% at 2 mph on the flat to 20.3% at maximal effort.</li>
+            <li>Dugas and colleagues (<em>Sports</em>, 2023) found that the ACSM running
+            equation, applied to the last stage of a maximal test, overestimated measured
+            VO₂max by 9.8 mL/kg/min on average in 99 active adults.</li>
+          </ul>
+          <p>
+            The fair summary: at steady, moderate walking and running the equations land close to
+            measured energy use on average, and they drift high as efforts get harder. That is
+            consistent with treating every figure on this page as a rough guide.
           </p>
         </div>
 
@@ -526,6 +844,55 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             our guide to <a href="/how-long-is-a-mile-on-a-treadmill/" class="text-[#0F62FE] font-medium">how long a mile takes on a treadmill</a>.
             Choose by what your joints, schedule and enthusiasm will tolerate for months, not by
             which row of a table is bigger.
+          </p>
+        </div>
+
+        <div id="per-mile" class="scroll-mt-24">
+          <h2>Calories Per Mile: Walking vs Running, in Numbers</h2>
+<p>
+            The ACSM equations put figures on the per-mile comparison. For a 160 lb person on the
+            flat, gross calories per mile come out at about 80 walking at 3.0 mph, 76 at 3.5 mph
+            and 74 at 4.0 mph; and about 126 running at 5.0 mph, 123 at 6.0 mph, 122 at 7.0 mph
+            and 120 at 8.0 mph. Faster sessions come out slightly lower per mile only because they
+            take less time, so less resting energy is counted.
+          </p>
+          <p>
+            Strip out that resting energy and the per-mile cost does not change with speed at all,
+            because the horizontal term rises with speed exactly as the time per mile falls. The
+            walking arithmetic: 0.1 mL/kg per metre × 1,609 m = 160.9 mL/kg per mile; ÷ 3.5 = 46
+            MET-minutes; × 72.6 kg ÷ 60 = about 56 calories. Running doubles the coefficient to
+            0.2, giving about 111. Per pound, that is roughly <strong>0.35 calories per pound per
+            mile walking</strong> and <strong>0.7 running</strong>, above what you would burn
+            sitting. A 200 lb walker's net cost is about 0.35 × 200 = 70 calories a mile.
+          </p>
+          <p>
+            Measured data support the direction. In the Hall study, 1,600 m on a treadmill cost
+            481 kJ running at 2.82 m/s (about 6.3 mph) against 340 kJ walking at 1.41 m/s (about
+            3.2 mph). At 4,190 joules per calorie, the conversion the Compendium gives, that is
+            about 115 against 81 calories, with running about 1.4 times walking — close to the
+            "half as much again" rule of thumb above. The equation's flat per-mile walking cost
+            should be read with the previous section in mind: the Compendium's values
+            suggest brisk walking above about 3.5 mph costs more per mile than the straight-line
+            equation implies.
+          </p>
+        </div>
+
+        <div id="treadmill-vs-outside" class="scroll-mt-24">
+          <h2>Do You Burn Fewer Calories on a Treadmill Than Outside?</h2>
+<p>
+            Not by much, on the evidence we could read. The same Hall study had a subgroup cover
+            the 1,600 m on a track as well as on the treadmill. Running cost 480 kJ on the track
+            against 481 kJ on the treadmill, and walking 334 kJ against 340 kJ — differences of
+            well under 2%, and the authors concluded running costs more than walking "on both the
+            track and treadmill". That comparison was on a flat track, so it says nothing about
+            wind, hills or uneven ground outdoors.
+          </p>
+          <p>
+            Where the treadmill can genuinely cost you calories is in what you do on it: holding the
+            rails, or taking the incline down when it gets hard. Keep your hands free and a
+            treadmill mile is close to an outdoor mile on the flat. The Compendium also lists downhill treadmill walking (−3% to −12% at
+            2.8 to 3.1 mph) at 3.3 METs, slightly below its 3.8 METs for 3.0 to 3.4 mph on the flat,
+            so a decline setting is not a shortcut to a bigger number either.
           </p>
         </div>
 
@@ -691,6 +1058,18 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <summary><h3>Does running burn more calories than walking on a treadmill?</h3></summary>
             <p class="faq-a">
               Per minute, considerably more, because you cover more ground and each stride costs more. Per mile, the gap is smaller: a running mile costs roughly half as much again as a walking mile on the flat for the same person. Incline walking can close the per-minute gap while keeping impact low, which is why steep walks are popular.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How many calories do you burn walking on a treadmill for an hour?</h3></summary>
+            <p class="faq-a">
+              For a 160 lb person, the ACSM walking equation gives roughly 240 calories for an hour at 3.0 mph on the flat, about 295 at 4.0 mph, and about 540 at 3.0 mph on a 10% incline. About 73 of each hour is what that person would burn resting anyway. Scale by your weight divided by 160. Compendium MET values put brisk flat walking higher than the equation does.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How many extra calories does each 1% of treadmill incline burn?</h3></summary>
+            <p class="faq-a">
+              At 3.0 mph, the ACSM walking equation adds about 15 calories per half hour for each 1% of grade for a 160 lb person, or roughly 5 calories per 1% for every mph of belt speed. Going from 0% to 2% at 3 mph adds about as much as speeding up from 3 to 4 mph on the flat. The extra only counts if you keep your hands off the rails.
             </p>
           </details>
         </section>
