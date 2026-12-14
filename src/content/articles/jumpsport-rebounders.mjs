@@ -52,7 +52,7 @@ export default {
       bottomLine:
         'The best all-round JumpSport: adjustable, rated to 300 lb, with the longest home warranty in the 39-inch range. Check the Amazon price against JumpSport’s before you buy.',
       description:
-        'The 39-inch PRO is JumpSport’s best-selling rebounder, labelled "Most Popular" on its store, and the Amazon listing sells it as the Model 350 PRO. JumpSport lists 36 EnduroLast 4-knot elastic cords that start firm and adjust to extra firm, patented arched legs, a 300 lb weight capacity, and cords tested to more than 1.6 million bounce cycles. The Amazon listing adds 16-gauge steel tubing with a multilayer powder coat and 35 inches of jumping space with the lay-flat skirt mat; JumpSport’s comparison page gives a 35-inch skirt mat or a 38-inch padded petal mat. JumpSport’s store priced it from $409 (black, skirt mat) to $459 (padded petal mat) on 14 December 2026, and a handlebar bundle at $508 to $548. On Amazon the same day, the matte black listing showed $299.99 and two other colour listings $348.49, well below the store. JumpSport’s home-use warranty covers the frame and legs for life, the mat and cords for four years and everything else for one year. One small inconsistency: the product page says "users under 6 ft", while JumpSport’s comparison chart says "bouncers of any height"; if you are over 6 ft, JumpSport’s own product FAQ points taller users who want more room toward the 44-inch PRO.',
+        'The 39-inch PRO is the model JumpSport labels "Most Popular" on its store, and the Amazon listing sells it as the Model 350 PRO. JumpSport lists 36 EnduroLast 4-knot elastic cords that start firm and adjust to extra firm, patented arched legs, a 300 lb weight capacity, and cords tested to more than 1.6 million bounce cycles. The Amazon listing adds 16-gauge steel tubing with a multilayer powder coat and 35 inches of jumping space with the lay-flat skirt mat; JumpSport’s comparison page gives a 35-inch skirt mat or a 38-inch padded petal mat. JumpSport’s store priced it from $409 (black, skirt mat) to $459 (padded petal mat) on 14 December 2026, and a handlebar bundle at $508 to $548. On Amazon the same day, the matte black listing showed $299.99 and two other colour listings $348.49, well below the store. JumpSport’s home-use warranty covers the frame and legs for life, the mat and cords for four years and everything else for one year. One small inconsistency: the product page says "users under 6 ft", while JumpSport’s comparison chart says "bouncers of any height"; JumpSport’s own product FAQ suggests the 44-inch PRO for anyone who wants more room for larger movements, and its 44-inch PRO page recommends that model for any height.',
     },
     {
       id: 'jumpsport-39-essential',
@@ -244,7 +244,8 @@ export default {
               <th class="${th}">Mat</th>
             </tr></thead>
             <tbody>
-              <tr><td class="${td}">220, 230, 250</td><td class="${td}">39" ESSENTIAL (230 is sold on Amazon as a 3-piece frame)</td><td class="${td}">Skirt (220, 230); 250 listed with padded petal or skirt</td></tr>
+              <tr><td class="${td}">220, 230</td><td class="${td}">39" ESSENTIAL (230 is sold on Amazon as a 3-piece frame)</td><td class="${td}">Skirt</td></tr>
+              <tr><td class="${td}">250</td><td class="${td}">39" ESSENTIAL</td><td class="${td}">Padded petal (per JumpSport’s mat listing)</td></tr>
               <tr><td class="${td}">350</td><td class="${td}">39" PREMIUM, solid frame</td><td class="${td}">Skirt</td></tr>
               <tr><td class="${td}">350f</td><td class="${td}">39" PREMIUM, half-folding frame</td><td class="${td}">Skirt</td></tr>
               <tr><td class="${td}">350i</td><td class="${td}">39" PREMIUM sold on Amazon with a bolt-on handlebar</td><td class="${td}">Skirt</td></tr>
@@ -256,8 +257,8 @@ export default {
             </tbody>
           </table></div>
           <p>
-            <strong>The practical upshot:</strong> a number ending in 0 usually means the skirt mat and one ending
-            in 70 the padded petal mat; an "f" means the frame folds in half; and "PRO" after the number means the
+            <strong>The practical upshot:</strong> on PREMIUM and PRO models, a number ending in 50 means the skirt
+            mat and one ending in 70 the padded petal mat; an "f" means the frame folds in half; and "PRO" after the number means the
             36-cord, firm-to-extra-firm version. The one that catches people out is the plain "350": it is a
             PREMIUM with 30 cords and a 275 lb rating, not the 300 lb 350 PRO. Check for the word PRO, and the
             weight figure, in the listing title.
@@ -266,7 +267,7 @@ export default {
             <strong>Skirt or padded petal?</strong> JumpSport describes the skirt mat as a lay-flat fabric skirt
             over the cords that gives the largest jumping area, and the padded petal mat as extra padding over the
             cords that suits people who kneel, lie or put their hands on the mat. The petal adds about three inches
-            to the stated mat diameter on each model and $40 to $50 to the price.
+            to the stated mat diameter and $20 to $50 to the price, depending on the model.
           </p>`,
     },
     {
@@ -385,8 +386,7 @@ export default {
           <p>
             <strong>Where to buy.</strong> On a like-for-like basis Amazon was cheaper for the 39-inch models,
             dramatically so for the black 350 PRO, and JumpSport was cheaper for the 44-inch PRO if you accept the
-            3-piece frame. JumpSport’s store has the full colour and mat range and bundles; Amazon may get it to you
-            faster and has its own return process. The warranty comes from JumpSport either way, so keep your
+            3-piece frame. JumpSport’s store has the full colour and mat range and bundles; Amazon has its own return process. The warranty comes from JumpSport either way, so keep your
             receipt. Prices for rebounders like these move often; the
             <a href="/best-folding-rebounders/" ${L}>best folding rebounders</a> and
             <a href="/best-rebounders-for-seniors/" ${L}>best rebounders for seniors</a> pages track other brands
@@ -462,8 +462,8 @@ export default {
             All other components are covered for one year on every model, and JumpSport says the warranty covers
             defects in materials and workmanship under normal use. Cords that slowly lose tension through use are
             normal wear, so do not expect a warranty claim for a bounce that has simply softened over time.
-            Register your purchase and keep the receipt, whether you bought direct or on Amazon. JumpSport’s
-            contact page lists a phone line (888-567-5867) and orders@jumpsport.com for order questions.
+            Keep the receipt, whether you bought direct or on Amazon. JumpSport’s site lists a phone number
+            (888-567-5867) and orders@jumpsport.com.
           </p>`,
     },
     {
@@ -490,8 +490,8 @@ export default {
           <p>
             <strong>What this means if you want a folding JumpSport.</strong> The 39-inch PREMIUM is still sold as
             the folding 350f, and the 44-inch PRO as the folding 550f, under the same model names as recalled units.
-            JumpSport’s current 350f and 550f pages say they ship with cords mostly pre-installed and hand-screw
-            bolts; we could not confirm how, or whether, the current hinge differs from the pre-2018 one. So: read
+            JumpSport’s current product pages say its foldable frames ship with the cords mostly pre-installed and
+            hand-screw bolts; we could not confirm how, or whether, the current hinge differs from the pre-2018 one. So: read
             the current folding instructions before the first fold, keep your face and hands out of the frame’s
             path, and if you are buying a used folding JumpSport, check the leg label and treat anything made before
             November 2018 as covered by the recall. If you rarely need to move it, the solid-frame versions avoid
@@ -513,12 +513,13 @@ export default {
             For most home buyers, JumpSport is the brand to beat, for reasons that are on paper rather than matters
             of taste: published cord counts and weight ratings for every model, cords you can tighten as they wear,
             a lifetime frame warranty, every part sold by the maker, and a clear upgrade path from 39 to 48 inches.
-            It is a family-owned US company that has made trampolines since 1996, according to its own history page.
+            It describes itself as a family-owned business in the trampoline industry since 1996, when its co-founder
+            invented a backyard trampoline safety enclosure, according to its own history page.
           </p>
           <p>
             <strong>Where other brands beat it.</strong> If you want the softest, deepest bungee bounce with the
             strength matched to your body weight, bellicon is the premium alternative. If you want a bungee
-            rebounder for well under $300 in a 48-inch size, Leaps &amp; Rebounds is cheaper. If you need a handle
+            rebounder for less, including a 48-inch size, Leaps &amp; Rebounds costs less. If you need a handle
             and a high weight rating for under $150, the spring and budget-bungee brands are cheaper still, with
             shorter warranties. Our <a href="/best-rebounders/" ${L}>best rebounders</a> roundup sets JumpSport
             against each of them, and the
