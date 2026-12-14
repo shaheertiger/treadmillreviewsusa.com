@@ -354,6 +354,63 @@ export default {
           </p>`,
     },
     {
+      id: 'by-incline',
+      heading: 'Calories Burned by Incline Level, 0% to 15%',
+      navLabel: 'Calories by incline level',
+      html: `          <p>
+            The main table shows three incline settings. This one fills in the rest, at four
+            walking speeds, for a 160 lb walker over 30 minutes, using the ACSM walking equation
+            written out above. For another weight, multiply by your weight and divide by 160.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline, 160 lb, 30 min</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">2.5 mph</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">3.0 mph</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">3.5 mph</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">4.0 mph</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~106</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~120</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~134</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~147</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~118</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~135</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~151</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~167</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~131</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~150</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~169</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~187</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~143</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~165</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~186</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~207</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~156</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~180</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~204</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~227</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~168</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~195</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~221</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~247</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~181</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~210</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~239</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~267</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~206</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~240</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~274</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~307</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~231</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~270</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~309</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~347</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~256</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~300</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~344</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~388</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~293</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~345</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~396</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">~448</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>The rule of thumb hiding in the table.</strong> In the walking equation, each
+            extra 1% of grade adds 1.8 × speed × 0.01 to oxygen uptake. At 3.0 mph that is 1.8 ×
+            80.4 × 0.01 = 1.45 mL/kg/min, or 0.41 MET, which for a 160 lb person over 30 minutes is
+            0.41 × 72.6 × 0.5 = about 15 calories. The step scales with speed: about 12.5 calories
+            per 1% per half hour at 2.5 mph, 17.5 at 3.5 mph and 20 at 4.0 mph — roughly 5 calories
+            per 1% for every mph of belt speed, at 160 lb.
+          </p>
+          <p>
+            Read across the rows and the case for incline is plain. Going from 3.0 to 4.0 mph on the
+            flat adds about 27 calories per half hour (120 to 147); keeping 3.0 mph and raising the
+            deck from 0% to 2% adds 30. By the equation, 3.5 mph at 15% (about 396) out-burns a 5
+            mph run on the flat (about 314 at the same weight).
+          </p>
+          <p>
+            <strong>Running on an incline</strong> uses the running equation, where the vertical
+            term is 0.9 rather than 1.8 × speed × grade. At 6.0 mph, each 1% adds 0.9 × 160.8 × 0.01
+            = 1.45 mL/kg/min — the same 15 calories per half hour at 160 lb as a 1% step when
+            walking at 3 mph. So a 6 mph run at 2% comes to about 370 + 30 = 400 calories. The
+            Compendium of Physical Activities lists "Running uphill, 6.0 mph, 5% incline" at 13.3
+            METs; the equation gives 12.26 METs for the same setting, so the two sources are close
+            but not identical. All of these figures assume your hands are off the rails.
+          </p>`,
+    },
+    {
       id: 'handrails',
       heading: 'Why Holding the Rails Reduces It',
       html: `          <p>
