@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-11-06',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   socialProof: '1.9k',
   h1: ['The Best', 'Auto Incline Treadmills'],
   standfirst:
@@ -77,7 +77,7 @@ export default {
             Each card gives the figures stated by the Amazon listing or the maker, the price Amazon
             showed on 6 November 2026 and who the treadmill suits. Four are full-size treadmills with
             a console and handrails; two are compact machines, one a folding treadmill that arrives
-            assembled and one a walking pad.
+            assembled and one a walking pad. If you want a pad that tilts on its own while you walk, see our <a href="/best-auto-incline-walking-pads/">best auto incline walking pads</a>, all of which change grade from a remote or app.
           </p>
           <p>
             Every one has a motor that raises the deck while you are on it. That rules out the many
@@ -138,7 +138,7 @@ export default {
           </p>
           <p>
             <strong>For steep hiking-style walking</strong>, 15% begins to feel limiting. The THERUN's
-            20% gives more room, and beyond that you are in <a href="/incline-trainer-vs-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline trainer</a> territory.
+            20% gives more room, and beyond that you are in <a href="/incline-trainer-vs-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline trainer</a> territory. For powered machines that stop at a quarter grade, see our picks for the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25 percent incline treadmills</a>.
           </p>
           <p>
             <strong>For running</strong>, a few percent is enough most of the time. A 1% grade is
@@ -478,6 +478,12 @@ export default {
   ],
   relatedHeading: 'Related Incline Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Auto Incline Walking Pads',
+      blurb: 'The MERACH W50 TrekPad is the best auto incline walking pad: a motorized 12% incline, 400 lb rating, $299.99 on 14 Dec 2026.',
+      url: '/best-auto-incline-walking-pads/',
+    },
     {
       kicker: 'Picks',
       title: 'Best Incline Treadmills Without Subscription',

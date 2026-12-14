@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-12',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   h1: ['ProForm Treadmill Display Not Working:', 'Blank, Dim, Wrong or Frozen Console Fixes'],
   standfirst:
     'Most ProForm displays that "won\'t work" are not broken. Older consoles such as the 485 PI run on three AA batteries, newer ones stay dark until the safety key is in and the frame switch is reset, and touchscreens freeze until they are factory reset. Here is the order to check, taken from ProForm\'s own manuals, and the point where it really is a part.',
@@ -60,7 +60,7 @@ export default {
           <p>
             This page goes deeper on the console than our main
             <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm treadmill troubleshooting</a>
-            guide, which covers every other ProForm fault, from the belt to the incline.
+            guide, which covers every other ProForm fault, from the belt to the incline. If the screen works but the motor only hums, our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm that hums but won’t move</a> is the one to read.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

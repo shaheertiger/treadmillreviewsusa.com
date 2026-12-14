@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-13',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   socialProof: '1.1k',
   h1: ['Best 15% Incline', 'Walking Pads'],
   standfirst:
@@ -84,7 +84,7 @@ export default {
             The prices run from $129.99 to $329.99, and the split is mostly about how the incline moves. The four
             powered pads cost $169.99 to $329.99; the three manual pads cost $129.99 to $197.99. If you only ever walk
             at one grade, the manual pads save money. If you want to climb for five minutes and drop back to flat
-            without stepping off, pay for a motor.
+            without stepping off, pay for a motor. If you want a pad that tilts on its own while you walk, see our <a href="/best-auto-incline-walking-pads/">best auto incline walking pads</a>, all of which change grade from a remote or app.
           </p>`,
     },
     {
@@ -228,7 +228,7 @@ export default {
             incline</a> on walking pad". Degrees and percent are easy to mix up, and the table shows why it matters. A
             12-degree slope is a grade of about 21%, which none of the 15% pads reach. The only pad here that goes
             past it is the LONTEK 32%, whose top setting is about 17.7 degrees by calculation; LONTEK's listing says
-            "roughly 17 degrees", with the deck raised about 15 inches at the front.
+            "roughly 17 degrees", with the deck raised about 15 inches at the front. If you want a full treadmill rather than a pad at that kind of grade, see our picks for the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25 percent incline treadmills</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -653,6 +653,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Auto Incline Walking Pads',
+      blurb: 'The MERACH W50 TrekPad is the best auto incline walking pad: a motorized 12% incline, 400 lb rating, $299.99 on 14 Dec 2026.',
+      url: '/best-auto-incline-walking-pads/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Walking Pads With Incline',

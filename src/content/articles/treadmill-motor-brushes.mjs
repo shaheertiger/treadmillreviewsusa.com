@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-14',
   socialProof: '1.3k',
   h1: ['Treadmill', 'Motor Brushes'],
   standfirst:
@@ -47,7 +47,7 @@ export default {
             Brushes are not the first suspect for most power problems. Friction from a dry deck or
             an over-tight belt causes the same symptoms far more often, so check lubrication and
             tension before ordering parts. And if the commutator under the brushes is grooved,
-            burnt or pitted, new brushes will not fix the motor; that is a motor-shop job.
+            burnt or pitted, new brushes will not fix the motor; that is a motor-shop job. On a ProForm, our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">treadmill that hums but won’t move</a> puts brushes in context with the other causes.
           </p>`,
     },
     {

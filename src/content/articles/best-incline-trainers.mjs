@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-11-06',
-  modified: '2026-12-12',
+  modified: '2026-12-14',
   socialProof: '1.8k',
   h1: ['The Best', 'Incline Trainers'],
   standfirst:
@@ -81,7 +81,7 @@ export default {
             Each card gives the figures stated by the Amazon listing or the maker, the price we saw and
             who the machine suits. The commercial incline trainers from TRUE and Freemotion are sold
             through dealers or direct, not on Amazon, so two of the five cards are the nearest Amazon
-            alternatives to them, and each says plainly what it gives up.
+            alternatives to them, and each says plainly what it gives up. If you want a steep climb on a regular treadmill frame, see our <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a> guide.
           </p>
           <p>
             The list is short for a reason. Very few treadmills sold for home use reach 30%, and fewer
@@ -132,7 +132,7 @@ export default {
             30% is closer to a steep mountain path and 40% is steeper than most hiking trails. Steep
             walking raises your heart rate and works the calves, hamstrings and glutes hard at a low
             speed, which is why incline trainers appeal to hikers preparing for a trip and to people who
-            want hard cardio without running.
+            want hard cardio without running. For the machines built to reach the top of that range, see our guide to the <a href="/best-40-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 40% incline treadmills</a>.
           </p>
           <p>
             <strong>A decline.</strong> Most incline trainers also tilt downwards, typically to -3% or

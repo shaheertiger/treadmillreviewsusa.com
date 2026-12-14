@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-11-21',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   socialProof: '1.2k',
   h1: ['Best Folding Treadmills With Incline', 'Real Treadmills That Climb, Then Fold Away'],
   standfirst:
@@ -271,7 +271,7 @@ export default {
             sits on the part of the machine you lift when you fold it. That is why the steepest home
             machines, <a href="/incline-trainer-vs-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline trainers</a> that reach 30% or 40%, are almost all non-folding, and why the
             folding treadmills that climb highest tend to be either heavy-framed brand machines that
-            stop at 12% or lighter Amazon-brand machines that reach 15% to 18% on a shorter deck.
+            stop at 12% or lighter Amazon-brand machines that reach 15% to 18% on a shorter deck. Folding machines that list a 25% top setting are compared in our guide to the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a>.
           </p>
           <p>
             In practice that gives you three choices. A brand machine with a 12% ceiling and a

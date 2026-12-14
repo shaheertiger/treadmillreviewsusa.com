@@ -9,7 +9,7 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-06',
   socialProof: '2.4k',
   h1: ['How to Tighten', 'a Treadmill Belt'],
@@ -102,7 +102,7 @@ export default {
             no longer reliably drag the belt across the deck under load. It feels exactly like
             slack. Tightening does make the symptom go away, because a tighter belt gives the
             roller more grip, but it does so by adding a tension load on top of a friction load,
-            and the motor and controller board pay for both from then on.
+            and the motor and controller board pay for both from then on. On a ProForm, that strain can show up as a hum with no movement; see our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm humming but won’t move</a>.
           </p>
           <p>
             So the first check is not a bolt. Unplug the machine, lift the belt edge at the middle
@@ -659,5 +659,5 @@ export default {
             <a href="/how-to-center-treadmill-belt/" class="text-[#5AA9FF] font-bold no-underline">Our centring guide</a>
             covers what to do if it will not stay put.`,
   ],
-  modified: '2026-12-08',
+  modified: '2026-12-14',
 };

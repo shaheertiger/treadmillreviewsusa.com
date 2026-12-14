@@ -7,9 +7,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-06',
-  modified: '2026-12-09',
+  modified: '2026-12-14',
   socialProof: '1.4k',
   h1: ['Incline Trainer vs', 'Treadmill'],
   standfirst:
@@ -71,7 +71,7 @@ export default {
             grade is a little under 22 degrees, which is very steep for walking: comparable to the
             steeper sections of a mountain trail, and far steeper than anything on a typical road. Our
             <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">incline percent vs degrees guide</a>
-            has the full conversion if you want to compare against a trail you know.
+            has the full conversion if you want to compare against a trail you know. To compare the machines that climb that far, see our roundup of the <a href="/best-40-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 40% incline treadmills</a>.
           </p>`,
     },
     {

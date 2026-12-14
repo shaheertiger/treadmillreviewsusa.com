@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Aviron Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-20',
-  modified: '2026-11-28',
+  modified: '2026-12-14',
   socialProof: '1.6k',
   h1: ['Aviron Treadmill:', 'Justice, Podium and Summit Reviewed'],
   standfirst:
@@ -302,7 +302,7 @@ export default {
             destinations, leaderboards, teams, monthly challenges and levels. Aviron's games are
             built so that your speed and incline drive what happens on screen, and Garage Gym
             Reviews' Podium reviewer describes them as genuinely different from watching something
-            while you run. Some workouts change the incline for you, according to the same review.
+            while you run. Some workouts change the incline for you, according to the same review. For the machines that list 40% or more, see our <a href="/best-40-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 40% incline treadmills</a> guide. If a steep grade matters more than the screen, compare our <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a> list.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Without the membership</h3>
           <p>

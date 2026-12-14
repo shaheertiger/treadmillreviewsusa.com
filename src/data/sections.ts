@@ -400,6 +400,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads-with-incline/',
           },
           {
+            title: 'Best Auto Incline Walking Pads (2026): 6 Picks From 12% to 15%',
+            description:
+              'The MERACH W50 TrekPad is the best auto incline walking pad: a motorized 12% incline, 400 lb rating, $299.99 on 14 Dec 2026. Six powered pads from $195.99.',
+            badge: 'Roundup',
+            url: '/best-auto-incline-walking-pads/',
+          },
+          {
             title: 'Best 15% Incline Walking Pads (2026): 7 Picks From $130 to $330',
             description:
               'The Trisomy 15% auto-incline pad with handle bar is our top pick: 12 levels, 450 lb, $249.99 on 13 Dec 2026. Seven 15%-plus pads compared.',
@@ -501,6 +508,20 @@ export const SECTIONS: Section[] = [
               'Steep-incline trainers for hill and trail-style training, from 12% to 40% grade.',
             badge: 'Incline',
             url: '/best-incline-treadmills/',
+          },
+          {
+            title: 'Best 40% Incline Treadmills (2026): 6 Picks From $230 to $3,000',
+            description:
+              'A 40% incline is 21.8 degrees. On 14 Dec 2026 Amazon listed 40% manual-incline treadmills from $229.99 and powered 45% and 50% trainers at $2,199.99 and up.',
+            badge: 'Roundup',
+            url: '/best-40-percent-incline-treadmills/',
+          },
+          {
+            title: 'Best 25 Percent Incline Treadmills (2026): 7 Picks From $190',
+            description:
+              'The Vitalwalk Apollo 11 Ultimate+ climbs to 25% on a 49 x 18 in. belt for $829.97; the TREAFLOW does 25% for $439.99 (Amazon, 14 Dec 2026). 25% is 14 degrees.',
+            badge: 'Roundup',
+            url: '/best-25-percent-incline-treadmills/',
           },
           {
             title: 'Best Heavy Duty Incline Treadmills (2026): 7 Picks, 330-500 lb',
@@ -1736,6 +1757,13 @@ export const SECTIONS: Section[] = [
             url: '/nordictrack/',
           },
           {
+            title: 'JumpSport Rebounder Reviews (2026): 6 Models, Prices, Limits',
+            description:
+              'JumpSport sells 6 rebounders from $279 to $649 at its store. The 39-inch PRO (300 lb, 36 adjustable cords) suits most people; the 48-inch PRO holds 425 lb.',
+            badge: 'Review',
+            url: '/jumpsport-rebounders/',
+          },
+          {
             title: 'Goplus Treadmill Reviews (2026): 13 Models, Is It a Good Brand?',
             description:
               'Goplus sold 13 treadmills on Amazon on 13 Dec 2026, from $119.99 to $659.99: SuperFit 2-in-1 pads, a 300 lb senior model and 15% incline folders.',
@@ -2897,6 +2925,13 @@ export const SECTIONS: Section[] = [
             url: '/walking-pad-vs-treadmill/',
           },
           {
+            title: 'Mini Trampoline vs Rebounder: Same Thing? 6 Real Differences',
+            description:
+              'A mini trampoline and a rebounder are usually the same adult fitness product. The real split is kids’ 36-inch trampolines (to 132 lb) vs 39-48 in. rebounders.',
+            badge: 'Comparison',
+            url: '/mini-trampoline-vs-rebounder/',
+          },
+          {
             title: 'Resistance Band Bar vs Curl Bar: Cost, Max Load, Which to Buy',
             description:
               'A band bar kit costs $55 to $230 and packs into a bag; an EZ curl bar with 35 to 75 lb of plates costs about $99 to $141 and loads in exact 5 lb steps.',
@@ -3887,6 +3922,13 @@ export const SECTIONS: Section[] = [
               'Resetting the console, iFIT screens that freeze, belt and incline faults, and what to have ready for support.',
             badge: 'ProForm',
             url: '/proform-treadmill-troubleshooting/',
+          },
+          {
+            title: 'ProForm Treadmill Humming but Won\'t Move: 7 Causes and Fixes',
+            description:
+              'A ProForm that hums but won\'t move is usually 1 of 7 things: the key, a jam, an over-tight belt, the drive belt, the incline motor, the controller or the motor.',
+            badge: 'Fix guide',
+            url: '/proform-treadmill-humming-but-wont-move/',
           },
           {
             title: 'ProForm Treadmill Won\'t Turn On: Safety Key, Breaker, Outlet',

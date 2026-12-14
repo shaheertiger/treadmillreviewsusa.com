@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-10',
-  modified: '2026-12-10',
+  modified: '2026-12-14',
   socialProof: '1.1k',
   h1: ['Spring vs Bungee Rebounders', 'Which Suspension Fits You'],
   standfirst:
@@ -218,7 +218,7 @@ export default {
             time, because cords are expected to be replaced on a schedule, while quality springs are
             usually replaced only when one breaks or stretches. And the joint-impact row is a draw:
             both sides make claims, neither shows a measurement comparing the two designs, and the
-            figures quoted come with no study attached.
+            figures quoted come with no study attached. Shoppers often ask whether a mini trampoline is different; our guide to <a href="/mini-trampoline-vs-rebounder/">mini trampoline vs rebounder</a> explains what actually separates kids' models from adult rebounders.
           </p>`,
     },
     {
@@ -686,6 +686,12 @@ export default {
   ],
   relatedHeading: 'Related Rebounder Guides',
   related: [
+    {
+      kicker: 'Compare',
+      title: 'Mini Trampoline vs Rebounder: Same Thing?',
+      blurb: 'A mini trampoline and a rebounder are usually the same adult fitness product.',
+      url: '/mini-trampoline-vs-rebounder/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Rebounders',

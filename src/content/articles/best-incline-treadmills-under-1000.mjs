@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-01',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   socialProof: '1.2k',
   h1: ['Best Incline Treadmills', 'Under $1000'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
             <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium">best incline treadmills</a>
             covers machines at every price, and the
             <a href="/best-treadmill-under-1000-reviews/" class="text-[#0F62FE] font-medium">best treadmills under $1,000</a>
-            guide covers this budget without the incline filter.
+            guide covers this budget without the incline filter. If you want the steepest listings in this price range, see our <a href="/best-40-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 40% incline treadmills</a> guide.
           </p>`,
     },
     {
@@ -234,7 +234,7 @@ export default {
             height if the treadmill will stand in a basement, and remember that the step-on height of the deck
             already adds 7 to 8 inches before any incline: Horizon gives 7 1/8 inches for the T101 and 7 1/4
             inches for the T202. For machines that go far beyond 20%, see
-            <a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium">treadmills with the highest incline</a>.
+            <a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium">treadmills with the highest incline</a>. Our roundup of the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a> narrows that down to machines with a 25% top setting.
           </p>`,
     },
     {

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-09',
-  modified: '2026-12-12',
+  modified: '2026-12-14',
   socialProof: '1.2k',
   h1: ['Best 30% Incline', 'Treadmills'],
   standfirst:
@@ -88,7 +88,7 @@ export default {
             Only the FreeMotion reaches 30% under power. The two 32% machines get there by propping the deck on fixed
             supports you set by hand, and the three 25% machines stop five points short. That is the honest shape of
             this market on Amazon: anyone searching for "treadmills with 30% incline" is choosing between paying for an
-            incline trainer, accepting a manual setting, or settling for 25%.
+            incline trainer, accepting a manual setting, or settling for 25%. If you want a motor to do the climbing, our guide to the <a href="/best-25-percent-incline-treadmills/">best 25 percent incline treadmills</a> compares seven 20% to 32% machines by price and listed specs. For the machines that list 40% or more, with specs and prices compared, see our guide to the <a href="/best-40-percent-incline-treadmills/">best 40% incline treadmills</a>.
           </p>`,
     },
     {
@@ -360,7 +360,7 @@ export default {
             bullets say up to 20%, so we left it out. Yesoul's
             <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">T5 Plus</a>, a 30% folding
             treadmill sold through Yesoul's own store rather than Amazon, would belong on this list, but Yesoul's store
-            blocked our check on 9 December 2026, so we have not repeated its price here.
+            blocked our check on 9 December 2026, so we have not repeated its price here. If you want a pad that tilts on its own, see our <a href="/best-auto-incline-walking-pads/" class="text-[#0F62FE] font-medium">auto incline walking pads</a> guide.
           </p>`,
     },
     {
@@ -574,6 +574,18 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best 40% Incline Treadmills',
+      blurb: 'A 40% incline is 21.8 degrees.',
+      url: '/best-40-percent-incline-treadmills/',
+    },
+    {
+      kicker: 'Picks',
+      title: 'Best 25 Percent Incline Treadmills',
+      blurb: 'The Vitalwalk Apollo 11 Ultimate+ climbs to 25% on a 49 x 18 in.',
+      url: '/best-25-percent-incline-treadmills/',
+    },
     {
       kicker: 'Picks',
       title: 'Best Heavy Duty Incline Treadmills',

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-07',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   h1: ['How to Reset a', 'ProForm Treadmill'],
   standfirst:
     'On a current ProForm, the "reset button" is the power switch on the frame beside the power cord: it has an off position and a reset position, and it pops out when it trips. Wait five minutes, press it back in, and most dead machines come back. Here is every ProForm reset the manuals actually describe, in the order to try them.',
@@ -70,7 +70,7 @@ export default {
       html: `          <p>
             "Reset" means four different things on a ProForm, and they fix different problems. Doing
             the wrong one wastes time; doing the biggest one first (a factory reset) can cost you your
-            saved settings for no reason. Work down this table from the top. If the real problem is a belt that will not go faster, our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a> is the better starting point.
+            saved settings for no reason. Work down this table from the top. If the real problem is a belt that will not go faster, our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a> is the better starting point. If the motor hums but the belt never turns, go to our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm humming but won’t move</a> instead.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

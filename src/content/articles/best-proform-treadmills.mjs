@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-14',
   socialProof: '1.9k',
   h1: ['Best ProForm Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -171,7 +171,7 @@ export default {
       html: `          <p>
             We have not tested these treadmills. The ranking is built from ProForm's published
             specifications and warranty terms, independent review coverage and, where one existed,
-            a US retailer listing, all checked on 13 October 2026. For this week’s prices, our <a href="/proform-black-friday-deals/" class="text-[#0F62FE] font-medium">ProForm Black Friday deals</a> page lists every model on Amazon, from $479 for the Carbon TL.
+            a US retailer listing, all checked on 13 October 2026. For this week’s prices, our <a href="/proform-black-friday-deals/" class="text-[#0F62FE] font-medium">ProForm Black Friday deals</a> page lists every model on Amazon, from $479 for the Carbon TL. If an older ProForm hums without moving, see our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm treadmill humming but won’t move</a>.
           </p>
           <p>
             We started by confirming what ProForm actually sells. Its US treadmill category listed

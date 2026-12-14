@@ -6,9 +6,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-14',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   socialProof: '1.9k',
   h1: ['The Treadmill With the Highest Incline', 'Every Grade From 40% Down to 15%'],
   standfirst:
@@ -201,7 +201,7 @@ export default {
             first two picks are the steepest machines Amazon lists. The table gives each in one line; the
             cards below carry the specifications and the caveats. Our guide to
             <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">treadmill incline percent vs degrees</a>
-            has the full conversion chart.
+            has the full conversion chart. If you want a motor to do the climbing, our guide to the <a href="/best-25-percent-incline-treadmills/">best 25 percent incline treadmills</a> compares seven 20% to 32% machines by price and listed specs. For the machines that list 40% or more, with specs and prices compared, see our guide to the <a href="/best-40-percent-incline-treadmills/">best 40% incline treadmills</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead><tr>
@@ -528,6 +528,12 @@ export default {
   ],
   relatedHeading: 'Related Incline Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best 25 Percent Incline Treadmills',
+      blurb: 'The Vitalwalk Apollo 11 Ultimate+ climbs to 25% on a 49 x 18 in.',
+      url: '/best-25-percent-incline-treadmills/',
+    },
     {
       kicker: 'Picks',
       title: 'Best 30% Incline Treadmills',

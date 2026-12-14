@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-11-23',
-  modified: '2026-12-04',
+  modified: '2026-12-14',
   socialProof: '1.1k',
   h1: ['Treadmill Humming Noise:', 'Normal Hum or a Failing Motor?'],
   standfirst:
@@ -91,7 +91,7 @@ export default {
             Put together, a healthy treadmill makes an even hum that rises smoothly with speed and stays steady while you
             walk or run at a constant pace. It is worth listening to your machine deliberately once while it is working
             well: run it empty at a few speeds, then walk on it, and note what you hear. That baseline is what you compare
-            against later.
+            against later. On a ProForm, our guide to a <a href="/proform-treadmill-humming-but-wont-move/">ProForm treadmill humming but won't move</a> walks through the key, power switch and belt-tension checks from ProForm's own manuals.
           </p>
           <p>
             One more point on motor types. If your treadmill uses an AC motor, which is more common on commercial and some
@@ -433,6 +433,12 @@ export default {
   ],
   relatedHeading: 'Related Noise and Fault Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'ProForm Treadmill Humming but Won\'t Move: 7 Causes and Fixes',
+      blurb: 'A ProForm that hums but won\'t move is usually 1 of 7 things: the key, a jam, an over-tight belt, the drive belt, the incline motor, the…',
+      url: '/proform-treadmill-humming-but-wont-move/',
+    },
     {
       kicker: 'Fault',
       title: 'Treadmill Turns On but Belt Will Not Move',

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-11',
-  modified: '2026-12-12',
+  modified: '2026-12-14',
   socialProof: '1.1k',
   h1: ['Vitalwalk Walking Pad:', 'Every Model and Its Listed Specs'],
   standfirst:
@@ -311,7 +311,7 @@ export default {
           <p>
             In short: for most walkers, the 18-inch 20% pad. For a small room or a lighter walker, the grey 15%
             compact pad, or the black one if you want speakers and the lowest price. For jogging, the Apollo 11
-            Pro. For a treadmill that stores upright in a small home, the Apollo 11 Ultimate.
+            Pro. For a treadmill that stores upright in a small home, the Apollo 11 Ultimate. To see how the Apollo models compare with other brands at the same grade, read our guide to the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a>.
           </p>`,
     },
     {

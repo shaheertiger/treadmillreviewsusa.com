@@ -70,9 +70,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-07',
-  modified: '2026-12-09',
+  modified: '2026-12-14',
   h1: ['Treadmill Incline Chart', '0 to 40% in Degrees, Inches and Feet'],
   standfirst:
     'Every whole-number treadmill grade from 0% to 40%, converted to degrees, to inches of deck rise and to feet climbed per mile. 10% is 5.7 degrees, 15% is 8.5 degrees and 40% is 21.8 degrees, and a 60-inch belt at 15% lifts its front about 9 inches.',
@@ -275,7 +275,7 @@ export default {
             or app gives the climb and the distance along the trail instead, the error from treating
             trail distance as horizontal distance is under 1% of the answer at grades like these, so
             the simple division is fine. To turn a hill you know by its angle into a setting, use tan:
-            a 10-degree slope is tan 10&deg; &times; 100 = 17.6%, beyond most home treadmills.
+            a 10-degree slope is tan 10&deg; &times; 100 = 17.6%, beyond most home treadmills. Our guide to the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a> lists the machines that do go that steep.
           </p>`,
     },
     {

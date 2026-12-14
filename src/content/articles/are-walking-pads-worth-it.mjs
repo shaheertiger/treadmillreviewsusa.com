@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-09',
-  modified: '2026-12-07',
+  modified: '2026-12-14',
   socialProof: '2.1k',
   h1: ['Are Walking Pads', 'Worth It?'],
   standfirst:
@@ -145,7 +145,7 @@ export default {
             Slow, flat walking is easy by design. People who want to feel they have trained —
             breathing hard, sweating, working uphill — find a flat pad unsatisfying. Most pads have
             no incline, and those that do offer only a few percent. For that buyer a walking
-            treadmill with real incline is the better purchase, even at a higher price.
+            treadmill with real incline is the better purchase, even at a higher price. If you would still rather keep the small footprint of a pad, our guide to the <a href="/best-auto-incline-walking-pads/" class="text-[#0F62FE] font-medium">best auto incline walking pads</a> compares the models that raise the deck under power.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">People without a desk setup</h3>
           <p>

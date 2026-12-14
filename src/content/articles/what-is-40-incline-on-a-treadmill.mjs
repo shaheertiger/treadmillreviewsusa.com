@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-08',
-  modified: '2026-12-09',
+  modified: '2026-12-14',
   socialProof: '1.1k',
   h1: ['What Is 40% Incline', 'on a Treadmill?'],
   standfirst:
@@ -103,7 +103,7 @@ export default {
             So 40% is not just "a bit steeper" than the 15% on an ordinary home treadmill. The angle
             is about 2.6 times bigger, and every minute at the same speed delivers about 2.5 times
             as much vertical. That is why the machines that go there are built and sold as climbing
-            machines rather than running treadmills.
+            machines rather than running treadmills. For the machines that list 40% or more, with specs and prices compared, see our guide to the <a href="/best-40-percent-incline-treadmills/">best 40% incline treadmills</a>.
           </p>
           <p>
             One caution: the incline figure is the maker's calibration or label, not a live
@@ -354,7 +354,7 @@ export default {
           <p>
             Practical rule: if you are moving up from 12% or 15%, the step to 40% is not one step.
             Work through 20%, 25% and 30% over several weeks at speeds that keep you hands-free,
-            and expect the speed you can hold at 40% to be roughly half of what you walk at 12%.
+            and expect the speed you can hold at 40% to be roughly half of what you walk at 12%. If you want a machine for that 25% stage, see our guide to the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a>.
           </p>`,
     },
     {
@@ -632,6 +632,12 @@ export default {
   ],
   relatedHeading: 'Related Incline Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best 40% Incline Treadmills',
+      blurb: 'A 40% incline is 21.8 degrees.',
+      url: '/best-40-percent-incline-treadmills/',
+    },
     {
       kicker: 'Picks',
       title: 'Best 30% Incline Treadmills',

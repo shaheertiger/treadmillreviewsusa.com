@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-18',
-  modified: '2026-12-12',
+  modified: '2026-12-14',
   socialProof: '2.4k',
   h1: ['What Is the Best', 'Walking Pad?'],
   standfirst:
@@ -171,7 +171,7 @@ export default {
             listings need reading carefully: levels are not the same as percent, percent is not the
             same as degrees, and one maker's description of our heavy-duty pick uses both. Our roundup of
             <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">walking pads with incline</a>
-            covers powered, fixed and manual designs in depth.
+            covers powered, fixed and manual designs in depth. If you only want a pad with a motorized incline, our shortlist of the <a href="/best-auto-incline-walking-pads/" class="text-[#0F62FE] font-medium">best auto incline walking pads</a> narrows the field to those.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A 2-in-1 pad</h3>
           <p>

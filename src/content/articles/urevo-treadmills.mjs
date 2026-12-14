@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-20',
-  modified: '2026-12-07',
+  modified: '2026-12-14',
   socialProof: '1.3k',
   h1: ['UREVO Treadmills:', 'A Buyer’s Guide to the Range'],
   standfirst:
@@ -241,7 +241,7 @@ export default {
             should be most careful: several UREVO pads advertise 350 or 400 lb limits that their own manuals
             or Amazon listings put at 242 to 300 lb. Our
             <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium">best walking pads</a>
-            roundup shows how three of these pads compare with WalkingPad and MERACH. <a href="/funmily-treadmills/" class="text-[#0F62FE] font-medium">FUNMILY</a> has the same habit, with one pad listed at 300, 350 or 400 lb depending on the page.
+            roundup shows how three of these pads compare with WalkingPad and MERACH. <a href="/funmily-treadmills/" class="text-[#0F62FE] font-medium">FUNMILY</a> has the same habit, with one pad listed at 300, 350 or 400 lb depending on the page. For pads whose incline changes from a remote or app, see our <a href="/best-auto-incline-walking-pads/" class="text-[#0F62FE] font-medium">best auto incline walking pads</a> guide. If you want more climb than a walking pad gives, see our <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a> guide.
           </p>`,
     },
     {

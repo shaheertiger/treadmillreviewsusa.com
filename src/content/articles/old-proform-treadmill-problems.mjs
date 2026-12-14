@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-07',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   socialProof: '1.0k',
   h1: ['Old ProForm Treadmill Problems:', 'XP, Crosswalk and 500-Series Fixes, Manuals and Parts'],
   standfirst:
@@ -559,7 +559,7 @@ export default {
             Stop and call a technician if the breaker trips the moment the motor starts, if you smell burning,
             if the motor hums without turning, or if the belt does not stop when the key is pulled. Those are
             not owner fixes on any treadmill, and on a machine of this age they are usually the point at which
-            the repair-or-replace decision above makes itself.
+            the repair-or-replace decision above makes itself. For a current ProForm with the same hum, see our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm treadmill humming but not moving</a>.
           </p>`,
     },
   ],

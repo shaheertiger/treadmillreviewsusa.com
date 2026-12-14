@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'How Long Do Treadmill Motors Last?',
   kicker: 'Ownership',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-09-08',
-  modified: '2026-12-07',
+  modified: '2026-12-14',
   socialProof: '3.0k',
   h1: ['How Long Do', 'Treadmill Motors Last?'],
   standfirst:
@@ -120,7 +120,7 @@ export default {
             <strong>Loss of power under load.</strong> The belt holds speed unloaded and slows
             noticeably when you step on. Usually friction first — lubricate before assuming the
             worst — but a motor that cannot hold pace after correct lubrication is a motor with a
-            problem.
+            problem. If a ProForm motor hums without turning the belt at all, our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm humming but won’t move</a> covers what to check.
           </p>
           <p>
             <strong>A change in sound.</strong> A new whine, growl or grinding, particularly one

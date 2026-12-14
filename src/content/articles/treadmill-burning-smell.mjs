@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-14',
   socialProof: '2.2k',
   h1: ['Treadmill', 'Burning Smell?'],
   standfirst:
@@ -81,7 +81,7 @@ export default {
           <p>
             Where the smell is strongest matters as much as what it is. The motor, drive belt and
             controller board sit under the hood at the front. The rear roller is at the back. The
-            belt and deck run the whole length. The next sections take each in turn. If the motor itself turns out to be the cause, our <a href="/treadmill-motor-replacement-cost/" class="text-[#0F62FE] font-medium">motor replacement cost</a> page puts the part at about $130 to $550 and the job at roughly $320 to $820 with a technician.
+            belt and deck run the whole length. The next sections take each in turn. If the motor itself turns out to be the cause, our <a href="/treadmill-motor-replacement-cost/" class="text-[#0F62FE] font-medium">motor replacement cost</a> page puts the part at about $130 to $550 and the job at roughly $320 to $820 with a technician. On a ProForm that hums but stays still, see our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm treadmill humming but won’t move</a>.
           </p>`,
     },
     {

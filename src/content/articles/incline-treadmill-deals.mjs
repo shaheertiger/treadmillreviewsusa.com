@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Re-checked 2 Dec 2026',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-11-30',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   h1: ['Incline Treadmill Deals', 'Cyber Monday 2026'],
   standfirst:
     'We read the price of every incline treadmill on this page on Cyber Monday, 30 November 2026, and again on Wednesday 2 December, after Amazon’s Cyber Monday deal labels had ended, from Amazon and from Sole’s and Horizon’s own stores. Two deals are still clearly better than anything we recorded before Cyber Monday: the NordicTrack Commercial LE (12% incline, -3% decline), still $999.99, and the 45% Sunny Health & Fitness Versatile, now $1,840.70. The budget THERUN and MERACH folders went back up by $70 to $180, while Sole’s and Horizon’s sale prices are unchanged and run to 5 and 6 December.',
@@ -261,7 +261,7 @@ export default {
             incline, and the <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon T202</a> with 12%. The Amazon brands give you a steeper grade for the money;
             Horizon gives you a longer deck and a better-known warranty. The figures below are from each
             Amazon listing, with prices read on 30 November and 2 December, except where we say otherwise. All
-            three Amazon-brand Cyber Monday deals here had gone back up by 2 December.
+            three Amazon-brand Cyber Monday deals here had gone back up by 2 December. If you want a steeper grade than these, our guide to the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25 percent incline treadmills</a> compares the machines that reach 25%.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
             <thead>

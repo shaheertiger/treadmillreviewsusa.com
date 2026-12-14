@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-14',
   socialProof: '1.5k',
   h1: ['Treadmill', 'Drive Belt'],
   standfirst:
@@ -133,7 +133,7 @@ export default {
           <p>
             <strong>4. Inspect with the hood off</strong>, unplugged, as below. If the running belt
             is correctly tensioned and lubricated and the symptoms remain, a glazed, cracked or slack
-            drive belt is the likely culprit.
+            drive belt is the likely culprit. ProForm owners can match the symptom with our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm treadmill humming but won’t move</a>.
           </p>`,
     },
     {
