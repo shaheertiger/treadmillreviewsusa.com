@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-14',
   socialProof: '1.6k',
   h1: ['Best Treadmills With Decline', 'Machines That Really Go Downhill'],
   standfirst:
@@ -353,7 +353,7 @@ export default {
             belong to the walking and hiking machines. The Sunny covers 48 points of grade but tops
             out at 5 mph, while the runner's machines cover 15 to 21 points with 12 to 14 mph top
             speeds. You cannot currently have both the steepest climb and a running speed on a
-            machine you can order on Amazon.
+            machine you can order on Amazon. If the climb matters more to you than the descent, our guide to the <a href="/best-40-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 40% incline treadmills</a> focuses on the steep end.
           </p>
           <p>
             If decline turns out to be a nice-to-have and the climb is what you really want, our

@@ -379,7 +379,7 @@ export default {
           <p>
             If what you want is the steepest grade rather than a motor, our
             <a href="/best-15-percent-incline-walking-pads/" class="text-[#0F62FE] font-medium">best 15% incline walking pads</a>
-            include manual pads that go to 15% and beyond for less money.
+            include manual pads that go to 15% and beyond for less money. For a powered climb well past these pads, our guide to the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a> covers folding treadmills with a 25% ceiling.
           </p>`,
     },
     {

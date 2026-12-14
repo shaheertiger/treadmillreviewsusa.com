@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-11-21',
-  modified: '2026-12-09',
+  modified: '2026-12-14',
   socialProof: '1.6k',
   h1: ['Best Treadmills for Hiking', 'Incline and Decline for Trail Prep'],
   standfirst:
@@ -281,7 +281,7 @@ export default {
             hikers preparing for big mountain days end up looking at <a href="/incline-trainer-vs-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline trainers</a>. Our list of
             <a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium">treadmills with the highest incline</a>
             ranks machines on the climb alone. Note that percentages read steeper than degrees: 40%
-            is about 22 degrees, and 45% about 24.
+            is about 22 degrees, and 45% about 24. If you are shopping at that end of the range, our guide to the <a href="/best-40-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 40% incline treadmills</a> compares the options. For a steep climb at a lower price, our list of the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a> covers machines that stop at a quarter grade.
           </p>
           <p>
             <strong>Decline.</strong> Most hikers train the climb and forget the descent, yet the way

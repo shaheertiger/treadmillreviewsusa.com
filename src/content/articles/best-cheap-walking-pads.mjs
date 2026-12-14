@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-01',
-  modified: '2026-12-12',
+  modified: '2026-12-14',
   method:
     'How we chose: Amazon listings (titles and bullet points) read through Amazon’s product API on 1 Dec 2026, plus makers’ own pages where they loaded. Not tested hands-on.',
   h1: ['Best Cheap', 'Walking Pads'],
@@ -292,7 +292,7 @@ export default {
             really does to effort at walking pace, see
             <a href="/what-does-incline-walking-do/" class="text-[#0F62FE] font-medium">what incline walking does</a>;
             the short version is that a few percent at 3 mph is a noticeably harder walk than the same speed on
-            the flat, which is why it is the most useful upgrade a cheap pad can buy.
+            the flat, which is why it is the most useful upgrade a cheap pad can buy. If you want that grade set by a motor rather than by hand, see our picks of the <a href="/best-auto-incline-walking-pads/" class="text-[#0F62FE] font-medium">best auto incline walking pads</a>.
           </p>`,
     },
     {

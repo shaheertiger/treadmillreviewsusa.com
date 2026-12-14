@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-07',
-  modified: '2026-12-09',
+  modified: '2026-12-14',
   socialProof: '1.1k',
   h1: ['What Is 15 Incline', 'on a Treadmill?'],
   standfirst:
@@ -541,7 +541,7 @@ export default {
             <a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium">treadmills with the highest incline</a>
             orders machines from 40% down to 15%, and our
             <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium">best incline treadmills</a>
-            roundup compares machines built for steep walking.
+            roundup compares machines built for steep walking. For the step above 15%, our picks for the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25 percent incline treadmills</a> compare machines with a 25% ceiling.
           </p>`,
     },
   ],

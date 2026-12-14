@@ -360,7 +360,7 @@ export default {
             bullets say up to 20%, so we left it out. Yesoul's
             <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">T5 Plus</a>, a 30% folding
             treadmill sold through Yesoul's own store rather than Amazon, would belong on this list, but Yesoul's store
-            blocked our check on 9 December 2026, so we have not repeated its price here.
+            blocked our check on 9 December 2026, so we have not repeated its price here. If you want a pad that tilts on its own, see our <a href="/best-auto-incline-walking-pads/" class="text-[#0F62FE] font-medium">auto incline walking pads</a> guide.
           </p>`,
     },
     {

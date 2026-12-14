@@ -228,7 +228,7 @@ export default {
             incline</a> on walking pad". Degrees and percent are easy to mix up, and the table shows why it matters. A
             12-degree slope is a grade of about 21%, which none of the 15% pads reach. The only pad here that goes
             past it is the LONTEK 32%, whose top setting is about 17.7 degrees by calculation; LONTEK's listing says
-            "roughly 17 degrees", with the deck raised about 15 inches at the front.
+            "roughly 17 degrees", with the deck raised about 15 inches at the front. If you want a full treadmill rather than a pad at that kind of grade, see our picks for the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25 percent incline treadmills</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

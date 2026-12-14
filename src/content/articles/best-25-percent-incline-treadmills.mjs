@@ -226,7 +226,7 @@ export default {
             sense if you already walk at 15% for 30 minutes or more and want headroom, if you are training for steep
             trails, or if you only walk and want the climb to do the work. Above 25%, read our
             <a href="/best-30-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">30% incline roundup</a>
-            first, because the next step up is either a manual 32% pad or an incline trainer costing thousands.
+            first, because the next step up is either a manual 32% pad or an incline trainer costing thousands. If you want to go steeper still, see our <a href="/best-40-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 40% incline treadmills</a> guide.
           </p>`,
     },
     {

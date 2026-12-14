@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-14',
   socialProof: '1.8k',
   h1: ['Treadmill Incline', 'Not Working?'],
   standfirst:
@@ -236,7 +236,7 @@ export default {
             cannot turn. That can be a seized gearbox, a lift screw that has jammed, or a
             mechanical obstruction; on some lift motors it is a failed start component. Do not keep
             pressing the button while it hums. A stalled motor heats quickly, and repeated stalls
-            are how a recoverable fault becomes a burnt-out motor.
+            are how a recoverable fault becomes a burnt-out motor. If you own a ProForm and are not sure whether the hum is the incline or the drive motor, our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm humming but not moving</a> helps tell them apart.
           </p>
           <p>
             <strong>Grinding or clicking while moving.</strong> Stripped gears or a damaged lift

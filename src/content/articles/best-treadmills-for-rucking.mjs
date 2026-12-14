@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-03',
-  modified: '2026-12-10',
+  modified: '2026-12-14',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'for Rucking'],
   standfirst:
@@ -312,7 +312,7 @@ export default {
             <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a>
             gives lengths by height and use, and if the machine is going in a basement, check the
             <a href="/best-treadmills-for-low-ceilings/" class="text-[#0F62FE] font-medium">treadmills for low ceilings</a>
-            guide: a tall rucker on a raised deck with a tall pack needs more headroom than a runner does.
+            guide: a tall rucker on a raised deck with a tall pack needs more headroom than a runner does. For steeper powered climbs, our <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25 percent incline treadmills</a> guide compares the options.
           </p>`,
     },
     {
@@ -409,7 +409,7 @@ export default {
       html: `          <p>
             An incline trainer is a treadmill built to climb far past the usual 15%, typically to 30% to 50%, usually
             with a lower top speed. For rucking, the question is whether you want to simulate mountain grades or simply
-            make a walk harder.
+            make a walk harder. If mountain grades are the goal, our guide to the <a href="/best-40-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 40% incline treadmills</a> covers the steepest machines.
           </p>
           <p>
             For most ruckers, 12% to 15% with a pack is plenty, and a full-size treadmill like the Horizon 7.4 AT also

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-07',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   h1: ['ProForm Treadmill Stops After a Few Minutes:', 'Why It Runs, Then Quits, and What the Manual Says to Do'],
   standfirst:
     'When a ProForm runs for a few minutes and then stops, ProForm&rsquo;s own manuals point to a short list: the power switch beside the cord has tripped, the key has been pulled or is not seated, the circuit or surge suppressor is wrong for the treadmill, the workout simply ended, or the belt is so tight it is loading the motor. Here is each one, with the exact fix the manual gives and the point at which iFIT Member Care takes over.',
@@ -436,7 +436,7 @@ export default {
             lights, you press Start, and you hear a hum, a click or a whine but the belt does not move, or moves
             briefly and stops. ProForm&rsquo;s manuals do not have a troubleshooting entry for a humming motor, so
             we will not give you a diagnosis they do not. What they do give is a set of checks that rule out the
-            outside causes before anyone opens the machine.
+            outside causes before anyone opens the machine. If the hum comes with a belt that never moves at all, our page on a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm that hums but won’t move</a> takes that symptom on its own.
           </p>
           <ol>
             <li><strong>Key in, after power.</strong> With the cord plugged in and the power switch in the reset

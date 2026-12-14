@@ -354,7 +354,7 @@ export default {
           <p>
             Practical rule: if you are moving up from 12% or 15%, the step to 40% is not one step.
             Work through 20%, 25% and 30% over several weeks at speeds that keep you hands-free,
-            and expect the speed you can hold at 40% to be roughly half of what you walk at 12%.
+            and expect the speed you can hold at 40% to be roughly half of what you walk at 12%. If you want a machine for that 25% stage, see our guide to the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a>.
           </p>`,
     },
     {

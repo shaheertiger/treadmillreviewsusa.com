@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-14',
   socialProof: '1.1k',
   h1: ['How to Tell If a Treadmill Motor Is Bad:', '6 Signs and 4 Tests Before You Buy a Motor'],
   standfirst:
@@ -50,7 +50,7 @@ export default {
             gives off a hot-electrical or burning smell from the motor housing, it grinds or whines in step
             with speed, it loses power under load, it cuts out once it gets hot, or it repeatedly trips the
             treadmill&rsquo;s own breaker.</strong> Each of those signs has cheaper causes too, so confirm with
-            a test before you order a motor.
+            a test before you order a motor. ProForm owners hearing that hum can start with our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm treadmill that hums but won’t move</a>.
           </p>
           <ul>
             <li><strong>Rule out friction first.</strong> Treadmill Doctor&rsquo;s troubleshooting page for a belt

@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair and Service',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-11-21',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   socialProof: '1.4k',
   h1: ['ProForm Treadmill Repair:', 'Warranty Service, Technicians, Parts and Cost'],
   standfirst: `A ProForm still inside its warranty is repaired through iFIT, ProForm's parent company, after a pre-authorised claim, usually for no more than a small handling or trip charge. Out of warranty, you pay for parts and labour: tens of dollars for the jobs an owner can do, and commonly $350 to $700 when a technician replaces a motor control board or drive motor.`,
@@ -287,7 +287,7 @@ export default {
             <strong>The drive motor</strong> is where ProForm&rsquo;s <a href="/best-treadmills-with-long-warranty/" class="text-[#0F62FE] font-medium" data-autolink>lifetime motor warranty</a> earns its
             keep on current machines; check it before paying for one. Motors fail less often than the
             boards that drive them, and a humming motor is frequently worn brushes or a failing board
-            rather than the motor itself.
+            rather than the motor itself. Before booking a repair for that symptom, our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm treadmill humming but won’t move</a> sets out the checks to run first.
           </p>
           <p>
             <strong>The belt and deck</strong> wear together. A belt that slips after correct tension and

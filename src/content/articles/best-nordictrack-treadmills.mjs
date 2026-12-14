@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-10-13',
-  modified: '2026-12-09',
+  modified: '2026-12-14',
   socialProof: '2.2k',
   h1: ['Best NordicTrack Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -306,7 +306,7 @@ export default {
             full incline. They are mechanically identical, so the choice between them is purely
             the screen. If you are unsure whether you need 40% incline at all, our
             <a href="/incline-trainer-vs-treadmill/" class="text-[#0F62FE] font-medium">incline trainer vs treadmill guide</a>
-            is the place to settle it. For incline trainers sold on Amazon, our <a href="/best-incline-trainers/" class="text-[#0F62FE] font-medium">best incline trainers</a> run from a $200 manual model to a 45% climber.
+            is the place to settle it. For incline trainers sold on Amazon, our <a href="/best-incline-trainers/" class="text-[#0F62FE] font-medium">best incline trainers</a> run from a $200 manual model to a 45% climber. For a wider comparison at that grade, see our guide to the <a href="/best-40-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 40% incline treadmills</a>.
           </p>
           <p>
             A rough rule: walk mostly, choose the T Series; run regularly, choose the Commercial

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-07',
-  modified: '2026-12-11',
+  modified: '2026-12-14',
   socialProof: '1.1k',
   h1: ['Treadmill Motor Control Board:', '8 Signs It Has Failed'],
   standfirst:
@@ -134,7 +134,7 @@ export default {
             you press start or a speed key, the display counts time and shows a speed, and nothing happens
             under the hood: no hum, no click, no twitch of the belt. A motor that hums without turning points
             more toward the motor, brushes or a jammed belt; a motor that gets no power at all points toward
-            the board. This is the classic sign, and it is the one parts sellers describe on their listings.
+            the board. This is the classic sign, and it is the one parts sellers describe on their listings. On a ProForm that hums instead, our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm humming but won’t move</a> works through the likely parts in order.
           </p>
           <p>
             <strong>2. The board light is out.</strong> Many motor control boards carry one or more small LEDs.

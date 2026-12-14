@@ -39,7 +39,7 @@ export default {
             Treadmill: a powered -3% to 45% incline that passes 40% while you walk, a 51 by 20-inch surface, up to
             10 mph and a 300 lb capacity, for $2,199.99 on 14 December 2026.</strong> If your budget is a few hundred
             dollars, the manual 40% machines below cost $229.99 to $289.99, but they are short, set by hand, and their
-            40% label is worth checking.
+            40% label is worth checking. If a slightly gentler ceiling would do, our guide to the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a> covers the powered machines one step down.
           </p>
           <ul>
             <li><strong>Best powered 40%+ treadmill:</strong> Sunny Health &amp; Fitness Versatile Treadmill, $2,199.99, -3% to 45%, 12 running and 6 climbing programs, 3-year frame warranty per the listing.</li>

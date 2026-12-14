@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-11-25',
-  modified: '2026-12-07',
+  modified: '2026-12-14',
   socialProof: '1.2k',
   h1: ['Treadmill Motor Replacement Cost:', 'Parts, Labor and Whether It Pays'],
   standfirst: `For most home treadmills the drive motor itself costs roughly $130 to $550, and a technician's visit adds about $185 to $270 on the published rates we found, so a fitted motor usually lands somewhere around $320 to $820. Before you pay anything, check the warranty: many brands cover the motor for life.`,
@@ -299,7 +299,7 @@ export default {
             starts with lubrication. And a treadmill that lights up but will not move is more often a board,
             key or drive-belt fault than a dead motor; our
             <a href="/treadmill-turns-on-but-belt-wont-move/" class="text-[#0F62FE] font-medium">treadmill turns on but the belt won't move</a>
-            guide walks through the order.
+            guide walks through the order. For ProForm machines specifically, see our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm treadmill humming but not moving</a>.
           </p>
           <p>
             Even the sellers of aftermarket motors warn about this. Two of the NordicTrack and ProForm motor

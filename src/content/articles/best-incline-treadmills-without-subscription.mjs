@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-13',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   socialProof: '1.2k',
   h1: ['Best Incline Treadmills', 'Without Subscription'],
   standfirst:
@@ -252,7 +252,7 @@ export default {
             machine is pleasant to use there: at 25% on a 47-inch belt, your stride shortens and you will want the
             handrail buttons within reach. Second, read the whole listing. The MERACH title names "15/18%" and two belt
             sizes because one listing page covers more than one version; its bullets describe the 18%, 47-inch
-            version. Check which version you have selected before you check out.
+            version. Check which version you have selected before you check out. If 25% is the number you are shopping for, our guide to the <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25 percent incline treadmills</a> compares the machines that list it.
           </p>`,
     },
     {

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-13',
-  modified: '2026-12-13',
+  modified: '2026-12-14',
   h1: ["ProForm Treadmill Won't Turn On:", 'Where the Safety Key Goes, the Breaker and the Outlet'],
   standfirst:
     'When a ProForm shows no sign of life, ProForm\'s own manuals give three checks in this order: the outlet and surge suppressor, the safety key in the console, and the power switch on the frame by the cord, which doubles as a circuit breaker and needs a five-minute wait before you press it back in. Here is each check in detail, where the key goes on each console type, and the point where it stops being a home fix.',
@@ -95,7 +95,7 @@ export default {
           <p>
             <strong>No power at all</strong> means nothing in the machine is getting electricity. Press the
             power switch and there is no click, no fan, no hum from the base, no incline movement and no
-            light anywhere. Inserting the key does nothing. This page is about that case.
+            light anywhere. Inserting the key does nothing. This page is about that case. If you can hear a hum but the belt stays still, that is covered in our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm treadmill humming but won’t move</a>.
           </p>
           <p>
             <strong>Power present, console blank</strong> means the base is getting electricity but the

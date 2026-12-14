@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-11-21',
-  modified: '2026-12-10',
+  modified: '2026-12-14',
   h1: ['Merach Treadmills:', 'Are They Any Good?'],
   standfirst:
     'Merach treadmills are decent value for walking, not for serious running. Its US store sells two incline walking pads at $299.99 and four compact T12 treadmills from $369.99 to $599.99, all topping out at 7.5 mph or below, with a one-year warranty that becomes two years if you register. This guide sets out every current model, which published figures disagree, and which Merach, if any, to buy.',
@@ -352,7 +352,7 @@ export default {
       navLabel: 'Walking Pads',
       html: `          <p>
             Merach's walking pads are its strongest products. All three are walking-only pads with powered incline, a
-            remote or app, and no handrail, aimed at under-desk walking and incline sessions at home. If the incline stops working, see <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a>.
+            remote or app, and no handrail, aimed at under-desk walking and incline sessions at home. If the incline stops working, see <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a>. To see how these pads rank against other brands’ powered-incline models, read our guide to the <a href="/best-auto-incline-walking-pads/" class="text-[#0F62FE] font-medium">best auto incline walking pads</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">W50 TrekPad: the one with the clearest figures</h3>
           <p>
