@@ -41,10 +41,10 @@ export default {
             2026.</strong>
           </p>
           <ul>
-            <li><strong>Best overall:</strong> MERACH W50 TrekPad, $299.99, 12% auto incline, 400 lb, the only pick whose maker publishes a continuous motor rating.</li>
+            <li><strong>Best overall:</strong> <a href="/merach-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>MERACH W50</a> TrekPad, $299.99, 12% auto incline, 400 lb, the only pick whose maker publishes a continuous motor rating.</li>
             <li><strong>Best for a standing desk:</strong> UREVO CyberPad for Office, $369.99, 14% auto incline, an open front and a 6.3-inch profile, with a stated 1-year plus 180-day warranty.</li>
             <li><strong>Steepest auto incline:</strong> Trisomy 15% Auto Incline Walking Pad with Handle Bar, $195.99, 0 to 15% in 12 powered steps, 450 lb, a fold-down handle bar and a stated 2-year warranty.</li>
-            <li><strong>Best with a handlebar for jogging:</strong> WELLFIT 12% Auto Incline with Handle Bar, $299.98, a 40 by 16-inch belt, 375 lb and speeds to 7.6 mph.</li>
+            <li><strong>Best with a handlebar for jogging:</strong> <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> 12% Auto Incline with Handle Bar, $299.98, a 40 by 16-inch belt, 375 lb and speeds to 7.6 mph.</li>
             <li><strong>Longest stated warranty:</strong> TRAILVIBER 12% Auto Incline Walking Pad, $278.99, 450 lb, 9 incline levels and a 3-year warranty.</li>
           </ul>
           <p>
@@ -97,7 +97,7 @@ export default {
       products: true,
       html: `          <p>
             Each card links to the Amazon listing matched to that model. Specifications come from the listing's
-            title and feature bullets and, for MERACH, UREVO and DeerRun, from the maker's own website, all read on
+            title and feature bullets and, for MERACH, UREVO and <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>DeerRun</a>, from the maker's own website, all read on
             14 December 2026. Where a figure is not stated, the card says so rather than filling the gap. We have
             not tested these pads hands-on; they were picked from listings, maker specs and the type of incline each
             one states. The one rule for this page: the listing has to say the incline is automatic or motorized
@@ -389,7 +389,7 @@ export default {
       html: `          <p>
             An auto incline pad is the right machine if you want to walk while you work, store the machine under a
             bed or sofa, and add hills to a walk rather than train for running. The pads here top out at 3.8 to 7.6
-            mph, and most at 4 mph or less, so they are walking machines first.
+            mph, and most at 4 mph or less, so they are <a href="/what-is-a-walking-machine/" class="text-[#0F62FE] font-medium" data-autolink>walking machines</a> first.
           </p>
           <p>
             A full-size auto incline treadmill makes more sense if you want to run, walk steep grades for 30

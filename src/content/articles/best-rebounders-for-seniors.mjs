@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 14, 2026',
   published: '2026-12-09',
-  modified: '2026-12-10',
+  modified: '2026-12-14',
   socialProof: '1.1k',
   h1: ['Best Rebounders', 'for Seniors'],
   standfirst:

@@ -731,7 +731,7 @@ export default {
             sitting. A 200 lb walker's net cost is about 0.35 × 200 = 70 calories a mile.
           </p>
           <p>
-            Measured data support the direction. In the Hall study, 1,600 m on a treadmill cost
+            Measured data support the direction. In the Hall study, 1,600 m on a <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium" data-autolink>treadmill cost</a>
             481 kJ running at 2.82 m/s (about 6.3 mph) against 340 kJ walking at 1.41 m/s (about
             3.2 mph). At 4,190 joules per calorie, the conversion the Compendium gives, that is
             about 115 against 81 calories, with running about 1.4 times walking — close to the

@@ -46,7 +46,7 @@ export default {
             <li><strong>Steepest:</strong> Sunny Health &amp; Fitness Commercial Level Versatile Treadmill, $2,999.99, -5% to 50% across 56 levels at 0.3 to 5 mph, 330 lb capacity.</li>
             <li><strong>Cheapest 40% label:</strong> CURSOR 40% Incline Treadmill, $229.99, five manual levels from 0 to 40% with a 15-inch peak deck height and a 38.6 by 15.4-inch belt.</li>
             <li><strong>Fastest manual 40%:</strong> AUDAXFIT Walking Pad Treadmill with 40% Incline, $249.99, the same layout with a 7.5 mph top speed instead of 6.2.</li>
-            <li><strong>For users from 5 ft 7 in.:</strong> LONTEK and UMAY 40% machines, $279.99 and $289.99, whose listings set the handrail guide lower than CURSOR's 5 ft 11 in.</li>
+            <li><strong>For users from 5 ft 7 in.:</strong> LONTEK and <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a> 40% machines, $279.99 and $289.99, whose listings set the handrail guide lower than CURSOR's 5 ft 11 in.</li>
           </ul>
           <p>
             This page narrows down one corner of our wider guide to the
@@ -197,7 +197,7 @@ export default {
           </p>
           <p>
             Put that next to the geometry. Tilting a 38.6-inch belt to 40% lifts its front end about 14.3 inches above
-            its rear end. If the rear of the belt sits a few inches off the floor, as it does on most walking machines,
+            its rear end. If the rear of the belt sits a few inches off the floor, as it does on most <a href="/what-is-a-walking-machine/" class="text-[#0F62FE] font-medium" data-autolink>walking machines</a>,
             a 15-inch peak height leaves only about 11 to 12 inches of rise, which is what a 32% grade gives over the
             same belt. For the 40% figure and the 15-inch figure both to hold, the rear of the belt would have to sit
             less than an inch off the floor, or the listings would have to measure "deck height" somewhere other than
@@ -205,7 +205,7 @@ export default {
           </p>
           <p>
             This matters because several near-identical listings label the same top setting as 32%: on the same day,
-            CURSOR also listed a "16%/32% Incline Treadmill with 15&quot; Deck Height", UMAY a "32% Incline Walking Pad
+            CURSOR also listed a "16%/32% Incline Treadmill with 15&quot; Deck Height", UMAY a "<a href="/lontek-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>32% Incline Walking Pad</a>
             Treadmill, 15&quot; Deck Height", and LONTEK a "15%/32%" version. We have not measured any of these
             machines, so this is not proof that a 40% label is wrong, but it is a good reason to check yours.
           </p>
@@ -233,7 +233,7 @@ export default {
             listings give a 38.6 by 15.4-inch belt, a 3 HP brushless motor running under 45 dB, a 350 lb maximum user
             weight, 51-inch dual handrails, a 7-layer anti-slip belt with 8 silicone shock absorbers and side strips,
             foldable front support feet that form a triangular base, 8 silicone anti-shake pads, an LED display, a
-            remote and a suction phone holder. CURSOR, AUDAXFIT and UMAY give the same folded size, 57.3 by 24.4 by 6.1
+            remote and a suction <a href="/best-treadmill-phone-holders/" class="text-[#0F62FE] font-medium" data-autolink>phone holder</a>. CURSOR, AUDAXFIT and UMAY give the same folded size, 57.3 by 24.4 by 6.1
             inches. One AUDAXFIT listing even names "CURSOR 24/7 service" for assembly and product issues.
           </p>
           <p>
