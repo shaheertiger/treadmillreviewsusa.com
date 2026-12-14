@@ -96,7 +96,7 @@ export default {
           <p>
             None of these listings states the height of the mat above the floor, which is the step-up a senior
             has to make. Because no maker here publishes the figure, measure it on arrival and practise stepping on and off with both
-            hands on the bar before you bounce.
+            hands on the bar before you bounce. If you have settled on JumpSport, our guide to <a href="/jumpsport-rebounders/">JumpSport rebounders</a> decodes every model number and compares store and Amazon prices.
           </p>`,
     },
     {
@@ -690,6 +690,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Review',
+      title: 'JumpSport Rebounder Reviews',
+      blurb: 'JumpSport sells 6 rebounders from $279 to $649 at its store.',
+      url: '/jumpsport-rebounders/',
+    },
     {
       kicker: 'Compare',
       title: 'Spring vs Bungee Rebounders: Bounce, Noise, Parts and Price',

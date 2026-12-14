@@ -84,7 +84,7 @@ export default {
             The prices run from $129.99 to $329.99, and the split is mostly about how the incline moves. The four
             powered pads cost $169.99 to $329.99; the three manual pads cost $129.99 to $197.99. If you only ever walk
             at one grade, the manual pads save money. If you want to climb for five minutes and drop back to flat
-            without stepping off, pay for a motor.
+            without stepping off, pay for a motor. If you want a pad that tilts on its own while you walk, see our <a href="/best-auto-incline-walking-pads/">best auto incline walking pads</a>, all of which change grade from a remote or app.
           </p>`,
     },
     {
@@ -653,6 +653,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Auto Incline Walking Pads',
+      blurb: 'The MERACH W50 TrekPad is the best auto incline walking pad: a motorized 12% incline, 400 lb rating, $299.99 on 14 Dec 2026.',
+      url: '/best-auto-incline-walking-pads/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Walking Pads With Incline',

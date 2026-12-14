@@ -114,7 +114,7 @@ export default {
             Each step below comes from the manual named. If your model number is not here, find it on the sticker on the
             frame, which is not the name on the console, and check your own manual before pressing anything. The
             sequences look alike, but they are not interchangeable. On some consoles the same menu also holds speed
-            calibration and factory reset. If the console itself is blank or frozen, see our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a> first.
+            calibration and factory reset. If the console itself is blank or frozen, see our guide to a <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a> first. On a ProForm, our guide to a <a href="/proform-treadmill-humming-but-wont-move/">ProForm treadmill humming but won't move</a> walks through the key, power switch and belt-tension checks from ProForm's own manuals.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Method 1: iFIT touchscreen consoles</h3>
           <ol>
@@ -553,6 +553,12 @@ export default {
   ],
   relatedHeading: 'Related ProForm and Incline Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'ProForm Treadmill Humming but Won\'t Move: 7 Causes and Fixes',
+      blurb: 'A ProForm that hums but won\'t move is usually 1 of 7 things: the key, a jam, an over-tight belt, the drive belt, the incline motor, the…',
+      url: '/proform-treadmill-humming-but-wont-move/',
+    },
     {
       kicker: 'Fix',
       title: 'ProForm Treadmill Won\'t Speed Up: 8 Fixes From ProForm Manuals',

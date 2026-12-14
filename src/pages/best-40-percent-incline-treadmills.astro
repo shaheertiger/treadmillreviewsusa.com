@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "Sunny Health & Fitness",
     category: "Steepest Incline Treadmill on Amazon",
     badge: "Steepest",
-    amazonUrl: "https://www.amazon.com/s?k=Sunny%20Health%20%26%20Fitness%20Commercial%20Level%20Versatile%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CJZC91PH?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41vjheRSKPL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $3,000 (Amazon, 14 Dec 2026)",
     priceBounds: {"low":3000,"high":3000},
@@ -63,13 +63,13 @@ const PRODUCTS = [
   },
   {
     id: "cursor-40-incline",
-    name: "CURSOR 40% Incline Treadmill",
+    name: "CURSOR 40% Incline Treadmill (5-Level Manual)",
     brand: "CURSOR",
     category: "Cheapest 40% Incline Treadmill",
     badge: "Budget Pick",
-    amazonUrl: "https://www.amazon.com/dp/B0HH368PZJ?tag=sktiger-20&linkCode=ll1",
+    amazonUrl: "https://www.amazon.com/dp/B0HNSWZR1P?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: {"url":"https://m.media-amazon.com/images/I/41C5ysa6PUL._SL500_.jpg","width":500,"height":500},
+    image: {"url":"https://m.media-amazon.com/images/I/41ydB+VxoyL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $230 (Amazon, 14 Dec 2026)",
     priceBounds: {"low":230,"high":230},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "AUDAXFIT",
     category: "Fastest Manual 40% Incline Treadmill",
     badge: "Fastest Manual",
-    amazonUrl: "https://www.amazon.com/s?k=AUDAXFIT%20Walking%20Pad%20Treadmill%20with%2040%25%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HHRCQ22V?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41mDYgRadRL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $250 (Amazon, 14 Dec 2026)",
     priceBounds: {"low":250,"high":250},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "LONTEK",
     category: "40% Incline Treadmill for Users From 5 ft 7 in.",
     badge: "Best for Average Height",
-    amazonUrl: "https://www.amazon.com/s?k=LONTEK%20Treadmill%20with%2040%25%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HFSD3V86?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41DZaVkcmFL._SL500_.jpg","width":500,"height":488},
     reviewUrl: null,
     priceRange: "About $280 (Amazon, 14 Dec 2026)",
     priceBounds: {"low":280,"high":280},
@@ -148,9 +148,9 @@ const PRODUCTS = [
     brand: "UMAY",
     category: "Alternative Listing for the Manual 40% Design",
     badge: "Alternative Pick",
-    amazonUrl: "https://www.amazon.com/s?k=UMAY%2040%25%20Incline%20Walking%20Pad%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HNVYRKYK?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41DQqBT0xuL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $290 (Amazon, 14 Dec 2026)",
     priceBounds: {"low":290,"high":290},
@@ -348,9 +348,10 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <figure class="ed-hero">
         <div class="ed-hero-collage">
           <a href="#sunny-versatile-45"><img src="https://m.media-amazon.com/images/I/41DuYz0yB9L._SL500_.jpg" alt="Sunny Health &amp; Fitness Versatile Treadmill" width="500" height="500" decoding="async" /></a>
-          <a href="#cursor-40-incline"><img src="https://m.media-amazon.com/images/I/41C5ysa6PUL._SL500_.jpg" alt="CURSOR 40% Incline Treadmill" width="500" height="500" decoding="async" /></a>
+          <a href="#sunny-commercial-versatile-50"><img src="https://m.media-amazon.com/images/I/41vjheRSKPL._SL500_.jpg" alt="Sunny Health &amp; Fitness Commercial Level Versatile Treadmill" width="500" height="500" decoding="async" /></a>
+          <a href="#cursor-40-incline"><img src="https://m.media-amazon.com/images/I/41ydB+VxoyL._SL500_.jpg" alt="CURSOR 40% Incline Treadmill (5-Level Manual)" width="500" height="500" decoding="async" /></a>
         </div>
-        <figcaption>Sunny Health &amp; Fitness Versatile Treadmill · CURSOR 40% Incline Treadmill</figcaption>
+        <figcaption>Sunny Health &amp; Fitness Versatile Treadmill · Sunny Health &amp; Fitness Commercial Level Versatile Treadmill · CURSOR 40% Incline Treadmill (5-Level Manual)</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -375,7 +376,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
-              <span class="tp-label"><span class="tp-award">Budget Pick:</span> <a href="#cursor-40-incline">CURSOR 40% Incline Treadmill</a></span>
+              <span class="tp-label"><span class="tp-award">Budget Pick:</span> <a href="#cursor-40-incline">CURSOR 40% Incline Treadmill (5-Level Manual)</a></span>
               <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>

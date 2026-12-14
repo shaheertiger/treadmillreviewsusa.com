@@ -88,7 +88,7 @@ export default {
             Only the FreeMotion reaches 30% under power. The two 32% machines get there by propping the deck on fixed
             supports you set by hand, and the three 25% machines stop five points short. That is the honest shape of
             this market on Amazon: anyone searching for "treadmills with 30% incline" is choosing between paying for an
-            incline trainer, accepting a manual setting, or settling for 25%.
+            incline trainer, accepting a manual setting, or settling for 25%. If you want a motor to do the climbing, our guide to the <a href="/best-25-percent-incline-treadmills/">best 25 percent incline treadmills</a> compares seven 20% to 32% machines by price and listed specs. For the machines that list 40% or more, with specs and prices compared, see our guide to the <a href="/best-40-percent-incline-treadmills/">best 40% incline treadmills</a>.
           </p>`,
     },
     {
@@ -574,6 +574,18 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best 40% Incline Treadmills',
+      blurb: 'A 40% incline is 21.8 degrees.',
+      url: '/best-40-percent-incline-treadmills/',
+    },
+    {
+      kicker: 'Picks',
+      title: 'Best 25 Percent Incline Treadmills',
+      blurb: 'The Vitalwalk Apollo 11 Ultimate+ climbs to 25% on a 49 x 18 in.',
+      url: '/best-25-percent-incline-treadmills/',
+    },
     {
       kicker: 'Picks',
       title: 'Best Heavy Duty Incline Treadmills',

@@ -74,7 +74,7 @@ export default {
           <p>
             Check the weight rating against your own weight with a margin, then decide on bungees or
             springs and whether you want a handlebar. Those three choices narrow the field faster
-            than anything else.
+            than anything else. If you have settled on JumpSport, our guide to <a href="/jumpsport-rebounders/">JumpSport rebounders</a> decodes every model number and compares store and Amazon prices.
           </p>`,
     },
     {
@@ -93,7 +93,7 @@ export default {
             Canada and Walmart listings) and Amazon listing data. bellicon's were checked against its
             own US site, Free People's listing and Amazon listing data. BCAN's were checked between
             its Amazon listing and Best Buy's listing, and against an independent owner-review
-            summary; Marcy's between its own store, its manual and its Amazon listing.
+            summary; Marcy's between its own store, its manual and its Amazon listing. Shoppers often ask whether a mini trampoline is different; our guide to <a href="/mini-trampoline-vs-rebounder/">mini trampoline vs rebounder</a> explains what actually separates kids' models from adult rebounders.
           </p>
           <p>
             Every brand was searched in the CPSC recall database by recall title, manufacturer and
@@ -591,6 +591,18 @@ export default {
   ],
   relatedHeading: 'Related Home Gym Guides',
   related: [
+    {
+      kicker: 'Compare',
+      title: 'Mini Trampoline vs Rebounder: Same Thing?',
+      blurb: 'A mini trampoline and a rebounder are usually the same adult fitness product.',
+      url: '/mini-trampoline-vs-rebounder/',
+    },
+    {
+      kicker: 'Review',
+      title: 'JumpSport Rebounder Reviews',
+      blurb: 'JumpSport sells 6 rebounders from $279 to $649 at its store.',
+      url: '/jumpsport-rebounders/',
+    },
     {
       kicker: 'Compare',
       title: 'Spring vs Bungee Rebounders: Bounce, Noise, Parts and Price',

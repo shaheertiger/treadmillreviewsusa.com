@@ -103,7 +103,7 @@ export default {
             So 40% is not just "a bit steeper" than the 15% on an ordinary home treadmill. The angle
             is about 2.6 times bigger, and every minute at the same speed delivers about 2.5 times
             as much vertical. That is why the machines that go there are built and sold as climbing
-            machines rather than running treadmills.
+            machines rather than running treadmills. For the machines that list 40% or more, with specs and prices compared, see our guide to the <a href="/best-40-percent-incline-treadmills/">best 40% incline treadmills</a>.
           </p>
           <p>
             One caution: the incline figure is the maker's calibration or label, not a live
@@ -632,6 +632,12 @@ export default {
   ],
   relatedHeading: 'Related Incline Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best 40% Incline Treadmills',
+      blurb: 'A 40% incline is 21.8 degrees.',
+      url: '/best-40-percent-incline-treadmills/',
+    },
     {
       kicker: 'Picks',
       title: 'Best 30% Incline Treadmills',

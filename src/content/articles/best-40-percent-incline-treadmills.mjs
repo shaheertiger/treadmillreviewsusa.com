@@ -519,7 +519,7 @@ export default {
     },
     {
       id: 'cursor-40-incline',
-      name: 'CURSOR 40% Incline Treadmill',
+      name: 'CURSOR 40% Incline Treadmill (5-Level Manual)',
       category: 'Cheapest 40% Incline Treadmill',
       badge: 'Budget Pick',
       priceRange: 'About $230 (Amazon, 14 Dec 2026)',

@@ -77,7 +77,7 @@ export default {
             Each card gives the figures stated by the Amazon listing or the maker, the price Amazon
             showed on 6 November 2026 and who the treadmill suits. Four are full-size treadmills with
             a console and handrails; two are compact machines, one a folding treadmill that arrives
-            assembled and one a walking pad.
+            assembled and one a walking pad. If you want a pad that tilts on its own while you walk, see our <a href="/best-auto-incline-walking-pads/">best auto incline walking pads</a>, all of which change grade from a remote or app.
           </p>
           <p>
             Every one has a motor that raises the deck while you are on it. That rules out the many
@@ -478,6 +478,12 @@ export default {
   ],
   relatedHeading: 'Related Incline Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Auto Incline Walking Pads',
+      blurb: 'The MERACH W50 TrekPad is the best auto incline walking pad: a motorized 12% incline, 400 lb rating, $299.99 on 14 Dec 2026.',
+      url: '/best-auto-incline-walking-pads/',
+    },
     {
       kicker: 'Picks',
       title: 'Best Incline Treadmills Without Subscription',
