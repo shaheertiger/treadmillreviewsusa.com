@@ -5,7 +5,7 @@ export default {
   slug: 'best-dog-treadmills-for-medium-dogs',
   title: 'Best Dog Treadmills for Medium Dogs (2026): 30 to 60 lb Picks',
   description:
-    'A 30 to 60 lb dog needs a deck twice its length. The HSAUPI slatmill’s 58 x 18 in. deck fits most, at $999.49; most motorised dog belts are only 35 to 41 in.',
+    'A 30 to 60 lb dog needs a deck twice its length. HSAUPI’s 58 x 18 in. slatmill suits dogs up to 26 in. long, $999.49; most motorised belts are 35 to 41 in.',
   crumbLabel: 'Dog Treadmills for Medium Dogs',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
@@ -16,7 +16,7 @@ export default {
   socialProof: '1.1k',
   h1: ['Best Dog Treadmills for Medium Dogs', '30 to 60 lb Picks'],
   standfirst:
-    'A medium dog is the hardest size to buy a treadmill for. Most motorised machines sold for “small and medium dogs” have belts of 35 to 41 inches, enough only for a dog up to about 20 inches from nose to tail, while a typical 30 to 60 lb dog needs 50 to 60 inches. Here are five machines on Amazon, the specialist ones sold elsewhere, and the arithmetic to check any of them against your own dog.',
+    'A medium dog is the hardest size to buy a treadmill for. Most motorised machines sold for “small and medium dogs” have belts of 35 to 41 inches, enough only for a dog up to about 20 inches from nose to tail, while the slatmills sized for medium dogs run 57 to 59 inches. Here are five machines on Amazon, the specialist ones sold elsewhere, and the arithmetic to check any of them against your own dog.',
   ctas: [
     { label: 'See the 5 Picks', href: '#picks' },
     { label: 'Belt Length Chart', href: '#belt-length-chart' },
@@ -224,12 +224,12 @@ export default {
             Whole Dog Journal ran into exactly this. Its tester found the PawRunner, marketed for dogs up to
             130 lb, suitable only for small dogs of about 25 lb or less, and reported that a Corgi which
             technically fitted on it had its rear feet falling off the back at a walk, which the guide calls a
-            safety hazard. A Corgi is a short-legged dog; a leggier medium breed is worse off.
+            safety hazard.
           </p>
           <p>
             These machines are not bad buys for the right dog. A compact 30 lb dog that measures 20 inches or
             less fits the TRIPOO under the rule, and it costs a third of the price of a medium slatmill. But
-            for most dogs in the 30 to 60 lb band the honest answer is that a medium motorised treadmill with a
+            for a medium dog longer than about 20 inches the honest answer is that a medium motorised treadmill with a
             long enough belt is not something Amazon sells, as far as we could find on 15 December 2026. The
             long motorised machines come from specialist makers, covered below, and on Amazon the realistic
             route to 55 inches or more is a slatmill.
@@ -363,7 +363,7 @@ export default {
       navLabel: 'Width, brakes, incline',
       html: `          <p>
             <strong>Width.</strong> The running surfaces on this page run from 12 inches (Dog Trotter Medium)
-            through 14 to 16 inches on the motorised machines to 18 inches on the HSAUPI and Foorose slatmills.
+            through about 14 to 16.5 inches on most motorised machines to 18 inches on the HSAUPI and Foorose slatmills.
             A medium dog with a broad chest, or one that wanders across the belt as it learns, benefits from
             the wider decks. If your dog is broad, measure across the chest and compare it with the width as
             well as the length. PawPaw’s is the one listing that sizes by chest width directly: under 16.5
@@ -380,8 +380,7 @@ export default {
           <p>
             <strong>Incline.</strong> Most of these machines tilt: five manual levels on the Foorose, an
             adjustable front incline on the HSAUPI, adjustable feet on the HotFeed, and on the specialist
-            side, three positions on the Dog Runner Tracks and 15 automatic levels on the Revolution Pro. On a
-            slatmill, the slope is part of what keeps the belt moving, so some incline is normal. Extra incline
+            side, three positions on the Dog Runner Tracks and 15 automatic levels on the Revolution Pro. Incline
             adds load to a dog’s joints, so use it only as your vet or a canine rehabilitation therapist
             directs. Our
             <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">incline conversion guide</a>
@@ -412,8 +411,8 @@ export default {
             </thead>
             <tbody>
               <tr><td class="${td}">Compact motorised (Amazon)</td><td class="${td}">$199.99 to $329.99</td><td class="${td}">35 to 41 in. belts; suits dogs up to about 20 in. long</td></tr>
-              <tr><td class="${td}">Long slatmill (Amazon)</td><td class="${td}">$499.99 to $999.98</td><td class="${td}">57 to 59.4 in. stated decks on the listings that give one; self-paced</td></tr>
-              <tr><td class="${td}">Specialist motorised</td><td class="${td}">$849.99 to $2,449</td><td class="${td}">52 to 71 in. decks, published specs, maker warranties</td></tr>
+              <tr><td class="${td}">Long slatmill (Amazon)</td><td class="${td}">$499.99 to $1,299.49</td><td class="${td}">57 to 64 in. stated decks on the listings that give one; self-paced</td></tr>
+              <tr><td class="${td}">Specialist motorised</td><td class="${td}">$849.99 (not yet available) to $2,449</td><td class="${td}">52 to 71 in. decks, published specs, maker warranties</td></tr>
               <tr><td class="${td}">Specialist slatmill (Dog Trotter)</td><td class="${td}">$2,900 to $3,400 (Classic, Medium or Large)</td><td class="${td}">Built to order in Virginia, 2-year warranty</td></tr>
             </tbody>
           </table></div>
@@ -479,8 +478,8 @@ export default {
           <p>
             <strong>Supervise every second.</strong> Stand beside the machine for the whole session with the
             stop control or brake in reach. Never leave a dog on a moving belt, even briefly, and never leave
-            a plugged-in treadmill where a dog can reach it unattended. Several of the compact listings say
-            their safety key means you can step out of the room; do not.
+            a plugged-in treadmill where a dog can reach it unattended. Two of the compact listings suggest
+            their safety key means you can briefly leave the room; do not.
           </p>
           <p>
             <strong>Introduce it slowly.</strong> First sessions with the belt stopped and treats on the deck,
@@ -604,7 +603,7 @@ export default {
       pros: [
         'A Medium size defined by withers height and chest width, two figures you can measure at home',
         'Solid wood slats on aluminium rollers, by the listing, rather than plastic',
-        'On Amazon since 2022, a longer record than most dog slatmills there',
+        'A non-electric design: the dog can stop whenever it wants, as the listing points out',
       ],
       cons: [
         'No running length; the size guide covers height and chest, not body length',
@@ -636,7 +635,7 @@ export default {
       bottomLine:
         'For a compact medium dog of 20 inches or less nose to tail whose owner wants a motorised, set-pace machine at a fraction of a slatmill’s price. Longer dogs need a slatmill or a specialist machine.',
       description:
-        'If your medium dog is compact and you want a motor to set the pace, the TRIPOO 2-in-1 has the longest stated belt of the compact motorised machines we found on Amazon. Its figures are the seller’s listing claims, and we could not confirm them independently: a running area of 41.34 by 15.75 inches, a 2.5 HP motor, a remote control, a foldable off-white steel frame, and an assembled footprint of about 51.18 by 22.05 by 37.80 inches with a weight of about 57.32 lb. The seller describes it as designed for small and medium dogs and tells owners to introduce the dog gradually and supervise every session, and to check the belt dimensions against the dog. Under the twice-length rule, 41.34 inches suits a dog up to about 20.5 inches from nose to base of tail, which leaves out most dogs at the upper end of the 30 to 60 lb band. The listing gives no speed range and no weight rating, so ask the seller for both, and for a starting speed slow enough for a nervous dog. Amazon listed it at $329.99 on 15 December 2026.',
+        'If your medium dog is compact and you want a motor to set the pace, the TRIPOO 2-in-1 has the longest stated belt of the compact motorised machines we found on Amazon. Its figures are the seller’s listing claims, and we could not confirm them independently: a running area of 41.34 by 15.75 inches, a 2.5 HP motor, a remote control, a foldable off-white steel frame, and an assembled footprint of about 51.18 by 22.05 by 37.80 inches with a weight of about 57.32 lb. The seller describes it as designed for small and medium dogs and tells owners to introduce the dog gradually and supervise every session, and to check the belt dimensions against the dog. Under the twice-length rule, 41.34 inches suits a dog up to about 20.5 inches from nose to base of tail, which leaves out longer medium dogs. The listing gives no speed range and no weight rating, so ask the seller for both, and for a starting speed slow enough for a nervous dog. Amazon listed it at $329.99 on 15 December 2026.',
     },
   ],
   faqs: [
@@ -646,7 +645,7 @@ export default {
     },
     {
       q: 'Can a 50 lb dog use a small/medium dog treadmill?',
-      a: 'Usually not, if the machine is one of the compact motorised ones. The ones we found on Amazon have belts of 35.43 to 41.34 inches, which suit dogs only up to about 17.5 to 20.5 inches from nose to tail. Most 50 lb dogs are longer than that. Measure your dog and compare before trusting a “small and medium” label or a 265 lb rating.',
+      a: 'Usually not, if the machine is one of the compact motorised ones. The ones we found on Amazon have belts of 35.43 to 41.34 inches, which suit dogs only up to about 17.5 to 20.5 inches from nose to tail. Many medium dogs are longer than that. Measure your dog and compare before trusting a “small and medium” label or a 265 lb rating.',
     },
     {
       q: 'What is the dog treadmill belt length and width size chart for medium dogs?',
@@ -658,7 +657,7 @@ export default {
     },
     {
       q: 'Why are non-motorized dog treadmills so expensive?',
-      a: 'A slatmill replaces the motor with a chain of slats on rollers and bearings that has to run smoothly under a dog pushing hard, on a long, heavy frame. Specialist makers such as Dog Trotter build them to order. On 15 December 2026, long slatmills on Amazon ran from $499.99 to $999.98, and Dog Trotter’s Classic started at $2,900.',
+      a: 'A slatmill replaces the motor with a chain of slats on rollers and bearings that has to run smoothly under a dog pushing hard, on a long, heavy frame. Specialist makers such as Dog Trotter build them to order. On 15 December 2026, long slatmills on Amazon ran from $499.99 to $1,299.49, and Dog Trotter’s Classic started at $2,900.',
     },
     {
       q: 'How long does it take to train a medium dog to use a treadmill?',
@@ -734,7 +733,7 @@ export default {
             running length; and a compact dog of 20 inches or less can use the motorised
             <strong class="text-white">TRIPOO</strong> at $329.99.`,
     `Whichever you choose, measure your dog against the running surface before anything else, because most
-            machines labelled for small and medium dogs are too short for a typical medium dog. Speak to your vet
+            machines labelled for small and medium dogs are too short for many medium dogs. Speak to your vet
             before the first session, introduce the machine slowly, and never tether or leave a dog on a moving
             belt. For smaller and bigger dogs, see our full
             <a href="/best-dog-treadmills/" class="text-[#5AA9FF] font-bold no-underline">best dog treadmills</a> guide.`,
