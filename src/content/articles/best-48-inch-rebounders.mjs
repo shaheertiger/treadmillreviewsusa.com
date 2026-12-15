@@ -50,7 +50,7 @@ export default {
           </p>
           <ul>
             <li><strong>Best value 48-inch:</strong> BCAN BT2 48", $142.48, 550 lb per the listing, with a handlebar included.</li>
-            <li><strong>Biggest frame on a budget:</strong> ANCHEER 50" hexagonal rebounder, $113.05, 500 lb, 48 bungee cords and a T-bar from 45 to 52 inches.</li>
+            <li><strong>Biggest frame on a budget:</strong> <a href="/ancheer-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>ANCHEER</a> 50" hexagonal rebounder, $113.05, 500 lb, 48 bungee cords and a T-bar from 45 to 52 inches.</li>
             <li><strong>Best folding large frame:</strong> BCAN BT8 51", $239.98, a 40-inch diagonal mat that folds in one step to 21.85 by 10.83 by 53.54 inches.</li>
             <li><strong>Best premium 48-inch:</strong> MXL FIT Bounce PRO XL, $449.99, a 34-inch mat on a 48-inch frame, 72 bungee connectors, 400 lb, half-folding.</li>
             <li><strong>Largest premium frame:</strong> bellicon 49", $849.00, rated up to 330 lb with the matching bungee strength.</li>
@@ -392,7 +392,7 @@ export default {
           <p>
             JumpSport sells its 44" PRO in solid ring, folding and 3-piece versions at its own store; the Amazon
             listing does not say which frame it ships with. A folding frame adds a hinge, and both mini-trampoline
-            recalls our main guide found in the CPSC database involved folding mechanisms, so read the folding
+            recalls our main guide found in the CPSC database involved <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>folding mechanisms</a>, so read the folding
             instructions for the exact model before you fold it the first time. Our comparison of
             <a href="/spring-vs-bungee-rebounders/" class="text-[#0F62FE] font-medium">spring vs bungee rebounders</a>
             explains how the suspension type affects folding and parts.

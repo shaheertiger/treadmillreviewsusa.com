@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Dog Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-15',
   socialProof: '1.7k',
   h1: ['Best Dog Treadmills', 'Sized for Your Dog'],
   standfirst:

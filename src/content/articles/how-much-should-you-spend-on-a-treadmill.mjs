@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'How Much Should You Spend?',
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-09-08',
-  modified: '2026-12-03',
+  modified: '2026-12-15',
   socialProof: '4.9k',
   h1: ['How Much Should You', 'Spend on a Treadmill?'],
   standfirst:

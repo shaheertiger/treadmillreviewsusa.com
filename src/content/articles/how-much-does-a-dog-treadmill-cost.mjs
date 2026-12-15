@@ -138,7 +138,7 @@ export default {
             a dog weight limit; it is the load the frame will carry, and several of these listings say outright that
             the unit becomes a walking pad for an adult once the side panels and handles come off. GYMAX, CIIHI,
             Goplus and Lastforever all describe their machines this way. In other words, the $170 to $250 dog
-            treadmill is built on the same platform as a budget walking pad, with side panels, a leash bar and a
+            treadmill is built on the same platform as a <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>budget walking pad</a>, with side panels, a leash bar and a
             remote added. That is why it costs about what a walking pad does.
           </p>
           <p>
@@ -248,7 +248,7 @@ export default {
             made for this one use.
           </p>
           <p>
-            The same pattern shows up in treadmills for people. A non-motorized curved treadmill also uses a
+            The same pattern shows up in treadmills for people. A non-motorized <a href="/curved-treadmill-guide/" class="text-[#0F62FE] font-medium" data-autolink>curved treadmill</a> also uses a
             slatted belt, and our guide to
             <a href="/how-much-does-a-curved-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a curved treadmill costs</a>
             shows those running from about $1,095 upward, well above a motorized walking pad. Removing the motor
@@ -389,7 +389,7 @@ export default {
             a leash or guide bar, and controls the owner works from beside the machine. Jog A Dog's comparison page
             makes the same point about shrouds, standing rails and push-button speed. Sharing your own treadmill
             costs nothing up front, but it is only an option for some healthy dogs at a slow walk, and the hair a
-            dog sheds ends up in the motor compartment. Our guide to using a
+            dog sheds ends up in the <a href="/how-to-vacuum-treadmill-motor-compartment/" class="text-[#0F62FE] font-medium" data-autolink>motor compartment</a>. Our guide to using a
             <a href="/treadmill-for-dogs/" class="text-[#0F62FE] font-medium">treadmill for dogs</a> sets out the
             safety rules if you want to try it.
           </p>
@@ -417,7 +417,7 @@ export default {
             <a href="/best-dog-treadmill-harnesses/" class="text-[#0F62FE] font-medium">dog treadmill harnesses</a>
             covers the options.</li>
             <li><strong>Floor protection.</strong> A mat under the machine protects the floor and cuts noise. Any
-            treadmill mat long enough for the footprint will do.</li>
+            <a href="/do-you-need-a-treadmill-mat/" class="text-[#0F62FE] font-medium" data-autolink>treadmill mat</a> long enough for the footprint will do.</li>
             <li><strong>Electricity, for motorized models.</strong> Small; slatmills and treadwheels use none.</li>
             <li><strong>Maintenance and parts.</strong> Dog hair, dirt and accidents are hard on any machine. Ask
             who supplies spare parts before you buy. Jog A Dog states parts availability back 20 years; HSAUPI

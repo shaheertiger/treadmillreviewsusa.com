@@ -236,7 +236,7 @@ export default {
           </p>
           <p>
             One more caution. Several of these listings describe themselves as 2-in-1 or 4-in-1 machines that
-            double as a walking pad or include a vibration function. A dog does not need either, and a
+            double as a <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> or include a vibration function. A dog does not need either, and a
             machine designed to be a person’s walking pad has a person-length belt for a slow walk, not a dog’s
             trot. Our
             <a href="/treadmill-for-dogs/" class="text-[#0F62FE] font-medium">guide to using a treadmill with a dog</a>

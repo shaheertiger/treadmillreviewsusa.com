@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Guide',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-13',
-  modified: '2026-12-13',
+  modified: '2026-12-15',
   socialProof: '1.0k',
   h1: ['How Long Can a Treadmill', 'Run Continuously?'],
   standfirst:

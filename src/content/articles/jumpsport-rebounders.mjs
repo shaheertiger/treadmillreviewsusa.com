@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-14',
-  modified: '2026-12-14',
+  modified: '2026-12-15',
   h1: ['JumpSport Rebounders:', 'Every Model, Price and Weight Limit Compared'],
   standfirst:
     'JumpSport makes six bungee rebounders in three frame sizes and three cord grades. For most people the 39-inch PRO (sold as the 350 PRO) is the one to buy: 36 adjustable cords, a 300 lb rating and a lifetime frame warranty for home use. Here is what separates every model, what each costs at JumpSport and on Amazon, and what the 2019 recall actually covered.',

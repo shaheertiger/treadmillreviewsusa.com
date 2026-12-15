@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill for Dogs',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-08',
-  modified: '2026-11-30',
+  modified: '2026-12-15',
   socialProof: '1.6k',
   h1: ['Can a Dog Use a Human Treadmill?', 'An Honest Answer From the Equipment Side'],
   standfirst:
