@@ -19,7 +19,7 @@ The daily run writes these six. Each engine's picks come from the page types tha
 Bing parents:
 - **PICK** `treadmill-price-list` → parent /how-much-does-a-treadmill-cost/ (FROZEN; "treadmill price list 2026" 3 imp pos 1.0, "average treadmill cost" 3, "how much does a new treadmill cost" 3)
 - **PICK** `proform-treadmill-no-reset-button` → parent /proform-treadmill-troubleshooting/ (FROZEN; "my pro-form treadmill 35 does not have a reset button" 7 imp, "pro form iso flex reset" 4 imp)
-- **PICK** `how-to-measure-treadmill-incline` → parent /treadmill-incline-percent-vs-degrees/ (FROZEN; "how to calculate treadmill incline percentage", "treadmill incline measure - is it degrees")
+- **PICK** `how-much-does-a-dog-treadmill-cost` → parent /how-much-does-a-treadmill-cost/ (FROZEN; "why are non-motorized dog treadmills so expensive" 2 imp). Replaces how-to-measure-treadmill-incline (SKIP: /treadmill-incline-chart/ already has "How to Calculate Treadmill Incline Percentage" and "How to Measure Your Own Treadmill's Incline")
 
 DuckDuckGo parents:
 - **PICK** `best-48-inch-rebounders` → parent /best-rebounders/ ("best rebounder 48”" 2 imp pos 5.0)
