@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'How to Build a Dog Treadmill',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-18',
-  modified: '2026-11-28',
+  modified: '2026-12-15',
   socialProof: '1.2k',
   h1: ['How to Build a', 'Dog Treadmill'],
   standfirst:
@@ -131,7 +131,7 @@ export default {
             95 lb. Owners of big breeds should read our guide to
             <a href="/best-dog-treadmills-for-large-dogs/" class="text-[#0F62FE] font-medium">dog treadmills for large dogs</a>
             before settling on dimensions. A mill that is too short makes the dog shorten its stride or
-            clip the front of the frame — and an owner cannot fix that after the frame is built.
+            clip the front of the frame — and an owner cannot fix that after the frame is built. If your dog is mid-sized, our roundup of the <a href="/best-dog-treadmills-for-medium-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for medium dogs</a> shows the running lengths commercial machines offer.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">2. Enclose the sides</h3>
           <p>
@@ -215,7 +215,7 @@ export default {
             large-dog sizes, Ray Allen lists the Classic Pro at $3,650 to $4,900, and our large-dog roundup lists the Evo
             Pro at $4,350 to $6,000. Treat the DIY
             numbers as an order of magnitude. The real figure depends on whether you already own the
-            tools, what you pay for wheels and bearings, and how many parts you buy twice.
+            tools, what you pay for wheels and bearings, and how many parts you buy twice. To compare the build with buying, see our guide to <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">dog treadmill prices</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How long it takes</h3>
           <p>

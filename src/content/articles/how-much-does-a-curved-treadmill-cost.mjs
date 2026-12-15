@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-11-23',
-  modified: '2026-12-02',
+  modified: '2026-12-15',
   h1: ['How Much Does a', 'Curved Treadmill Cost?'],
   standfirst:
     'A proper curved treadmill costs about $1,100 to $4,500, and most home buyers pay $1,900 to $3,500. On 23 November 2026 the Sole C80 was $2,099.99, the AssaultRunner Pro $3,499 and the TrueForm Trainer $3,495; the TrueForm Runner starts at $6,195. Below about $1,000 you are buying a curved walking pad, not a running trainer. Here is every tier, why curved costs more than motorised, and the five-year sums.',
@@ -46,7 +46,7 @@ export default {
             models between $1,900 and $3,500 (makers&rsquo; stores and Amazon, 23 November 2026). Premium and club models
             run from about $6,000 to over $15,000, and &ldquo;curved&rdquo; machines under $1,000 are walking pads with a
             rubber belt, not sprint trainers.</strong> There is no electricity bill and no subscription, so the sticker
-            price is most of what you pay.
+            price is most of what you pay. To see how curved trainers compare with motorized treadmills and walking pads, check our <a href="/treadmill-price-list/" class="text-[#0F62FE] font-medium">dated treadmill price list</a>.
           </p>
           <ul>
             <li><strong>Curved walking pads:</strong> $679.99 to $799.99 on Amazon (JOROTO, ERGOLIFE, Rongle). Walking and light jogging only.</li>

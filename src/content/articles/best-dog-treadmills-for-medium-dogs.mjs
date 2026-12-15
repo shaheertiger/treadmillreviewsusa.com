@@ -399,7 +399,7 @@ export default {
       navLabel: 'What it costs',
       html: `          <p>
             Prices for a medium dog fall into three bands, and the jump between them follows the running
-            length more than anything else.
+            length more than anything else. Our breakdown of <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">dog treadmill costs</a> sets those bands against the wider market.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

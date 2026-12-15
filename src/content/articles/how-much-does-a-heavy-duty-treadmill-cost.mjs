@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-03',
-  modified: '2026-12-12',
+  modified: '2026-12-15',
   h1: ['How Much Does a', 'Heavy Duty Treadmill Cost?'],
   standfirst:
     'A heavy duty treadmill costs about $250 to $900 for an Amazon-brand listing that claims a 400 to 500 lb capacity, and about $1,200 to $4,250 for a machine from Sole, Horizon, BowFlex, Spirit or 3G Cardio rated 350 lb or more. The median of the 17 established-brand models we priced at 350 lb and up was $2,299; the median of the 13 Amazon-brand 400 lb-plus listings was $569.99. Every price below is from Amazon or the maker on 3 December 2026, with delivery, running and repair costs added.',
@@ -46,7 +46,7 @@ export default {
             <strong>A heavy duty treadmill costs about $250 to $900 for an Amazon-brand model listed at 400 to 500 lb, and
             about $1,200 to $4,250 for a Sole, Horizon, BowFlex, Spirit or 3G Cardio machine rated 350 lb or more (Amazon and
             makers&rsquo; stores, 3 December 2026).</strong> The median established-brand model in our list was $2,299, and the
-            median Amazon-brand 400 lb-plus listing was $569.99.
+            median Amazon-brand 400 lb-plus listing was $569.99. For the same kind of dated figures across walking pads, folding and premium machines too, our <a href="/treadmill-price-list/" class="text-[#0F62FE] font-medium">treadmill price list for 2026</a> sets them side by side.
           </p>
           <ul>
             <li><strong>300 to 349 lb (standard home treadmills):</strong> $699 (Horizon T101, 300 lb) to $2,699.99 (Niceday TM3, 330 lb); median $1,099.</li>

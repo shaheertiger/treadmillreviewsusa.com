@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-13',
-  modified: '2026-12-14',
+  modified: '2026-12-15',
   socialProof: '1.2k',
   h1: ['Best Incline Treadmills', 'Without Subscription'],
   standfirst:
@@ -298,7 +298,7 @@ export default {
             F83 adds "Free SOLE+ app &amp; classes". MERACH's listing calls its app "FREE MERACH APP" and says you can
             adjust speed and incline from the remote panel or the app. Horizon's 7.4 AT listing says "No subscription
             required!" and its maker page describes connecting your own phone or tablet instead of a built-in screen.
-            None of these needs a payment to run the treadmill.
+            None of these needs a payment to run the treadmill. If you want to skip the phone as well as the payment, compare our picks for the <a href="/best-treadmills-without-apps/" class="text-[#0F62FE] font-medium">best treadmills without apps</a>.
           </p>
           <p>
             <strong>Third-party apps.</strong> The THERUN 20% lists Zwift, FitShow and Kinomap; Horizon's 7.4 AT page names

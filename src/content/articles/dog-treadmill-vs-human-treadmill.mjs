@@ -46,7 +46,7 @@ export default {
             for small dogs, nervous dogs and dogs that need to run it is a poor fit. Our guide to
             <a href="/treadmill-for-dogs/" class="text-[#0F62FE] font-medium">using a treadmill with a dog</a>
             covers that question, the dogs it is wrong for and how to introduce one, in full; this page
-            stays on the equipment differences. For toy and small breeds, our <a href="/best-dog-treadmills-for-small-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for small dogs</a> compare four motorised machines sold on Amazon.
+            stays on the equipment differences. For toy and small breeds, our <a href="/best-dog-treadmills-for-small-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for small dogs</a> compare four motorised machines sold on Amazon. Mid-sized dogs have their own guide to the <a href="/best-dog-treadmills-for-medium-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for medium dogs</a>.
           </p>
           <p>
             The quick version of the comparison:

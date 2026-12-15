@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-11-21',
-  modified: '2026-12-08',
+  modified: '2026-12-15',
   socialProof: '1.2k',
   h1: ['How Much Does a', 'Commercial Treadmill Cost?'],
   standfirst: `A new full-commercial gym treadmill listed at roughly $9,000 to $14,000 at US dealers in November 2026, and a remanufactured one from about $2,500 to $4,000. Here is what each brand charges, where the light-commercial and used prices fall, and what delivery, service and leasing add.`,
@@ -63,7 +63,7 @@ export default {
             If you are pricing a treadmill for a home and have not yet decided that it needs to be a
             commercial one, start with our broader guide to
             <a href="/how-much-does-a-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a treadmill costs</a>,
-            which covers every tier from walking pads up. This page stays at the top end of that range.
+            which covers every tier from walking pads up. This page stays at the top end of that range. If you would rather scan individual home models by price, our <a href="/treadmill-price-list/" class="text-[#0F62FE] font-medium">treadmill price list</a> groups them by type and brand.
           </p>`,
     },
     {

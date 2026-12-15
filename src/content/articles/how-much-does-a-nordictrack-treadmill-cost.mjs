@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-11-21',
-  modified: '2026-12-09',
+  modified: '2026-12-15',
   socialProof: '2.1k',
   h1: ['How Much Does a', 'NordicTrack Treadmill Cost?'],
   standfirst: `Most NordicTrack treadmills sell for $1,599 to $2,999 this Black Friday, against list prices of $1,999 to $4,299, and the touchscreen models add an iFIT Pro membership at $39 a month or $396 a year. Here is every current model, the real three- and five-year cost, and where each is cheapest.`,
@@ -41,7 +41,7 @@ export default {
             <strong>A new NordicTrack treadmill costs about $1,599 to $2,999 at Black Friday 2026
             prices, or $1,999 to $4,299 at NordicTrack's list prices, and an iFIT Pro membership adds
             $396 a year on top (checked November 2026).</strong> The flagship Ultra 1 sits far above
-            that at $14,999, and older or retailer-only models sit below it.
+            that at $14,999, and older or retailer-only models sit below it. To set NordicTrack against other brands at a glance, see our <a href="/treadmill-price-list/" class="text-[#0F62FE] font-medium">treadmill price list by brand</a>.
           </p>
           <ul>
             <li><strong>T Series 10 and 16:</strong> about $1,599 and $1,699 at Black Friday prices,

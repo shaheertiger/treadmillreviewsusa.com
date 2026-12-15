@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-08',
-  modified: '2026-12-11',
+  modified: '2026-12-15',
   socialProof: '1.1k',
   h1: ['Commercial Grade Treadmills', 'Without Membership'],
   standfirst:
@@ -129,7 +129,7 @@ export default {
             It is not a coincidence that the most heavily built treadmills are the ones least tied to an app. A gym
             treadmill has to work for anyone who walks up to it, with no login and no phone. So the console carries the
             programs, the quick keys and the heart rate control itself, and any app connection is an extra rather than the
-            point. The same design, sold to homes, arrives with the same independence.
+            point. The same design, sold to homes, arrives with the same independence. For lighter home machines built the same way, see our guide to the <a href="/best-treadmills-without-apps/" class="text-[#0F62FE] font-medium">best treadmills without apps</a>.
           </p>
           <p>
             The connected home brands work the other way round. On a touchscreen treadmill tied to a membership, the

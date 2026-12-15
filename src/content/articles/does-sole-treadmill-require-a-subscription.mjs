@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-07',
-  modified: '2026-12-13',
+  modified: '2026-12-15',
   socialProof: '1.2k',
   h1: ['Does a Sole Treadmill', 'Require a Subscription?'],
   standfirst:
@@ -165,7 +165,7 @@ export default {
             needed to start the belt. On the LED models, the app runs on your phone; on the
             touchscreen models, Sole describes the screen as streaming classes over the built-in
             Wi-Fi without a phone. If you never sign in, you keep the console’s own programs and
-            display.
+            display. For other machines that work fully from the console, see our roundup of <a href="/best-treadmills-without-apps/" class="text-[#0F62FE] font-medium">treadmills without apps</a>.
           </p>`,
     },
     {

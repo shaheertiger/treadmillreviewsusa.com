@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-08',
-  modified: '2026-12-13',
+  modified: '2026-12-15',
   socialProof: '1.2k',
   h1: ['NordicTrack Treadmills', 'Without iFIT'],
   standfirst:
@@ -215,7 +215,7 @@ export default {
             So if your goal is a treadmill where no app is ever involved, a current NordicTrack is
             the wrong brand, and that is worth knowing before you buy rather than after. If your
             goal is simply not paying monthly, any current NordicTrack will do, and the choice is
-            about which hardware you want for the money.
+            about which hardware you want for the money. If you would rather avoid an app altogether, our pick of the <a href="/best-treadmills-without-apps/" class="text-[#0F62FE] font-medium">best treadmills without apps</a> looks at machines that run entirely from the console.
           </p>`,
     },
     {

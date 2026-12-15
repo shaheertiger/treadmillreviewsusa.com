@@ -484,7 +484,7 @@ export default {
             Everything above points the same way: a human treadmill can work for an occasional,
             supervised, slow walk with a suitable dog, and a purpose-built dog treadmill is the
             right tool for anything beyond that. These are the signs that the dog version is the
-            one to buy — or that a treadmill is not the answer at all. For bigger breeds, see the <a href="/best-dog-treadmills-for-large-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for large dogs</a>.
+            one to buy — or that a treadmill is not the answer at all. For bigger breeds, see the <a href="/best-dog-treadmills-for-large-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for large dogs</a>. For mid-sized breeds, see our picks of the <a href="/best-dog-treadmills-for-medium-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for medium dogs</a>.
           </p>
           <ul>
             <li><strong>The dog needs to trot or run.</strong> A working breed, a sporting dog, or

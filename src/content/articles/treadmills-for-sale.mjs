@@ -5,10 +5,10 @@ export default {
     'Four separate markets sell treadmills, and they differ more in delivery, warranty and returns than in price. What each one actually costs you, and when the discounts are real.',
   crumbLabel: 'Treadmills for Sale',
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-09-15',
-  modified: '2026-11-28',
+  modified: '2026-12-15',
   socialProof: '3.1k',
   h1: ['Treadmills for Sale:', 'Where to Buy and What to Pay'],
   standfirst:
@@ -32,7 +32,7 @@ export default {
             Almost every treadmill listing you will see falls into one of four categories, and the
             same model can appear in all four at once at four different prices. The gap between
             the cheapest and the most expensive is routinely 40%, and almost none of that gap is
-            the hardware.
+            the hardware. For a dated snapshot of current new prices by model, see our <a href="/treadmill-price-list/" class="text-[#0F62FE] font-medium">treadmill price list</a>.
           </p>
           <p>
             <strong>New, at full retail.</strong> Manufacturer direct or a national retailer,
