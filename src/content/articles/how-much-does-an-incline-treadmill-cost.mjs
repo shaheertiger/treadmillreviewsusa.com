@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-01',
-  modified: '2026-12-14',
+  modified: '2026-12-15',
   h1: ['How Much Does an', 'Incline Treadmill Cost?'],
   standfirst:
     'An incline treadmill costs about $500 to $3,000 in December 2026, and the middle of the 29 branded full-size models we priced sits at about $1,100. Manual 32% to 40% walking treadmills start at about $190, and NordicTrack&rsquo;s 40% incline trainers list at $3,699 to $4,299. Every price below is from Amazon or the maker&rsquo;s own store on 1 December 2026 unless another date is given, with what each extra dollar buys and what an incline treadmill costs to run.',
@@ -45,7 +45,7 @@ export default {
             <strong>An incline treadmill costs about $500 to $3,000 in December 2026, and a typical full-size model costs
             about $1,100 (the median of 29 branded 10% to 15% and decline models on Amazon and makers&rsquo; stores, 1
             December 2026).</strong> High-incline machines sit at both ends: manual 32% to 40% walkers cost $190 to $300,
-            and powered 40% to 50% machines cost $1,848 to $4,299.
+            and powered 40% to 50% machines cost $1,848 to $4,299. Our <a href="/treadmill-price-list/" class="text-[#0F62FE] font-medium">full treadmill price list</a> shows where incline models sit against every other kind of treadmill.
           </p>
           <ul>
             <li><strong>Budget, $300 to $700:</strong> 10% to 20% incline on lighter frames, such as the NordicTrack T5 (0&ndash;10%) at $485.74, the MERACH 15%/18% treadmill at $499.99 and the Sunny 12% Wi-Fi treadmill at $599.99.</li>

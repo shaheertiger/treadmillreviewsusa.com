@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-07',
-  modified: '2026-12-11',
+  modified: '2026-12-15',
   socialProof: '1.1k',
   h1: ['Best Basic Treadmills', 'for Walking'],
   standfirst:
@@ -77,7 +77,7 @@ export default {
             ($772.47 on Amazon; $699 on Horizon's store, listed as sold out) is a fine simple treadmill with a 20 by
             55-inch deck and a lifetime frame and motor warranty, but neither Amazon nor Horizon states its motor
             horsepower, so it fails rule four; there is more on it below. Anything sold mainly as a walking pad, even
-            with a fold-up handlebar, fails rule one.
+            with a fold-up handlebar, fails rule one. If you want a treadmill that needs no phone at all, not just no fee, see our guide to the <a href="/best-treadmills-without-apps/">best treadmills without apps</a>.
           </p>`,
     },
     {
@@ -109,7 +109,7 @@ export default {
           <p>
             Three makers appear twice or more, and that reflects the market rather than a preference. XTERRA and Sunny
             make most of the branded, plain-console treadmills under $650; above that, the choice narrows to a few
-            machines with 53 to 55-inch decks, which is where the Sunny Auto Incline, the WELLFIT and the SOLE F50 sit.
+            machines with 53 to 55-inch decks, which is where the Sunny Auto Incline, the WELLFIT and the SOLE F50 sit. If your walks run past an hour, our guide to the <a href="/best-treadmills-for-long-walks/">best treadmills for long walks</a> lists only machines whose makers state a run-time or continuous-duty rating.
           </p>`,
     },
     {
@@ -667,6 +667,18 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Treadmills Without Apps',
+      blurb: 'The Horizon T202 ($799.99) runs fully from its console: no app, account or Wi-Fi.',
+      url: '/best-treadmills-without-apps/',
+    },
+    {
+      kicker: 'Picks',
+      title: 'Best Treadmills for Long Walks',
+      blurb: 'The LifeSpan TR5000B Pro+ is rated for 9 hours of walking a day ($1,699, 15 Dec 2026).',
+      url: '/best-treadmills-for-long-walks/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Walking Treadmills',

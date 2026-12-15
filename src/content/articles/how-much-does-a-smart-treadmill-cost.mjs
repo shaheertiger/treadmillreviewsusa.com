@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-15',
   h1: ['How Much Does a', 'Smart Treadmill Cost?'],
   standfirst:
     'A smart treadmill with a built-in touchscreen from a major brand costs about $999 to $2,900, and the middle of the market sits right around $2,000 (makers&rsquo; stores and Amazon, 7 December 2026). Peloton&rsquo;s slat-belt Tread+ Vision goes to $5,395 on sale. The bigger question is the membership: $0 a month on SOLE, up to $49.99 a month on Peloton, which can add $3,000 over five years. Here are the prices, the fees and the five-year totals.',
@@ -99,7 +99,7 @@ export default {
             Across these 19 machines the middle price (the median) is $1,995, which is why &ldquo;about $2,000&rdquo; is
             the honest typical figure for a smart treadmill with a built-in screen. Peloton lists 21.5-inch and 23.8-inch
             swivel touchscreens across its Tread range; its page does not make it easy to match each size to each model,
-            so we have not.
+            so we have not. For prices on treadmills with and without screens in one place, see our <a href="/treadmill-price-list/" class="text-[#0F62FE] font-medium">treadmill price list</a>.
           </p>
           <p>
             Two things stand out. First, the screen itself is not what makes a treadmill expensive: a $999 NordicTrack and

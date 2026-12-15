@@ -7,9 +7,9 @@ export default {
   kicker: 'Ownership Cost',
   breadcrumb: { name: 'By Price', url: '/price/' },
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-06',
-  modified: '2026-12-13',
+  modified: '2026-12-15',
   socialProof: '3.2k',
   h1: ['Is iFIT', 'Worth It?'],
   standfirst:
@@ -133,7 +133,7 @@ export default {
             <strong>What works on the machines we are aware of:</strong> a manual mode in which you
             start the belt, set speed and incline using the console or the quick-adjust buttons,
             and see basic metrics such as time, distance and speed. That is enough to walk or run
-            on the machine indefinitely.
+            on the machine indefinitely. If that is all you want from a treadmill, our list of <a href="/best-treadmills-without-apps/" class="text-[#0F62FE] font-medium">treadmills that need no app</a> is a good place to start.
           </p>
           <p>
             <strong>What is often limited:</strong> on many current models, the large touchscreen

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill for Dogs',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-08',
-  modified: '2026-11-30',
+  modified: '2026-12-15',
   socialProof: '1.6k',
   h1: ['Can a Dog Use a Human Treadmill?', 'An Honest Answer From the Equipment Side'],
   standfirst:
@@ -66,7 +66,7 @@ export default {
             Understanding what a dog treadmill changes is the clearest way to see what a human
             treadmill gets wrong for a dog. The differences are not cosmetic; each one addresses a
             specific problem with putting a four-legged animal on a belt designed for a two-legged
-            one.
+            one. Treadmills built for dogs follow their own price ladder; see <a href="/how-much-does-a-dog-treadmill-cost/">how much does a dog treadmill cost</a>.
           </p>
           <ul>
             <li><strong>A longer deck, sized to a dog's stride.</strong> A trotting or running dog
@@ -484,7 +484,7 @@ export default {
             Everything above points the same way: a human treadmill can work for an occasional,
             supervised, slow walk with a suitable dog, and a purpose-built dog treadmill is the
             right tool for anything beyond that. These are the signs that the dog version is the
-            one to buy — or that a treadmill is not the answer at all. For bigger breeds, see the <a href="/best-dog-treadmills-for-large-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for large dogs</a>.
+            one to buy — or that a treadmill is not the answer at all. For bigger breeds, see the <a href="/best-dog-treadmills-for-large-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for large dogs</a>. For mid-sized breeds, see our picks of the <a href="/best-dog-treadmills-for-medium-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for medium dogs</a>.
           </p>
           <ul>
             <li><strong>The dog needs to trot or run.</strong> A working breed, a sporting dog, or
@@ -647,6 +647,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'How Much Does a Dog Treadmill Cost?',
+      blurb: 'A dog treadmill cost $170 to $250 for a budget motorized model and $500 to $1,400 for a slatmill on Amazon on 15 Dec 2026; US-made units…',
+      url: '/how-much-does-a-dog-treadmill-cost/',
+    },
     {
       kicker: 'Safety',
       title: 'Treadmill Safety Tips',

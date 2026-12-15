@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-11-23',
-  modified: '2026-12-03',
+  modified: '2026-12-15',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Horizon Treadmill Cost?'],
   standfirst:
@@ -115,7 +115,7 @@ export default {
             <strong>The pattern:</strong> the lowest prices we have seen came either from a promotional
             code on Horizon’s store or from Amazon, and the two have tended to land within a few dollars of
             each other. The 7.0 AT at about $935, the T202 at about $800 and the 7.4 AT at about $1,500
-            have each appeared more than once. Those are the prices to aim for.
+            have each appeared more than once. Those are the prices to aim for. For how Horizon’s prices compare with other brands, see our <a href="/treadmill-price-list/" class="text-[#0F62FE] font-medium">treadmill price list</a>.
           </p>`,
     },
     {

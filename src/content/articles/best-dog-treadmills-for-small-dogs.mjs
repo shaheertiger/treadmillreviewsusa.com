@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-11-05',
-  modified: '2026-12-09',
+  modified: '2026-12-15',
   socialProof: '1.5k',
   h1: ['Best Dog Treadmills for Small Dogs', 'Sized for Toy and Small Breeds'],
   standfirst:
@@ -80,7 +80,7 @@ export default {
             stock, and Dog Runner’s compact Tracks, which Canine Athletes listed at $1,400 and marked sold out.
             If your dog is too long for the cards below, those are the two to ask a dealer about.
             Small-dog treadmills are cheaper than large-dog ones, but the same rules apply: measure first,
-            read the delivery and returns terms, and plan the training before the machine arrives.
+            read the delivery and returns terms, and plan the training before the machine arrives. To set a budget first, read our guide to <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">what a dog treadmill costs</a>.
           </p>`,
     },
     {
@@ -89,7 +89,7 @@ export default {
       html: `          <p>
             We have not tested these machines, and we review treadmills for people rather than for dogs. The
             picks were made from dealer and retailer listings, the makers’ own pages where they loaded, and
-            independent coverage, all checked on 5 November 2026. Four filters did the work.
+            independent coverage, all checked on 5 November 2026. Four filters did the work. For a 30 to 60 lb dog, our guide to the <a href="/best-dog-treadmills-for-medium-dogs/">best dog treadmills for medium dogs</a> lists every running length we could confirm.
           </p>
           <p>
             <strong>Built for dogs.</strong> Every machine here is sold as a dog treadmill, with a slow
@@ -488,6 +488,12 @@ export default {
   ],
   relatedHeading: 'Related Dog &amp; Treadmill Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Dog Treadmills for Medium Dogs',
+      blurb: 'A 30 to 60 lb dog needs a deck twice its length.',
+      url: '/best-dog-treadmills-for-medium-dogs/',
+    },
     {
       kicker: 'Roundup',
       title: 'Best Dog Treadmills',

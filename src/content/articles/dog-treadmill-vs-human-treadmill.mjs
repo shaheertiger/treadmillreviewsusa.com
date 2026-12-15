@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Dog Treadmill vs Human Treadmill',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Comparison',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-15',
   socialProof: '1.3k',
   h1: ['Dog Treadmill vs Human Treadmill', 'The Differences That Matter'],
   standfirst:
@@ -46,7 +46,7 @@ export default {
             for small dogs, nervous dogs and dogs that need to run it is a poor fit. Our guide to
             <a href="/treadmill-for-dogs/" class="text-[#0F62FE] font-medium">using a treadmill with a dog</a>
             covers that question, the dogs it is wrong for and how to introduce one, in full; this page
-            stays on the equipment differences. For toy and small breeds, our <a href="/best-dog-treadmills-for-small-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for small dogs</a> compare four motorised machines sold on Amazon.
+            stays on the equipment differences. For toy and small breeds, our <a href="/best-dog-treadmills-for-small-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for small dogs</a> compare four motorised machines sold on Amazon. Mid-sized dogs have their own guide to the <a href="/best-dog-treadmills-for-medium-dogs/" class="text-[#0F62FE] font-medium">best dog treadmills for medium dogs</a>.
           </p>
           <p>
             The quick version of the comparison:
@@ -68,7 +68,7 @@ export default {
       html: `          <p>
             The table compares the typical home human treadmill with a typical purpose-built
             motorised dog treadmill. Individual machines vary, so treat it as a map of what to check
-            rather than a verdict on any model.
+            rather than a verdict on any model. Treadmills built for dogs follow their own price ladder; see <a href="/how-much-does-a-dog-treadmill-cost/">how much does a dog treadmill cost</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead>

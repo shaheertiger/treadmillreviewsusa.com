@@ -3,15 +3,15 @@ const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
 
 export default {
   slug: 'history-of-the-treadmill',
-  title: "When Was the Treadmill Invented? 1818, by William Cubitt",
-  description: "The treadmill was invented in 1818 by William Cubitt (1785-1861) for prisons. Hagen patented a training treadmill in 1913; Staub's home one came in the 1960s.",
+  title: "When Was the Treadmill Invented? 1818 Prisons to 1960s Homes",
+  description: "The treadmill was invented in 1818 by William Cubitt as a prison treadwheel; a training treadmill was patented in 1913 and home models arrived in the 1960s.",
   crumbLabel: 'History of the Treadmill',
   kicker: 'History',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-15',
   socialProof: '1.4k',
   h1: ["When Was the Treadmill Invented,", "and Who Invented It?"],
   standfirst: "The treadmill was invented in 1818, when English engineer William Cubitt (1785–1861) introduced his treadwheel to British prisons. Walking-powered wheels are far older, and the exercise treadmill came later: a US patent in 1913, the medical treadmill in the 1950s and the first home treadmill in the late 1960s.",
@@ -150,7 +150,7 @@ export default {
             drive farm machinery, and such devices were still being sold to farmers into the
             nineteenth century. The inclined animal treadmill — a sloping moving floor that the
             animal walks up while staying in place — is mechanically very close to the modern
-            machine. Dog-powered slatmills work on the same principle today, and our <a href="/how-to-build-a-dog-treadmill/" class="text-[#0F62FE] font-medium">guide to building a dog treadmill</a> puts a large one at about $800 to $900 in parts.
+            machine. Dog-powered slatmills work on the same principle today, and our <a href="/how-to-build-a-dog-treadmill/" class="text-[#0F62FE] font-medium">guide to building a dog treadmill</a> puts a large one at about $800 to $900 in parts. For what a ready-made one costs, see our guide to <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">dog treadmill prices</a>.
           </p>
           <p>
             None of this was exercise. The walker was the motor, and the point was the work done at

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-13',
-  modified: '2026-12-13',
+  modified: '2026-12-15',
   socialProof: '1.1k',
   h1: ['Best Running Treadmills', 'Without a Subscription'],
   standfirst:
@@ -86,7 +86,7 @@ export default {
             <a href="/best-budget-treadmills-for-running/" class="text-[#0F62FE] font-medium">best budget treadmills for running</a>
             goes deeper on that price band, and the
             <a href="/best-budget-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best budget treadmills without subscription</a>
-            covers sub-$1,000 machines for walkers and joggers.
+            covers sub-$1,000 machines for walkers and joggers. If you want a treadmill that needs no phone at all, not just no fee, see our guide to the <a href="/best-treadmills-without-apps/">best treadmills without apps</a>.
           </p>`,
     },
     {

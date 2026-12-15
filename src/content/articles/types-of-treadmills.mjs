@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-14',
-  modified: '2026-12-08',
+  modified: '2026-12-15',
   socialProof: '1.6k',
   h1: ['Types of Treadmills,', 'Explained'],
   standfirst:
@@ -322,7 +322,7 @@ export default {
             and stop it stepping off, a longer belt relative to the machine's footprint for larger
             breeds, and controls placed out of the dog's reach. Most are motorized; <a href="/how-to-build-a-dog-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>slatmills</a>, used
             for high-drive working and sporting dogs, are non-motorized and let the dog set the
-            pace, rather like a curved manual treadmill for people. Our <a href="/best-dog-treadmills-for-large-dogs/" class="text-[#0F62FE] font-medium">dog treadmills for large dogs</a> guide sets the first test as a running surface at least twice your dog's length.
+            pace, rather like a curved manual treadmill for people. Our <a href="/best-dog-treadmills-for-large-dogs/" class="text-[#0F62FE] font-medium">dog treadmills for large dogs</a> guide sets the first test as a running surface at least twice your dog's length. Our guide to <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a dog treadmill costs</a> covers prices by type.
           </p>
           <p>
             A human treadmill can sometimes be used for a calm dog under close supervision, but the

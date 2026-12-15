@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-15',
-  modified: '2026-12-09',
+  modified: '2026-12-15',
   socialProof: '2.2k',
   h1: ['Best Affordable Treadmills:', 'Budget Picks Under $300, $500 and $1,000'],
   standfirst:
@@ -69,7 +69,7 @@ export default {
             <a href="#budget-bands" class="text-[#0F62FE] font-medium">what a reasonably priced treadmill gets you</a>.
             If you have not yet decided how much to spend at all, start with our guide to
             <a href="/how-much-should-you-spend-on-a-treadmill/" class="text-[#0F62FE] font-medium">how much you should spend on a treadmill</a>
-            and come back.
+            and come back. For a model-by-model view of what treadmills cost right now, there is also our <a href="/treadmill-price-list/" class="text-[#0F62FE] font-medium">treadmill price list</a>.
           </p>`,
     },
     {

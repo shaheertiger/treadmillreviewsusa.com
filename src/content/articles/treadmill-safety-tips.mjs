@@ -6,9 +6,9 @@ export default {
   kicker: 'Safety',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-15',
   socialProof: '2.4k',
   h1: ['Treadmill Safety Tips', 'for Kids, Pets and You'],
   standfirst:
@@ -166,7 +166,7 @@ export default {
           <p>
             Exercising a <a href="/treadmill-for-dogs/" class="text-[#0F62FE] font-medium" data-autolink>dog on a treadmill</a> is a separate subject with its own equipment and
             training considerations. If you are thinking about it, ask your vet first; a human
-            treadmill is not designed for it, and it should never be done unsupervised. Our <a href="/dog-treadmill-vs-human-treadmill/" class="text-[#0F62FE] font-medium">dog treadmill vs human treadmill</a> comparison sets out why, from belt length to where the controls sit.
+            treadmill is not designed for it, and it should never be done unsupervised. Our <a href="/dog-treadmill-vs-human-treadmill/" class="text-[#0F62FE] font-medium">dog treadmill vs human treadmill</a> comparison sets out why, from belt length to where the controls sit. If you are weighing up a purpose-built machine, our guide to <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">what a dog treadmill costs</a> sets out the price range.
           </p>`,
     },
     {

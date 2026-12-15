@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-11-25',
-  modified: '2026-12-04',
+  modified: '2026-12-15',
   h1: ['How Much Does a', 'Used Treadmill Cost?'],
   standfirst:
     'It depends far more on who is selling than on the brand. On 25 November 2026 maker scratch-and-dent units were selling at about 87% of the new price, remanufactured gym treadmills cost $3,799 to $10,599 at one specialist dealer, and one resale marketplace put a typical used Peloton Tread sale at about $1,800. With Black Friday cutting new prices this week, a used home treadmill is only a bargain once moving, wear parts and the missing warranty are counted. Here are the dated pairs, the hidden costs and the sums.',
@@ -99,7 +99,7 @@ export default {
             a new commercial price, but that is still more than almost any new home treadmill. Third, the Peloton
             figures compare old machines against the dearer models that replaced them on 1 October 2026; against the
             Black Friday <a href="/peloton-tread/" class="text-[#0F62FE] font-medium" data-autolink>Tread Vision</a> price of $2,795 (Peloton, 24 Nov 2026) the same $1,800 is 64%, which is why the
-            sale matters so much. Before paying for a used Tread, run through the common faults in our <a href="/peloton-tread-troubleshooting/" class="text-[#0F62FE] font-medium">Peloton Tread troubleshooting</a> guide, from the safety key to belt tension and tracking.
+            sale matters so much. Before paying for a used Tread, run through the common faults in our <a href="/peloton-tread-troubleshooting/" class="text-[#0F62FE] font-medium">Peloton Tread troubleshooting</a> guide, from the safety key to belt tension and tracking. For every current model with its dated price, see our <a href="/treadmill-price-list/">treadmill price list for 2026</a>.
           </p>
           <p>
             We could not read used or refurbished prices from NordicTrack, ProForm, Sole, Horizon, Bowflex, Johnson

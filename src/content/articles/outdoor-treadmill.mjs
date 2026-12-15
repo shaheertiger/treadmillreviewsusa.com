@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-15',
   socialProof: '1.2k',
   h1: ['Treadmill Outdoors:', 'Can You Keep One Outside?'],
   standfirst:
@@ -287,7 +287,7 @@ export default {
             are still electrical equipment with their own manuals; check yours rather than assuming
             it is built for outdoor conditions. Our guide to
             <a href="/treadmill-for-dogs/" class="text-[#0F62FE] font-medium">treadmills for dogs</a>
-            covers safe use. If you are still choosing one, our <a href="/best-dog-treadmills/" class="text-[#0F62FE] font-medium">dog treadmill roundup</a> sorts six models by dog size.
+            covers safe use. If you are still choosing one, our <a href="/best-dog-treadmills/" class="text-[#0F62FE] font-medium">dog treadmill roundup</a> sorts six models by dog size. Before you buy, our guide to <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">dog treadmill costs</a> explains what to budget.
           </p>
           <p>
             For a wider view of how each type is built, see our explainer on the

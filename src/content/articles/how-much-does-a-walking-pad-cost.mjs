@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-11-21',
-  modified: '2026-12-11',
+  modified: '2026-12-15',
   h1: ['How Much Does', 'a Walking Pad Cost?'],
   standfirst: `Most walking pads cost between about $130 and $450, and pads with incline, a handrail or a fold-up running mode stretch the range to roughly $800. Here is what each type costs today, what the extra money buys, and what you will spend after checkout.`,
   ctas: [
@@ -81,7 +81,7 @@ export default {
             The table gives typical US ranges for new pads, with example listings from the makers'
             own stores. Every example price was read from the maker's store on 21 November 2026,
             the week before Black Friday, so several were already below the "compare at" price
-            printed next to them. Prices move week to week; treat the examples as anchors, not quotes.
+            printed next to them. Prices move week to week; treat the examples as anchors, not quotes. For every current model with its dated price, see our <a href="/treadmill-price-list/">treadmill price list for 2026</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -447,6 +447,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'Treadmill Price List 2026: 84 Models From $133 to $7,829',
+      blurb: 'Treadmill prices on 15 Dec 2026: 84 models from $132.99 to $7,829.',
+      url: '/treadmill-price-list/',
+    },
     {
       kicker: 'Cost',
       title: 'How Much Does a DeerRun Walking Pad Cost?',

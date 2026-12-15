@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Dog Treadmills for Large Dogs',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-15',
   socialProof: '1.6k',
   h1: ['Best Dog Treadmills for Large Dogs', 'Long Enough for Big Breeds'],
   standfirst:
@@ -92,7 +92,7 @@ export default {
             We have not tested these machines, and we review treadmills for people rather than for
             dogs. The picks were made from manufacturer pages, specialist dealer listings, warranty
             and returns terms, and independent coverage, checked on 14 October 2026. Three filters
-            did most of the work.
+            did most of the work. For a 30 to 60 lb dog, our guide to the <a href="/best-dog-treadmills-for-medium-dogs/">best dog treadmills for medium dogs</a> lists every running length we could confirm.
           </p>
           <p>
             <strong>Length first.</strong> A machine qualified only if its running surface is long
@@ -307,7 +307,7 @@ export default {
             charges a $300 cancellation fee on Dog Runner machines and $325 on Dog Trotter slatmills,
             and accepts no returns on either once shipped. Jog A Dog advertises a 30-day money-back
             guarantee, with the buyer paying the shipping costs. Read the terms of the seller you
-            actually buy from, on the day you buy.
+            actually buy from, on the day you buy. For the full picture of prices and the costs on top, see our guide to <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a dog treadmill costs</a>.
           </p>
           <p>
             <strong>Warranty.</strong> The sources disagree on two of these makers. Dog Trotter USA’s

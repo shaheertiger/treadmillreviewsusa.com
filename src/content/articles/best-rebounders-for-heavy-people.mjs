@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-12-07',
-  modified: '2026-12-09',
+  modified: '2026-12-15',
   socialProof: '1.1k',
   h1: ['Best Rebounders', 'for Heavy People'],
   standfirst:
@@ -96,7 +96,7 @@ export default {
             Every rating above is the maker's stated maximum user weight, taken from the Amazon listing's title or
             feature bullets. None of them is a target. The guide after the cards explains how much margin to leave,
             why the suspension matters as much as the frame, and what a tall, heavy user should check before
-            ordering.
+            ordering. If you are tall or want room for lateral moves, our guide to the <a href="/best-48-inch-rebounders/">best 48-inch rebounders</a> compares the large frames.
           </p>`,
     },
     {
@@ -649,6 +649,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best 48-Inch Rebounders',
+      blurb: 'The BCAN BT2 48" is the best 48-inch rebounder for most: 550 lb rating and a 3-height handle for $142.48 on 15 Dec 2026.',
+      url: '/best-48-inch-rebounders/',
+    },
     {
       kicker: 'Picks',
       title: 'Best Rebounders for Seniors',

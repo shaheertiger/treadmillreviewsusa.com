@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-06',
-  modified: '2026-12-08',
+  modified: '2026-12-15',
   socialProof: '1.4k',
   h1: ['Buying a Treadmill', 'for the Whole Family'],
   standfirst:
@@ -189,7 +189,7 @@ export default {
             disable or bypass a safety feature for convenience.
           </p>
           <p>
-            One family member we are asked about more than you might expect is the dog; our guide to <a href="/treadmill-for-dogs/" class="text-[#0F62FE] font-medium">treadmills for dogs</a> explains why a <a href="/dog-treadmill-vs-human-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>human treadmill</a> is a compromise and the safety rules that are not negotiable. If a dedicated machine makes more sense, our <a href="/best-dog-treadmills/" class="text-[#0F62FE] font-medium">best dog treadmills</a> sort six purpose-built models by size, from toy breeds to giants.
+            One family member we are asked about more than you might expect is the dog; our guide to <a href="/treadmill-for-dogs/" class="text-[#0F62FE] font-medium">treadmills for dogs</a> explains why a <a href="/dog-treadmill-vs-human-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>human treadmill</a> is a compromise and the safety rules that are not negotiable. If a dedicated machine makes more sense, our <a href="/best-dog-treadmills/" class="text-[#0F62FE] font-medium">best dog treadmills</a> sort six purpose-built models by size, from toy breeds to giants. To budget for one, see our guide to <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a dog treadmill costs</a>.
           </p>`,
     },
     {

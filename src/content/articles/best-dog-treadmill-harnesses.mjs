@@ -5,10 +5,10 @@ export default {
     'The Blue-9 Balance Harness is the best dog treadmill harness for fit and movement; the rabbitgoo is under $20. Five picks; never tie a dog to a treadmill.',
   crumbLabel: 'Best Dog Treadmill Harnesses',
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-11-06',
-  modified: '2026-11-28',
+  modified: '2026-12-15',
   socialProof: '1.1k',
   h1: ['Best Dog Harnesses', 'for Treadmill Training'],
   standfirst:
@@ -192,7 +192,7 @@ export default {
             A harness does not change the machine. Dog treadmills are built for a dog's gait: longer belts for
             their body length, side panels so they cannot step off sideways by accident, low decks, and speed
             ranges suited to dogs. A human treadmill has none of these, and its exposed sides and rear roller are a
-            greater hazard to paws and fur. For toy and small breeds, our <a href="/best-dog-treadmills-for-small-dogs/" class="text-[#0F62FE] font-medium">small dog treadmill picks</a> start with the GoPet PetRun PR700, rated for dogs up to 44 lb.
+            greater hazard to paws and fur. For toy and small breeds, our <a href="/best-dog-treadmills-for-small-dogs/" class="text-[#0F62FE] font-medium">small dog treadmill picks</a> start with the GoPet PetRun PR700, rated for dogs up to 44 lb. For mid-sized breeds, our <a href="/best-dog-treadmills-for-medium-dogs/" class="text-[#0F62FE] font-medium">medium dog treadmill picks</a> cover the in-between sizes.
           </p>
           <p>
             Some owners do use a human treadmill for a calm, medium-sized dog at walking pace, under constant
@@ -226,7 +226,7 @@ export default {
           <p>
             <strong>Anxious dogs</strong> that will not settle on a stationary belt after patient introduction may
             never take to it. That is fine. Walks, scent work and play meet most dogs' needs better than a
-            treadmill does, and a treadmill is a supplement for bad weather or busy days, not a replacement.
+            treadmill does, and a treadmill is a supplement for bad weather or busy days, not a replacement. That is worth weighing before you spend: our guide to <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">dog treadmill costs</a> sets out what one is likely to cost.
           </p>`,
     },
   ],

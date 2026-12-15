@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-11-25',
-  modified: '2026-12-10',
+  modified: '2026-12-15',
   h1: ['SereneLife Treadmills:', 'Models, Specs and What to Check'],
   standfirst:
     'SereneLife is a real brand, owned by Sound Around, Inc. of Brooklyn, the company behind Pyle, and its treadmills are cheap compact walkers rather than running machines. On Amazon on 25 November 2026 its folding treadmills ran from $237.89 to $314.91 and its walking pads from $167.29, nearly all rated to about 265 lb, with a one-year warranty in the listing details. This guide sets out every current model, which listing figures disagree, and what to check before you order.',
@@ -219,7 +219,7 @@ export default {
             sells a dog treadmill, the SLTRDG10, which our guide to the
             <a href="/best-dog-treadmills/" class="text-[#0F62FE] font-medium">best dog treadmills</a> covers. A general
             home-goods brand is not a bad sign in itself, but it does mean SereneLife is not a specialist treadmill
-            maker with its own service network.
+            maker with its own service network. If it is the dog treadmill you are pricing, our guide to <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a dog treadmill costs</a> puts it in context.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What points to a real, if basic, product</h3>
           <ul>

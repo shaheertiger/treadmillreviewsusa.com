@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'How Much Should You Spend?',
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-09-08',
-  modified: '2026-12-03',
+  modified: '2026-12-15',
   socialProof: '4.9k',
   h1: ['How Much Should You', 'Spend on a Treadmill?'],
   standfirst:
@@ -48,7 +48,7 @@ export default {
             walking habit is the most common and most expensive error in this category. Our
             <a href="/best-walking-treadmills/" class="text-[#0F62FE] font-medium">walking guide</a>
             and <a href="/best-treadmills-for-running/" class="text-[#0F62FE] font-medium">running guide</a>
-            cover each case.
+            cover each case. For every current model with its dated price, see our <a href="/treadmill-price-list/">treadmill price list for 2026</a>.
           </p>`,
     },
     {
@@ -368,6 +368,12 @@ export default {
   ],
   relatedHeading: 'Related Budget &amp; Value Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'Treadmill Price List 2026: 84 Models From $133 to $7,829',
+      blurb: 'Treadmill prices on 15 Dec 2026: 84 models from $132.99 to $7,829.',
+      url: '/treadmill-price-list/',
+    },
     {
       kicker: 'Components',
       title: 'Cheap vs. Premium Treadmill',

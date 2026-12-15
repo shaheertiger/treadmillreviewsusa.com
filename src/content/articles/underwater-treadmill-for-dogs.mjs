@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-15',
   socialProof: '1.2k',
   h1: ['Underwater Treadmill for Dogs:', 'Canine Hydrotherapy Explained'],
   standfirst:
@@ -274,7 +274,7 @@ export default {
             one practice paying $33,000 including shipping and a digital monitor; that figure is
             from years ago and current prices are likely higher. Lower-priced imported units are
             advertised on wholesale marketplaces, but we have not assessed them, and water,
-            electricity and a dog in one box is not where to economise.
+            electricity and a dog in one box is not where to economise. For what a dry dog treadmill costs to own instead, see our <a href="/how-much-does-a-dog-treadmill-cost/" class="text-[#0F62FE] font-medium">dog treadmill price guide</a>.
           </p>
           <p>
             <strong>Space.</strong> In the 2024 Veterinary Practice News coverage, an equipment

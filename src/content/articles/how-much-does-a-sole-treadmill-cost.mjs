@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 15, 2026',
   published: '2026-11-22',
-  modified: '2026-12-07',
+  modified: '2026-12-15',
   socialProof: '1.1k',
   h1: ['How Much Does a', 'Sole Treadmill Cost?'],
   standfirst:
@@ -37,7 +37,7 @@ export default {
             <strong>A Sole treadmill costs $899.99 to $2,899.99 on Sole&rsquo;s own store (22 November 2026). The F63
             at $1,099.99 is the usual entry point for runners, the F80 at $1,499.99 adds a 10.1-inch touchscreen, and the
             F85 at $1,999.99 adds a 22-inch-wide deck and a 15.6-inch screen.</strong> There is no subscription to add,
-            which makes a Sole cheaper over five years than many treadmills with a lower sticker price.
+            which makes a Sole cheaper over five years than many treadmills with a lower sticker price. Our <a href="/treadmill-price-list/" class="text-[#0F62FE] font-medium">treadmill price list</a> puts Sole’s models next to those of other brands.
           </p>
           <ul>
             <li><strong>Under $1,000:</strong> F50, $899.99 (walking and jogging, 10 mph).</li>
