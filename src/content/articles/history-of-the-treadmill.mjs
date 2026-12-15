@@ -3,8 +3,8 @@ const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
 
 export default {
   slug: 'history-of-the-treadmill',
-  title: "When Was the Treadmill Invented? 1818, by William Cubitt",
-  description: "The treadmill was invented in 1818 by William Cubitt (1785-1861) for prisons. Hagen patented a training treadmill in 1913; Staub's home one came in the 1960s.",
+  title: "When Was the Treadmill Invented? 1818 Prisons to 1960s Homes",
+  description: "The treadmill was invented in 1818 by William Cubitt as a prison treadwheel; a training treadmill was patented in 1913 and home models arrived in the 1960s.",
   crumbLabel: 'History of the Treadmill',
   kicker: 'History',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
