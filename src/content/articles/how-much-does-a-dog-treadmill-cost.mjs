@@ -177,8 +177,7 @@ export default {
             <tbody>
               <tr><td class="${td}">HotFeed Dog Slat Mill (Medium)</td><td class="${td}">$499.99</td><td class="${td}">Carbon steel frame, fiberglass running belt, aluminum rollers, acrylic side panels, 3-level brake; 66 x 20 x 56 in.</td></tr>
               <tr><td class="${td}">MlemGirove Dog Treadmill</td><td class="${td}">$589.99 (a second listing $719.99)</td><td class="${td}">Pin-hinged slat track, disc brake with lock, speed and distance monitor</td></tr>
-              <tr><td class="${td}">PawArmorX98 Curved Dog Treadmill</td><td class="${td}">$599.99 to $799.99 across three listings</td><td class="${td}">Curved track, silicone-wrapped slats, disc brake, steel frame, aluminum alloy hubs, incline to 4.6 degrees</td></tr>
-              <tr><td class="${td}">PawArmor Curved Dog Treadmill</td><td class="${td}">$649.99 (another listing $839.99)</td><td class="${td}">Silicone slats, disc brakes, aluminum hubs, adjustable incline</td></tr>
+              <tr><td class="${td}">PawArmorX98 (also listed as PawArmor) Curved Dog Treadmill</td><td class="${td}">$599.99 to $839.99 across five listings</td><td class="${td}">Curved track, silicone-wrapped slats, disc brakes, steel frame, aluminum alloy hubs, incline to 4.6 degrees</td></tr>
               <tr><td class="${td}">wyzqyam Dog Treadmill for Medium and Large Dogs</td><td class="${td}">$699.99 (75-inch version $799.99)</td><td class="${td}">Factory-assembled track, brake, speedometer, adjustable slope</td></tr>
               <tr><td class="${td}">PawPaw's Dog Treadmill (Medium)</td><td class="${td}">$719.99</td><td class="${td}">Carbon steel frame, solid wood belt, aluminum rollers</td></tr>
               <tr><td class="${td}">Moysoon Non-Motorized Dog Treadmill</td><td class="${td}">$899.99</td><td class="${td}">Hand brake, 5-level incline, pedometer; up to 300 lb</td></tr>
@@ -189,7 +188,7 @@ export default {
           <p>
             Most of the field sits between $499.99 and $899.99, with two outliers above it. Several brands sell
             the same design in more than one size or colour under separate listings at different prices, which is
-            why MlemGirove, PawArmor and PawArmorX98 each show more than one figure. Check which size a listing is
+            why MlemGirove and PawArmorX98 show more than one figure. Check which size a listing is
             for before comparing it with another brand: PawPaw's, for example, gives fit limits by size, with the
             Medium model for dogs up to 23.6 inches at the withers and a chest narrower than 16.5 inches, and the
             Large for withers up to 29.5 inches.
@@ -243,9 +242,10 @@ export default {
           </p>
           <h3>5. A small market, and no cheap platform to borrow</h3>
           <p>
-            The $170 dog treadmill exists because it shares its motor, belt and deck with walking pads made in
-            very large numbers; the listings say as much when they offer the machine as a walking pad for people
-            too. A slatmill has no such mass-market twin, so every part of it is made for this one use.
+            The $170 dog treadmill is built in the walking-pad format, a motor, a short belt and a deck, and the
+            listings say as much when they offer the machine as a walking pad for people too. It borrows a design
+            sold to a very large market. A slatmill has no such everyday twin, so its track, frame and brake are
+            made for this one use.
           </p>
           <p>
             The same pattern shows up in treadmills for people. A non-motorized curved treadmill also uses a
@@ -321,7 +321,7 @@ export default {
       html: `          <p>
             A treadwheel is the other dog-powered option. Instead of a flat track, the dog runs inside a large
             upright wheel, much like a hamster wheel built for a dog. GoPet's store listed four sizes on 15
-            December 2026, each with a cushioned matted running surface, tension control and a 1-year warranty.
+            December 2026, GoPet says its treadwheels have a cushioned, matted running surface; the two models we opened in detail listed tension control and a 1-year warranty.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -429,7 +429,7 @@ export default {
           <p>
             Spread over its life, even a mid-priced slatmill is cheap per session. A $499.99 slatmill used five
             times a week for two years works out to about 96 cents a session; a $2,195 Jog A Dog DC6 used the
-            same way for ten years, about 84 cents. The cheaper machine only stays cheaper if it lasts, which is
+            same way works out to about 84 cents a session if it lasts ten years. The cheaper machine only stays cheaper if it lasts, which is
             why parts and warranty belong in the price comparison.
           </p>`,
     },
@@ -582,7 +582,7 @@ export default {
       pros: [
         'Publishes fit limits by withers height and chest width for each size',
         'Solid wood slats rather than synthetic plank, per the listing',
-        'Carbon steel frame and aluminum rollers rated for sprint sessions',
+        'Carbon steel frame, and aluminum rollers PawPaw\'s says suit intensive sprints',
         'A Large model covers dogs up to 29.5 in. at the withers',
       ],
       cons: [
@@ -601,7 +601,7 @@ export default {
     },
     {
       q: 'Why are non-motorized dog treadmills so expensive?',
-      a: `Because a slatmill is a bigger, heavier machine than a budget motorized one, not a cheaper version of it. The listings describe a track of many linked slats in wood, fiberglass, silicone or ABS, carbon steel frames, aluminum rollers, disc or foot brakes and adjustable incline, on machines around 58 to 66 inches long. The $170 motorized units share their parts with mass-produced walking pads; slatmills have no such twin.`,
+      a: `Because a slatmill is a bigger, heavier machine than a budget motorized one, not a cheaper version of it. The listings describe a track of many linked slats in wood, fiberglass, silicone or ABS, carbon steel frames, aluminum rollers, disc or foot brakes and adjustable incline, with running areas or footprints of about 58 to 66 inches. The $170 motorized units are built like walking pads, and several are sold as walking pads for people too; slatmills have no such everyday twin.`,
     },
     {
       q: 'How much is a Jog A Dog treadmill?',
@@ -613,7 +613,7 @@ export default {
     },
     {
       q: 'How much does a dog treadwheel cost?',
-      a: `GoPet's store listed its dog treadwheels at $890 for the toy and small breed CG 4012D, $1,525 for the CS4814, $2,395 for the medium and large CS 6020 and $4,150 for the large-breed CS 7620 on 15 December 2026. All four carried a 1-year warranty.`,
+      a: `GoPet's store listed its dog treadwheels at $890 for the toy and small breed CG 4012D, $1,525 for the CS4814, $2,395 for the medium and large CS 6020 and $4,150 for the large-breed CS 7620 on 15 December 2026. The CS 6020 and CS 7620 pages both listed a 1-year warranty.`,
     },
     {
       q: 'Is a dog treadmill worth the money?',
