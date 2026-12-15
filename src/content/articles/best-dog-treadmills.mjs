@@ -85,7 +85,7 @@ export default {
             dogs. The picks were made from published specifications, manufacturer and specialist
             retailer listings, warranty terms, and independent coverage, checked on 13 October 2026.
             Every machine listed was shown as available to order from at least one US seller on that
-            date.
+            date. Treadmills built for dogs follow their own price ladder; see <a href="/how-much-does-a-dog-treadmill-cost/">how much does a dog treadmill cost</a>.
           </p>
           <p>
             The main filter was <strong>verifiability</strong>. Dog treadmills are a small
@@ -103,7 +103,7 @@ export default {
             listed by some dealers, but one dealer describes it as discontinued. And a well-regarded
             European <a href="/how-to-build-a-dog-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>slatmill</a> brand did not have a US listing or an official specification page we
             could read on the day we checked. If any of those is the machine you had in mind,
-            confirm the specification with the seller directly.
+            confirm the specification with the seller directly. For a 30 to 60 lb dog, our guide to the <a href="/best-dog-treadmills-for-medium-dogs/">best dog treadmills for medium dogs</a> lists every running length we could confirm.
           </p>
           <p>
             Beyond that, we favoured machines whose sellers state the running area plainly, give a
@@ -513,6 +513,18 @@ export default {
   ],
   relatedHeading: 'Related Dog &amp; Treadmill Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'How Much Does a Dog Treadmill Cost?',
+      blurb: 'A dog treadmill cost $170 to $250 for a budget motorized model and $500 to $1,400 for a slatmill on Amazon on 15 Dec 2026; US-made units…',
+      url: '/how-much-does-a-dog-treadmill-cost/',
+    },
+    {
+      kicker: 'Picks',
+      title: 'Best Dog Treadmills for Medium Dogs',
+      blurb: 'A 30 to 60 lb dog needs a deck twice its length.',
+      url: '/best-dog-treadmills-for-medium-dogs/',
+    },
     {
       kicker: 'Before You Buy',
       title: 'Can a Dog Use a Human Treadmill?',

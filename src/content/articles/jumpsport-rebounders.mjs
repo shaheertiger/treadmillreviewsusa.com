@@ -204,7 +204,7 @@ export default {
             Figures and prices are from JumpSport’s comparison page and product pages on 14 December 2026. The
             store also sold a 39-inch PRO WELLNESS at $449, which JumpSport describes as built on the 39-inch PRO
             platform with the same 36 adjustable cords and 300 lb rating in three colourways, and a handful of
-            clearance 39-inch PROs at $327.20 to $367.20, sold "as is" with no returns but with the warranty.
+            clearance 39-inch PROs at $327.20 to $367.20, sold "as is" with no returns but with the warranty. If you are tall or want room for lateral moves, our guide to the <a href="/best-48-inch-rebounders/">best 48-inch rebounders</a> compares the large frames.
           </p>
           <p>
             <strong>What JumpSport does not make any more,</strong> at least on its own store: straight-legged

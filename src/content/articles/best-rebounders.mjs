@@ -74,7 +74,7 @@ export default {
           <p>
             Check the weight rating against your own weight with a margin, then decide on bungees or
             springs and whether you want a handlebar. Those three choices narrow the field faster
-            than anything else. If you have settled on JumpSport, our guide to <a href="/jumpsport-rebounders/">JumpSport rebounders</a> decodes every model number and compares store and Amazon prices.
+            than anything else. If you have settled on JumpSport, our guide to <a href="/jumpsport-rebounders/">JumpSport rebounders</a> decodes every model number and compares store and Amazon prices. If you are tall or want room for lateral moves, our guide to the <a href="/best-48-inch-rebounders/">best 48-inch rebounders</a> compares the large frames.
           </p>`,
     },
     {
@@ -591,6 +591,12 @@ export default {
   ],
   relatedHeading: 'Related Home Gym Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best 48-Inch Rebounders',
+      blurb: 'The BCAN BT2 48" is the best 48-inch rebounder for most: 550 lb rating and a 3-height handle for $142.48 on 15 Dec 2026.',
+      url: '/best-48-inch-rebounders/',
+    },
     {
       kicker: 'Compare',
       title: 'Mini Trampoline vs Rebounder: Same Thing?',

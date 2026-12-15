@@ -81,7 +81,7 @@ export default {
           <p>
             Every machine here can be switched on, started and run from its own console with no account, no app and
             no payment. The differences that matter at this price are deck length, top speed, weight rating and how
-            long the maker stands behind the parts that wear.
+            long the maker stands behind the parts that wear. If you want a treadmill that needs no phone at all, not just no fee, see our guide to the <a href="/best-treadmills-without-apps/">best treadmills without apps</a>.
           </p>`,
     },
     {
@@ -602,6 +602,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Treadmills Without Apps',
+      blurb: 'The Horizon T202 ($799.99) runs fully from its console: no app, account or Wi-Fi.',
+      url: '/best-treadmills-without-apps/',
+    },
     {
       kicker: 'Picks',
       title: 'Best Incline Treadmills Without Subscription',

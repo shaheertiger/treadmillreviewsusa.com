@@ -68,7 +68,7 @@ export default {
       html: `          <p>
             The table compares the typical home human treadmill with a typical purpose-built
             motorised dog treadmill. Individual machines vary, so treat it as a map of what to check
-            rather than a verdict on any model.
+            rather than a verdict on any model. Treadmills built for dogs follow their own price ladder; see <a href="/how-much-does-a-dog-treadmill-cost/">how much does a dog treadmill cost</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead>

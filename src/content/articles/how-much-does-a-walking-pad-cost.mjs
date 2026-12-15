@@ -81,7 +81,7 @@ export default {
             The table gives typical US ranges for new pads, with example listings from the makers'
             own stores. Every example price was read from the maker's store on 21 November 2026,
             the week before Black Friday, so several were already below the "compare at" price
-            printed next to them. Prices move week to week; treat the examples as anchors, not quotes.
+            printed next to them. Prices move week to week; treat the examples as anchors, not quotes. For every current model with its dated price, see our <a href="/treadmill-price-list/">treadmill price list for 2026</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -447,6 +447,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'Treadmill Price List 2026: 84 Models From $133 to $7,829',
+      blurb: 'Treadmill prices on 15 Dec 2026: 84 models from $132.99 to $7,829.',
+      url: '/treadmill-price-list/',
+    },
     {
       kicker: 'Cost',
       title: 'How Much Does a DeerRun Walking Pad Cost?',

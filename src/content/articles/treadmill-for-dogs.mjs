@@ -66,7 +66,7 @@ export default {
             Understanding what a dog treadmill changes is the clearest way to see what a human
             treadmill gets wrong for a dog. The differences are not cosmetic; each one addresses a
             specific problem with putting a four-legged animal on a belt designed for a two-legged
-            one.
+            one. Treadmills built for dogs follow their own price ladder; see <a href="/how-much-does-a-dog-treadmill-cost/">how much does a dog treadmill cost</a>.
           </p>
           <ul>
             <li><strong>A longer deck, sized to a dog's stride.</strong> A trotting or running dog
@@ -647,6 +647,12 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Cost',
+      title: 'How Much Does a Dog Treadmill Cost?',
+      blurb: 'A dog treadmill cost $170 to $250 for a budget motorized model and $500 to $1,400 for a slatmill on Amazon on 15 Dec 2026; US-made units…',
+      url: '/how-much-does-a-dog-treadmill-cost/',
+    },
     {
       kicker: 'Safety',
       title: 'Treadmill Safety Tips',

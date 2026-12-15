@@ -89,7 +89,7 @@ export default {
       html: `          <p>
             We have not tested these machines, and we review treadmills for people rather than for dogs. The
             picks were made from dealer and retailer listings, the makers’ own pages where they loaded, and
-            independent coverage, all checked on 5 November 2026. Four filters did the work.
+            independent coverage, all checked on 5 November 2026. Four filters did the work. For a 30 to 60 lb dog, our guide to the <a href="/best-dog-treadmills-for-medium-dogs/">best dog treadmills for medium dogs</a> lists every running length we could confirm.
           </p>
           <p>
             <strong>Built for dogs.</strong> Every machine here is sold as a dog treadmill, with a slow
@@ -488,6 +488,12 @@ export default {
   ],
   relatedHeading: 'Related Dog &amp; Treadmill Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Dog Treadmills for Medium Dogs',
+      blurb: 'A 30 to 60 lb dog needs a deck twice its length.',
+      url: '/best-dog-treadmills-for-medium-dogs/',
+    },
     {
       kicker: 'Roundup',
       title: 'Best Dog Treadmills',

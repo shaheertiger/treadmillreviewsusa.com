@@ -75,6 +75,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-home/',
           },
           {
+            title: 'Best 48-Inch Rebounders (2026): 7 Big-Frame Picks, 44 to 51 in.',
+            description:
+              'The BCAN BT2 48" is the best 48-inch rebounder for most: 550 lb rating and a 3-height handle for $142.48 on 15 Dec 2026. Seven large picks from 44 to 51 in.',
+            badge: 'Roundup',
+            url: '/best-48-inch-rebounders/',
+          },
+          {
             title: 'Best Resistance Band Bars (2026): 7 Bar and Band Kits Compared',
             description:
               'The Gorilla Bow Original is the best resistance band bar kit: a 56 in. bow and 8 bands up to 330 lb, $229.99 on Amazon on 11 Dec 2026. Seven kits from $54.95.',
@@ -309,6 +316,13 @@ export const SECTIONS: Section[] = [
               'Six machines judged at 2.5–4 mph, the speeds most treadmills are actually used at.',
             badge: 'Pillar guide',
             url: '/best-walking-treadmills/',
+          },
+          {
+            title: 'Best Treadmills for Long Walks (2026): 6 Picks for 2+ Hours a Day',
+            description:
+              'The LifeSpan TR5000B Pro+ is rated for 9 hours of walking a day ($1,699, 15 Dec 2026). Six picks with a stated run-time or continuous-duty rating.',
+            badge: 'Roundup',
+            url: '/best-treadmills-for-long-walks/',
           },
           {
             title: 'Best Treadmills With Adjustable Handlebars (2026): 7 Picks',
@@ -625,6 +639,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-without-subscriptions/',
           },
           {
+            title: 'Best Treadmills Without Apps (2026): 7 Picks That Need No Phone',
+            description:
+              'The Horizon T202 ($799.99) runs fully from its console: no app, account or Wi-Fi. Seven treadmills and pads from $139.99, checked on 15 Dec 2026.',
+            badge: 'Roundup',
+            url: '/best-treadmills-without-apps/',
+          },
+          {
             title: 'Best Running Treadmills Without Subscription (2026): 7 at 12 MPH',
             description:
               'The SOLE F65 is the best running treadmill without a subscription: 12 mph, a 20 x 60 in. deck and a free app for $1,399.99 (13 Dec 2026). 7 picks from $627.',
@@ -853,6 +874,13 @@ export const SECTIONS: Section[] = [
               'Purpose-built dog treadmills sized by breed, with the safety rules that matter more than the machine.',
             badge: 'Dogs',
             url: '/best-dog-treadmills/',
+          },
+          {
+            title: 'Best Dog Treadmills for Medium Dogs (2026): 30 to 60 lb Picks',
+            description:
+              'A 30 to 60 lb dog needs a deck twice its length. HSAUPI’s 58 x 18 in. slatmill suits dogs up to 26 in. long, $999.49; most motorised belts are 35 to 41 in.',
+            badge: 'Roundup',
+            url: '/best-dog-treadmills-for-medium-dogs/',
           },
           {
             title: "Best Dog Treadmill Harnesses",
@@ -1087,6 +1115,20 @@ export const SECTIONS: Section[] = [
               'Typical US prices from walking pads to gym machines, what each tier buys, and the costs after checkout.',
             badge: 'Price tiers',
             url: '/how-much-does-a-treadmill-cost/',
+          },
+          {
+            title: 'Treadmill Price List 2026: 84 Models From $133 to $7,829',
+            description:
+              'Treadmill prices on 15 Dec 2026: 84 models from $132.99 to $7,829. Median walking pad $299.99, median full-size treadmill $1,299. Tables by type and brand.',
+            badge: 'Cost guide',
+            url: '/treadmill-price-list/',
+          },
+          {
+            title: 'How Much Does a Dog Treadmill Cost? (2026): $170 to $2,995',
+            description:
+              'A dog treadmill cost $170 to $250 for a budget motorized model and $500 to $1,400 for a slatmill on Amazon on 15 Dec 2026; US-made units ran $590 to $2,995.',
+            badge: 'Cost guide',
+            url: '/how-much-does-a-dog-treadmill-cost/',
           },
           {
             title: 'Best Treadmills Under $100 (2026): 7 Walking Pads From $65.95',

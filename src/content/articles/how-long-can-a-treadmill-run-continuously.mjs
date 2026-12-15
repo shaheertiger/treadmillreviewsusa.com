@@ -104,7 +104,7 @@ export default {
             the rest periods differ: 10 minutes in the budget manuals, 15 to 30 minutes on the
             WalkingPad help page and half an hour in its FAQ. Third, WalkingPad&rsquo;s own two pages
             do not agree on walking-only machines (2 hours on the help centre, 1 hour in the FAQ);
-            when a maker gives two numbers, plan around the shorter one.
+            when a maker gives two numbers, plan around the shorter one. If your walks run past an hour, our guide to the <a href="/best-treadmills-for-long-walks/">best treadmills for long walks</a> lists only machines whose makers state a run-time or continuous-duty rating.
           </p>
           <p>
             The LifeSpan figures are a different kind of number. &ldquo;Recommended use: 9 hours per
@@ -523,6 +523,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Treadmills for Long Walks',
+      blurb: 'The LifeSpan TR5000B Pro+ is rated for 9 hours of walking a day ($1,699, 15 Dec 2026).',
+      url: '/best-treadmills-for-long-walks/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Walking Treadmills',
