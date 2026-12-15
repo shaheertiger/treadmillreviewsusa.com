@@ -27,7 +27,7 @@ export default {
           put the incline, the running mode or the workout programs in an app; some big-brand machines let you walk
           from the console but keep their best features behind a login. This page is about the stricter question
           readers actually ask: which treadmills do everything that matters from the machine itself? Below are seven,
-          five treadmills and two walking pads plus one treadmill with no motor at all, from $139.99 to $2,299.00 on
+          four motorized treadmills, two walking pads and one treadmill with no motor at all, from $139.99 to $2,299.00 on
           Amazon on 15 December 2026, with exactly what each listing and maker says works without an app.`,
   sections: [
     {
@@ -41,7 +41,7 @@ export default {
           </p>
           <ul>
             <li><strong>Best overall:</strong> <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium">Horizon T202</a>, $799.99. Horizon's own comparison chart says it has no JRNY adaptive-workout feature at all; Bluetooth only passes your numbers out if you want it to.</li>
-            <li><strong>Best for serious runners:</strong> Spirit XT285, $2,299.00, with ten direct speed buttons, ten direct incline buttons, handlebar toggles, 21 console programs and a lifetime frame, motor and deck warranty, per Spirit.</li>
+            <li><strong>Best for serious runners:</strong> Spirit XT285, $2,299.00, with ten direct speed buttons, ten direct incline buttons, handlebar toggles, 18 console programs and a lifetime frame, motor and deck warranty, per Spirit.</li>
             <li><strong>Most programs under $800:</strong> Schwinn 810, $764.15, 16 programs and 2 user profiles on a backlit LCD; the only paid feature is the optional Explore the World routes app.</li>
             <li><strong>Best budget:</strong> Schwinn Fitness SFT3.5, $549.99, six programs, a 0 to 10% motorized incline and three LED windows.</li>
             <li><strong>Walking pads that need no app:</strong> the Sunny Wi-Fi Treadpad ($299.99) and the UREVO 6% Manual Incline pad ($139.99) both ship with a remote; the Sunny Foldable Manual Walking Treadmill ($199.99) needs no electricity at all.</li>
@@ -72,7 +72,7 @@ export default {
             </thead>
             <tbody>
               <tr><td class="${td}">Horizon T202</td><td class="${td}">Most homes</td><td class="${td}">EasyDial speed and incline on the grips, console keys, 6 programs</td><td class="${td}">$799.99</td></tr>
-              <tr><td class="${td}">Spirit XT285</td><td class="${td}">Runners who want buttons, not menus</td><td class="${td}">Direct speed and incline buttons, handlebar toggles, 21 programs</td><td class="${td}">$2,299.00</td></tr>
+              <tr><td class="${td}">Spirit XT285</td><td class="${td}">Runners who want buttons, not menus</td><td class="${td}">Direct speed and incline buttons, handlebar toggles, 18 programs</td><td class="${td}">$2,299.00</td></tr>
               <tr><td class="${td}">Schwinn 810</td><td class="${td}">Program variety on a budget</td><td class="${td}">Backlit LCD console, 16 programs, 2 user profiles</td><td class="${td}">$764.15</td></tr>
               <tr><td class="${td}">Schwinn Fitness SFT3.5</td><td class="${td}">Smallest spend on a real treadmill</td><td class="${td}">Three LED windows, 6 programs, motorized incline</td><td class="${td}">$549.99</td></tr>
               <tr><td class="${td}">Sunny Wi-Fi Treadpad</td><td class="${td}">Under-desk walking, no phone</td><td class="${td}">Included remote and LED display</td><td class="${td}">$299.99</td></tr>
@@ -157,7 +157,7 @@ export default {
             </thead>
             <tbody>
               <tr><td class="${td}">Horizon T202</td><td class="${td}">EasyDial on right grip, console</td><td class="${td}">EasyDial on left grip, console</td><td class="${td}">6 on console</td><td class="${td}">Free app; FTMS metrics to Peloton, Zwift, Kinomap; Strava sync. No JRNY (Horizon)</td></tr>
-              <tr><td class="${td}">Spirit XT285</td><td class="${td}">10 direct buttons, handlebar toggle</td><td class="${td}">10 direct buttons, handlebar toggle</td><td class="${td}">21 on console (Spirit)</td><td class="${td}">Bluetooth FTMS to apps such as Zwift and Kinomap; Spirit Fit app; audio and HR</td></tr>
+              <tr><td class="${td}">Spirit XT285</td><td class="${td}">10 direct buttons, handlebar toggle</td><td class="${td}">10 direct buttons, handlebar toggle</td><td class="${td}">18 on console (Spirit)</td><td class="${td}">Bluetooth FTMS to apps such as Zwift and Kinomap; Spirit Fit app; audio and HR</td></tr>
               <tr><td class="${td}">Schwinn 810</td><td class="${td}">Console</td><td class="${td}">Console, 0–10% motorized</td><td class="${td}">16, plus 2 user profiles</td><td class="${td}">Explore the World routes (subscription), Zwift; "partial FTMS" (Schwinn)</td></tr>
               <tr><td class="${td}">Schwinn Fitness SFT3.5</td><td class="${td}">Console</td><td class="${td}">Console, 0–10% motorized</td><td class="${td}">6 on console</td><td class="${td}">Bluetooth speaker for your music; no app named in the listing</td></tr>
               <tr><td class="${td}">Sunny Wi-Fi Treadpad</td><td class="${td}">Included remote</td><td class="${td}">None (flat pad)</td><td class="${td}">Not stated</td><td class="${td}">Free SunnyFit app: tracking, guided workouts, routes; Wi-Fi to smart TV</td></tr>
@@ -284,7 +284,7 @@ export default {
           </p>
           <p>
             <strong>Step 1: find the console spec, not the marketing.</strong> Look for a list of console programs,
-            direct speed or incline keys, and a display description. Spirit publishes all three for the XT285: 21
+            direct speed or incline keys, and a display description. Spirit publishes all three for the XT285: 18
             programs by name, direct speed buttons at 1, 2, 3, 4, 5, 6, 7, 8, 10 and 12 mph, and direct incline buttons
             at 0 to 12. A treadmill with that much on the console does not need a phone.
           </p>
@@ -332,9 +332,10 @@ export default {
             shows how that works on a tablet.
           </p>
           <p>
-            The same goes for the heart rate side. The Horizon, Spirit and Schwinn 810 all list hand-grip pulse
-            sensors or a wireless receiver, so you can see a heart rate on the console without pairing anything to
-            a phone.
+            The same goes for the heart rate side. Horizon lists hand-grip sensors and a Bluetooth wireless
+            receiver on the T202, the Schwinn 810 has heart rate contact grips, and Spirit says the XT285 pairs with a
+            Bluetooth or 5KHz chest strap (sold separately), so you can see a heart rate on the console without
+            pairing anything to a phone.
           </p>`,
     },
     {
@@ -407,7 +408,7 @@ export default {
       pros: [
         'Ten direct speed buttons (1 to 12 mph) and ten direct incline buttons (0 to 12), per Spirit',
         'Handlebar toggles for speed and incline, per the Amazon listing',
-        '21 console programs including 5K, 10K and 4 heart rate control programs',
+        '18 console programs including 5K, 10K and 4 heart rate control programs',
         'The longest warranty here: lifetime frame, motor and deck and 10 years on parts',
       ],
       cons: [
