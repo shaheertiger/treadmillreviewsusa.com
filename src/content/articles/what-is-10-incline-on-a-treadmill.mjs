@@ -68,6 +68,7 @@ export default {
             units of horizontal distance, so it is exactly 1 in 10. Every other number on this page
             comes from that one ratio and a little trigonometry, worked out by calculator rather
             than estimated.
+           For a closer look at the gentle end of the console, including how 1% to 5% compare, see <a href="/what-is-3-incline-on-a-treadmill/">what 3% incline is on a treadmill</a>.
           </p>
           <ul>
             <li><strong>Angle:</strong> degrees = arctan(grade &divide; 100). For 10%, that is

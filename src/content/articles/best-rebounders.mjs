@@ -70,6 +70,8 @@ export default {
             Each card gives the frame size, suspension, weight rating and other figures we could
             confirm from two sources, the price range we saw, and who the rebounder suits. Where
             sources disagreed, the card says so rather than choosing a number.
+           If you want a cheaper frame with a handlebar, our guide to the <a href="/best-mini-trampolines/">best mini trampolines</a> compares seven adult models from $54.99 to $199.99.
+           If you have already settled on steel springs, our guide to the <a href="/best-spring-rebounders/">best rebounder with springs</a> compares spring count, mat size, weight limits and warranties.
           </p>
           <p>
             Check the weight rating against your own weight with a margin, then decide on bungees or

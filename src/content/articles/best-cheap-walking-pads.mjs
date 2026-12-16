@@ -90,6 +90,7 @@ export default {
             and the cons flag the cases where the figure looks like a peak rating dressed up as a working one.
             For one budget brand whose listings make big claims, see our
             <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a>.
+           If your budget stops at $200, our guide to the <a href="/best-cheap-walking-pads-with-incline/">best cheap walking pads with incline</a> compares seven pads from $99.98 to $195.99, including 12% and 15% auto incline models.
           </p>`,
     },
     {

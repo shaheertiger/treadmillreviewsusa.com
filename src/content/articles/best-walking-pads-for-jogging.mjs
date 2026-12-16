@@ -67,6 +67,7 @@ export default {
             listing says, belt size, weight limit, motor and whether the listing mentions a safety key. Prices are what
             Amazon showed on 4 December 2026. The order is by belt length, because for jogging that matters more than any
             other figure.
+           If you want a pad that both tilts and reaches running speed, our guide to the <a href="/fastest-walking-pads-with-incline/">fastest walking pads with incline</a> compares seven 2-in-1 pads that reach 6 to 8 mph.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[820px] w-full text-sm border-collapse">
             <thead>
