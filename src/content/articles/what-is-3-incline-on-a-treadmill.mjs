@@ -338,11 +338,13 @@ export default {
             and once on a level road.
           </p>
           <p>
-            The abstract reports that, at every speed except the fastest, oxygen uptake on the
-            road was significantly <em>less</em> than on the treadmill at 3%. In other words, a 3%
-            treadmill was measurably harder than running the same pace outdoors on the flat for
-            those runners. Only at 5.0 metres per second did the road figure fall between 1% and
-            2% without being significantly different from any treadmill grade.
+            The abstract reports that at four of the six speeds (the two slowest, and 4.17 and
+            4.58 metres per second), oxygen uptake on the road was significantly <em>less</em> than
+            on the treadmill at 3%, and at 3.75 metres per second it was significantly different
+            from 3% but not from 1%. In other words, a 3% treadmill was measurably harder than
+            running the same pace outdoors on the flat for those runners. Only at 5.0 metres per
+            second did the road figure fall between 1% and 2% without being significantly
+            different from any treadmill grade.
           </p>
           <p>
             The ACSM running equation gives a feel for how much harder. As used by Dugas and
