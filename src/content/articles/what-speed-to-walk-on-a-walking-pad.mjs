@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['What Speed to Walk', 'on a Walking Pad?'],
   standfirst:
@@ -71,6 +71,7 @@ export default {
             km/h, and pace is easier to compare with outdoor walks. This chart covers the whole range a
             typical pad offers, from its slowest setting to its walking-mode maximum. The conversions
             are arithmetic, not measurements of any one machine.
+           If you want a pad that both tilts and reaches running speed, our guide to the <a href="/fastest-walking-pads-with-incline/">fastest walking pads with incline</a> compares seven 2-in-1 pads that reach 6 to 8 mph.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

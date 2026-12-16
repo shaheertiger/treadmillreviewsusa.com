@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-10-09',
-  modified: '2026-12-07',
+  modified: '2026-12-16',
   socialProof: '2.4k',
   h1: ['What Does Incline', 'Walking Do?'],
   standfirst:
@@ -52,6 +52,7 @@ export default {
             poor posture can strain the lower back. <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Holding the handrails</a>, the most common habit
             on steep settings, quietly removes a large part of the benefit. The sections below
             take each of these in turn.
+           For a closer look at the gentle end of the console, including how 1% to 5% compare, see <a href="/what-is-3-incline-on-a-treadmill/">what 3% incline is on a treadmill</a>.
           </p>`,
     },
     {

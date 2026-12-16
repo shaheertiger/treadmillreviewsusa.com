@@ -1,15 +1,15 @@
 export default {
   slug: 'livestrong-treadmill',
-  title: 'LIVESTRONG Treadmill Guide (2026): Models, Maker, Parts, Value',
+  title: 'LIVESTRONG Treadmill Models: LS8.0T to LS15.0T, Maker and Parts',
   description:
-    'LIVESTRONG treadmills were made by Johnson Health Tech from 2009 and are no longer sold new. LS10.0T and LS13.0T specs, parts and used value.',
+    'LIVESTRONG treadmills (LS8.0T, LS10.0T, LS13.0T, LS15.0T) were made by Johnson Health Tech from 2009 and are no longer sold new. Specs, parts, used value.',
   crumbLabel: 'LIVESTRONG Treadmill',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-10-14',
-  modified: '2026-12-08',
+  modified: '2026-12-16',
   socialProof: '1.6k',
   h1: ['LIVESTRONG Treadmill:', 'The LS10.0T, Parts and Used Value'],
   standfirst:

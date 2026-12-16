@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-14',
-  modified: '2026-12-14',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['Mini Trampoline vs Rebounder', 'What Actually Differs'],
   standfirst:
@@ -218,6 +218,7 @@ export default {
             different from a mini trampoline, and the makers who sell the most expensive models use
             both words for the same product. Here is how the brands on this page name their own
             products, as read on their sites and Amazon listings on 14 December 2026.
+           If you want a cheaper frame with a handlebar, our guide to the <a href="/best-mini-trampolines/">best mini trampolines</a> compares seven adult models from $54.99 to $199.99.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

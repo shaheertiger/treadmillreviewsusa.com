@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-11-16',
-  modified: '2026-12-13',
+  modified: '2026-12-16',
   socialProof: '2.1k',
   h1: ['Best Walking Pads', 'on Amazon'],
   standfirst:
@@ -74,6 +74,7 @@ export default {
             on the listing itself, and read
             <a href="#reviews" class="text-[#0F62FE] font-medium">how to read walking pad reviews on Amazon</a>
             before you trust it.
+           If you want a pad that both tilts and reaches running speed, our guide to the <a href="/fastest-walking-pads-with-incline/">fastest walking pads with incline</a> compares seven 2-in-1 pads that reach 6 to 8 mph.
           </p>`,
     },
     {
@@ -714,6 +715,12 @@ export default {
   ],
   relatedHeading: 'Related Walking Pad Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Cheap Walking Pads With Incline',
+      blurb: 'The best cheap walking pad with incline is the Trisomy 15% auto incline pad at $195.99; the Trygoal 12% auto pad is $99.99.',
+      url: '/best-cheap-walking-pads-with-incline/',
+    },
     {
       kicker: 'Brand guide',
       title: 'AKLUER Treadmills',

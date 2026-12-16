@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-07',
-  modified: '2026-12-15',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['Best Rebounders', 'for Heavy People'],
   standfirst:
@@ -73,6 +73,7 @@ export default {
             Seven rebounders, each the best answer we found to a different question a heavier buyer asks: the most
             capacity, the most adjustable bounce, the biggest mat, the steadiest legs, a spring rather than a bungee,
             or the lowest price. Every price is the one Amazon showed on Monday 7 December 2026.
+           If you want a cheaper frame with a handlebar, our guide to the <a href="/best-mini-trampolines/">best mini trampolines</a> compares seven adult models from $54.99 to $199.99.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -649,6 +650,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Rebounder With Springs',
+      blurb: 'The Needak Soft-Bounce Folding is the best rebounder with springs: 36 springs, 40 in.',
+      url: '/best-spring-rebounders/',
+    },
     {
       kicker: 'Picks',
       title: 'Best 48-Inch Rebounders',

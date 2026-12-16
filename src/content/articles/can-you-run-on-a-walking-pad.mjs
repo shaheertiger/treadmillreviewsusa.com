@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-10-09',
-  modified: '2026-12-11',
+  modified: '2026-12-16',
   socialProof: '1.4k',
   h1: ['Can You Run on', 'a Walking Pad?'],
   standfirst:
@@ -53,6 +53,7 @@ export default {
             want to run several times a week, run for longer than a short session, or run at any
             real pace. For that, a folding running treadmill is the right machine, and the
             section on what to buy instead, further down, sets out what to look for. One cheap middle ground is <a href="/ypoo-treadmills/" class="text-[#0F62FE] font-medium">YPOO’s folding treadmill</a>, which reaches 8 mph for $199.99 on Amazon.
+           If you want a pad that both tilts and reaches running speed, our guide to the <a href="/fastest-walking-pads-with-incline/">fastest walking pads with incline</a> compares seven 2-in-1 pads that reach 6 to 8 mph.
           </p>
           <p>
             If you are still deciding between the two kinds of machine, our

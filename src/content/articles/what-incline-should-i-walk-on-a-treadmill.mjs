@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-16',
   socialProof: '2.4k',
   h1: ['What Incline Should I Walk', 'On a Treadmill?'],
   standfirst:
@@ -58,6 +58,7 @@ export default {
             outdoors". The idea comes from a well-known 1990s study of runners, which found that
             a 1% grade roughly compensated for the absence of air resistance on a treadmill at
             typical running speeds.
+           For a closer look at the gentle end of the console, including how 1% to 5% compare, see <a href="/what-is-3-incline-on-a-treadmill/">what 3% incline is on a treadmill</a>.
           </p>
           <p>
             The logic is sound for running. Outdoors, a runner has to push through the air, and

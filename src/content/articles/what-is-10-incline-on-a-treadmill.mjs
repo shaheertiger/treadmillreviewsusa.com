@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-16',
   h1: ['What Is 10 Incline', 'on a Treadmill?'],
   standfirst:
     'A 10 incline is a 10% grade: the belt climbs 10 feet for every 100 feet you walk forward, an angle of 5.71 degrees. Walk a mile at that setting and you gain about 525 feet of height, and at 3 mph it costs roughly two and a quarter times the energy of walking on the flat.',
@@ -68,6 +68,7 @@ export default {
             units of horizontal distance, so it is exactly 1 in 10. Every other number on this page
             comes from that one ratio and a little trigonometry, worked out by calculator rather
             than estimated.
+           For a closer look at the gentle end of the console, including how 1% to 5% compare, see <a href="/what-is-3-incline-on-a-treadmill/">what 3% incline is on a treadmill</a>.
           </p>
           <ul>
             <li><strong>Angle:</strong> degrees = arctan(grade &divide; 100). For 10%, that is

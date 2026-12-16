@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['Best Folding Rebounders', 'Compared by Fold, Folded Size and Setup Time'],
   standfirst:
@@ -661,6 +661,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Mini Trampolines',
+      blurb: 'The Sunny 40-inch bungee is the best mini trampoline: 300 lb rating, 5-level handlebar, $110.25 on 16 Dec 2026.',
+      url: '/best-mini-trampolines/',
+    },
     {
       kicker: 'Parent Guide',
       title: 'Best Rebounders',

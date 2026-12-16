@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-10',
-  modified: '2026-12-14',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['Spring vs Bungee Rebounders', 'Which Suspension Fits You'],
   standfirst:
@@ -192,6 +192,7 @@ export default {
       html: `          <p>
             The table sets the two designs against each other on the points buyers ask about. Where
             a row depends on a maker’s claim rather than a measurement, it says so.
+           If you have already settled on steel springs, our guide to the <a href="/best-spring-rebounders/">best rebounder with springs</a> compares spring count, mat size, weight limits and warranties.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

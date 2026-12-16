@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-14',
-  modified: '2026-12-14',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['Best Auto Incline', 'Walking Pads'],
   standfirst:
@@ -626,6 +626,18 @@ export default {
   ],
   relatedHeading: 'Related Buying Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Cheap Walking Pads With Incline',
+      blurb: 'The best cheap walking pad with incline is the Trisomy 15% auto incline pad at $195.99; the Trygoal 12% auto pad is $99.99.',
+      url: '/best-cheap-walking-pads-with-incline/',
+    },
+    {
+      kicker: 'Picks',
+      title: 'Fastest Walking Pads With Incline',
+      blurb: 'The fastest walking pads with incline reach 7.5 to 8 mph.',
+      url: '/fastest-walking-pads-with-incline/',
+    },
     {
       kicker: 'Buying Guide',
       title: 'Best Walking Pads With Incline',

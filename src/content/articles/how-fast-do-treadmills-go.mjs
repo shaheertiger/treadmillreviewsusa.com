@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-16',
   socialProof: '1.2k',
   h1: ['How Fast Do', 'Treadmills Go?'],
   standfirst:
@@ -49,6 +49,7 @@ export default {
             <a href="/treadmill-pace-and-speed-chart/" class="text-[#0F62FE] font-medium">treadmill pace and speed chart</a>
             converts every common treadmill speed to minutes per mile and km/h. The rest of this
             page explains what the speed figures mean and what to look for instead.
+           If you want a pad that both tilts and reaches running speed, our guide to the <a href="/fastest-walking-pads-with-incline/">fastest walking pads with incline</a> compares seven 2-in-1 pads that reach 6 to 8 mph.
           </p>`,
     },
     {

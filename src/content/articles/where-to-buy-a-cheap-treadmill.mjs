@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-10-18',
-  modified: '2026-12-09',
+  modified: '2026-12-16',
   socialProof: '1.4k',
   h1: ['Where to Buy Treadmills Cheap:', 'Ranked by What You Really Pay'],
   standfirst:
@@ -75,6 +75,7 @@ ${row('8. Gym closeouts and surplus auctions (GovDeals, liquidators)', 'Can be v
             <a href="/where-to-buy-a-used-treadmill/" class="text-[#0F62FE] font-medium">used treadmill guide</a>
             describes. Those two pages explain the markets themselves. This one is about getting the
             lowest real cost out of each.
+           If your budget stops at $200, our guide to the <a href="/best-cheap-walking-pads-with-incline/">best cheap walking pads with incline</a> compares seven pads from $99.98 to $195.99, including 12% and 15% auto incline models.
           </p>`,
     },
     {

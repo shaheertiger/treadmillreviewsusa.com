@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-16',
   socialProof: '1.2k',
   h1: ['Best Fast Treadmills', '12 mph and Up for Sprinters'],
   standfirst:
@@ -544,6 +544,12 @@ export default {
   ],
   relatedHeading: 'Related Speed and Sprint Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Fastest Walking Pads With Incline',
+      blurb: 'The fastest walking pads with incline reach 7.5 to 8 mph.',
+      url: '/fastest-walking-pads-with-incline/',
+    },
     {
       kicker: 'Sprinting',
       title: 'Best Treadmills for Sprinting',

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-14',
-  modified: '2026-12-15',
+  modified: '2026-12-16',
   h1: ['JumpSport Rebounders:', 'Every Model, Price and Weight Limit Compared'],
   standfirst:
     'JumpSport makes six bungee rebounders in three frame sizes and three cord grades. For most people the 39-inch PRO (sold as the 350 PRO) is the one to buy: 36 adjustable cords, a 300 lb rating and a lifetime frame warranty for home use. Here is what separates every model, what each costs at JumpSport and on Amazon, and what the 2019 recall actually covered.',
@@ -181,6 +181,7 @@ export default {
             (ESSENTIAL, PREMIUM, PRO) tells you how many cords it has, whether you can adjust them and how heavy a
             bouncer it is rated for. All six have JumpSport’s patented arched legs, which angle outward to resist
             tipping when you step on or off.
+           If you would rather choose by maker, our guide to the <a href="/best-rebounder-brands/">best rebounder brands</a> compares eight brands on price, springs vs bungees and warranty terms.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr>

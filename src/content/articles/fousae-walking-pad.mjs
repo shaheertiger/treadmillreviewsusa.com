@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-12',
-  modified: '2026-12-12',
+  modified: '2026-12-16',
   h1: ['FOUSAE Walking Pad Review:', '6.2 MPH and 10% Incline, Checked'],
   standfirst:
     'FOUSAE sells four walking pad designs on Amazon US, from $149.99 to $199.99 on 12 December 2026. The $159.99 third-generation pad is the one most buyers want: 0.6 to 6.2 mph, a 10% incline you set by hand, a 40 by 16-inch belt and a 350 lb rating, all stated on the listing. What no FOUSAE listing states is a warranty term, and the 10% is a manual setting, not a motor.',
@@ -252,6 +252,7 @@ export default {
       html: `          <p>
             <strong>FOUSAE is a real fitness brand that sells walking pads, folding treadmills and ellipticals through
             Amazon in several countries. Its own website is a catalogue that sends buyers to Amazon rather than a shop.</strong>
+           If your budget stops at $200, our guide to the <a href="/best-cheap-walking-pads-with-incline/">best cheap walking pads with incline</a> compares seven pads from $99.98 to $195.99, including 12% and 15% auto incline models.
           </p>
           <p>
             We read fousae.com on 12 December 2026. It describes the brand as making “walking pads, treadmills and

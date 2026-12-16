@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-13',
-  modified: '2026-12-14',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['Best 15% Incline', 'Walking Pads'],
   standfirst:
@@ -61,6 +61,7 @@ export default {
             Seven pads that reach 15% or steeper, each picked because it is the best answer to a different question:
             the easiest incline to change, the most capacity, the longest belt, the clearest motor rating, the lowest
             price, the steepest grade. Every price is the one Amazon showed on Sunday 13 December 2026.
+           If your budget stops at $200, our guide to the <a href="/best-cheap-walking-pads-with-incline/">best cheap walking pads with incline</a> compares seven pads from $99.98 to $195.99, including 12% and 15% auto incline models.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
