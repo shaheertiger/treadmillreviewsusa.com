@@ -66,8 +66,8 @@ export default {
       heading: 'Our Picks at a Glance',
       html: `          <p>
             Seven steel-spring rebounders, each the best answer to a different question: the longest-lasting build,
-            the widest weight range, the best handle on Amazon, the lowest price. Two premium models are sold only by
-            their makers; five are on Amazon. Every price is the one shown on Wednesday 16 December 2026.
+            the widest weight range, the best handle on Amazon, the lowest price. Three
+            come from two premium makers' own stores and four are on Amazon. Every price is the one shown on Wednesday 16 December 2026.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -293,8 +293,8 @@ export default {
               Cellerciser publish instructions for avoiding squeaky springs and Needak puts lubricant in the box.
               Cords are generally quieter.</li>
             <li><strong>Wear.</strong> Cords lose tension and need replacing as a set every year or two. Springs
-              last longer, and when one breaks you replace it rather than the whole set; Needak sells springs in
-              sets of 6 and 36.</li>
+              last longer, and when one breaks you replace it rather than the whole set; Needak publishes
+              instructions for removing and replacing its mat springs.</li>
             <li><strong>Price.</strong> Springs give the cheapest rebounders with handles: three of the four Amazon
               picks here cost under $100 with a handlebar included.</li>
           </ul>
@@ -312,8 +312,7 @@ export default {
       navLabel: 'Folding designs',
       html: `          <p>
             Every model on this page folds in some way, but the four designs work very differently day to day.
-            Folding is also where the recorded recalls of fitness mini-trampolines happened, so how a frame folds
-            matters for safety as well as storage.
+            How a frame folds matters for safety as well as storage, because the hinge is where fingers get caught.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -369,8 +368,8 @@ export default {
           </p>
           <p>
             <strong>Use a spring cover.</strong> A padded cover over the springs keeps feet and fingers off the
-            coils. KOKSRY includes one; Needak sells one for $32; the BCAN and Kanchimi listings describe a closed
-            or covered edge design. If you have children in the house, treat the cover as essential.
+            coils. KOKSRY includes a protective perimeter pad; Needak sells a cover for $32; Kanchimi's listing
+            describes a closed design that keeps sharp parts out of reach. If you have children in the house, treat the cover as essential.
           </p>
           <p>
             <strong>Know the warranty you are buying.</strong> Needak's residential warranty, for users up to 300
@@ -393,8 +392,8 @@ export default {
           <ul>
             <li><strong>Warranty in writing.</strong> A lifetime frame warranty and multi-year cover on springs and
               mat, against no stated term on three of the four Amazon picks.</li>
-            <li><strong>Parts.</strong> Needak sells springs, mats, legs and lubricant separately, so a rebounder
-              bought now can be rebuilt rather than replaced. BCAN's listing also mentions US parts warehouses and
+            <li><strong>Parts.</strong> Needak runs a parts section, ships spring lubricant with each unit and
+              publishes spring-replacement instructions, so a rebounder bought now can be rebuilt rather than replaced. BCAN's listing also mentions US parts warehouses and
               readily available replacement parts, which puts it ahead of most budget brands.</li>
             <li><strong>Setup and folding.</strong> The Needak arrives fully assembled; the Cellerciser and MXL fold
               without removing parts. The budget models need legs and handles fitted and removed.</li>
@@ -502,7 +501,7 @@ export default {
         'Quarter-fold frame with spring-loaded legs folds without unscrewing anything, per the listing',
         'Stability handle, resistance bands and sand weights included',
         'One workout DVD and online access to 100+ routines',
-        'Branded spring model from a rebounder specialist',
+        'Sold under the MXL MaXimus Life brand, with online workouts included',
       ],
       cons: [
         'The listing does not state the spring count or mat diameter',
@@ -611,7 +610,7 @@ export default {
     },
     {
       q: 'Can you replace the springs on a rebounder?',
-      a: `On most spring rebounders, yes. Needak sells springs in sets of 6 and 36 and publishes instructions for removing and replacing them, and Cellerciser publishes instructions for reattaching springs. BCAN says it stocks replacement parts in the US. Replace a stretched or broken spring before you bounce again.`,
+      a: `On most spring rebounders, yes. Needak has a parts section and publishes instructions for removing and replacing its mat springs, and Cellerciser publishes instructions for reattaching springs. BCAN says it stocks replacement parts in the US. Replace a stretched or broken spring before you bounce again.`,
     },
   ],
   mistakesHeading: 'Common Mistakes Buying a Spring Rebounder',
