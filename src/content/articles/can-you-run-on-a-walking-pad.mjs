@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-10-09',
-  modified: '2026-12-11',
+  modified: '2026-12-16',
   socialProof: '1.4k',
   h1: ['Can You Run on', 'a Walking Pad?'],
   standfirst:

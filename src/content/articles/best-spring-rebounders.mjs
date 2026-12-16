@@ -334,14 +334,14 @@ export default {
             The practical difference is the second group of steps. Needak's and Cellerciser's legs fold without
             tools; Cellerciser says you lift each leg an inch and it folds over. The budget frames ask you to remove
             the handlebar and unscrew the legs before the frame will fold, and BCAN's own listing frames its fold as
-            "useful for long-term storage, moving, or periods when the rebounder is not in regular use". If you plan
+            "useful for <a href="/how-to-store-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>long-term storage</a>, moving, or periods when the rebounder is not in regular use". If you plan
             to put the rebounder away after every session, pay for a fold you will actually use.
           </p>
           <p>
             Whichever design you buy, fold and unfold it exactly as the manual describes, keep fingers clear of
             the hinge, and check that every locking pin or latch is fully engaged before you step on. Our
             <a href="/best-folding-rebounders/" class="text-[#0F62FE] font-medium">best folding rebounders</a> guide
-            walks through each folding mechanism step by step.
+            walks through each <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>folding mechanism</a> step by step.
           </p>`,
     },
     {
@@ -460,7 +460,7 @@ export default {
             prices change often, and both maker stores were running holiday markdowns.
           </p>
           <p>
-            We have not tested any of these rebounders. No star ratings or review quotes are used. Where a maker
+            We have not tested any of these rebounders. No <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium" data-autolink>star ratings</a> or review quotes are used. Where a maker
             makes a claim we could not check, such as Needak's impact-reduction figure or Cellerciser's
             self-adjusting spring, the page says it is the maker's claim. Several picks in our other rebounder
             guides, including the BCAN SP3 and the Marcy ASG-40 in the

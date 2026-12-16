@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "YPOO",
     category: "Highest Top Speed",
     badge: "Fastest",
-    amazonUrl: "https://www.amazon.com/s?k=YPOO%20Auto-Folding%20Walking%20Pad%20Treadmill%20with%20Incline%2C%208%20mph+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D9VPS7CP?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41LcuoH13dL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $180 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":180,"high":180},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "THERUN",
     category: "Cheapest Fast Walking Pad With Incline",
     badge: "Budget Pick",
-    amazonUrl: "https://www.amazon.com/s?k=THERUN%20Walking%20Pad%20with%20Incline%20%26%20Handle%20Bar%20(10%25%20Manual%20Incline%2C%207.6%20MPH)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H8Z274H2?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/4110squWvOL._SL500_.jpg","width":468,"height":500},
     reviewUrl: null,
     priceRange: "About $138 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":138,"high":138},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "FOUSAE",
     category: "Highest-Capacity Fast Walking Pad With Incline",
     badge: "Highest Capacity",
-    amazonUrl: "https://www.amazon.com/s?k=FOUSAE%207.5%20MPH%20Treadmill%20with%2010%25%20Incline%20(400%20lb)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HHLTT4KB?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41qwI6y1Q7L._SL500_.jpg","width":472,"height":500},
     reviewUrl: null,
     priceRange: "About $200 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":200,"high":200},
@@ -374,10 +374,10 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <figure class="ed-hero">
         <div class="ed-hero-collage">
           <a href="#wellfit-12-auto-incline-handle-bar"><img src="https://m.media-amazon.com/images/I/41nAvEOL19L._SL500_.jpg" alt="WELLFIT Walking Pad with 12% Auto Incline &amp; Handle Bar" width="500" height="500" decoding="async" /></a>
-          <a href="#umay-32-incline-walking-pad"><img src="https://m.media-amazon.com/images/I/41WUUprK3EL._SL500_.jpg" alt="UMAY 32% Incline Walking Pad Treadmill" width="500" height="500" decoding="async" /></a>
-          <a href="#deerrun-9-manual-incline"><img src="https://m.media-amazon.com/images/I/41-OB5lxOKL._SL500_.jpg" alt="DeerRun Foldable Walking Pad Treadmill with 9% Manual Incline" width="400" height="500" decoding="async" /></a>
+          <a href="#ypoo-auto-folding-8-mph"><img src="https://m.media-amazon.com/images/I/41LcuoH13dL._SL500_.jpg" alt="YPOO Auto-Folding Walking Pad Treadmill with Incline, 8 mph" width="500" height="500" decoding="async" /></a>
+          <a href="#therun-10-manual-incline-7-6"><img src="https://m.media-amazon.com/images/I/4110squWvOL._SL500_.jpg" alt="THERUN Walking Pad with Incline &amp; Handle Bar (10% Manual Incline, 7.6 MPH)" width="468" height="500" decoding="async" /></a>
         </div>
-        <figcaption>WELLFIT Walking Pad with 12% Auto Incline &amp; Handle Bar · UMAY 32% Incline Walking Pad Treadmill · DeerRun Foldable Walking Pad Treadmill with 9% Manual Incline</figcaption>
+        <figcaption>WELLFIT Walking Pad with 12% Auto Incline &amp; Handle Bar · YPOO Auto-Folding Walking Pad Treadmill with Incline, 8 mph · THERUN Walking Pad with Incline &amp; Handle Bar (10% Manual Incline, 7.6 MPH)</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -452,10 +452,10 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
           <ul>
             <li><strong>Best overall:</strong> WELLFIT 12% Auto Incline with handle bar, $299.98: the only pick that pairs a 7.6 mph top speed with a motor-driven incline you can change mid-run.</li>
-            <li><strong>Highest top speed:</strong> YPOO Auto-Folding Walking Pad Treadmill, $179.99: 8.0 mph and an 8% manual incline, on a short 37 by 15-inch belt.</li>
+            <li><strong>Highest top speed:</strong> <a href="/ypoo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>YPOO</a> Auto-Folding Walking Pad Treadmill, $179.99: 8.0 mph and an 8% manual incline, on a short 37 by 15-inch belt.</li>
             <li><strong>Cheapest fast incline pad:</strong> THERUN 10% Manual Incline, $137.94: 0.6 to 7.6 mph with three incline settings (2, 6 and 10%), rated for 265 lb.</li>
             <li><strong>Highest capacity:</strong> FOUSAE 7.5 MPH with 10% incline, $199.99: 400 lb and a 3.0 HP brushless motor.</li>
-            <li><strong>Steepest:</strong> UMAY 32% Incline Walking Pad, $189.98: 7.5 mph and a manual incline to 32%, with 51-inch handrails.</li>
+            <li><strong>Steepest:</strong> UMAY <a href="/lontek-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>32% Incline Walking Pad</a>, $189.98: 7.5 mph and a manual incline to 32%, with 51-inch handrails.</li>
           </ul>
           <p>
             Speed and incline pull in opposite directions on a pad, so the right pick depends on which you will use
@@ -615,7 +615,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </ul>
           <p>
             That third point is the one to check before you buy. Of the seven pads here, only the Sunny listing
-            describes a rail-down cap. The WELLFIT, THERUN, FOUSAE, UMAY, DeerRun and YPOO listings each give a single
+            describes a rail-down cap. The WELLFIT, THERUN, FOUSAE, UMAY, <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>DeerRun</a> and YPOO listings each give a single
             speed range and do not say whether it changes with the handle bar folded. The LONTEK 15%/32% listing we
             looked at puts "0.6-6.2/7.5MPH" in its title, which reads as two versions with different top speeds rather
             than a rail-down cap. If you plan to run with the handle down, ask the seller first; if you plan to run, you
@@ -673,7 +673,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
           <p>
             <strong>Manual incline is set before you start.</strong> Five of the seven pads tilt by hand: the
-            THERUN by three settings (2, 6 and 10%), the UMAY by five (2, 10, 18, 25 and 32%), the DeerRun to 9%, the
+            THERUN by three settings (2, 6 and 10%), the <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a> by five (2, 10, 18, 25 and 32%), the DeerRun to 9%, the
             YPOO to a maximum of 8%, and the FOUSAE listing gives 10% without saying how it is set, beyond a "central
             support bolt" that you adjust for stability. Changing a manual incline means stopping, stepping off and
             moving the feet or the bracket. That makes intervals that alternate a flat run with an uphill walk awkward:

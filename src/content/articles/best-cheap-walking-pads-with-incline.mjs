@@ -42,7 +42,7 @@ export default {
             <li><strong>Best overall:</strong> Trisomy 15% Auto Incline with Handle Bar, $195.99, the only auto-incline pick here whose listing states a warranty term (2 years) and a belt width (16 inches).</li>
             <li><strong>Cheapest auto incline:</strong> Trygoal Walking Pad with 12% Auto Incline, $99.99, rated for 450 lb with a 0.6 to 3.8 mph range.</li>
             <li><strong>Cheapest 15% auto incline:</strong> Rayspace 15% Auto Incline Walking Pad, $170.99, 12 remote-controlled levels and a 450 lb rating.</li>
-            <li><strong>Cheapest with a handle:</strong> CURSOR FITNESS Walking Pad with 2%/16% Incline and Handle Bar, $99.98, 350 lb and up to 5.0 mph.</li>
+            <li><strong>Cheapest with a handle:</strong> <a href="/cursor-fitness-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>CURSOR FITNESS Walking Pad</a> with 2%/16% Incline and Handle Bar, $99.98, 350 lb and up to 5.0 mph.</li>
             <li><strong>Longest belt:</strong> FOUSAE 6.2 MPH Walking Pad with 10% Incline, $159.99, a 40 by 16-inch running area.</li>
           </ul>
           <p>
@@ -134,7 +134,7 @@ export default {
           <p>
             Three patterns stand out. First, the motorized pads are rated higher, 450 lb each, than the manual pads at
             300 to 350 lb, though no listing explains why. Second, the manual pads give the belt size more often: the
-            HADMAX, RHYTHM FUN and FOUSAE all state a belt length, while the Trygoal and Rayspace give none and the
+            HADMAX, <a href="/rhythm-fun-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>RHYTHM FUN</a> and FOUSAE all state a belt length, while the Trygoal and Rayspace give none and the
             Trisomy gives only the width. Third, a written warranty is rare at this price: only the HADMAX (24 months)
             and the Trisomy (2 years) state one in their bullets.
           </p>
@@ -246,7 +246,7 @@ export default {
           </p>
           <p>
             <strong>Speed.</strong> The two cheapest auto pads, the Trygoal at 3.8 mph and the Rayspace at 4.0 mph, are
-            walking machines only. If you want to jog, the manual pads with handles go further: 5.0 mph on the CURSOR
+            <a href="/what-is-a-walking-machine/" class="text-[#0F62FE] font-medium" data-autolink>walking machines</a> only. If you want to jog, the manual pads with handles go further: 5.0 mph on the CURSOR
             FITNESS, 6.2 mph on the RHYTHM FUN and FOUSAE. The Trisomy reaches 6.0 mph with its handle raised.
           </p>
           <p>
@@ -409,7 +409,7 @@ export default {
           </ul>
           <p>
             If none of those applies, the budget pads above give you a real incline for half the price of the
-            mid-range, and the money saved is better spent on a mat and a good pair of walking shoes.
+            mid-range, and the money saved is better spent on a mat and a good pair of <a href="/best-walking-shoes-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>walking shoes</a>.
           </p>`,
     },
   ],

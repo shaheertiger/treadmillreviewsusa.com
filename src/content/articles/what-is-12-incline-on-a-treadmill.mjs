@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-11-21',
-  modified: '2026-12-11',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['What Is 12 Incline', 'on a Treadmill?'],
   standfirst:

@@ -142,7 +142,7 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Needak: American-made springs and a written warranty</h3>
           <p>
-            Needak is the brand most buyers mean when they ask for a spring rebounder. Its store says every Needak is
+            Needak is the brand most buyers mean when they ask for a <a href="/best-spring-rebounders/" class="text-[#0F62FE] font-medium" data-autolink>spring rebounder</a>. Its store says every Needak is
             "100% made in Nebraska" and that it sources US-made parts. The design is fixed: a 40-inch steel frame, a 28.5-inch
             Permatron mat, 36 springs, six legs and a height of about 10 inches, weighing about 26.5 lb, delivered fully
             assembled. What changes between models is only the springs and whether the frame folds in half. Needak sells
@@ -430,7 +430,7 @@ export default {
       heading: 'Brands We Looked at and Left Out',
       navLabel: 'Brands left out',
       html: `          <p>
-            <strong>Merax.</strong> Merax is sometimes suggested as a rebounder brand, but our Amazon search for its mini
+            <strong>Merax.</strong> <a href="/merax-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Merax</a> is sometimes suggested as a rebounder brand, but our Amazon search for its mini
             trampolines on 16 December 2026 returned 55-inch children's trampolines with safety nets, not adult fitness
             rebounders. A child's trampoline is a different product; our guide to
             <a href="/mini-trampoline-vs-rebounder/" class="text-[#0F62FE] font-medium">mini trampoline vs rebounder</a>

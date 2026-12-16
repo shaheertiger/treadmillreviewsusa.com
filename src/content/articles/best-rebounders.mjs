@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-10-19',
-  modified: '2026-12-15',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['Best Rebounders', 'for Home Cardio, Checked Against the Recalls'],
   standfirst:

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-15',
-  modified: '2026-12-15',
+  modified: '2026-12-16',
   socialProof: '1.0k',
   h1: ['Best 48-Inch', 'Rebounders'],
   standfirst:
@@ -71,6 +71,7 @@ export default {
             Seven large rebounders, each chosen because it answers a different question: the lowest price for a
             48-inch frame, the biggest frame for the money, the best fold, the firmest premium bounce, the largest
             premium frame. Every price is the one Amazon showed on Tuesday 15 December 2026.
+           If you want a cheaper frame with a handlebar, our guide to the <a href="/best-mini-trampolines/">best mini trampolines</a> compares seven adult models from $54.99 to $199.99.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

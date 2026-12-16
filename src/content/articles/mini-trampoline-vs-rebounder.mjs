@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-14',
-  modified: '2026-12-14',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['Mini Trampoline vs Rebounder', 'What Actually Differs'],
   standfirst:

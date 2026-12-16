@@ -47,7 +47,7 @@ export default {
             and about 237 feet in a 30-minute walk at 3 mph.</li>
             <li><strong>On the machine itself:</strong> the front of a 50-inch running surface
             sits about 1.5 inches higher than at 0%; on a 60-inch surface, about 1.8 inches.</li>
-            <li><strong>In effort:</strong> 3 mph at 3% is about 4.5 METs by the American College
+            <li><strong>In effort:</strong> 3 mph at 3% is about 4.5 <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>METs</a> by the American College
             of Sports Medicine (ACSM) walking equation, against 3.3 METs on the flat. That is
             moderate-intensity exercise by the CDC's definition.</li>
             <li><strong>Next to everyday slopes:</strong> it is shallower than 1:20 (5%), the
@@ -95,7 +95,7 @@ export default {
           </ul>
           <p>
             That deck figure answers a question people search for in a different form: "how many
-            inches is a 1% incline?" On a 60-inch running surface, each 1% lifts the front by
+            inches is a <a href="/treadmill-vs-running-outside/" class="text-[#0F62FE] font-medium" data-autolink>1% incline</a>?" On a 60-inch running surface, each 1% lifts the front by
             about 0.6 inches, so 3% is just under 2 inches. The machine may lift its whole frame a
             little more or less than that, depending on where the lift motor and rollers sit, but
             the running surface itself only tilts by these amounts.
@@ -298,7 +298,7 @@ export default {
           <p>
             Figures are estimated METs from the ACSM walking equation, rounded to one decimal.
             The CDC defines activity of 3 to 5.9 METs as moderate intensity and 6 METs or more as
-            vigorous. So at any brisk walking pace from about 2 mph up, 3% puts you in the
+            vigorous. So at any <a href="/what-speed-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>brisk walking pace</a> from about 2 mph up, 3% puts you in the
             moderate band, and it would take a fast walk around 4 mph and above to approach
             vigorous. For comparison, our <a href="/what-is-10-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">10 incline</a>
             page puts 3 mph at 10% at about 7.4 METs.
@@ -387,7 +387,7 @@ export default {
           <p>
             <strong>Numbered levels to a stated maximum.</strong> Some machines count levels, and
             the levels do not always match percent. Sunny Health &amp; Fitness lists its Foldable
-            12% Auto Incline Wi-Fi Treadmill with "15 incline levels up to 12%" (per the Amazon
+            12% Auto Incline Wi-Fi Treadmill with "15 <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline levels</a> up to 12%" (per the Amazon
             listing, 16 Dec 2026). Fifteen levels cannot each be 1% on a machine that tops out at
             12%, so level 3 on that model is not 3%. If the levels were evenly spaced, each would
             be 0.8% and level 3 would be about 2.4%, but the listing does not say they are evenly

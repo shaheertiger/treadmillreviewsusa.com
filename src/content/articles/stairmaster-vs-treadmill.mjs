@@ -144,7 +144,7 @@ export default {
             The fairest way to put the two machines side by side is the
             <strong>2024 Adult Compendium of Physical Activities</strong> (Herrmann and colleagues,
             <em>Journal of Sport and Health Science</em>, 2024), the reference list researchers use to
-            assign an energy cost to an activity. It gives each activity a MET value: a multiple of
+            assign an energy cost to an activity. It gives each activity a <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>MET value</a>: a multiple of
             resting energy use, where one MET is defined as 1 kcal per kilogram of body weight per hour.
             That makes the arithmetic simple: <strong>calories ≈ MET × body weight in kg × hours</strong>.
           </p>

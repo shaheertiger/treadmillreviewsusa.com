@@ -360,7 +360,7 @@ export default {
       navLabel: 'Folding and recalls',
       html: `          <p>
             Four of the seven picks fold in some way. The Sunny Active models have what Sunny calls a "secure
-            locking-bolt hinge" for moving or long-term storage, while saying the frame is meant to be left out for
+            locking-bolt hinge" for moving or <a href="/how-to-store-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>long-term storage</a>, while saying the frame is meant to be left out for
             daily use. The Stamina 36" has a foldable frame and detachable legs. The Kanchimi folds to about a
             quarter of its size once the handle and legs are removed. Folding is handy, but it is also where the
             known accidents with this kind of product happened.
@@ -496,7 +496,7 @@ export default {
             <li><strong>Kept:</strong> named brands with a stated frame size, suspension type and weight rating, and listings whose figures mostly agree with each other.</li>
             <li><strong>Left out:</strong> listings that sell 36, 40 and 48-inch frames under one title with one rating, listings whose brand field did not match the brand in the title, and listings that give no weight rating. We also left out a Stamina listing whose title and bullets gave different sizes, and a Stamina oval with a handlebar whose listing gives neither its size nor its rating.</li>
             <li><strong>Avoided repeats:</strong> none of these seven appears among the picks on our other rebounder guides, so you can compare across them.</li>
-            <li><strong>Not tested hands-on:</strong> picked from listings, maker pages and stated specifications. No star ratings, no invented reviews.</li>
+            <li><strong>Not tested hands-on:</strong> picked from listings, maker pages and stated specifications. No <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium" data-autolink>star ratings</a>, no invented reviews.</li>
           </ul>
           <p>
             We also searched Amazon for LiveUp Sports mini trampolines, a brand people ask about, and found no

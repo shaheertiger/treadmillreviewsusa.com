@@ -42,10 +42,10 @@ export default {
           </p>
           <ul>
             <li><strong>Best overall:</strong> WELLFIT 12% Auto Incline with handle bar, $299.98: the only pick that pairs a 7.6 mph top speed with a motor-driven incline you can change mid-run.</li>
-            <li><strong>Highest top speed:</strong> YPOO Auto-Folding Walking Pad Treadmill, $179.99: 8.0 mph and an 8% manual incline, on a short 37 by 15-inch belt.</li>
+            <li><strong>Highest top speed:</strong> <a href="/ypoo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>YPOO</a> Auto-Folding Walking Pad Treadmill, $179.99: 8.0 mph and an 8% manual incline, on a short 37 by 15-inch belt.</li>
             <li><strong>Cheapest fast incline pad:</strong> THERUN 10% Manual Incline, $137.94: 0.6 to 7.6 mph with three incline settings (2, 6 and 10%), rated for 265 lb.</li>
             <li><strong>Highest capacity:</strong> FOUSAE 7.5 MPH with 10% incline, $199.99: 400 lb and a 3.0 HP brushless motor.</li>
-            <li><strong>Steepest:</strong> UMAY 32% Incline Walking Pad, $189.98: 7.5 mph and a manual incline to 32%, with 51-inch handrails.</li>
+            <li><strong>Steepest:</strong> UMAY <a href="/lontek-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>32% Incline Walking Pad</a>, $189.98: 7.5 mph and a manual incline to 32%, with 51-inch handrails.</li>
           </ul>
           <p>
             Speed and incline pull in opposite directions on a pad, so the right pick depends on which you will use
@@ -158,7 +158,7 @@ export default {
           </ul>
           <p>
             That third point is the one to check before you buy. Of the seven pads here, only the Sunny listing
-            describes a rail-down cap. The WELLFIT, THERUN, FOUSAE, UMAY, DeerRun and YPOO listings each give a single
+            describes a rail-down cap. The WELLFIT, THERUN, FOUSAE, UMAY, <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>DeerRun</a> and YPOO listings each give a single
             speed range and do not say whether it changes with the handle bar folded. The LONTEK 15%/32% listing we
             looked at puts "0.6-6.2/7.5MPH" in its title, which reads as two versions with different top speeds rather
             than a rail-down cap. If you plan to run with the handle down, ask the seller first; if you plan to run, you
@@ -221,7 +221,7 @@ export default {
           </p>
           <p>
             <strong>Manual incline is set before you start.</strong> Five of the seven pads tilt by hand: the
-            THERUN by three settings (2, 6 and 10%), the UMAY by five (2, 10, 18, 25 and 32%), the DeerRun to 9%, the
+            THERUN by three settings (2, 6 and 10%), the <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a> by five (2, 10, 18, 25 and 32%), the DeerRun to 9%, the
             YPOO to a maximum of 8%, and the FOUSAE listing gives 10% without saying how it is set, beyond a "central
             support bolt" that you adjust for stability. Changing a manual incline means stopping, stepping off and
             moving the feet or the bracket. That makes intervals that alternate a flat run with an uphill walk awkward:

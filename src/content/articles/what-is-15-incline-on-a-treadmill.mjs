@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-07',
-  modified: '2026-12-14',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['What Is 15 Incline', 'on a Treadmill?'],
   standfirst:
@@ -73,6 +73,7 @@ export default {
             grade rises 15 units for every 100 units across, so it is also 3 in 20, or 1 in 6.67.
             Every figure below follows from that one ratio and is computed, not measured on any
             machine.
+           For a closer look at the gentle end of the console, including how 1% to 5% compare, see <a href="/what-is-3-incline-on-a-treadmill/">what 3% incline is on a treadmill</a>.
           </p>
           <ul>
             <li><strong>Angle:</strong> arctan(0.15) = 8.5308 degrees, which rounds to 8.53 or

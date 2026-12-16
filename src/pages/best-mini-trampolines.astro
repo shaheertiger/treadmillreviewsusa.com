@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "Sunny Health & Fitness",
     category: "40-inch bungee mini trampoline with handlebar",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=Sunny+Health+Fitness+40+Bungee+Exercise+Trampoline+Adjustable+Handlebar&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FRJBXKSG?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41FpQAlkoIL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $110 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":110,"high":110},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "Sunny Health & Fitness",
     category: "Square bungee mini trampoline, no handlebar",
     badge: "Best Without a Handlebar",
-    amazonUrl: "https://www.amazon.com/s?k=Sunny+Health+Fitness+36+Mini+Fitness+Trampoline+Square+Steel+Frame&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B09WZJV1SJ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31Th-fVbq4L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $200 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":200,"high":200},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "Sunny Health & Fitness",
     category: "48-inch bungee mini trampoline with handlebar",
     badge: "Best 48-Inch Value",
-    amazonUrl: "https://www.amazon.com/s?k=Sunny+Health+Fitness+48+Bungee+Exercise+Trampoline+Adjustable+Handlebar&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FRHTFGSG?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41aucm+ZQlL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $100 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":100,"high":100},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "DARCHEN",
     category: "40-inch bungee mini trampoline, high stated rating",
     badge: "Highest Stated Rating",
-    amazonUrl: "https://www.amazon.com/s?k=DARCHEN+450+lbs+Mini+Trampoline+for+Adults+40+Inch&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B096Z7F1QY?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41YMRDb51rL._SL500_.jpg","width":394,"height":500},
     reviewUrl: null,
     priceRange: "About $74 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":74,"high":74},
@@ -120,9 +120,9 @@ const PRODUCTS = [
     brand: "Stamina",
     category: "Oval elastic-band mini trampoline",
     badge: "Best Oval",
-    amazonUrl: "https://www.amazon.com/s?k=Stamina+Fitness+Trampoline+Smart+App+Oval&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B07143GK11?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/415VZE-piCL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $75 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":75,"high":75},
@@ -147,9 +147,9 @@ const PRODUCTS = [
     brand: "Kanchimi",
     category: "40-inch spring mini trampoline with handle",
     badge: "Best Spring Model",
-    amazonUrl: "https://www.amazon.com/s?k=Kanchimi+40+Folding+Mini+Fitness+Rebounder+Trampoline+with+Handle&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B08K2XNWJP?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41JRy8ytFUS._SL500_.jpg","width":360,"height":500},
     reviewUrl: null,
     priceRange: "About $60 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":60,"high":60},
@@ -174,9 +174,9 @@ const PRODUCTS = [
     brand: "Stamina",
     category: "36-inch folding mini trampoline with LCD counter",
     badge: "Best Budget",
-    amazonUrl: "https://www.amazon.com/s?k=Stamina+36+Foldable+Mini+Trampoline+Rebounder+for+Adults&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B07PYTDC9K?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41kFMToFZuL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $55 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":55,"high":55},
@@ -369,6 +369,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <p class="ed-disclosure">
         We may earn a commission when you buy through the links below. It costs you nothing and never decides a ranking. <a href="/editorial-standards/">How we review.</a>
       </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#sunny-active-40"><img src="https://m.media-amazon.com/images/I/41FpQAlkoIL._SL500_.jpg" alt="Sunny Health &amp; Fitness Active 40&quot; Bungee Trampoline with Adjustable Handlebar (SF-S025064)" width="500" height="500" decoding="async" /></a>
+          <a href="#sunny-36-square"><img src="https://m.media-amazon.com/images/I/31Th-fVbq4L._SL500_.jpg" alt="Sunny Health &amp; Fitness 36&quot; Square Mini Fitness Trampoline (SF-S021047)" width="500" height="500" decoding="async" /></a>
+          <a href="#sunny-active-48"><img src="https://m.media-amazon.com/images/I/41aucm+ZQlL._SL500_.jpg" alt="Sunny Health &amp; Fitness Active 48&quot; Bungee Trampoline with Adjustable Handlebar (SF-S025065)" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>Sunny Health &amp; Fitness Active 40" Bungee Trampoline with Adjustable Handlebar (SF-S025064) · Sunny Health &amp; Fitness 36" Square Mini Fitness Trampoline (SF-S021047) · Sunny Health &amp; Fitness Active 48" Bungee Trampoline with Adjustable Handlebar (SF-S025065)</figcaption>
+      </figure>
 
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">
@@ -792,7 +801,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <h2>Folding Mini Trampolines and the Two Recalls</h2>
 <p>
             Four of the seven picks fold in some way. The Sunny Active models have what Sunny calls a "secure
-            locking-bolt hinge" for moving or long-term storage, while saying the frame is meant to be left out for
+            locking-bolt hinge" for moving or <a href="/how-to-store-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>long-term storage</a>, while saying the frame is meant to be left out for
             daily use. The Stamina 36" has a foldable frame and detachable legs. The Kanchimi folds to about a
             quarter of its size once the handle and legs are removed. Folding is handy, but it is also where the
             known accidents with this kind of product happened.
@@ -922,7 +931,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><strong>Kept:</strong> named brands with a stated frame size, suspension type and weight rating, and listings whose figures mostly agree with each other.</li>
             <li><strong>Left out:</strong> listings that sell 36, 40 and 48-inch frames under one title with one rating, listings whose brand field did not match the brand in the title, and listings that give no weight rating. We also left out a Stamina listing whose title and bullets gave different sizes, and a Stamina oval with a handlebar whose listing gives neither its size nor its rating.</li>
             <li><strong>Avoided repeats:</strong> none of these seven appears among the picks on our other rebounder guides, so you can compare across them.</li>
-            <li><strong>Not tested hands-on:</strong> picked from listings, maker pages and stated specifications. No star ratings, no invented reviews.</li>
+            <li><strong>Not tested hands-on:</strong> picked from listings, maker pages and stated specifications. No <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium" data-autolink>star ratings</a>, no invented reviews.</li>
           </ul>
           <p>
             We also searched Amazon for LiveUp Sports mini trampolines, a brand people ask about, and found no

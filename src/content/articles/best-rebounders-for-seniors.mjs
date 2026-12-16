@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 16, 2026',
   published: '2026-12-09',
-  modified: '2026-12-14',
+  modified: '2026-12-16',
   socialProof: '1.1k',
   h1: ['Best Rebounders', 'for Seniors'],
   standfirst:
@@ -292,7 +292,7 @@ export default {
       id: 'springs-or-bungees',
       heading: 'Springs or Bungees: Which Is Better for Seniors?',
       html: `          <p>
-            Most premium rebounders now use bungee cords, but searches for the best rebounder with springs show plenty
+            Most premium rebounders now use bungee cords, but searches for the <a href="/best-spring-rebounders/" class="text-[#0F62FE] font-medium" data-autolink>best rebounder with springs</a> show plenty
             of people still want a spring model. For an older user the trade-offs are these.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
