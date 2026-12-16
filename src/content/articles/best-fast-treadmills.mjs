@@ -545,6 +545,12 @@ export default {
   relatedHeading: 'Related Speed and Sprint Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Fastest Walking Pads With Incline',
+      blurb: 'The fastest walking pads with incline reach 7.5 to 8 mph.',
+      url: '/fastest-walking-pads-with-incline/',
+    },
+    {
       kicker: 'Sprinting',
       title: 'Best Treadmills for Sprinting',
       blurb: 'Five more fast machines, including curved manual trainers with no top speed.',

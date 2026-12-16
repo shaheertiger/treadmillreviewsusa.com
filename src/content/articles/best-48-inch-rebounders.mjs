@@ -679,6 +679,18 @@ export default {
   relatedHeading: 'Related Buying Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Rebounder Brands',
+      blurb: 'JumpSport, bellicon and Needak lead our 8 rebounder brands, priced from $54.99 (Darchen) to $1,199 (bellicon) on 16 Dec 2026, with…',
+      url: '/best-rebounder-brands/',
+    },
+    {
+      kicker: 'Picks',
+      title: 'Best Rebounder With Springs',
+      blurb: 'The Needak Soft-Bounce Folding is the best rebounder with springs: 36 springs, 40 in.',
+      url: '/best-spring-rebounders/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Rebounders',
       blurb: 'Six fitness rebounders in every size, with bungee vs springs, ceilings and recalls.',

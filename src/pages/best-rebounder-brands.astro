@@ -9,13 +9,13 @@ const description =
 const PRODUCTS = [
   {
     id: "jumpsport-350-pro",
-    name: "JumpSport 39\" PRO Fitness Trampoline (Model 350 PRO)",
+    name: "JumpSport 39\" PRO Fitness Trampoline, Model 350 PRO Rebounder",
     brand: "JumpSport",
     category: "JumpSport: the best all-round rebounder brand",
     badge: "Best Overall Brand",
-    amazonUrl: "https://www.amazon.com/dp/B0C6V77JWY?tag=sktiger-20&linkCode=ll1",
+    amazonUrl: "https://www.amazon.com/dp/B00AR02OKM?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: {"url":"https://m.media-amazon.com/images/I/31131uImfTL._SL500_.jpg","width":500,"height":500},
+    image: {"url":"https://m.media-amazon.com/images/I/41-Cz-27VqL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $300 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":300,"high":300},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "bellicon",
     category: "bellicon: the premium bungee brand",
     badge: "Best Premium Brand",
-    amazonUrl: "https://www.amazon.com/s?k=bellicon%20Mini%20Trampoline%2044%22%20(Screw-on%20Legs)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CNWBBVPW?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31MO7X1mUBL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $750 (Amazon and bellicon, 16 Dec 2026)",
     priceBounds: {"low":750,"high":750},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "Leaps",
     category: "Leaps & Rebounds: the value bungee brand",
     badge: "Best Value Bungee Brand",
-    amazonUrl: "https://www.amazon.com/s?k=Leaps%20%26%20Rebounds%20Bungee%20Rebounder%20V2%20(40%20in.)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B07F3FRRST?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31FplJOix9L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $220 (Amazon and Leaps & Rebounds, 16 Dec 2026)",
     priceBounds: {"low":220,"high":220},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "BCAN",
     category: "BCAN: the best budget brand",
     badge: "Best Budget Brand",
-    amazonUrl: "https://www.amazon.com/s?k=BCAN%20BT2%2040%22%20Foldable%20Rebounder+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BPSQ4XNN?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41oD6iMRuhL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $127 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":127,"high":127},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "DARCHEN",
     category: "Darchen: the cheapest bungee brand",
     badge: "Cheapest Bungee Brand",
-    amazonUrl: "https://www.amazon.com/s?k=DARCHEN%20450%20lbs%20Mini%20Trampoline%20(40%20in.)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B07YBNSB72?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/412GRBL1AbL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $100 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":100,"high":100},
@@ -148,9 +148,9 @@ const PRODUCTS = [
     brand: "Marcy",
     category: "Marcy: the established budget name",
     badge: "Budget With a Handle",
-    amazonUrl: "https://www.amazon.com/s?k=Marcy%20Trampoline%20Cardio%20Trainer%20ASG-40+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B005CAIY92?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41DDKnzA39L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $100 (Amazon, 16 Dec 2026)",
     priceBounds: {"low":100,"high":100},
@@ -318,7 +318,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
     ],
   }}
   jsonLd={schema}
-  stickyCta={{ text: "Best Overall Brand: JumpSport 39\" PRO Fitness Trampoline (Model 350 PRO)", link: PRODUCTS[0].amazonUrl }}
+  stickyCta={{ text: "Best Overall Brand: JumpSport 39\" PRO Fitness Trampoline, Model 350 PRO Rebounder", link: PRODUCTS[0].amazonUrl }}
 >
   <article class="ed-article" data-template="editorial">
     <div class="ed-col">
@@ -348,9 +348,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 
       <figure class="ed-hero">
         <div class="ed-hero-collage">
-          <a href="#jumpsport-350-pro"><img src="https://m.media-amazon.com/images/I/31131uImfTL._SL500_.jpg" alt="JumpSport 39&quot; PRO Fitness Trampoline (Model 350 PRO)" width="500" height="500" decoding="async" /></a>
+          <a href="#jumpsport-350-pro"><img src="https://m.media-amazon.com/images/I/41-Cz-27VqL._SL500_.jpg" alt="JumpSport 39&quot; PRO Fitness Trampoline, Model 350 PRO Rebounder" width="500" height="500" decoding="async" /></a>
+          <a href="#bellicon-44-screw-on"><img src="https://m.media-amazon.com/images/I/31MO7X1mUBL._SL500_.jpg" alt="bellicon Mini Trampoline 44&quot; (Screw-on Legs)" width="500" height="500" decoding="async" /></a>
+          <a href="#leaps-rebounds-v2-40"><img src="https://m.media-amazon.com/images/I/31FplJOix9L._SL500_.jpg" alt="Leaps &amp; Rebounds Bungee Rebounder V2 (40 in.)" width="500" height="500" decoding="async" /></a>
         </div>
-        <figcaption>JumpSport 39" PRO Fitness Trampoline (Model 350 PRO)</figcaption>
+        <figcaption>JumpSport 39" PRO Fitness Trampoline, Model 350 PRO Rebounder · bellicon Mini Trampoline 44" (Screw-on Legs) · Leaps &amp; Rebounds Bungee Rebounder V2 (40 in.)</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -367,7 +369,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <h2>Our top picks:</h2>
           <ul>
             <li>
-              <span class="tp-label"><span class="tp-award">Best Overall Brand:</span> <a href="#jumpsport-350-pro">JumpSport 39" PRO Fitness Trampoline (Model 350 PRO)</a></span>
+              <span class="tp-label"><span class="tp-award">Best Overall Brand:</span> <a href="#jumpsport-350-pro">JumpSport 39" PRO Fitness Trampoline, Model 350 PRO Rebounder</a></span>
               <a href={PRODUCTS[0].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>

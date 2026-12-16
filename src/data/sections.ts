@@ -75,6 +75,27 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-home/',
           },
           {
+            title: 'Best Rebounder Brands (2026): 8 Makers, Prices and Warranties',
+            description:
+              'JumpSport, bellicon and Needak lead our 8 rebounder brands, priced from $54.99 (Darchen) to $1,199 (bellicon) on 16 Dec 2026, with suspension and warranties.',
+            badge: 'Roundup',
+            url: '/best-rebounder-brands/',
+          },
+          {
+            title: 'Best Rebounder With Springs (2026): 7 Picks From $60 to $585',
+            description:
+              'The Needak Soft-Bounce Folding is the best rebounder with springs: 36 springs, 40 in. frame, 300 lb, $399.99 on 16 Dec 2026. Seven spring picks from $60.',
+            badge: 'Roundup',
+            url: '/best-spring-rebounders/',
+          },
+          {
+            title: 'Best Mini Trampolines (2026): 7 Adult Picks from 36 to 48 Inches',
+            description:
+              'The Sunny 40-inch bungee is the best mini trampoline: 300 lb rating, 5-level handlebar, $110.25 on 16 Dec 2026. Seven adult picks from $54.99 to $199.99.',
+            badge: 'Roundup',
+            url: '/best-mini-trampolines/',
+          },
+          {
             title: 'Best 48-Inch Rebounders (2026): 7 Big-Frame Picks, 44 to 51 in.',
             description:
               'The BCAN BT2 48" is the best 48-inch rebounder for most: 550 lb rating and a 3-height handle for $142.48 on 15 Dec 2026. Seven large picks from 44 to 51 in.',
@@ -412,6 +433,20 @@ export const SECTIONS: Section[] = [
               'Walking pads that add a powered or fixed incline, and how much grade a pad can realistically give you.',
             badge: 'Incline pad',
             url: '/best-walking-pads-with-incline/',
+          },
+          {
+            title: 'Best Cheap Walking Pads With Incline (2026): 7 Under $200',
+            description:
+              'The best cheap walking pad with incline is the Trisomy 15% auto incline pad at $195.99; the Trygoal 12% auto pad is $99.99. 7 budget picks, 16 Dec 2026.',
+            badge: 'Roundup',
+            url: '/best-cheap-walking-pads-with-incline/',
+          },
+          {
+            title: 'Fastest Walking Pads With Incline (2026): 7 Picks, 6 to 8 MPH',
+            description:
+              'The fastest walking pads with incline reach 7.5 to 8 mph. The WELLFIT 12% auto incline pad hits 7.6 mph for $299.98 on 16 Dec 2026. Seven picks compared.',
+            badge: 'Roundup',
+            url: '/fastest-walking-pads-with-incline/',
           },
           {
             title: 'Best Auto Incline Walking Pads (2026): 6 Picks From 12% to 15%',
@@ -3400,6 +3435,13 @@ export const SECTIONS: Section[] = [
             description: '15 per cent is only 8.5 degrees. The conversion chart and what each grade demands.',
             badge: 'Spec',
             url: '/treadmill-incline-percent-vs-degrees/',
+          },
+          {
+            title: 'What Is 3% Incline on a Treadmill? 1.72 Degrees, Look and Effort',
+            description:
+              'A 3% treadmill incline is 1.72 degrees: 3 feet of rise per 100 feet, about 158 feet per mile walked. What it looks like, how hard it is, and 1% to 5% compared.',
+            badge: 'Guide',
+            url: '/what-is-3-incline-on-a-treadmill/',
           },
           {
             title: 'What Is 40% Incline on a Treadmill? 21.8 Degrees and Machines',

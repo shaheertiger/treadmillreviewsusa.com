@@ -662,6 +662,12 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Mini Trampolines',
+      blurb: 'The Sunny 40-inch bungee is the best mini trampoline: 300 lb rating, 5-level handlebar, $110.25 on 16 Dec 2026.',
+      url: '/best-mini-trampolines/',
+    },
+    {
       kicker: 'Parent Guide',
       title: 'Best Rebounders',
       blurb: 'The full rebounder guide: bungee vs springs, frame size, ceiling height and the recalls.',

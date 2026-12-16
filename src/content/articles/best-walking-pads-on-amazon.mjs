@@ -715,6 +715,12 @@ export default {
   relatedHeading: 'Related Walking Pad Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Cheap Walking Pads With Incline',
+      blurb: 'The best cheap walking pad with incline is the Trisomy 15% auto incline pad at $195.99; the Trygoal 12% auto pad is $99.99.',
+      url: '/best-cheap-walking-pads-with-incline/',
+    },
+    {
       kicker: 'Brand guide',
       title: 'AKLUER Treadmills',
       blurb: 'Seven Amazon walking pads from about $70, and the warranty you must activate.',

@@ -651,6 +651,12 @@ export default {
   related: [
     {
       kicker: 'Picks',
+      title: 'Best Rebounder With Springs',
+      blurb: 'The Needak Soft-Bounce Folding is the best rebounder with springs: 36 springs, 40 in.',
+      url: '/best-spring-rebounders/',
+    },
+    {
+      kicker: 'Picks',
       title: 'Best 48-Inch Rebounders',
       blurb: 'The BCAN BT2 48" is the best 48-inch rebounder for most: 550 lb rating and a 3-height handle for $142.48 on 15 Dec 2026.',
       url: '/best-48-inch-rebounders/',

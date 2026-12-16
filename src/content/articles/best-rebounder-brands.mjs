@@ -479,7 +479,7 @@ export default {
   products: [
     {
       id: 'jumpsport-350-pro',
-      name: 'JumpSport 39" PRO Fitness Trampoline (Model 350 PRO)',
+      name: 'JumpSport 39" PRO Fitness Trampoline, Model 350 PRO Rebounder',
       category: 'JumpSport: the best all-round rebounder brand',
       badge: 'Best Overall Brand',
       priceRange: 'About $300 (Amazon, 16 Dec 2026)',

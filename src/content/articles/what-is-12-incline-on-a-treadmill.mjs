@@ -494,6 +494,12 @@ export default {
   relatedHeading: 'Related Incline Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'What Is 3% Incline on a Treadmill?',
+      blurb: 'A 3% treadmill incline is 1.72 degrees: 3 feet of rise per 100 feet, about 158 feet per mile walked.',
+      url: '/what-is-3-incline-on-a-treadmill/',
+    },
+    {
       kicker: 'Reference',
       title: 'Treadmill Incline: Percent vs Degrees',
       blurb: 'The conversion maths, the 1% rule and why consoles use percent.',

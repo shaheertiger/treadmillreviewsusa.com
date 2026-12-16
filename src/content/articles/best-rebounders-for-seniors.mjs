@@ -691,6 +691,18 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Rebounder Brands',
+      blurb: 'JumpSport, bellicon and Needak lead our 8 rebounder brands, priced from $54.99 (Darchen) to $1,199 (bellicon) on 16 Dec 2026, with…',
+      url: '/best-rebounder-brands/',
+    },
+    {
+      kicker: 'Picks',
+      title: 'Best Mini Trampolines',
+      blurb: 'The Sunny 40-inch bungee is the best mini trampoline: 300 lb rating, 5-level handlebar, $110.25 on 16 Dec 2026.',
+      url: '/best-mini-trampolines/',
+    },
+    {
       kicker: 'Review',
       title: 'JumpSport Rebounder Reviews',
       blurb: 'JumpSport sells 6 rebounders from $279 to $649 at its store.',

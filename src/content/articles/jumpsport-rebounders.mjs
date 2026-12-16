@@ -181,6 +181,7 @@ export default {
             (ESSENTIAL, PREMIUM, PRO) tells you how many cords it has, whether you can adjust them and how heavy a
             bouncer it is rated for. All six have JumpSport’s patented arched legs, which angle outward to resist
             tipping when you step on or off.
+           If you would rather choose by maker, our guide to the <a href="/best-rebounder-brands/">best rebounder brands</a> compares eight brands on price, springs vs bungees and warranty terms.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr>
