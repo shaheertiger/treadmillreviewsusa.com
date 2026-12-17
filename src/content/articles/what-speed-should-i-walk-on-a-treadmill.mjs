@@ -361,6 +361,66 @@ export default {
           </p>`,
     },
     {
+      id: 'speed-by-age',
+      heading: 'Does the Right Speed Change With Age?',
+      html: `          <p>
+            Yes, but not in the way most charts suggest. Average everyday walking speed falls
+            gradually with age (our page on
+            <a href="/average-walking-speed-on-a-treadmill/" class="text-[#0F62FE] font-medium">average walking speed by age</a>
+            has those figures). What matters more for a treadmill walker is how hard a given speed
+            feels.
+          </p>
+          <p>
+            The McAvoy study mentioned above put 157 adults aged 21 to 60 through the same
+            flat-treadmill protocol, raising the speed 0.5 mph every five minutes, and recorded
+            heart rate and perceived effort at each step. The averages at three typical walking
+            speeds were:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Age group</th>
+                <th class="${th}">3.0 mph</th>
+                <th class="${th}">3.5 mph</th>
+                <th class="${th}">4.0 mph</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">21 to 30</td><td class="${td}">52% max HR, RPE 10</td><td class="${td}">57% max HR, RPE 11</td><td class="${td}">64% max HR, RPE 12</td></tr>
+              <tr><td class="${td}">31 to 40</td><td class="${td}">54% max HR, RPE 11</td><td class="${td}">59% max HR, RPE 12</td><td class="${td}">68% max HR, RPE 13</td></tr>
+              <tr><td class="${td}">41 to 50</td><td class="${td}">57% max HR, RPE 11</td><td class="${td}">63% max HR, RPE 12</td><td class="${td}">73% max HR, RPE 13</td></tr>
+              <tr><td class="${td}">51 to 60</td><td class="${td}">60% max HR, RPE 12</td><td class="${td}">66% max HR, RPE 13</td><td class="${td}">72% max HR, RPE 13</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Max HR here is age-predicted (220 minus age), and RPE is the Borg rating of perceived
+            exertion, a 6 to 20 scale. The study treated 64% of max heart rate, or an RPE of 12,
+            as the start of moderate intensity relative to the individual, and 77% of max heart
+            rate, or an RPE of 14, as vigorous. Values are rounded group averages; individuals
+            varied widely, and fewer people were still walking at 4 mph than at 3 mph because some
+            had reached the protocol's stopping points (choosing to run, reaching 75% of
+            predicted max heart rate, or an RPE above 13).
+          </p>
+          <p>
+            Two practical points follow. First, <strong>the same speed is a harder workout as you
+            get older</strong>: 3.5 mph was, on average, comfortably below the moderate line for
+            people in their twenties and above it for people in their fifties. Second, the
+            authors' suggested step rates for this relative moderate effort fall with age, from
+            about 120 steps per minute for adults under 40 to about 115 for 41 to 50 and 105 for 51
+            to 60. If you are younger and fit and want your walks to feel like proper exercise,
+            expect to need 3.5 to 4 mph or some incline.
+          </p>
+          <p>
+            For older adults, the CADENCE-Adults study of 61 to 85-year-olds, published by
+            Tudor-Locke and colleagues in 2021, found that 100 steps per minute still marked about
+            3 METs, with 110 and 120 steps per minute marking about 4 and 5 METs. Only 6 of its 98
+            participants reached 6 METs at all, so do not expect a vigorous flat walk to be
+            realistic or necessary. Our guide to
+            <a href="/treadmill-speed-for-seniors/" class="text-[#0F62FE] font-medium">treadmill speed for seniors</a>
+            covers starting speeds and safety in more detail.
+          </p>`,
+    },
+    {
       id: 'treadmill-vs-outdoors',
       heading: 'Why Treadmill Walking Can Feel Faster',
       html: `          <p>
