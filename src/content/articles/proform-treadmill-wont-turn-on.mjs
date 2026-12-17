@@ -589,6 +589,12 @@ export default {
   relatedHeading: 'Related ProForm and Power Guides',
   related: [
     {
+      kicker: 'Fix',
+      title: 'ProForm XP 550 Treadmill Troubleshooting: 7 Fixes From the Manual',
+      blurb: 'Most ProForm XP 550 faults are 1 of 5: the key, the reset/off breaker (wait 5 minutes), a 1/8" reed switch gap, belt tension or incline…',
+      url: '/proform-xp-550-treadmill-troubleshooting/',
+    },
+    {
       kicker: 'Parent guide',
       title: 'ProForm Treadmill Troubleshooting',
       blurb: 'Every common ProForm fault, from the safety key to iFIT and incline problems.',

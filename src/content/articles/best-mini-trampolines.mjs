@@ -720,6 +720,12 @@ export default {
   relatedHeading: 'Related Guides',
   related: [
     {
+      kicker: 'Picks',
+      title: 'Best Rebounders for Women',
+      blurb: 'The JumpSport 39" Essential (Model 220) is the best rebounder for most women: soft cords, arched legs, 250 lb, $246.99 on 17 Dec 2026.',
+      url: '/best-rebounders-for-women/',
+    },
+    {
       kicker: 'Parent Guide',
       title: 'Best Rebounders',
       blurb: 'The full rebounder guide, including premium JumpSport and bellicon picks, ceiling height and the recalls.',

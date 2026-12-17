@@ -50,6 +50,7 @@ export default {
             a treadmill, our
             <a href="/treadmill-buying-guide-2026/" class="text-[#0F62FE] font-medium">treadmill buying guide</a>
             is the next step.
+           If you are still deciding which kind of machine you need, our guide to the <a href="/types-of-home-exercise-equipment/">types of home exercise equipment</a> compares all 15 by space, cost and goal.
           </p>`,
     },
     {

@@ -559,6 +559,12 @@ export default {
   relatedHeading: 'Related Exercise Bike Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'Best Time to Buy Exercise Equipment: Month and Sale Calendar',
+      blurb: 'Black Friday beat mid-December on all 6 walking pads we priced, but a $990 Concept2 rower held its price.',
+      url: '/best-time-to-buy-exercise-equipment/',
+    },
+    {
       kicker: 'Buying Guide',
       title: 'Best Exercise Bikes',
       blurb: 'Five upright and spin bikes checked against makers and independent reviews, with resistance types explained.',

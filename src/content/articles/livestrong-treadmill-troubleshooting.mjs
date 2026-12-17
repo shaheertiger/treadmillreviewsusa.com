@@ -640,6 +640,12 @@ export default {
   relatedHeading: 'Related Fault Diagnosis Guides',
   related: [
     {
+      kicker: 'Review',
+      title: 'LIVESTRONG Elliptical Models: LS13.0E Status, Specs and Parts',
+      blurb: 'LIVESTRONG ellipticals (LS7.9E to LS15.0E) were made by Johnson Health Tech from 2009 and are no longer sold new.',
+      url: '/livestrong-elliptical/',
+    },
+    {
       kicker: 'Brand Guide',
       title: 'LIVESTRONG Treadmill',
       blurb: 'The LS10.0T’s specs, its four versions, parts prices and used value.',

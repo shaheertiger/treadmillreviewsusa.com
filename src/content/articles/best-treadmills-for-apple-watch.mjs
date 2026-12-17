@@ -75,6 +75,7 @@ export default {
             GymKit. Bowflex and Horizon are both owned by Johnson Health Tech, and the T6 and 7.0 AT are
             close relatives, so the 7.0 AT is the nearest Amazon equivalent of the T6. If none of these suits your space or budget, you are not locked out of using an
             Apple Watch on a treadmill; you are choosing a slightly less automatic way to do it.
+           For how the tap actually works, exactly which numbers move between the machine and your wrist, and why a session sometimes fails to save, see our explainer on <a href="/what-is-apple-gymkit/">what Apple GymKit is</a>.
           </p>
           <p>
             Each card's specification line carries only the figures the manufacturer and an

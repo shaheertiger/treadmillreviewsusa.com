@@ -673,6 +673,12 @@ export default {
   relatedHeading: 'Related Home Gym Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'Types of Home Exercise Equipment: 15 Kinds, Costs and Space',
+      blurb: 'The 15 main types of home exercise equipment, from $10 resistance bands to $990 rowers: what each trains, the floor space it needs and…',
+      url: '/types-of-home-exercise-equipment/',
+    },
+    {
       kicker: 'Cables',
       title: 'Best Cable Machines for a Home Gym',
       blurb: 'Functional trainers, rack attachments and digital machines, and what a 2:1 ratio means.',

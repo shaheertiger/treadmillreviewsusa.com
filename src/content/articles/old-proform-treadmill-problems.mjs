@@ -100,6 +100,7 @@ export default {
             serial number before you call, and shows the serial number decal on its front cover. Older
             ProForms carry three kinds of model number, and the prefix tells you a lot about the machine&rsquo;s
             history:
+           If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
           </p>
           <ul>
             <li><strong>831.xxxxx.x</strong> means the treadmill was sold through Sears. The XP 550s manual,

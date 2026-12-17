@@ -382,6 +382,12 @@ export default {
   relatedHeading: 'Related Used &amp; Value Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'Best Time to Buy Exercise Equipment: Month and Sale Calendar',
+      blurb: 'Black Friday beat mid-December on all 6 walking pads we priced, but a $990 Concept2 rower held its price.',
+      url: '/best-time-to-buy-exercise-equipment/',
+    },
+    {
       kicker: 'Used',
       title: 'Used Treadmill Buying Checklist',
       blurb: 'The inspection to run before you pay.',

@@ -42,6 +42,7 @@ export default {
             substantial warehouse space and costs real money to store. That gives retailers a
             strong incentive to clear stock before a model-year changeover rather than carry it,
             which is where the deepest reductions come from.
+           If you are also kitting out the rest of a home gym, our guide to the <a href="/best-time-to-buy-exercise-equipment/">best time to buy exercise equipment</a> covers bikes, rowers, weights and walking pads.
           </p>
           <p>
             <strong>Model years turn over on a predictable schedule.</strong> Most manufacturers

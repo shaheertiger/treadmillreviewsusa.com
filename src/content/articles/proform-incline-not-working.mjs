@@ -555,6 +555,12 @@ export default {
   related: [
     {
       kicker: 'Fix',
+      title: 'ProForm XP 550 Treadmill Troubleshooting: 7 Fixes From the Manual',
+      blurb: 'Most ProForm XP 550 faults are 1 of 5: the key, the reset/off breaker (wait 5 minutes), a 1/8" reed switch gap, belt tension or incline…',
+      url: '/proform-xp-550-treadmill-troubleshooting/',
+    },
+    {
+      kicker: 'Fix',
       title: 'ProForm Treadmill Humming but Won\'t Move: 7 Causes and Fixes',
       blurb: 'A ProForm that hums but won\'t move is usually 1 of 7 things: the key, a jam, an over-tight belt, the drive belt, the incline motor, the…',
       url: '/proform-treadmill-humming-but-wont-move/',

@@ -625,6 +625,12 @@ export default {
   relatedHeading: 'Related Home Gym Guides',
   related: [
     {
+      kicker: 'Review',
+      title: 'LIVESTRONG Elliptical Models: LS13.0E Status, Specs and Parts',
+      blurb: 'LIVESTRONG ellipticals (LS7.9E to LS15.0E) were made by Johnson Health Tech from 2009 and are no longer sold new.',
+      url: '/livestrong-elliptical/',
+    },
+    {
       kicker: 'Home Gym',
       title: 'Best Cardio Machines for Home',
       blurb: 'Ellipticals set against treadmills, bikes, rowers and air bikes, with picks for each.',

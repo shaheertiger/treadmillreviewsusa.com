@@ -192,9 +192,8 @@ export default {
             which treated 64% of age-predicted maximum heart rate (220 minus age) as the start of
             moderate intensity relative to each person's own fitness. On a flat treadmill, their
             21 to 30-year-olds only averaged that figure at 4 mph, while their 51 to 60-year-olds
-            passed it at 3.5 mph. Put simply: a walk that counts as moderate by the calorie
-            definition may still feel easy, and register in a low heart-rate zone, for a fit
-            younger adult.
+            passed it at 3.5 mph. A walk that is moderate by the calorie definition can still
+            feel easy to a fit younger adult.
           </p>`,
     },
     {
@@ -379,13 +378,11 @@ export default {
             individuals varied widely.
           </p>
           <p>
-            Two practical points follow. First, <strong>the same speed is a harder workout as you
-            get older</strong>: 3.5 mph was, on average, comfortably below the moderate line for
-            people in their twenties and above it for people in their fifties. Second, the
-            authors' suggested step rates for this relative moderate effort fall with age, from
-            about 120 steps per minute for adults under 40 to about 115 for 41 to 50 and 105 for 51
-            to 60. If you are younger and fit and want your walks to feel like proper exercise,
-            expect to need 3.5 to 4 mph or some incline.
+            <strong>The same speed is a harder workout as you get older</strong>: 3.5 mph was, on
+            average, below the moderate line for people in their twenties and above it for people
+            in their fifties. The authors' suggested step rates for this effort fall from about
+            120 per minute under 40 to 115 at 41 to 50 and 105 at 51 to 60. Younger, fitter
+            walkers should expect to need 3.5 to 4 mph or some incline.
           </p>
           <p>
             For 61 to 85-year-olds, a 2021 CADENCE-Adults study by Tudor-Locke and colleagues
@@ -487,9 +484,9 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Rounded group averages. Each bout ended the test for anyone who chose to run, reached
-            75% of their age-predicted maximum heart rate or rated their effort above 13 on the
-            Borg scale, so fewer people contributed at higher speeds: at 4 mph, 62 of 76 younger
+            Rounded group averages. The test ended for anyone who chose to run, reached 75% of
+            age-predicted maximum heart rate or rated their effort above 13 on the Borg scale, so
+            fewer people contributed at higher speeds: at 4 mph, 62 of 76 younger
             adults, 47 of 80 middle-aged adults and 17 of 98 older adults were still walking.
           </p>
           <p>
@@ -508,9 +505,7 @@ export default {
             than by a chart.</li>
           </ul>
           <p>
-            From these data the researchers settled on rounded thresholds of 100 steps per minute
-            for moderate intensity and, for adults up to 60, 130 steps per minute for vigorous
-            intensity. Our article on
+            Our article on
             <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium">METs on a treadmill</a>
             explains how METs relate to calories.
           </p>`,
@@ -519,12 +514,11 @@ export default {
       id: 'four-week-plan',
       heading: 'A 4-Week Plan to Find and Build Your Walking Speed',
       html: `          <p>
-            Knowing your numbers is only useful if you then walk at them. This simple four-week
-            plan takes a reasonably healthy adult from a first talk test to the CDC's baseline of
-            150 minutes of moderate activity a week. It is an illustration of sensible
-            progression, not a prescription: if a week feels too hard, repeat it, and if you are
-            starting from very little activity or have a health condition, start lower and check
-            with your doctor first.
+            This four-week plan takes a reasonably healthy adult from a first talk test to the
+            CDC's baseline of 150 minutes of moderate activity a week. It illustrates sensible
+            progression rather than prescribing it: if a week feels too hard, repeat it, and if
+            you have a health condition or are starting from very little activity, start lower
+            and check with your doctor first.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -543,11 +537,9 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Every session starts with about five minutes at your easy speed and ends with about
-            five minutes slowing down. Week four adds up to 150 minutes, which matches the CDC's
-            weekly baseline for adults. By then most people will notice that their brisk speed
-            feels easier, so finish the month by repeating the talk test and nudging your three
-            speeds up if the effort has dropped.
+            Each session starts with about five minutes at your easy speed and ends with about
+            five minutes slowing down. Finish the month by repeating the talk test and nudging
+            your three speeds up if the effort has dropped.
           </p>
           <p>
             The plan adds time first, then a little incline, and only touches fast walking in the

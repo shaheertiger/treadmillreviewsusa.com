@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "JumpSport",
     category: "Best Rebounder for Women Overall",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=JumpSport%2039%22%20Essential%20Fitness%20Trampoline%20(Model%20220)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0030E6O30?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41qVzr8+zyL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $247 (Amazon, 17 Dec 2026)",
     priceBounds: {"low":247,"high":247},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "bellicon",
     category: "Best Premium Rebounder for Women",
     badge: "Best Premium",
-    amazonUrl: "https://www.amazon.com/s?k=bellicon%20Mini%20Trampoline%2039%22%20Screw-on%20Legs%20(up%20to%20260%20lbs)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CNWBWVRM?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31698Nl22EL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $649 (Amazon, 17 Dec 2026)",
     priceBounds: {"low":649,"high":649},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "Sunny Health & Fitness",
     category: "Best Compact Rebounder With a Handlebar",
     badge: "Best Compact",
-    amazonUrl: "https://www.amazon.com/s?k=Sunny%20Health%20%26%20Fitness%2036%22%20Bungee%20Exercise%20Trampoline%20with%20Adjustable%20Handlebar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FSPVHTWG?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41j4vpBndaL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $85 (Amazon, 17 Dec 2026)",
     priceBounds: {"low":85,"high":85},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "BCAN",
     category: "Best Big Mat for Dance and Step Cardio",
     badge: "Best Big Mat",
-    amazonUrl: "https://www.amazon.com/s?k=BCAN%20BT3%2051%22%20Octagonal%20Rebounder%20with%20Adjustable%20Handlebar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DKJKD9ZN?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41B9N6SX4qL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $160 (Amazon, 17 Dec 2026)",
     priceBounds: {"low":160,"high":160},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "Leaps",
     category: "Best Rebounder With a T-Bar",
     badge: "Best T-Bar",
-    amazonUrl: "https://www.amazon.com/s?k=Leaps%20%26%20Rebounds%2040%22%20Fitness%20Rebounder%20with%20Adjustable%20Bar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BZ1VBSRY?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/3158nJgnXGL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $313 (Amazon, 17 Dec 2026)",
     priceBounds: {"low":313,"high":313},
@@ -148,9 +148,9 @@ const PRODUCTS = [
     brand: "BCAN",
     category: "Best Budget Rebounder for Women",
     badge: "Best Budget",
-    amazonUrl: "https://www.amazon.com/s?k=BCAN%2040%22%20Adult%20Fitness%20Trampoline%20with%20Durable%20Bungees+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B09YM3MK1M?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41KACTIDTuL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $90 (Amazon, 17 Dec 2026)",
     priceBounds: {"low":90,"high":90},
@@ -343,6 +343,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <p class="ed-disclosure">
         We may earn a commission when you buy through the links below. It costs you nothing and never decides a ranking. <a href="/editorial-standards/">How we review.</a>
       </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#jumpsport-39-essential-220-women"><img src="https://m.media-amazon.com/images/I/41qVzr8+zyL._SL500_.jpg" alt="JumpSport 39&quot; Essential Fitness Trampoline (Model 220)" width="500" height="500" decoding="async" /></a>
+          <a href="#bellicon-39-screw-on-260-women"><img src="https://m.media-amazon.com/images/I/31698Nl22EL._SL500_.jpg" alt="bellicon Mini Trampoline 39&quot; Screw-on Legs (up to 260 lbs)" width="500" height="500" decoding="async" /></a>
+          <a href="#sunny-36-bungee-handlebar-women"><img src="https://m.media-amazon.com/images/I/41j4vpBndaL._SL500_.jpg" alt="Sunny Health &amp; Fitness 36&quot; Bungee Exercise Trampoline with Adjustable Handlebar" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>JumpSport 39" Essential Fitness Trampoline (Model 220) · bellicon Mini Trampoline 39" Screw-on Legs (up to 260 lbs) · Sunny Health &amp; Fitness 36" Bungee Exercise Trampoline with Adjustable Handlebar</figcaption>
+      </figure>
 
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">

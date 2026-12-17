@@ -74,6 +74,7 @@ export default {
             only figures our original roundup confirmed with the maker and an independent source.
             Three of the seven link straight to a verified Amazon listing; the rest link to a
             tagged Amazon search for the exact model, so check the seller when you land.
+           If you are also kitting out the rest of a home gym, our guide to the <a href="/best-time-to-buy-exercise-equipment/">best time to buy exercise equipment</a> covers bikes, rowers, weights and walking pads.
           </p>`,
     },
     {

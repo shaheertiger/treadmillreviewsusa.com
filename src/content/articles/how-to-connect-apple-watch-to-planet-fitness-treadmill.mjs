@@ -437,6 +437,12 @@ export default {
   relatedHeading: 'Related Apple Watch and Gym Guides',
   related: [
     {
+      kicker: 'Guide',
+      title: 'What Is Apple GymKit?',
+      blurb: 'Apple GymKit pairs an Apple Watch, or an iPhone on iOS 27, with a treadmill in one tap, so up to 6 metrics such as speed, distance and…',
+      url: '/what-is-apple-gymkit/',
+    },
+    {
       kicker: 'How-To',
       title: 'Connect an Apple Watch to Any Treadmill',
       blurb: 'GymKit, Indoor Run workouts, distance accuracy and Strava.',
