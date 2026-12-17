@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-16',
-  modified: '2026-12-14',
+  modified: '2026-12-17',
   socialProof: '2.4k',
   h1: ['Home Workout Equipment Reviews:', 'The Best in Each Category'],
   standfirst:

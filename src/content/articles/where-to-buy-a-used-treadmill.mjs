@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-06',
-  modified: '2026-12-04',
+  modified: '2026-12-17',
   socialProof: '2.2k',
   h1: ['Where to Buy', 'a Used Treadmill'],
   standfirst:

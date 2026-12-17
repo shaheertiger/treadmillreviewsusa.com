@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-12-08',
-  modified: '2026-12-13',
+  modified: '2026-12-17',
   h1: ["ProForm Treadmill Won't Speed Up:", 'iFIT Limits, Top Speed, Power, Belt and Sensor'],
   standfirst:
     "When a ProForm treadmill will not go faster, check the settings before the hardware. An iFIT workout, SmartAdjust's Max Treadmill Speed, the model's top speed or a console switched to km/h can all hold the number down. If the belt slows when you step on it, ProForm's manuals point to the surge suppressor and an over-tight belt. A speed reading that drops out points to the speed sensor.",
@@ -94,6 +94,7 @@ export default {
             The phrase covers four different problems, and the fixes do not overlap much. Spend two minutes sorting out
             which one you have before you pick up a hex key. Stand on the foot rails, clip the key to your clothes, and
             watch both the console and the belt.
+           If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
           </p>
           <ol>
             <li><strong>The number will not go up.</strong> You press Speed increase and the speed setting stays where it

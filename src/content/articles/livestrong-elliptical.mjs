@@ -65,7 +65,7 @@ export default {
             <li><strong>LS13.0E in one line:</strong> 350 lb (159 kg) maximum user weight, a powered
             incline, a fan, speakers and a USB port, with a lifetime frame warranty for the original
             owner, per Johnson's owner's manual.</li>
-            <li><strong>Parts:</strong> on 17 December 2026 a large US parts supplier still listed
+            <li><strong>Parts:</strong> on 17 December 2026 a large US <a href="/treadmill-parts/" class="text-[#0F62FE] font-medium" data-autolink>parts supplier</a> still listed
             about 200 parts for the 2011 LS13.0E, with 8 marked no longer available, including the
             left pedal, the left pedal arm and the flywheel set.</li>
             <li><strong>Recall:</strong> the first-generation LS7.9E, LS9.9E and LS12.9E were
@@ -78,7 +78,7 @@ export default {
           <p>
             If you own one that works, keep it. If you are looking at a used one, check the pedals
             and pedal arms first, because that is where the parts have started to run out. Faults
-            shared with the treadmills, such as a dead console or no power, are covered in our
+            shared with the treadmills, such as a <a href="/treadmill-console-not-working/" class="text-[#0F62FE] font-medium" data-autolink>dead console</a> or no power, are covered in our
             <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill troubleshooting</a>
             guide, and the elliptical-specific checks from Johnson's service manual are further down
             this page.
@@ -100,7 +100,7 @@ export default {
             The US Consumer Product Safety Commission's 2010 recall notice, as reproduced by the
             Justia recall archive, says the first ellipticals were sold at "sporting goods stores
             nationwide and online at www.livestrongfitness.com and www.dickssportinggoods.com"
-            from October 2009. Dick's Sporting Goods was the launch retailer for the whole range.
+            from October 2009. <a href="/dicks-sporting-goods-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Dick's Sporting Goods</a> was the launch retailer for the whole range.
             That is why most LIVESTRONG ellipticals in the US were bought from Dick's, and why
             receipts and old product pages tend to come from there.
           </p>
@@ -329,7 +329,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Other models, briefly</h3>
           <ul class="list-disc pl-6 space-y-2">
             <li><strong>LS9.9E:</strong> right pedal arm $204.68, left pedal arm $319.67, console set
-            $494.39, resistance motor $61.11, pulse grip sensor $16.98.</li>
+            $494.39, resistance motor $61.11, pulse <a href="/treadmill-heart-rate-not-working/" class="text-[#0F62FE] font-medium" data-autolink>grip sensor</a> $16.98.</li>
             <li><strong>LS10.0E:</strong> console set $558.72, motor controller $168.78 plus a $60
             refundable core charge, incline motor $296.63.</li>
             <li><strong>LS8.0E:</strong> console set $491.52, AC adapter $62.08, right pedal arm

@@ -196,7 +196,7 @@ export default {
           <p>
             Read the pattern, not just the steps. A breaker that trips once after a long, hard session is doing
             its job. One that trips every run is telling you the motor is drawing too much current, which on a
-            treadmill this old usually means a worn belt and platform dragging under your feet, or a belt
+            treadmill this old usually means a <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="text-[#0F62FE] font-medium" data-autolink>worn belt</a> and platform dragging under your feet, or a belt
             tightened far beyond the manual&rsquo;s 2 to 3 inch lift. Our guide to a
             <a href="/treadmill-trips-breaker/" class="text-[#0F62FE] font-medium">treadmill that trips the breaker</a>
             separates the house breaker from the treadmill&rsquo;s own and covers each cause.
@@ -346,7 +346,7 @@ export default {
             That leaves an honest problem on a machine this old. If the belt slips with correct tension, the
             factory coating has probably worn away and the belt (key number 68) and platform (13) are worn. The
             practical repair is a new walking belt, often with the platform. The part list also shows a separate
-            Motor Belt (28) and two Motor Tension Bolts (25), so a slipping drive belt under the hood is
+            <a href="/treadmill-drive-belt/" class="text-[#0F62FE] font-medium" data-autolink>Motor Belt</a> (28) and two Motor Tension Bolts (25), so a slipping drive belt under the hood is
             possible too. Our <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">treadmill belt slipping</a>
             guide explains how to tell the two apart.
           </p>`,

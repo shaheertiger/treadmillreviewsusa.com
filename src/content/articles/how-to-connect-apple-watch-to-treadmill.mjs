@@ -6,9 +6,9 @@ export default {
   kicker: 'How-To',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-06',
-  modified: '2026-12-12',
+  modified: '2026-12-17',
   socialProof: '2.3k',
   h1: ['How to Connect Apple Watch', 'to a Treadmill'],
   standfirst:

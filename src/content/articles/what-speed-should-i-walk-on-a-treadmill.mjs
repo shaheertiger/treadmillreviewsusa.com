@@ -186,7 +186,7 @@ export default {
           </p>
           <p>
             <strong>Heart-rate moderate, or "zone 2".</strong> There is no single agreed
-            definition of zone 2; watches and coaches set their zones differently, so check how
+            definition of <a href="/zone-2-training-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>zone 2</a>; watches and coaches set their zones differently, so check how
             yours does it. The nearest research anchor is a 2021 study by McAvoy and colleagues in
             the <em>International Journal of Behavioral Nutrition and Physical Activity</em>,
             which treated 64% of age-predicted maximum heart rate (220 minus age) as the start of

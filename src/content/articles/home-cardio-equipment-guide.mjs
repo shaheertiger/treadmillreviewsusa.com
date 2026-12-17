@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-17',
   socialProof: '2.1k',
   h1: ['Home Exercise Equipment:', 'Which Cardio Machine?'],
   standfirst:

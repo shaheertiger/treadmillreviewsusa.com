@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Black Friday Elliptical Deals',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Black Friday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-28',
-  modified: '2026-11-28',
+  modified: '2026-12-17',
   socialProof: '1.8k',
   h1: ['Black Friday', 'Elliptical Deals 2026'],
   standfirst:
@@ -80,6 +80,7 @@ export default {
             on October 28. The two Schwinn buttons go straight to
             the Amazon listing we verified; the others are Amazon searches, so check that the seller
             is the brand or Amazon itself before you order.
+           If you are also kitting out the rest of a home gym, our guide to the <a href="/best-time-to-buy-exercise-equipment/">best time to buy exercise equipment</a> covers bikes, rowers, weights and walking pads.
           </p>`,
     },
     {

@@ -5,10 +5,10 @@ export default {
     "The ProForm 505 CST has a 2.5 CHP motor, a 20 x 55-inch deck and a 325 lb capacity at the budget end. What it gets right, and where the money was saved.",
   crumbLabel: 'ProForm 505 CST',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-09-15',
-  modified: '2026-11-28',
+  modified: '2026-12-17',
   socialProof: '1.9k',
   h1: ['ProForm 505 CST', 'Treadmill Review'],
   standfirst:
@@ -68,6 +68,7 @@ export default {
             tier above routinely publish 300, and the budget tier below frequently publishes 250
             or less. Whatever ProForm did to the frame to support that number is the reason this
             machine feels more substantial than its price suggests when you stand on it.
+           If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
           </p>
           <p>
             The rule we apply across the site is body weight plus 25%, because a footfall puts

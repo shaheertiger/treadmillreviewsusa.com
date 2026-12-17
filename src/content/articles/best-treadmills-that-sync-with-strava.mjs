@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-12-02',
-  modified: '2026-12-07',
+  modified: '2026-12-17',
   socialProof: '1.1k',
   h1: ['Best Treadmills That', 'Sync With Strava'],
   standfirst:
@@ -63,6 +63,7 @@ export default {
             Seven treadmills, grouped by the app that carries the run to Strava. Every price is the
             one Amazon showed on 2 December 2026; subscription prices are from each platform's own
             site on the same day.
+           For how the tap actually works, exactly which numbers move between the machine and your wrist, and why a session sometimes fails to save, see our explainer on <a href="/what-is-apple-gymkit/">what Apple GymKit is</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

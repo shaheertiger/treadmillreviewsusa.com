@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-12-07',
-  modified: '2026-12-10',
+  modified: '2026-12-17',
   socialProof: '1.6k',
   h1: ['LiveStrong LS10.0T', 'Treadmill: Specs, Size and Warranty'],
   standfirst:

@@ -58,7 +58,7 @@ export default {
             label. Press Start and Stop on the treadmill, not on the watch.</li>
             <li><strong>Who supports it:</strong> mostly commercial gym brands. Among home treadmills,
             Horizon lists it for the 7.0 AT only, Bowflex for its T6, T9 and T16, and Life Fitness for
-            the Run CX with the Track Connect 2.0 console.</li>
+            the <a href="/life-fitness-run-cx-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Run CX</a> with the Track Connect 2.0 console.</li>
           </ul>
           <p>
             If a GymKit session did not appear as a workout, the usual causes are an Indoor Run already
@@ -81,7 +81,7 @@ export default {
             described GymKit as "a groundbreaking technology platform that will offer customers
             connected workouts with cardio equipment", and said users would be able to "pair their
             Apple Watch directly to treadmills, ellipticals, indoor bikes or stair steppers from global
-            manufacturers such as Life Fitness and Technogym with a simple tap." It called the data
+            manufacturers such as Life Fitness and <a href="/technogym-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Technogym</a> with a simple tap." It called the data
             exchange an industry first: "data not previously communicated between smartwatch and
             fitness machine will sync seamlessly."
           </p>
@@ -177,7 +177,7 @@ export default {
             incline, plus elapsed time. These are things the machine knows directly. Floors climbed,
             on Apple's 2017 list, is more relevant to stair machines than to treadmills.</li>
             <li><strong>From your watch to the treadmill:</strong> your heart rate, so the console can
-            show a continuous reading without you holding the pulse grips. Bowflex's listing names
+            show a continuous reading without you holding the <a href="/treadmill-heart-rate-not-working/" class="text-[#0F62FE] font-medium" data-autolink>pulse grips</a>. Bowflex's listing names
             heart rate among the synced data.</li>
             <li><strong>Calories:</strong> both sides have an opinion. Makers list calories as synced
             data, and Apple has said the result is "the most accurate measurements possible"; Apple
@@ -444,7 +444,7 @@ export default {
           </p>
           <p>
             <strong>GymKit vs FTMS.</strong> FTMS is an open Bluetooth standard for fitness machines
-            that apps can read. Horizon's table lists "Bluetooth FTMS" as yes for the 7.0 AT, 7.4 AT
+            that apps can read. Horizon's table lists "Bluetooth FTMS" as yes for the 7.0 AT, <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>7.4 AT</a>
             and 7.8 AT, but Apple Watch connection only for the 7.0 AT, which shows neatly that one does
             not imply the other. FTMS is for apps on your screen; our
             <a href="/zwift-treadmill-guide/" class="text-[#0F62FE] font-medium">Zwift treadmill guide</a>

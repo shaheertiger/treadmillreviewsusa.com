@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Home Gym Machines',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-17',
   socialProof: '1.9k',
   h1: ['Best Home Gym Machines', 'and What Their Resistance Really Means'],
   standfirst:

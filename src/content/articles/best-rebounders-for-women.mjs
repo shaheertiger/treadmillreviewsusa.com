@@ -454,7 +454,7 @@ export default {
       html: `          <p>
             <strong>If you are pregnant</strong>, ACOG advises avoiding bouncy, high-impact motions and activities
             that may result in a fall. Ask your obstetrician or midwife before rebounding, and consider walking,
-            swimming or a stationary bike instead.
+            swimming or a <a href="/best-exercise-bikes/" class="text-[#0F62FE] font-medium" data-autolink>stationary bike</a> instead.
           </p>
           <p>
             <strong>If you had a baby recently</strong>, wait for your postnatal check and your doctor's or physical

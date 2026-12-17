@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-12-07',
-  modified: '2026-12-12',
+  modified: '2026-12-17',
   h1: ['How to Reset a Treadmill:', 'Breaker, Power Cycle, Console and Factory Reset'],
   standfirst:
     'Resetting a treadmill means one of four things: pressing a tripped breaker back in, a full power cycle with the plug out, a console reset, or a factory reset of a touchscreen. Most problems clear with the first two. Here is how to do each one properly, how to tell which one you need, and when a reset will not help.',
@@ -75,6 +75,7 @@ export default {
             When a forum post, a support agent or a manual says &ldquo;reset&rdquo;, it means one of
             these four. They are listed from the cheapest and safest to the most disruptive, which is
             also the order to try them in.
+           If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

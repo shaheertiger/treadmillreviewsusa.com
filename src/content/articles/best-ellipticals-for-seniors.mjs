@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Ellipticals for Seniors',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-17',
   socialProof: '1.4k',
   h1: ['Best Ellipticals', 'for Seniors'],
   standfirst:
@@ -68,6 +68,7 @@ export default {
             users; the last two are seated recumbent cross trainers, which suit anyone for whom stepping
             up onto a moving pedal is a risk. Each card gives the figures two sources agreed on and the
             price range we saw.
+           Johnson built LIVESTRONG ellipticals as well, from the recalled LS9.9E to the LS13.0E; our <a href="/livestrong-elliptical/">LIVESTRONG elliptical</a> guide covers every model, its parts and its status.
           </p>
           <p>
             Read the step-up height first where it is published, then the stride and the handles. A
