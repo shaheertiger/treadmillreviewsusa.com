@@ -23,7 +23,6 @@ export default {
   ],
   tags: [
     'proform treadmill older models problems',
-    'proform xp 550 treadmill troubleshooting',
     'proform xp 542 stuck on incline',
     'proform treadmill older models manual',
     'old proform treadmill parts',
