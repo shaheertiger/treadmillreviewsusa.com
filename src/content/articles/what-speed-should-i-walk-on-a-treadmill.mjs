@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-17',
   socialProof: '2.1k',
   h1: ['What Speed Should I Walk', 'On a Treadmill?'],
   standfirst:
@@ -149,6 +149,70 @@ export default {
           </p>`,
     },
     {
+      id: 'speed-by-goal',
+      heading: 'Treadmill Walking Speed by Goal',
+      html: `          <p>
+            The speed you want depends on what the walk is for. The table below pairs each common
+            goal with the effort it calls for and the flat-belt speed range where that effort tends
+            to land. The speed ranges come from the CADENCE-Adults treadmill studies (described in
+            the section on what a treadmill study measured, below), the effort markers from the
+            CDC, and the heart-rate band from the same research group's work on relative
+            intensity. They are group averages, so treat them as a place to start your talk test,
+            not a target to hit.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Goal</th>
+                <th class="${th}">Effort to aim for</th>
+                <th class="${th}">Where most adults land (flat belt)</th>
+                <th class="${th}">Quick check</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Warm-up, cool-down, recovery day</td><td class="${td}">Light: below moderate</td><td class="${td}">Under about 2.5 mph</td><td class="${td}">Easy chat; under about 100 steps/min</td></tr>
+              <tr><td class="${td}">Brisk walking (moderate, by the standard definition)</td><td class="${td}">At least 3 METs</td><td class="${td}">About 2.5 to 3.5 mph</td><td class="${td}">Can talk, not sing; about 100 steps/min or more</td></tr>
+              <tr><td class="${td}">Moderate by heart rate (what many watches call an aerobic or "zone 2" effort)</td><td class="${td}">About 64% of age-predicted max heart rate or more</td><td class="${td}">About 3.5 to 4 mph, lower for older walkers</td><td class="${td}">About 105 to 120 steps/min, depending on age</td></tr>
+              <tr><td class="${td}">Fast walking (vigorous)</td><td class="${td}">About 6 METs</td><td class="${td}">About 4 mph or faster, or brisk speed plus incline</td><td class="${td}">A few words at a time; about 130 steps/min</td></tr>
+              <tr><td class="${td}">Weight loss</td><td class="${td}">Whatever brisk effort you can repeat most days</td><td class="${td}">Your brisk speed, plus incline</td><td class="${td}">Weekly minutes, not top speed</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Brisk walking.</strong> The CDC's definition of moderate-intensity exercise
+            uses "walking briskly (2.5 miles per hour or faster)" as its example, and describes
+            the effort as being able to talk, but not sing. In the CADENCE-Adults treadmill
+            studies, 2.5 mph on a flat belt averaged a little over 3 METs (multiples of resting
+            energy use) in every age group from 21 to 85, which is the conventional line for
+            moderate intensity. So 2.5 mph is the floor, not the target: most fit adults will find
+            their brisk speed somewhere between 2.5 and 3.5 mph.
+          </p>
+          <p>
+            <strong>Heart-rate moderate, or "zone 2".</strong> There is no single agreed
+            definition of zone 2; watches and coaches set their zones differently, so check how
+            yours does it. The nearest research anchor is a 2021 study by McAvoy and colleagues in
+            the <em>International Journal of Behavioral Nutrition and Physical Activity</em>,
+            which treated 64% of age-predicted maximum heart rate (220 minus age) as the start of
+            moderate intensity relative to each person's own fitness. On a flat treadmill, their
+            21 to 30-year-olds only averaged that figure at 4 mph, while their 51 to 60-year-olds
+            passed it at 3.5 mph. Put simply: a walk that counts as moderate by the calorie
+            definition may still feel easy, and register in a low heart-rate zone, for a fit
+            younger adult.
+          </p>
+          <p>
+            <strong>Fast walking.</strong> Vigorous intensity is conventionally 6 METs. In the
+            CADENCE-Adults studies, 21 to 60-year-olds averaged just over 6 METs at 4 mph, at
+            about 129 steps per minute. That is also the speed where many people start to want to
+            jog, which is why adding incline to a brisk speed is usually the more comfortable way
+            to reach a vigorous walk.
+          </p>
+          <p>
+            <strong>Weight loss.</strong> As the section below explains, there is no special
+            speed. The CDC's baseline for adults is 150 minutes of moderate activity a week (for
+            example, 30 minutes a day, five days a week), and brisk walking is the example it
+            gives. Getting those minutes in reliably matters more than the number on the console.
+          </p>`,
+    },
+    {
       id: 'speed-vs-incline',
       heading: 'Speed or Incline: The Trade-Off',
       html: `          <p>
@@ -180,6 +244,52 @@ export default {
             Speed still has its place. If you are training for a walking event, if your machine has
             no incline, or simply for variety, short blocks at a fast walking pace are a good
             session in their own right.
+          </p>`,
+    },
+    {
+      id: 'incline-speed',
+      heading: 'What Speed to Walk When You Add Incline',
+      html: `          <p>
+            The most common mistake when people first raise the grade is keeping their flat-belt
+            brisk speed. On an incline, your brisk speed is a different, lower number, and it is
+            worth finding it deliberately rather than hanging on to the rails.
+          </p>
+          <p>
+            <strong>How much harder grade makes a walk.</strong> The American College of Sports
+            Medicine walking equation, which estimates oxygen cost as 3.5 + 0.1 × speed + 1.8 ×
+            speed × grade (speed in metres per minute), puts a 2.5 mph walk at 5% at about 4.6
+            METs and a 2 mph walk at 10% at about 5.3 METs. For comparison, the CADENCE-Adults
+            studies measured a flat 3.5 mph walk at about 4.6 to 5.0 METs on average. In other
+            words, a slow walk up a moderate grade can be as much work as a fast walk on the flat.
+          </p>
+          <p>
+            Treat those estimates as approximate. A 2025 analysis of the E-MECHANIC trial by
+            Matthews and colleagues in <em>Medicine &amp; Science in Sports &amp; Exercise</em>
+            found that the ACSM walking equation overestimated energy use in sedentary adults with
+            overweight or obesity, and that the gap grew at harder workloads. The direction of the
+            effect is reliable; the exact numbers for you are not.
+          </p>
+          <p>
+            <strong>A simple way to set incline speed:</strong>
+          </p>
+          <ul>
+            <li>Set the grade first, at a speed a little below your easy flat speed.</li>
+            <li>Raise the speed by 0.1 to 0.2 mph a minute, as in the talk test, until you reach
+            "can talk, but not sing".</li>
+            <li>Write that number down next to the grade. Most walkers end up with a short list:
+            a brisk speed for the flat, another for a moderate grade and another for their
+            steepest regular grade.</li>
+          </ul>
+          <p>
+            <strong>Do not use cadence to judge incline walks.</strong> The 100 steps per minute
+            rule of thumb was worked out on a flat belt; every CADENCE-Adults bout was walked at 0%
+            grade. Climbing slows your step rate, so on a hill your cadence can drop below 100
+            while the effort is well into moderate or beyond. On incline, trust the talk test.
+          </p>
+          <p>
+            And keep your hands off the rails if your balance allows. Gripping the rails on a
+            steep grade takes a large share of the work off your legs, which defeats the point of
+            the incline. If you need to hold on to keep up, the grade or the speed is too high.
           </p>`,
     },
     {
