@@ -1,3 +1,6 @@
+const th = 'text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4';
+const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
+
 export default {
   slug: 'what-speed-should-i-walk-on-a-treadmill',
   title: 'What Speed Should I Walk on a Treadmill?',
