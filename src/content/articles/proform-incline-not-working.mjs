@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-12-07',
-  modified: '2026-12-14',
+  modified: '2026-12-17',
   h1: ['ProForm Treadmill Incline Not Working:', 'Calibration, Stuck Levels, Decline and iFIT'],
   standfirst:
     'Every ProForm manual we read gives the same fix for an incline that will not move, sticks at one level or reads wrong: calibrate the incline system. How you start the calibration depends on your console, and there are three ways in. If calibration does not work, the cause is mechanical or electrical: the incline motor, its frame and pins, the upright wire or the controller.',
@@ -553,6 +553,12 @@ export default {
   ],
   relatedHeading: 'Related ProForm and Incline Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'ProForm XP 550 Treadmill Troubleshooting: 7 Fixes From the Manual',
+      blurb: 'Most ProForm XP 550 faults are 1 of 5: the key, the reset/off breaker (wait 5 minutes), a 1/8" reed switch gap, belt tension or incline…',
+      url: '/proform-xp-550-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Fix',
       title: 'ProForm Treadmill Humming but Won\'t Move: 7 Causes and Fixes',

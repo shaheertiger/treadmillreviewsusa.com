@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Recumbent Ellipticals',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-17',
   socialProof: '1.1k',
   h1: ['Best Recumbent Ellipticals', 'and Seated Cross Trainers'],
   standfirst:
@@ -69,6 +69,7 @@ export default {
             recumbent cross trainer we found and its three models differ in ways that are easy to compare. The next
             two are clinic-grade machines with swivel seats. The last is a budget machine built on a
             recumbent-bike-style frame.
+           Johnson built LIVESTRONG ellipticals as well, from the recalled LS9.9E to the LS13.0E; our <a href="/livestrong-elliptical/">LIVESTRONG elliptical</a> guide covers every model, its parts and its status.
           </p>
           <p>
             Each card gives the figures two sources agreed on and the price range we saw. Where sources

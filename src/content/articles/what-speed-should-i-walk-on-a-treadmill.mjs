@@ -1,3 +1,6 @@
+const th = 'text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4';
+const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
+
 export default {
   slug: 'what-speed-should-i-walk-on-a-treadmill',
   title: 'What Speed Should I Walk on a Treadmill?',
@@ -7,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-17',
   socialProof: '2.1k',
   h1: ['What Speed Should I Walk', 'On a Treadmill?'],
   standfirst:
@@ -146,6 +149,54 @@ export default {
           </p>`,
     },
     {
+      id: 'speed-by-goal',
+      heading: 'Treadmill Walking Speed by Goal',
+      html: `          <p>
+            The speed you want depends on what the walk is for. The table pairs each goal with
+            the effort it calls for and the flat-belt speed where that effort tends to land. The
+            speeds come from the CADENCE-Adults treadmill studies (see what a treadmill study
+            measured, below) and the effort markers from the CDC. They are group averages: a place
+            to start your talk test, not a target.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Goal</th>
+                <th class="${th}">Effort to aim for</th>
+                <th class="${th}">Where most adults land (flat belt)</th>
+                <th class="${th}">Quick check</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Warm-up, cool-down, recovery day</td><td class="${td}">Light: below moderate</td><td class="${td}">Under about 2.5 mph</td><td class="${td}">Easy chat; under about 100 steps/min</td></tr>
+              <tr><td class="${td}">Brisk walking (moderate, by the standard definition)</td><td class="${td}">At least 3 METs</td><td class="${td}">About 2.5 to 3.5 mph</td><td class="${td}">Can talk, not sing; about 100 steps/min or more</td></tr>
+              <tr><td class="${td}">Moderate by heart rate (what many watches call an aerobic or "zone 2" effort)</td><td class="${td}">About 64% of age-predicted max heart rate or more</td><td class="${td}">About 3.5 to 4 mph, lower for older walkers</td><td class="${td}">About 105 to 120 steps/min, depending on age</td></tr>
+              <tr><td class="${td}">Fast walking (vigorous)</td><td class="${td}">About 6 METs</td><td class="${td}">About 4 mph or faster, or brisk speed plus incline</td><td class="${td}">A few words at a time; about 130 steps/min</td></tr>
+              <tr><td class="${td}">Weight loss</td><td class="${td}">Whatever brisk effort you can repeat most days</td><td class="${td}">Your brisk speed, plus incline</td><td class="${td}">Weekly minutes, not top speed</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Brisk walking.</strong> The CDC's definition of moderate-intensity exercise
+            uses "walking briskly (2.5 miles per hour or faster)" as its example, and describes
+            the effort as being able to talk, but not sing. In the CADENCE-Adults treadmill
+            studies, 2.5 mph on a flat belt averaged a little over 3 METs (multiples of resting
+            energy use) in every age group from 21 to 85, which is the conventional line for
+            moderate intensity. So 2.5 mph is the floor, not the target: most fit adults will find
+            their brisk speed somewhere between 2.5 and 3.5 mph.
+          </p>
+          <p>
+            <strong>Heart-rate moderate, or "zone 2".</strong> There is no single agreed
+            definition of <a href="/zone-2-training-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>zone 2</a>; watches and coaches set their zones differently, so check how
+            yours does it. The nearest research anchor is a 2021 study by McAvoy and colleagues in
+            the <em>International Journal of Behavioral Nutrition and Physical Activity</em>,
+            which treated 64% of age-predicted maximum heart rate (220 minus age) as the start of
+            moderate intensity relative to each person's own fitness. On a flat treadmill, their
+            21 to 30-year-olds only averaged that figure at 4 mph, while their 51 to 60-year-olds
+            passed it at 3.5 mph. A walk that is moderate by the calorie definition can still
+            feel easy to a fit younger adult.
+          </p>`,
+    },
+    {
       id: 'speed-vs-incline',
       heading: 'Speed or Incline: The Trade-Off',
       html: `          <p>
@@ -177,6 +228,47 @@ export default {
             Speed still has its place. If you are training for a walking event, if your machine has
             no incline, or simply for variety, short blocks at a fast walking pace are a good
             session in their own right.
+          </p>`,
+    },
+    {
+      id: 'incline-speed',
+      heading: 'What Speed to Walk When You Add Incline',
+      html: `          <p>
+            A common mistake when people first raise the grade is keeping their flat-belt brisk
+            speed. On an incline, your brisk speed is a different, lower number, so find it
+            deliberately.
+          </p>
+          <p>
+            <strong>How much harder grade makes a walk.</strong> The American College of Sports
+            Medicine walking equation, which estimates oxygen cost as 3.5 + 0.1 × speed + 1.8 ×
+            speed × grade (speed in metres per minute), puts a 2.5 mph walk at 5% at about 4.6
+            METs and a 2 mph walk at 10% at about 5.3 METs. For comparison, the CADENCE-Adults
+            studies measured a flat 3.5 mph walk at about 4.6 to 5.0 METs on average. In other
+            words, a slow walk up a moderate grade can be as much work as a fast walk on the flat.
+          </p>
+          <p>
+            Treat those estimates as approximate. A 2025 analysis of the E-MECHANIC trial by
+            Matthews and colleagues in <em>Medicine &amp; Science in Sports &amp; Exercise</em>
+            found that the ACSM walking equation overestimated energy use in sedentary adults with
+            overweight or obesity, and that the gap grew at harder workloads. The direction of the
+            effect is reliable; the exact numbers for you are not.
+          </p>
+          <p>
+            <strong>A simple way to set incline speed:</strong>
+          </p>
+          <ul>
+            <li>Set the grade first, at a speed a little below your easy flat speed.</li>
+            <li>Raise the speed by 0.1 to 0.2 mph a minute, as in the talk test, until you reach
+            "can talk, but not sing".</li>
+            <li>Write that number down next to the grade. Most walkers end up with a short list:
+            a brisk speed for the flat, another for a moderate grade and another for their
+            steepest regular grade.</li>
+          </ul>
+          <p>
+            <strong>Do not use cadence to judge incline walks.</strong> The 100 steps per minute
+            rule of thumb was worked out on a flat belt; every CADENCE-Adults bout was walked at 0%
+            grade. Climbing slows your step rate, so on a hill your cadence can drop below 100
+            while the effort is well into moderate or beyond. On incline, trust the talk test.
           </p>`,
     },
     {
@@ -248,6 +340,60 @@ export default {
           </p>`,
     },
     {
+      id: 'speed-by-age',
+      heading: 'Does the Right Speed Change With Age?',
+      html: `          <p>
+            Yes, but not in the way most charts suggest. Average everyday walking speed falls
+            gradually with age (our page on
+            <a href="/average-walking-speed-on-a-treadmill/" class="text-[#0F62FE] font-medium">average walking speed by age</a>
+            has those figures). What matters more for a treadmill walker is how hard a given speed
+            feels.
+          </p>
+          <p>
+            The McAvoy study mentioned above put 157 adults aged 21 to 60 through the same
+            flat-treadmill protocol, raising the speed 0.5 mph every five minutes, and recorded
+            heart rate and perceived effort at each step. The averages at three typical walking
+            speeds were:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Age group</th>
+                <th class="${th}">3.0 mph</th>
+                <th class="${th}">3.5 mph</th>
+                <th class="${th}">4.0 mph</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">21 to 30</td><td class="${td}">52% max HR, RPE 10</td><td class="${td}">57% max HR, RPE 11</td><td class="${td}">64% max HR, RPE 12</td></tr>
+              <tr><td class="${td}">31 to 40</td><td class="${td}">54% max HR, RPE 11</td><td class="${td}">59% max HR, RPE 12</td><td class="${td}">68% max HR, RPE 13</td></tr>
+              <tr><td class="${td}">41 to 50</td><td class="${td}">57% max HR, RPE 11</td><td class="${td}">63% max HR, RPE 12</td><td class="${td}">73% max HR, RPE 13</td></tr>
+              <tr><td class="${td}">51 to 60</td><td class="${td}">60% max HR, RPE 12</td><td class="${td}">66% max HR, RPE 13</td><td class="${td}">72% max HR, RPE 13</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Max HR is age-predicted (220 minus age); RPE is the Borg 6 to 20 effort scale. The
+            study counted 64% of max heart rate or an RPE of 12 as moderate for the individual,
+            and 77% or an RPE of 14 as vigorous. Values are rounded group averages, and
+            individuals varied widely.
+          </p>
+          <p>
+            <strong>The same speed is a harder workout as you get older</strong>: 3.5 mph was, on
+            average, below the moderate line for people in their twenties and above it for people
+            in their fifties. The authors' suggested step rates for this effort fall from about
+            120 per minute under 40 to 115 at 41 to 50 and 105 at 51 to 60. Younger, fitter
+            walkers should expect to need 3.5 to 4 mph or some incline.
+          </p>
+          <p>
+            For 61 to 85-year-olds, a 2021 CADENCE-Adults study by Tudor-Locke and colleagues
+            found 100 steps per minute still marked about 3 METs, and only 6 of 98 participants
+            reached 6 METs at all, so a vigorous flat walk is neither realistic nor necessary.
+            Our guide to
+            <a href="/treadmill-speed-for-seniors/" class="text-[#0F62FE] font-medium">treadmill speed for seniors</a>
+            covers starting speeds and safety in more detail.
+          </p>`,
+    },
+    {
       id: 'treadmill-vs-outdoors',
       heading: 'Why Treadmill Walking Can Feel Faster',
       html: `          <p>
@@ -305,6 +451,101 @@ export default {
             slightly lower cadence. Our guide to
             <a href="/how-many-steps-in-a-mile-on-a-treadmill/" class="text-[#0F62FE] font-medium">how many steps are in a mile</a>
             explains how stride length and cadence combine into distance.
+          </p>`,
+    },
+    {
+      id: 'lab-measured',
+      heading: 'What a Treadmill Study Measured at Each Speed',
+      html: `          <p>
+            Most walking-speed advice, including the ranges at the top of this page, is rounded
+            guidance. The CADENCE-Adults studies, led by Catrine Tudor-Locke and published in the
+            <em>International Journal of Behavioral Nutrition and Physical Activity</em> in 2019,
+            2020 and 2021, put healthy adults aged 21 to 85 on a flat treadmill for five-minute
+            bouts starting at 0.5 mph and rising by 0.5 mph. Researchers hand-counted their steps
+            and measured oxygen use with a portable metabolic analyser. These were the average
+            results at walking speeds:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Speed</th>
+                <th class="${th}">Ages 21 to 40</th>
+                <th class="${th}">Ages 41 to 60</th>
+                <th class="${th}">Ages 61 to 85</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">2.0 mph</td><td class="${td}">96 steps/min, 2.9 METs</td><td class="${td}">96 steps/min, 2.9 METs</td><td class="${td}">99 steps/min, 2.8 METs</td></tr>
+              <tr><td class="${td}">2.5 mph</td><td class="${td}">106 steps/min, 3.4 METs</td><td class="${td}">106 steps/min, 3.3 METs</td><td class="${td}">106 steps/min, 3.2 METs</td></tr>
+              <tr><td class="${td}">3.0 mph</td><td class="${td}">114 steps/min, 4.0 METs</td><td class="${td}">114 steps/min, 3.9 METs</td><td class="${td}">114 steps/min, 3.8 METs</td></tr>
+              <tr><td class="${td}">3.5 mph</td><td class="${td}">122 steps/min, 5.0 METs</td><td class="${td}">120 steps/min, 4.9 METs</td><td class="${td}">121 steps/min, 4.6 METs</td></tr>
+              <tr><td class="${td}">4.0 mph</td><td class="${td}">129 steps/min, 6.2 METs</td><td class="${td}">129 steps/min, 6.1 METs</td><td class="${td}">129 steps/min, 5.5 METs</td></tr>
+              <tr><td class="${td}">4.5 mph</td><td class="${td}">140 steps/min, 7.8 METs</td><td class="${td}">140 steps/min, 7.8 METs</td><td class="${td}">137 steps/min, 6.9 METs (3 people)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Rounded group averages. The test ended for anyone who chose to run, reached 75% of
+            age-predicted maximum heart rate or rated their effort above 13 on the Borg scale, so
+            fewer people contributed at higher speeds: at 4 mph, 62 of 76 younger
+            adults, 47 of 80 middle-aged adults and 17 of 98 older adults were still walking.
+          </p>
+          <p>
+            <strong>What the table shows:</strong>
+          </p>
+          <ul>
+            <li><strong>Moderate intensity starts lower than most people think.</strong> On
+            average, every group crossed 3 METs between 2.0 and 2.5 mph, which is why the CDC's
+            2.5 mph figure works as a floor for brisk walking.</li>
+            <li><strong>Step rate is similar at every age at the same speed.</strong> Around 114
+            steps per minute at 3 mph and 129 at 4 mph in all three groups, which makes cadence a
+            handy speed check whatever your age.</li>
+            <li><strong>Averages hide big individual differences.</strong> At 3.5 mph, the
+            youngest group's measured effort ranged from about 3.1 to 7.1 METs. That spread is
+            the strongest argument on this page for setting your speed by the talk test rather
+            than by a chart.</li>
+          </ul>
+          <p>
+            Our article on
+            <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium">METs on a treadmill</a>
+            explains how METs relate to calories.
+          </p>`,
+    },
+    {
+      id: 'four-week-plan',
+      heading: 'A 4-Week Plan to Find and Build Your Walking Speed',
+      html: `          <p>
+            This four-week plan takes a reasonably healthy adult from a first talk test to the
+            CDC's baseline of 150 minutes of moderate activity a week. It illustrates sensible
+            progression rather than prescribing it: if a week feels too hard, repeat it, and if
+            you have a health condition or are starting from very little activity, start lower
+            and check with your doctor first.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Week</th>
+                <th class="${th}">Sessions</th>
+                <th class="${th}">Main block</th>
+                <th class="${th}">Speed and incline</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">1</td><td class="${td}">3 × 20 min</td><td class="${td}">10 min brisk</td><td class="${td}">First session: the talk test. Then your brisk speed, 0 to 1%</td></tr>
+              <tr><td class="${td}">2</td><td class="${td}">4 × 25 min</td><td class="${td}">15 min brisk</td><td class="${td}">Brisk speed, flat; count steps once to check you are near 100/min or more</td></tr>
+              <tr><td class="${td}">3</td><td class="${td}">4 × 30 min</td><td class="${td}">20 min brisk</td><td class="${td}">Brisk speed; in two sessions, add 2% for the middle 10 minutes</td></tr>
+              <tr><td class="${td}">4</td><td class="${td}">5 × 30 min</td><td class="${td}">20 min brisk</td><td class="${td}">One session at a moderate grade with your incline brisk speed; one with 3 × 2 min at your fast speed</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Each session starts with about five minutes at your easy speed and ends with about
+            five minutes slowing down. Finish the month by repeating the talk test and nudging
+            your three speeds up if the effort has dropped.
+          </p>
+          <p>
+            The plan adds time first, then a little incline, and only touches fast walking in the
+            last week, which keeps the load on your shins and calves manageable. For more varied
+            sessions afterwards, see our
+            <a href="/treadmill-walking-workouts/" class="text-[#0F62FE] font-medium">treadmill walking workouts</a>.
           </p>`,
     },
     {
@@ -391,6 +632,10 @@ export default {
     {
       q: 'What speed is brisk walking on a treadmill?',
       a: `Brisk walking is typically about 3 to 3.5 mph, though it depends on your height and fitness. The better definition is effort: brisk means your breathing is noticeably quicker and you can still talk in sentences, but would not want to sing. A cadence of roughly 100 steps per minute or more is a useful cross-check.`,
+    },
+    {
+      q: 'What speed should I walk on a treadmill with incline?',
+      a: `Slower than on the flat. Set the grade first, then raise the speed in small steps until you can talk but not sing, and note that as your incline brisk speed. The ACSM walking equation estimates 2.5 mph at 5% at about 4.6 METs, similar to what researchers measured for a flat 3.5 mph walk, so expect your incline brisk speed to be noticeably lower than your flat one.`,
     },
     {
       q: 'What speed should I walk on a treadmill to lose weight?',

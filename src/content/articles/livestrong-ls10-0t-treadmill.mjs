@@ -4,16 +4,16 @@ const a = 'text-[#0F62FE] font-medium';
 
 export default {
   slug: 'livestrong-ls10-0t-treadmill',
-  title: 'LiveStrong LS10.0T Treadmill: Specs, Parts Prices, 4 Versions',
+  title: 'LiveStrong LS10.0T Treadmill: 2.75 CHP, 325 lb, Manual and Parts',
   description:
-    'LiveStrong LS10.0T treadmill: 2.75 CHP motor, 325 lb limit, folds to 35 x 43 in. Discontinued; belt from $125, controller $428 (7 Dec 2026), 4 versions.',
+    'The LiveStrong LS10.0T is a discontinued Johnson-built folding treadmill: 2.75 CHP motor, 325 lb limit. Manual, 4 versions, parts from $125 (7 Dec 2026).',
   crumbLabel: 'LiveStrong LS10.0T Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-12-07',
-  modified: '2026-12-10',
+  modified: '2026-12-17',
   socialProof: '1.6k',
   h1: ['LiveStrong LS10.0T', 'Treadmill: Specs, Size and Warranty'],
   standfirst:
@@ -71,6 +71,7 @@ export default {
       html: `          <p>
             The table combines Johnson&rsquo;s documents with the two outside sources that give figures Johnson&rsquo;s
             manuals leave out. The &ldquo;Source&rdquo; column tells you how much weight each line can bear.
+           Johnson built LIVESTRONG ellipticals as well, from the recalled LS9.9E to the LS13.0E; our <a href="/livestrong-elliptical/">LIVESTRONG elliptical</a> guide covers every model, its parts and its status.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LS10.0T</th><th class="${th}">Source</th></tr></thead>

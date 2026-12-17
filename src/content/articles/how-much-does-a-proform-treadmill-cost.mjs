@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-11-22',
-  modified: '2026-12-15',
+  modified: '2026-12-17',
   socialProof: '1.1k',
   h1: ['How Much Does a', 'ProForm Treadmill Cost?'],
   standfirst:
@@ -78,6 +78,7 @@ export default {
             listings. The &ldquo;iFIT tier&rdquo; column is the membership each listing names for its connected features:
             Train on the Carbon models, Pro on the touchscreen models. Several of these models are also sold on
             ProForm&rsquo;s own site, sometimes at different prices.
+           If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
           </p>`,
     },
     {

@@ -9,9 +9,10 @@ export default {
   crumbLabel: 'Apple Watch at Planet Fitness',
   kicker: 'How-To',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
-  updated: 'November 2026',
-  updatedLong: 'November 21, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-11-21',
+  modified: '2026-12-17',
   socialProof: '1.1k',
   h1: ['How to Connect Apple Watch', 'to a Planet Fitness Treadmill'],
   standfirst:
@@ -436,6 +437,12 @@ export default {
   ],
   relatedHeading: 'Related Apple Watch and Gym Guides',
   related: [
+    {
+      kicker: 'Guide',
+      title: 'What Is Apple GymKit?',
+      blurb: 'Apple GymKit pairs an Apple Watch, or an iPhone on iOS 27, with a treadmill in one tap, so up to 6 metrics such as speed, distance and…',
+      url: '/what-is-apple-gymkit/',
+    },
     {
       kicker: 'How-To',
       title: 'Connect an Apple Watch to Any Treadmill',

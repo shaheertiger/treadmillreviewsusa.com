@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-13',
-  modified: '2026-12-08',
+  modified: '2026-12-17',
   socialProof: '1.8k',
   h1: ['Is ProForm', 'a Good Brand?'],
   standfirst:
@@ -50,6 +50,7 @@ export default {
             ProForm is a good brand. Our
             <a href="/best-proform-treadmills/" class="text-[#0F62FE] font-medium">guide to the best ProForm treadmills</a>
             ranks the four current models and says which to skip.
+           If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
           </p>`,
     },
     {

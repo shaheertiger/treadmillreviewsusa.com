@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Compact Ellipticals',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-17',
   socialProof: '1.7k',
   h1: ['Best Compact Ellipticals', 'for Small Spaces'],
   standfirst:
@@ -79,6 +79,7 @@ export default {
             on, the price range we saw, and who the machine suits. Where a figure is missing from a card,
             the description says why. The order runs from the best all-round compact machine to the
             smallest.
+           Johnson built LIVESTRONG ellipticals as well, from the recalled LS9.9E to the LS13.0E; our <a href="/livestrong-elliptical/">LIVESTRONG elliptical</a> guide covers every model, its parts and its status.
           </p>
           <p>
             One of the five, Sunny's SF-E3919 stepping elliptical, is not a conventional elliptical: its

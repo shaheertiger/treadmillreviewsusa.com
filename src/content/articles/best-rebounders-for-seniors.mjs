@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-12-09',
-  modified: '2026-12-16',
+  modified: '2026-12-17',
   socialProof: '1.1k',
   h1: ['Best Rebounders', 'for Seniors'],
   standfirst:
@@ -74,6 +74,7 @@ export default {
             Every pick below ships with something to hold, because for a senior that is the feature that matters
             most. They differ in how the bar mounts, how big the frame is, whether it folds and how firm the bounce
             can be made. Every price is the one Amazon showed on Wednesday 9 December 2026.
+           If you are choosing for yourself and want the bounce, handlebar height and pelvic-floor questions answered, see our guide to the <a href="/best-rebounders-for-women/">best rebounders for women</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

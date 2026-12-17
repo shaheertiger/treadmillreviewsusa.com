@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-12-07',
-  modified: '2026-12-14',
+  modified: '2026-12-17',
   h1: ['ProForm Treadmill Stops After a Few Minutes:', 'Why It Runs, Then Quits, and What the Manual Says to Do'],
   standfirst:
     'When a ProForm runs for a few minutes and then stops, ProForm&rsquo;s own manuals point to a short list: the power switch beside the cord has tripped, the key has been pulled or is not seated, the circuit or surge suppressor is wrong for the treadmill, the workout simply ended, or the belt is so tight it is loading the motor. Here is each one, with the exact fix the manual gives and the point at which iFIT Member Care takes over.',
@@ -95,6 +95,7 @@ export default {
             Every current ProForm manual we read has a troubleshooting entry headed
             <em>SYMPTOM: The power turns off during use</em>, and the wording is close to identical across the
             Trainer 8.7, Trainer 8.0 and Performance 600i. The steps, in ProForm&rsquo;s order, are:
+           If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
           </p>
           <ol>
             <li><strong>Check the power switch.</strong> It sits on the treadmill frame near the power cord. If the

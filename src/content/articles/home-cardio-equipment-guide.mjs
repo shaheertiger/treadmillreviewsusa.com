@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-17',
   socialProof: '2.1k',
   h1: ['Home Exercise Equipment:', 'Which Cardio Machine?'],
   standfirst:
@@ -50,6 +50,7 @@ export default {
             a treadmill, our
             <a href="/treadmill-buying-guide-2026/" class="text-[#0F62FE] font-medium">treadmill buying guide</a>
             is the next step.
+           If you are still deciding which kind of machine you need, our guide to the <a href="/types-of-home-exercise-equipment/">types of home exercise equipment</a> compares all 15 by space, cost and goal.
           </p>`,
     },
     {

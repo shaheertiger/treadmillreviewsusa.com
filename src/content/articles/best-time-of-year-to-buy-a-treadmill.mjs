@@ -5,10 +5,10 @@ export default {
     'Treadmill prices swing 20-35% across a year on the same machine. Here is when the real reductions happen, when the fake ones do, and the three weeks to avoid entirely.',
   crumbLabel: 'Best Time of Year to Buy a Treadmill',
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-09-08',
-  modified: '2026-11-30',
+  modified: '2026-12-17',
   socialProof: '3.3k',
   h1: ['Best Time of Year to', 'Buy a Treadmill'],
   standfirst:
@@ -42,6 +42,7 @@ export default {
             substantial warehouse space and costs real money to store. That gives retailers a
             strong incentive to clear stock before a model-year changeover rather than carry it,
             which is where the deepest reductions come from.
+           If you are also kitting out the rest of a home gym, our guide to the <a href="/best-time-to-buy-exercise-equipment/">best time to buy exercise equipment</a> covers bikes, rowers, weights and <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pads</a>.
           </p>
           <p>
             <strong>Model years turn over on a predictable schedule.</strong> Most manufacturers

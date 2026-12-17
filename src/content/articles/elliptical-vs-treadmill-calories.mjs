@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Elliptical vs Treadmill Calories',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-18',
-  modified: '2026-11-28',
+  modified: '2026-12-17',
   socialProof: '1.4k',
   h1: ['What Burns More Calories:', 'Elliptical or Treadmill?'],
   standfirst:
@@ -54,6 +54,7 @@ export default {
             reasons beyond calories — joints, space, noise, running goals — our full
             <a href="/treadmill-vs-elliptical/" class="text-[#0F62FE] font-medium">treadmill vs elliptical comparison</a>
             covers which is best for which person.
+           Johnson built LIVESTRONG ellipticals as well, from the recalled LS9.9E to the LS13.0E; our <a href="/livestrong-elliptical/">LIVESTRONG elliptical</a> guide covers every model, its parts and its status.
           </p>`,
     },
     {

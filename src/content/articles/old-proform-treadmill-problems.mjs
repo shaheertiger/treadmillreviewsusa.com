@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-12-07',
-  modified: '2026-12-14',
+  modified: '2026-12-17',
   socialProof: '1.0k',
   h1: ['Old ProForm Treadmill Problems:', 'XP, Crosswalk and 500-Series Fixes, Manuals and Parts'],
   standfirst:
@@ -23,7 +23,6 @@ export default {
   ],
   tags: [
     'proform treadmill older models problems',
-    'proform xp 550 treadmill troubleshooting',
     'proform xp 542 stuck on incline',
     'proform treadmill older models manual',
     'old proform treadmill parts',
@@ -101,6 +100,7 @@ export default {
             serial number before you call, and shows the serial number decal on its front cover. Older
             ProForms carry three kinds of model number, and the prefix tells you a lot about the machine&rsquo;s
             history:
+           If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
           </p>
           <ul>
             <li><strong>831.xxxxx.x</strong> means the treadmill was sold through Sears. The XP 550s manual,

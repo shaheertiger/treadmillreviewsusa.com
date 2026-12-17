@@ -75,6 +75,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-home/',
           },
           {
+            title: 'Best Rebounders for Women (2026): 6 Picks From $89.99 to $649',
+            description:
+              'The JumpSport 39" Essential (Model 220) is the best rebounder for most women: soft cords, arched legs, 250 lb, $246.99 on 17 Dec 2026. Six picks from $89.99.',
+            badge: 'Roundup',
+            url: '/best-rebounders-for-women/',
+          },
+          {
             title: 'Best Rebounder Brands (2026): 8 Makers, Prices and Warranties',
             description:
               'JumpSport, bellicon and Needak lead our 8 rebounder brands, priced from $54.99 (Darchen) to $1,199 (bellicon) on 16 Dec 2026, with suspension and warranties.',
@@ -2104,6 +2111,13 @@ export const SECTIONS: Section[] = [
             url: '/livestrong-treadmill/',
           },
           {
+            title: 'LIVESTRONG Elliptical Models: LS13.0E Status, Specs and Parts',
+            description:
+              'LIVESTRONG ellipticals (LS7.9E to LS15.0E) were made by Johnson Health Tech from 2009 and are no longer sold new. The LS13.0E is rated 350 lb; parts remain.',
+            badge: 'Review',
+            url: '/livestrong-elliptical/',
+          },
+          {
             title: "Gold's Gym Treadmills",
             description:
               "Why no current Gold's Gym treadmill could be found, and what to know about the older ICON-made models.",
@@ -3256,6 +3270,20 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-buying-guide-2026/',
           },
           {
+            title: 'Types of Home Exercise Equipment: 15 Kinds, Costs and Space',
+            description:
+              'The 15 main types of home exercise equipment, from $10 resistance bands to $990 rowers: what each trains, the floor space it needs and what to check in reviews.',
+            badge: 'Guide',
+            url: '/types-of-home-exercise-equipment/',
+          },
+          {
+            title: 'Best Time to Buy Exercise Equipment: Month and Sale Calendar',
+            description:
+              'Black Friday beat mid-December on all 6 walking pads we priced, but a $990 Concept2 rower held its price. When to buy bikes, rowers, weights and home gyms.',
+            badge: 'Guide',
+            url: '/best-time-to-buy-exercise-equipment/',
+          },
+          {
             title: 'How Long Can a Treadmill Run Continuously? 30 Min to 4 Hours',
             description:
               'Stated limits run from 30 minutes to 4 hours per session; 2 hours then a 10-30 minute rest is the most common. Some desk models list 6-9 hours a day.',
@@ -3563,6 +3591,13 @@ export const SECTIONS: Section[] = [
               'GymKit pairing, Indoor Run workouts without it, why distances disagree, and logging runs on Strava.',
             badge: 'How-to',
             url: '/how-to-connect-apple-watch-to-treadmill/',
+          },
+          {
+            title: 'What Is Apple GymKit? How the Treadmill Tap Works and What Syncs',
+            description:
+              'Apple GymKit pairs an Apple Watch, or an iPhone on iOS 27, with a treadmill in one tap, so up to 6 metrics such as speed, distance and incline sync to it.',
+            badge: 'Guide',
+            url: '/what-is-apple-gymkit/',
           },
           {
             title: 'Apple Watch on a Planet Fitness Treadmill',
@@ -4006,6 +4041,13 @@ export const SECTIONS: Section[] = [
               'Resetting the console, iFIT screens that freeze, belt and incline faults, and what to have ready for support.',
             badge: 'ProForm',
             url: '/proform-treadmill-troubleshooting/',
+          },
+          {
+            title: 'ProForm XP 550 Treadmill Troubleshooting: 7 Fixes From the Manual',
+            description:
+              'Most ProForm XP 550 faults are 1 of 5: the key, the reset/off breaker (wait 5 minutes), a 1/8" reed switch gap, belt tension or incline calibration.',
+            badge: 'Fix guide',
+            url: '/proform-xp-550-treadmill-troubleshooting/',
           },
           {
             title: 'ProForm Treadmill Humming but Won\'t Move: 7 Causes and Fixes',

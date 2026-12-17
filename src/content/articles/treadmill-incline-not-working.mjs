@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-06',
-  modified: '2026-12-14',
+  modified: '2026-12-17',
   socialProof: '1.8k',
   h1: ['Treadmill Incline', 'Not Working?'],
   standfirst:
@@ -47,6 +47,7 @@ export default {
             stops matching where the deck actually is, it will refuse to move, stop early, or report
             an error even though every part is healthy. Calibration exists to bring those two back
             into agreement, which is why it appears so often in this guide. On a Star Trac, EL STL, EL RNG and EL LOST messages are handled by letting the lift motor cool and running Elevation Calibration in Maintenance Mode, as our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide explains.
+           If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
           </p>
           <p>
             Grades are usually displayed as a percentage rather than an angle; our explainer on

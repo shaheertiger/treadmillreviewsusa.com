@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-12-13',
-  modified: '2026-12-14',
+  modified: '2026-12-17',
   h1: ["ProForm Treadmill Won't Turn On:", 'Where the Safety Key Goes, the Breaker and the Outlet'],
   standfirst:
     'When a ProForm shows no sign of life, ProForm\'s own manuals give three checks in this order: the outlet and surge suppressor, the safety key in the console, and the power switch on the frame by the cord, which doubles as a circuit breaker and needs a five-minute wait before you press it back in. Here is each check in detail, where the key goes on each console type, and the point where it stops being a home fix.',
@@ -588,6 +588,12 @@ export default {
   ],
   relatedHeading: 'Related ProForm and Power Guides',
   related: [
+    {
+      kicker: 'Fix',
+      title: 'ProForm XP 550 Treadmill Troubleshooting: 7 Fixes From the Manual',
+      blurb: 'Most ProForm XP 550 faults are 1 of 5: the key, the reset/off breaker (wait 5 minutes), a 1/8" reed switch gap, belt tension or incline…',
+      url: '/proform-xp-550-treadmill-troubleshooting/',
+    },
     {
       kicker: 'Parent guide',
       title: 'ProForm Treadmill Troubleshooting',

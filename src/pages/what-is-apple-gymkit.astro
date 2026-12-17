@@ -1,0 +1,971 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "What Is Apple GymKit? How the Treadmill Tap Works and What Syncs";
+const description =
+  "Apple GymKit pairs an Apple Watch, or an iPhone on iOS 27, with a treadmill in one tap, so up to 6 metrics such as speed, distance and incline sync to it.";
+
+const PRODUCTS = [
+  {
+    id: "horizon-7-0-at",
+    name: "Horizon 7.0 AT",
+    brand: "Horizon",
+    category: "Cheapest GymKit Treadmill on Amazon",
+    badge: "Lowest GymKit Price",
+    amazonUrl: "https://www.amazon.com/dp/B0DJ3N5SY9?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/314wh+sUlyL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: "/horizon-7-0-at-treadmill/",
+    priceRange: "About $935 (Amazon, 17 Dec 2026)",
+    priceBounds: {"low":935,"high":935},
+    specs: "Apple Watch tap-to-connect · 20 x 60 in. running area · 0.5–12 mph · 15 incline levels · 325 lb max user weight · Bluetooth FTMS",
+    pros: [
+      "Horizon's comparison table marks Apple Watch and Samsung Galaxy Watch connection as yes for the 7.0 AT",
+      "The Amazon listing also names iPhone on iOS 27 as a device you can connect",
+      "Horizon says the tap syncs calories, speed, distance, pace and time",
+      "QuickDial speed and incline controls, and Bluetooth FTMS for apps such as Peloton and Zwift",
+    ],
+    cons: [
+      "Horizon's pricier 7.4 AT and 7.8 AT do not have the Apple Watch connection",
+      "Horizon lists incline as 15 levels on its comparison table rather than a percentage",
+      "Horizon's own site listed it at $1,099 against a $2,100 compare-at price on 17 Dec 2026, so check both",
+    ],
+    bottomLine: "The least expensive way we found to get GymKit at home, from a maker that says so plainly.",
+    description: "Horizon is unusually clear about which of its treadmills support GymKit: its comparison table says yes for the 7.0 AT and no for the 7.4 AT and 7.8 AT, and the product page says to \"simply tap to connect your Apple Watch to the 7.0 AT treadmill to sync important metrics, including calories, speed, distance, pace, and time.\" Horizon's specification table gives a 20 by 60-inch running area, 0.5 to 12 mph, 15 incline levels, a 325 lb maximum user weight, a heart-rate receiver for Bluetooth straps plus hand grips, and an 8 5/8-inch step-on height. The Amazon listing adds \"Connect to Apple Watch and iPhone iOS 27\" and compatibility with Peloton, Strava and Zwift. Amazon listed it at $934.99 on 17 December 2026; Horizon's own store showed $1,099. Our full Horizon 7.0 AT review covers the rest of the machine.",
+  },
+  {
+    id: "bowflex-t16",
+    name: "Bowflex T16",
+    brand: "Bowflex",
+    category: "GymKit Treadmill With a Wider Deck",
+    badge: "Wider Deck",
+    amazonUrl: "https://www.amazon.com/dp/B0GSBKBRD8?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/31I8-29nvEL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: "/bowflex-t16-treadmill/",
+    priceRange: "About $2,150 (Amazon, 17 Dec 2026)",
+    priceBounds: {"low":2150,"high":2150},
+    specs: "Apple Watch tap-to-connect · 22 x 60 in. running deck · 0.5–12 mph · 15% incline · 375 lb max user weight · 16 in. HD touchscreen",
+    pros: [
+      "Bowflex's page gives the Apple Watch steps for the T6, T9 and T16: hold the watch to the console's NFC reader, press OK at \"Connect?\", choose Indoor Run",
+      "A 22-inch-wide deck and a 375 lb rating, per the Amazon listing",
+      "The listing says the watch link tracks distance, calories, speed and heart rate",
+      "Lifetime frame and motor warranty, three years on mechanical parts and one year of labor, per Bowflex",
+    ],
+    cons: [
+      "More than twice the Amazon price of the Horizon 7.0 AT for the same watch connection",
+      "Bowflex's page says \"Connect to Apple Watch\" but does not use the word GymKit",
+      "The touchscreen's full JRNY features need a separate membership",
+    ],
+    bottomLine: "For bigger runners who want the extra deck width and capacity; the watch connection itself is no better than on the 7.0 AT.",
+    description: "Bowflex's T16 product page lists \"Connect to Apple Watch and Galaxy Watch\" and spells out the steps for its T6, T9 and T16 treadmills: hold the Apple Watch close to the NFC reader on the console, wait for a soft beep and a vibration, press OK when the watch shows \"Connect?\", then scroll to Indoor Run. The Amazon listing describes a 22 by 60-inch running deck, 0.5 to 12 mph, up to 15% motorized incline, a 375 lb user limit, a 16-inch HD touchscreen and syncing with Apple Watch or Samsung Galaxy Watch \"to track distance, calories, speed, and heart rate\". Bowflex lists a lifetime frame and motor warranty, three years on mechanical parts and one year of labor. Amazon listed it at $2,150.00 on 17 December 2026; Bowflex's own store showed $2,299. Buy it for the deck and screen, not for a better GymKit link.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Buying Guides", item: "https://www.treadmillreviewsusa.com/guides/" },
+        { "@type": "ListItem", position: 3, name: "What Is Apple GymKit?", item: "https://www.treadmillreviewsusa.com/what-is-apple-gymkit/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is Apple GymKit?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "GymKit is Apple's built-in system for pairing an Apple Watch, or an iPhone on iOS 27, with compatible cardio equipment such as treadmills, ellipticals and indoor bikes. You hold the device to the machine's contactless reader, and the two share one workout. Apple introduced it with watchOS 4 in 2017.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How does Apple GymKit work on treadmills with NFC?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The treadmill console has a short-range contactless (NFC) reader. You hold your watch within a few centimeters of it, display facing the reader, until a tap and beep confirm the pairing, then press Start on the treadmill. After the tap the devices stay connected for the session; makers such as Life Fitness credit the console's Bluetooth for that link.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What data does a GymKit treadmill transfer to Apple Watch?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Apple's 2017 announcement listed calories, distance, speed, floors climbed, incline and pace. Horizon says its 7.0 AT syncs calories, speed, distance, pace and time, and Bowflex's T16 listing names distance, calories, speed and heart rate. Heart rate goes the other way, from the watch to the console.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Why doesn't a GymKit treadmill session appear as a watch workout?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually because an Indoor Run was already running when you tapped, the connection was not confirmed on the watch, or the workout was ended on the watch rather than with the treadmill's Stop button. If you tapped an iPhone instead, the workout lives in the iPhone's Fitness app. Tap before starting anything on the watch and end on the machine.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can you use an Apple Watch on a treadmill without GymKit?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Start an Indoor Run or Indoor Walk in the Workout app. The watch records heart rate as usual and estimates distance from its motion sensors, which improves if you calibrate outdoors for about 20 minutes at each speed you use, as Apple advises.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can you sync GymKit treadmill workouts to Strava?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. A GymKit session is saved by Apple's own Workout app, and Strava says it can import Workout app activities from the past 30 days once you connect Apple Health and enable Workouts & Routes. Turn on Automatic Uploads, and watch for duplicates if another app also recorded the run.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do you need Apple Fitness+ to use GymKit?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. GymKit is part of watchOS and iOS and costs nothing. Fitness+ is a separate subscription, and Apple says its treadmill workouts work with any brand of equipment, GymKit or not.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-17",
+      dateModified: "2026-12-17",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 2,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/what-is-apple-gymkit/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/what-is-apple-gymkit/";
+const HUB = SECTIONS.find((s) => s.slug === "guides");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-17",
+    modifiedTime: "2026-12-17",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "apple gymkit",
+      "what is gymkit",
+      "gymkit treadmill",
+      "connects to apple watch",
+      "detect gym equipment",
+      "gymkit nfc",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Lowest GymKit Price: Horizon 7.0 AT", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/guides/">Buying Guides</a>
+        <span aria-hidden="true">›</span>
+        <span>Explainer</span>
+      </nav>
+      <h1 class="ed-title">What Is Apple GymKit?</h1>
+      <p class="ed-dek">
+        Apple GymKit is Apple's system for pairing an Apple Watch, and now an iPhone, directly with compatible cardio equipment such as treadmills. You hold the device to the machine's contactless reader, it taps and beeps, and the treadmill's own speed, distance and incline end up in your workout instead of an estimate from your wrist.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 17, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on manufacturer specifications and manuals, and independent sources.</span>
+        </div>
+        <a href="#horizon-7-0-at" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Some links on this page are affiliate links: we may earn a commission at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#horizon-7-0-at"><img src="https://m.media-amazon.com/images/I/314wh+sUlyL._SL500_.jpg" alt="Horizon 7.0 AT" width="500" height="500" decoding="async" /></a>
+          <a href="#bowflex-t16"><img src="https://m.media-amazon.com/images/I/31I8-29nvEL._SL500_.jpg" alt="Bowflex T16" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>Horizon 7.0 AT · Bowflex T16</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          GymKit is one of those Apple features many people use without knowing its name. If you have
+          ever held a watch to a gym treadmill, felt a tap and watched your heart rate appear on the
+          console, that was GymKit. This page explains what it actually is, how the tap pairing works,
+          which numbers move in which direction, what you need on your wrist or in your pocket, which
+          treadmill makers say they support it, and what to do when a GymKit run does not show up as a
+          workout afterwards. Every Apple statement here comes from Apple's own pages, checked on
+          17 December 2026.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this guide">
+          <h2>In this guide</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#what-it-is">What Apple GymKit Is, and Where It Came From</a></li>
+            <li><a href="#how-it-works">How Apple GymKit Works on a Treadmill: The NFC Tap</a></li>
+            <li><a href="#what-syncs">What Data GymKit Syncs Between Treadmill and Apple Watch</a></li>
+            <li><a href="#requirements">GymKit Requirements: Watch, iPhone and Settings</a></li>
+            <li><a href="#which-brands">Which Treadmills Support GymKit?</a></li>
+            <li><a href="#picks">Two GymKit Treadmills You Can Buy on Amazon</a></li>
+            <li><a href="#not-a-workout">Why a GymKit Treadmill Session Does Not Appear as a Watch Workout</a></li>
+            <li><a href="#fitness-plus">GymKit During an Apple Fitness+ Treadmill Workout</a></li>
+            <li><a href="#strava">Can You Sync GymKit Treadmill Workouts to Strava?</a></li>
+            <li><a href="#vs-others">GymKit vs Bluetooth Heart Rate, FTMS Apps and an Indoor Run</a></li>
+            <li><a href="#accuracy">Is GymKit More Accurate? The Catch Nobody Mentions</a></li>
+            <li><a href="#worth-it">Is GymKit Worth Choosing a Treadmill For?</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>Apple GymKit is a built-in Apple technology that pairs an Apple Watch, or an iPhone
+            running iOS 27, with compatible cardio equipment in one tap, so the machine and your device
+            share one workout.</strong> Apple's Apple Watch User Guide says the watch "can pair and sync
+            data with compatible cardio equipment such as treadmills, ellipticals, indoor bikes, and
+            more, providing you with more accurate information about your workout." This page explains
+            the system itself; for the step-by-step pairing on any treadmill, and what to do when yours
+            has no GymKit at all, see our guide on <a href="/how-to-connect-apple-watch-to-treadmill/" class="text-[#0F62FE] font-medium">how to connect apple watch to treadmill</a>.
+          </p>
+          <ul>
+            <li><strong>How you spot it:</strong> compatible machines carry the words "Connects to Apple
+            Watch" or "Connect to Apple Watch", according to Apple. There is no GymKit app to install.</li>
+            <li><strong>How it pairs:</strong> you hold the device within a few centimeters of the
+            machine's contactless reader, display facing it, until a gentle tap and a beep confirm the
+            pairing. Bowflex calls that reader an NFC reader.</li>
+            <li><strong>What syncs:</strong> when Apple announced GymKit in June 2017 it listed
+            calories, distance, speed, floors climbed, incline and pace. Treadmill makers today list
+            speed, distance, pace, calories, time and heart rate.</li>
+            <li><strong>What you need:</strong> Detect Gym Equipment turned on (Settings, then Workout
+            on the watch; Fitness, then your profile, then GymKit on an iPhone) and a machine with the
+            label. Press Start and Stop on the treadmill, not on the watch.</li>
+            <li><strong>Who supports it:</strong> mostly commercial gym brands. Among home treadmills,
+            Horizon lists it for the 7.0 AT only, Bowflex for its T6, T9 and T16, and Life Fitness for
+            the <a href="/life-fitness-run-cx-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Run CX</a> with the Track Connect 2.0 console.</li>
+          </ul>
+          <p>
+            If a GymKit session did not appear as a workout, the usual causes are an Indoor Run already
+            running on the watch, a connection that was never confirmed on the watch, or a workout
+            started from an iPhone instead. All three are covered in the <a href="#not-a-workout" class="text-[#0F62FE] font-medium">troubleshooting section</a> below.
+          </p>
+        </div>
+
+        <div id="what-it-is" class="scroll-mt-24">
+          <h2>What Apple GymKit Is, and Where It Came From</h2>
+<p>
+            GymKit is a link between Apple's software and the electronics inside a piece of gym
+            equipment. It is not an app you download, a subscription or a gadget you buy. It lives
+            inside watchOS (and now iOS) on one side and inside the console of a compatible machine on
+            the other, and it only works when both sides have it.
+          </p>
+          <p>
+            Apple introduced it on 5 June 2017, in its announcement of watchOS 4. The press release
+            described GymKit as "a groundbreaking technology platform that will offer customers
+            connected workouts with cardio equipment", and said users would be able to "pair their
+            Apple Watch directly to treadmills, ellipticals, indoor bikes or stair steppers from global
+            manufacturers such as Life Fitness and <a href="/technogym-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Technogym</a> with a simple tap." It called the data
+            exchange an industry first: "data not previously communicated between smartwatch and
+            fitness machine will sync seamlessly."
+          </p>
+          <p>
+            The idea has not changed much since. What has changed is reach. In 2017 GymKit meant gym
+            machines from commercial brands, and that is still where most of it is. A few home
+            treadmills now carry it, and Apple's iPhone User Guide for iOS 27 adds a page called "Use
+            gym equipment in Fitness on iPhone", which says that "with GymKit, your iPhone can pair and
+            sync data with compatible gym equipment such as treadmills, ellipticals, indoor bikes, and
+            more." In other words, you no longer strictly need a watch: an iPhone can be the device you
+            tap.
+          </p>
+          <p>
+            The key thing to understand is what problem GymKit solves. Without it, an Apple Watch on a
+            treadmill has to guess how far you went, because there is no GPS movement indoors. With
+            it, the treadmill simply tells the watch. That one change is why GymKit exists, and it is
+            also the source of its one real weakness, which we come to in the accuracy section.
+          </p>
+        </div>
+
+        <div id="how-it-works" class="scroll-mt-24">
+          <h2>How Apple GymKit Works on a Treadmill: The NFC Tap</h2>
+<p>
+            A GymKit session has two stages: a tap that identifies the device and the machine to each
+            other, and a live link that carries numbers back and forth while you run.
+          </p>
+          <p>
+            <strong>Stage 1: the tap.</strong> Apple's instructions describe a "contactless reader" on
+            the equipment and tell you to hold the watch "within a few centimeters" of it "with the
+            display facing the reader." The same short-range contactless technology is what lets you
+            tap to pay, which is why distance matters so much: a few centimeters works, a few inches
+            often does not. Bowflex's treadmill page calls the part an "NFC reader on the treadmill
+            console". On most machines it sits near a printed tap symbol or the "Connects to Apple
+            Watch" label.
+          </p>
+          <p>
+            <strong>Stage 2: the live link.</strong> Once the tap succeeds, the devices keep talking
+            for the rest of the workout without you holding the watch to anything. Apple does not
+            publish the technical details of that link. Life Fitness, describing its Track Connect 2.0
+            console, says its "enhanced Bluetooth" is what "enables pairing with an Apple Watch", so
+            the console needs Bluetooth hardware as well as the reader. That is also why Life Fitness
+            warns that the older Track Connect console does not support it: the hardware is not there.
+          </p>
+          <p>
+            <strong>What you see.</strong> Apple says a gentle tap on your wrist and a beep confirm the
+            pairing. Bowflex adds the watch side of the sequence for its T6, T9 and T16: the watch
+            shows "Connect?", you press OK, then scroll to choose Indoor Run. Then, in Apple's words,
+            "Press Start on the gym equipment to begin. Press Stop on the equipment to end the
+            workout." The treadmill is in charge of the session from start to finish.
+          </p>
+          <p>
+            <strong>On an iPhone</strong> the sequence is similar but not identical. Apple's iOS 27
+            guide says to hold the iPhone within a few centimeters of the reader, tap Continue, choose
+            the GymKit workout, then press Start on the equipment. To end it you go to the Fitness
+            app, swipe up and tap End Workout. You can also start from the Fitness app's Workout tab,
+            where GymKit sits at the bottom of the list. If you start from the Lock Screen, Apple notes
+            you may need to unlock the phone.
+          </p>
+          <p>
+            The practical takeaway: GymKit is a hardware feature. No setting on your watch or phone
+            can add it to a treadmill that lacks the reader and the matching console software, and a
+            Bluetooth logo on a console does not mean the machine has it.
+          </p>
+        </div>
+
+        <div id="what-syncs" class="scroll-mt-24">
+          <h2>What Data GymKit Syncs Between Treadmill and Apple Watch</h2>
+<p>
+            This is the heart of the question "what does GymKit actually transfer". Apple's 2017 list
+            and the makers' current lists overlap but are not identical, and each maker decides what
+            its console sends. Here is what each source we read says, in its own words where
+            possible.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source (checked 17 Dec 2026)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Data it says GymKit syncs</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apple, watchOS 4 announcement (5 June 2017)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Calories, distance, speed, floors climbed, incline and pace</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon, 7.0 AT product page</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Calories, speed, distance, pace and time</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bowflex T16 Amazon listing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Distance, calories, speed and heart rate</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apple Watch and iPhone User Guides</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Do not list fields; say the devices "pair and sync data" for "more accurate information about your workout"</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Reading those together, the flow looks like this:
+          </p>
+          <ul>
+            <li><strong>From the treadmill to your watch:</strong> belt speed, distance, pace and
+            incline, plus elapsed time. These are things the machine knows directly. Floors climbed,
+            on Apple's 2017 list, is more relevant to stair machines than to treadmills.</li>
+            <li><strong>From your watch to the treadmill:</strong> your heart rate, so the console can
+            show a continuous reading without you holding the <a href="/treadmill-heart-rate-not-working/" class="text-[#0F62FE] font-medium" data-autolink>pulse grips</a>. Bowflex's listing names
+            heart rate among the synced data.</li>
+            <li><strong>Calories:</strong> both sides have an opinion. Makers list calories as synced
+            data, and Apple has said the result is "the most accurate measurements possible"; Apple
+            does not say exactly how the two estimates are combined.</li>
+          </ul>
+          <p>
+            What GymKit does not do is control the treadmill. Speed and incline stay on the console's
+            buttons and dials; the watch records them, it does not set them. Nor does it carry your
+            training plan, your music or any third-party app's data to the machine.
+          </p>
+          <p>
+            The finished workout is saved by Apple's own Workout and Fitness apps, so it lands in Apple
+            Health like any other workout. From there it can feed your Activity rings and any app you
+            have allowed to read Health workouts, Strava included (see the Strava section below).
+          </p>
+        </div>
+
+        <div id="requirements" class="scroll-mt-24">
+          <h2>GymKit Requirements: Watch, iPhone and Settings</h2>
+<p>
+            Apple's pages say less about exact versions than people expect. Here is what they do say,
+            and what you can reasonably infer from them.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Device</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where to turn GymKit on</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">How to end the workout</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Version Apple's guide covers</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apple Watch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Settings, Workout, Detect Gym Equipment</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Press Stop on the equipment</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GymKit has been part of watchOS since watchOS 4 (2017); current guide is watchOS 27</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apple Watch, detection off</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Open the Workout app first, then hold the watch to the reader</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Press Stop on the equipment</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same guide</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iPhone</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fitness app, Summary, your picture or initials, GymKit, Detect Gym Equipment</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fitness app, swipe up, End Workout</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iOS 27 iPhone User Guide</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing to set: look for "Connects to Apple Watch"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Its Stop button</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Depends on console and model year</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>On the watch.</strong> Apple's instruction is to "go to the Settings app on your
+            Apple Watch, tap Workout, then turn on Detect Gym Equipment." If you would rather leave it
+            off, Apple gives a second route: open the Workout app first, then hold the watch near the
+            reader. Since Apple introduced GymKit with watchOS 4, any watch on a current watchOS has
+            it; Apple's current guide does not list a minimum model for this feature.
+          </p>
+          <p>
+            <strong>On the iPhone.</strong> The iPhone route appears in the iOS 27 edition of Apple's
+            iPhone User Guide; we did not find the same page in the iOS 26 edition. Horizon's Amazon
+            listing for the 7.0 AT says the same thing from the treadmill side: "Connect to Apple Watch
+            and iPhone iOS 27." So if you want to tap your phone rather than a watch, update to iOS 27
+            first, and check that the machine's maker says it works with iPhone too.
+          </p>
+          <p>
+            <strong>Health details.</strong> Because the workout lands in Fitness and Health, keep your
+            height and weight current in the Fitness app (Summary, your picture, Health Details), as
+            Apple's settings page describes. That matters for calorie figures with or without GymKit.
+          </p>
+          <p>
+            One thing you do not need: a subscription. GymKit is part of the operating system. Apple
+            Fitness+ is a separate paid service, and you can use a GymKit machine without it.
+          </p>
+        </div>
+
+        <div id="which-brands" class="scroll-mt-24">
+          <h2>Which Treadmills Support GymKit?</h2>
+<p>
+            Apple does not publish a list of compatible models. Its guidance is to look for the label
+            on the machine. So the only honest way to say a treadmill supports GymKit is to read what
+            its maker says. Here is what the makers' own pages and the 2017 Apple announcement say,
+            as of 17 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Brand or model</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">GymKit / Apple Watch connection</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where it is stated</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Life Fitness and Technogym (gym equipment)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Named by Apple as launch manufacturers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apple watchOS 4 announcement, June 2017</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.0 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes: "Connects to Apple Watch and Samsung Galaxy Watch"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon comparison table</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.4 AT and 7.8 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same Horizon table</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bowflex T6, T9 and T16</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes: tap the watch on the console's NFC reader</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bowflex T16 product page</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Life Fitness Run CX, Track Connect 2.0 console</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes: "Apple Watch (Apple GymKit)"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Life Fitness shop specifications</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Life Fitness Run CX, older Track Connect console</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No ("not supported on Track Connect Console")</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same Life Fitness page</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three patterns stand out. First, support is per model and sometimes per console, not per
+            brand: Horizon's 7.0 AT has it and its more expensive siblings do not. Second, every home
+            machine above pairs with Samsung Galaxy Watch as well, which suits mixed households.
+            Third, the home list is short. Most home treadmills, including many from the biggest
+            consumer brands, rely on their own app platforms instead.
+          </p>
+          <p>
+            At the gym, GymKit is more common because the launch brands make commercial equipment.
+            Even there, it depends on the console fitted to that particular machine, which is why two
+            treadmills in the same row can behave differently. Our guide to <a href="/how-to-connect-apple-watch-to-planet-fitness-treadmill/" class="text-[#0F62FE] font-medium">connecting an Apple Watch to a Planet Fitness treadmill</a> shows how that plays out in one big chain, and <a href="/what-treadmills-do-gyms-use/" class="text-[#0F62FE] font-medium">what treadmills gyms use</a> covers the commercial makers.
+          </p>
+          <p>
+            If you are shopping, our roundup of the <a href="/best-treadmills-for-apple-watch/" class="text-[#0F62FE] font-medium">best treadmills for Apple Watch</a> compares the home GymKit machines in full. The two cards below are the ones you can buy on
+            Amazon today, shown only because their makers' own pages confirm the Apple Watch
+            connection.
+          </p>
+        </div>
+
+        <div id="picks" class="scroll-mt-24">
+          <h2>Two GymKit Treadmills You Can Buy on Amazon</h2>
+<p>
+            Not tested hands-on; these are picked because the manufacturer's own page states the Apple
+            Watch tap-to-connect for the model, and the specifications come from the maker's page and
+            the Amazon listing. Prices are as listed on 17 December 2026 and change often.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="not-a-workout" class="scroll-mt-24">
+          <h2>Why a GymKit Treadmill Session Does Not Appear as a Watch Workout</h2>
+<p>
+            This is the most frustrating GymKit problem: you tapped, you ran, and afterwards there is
+            no workout on the watch, or there are two, or the distance is the watch's guess rather
+            than the treadmill's. Apple's documentation does not have a troubleshooting article for
+            it, but its instructions, and Bowflex's, point to the causes. Work through them in order.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What you see</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Likely cause</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fix</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No tap, no beep</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Detect Gym Equipment is off, or the watch is too far from the reader</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Turn it on (Settings, Workout), or open the Workout app first; hold the display within a few centimeters of the reader</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Tap happened, but no workout saved</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The connection was never confirmed on the watch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">On Bowflex machines, press OK at "Connect?" and choose Indoor Run before pressing Start</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Two workouts for one run</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">An Indoor Run was already running when you tapped</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">End or discard any watch workout before tapping; let the treadmill start the session</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Workout ended early or oddly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ended on the watch instead of the machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Press Stop on the equipment, as Apple instructs</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Workout is on the iPhone, not the watch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">You tapped the iPhone</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">That is expected: the iPhone GymKit workout lives in the Fitness app; end it there with End Workout</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing happens on one machine only</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">That console has no GymKit, or its reader has a fault</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check for the "Connects to Apple Watch" label; try another machine and tell staff</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Order matters.</strong> Apple's sequence is: set Detect Gym Equipment, hold the
+            watch to the reader, get the tap and beep, then press Start on the equipment. If you start
+            an Indoor Run on the watch out of habit and tap afterwards, you are asking the watch to run
+            two sessions for one run, and you can end up with a duplicate or with the watch's own
+            estimate saved instead of the treadmill's figures.
+          </p>
+          <p>
+            <strong>Stop on the machine.</strong> Apple's instruction is explicit: "Press Stop on the
+            equipment to end the workout." Ending the session from the watch first can leave the two
+            sides out of step. Let the treadmill finish, then check the summary on your wrist before
+            you walk away.
+          </p>
+          <p>
+            <strong>Check Low Power Mode.</strong> Apple says Low Power Mode on the watch turns off
+            certain features and limits some cellular and Wi-Fi connections, and that you can set it to
+            turn on for every workout under Settings, Workout. Apple does not say it affects GymKit, but
+            if pairing stopped working around the time you enabled it, switching it off is a quick
+            thing to rule out.
+          </p>
+          <p>
+            <strong>Restart before you blame the machine.</strong> If a watch that used to pair with a
+            treadmill suddenly does nothing, toggle Detect Gym Equipment off and on, and restart the
+            watch. If the problem follows you to every GymKit machine, Apple Support is the next stop;
+            if it is one machine only, the console is the likely culprit. Console-side Bluetooth faults
+            are covered in our guide to a <a href="/treadmill-bluetooth-not-connecting/" class="text-[#0F62FE] font-medium">treadmill Bluetooth not connecting</a>.
+          </p>
+        </div>
+
+        <div id="fitness-plus" class="scroll-mt-24">
+          <h2>GymKit During an Apple Fitness+ Treadmill Workout</h2>
+<p>
+            People often ask whether they can use GymKit and Apple Fitness+ at the same time, so that
+            a Fitness+ Treadmill Run video plays while the treadmill feeds its numbers to the watch.
+            The Apple pages we read on 17 December 2026 do not describe that combination, so we will
+            not claim it works a particular way.
+          </p>
+          <p>
+            What Apple does say is that Fitness+ treadmill workouts do not need special equipment.
+            Apple's Fitness+ page lists Treadmill Run among its workout types and says "You can use any
+            brand of equipment at home or in the gym." A Fitness+ treadmill class therefore runs on
+            any treadmill, GymKit or not, with the watch measuring the session on its own.
+          </p>
+          <p>
+            Fitness+ is a separate subscription from GymKit; GymKit itself costs nothing. If you own a
+            GymKit treadmill and want both, check the treadmill's manual: some makers include their
+            own steps for running a Fitness+ workout with the watch paired. Our <a href="/best-treadmills-for-apple-watch/" class="text-[#0F62FE] font-medium">Apple Watch treadmill roundup</a> notes which manuals do.
+          </p>
+        </div>
+
+        <div id="strava" class="scroll-mt-24">
+          <h2>Can You Sync GymKit Treadmill Workouts to Strava?</h2>
+<p>
+            Yes, by the normal Apple Health route, and a GymKit session has an advantage here. Strava's
+            help article on Apple Health (dated 21 September 2026, checked 17 December 2026) says that
+            "only activities recorded with the native Apple Workout app within the past 30 days can
+            sync to Strava", and that activities written to Health by another company's app will not.
+            A GymKit session on the watch is recorded by Apple's own Workout app, which is exactly the
+            kind Strava accepts, and it carries the treadmill's distance rather than the wrist's.
+          </p>
+          <p>
+            To set it up in Strava: tap the settings icon on the You tab, then Manage Apps and Devices,
+            Health, the plus icon and Connect, and enable Workouts &amp; Routes on the Health Access
+            page. Then toggle Automatic Uploads on, or tap Import next to each activity.
+          </p>
+          <p>
+            If an activity shows as imported but never appears, Strava says it may be a duplicate,
+            because "Strava doesn't allow duplicate activities", so look for another activity with the
+            same date and time. That is common when the watch and a treadmill app both record the same
+            run. Pick one source of truth and switch the other off.
+          </p>
+          <p>
+            Some makers also offer their own route to Strava that skips Apple Health. Life Fitness says
+            the Track Connect 2.0 console can "sync directly with Strava with North Pole Engineering's
+            GymTrakr app", and Horizon's comparison table says the 7.0 AT can "link your workout data
+            with Strava and other tracking apps". Our list of <a href="/best-treadmills-that-sync-with-strava/" class="text-[#0F62FE] font-medium">treadmills that sync with Strava</a> covers those options, and the parent guide's Strava section walks through fixes for
+            sessions that will not sync.
+          </p>
+        </div>
+
+        <div id="vs-others" class="scroll-mt-24">
+          <h2>GymKit vs Bluetooth Heart Rate, FTMS Apps and an Indoor Run</h2>
+<p>
+            GymKit is one of four common ways a watch, a phone and a treadmill relate, and listings
+            often blur them. This table puts them side by side.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Method</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What connects to what</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where distance comes from</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Works on any treadmill?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apple GymKit</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Watch or iPhone to the treadmill console, by tap</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No, only labelled machines</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth heart rate strap</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A chest strap to the console and/or your watch or phone</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not involved (heart rate only)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Only consoles that accept a strap</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth FTMS app link</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill to an app on a phone or tablet (Zwift, Peloton app, Kinomap)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The treadmill, inside that app</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Only FTMS treadmills</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Indoor Run or Indoor Walk</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing; the watch works alone</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The watch's motion sensors</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>GymKit vs a heart-rate strap.</strong> The two solve different problems. GymKit
+            moves the treadmill's numbers to your watch and your heart rate to the console. A chest
+            strap gives the console, and often your watch, a heart-rate signal that is usually steadier
+            than a wrist sensor in hard intervals. You can want both. Our comparison of <a href="/chest-strap-vs-wrist-heart-rate/" class="text-[#0F62FE] font-medium">chest strap vs wrist heart rate</a> explains when the strap is worth it.
+          </p>
+          <p>
+            <strong>GymKit vs FTMS.</strong> FTMS is an open Bluetooth standard for fitness machines
+            that apps can read. Horizon's table lists "Bluetooth FTMS" as yes for the 7.0 AT, <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>7.4 AT</a> and 7.8 AT, but Apple Watch connection only for the 7.0 AT, which shows neatly that one does
+            not imply the other. FTMS is for apps on your screen; our <a href="/zwift-treadmill-guide/" class="text-[#0F62FE] font-medium">Zwift treadmill guide</a> covers that side.
+          </p>
+          <p>
+            <strong>GymKit vs an Indoor Run.</strong> This is the comparison that matters most to
+            most people, because an Indoor Run works on every treadmill ever made. The gap is distance:
+            GymKit takes the treadmill's figure, an Indoor Run estimates it from your arm swing and a
+            stride model built from outdoor workouts. Apple says in its watchOS 27 notes that a
+            redesigned pedometer model "uses new machine learning algorithms to help measure the
+            distance of your treadmill runs and walks more precisely", so the gap may be narrower than
+            it was. Apple also advises calibrating outdoors for about 20 minutes at each speed you
+            use. The parent guide's calibration section has the full steps.
+          </p>
+        </div>
+
+        <div id="accuracy" class="scroll-mt-24">
+          <h2>Is GymKit More Accurate? The Catch Nobody Mentions</h2>
+<p>
+            Apple pitched GymKit in 2017 as "resulting in the most accurate measurements possible with
+            less device management", and for distance it usually is more consistent than a wrist
+            estimate. But GymKit does not measure anything new. It hands your watch whatever the
+            treadmill believes.
+          </p>
+          <p>
+            If the console reads 6.0 mph and the belt is really moving at 5.8, every GymKit run will
+            record the faster pace in your Fitness app and on Strava, confidently and permanently. A
+            wrist estimate wanders from session to session; a treadmill calibration error repeats the
+            same way every time. Gym machines are serviced on a schedule, and a home treadmill's belt
+            can stretch and slip with use.
+          </p>
+          <p>
+            So treat GymKit as consistent rather than perfect, and check the machine now and then. Our
+            guide to whether <a href="/is-my-treadmill-speed-accurate/" class="text-[#0F62FE] font-medium">your treadmill speed is accurate</a> shows the marked-belt-and-stopwatch check, and <a href="/treadmill-calibration/" class="text-[#0F62FE] font-medium">treadmill calibration</a> covers putting it right. If you run on a non-GymKit treadmill and want better pace than the
+            wrist estimate, a foot pod is the usual answer; see our <a href="/best-foot-pods-for-treadmill/" class="text-[#0F62FE] font-medium">best foot pods for treadmill running</a>.
+          </p>
+          <p>
+            Heart rate is the other half. GymKit sends the watch's wrist reading to the console, so the
+            number on the screen has the same strengths and limits as the optical sensor on your wrist.
+            For heart-rate-zone training at high effort, a chest strap is still the steadier source.
+          </p>
+        </div>
+
+        <div id="worth-it" class="scroll-mt-24">
+          <h2>Is GymKit Worth Choosing a Treadmill For?</h2>
+<p>
+            For gym users it is a free bonus: if the machine has the label, tap and go. For home buyers
+            it is a convenience, not a reason on its own to spend more.
+          </p>
+          <ul>
+            <li><strong>Worth weighting</strong> if you close your Activity rings every day, track your
+            running in the Fitness app or on Strava, and want treadmill distance logged without
+            correcting anything. It also suits households where several people use one treadmill, each
+            with their own watch.</li>
+            <li><strong>A nice extra</strong> if you mainly care about heart rate, which the watch
+            records the same with or without GymKit.</li>
+            <li><strong>Not a reason to replace a working treadmill.</strong> An Indoor Run plus an
+            occasional distance correction does the same job on any machine.</li>
+            <li><strong>Never a substitute for the basics.</strong> Deck length, motor, weight rating
+            and warranty matter far more over the life of the machine.</li>
+          </ul>
+          <p>
+            Before buying any treadmill for GymKit, confirm it on the maker's page for the exact model
+            and console, as the Horizon and Life Fitness examples above show. "Bluetooth", "FTMS" or
+            "works with Apple Health" on a listing is not the same thing.
+          </p>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Common GymKit Mistakes</h2>
+          <p>Each of these turns a two-second tap into a missing or doubled workout, and each has a simple fix.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Starting an Indoor Run, then tapping</h3>
+              <p>GymKit is meant to start the workout itself once you press Start on the treadmill. Starting an Indoor Run first and tapping afterwards can leave you with two overlapping sessions or the wrist estimate saved instead of the treadmill's figures. Tap first, with nothing running on the watch.</p>
+            </li>
+            <li>
+              <h3>Ending the workout on the watch</h3>
+              <p>Apple's instruction is to press Stop on the equipment to end the workout. Stopping from the watch first can leave the two sides out of step. Let the treadmill end it, then check the summary before you step off.</p>
+            </li>
+            <li>
+              <h3>Treating Bluetooth or FTMS as GymKit</h3>
+              <p>Horizon's own table shows three treadmills with Bluetooth FTMS and only one with the Apple Watch connection. Look for "Connects to Apple Watch" on the machine or the maker's page for that exact model and console before you buy or set up.</p>
+            </li>
+            <li>
+              <h3>Assuming GymKit numbers are perfect</h3>
+              <p>GymKit copies the treadmill's speed and distance into your watch. If the belt is mis-calibrated, every session records the same error. Check the belt speed now and then, especially on an older machine.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The bottom line</h2>
+          <p>
+            <strong class="text-white">Apple GymKit is a built-in tap-to-pair link between an Apple
+            Watch, or an iPhone on iOS 27, and compatible cardio equipment.</strong> Hold the device to
+            the machine's contactless reader, press Start on the treadmill, and the treadmill's speed,
+            distance, pace and incline go into your workout while your heart rate goes to the console.
+            It needs the "Connects to Apple Watch" label on the machine and Detect Gym Equipment on your
+            device, and nothing else: no app and no subscription.
+          </p>
+          <p>
+            Support is mostly on gym equipment; at home it is limited to specific models such as the
+            Horizon 7.0 AT, Bowflex's T6, T9 and T16, and the Life Fitness Run CX with Track Connect 2.0.
+            If a session goes missing, tap before starting anything on the watch and end it with the
+            treadmill's Stop button. For the full pairing steps, and the Indoor Run method for every
+            other treadmill, see <a href="/how-to-connect-apple-watch-to-treadmill/" class="text-[#5AA9FF] font-bold no-underline">how to connect an Apple Watch to a treadmill</a>.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/how-to-connect-apple-watch-to-treadmill/">How to Connect Apple Watch to a Treadmill</a></li>
+            <li><a href="/best-treadmills-for-apple-watch/">Best Treadmills for Apple Watch</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>What is Apple GymKit?</h3></summary>
+            <p class="faq-a">
+              GymKit is Apple's built-in system for pairing an Apple Watch, or an iPhone on iOS 27, with compatible cardio equipment such as treadmills, ellipticals and indoor bikes. You hold the device to the machine's contactless reader, and the two share one workout. Apple introduced it with watchOS 4 in 2017.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How does Apple GymKit work on treadmills with NFC?</h3></summary>
+            <p class="faq-a">
+              The treadmill console has a short-range contactless (NFC) reader. You hold your watch within a few centimeters of it, display facing the reader, until a tap and beep confirm the pairing, then press Start on the treadmill. After the tap the devices stay connected for the session; makers such as Life Fitness credit the console's Bluetooth for that link.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What data does a GymKit treadmill transfer to Apple Watch?</h3></summary>
+            <p class="faq-a">
+              Apple's 2017 announcement listed calories, distance, speed, floors climbed, incline and pace. Horizon says its 7.0 AT syncs calories, speed, distance, pace and time, and Bowflex's T16 listing names distance, calories, speed and heart rate. Heart rate goes the other way, from the watch to the console.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Why doesn't a GymKit treadmill session appear as a watch workout?</h3></summary>
+            <p class="faq-a">
+              Usually because an Indoor Run was already running when you tapped, the connection was not confirmed on the watch, or the workout was ended on the watch rather than with the treadmill's Stop button. If you tapped an iPhone instead, the workout lives in the iPhone's Fitness app. Tap before starting anything on the watch and end on the machine.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can you use an Apple Watch on a treadmill without GymKit?</h3></summary>
+            <p class="faq-a">
+              Yes. Start an Indoor Run or Indoor Walk in the Workout app. The watch records heart rate as usual and estimates distance from its motion sensors, which improves if you calibrate outdoors for about 20 minutes at each speed you use, as Apple advises.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can you sync GymKit treadmill workouts to Strava?</h3></summary>
+            <p class="faq-a">
+              Yes. A GymKit session is saved by Apple's own Workout app, and Strava says it can import Workout app activities from the past 30 days once you connect Apple Health and enable Workouts & Routes. Turn on Automatic Uploads, and watch for duplicates if another app also recorded the run.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Do you need Apple Fitness+ to use GymKit?</h3></summary>
+            <p class="faq-a">
+              No. GymKit is part of watchOS and iOS and costs nothing. Fitness+ is a separate subscription, and Apple says its treadmill workouts work with any brand of equipment, GymKit or not.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Buying Guides">
+          <h2 class="section-title">More in Buying Guides</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/guides/" class="btn-ghost">See all Buying Guides</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Apple Watch and Treadmill Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/how-to-connect-apple-watch-to-treadmill/" class="card">
+            <div class="c-kicker">How-To</div>
+            <div class="c-title">How to Connect Apple Watch to a Treadmill</div>
+            <p class="c-blurb">GymKit in 3 steps, Indoor Run on any machine, calibration and Strava.</p>
+          </a>
+          <a href="/best-treadmills-for-apple-watch/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Treadmills for Apple Watch</div>
+            <p class="c-blurb">The home treadmills whose makers confirm GymKit, and how to check a listing.</p>
+          </a>
+          <a href="/how-to-connect-apple-watch-to-planet-fitness-treadmill/" class="card">
+            <div class="c-kicker">How-To</div>
+            <div class="c-title">Apple Watch at Planet Fitness</div>
+            <p class="c-blurb">Which club consoles have GymKit and what to do when the tap fails.</p>
+          </a>
+          <a href="/best-treadmills-that-sync-with-strava/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Treadmills That Sync With Strava</div>
+            <p class="c-blurb">Machines and apps that get treadmill runs onto Strava cleanly.</p>
+          </a>
+          <a href="/chest-strap-vs-wrist-heart-rate/" class="card">
+            <div class="c-kicker">Heart Rate</div>
+            <div class="c-title">Chest Strap vs Wrist Heart Rate</div>
+            <p class="c-blurb">When a strap beats the watch sensor, and why it matters for intervals.</p>
+          </a>
+          <a href="/treadmill-bluetooth-not-connecting/" class="card">
+            <div class="c-kicker">Fix</div>
+            <div class="c-title">Treadmill Bluetooth Not Connecting</div>
+            <p class="c-blurb">Console-side fixes when a treadmill will not pair with anything.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

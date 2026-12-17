@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-12-16',
-  modified: '2026-12-16',
+  modified: '2026-12-17',
   socialProof: '1.1k',
   h1: ['Best Mini Trampolines', 'for Adult Exercise, 36 to 48 Inches'],
   standfirst:
@@ -719,6 +719,12 @@ export default {
   ],
   relatedHeading: 'Related Guides',
   related: [
+    {
+      kicker: 'Picks',
+      title: 'Best Rebounders for Women',
+      blurb: 'The JumpSport 39" Essential (Model 220) is the best rebounder for most women: soft cords, arched legs, 250 lb, $246.99 on 17 Dec 2026.',
+      url: '/best-rebounders-for-women/',
+    },
     {
       kicker: 'Parent Guide',
       title: 'Best Rebounders',

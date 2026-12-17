@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmills for Apple Watch',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-15',
-  modified: '2026-11-28',
+  modified: '2026-12-17',
   socialProof: '1.9k',
   h1: ['Best Treadmills', 'for Apple Watch'],
   standfirst:
@@ -75,6 +75,7 @@ export default {
             GymKit. Bowflex and Horizon are both owned by Johnson Health Tech, and the T6 and 7.0 AT are
             close relatives, so the 7.0 AT is the nearest Amazon equivalent of the T6. If none of these suits your space or budget, you are not locked out of using an
             Apple Watch on a treadmill; you are choosing a slightly less automatic way to do it.
+           For how the tap actually works, exactly which numbers move between the machine and your wrist, and why a session sometimes fails to save, see our explainer on <a href="/what-is-apple-gymkit/">what Apple GymKit is</a>.
           </p>
           <p>
             Each card's specification line carries only the figures the manufacturer and an

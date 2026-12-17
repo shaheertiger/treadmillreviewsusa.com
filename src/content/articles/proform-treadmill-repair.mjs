@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Repair and Service',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-11-21',
-  modified: '2026-12-14',
+  modified: '2026-12-17',
   socialProof: '1.4k',
   h1: ['ProForm Treadmill Repair:', 'Warranty Service, Technicians, Parts and Cost'],
   standfirst: `A ProForm still inside its warranty is repaired through iFIT, ProForm's parent company, after a pre-authorised claim, usually for no more than a small handling or trip charge. Out of warranty, you pay for parts and labour: tens of dollars for the jobs an owner can do, and commonly $350 to $700 when a technician replaces a motor control board or drive motor.`,
@@ -76,6 +76,7 @@ export default {
             at checkout. ProForm has changed its terms over the years, and two machines in the same house
             can carry very different cover. The document that came with your treadmill, or the warranty
             page of its manual, is the one that counts. If you are replacing rather than repairing, our <a href="/best-proform-treadmills/" class="text-[#0F62FE] font-medium">ranking of the current ProForm range</a> covers the four treadmills ProForm sells now. If a repair looks expensive, a new Carbon TL cost $479 on Amazon on 22 November 2026, per our <a href="/how-much-does-a-proform-treadmill-cost/" class="text-[#0F62FE] font-medium">ProForm treadmill cost</a> page.
+           If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

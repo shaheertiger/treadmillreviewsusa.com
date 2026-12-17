@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 17, 2026',
   published: '2026-10-16',
-  modified: '2026-12-14',
+  modified: '2026-12-17',
   socialProof: '2.4k',
   h1: ['Home Workout Equipment Reviews:', 'The Best in Each Category'],
   standfirst:
@@ -73,6 +73,7 @@ export default {
             each card carries only figures that the maker and at least one independent source agree
             on, which is why a few cards are shorter than you might expect. Where a figure is
             missing, the description says why.
+           If you are still deciding which kind of machine you need, our guide to the <a href="/types-of-home-exercise-equipment/">types of home exercise equipment</a> compares all 15 by space, cost and goal.
           </p>
           <p>
             Two of the picks, the Sole F63 and Sole E35, were refreshed for 2026, and Sole's new
