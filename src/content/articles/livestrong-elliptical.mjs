@@ -155,9 +155,8 @@ export default {
           <p>
             Sources: the 2009 LS7.9E / LS9.9E / LS12.9E owner's manual for the first three rows; the
             2010 LS8.0E / LS10.0E / LS13.0E owner's manual for the LS8.0E; and the 2012 LS10.0E /
-            LS13.0E / LS15.0E owner's manual for the last three. All three generations of manual give
-            the frame a lifetime warranty for the original owner only; the 2012 manual gives the
-            incline motor one year.
+            LS13.0E / LS15.0E owner's manual for the last three. The 2012 manual gives the frame a lifetime
+            warranty for the original owner only and the incline motor one year.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The first generation: LS7.9E, LS9.9E, LS12.9E</h3>
           <p>
@@ -192,7 +191,7 @@ export default {
           <p>
             The parts catalogue lists two versions: the LS13.0E with model number EP544 (a 2011
             model) and the LS13.0E-02 with model number EP559 (a 2012 model). Their parts lists are
-            not the same: the pedals, console set and pedal arms carry different part numbers. Johnson
+            not the same: the pedals and the console set, for example, carry different part numbers. Johnson
             also published a separate service manual for the LS13.0E-02. The model number is on the
             serial sticker; the owner's manual has a "Serial Number Location" page showing where.</p>`,
     },
@@ -271,13 +270,12 @@ export default {
             and we found no other LIVESTRONG elliptical recall. If you have a first-generation machine
             and do not know whether its pedals were replaced, contact Johnson's current customer
             support with the serial number before using it, and inspect the pedal attachment every
-            time you use it until you know. The recall notice put the serial number on the front
-            support tube.
+            time you use it until you know.
           </p>
           <p>
             Safety is not only about recalls on a machine this old. Stop using any elliptical whose
             pedal or pedal arm moves sideways, whose crank knocks, or which smells of hot electronics.
-            Keep children and pets clear of the moving arms, as every Johnson manual says.
+            Keep children and pets clear of the moving arms while anyone is using it.
           </p>`,
     },
     {
@@ -343,7 +341,7 @@ export default {
           <p>
             A missing left pedal arm is the part most likely to end an LS13.0E or LS10.0E's life,
             because there is no safe way to improvise one. Before giving up, ask the supplier whether
-            a later-version arm fits (the LS15.0E and LS13.0E-02 use different part numbers that are
+            a later-version arm fits (the 2012 LS15.0E uses different pedal-arm part numbers that are
             still listed), and look for a used machine of the same model to strip for parts. Do not
             ride an elliptical with a cracked, bent or loose pedal arm.
           </p>`,
@@ -460,7 +458,7 @@ export default {
             a large share of what a reliable new replacement costs. On an LS13.0E, the console and a
             pedal arm both cross that line against a new entry-level elliptical. Our
             <a href="/treadmill-repair-guide/" class="text-[#0F62FE] font-medium">repair guide</a>
-            explains when a technician is worth calling and what call-out fees typically look like.
+            explains when calling a technician makes sense.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Getting rid of it</h3>
           <p>

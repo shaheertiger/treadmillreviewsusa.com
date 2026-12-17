@@ -152,13 +152,11 @@ export default {
       id: 'speed-by-goal',
       heading: 'Treadmill Walking Speed by Goal',
       html: `          <p>
-            The speed you want depends on what the walk is for. The table below pairs each common
-            goal with the effort it calls for and the flat-belt speed range where that effort tends
-            to land. The speed ranges come from the CADENCE-Adults treadmill studies (described in
-            the section on what a treadmill study measured, below), the effort markers from the
-            CDC, and the heart-rate band from the same research group's work on relative
-            intensity. They are group averages, so treat them as a place to start your talk test,
-            not a target to hit.
+            The speed you want depends on what the walk is for. The table pairs each goal with
+            the effort it calls for and the flat-belt speed where that effort tends to land. The
+            speeds come from the CADENCE-Adults treadmill studies (see what a treadmill study
+            measured, below) and the effort markers from the CDC. They are group averages: a place
+            to start your talk test, not a target.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
@@ -197,8 +195,7 @@ export default {
             passed it at 3.5 mph. Put simply: a walk that counts as moderate by the calorie
             definition may still feel easy, and register in a low heart-rate zone, for a fit
             younger adult.
-          </p>
-`,
+          </p>`,
     },
     {
       id: 'speed-vs-incline',
@@ -238,9 +235,9 @@ export default {
       id: 'incline-speed',
       heading: 'What Speed to Walk When You Add Incline',
       html: `          <p>
-            The most common mistake when people first raise the grade is keeping their flat-belt
-            brisk speed. On an incline, your brisk speed is a different, lower number, and it is
-            worth finding it deliberately rather than hanging on to the rails.
+            A common mistake when people first raise the grade is keeping their flat-belt brisk
+            speed. On an incline, your brisk speed is a different, lower number, so find it
+            deliberately.
           </p>
           <p>
             <strong>How much harder grade makes a walk.</strong> The American College of Sports
@@ -273,8 +270,7 @@ export default {
             rule of thumb was worked out on a flat belt; every CADENCE-Adults bout was walked at 0%
             grade. Climbing slows your step rate, so on a hill your cadence can drop below 100
             while the effort is well into moderate or beyond. On incline, trust the talk test.
-          </p>
-`,
+          </p>`,
     },
     {
       id: 'for-weight-loss',
@@ -377,13 +373,10 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Max HR here is age-predicted (220 minus age), and RPE is the Borg rating of perceived
-            exertion, a 6 to 20 scale. The study treated 64% of max heart rate, or an RPE of 12,
-            as the start of moderate intensity relative to the individual, and 77% of max heart
-            rate, or an RPE of 14, as vigorous. Values are rounded group averages; individuals
-            varied widely, and fewer people were still walking at 4 mph than at 3 mph because some
-            had reached the protocol's stopping points (choosing to run, reaching 75% of
-            predicted max heart rate, or an RPE above 13).
+            Max HR is age-predicted (220 minus age); RPE is the Borg 6 to 20 effort scale. The
+            study counted 64% of max heart rate or an RPE of 12 as moderate for the individual,
+            and 77% or an RPE of 14 as vigorous. Values are rounded group averages, and
+            individuals varied widely.
           </p>
           <p>
             Two practical points follow. First, <strong>the same speed is a harder workout as you
@@ -395,11 +388,10 @@ export default {
             expect to need 3.5 to 4 mph or some incline.
           </p>
           <p>
-            For older adults, the CADENCE-Adults study of 61 to 85-year-olds, published by
-            Tudor-Locke and colleagues in 2021, found that 100 steps per minute still marked about
-            3 METs, with 110 and 120 steps per minute marking about 4 and 5 METs. Only 6 of its 98
-            participants reached 6 METs at all, so do not expect a vigorous flat walk to be
-            realistic or necessary. Our guide to
+            For 61 to 85-year-olds, a 2021 CADENCE-Adults study by Tudor-Locke and colleagues
+            found 100 steps per minute still marked about 3 METs, and only 6 of 98 participants
+            reached 6 METs at all, so a vigorous flat walk is neither realistic nor necessary.
+            Our guide to
             <a href="/treadmill-speed-for-seniors/" class="text-[#0F62FE] font-medium">treadmill speed for seniors</a>
             covers starting speeds and safety in more detail.
           </p>`,
@@ -469,8 +461,7 @@ export default {
       heading: 'What a Treadmill Study Measured at Each Speed',
       html: `          <p>
             Most walking-speed advice, including the ranges at the top of this page, is rounded
-            guidance. It is worth seeing what happens when people are actually measured. The
-            CADENCE-Adults studies, led by Catrine Tudor-Locke and published in the
+            guidance. The CADENCE-Adults studies, led by Catrine Tudor-Locke and published in the
             <em>International Journal of Behavioral Nutrition and Physical Activity</em> in 2019,
             2020 and 2021, put healthy adults aged 21 to 85 on a flat treadmill for five-minute
             bouts starting at 0.5 mph and rising by 0.5 mph. Researchers hand-counted their steps
