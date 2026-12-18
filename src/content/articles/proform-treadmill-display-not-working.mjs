@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-12-12',
-  modified: '2026-12-17',
+  modified: '2026-12-18',
   h1: ['ProForm Treadmill Display Not Working:', 'Blank, Dim, Wrong or Frozen Console Fixes'],
   standfirst:
     'Most ProForm displays that "won\'t work" are not broken. Older consoles such as the 485 PI run on three AA batteries, newer ones stay dark until the safety key is in and the frame switch is reset, and touchscreens freeze until they are factory reset. Here is the order to check, taken from ProForm\'s own manuals, and the point where it really is a part.',
@@ -85,6 +85,9 @@ export default {
             If you smell burning, see scorch marks or the house breaker trips the moment you switch on,
             stop, unplug and call Member Care rather than working through the list.
            If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
+           If your XP 542 is stuck on incline or rushes to maximum when you switch it on, our <a href="/proform-xp-542-treadmill-troubleshooting/">ProForm XP 542 troubleshooting</a> guide walks through the manual's key-pull recalibration step by step.
+           If yours is the folding PFTL96008 model, our <a href="/proform-680-lt-treadmill-troubleshooting/">ProForm 680 LT troubleshooting</a> guide has the manual's exact belt, breaker and incline steps.
+           If your belt gets faster without you touching anything, our guide to a <a href="/proform-treadmill-speeds-up-on-its-own/">ProForm treadmill that speeds up on its own</a> sorts the cause by console type.
           </p>`,
     },
     {

@@ -18,9 +18,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-11-17',
-  modified: '2026-12-11',
+  modified: '2026-12-18',
   h1: ['Best Walking Machines', 'for Seniors'],
   standfirst:
     'The best walking machine for an older person depends less on the machine than on the walker: how steady they are, how high they can step and whether they need something to hold. Here are six machines across four types, from a full-rail treadmill to a seated stepper, and a simple table for choosing between them.',
@@ -85,6 +85,7 @@ export default {
             machine to how steady the walker is. It is a rule of thumb from an equipment reviewer, not a
             clinical assessment: a doctor or physiotherapist who knows you can tell you which row you are
             really in, and that conversation is worth having before you spend several hundred dollars.
+           If you are choosing by the room it has to fit, our guide to the <a href="/best-walking-treadmills-for-home/">best walking treadmills for home</a> sorts six folding and compact machines by room size and by walker.
           </p>
           ${table(
             ['If the walker…', 'Choose', 'Avoid'],

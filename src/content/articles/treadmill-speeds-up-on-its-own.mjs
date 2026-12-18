@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-12-11',
-  modified: '2026-12-11',
+  modified: '2026-12-18',
   h1: ['Treadmill Speeds Up on Its Own?', '7 Causes, Checked in a Safe Order'],
   standfirst:
     'Most treadmills that speed up by themselves are following a workout: an iFIT class, a programme segment, the end of a warm-up or a heart-rate feature. If the belt surges in manual mode with nothing running, that is a fault in the buttons, the power supply, the speed sensor, the belt or the motor control board, and the treadmill should not be used until it is found.',
@@ -98,6 +98,7 @@ export default {
             Before diagnosing anything, make sure you can stop the belt reliably. Every check on this page
             assumes the safety key works, so test it first and keep it clipped on while you test anything
             else.
+           If your belt gets faster without you touching anything, our guide to a <a href="/proform-treadmill-speeds-up-on-its-own/">ProForm treadmill that speeds up on its own</a> sorts the cause by console type.
           </p>
           <ol>
             <li><strong>Clip the key to your clothing every time.</strong> ProForm&rsquo;s manual for model

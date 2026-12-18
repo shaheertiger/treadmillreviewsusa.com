@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-11-06',
-  modified: '2026-12-04',
+  modified: '2026-12-18',
   socialProof: '1.6k',
   h1: ['Best Treadmills for', 'Low Ceilings'],
   standfirst:
@@ -66,6 +66,7 @@ export default {
             The cards are ordered by how well each machine suits running under a low ceiling, which is
             the hard case. If you will only ever walk, any of them works, and the cheapest is the
             <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a>.
+           If your machine needs to climb as well as fit the room, our guide to the <a href="/best-incline-treadmills-for-home/" class="text-[#0F62FE] font-medium">best incline treadmills for home</a> works out the ceiling height and floor space for six picks.
           </p>`,
     },
     {

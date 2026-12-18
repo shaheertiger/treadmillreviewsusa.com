@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-10-06',
-  modified: '2026-12-13',
+  modified: '2026-12-18',
   socialProof: '2.6k',
   h1: ['Treadmill Safety Key', 'Not Working or Lost?'],
   standfirst:
@@ -63,6 +63,7 @@ export default {
             your model, not to improvise one. And whatever the cause, the one shortcut to avoid is
             bypassing the switch. The treadmill is refusing to run because it cannot confirm that
             its emergency stop is in place, and that is a refusal worth respecting. If the key is missing rather than faulty, our guide to a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a> sets out what to do next.
+           If yours is the folding PFTL96008 model, our <a href="/proform-680-lt-treadmill-troubleshooting/">ProForm 680 LT troubleshooting</a> guide has the manual's exact belt, breaker and incline steps.
           </p>`,
     },
     {

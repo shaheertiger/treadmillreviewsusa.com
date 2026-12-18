@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Small Spaces',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-09-08',
-  modified: '2026-12-07',
+  modified: '2026-12-18',
   socialProof: '4.4k',
   h1: ['Best Treadmills for', 'Small Spaces'],
   standfirst:
@@ -45,6 +45,8 @@ export default {
             assisted fold can honestly be judged on its folded one. That single distinction
             reorders the whole category, and it is why fold mechanism counts for more than folded
             size in the ranking below. <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart’s PowerTouch treadmills</a>, which fold themselves, are one answer, though their warranty is only one year; our guide to <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart treadmill prices</a> lists each model.
+           If you are choosing by the room it has to fit, our guide to the <a href="/best-walking-treadmills-for-home/">best walking treadmills for home</a> sorts six folding and compact machines by room size and by walker.
+           If your machine needs to climb as well as fit the room, our guide to the <a href="/best-incline-treadmills-for-home/" class="text-[#0F62FE] font-medium">best incline treadmills for home</a> works out the ceiling height and floor space for six picks.
           </p>`,
     },
     {

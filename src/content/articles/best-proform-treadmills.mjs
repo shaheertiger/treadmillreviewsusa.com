@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-10-13',
-  modified: '2026-12-17',
+  modified: '2026-12-18',
   socialProof: '1.9k',
   h1: ['Best ProForm Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -173,6 +173,9 @@ export default {
             specifications and warranty terms, independent review coverage and, where one existed,
             a US retailer listing, all checked on 13 October 2026. For this week’s prices, our <a href="/proform-black-friday-deals/" class="text-[#0F62FE] font-medium">ProForm Black Friday deals</a> page lists every model on Amazon, from $479 for the Carbon TL. If an older ProForm hums without moving, see our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm treadmill humming but won’t move</a>.
            If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
+           If your XP 542 is stuck on incline or rushes to maximum when you switch it on, our <a href="/proform-xp-542-treadmill-troubleshooting/">ProForm XP 542 troubleshooting</a> guide walks through the manual's key-pull recalibration step by step.
+           If yours is the folding PFTL96008 model, our <a href="/proform-680-lt-treadmill-troubleshooting/">ProForm 680 LT troubleshooting</a> guide has the manual's exact belt, breaker and incline steps.
+           If your belt gets faster without you touching anything, our guide to a <a href="/proform-treadmill-speeds-up-on-its-own/">ProForm treadmill that speeds up on its own</a> sorts the cause by console type.
           </p>
           <p>
             We started by confirming what ProForm actually sells. Its US treadmill category listed

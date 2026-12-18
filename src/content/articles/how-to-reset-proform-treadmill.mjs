@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-12-07',
-  modified: '2026-12-17',
+  modified: '2026-12-18',
   h1: ['How to Reset a', 'ProForm Treadmill'],
   standfirst:
     'On a current ProForm, the "reset button" is the power switch on the frame beside the power cord: it has an off position and a reset position, and it pops out when it trips. Wait five minutes, press it back in, and most dead machines come back. Here is every ProForm reset the manuals actually describe, in the order to try them.',
@@ -72,6 +72,9 @@ export default {
             the wrong one wastes time; doing the biggest one first (a factory reset) can cost you your
             saved settings for no reason. Work down this table from the top. If the real problem is a belt that will not go faster, our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a> is the better starting point. If the motor hums but the belt never turns, go to our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm humming but won’t move</a> instead.
            If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
+           If your XP 542 is stuck on incline or rushes to maximum when you switch it on, our <a href="/proform-xp-542-treadmill-troubleshooting/">ProForm XP 542 troubleshooting</a> guide walks through the manual's key-pull recalibration step by step.
+           If yours is the folding PFTL96008 model, our <a href="/proform-680-lt-treadmill-troubleshooting/">ProForm 680 LT troubleshooting</a> guide has the manual's exact belt, breaker and incline steps.
+           If your belt gets faster without you touching anything, our guide to a <a href="/proform-treadmill-speeds-up-on-its-own/">ProForm treadmill that speeds up on its own</a> sorts the cause by console type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

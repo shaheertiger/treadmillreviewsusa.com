@@ -346,6 +346,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-treadmills/',
           },
           {
+            title: 'Best Walking Treadmills for Home (2026): 6 Picks From $380',
+            description:
+              'The Horizon T101 Connect is the best walking treadmill for home: 20 x 55 in. deck, 7 1/8 in. step-on, 300 lb, $739.99 on 18 Dec 2026. Six picks from $380.',
+            badge: 'Roundup',
+            url: '/best-walking-treadmills-for-home/',
+          },
+          {
             title: 'Best Treadmills for Long Walks (2026): 6 Picks for 2+ Hours a Day',
             description:
               'The LifeSpan TR5000B Pro+ is rated for 9 hours of walking a day ($1,699, 15 Dec 2026). Six picks with a stated run-time or continuous-duty rating.',
@@ -564,6 +571,13 @@ export const SECTIONS: Section[] = [
               'Steep-incline trainers for hill and trail-style training, from 12% to 40% grade.',
             badge: 'Incline',
             url: '/best-incline-treadmills/',
+          },
+          {
+            title: 'Best Incline Treadmills for Home (2026): 6 Picks Sized to Fit',
+            description:
+              'The Horizon 7.8 AT is the best incline treadmill for home: 375 lb rating, 22 x 60 in. deck, folds to 42 in. long, $1,999 on 18 Dec 2026. Six room-fit picks.',
+            badge: 'Roundup',
+            url: '/best-incline-treadmills-for-home/',
           },
           {
             title: 'Best 40% Incline Treadmills (2026): 6 Picks From $230 to $3,000',
@@ -3270,6 +3284,13 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-buying-guide-2026/',
           },
           {
+            title: 'GymProLuxe Exercises: 32 Moves by Body Part, Leg Press, Height',
+            description:
+              'GymProLuxe lists 32 exercises across 7 body parts. Leg press is not one, but a lying band version works, and the seller says any height can use the kit.',
+            badge: 'Guide',
+            url: '/gymproluxe-exercises/',
+          },
+          {
             title: 'Types of Home Exercise Equipment: 15 Kinds, Costs and Space',
             description:
               'The 15 main types of home exercise equipment, from $10 resistance bands to $990 rowers: what each trains, the floor space it needs and what to check in reviews.',
@@ -4041,6 +4062,27 @@ export const SECTIONS: Section[] = [
               'Resetting the console, iFIT screens that freeze, belt and incline faults, and what to have ready for support.',
             badge: 'ProForm',
             url: '/proform-treadmill-troubleshooting/',
+          },
+          {
+            title: 'ProForm Treadmill Speeds Up on Its Own: 8 Causes by Console Type',
+            description:
+              'A ProForm that speeds up on its own is usually running 1 of 7 features, from iFIT classes to heart rate programmes. If it surges in manual mode, pull the key.',
+            badge: 'Fix guide',
+            url: '/proform-treadmill-speeds-up-on-its-own/',
+          },
+          {
+            title: 'ProForm 680 LT Troubleshooting: 8 Fixes From the Owner’s Manual',
+            description:
+              'Most ProForm 680 LT faults are 1 of 5: outlet, key, reset/off breaker (wait 5 minutes), belt tension or incline calibration. Exact manual steps here.',
+            badge: 'Fix guide',
+            url: '/proform-680-lt-treadmill-troubleshooting/',
+          },
+          {
+            title: 'ProForm XP 542 Treadmill Troubleshooting: Stuck Incline + 6 Fixes',
+            description:
+              'ProForm XP 542 stuck on incline? Press Incline, pull the key while it moves, reinsert it after a few seconds. Plus 6 more fixes from the XP 542 manuals.',
+            badge: 'Fix guide',
+            url: '/proform-xp-542-treadmill-troubleshooting/',
           },
           {
             title: 'ProForm XP 550 Treadmill Troubleshooting: 7 Fixes From the Manual',

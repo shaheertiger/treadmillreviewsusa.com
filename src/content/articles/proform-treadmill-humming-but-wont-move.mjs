@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-12-14',
-  modified: '2026-12-17',
+  modified: '2026-12-18',
   socialProof: '1.1k',
   h1: ["ProForm Treadmill Humming but Won't Move:", 'What the Hum Means and What to Check'],
   standfirst:
@@ -96,6 +96,9 @@ export default {
             extra attempt makes it more likely that a cheap problem, such as a sock under the belt or a drive
             belt off its pulley, becomes an expensive one, such as a burnt controller.
            If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
+           If your XP 542 is stuck on incline or rushes to maximum when you switch it on, our <a href="/proform-xp-542-treadmill-troubleshooting/">ProForm XP 542 troubleshooting</a> guide walks through the manual's key-pull recalibration step by step.
+           If yours is the folding PFTL96008 model, our <a href="/proform-680-lt-treadmill-troubleshooting/">ProForm 680 LT troubleshooting</a> guide has the manual's exact belt, breaker and incline steps.
+           If your belt gets faster without you touching anything, our guide to a <a href="/proform-treadmill-speeds-up-on-its-own/">ProForm treadmill that speeds up on its own</a> sorts the cause by console type.
           </p>
           <p>
             So: remove the key, switch off at the power switch on the front of the base near the power cord,

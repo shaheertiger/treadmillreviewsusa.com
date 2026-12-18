@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-10-06',
-  modified: '2026-12-13',
+  modified: '2026-12-18',
   socialProof: '2.1k',
   h1: ['Treadmill Console', 'Not Working?'],
   standfirst:
@@ -51,6 +51,7 @@ export default {
             Most of these are free to check. The expensive answers — a replacement console or a
             controller board — are usually reached only after the cheap ones have been ruled out,
             and on a machine still under warranty they are likely to be covered.
+           If your belt gets faster without you touching anything, our guide to a <a href="/proform-treadmill-speeds-up-on-its-own/">ProForm treadmill that speeds up on its own</a> sorts the cause by console type.
           </p>`,
     },
     {

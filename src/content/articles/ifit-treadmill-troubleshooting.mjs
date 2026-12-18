@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-12-07',
-  modified: '2026-12-12',
+  modified: '2026-12-18',
   method:
     'Based on iFIT and NordicTrack help articles and iFIT (ICON) user’s manuals for NordicTrack, ProForm and Freemotion treadmills. Not tested hands-on.',
   h1: ['iFIT Treadmill Troubleshooting:', 'Wi-Fi, Updates, Frozen Screens and Auto-Adjust'],
@@ -99,6 +99,9 @@ export default {
             guide draws on; find the one that looks most like your screen, then use the manual for your own
             model number (on the serial number decal on the frame and on the front of the manual) wherever it
             differs.
+           If your XP 542 is stuck on incline or rushes to maximum when you switch it on, our <a href="/proform-xp-542-treadmill-troubleshooting/">ProForm XP 542 troubleshooting</a> guide walks through the manual's key-pull recalibration step by step.
+           If yours is the folding PFTL96008 model, our <a href="/proform-680-lt-treadmill-troubleshooting/">ProForm 680 LT troubleshooting</a> guide has the manual's exact belt, breaker and incline steps.
+           If your belt gets faster without you touching anything, our guide to a <a href="/proform-treadmill-speeds-up-on-its-own/">ProForm treadmill that speeds up on its own</a> sorts the cause by console type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-12-04',
-  modified: '2026-12-07',
+  modified: '2026-12-18',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'for Tall Walkers'],
   standfirst:
@@ -63,6 +63,7 @@ export default {
             price for a long belt, the lowest deck, the widest deck, the most weight capacity, and the only listing that
             names a maximum user height. Every price is the one Amazon or the maker's store showed on Friday
             4 December 2026.
+           If you are choosing by the room it has to fit, our guide to the <a href="/best-walking-treadmills-for-home/">best walking treadmills for home</a> sorts six folding and compact machines by room size and by walker.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

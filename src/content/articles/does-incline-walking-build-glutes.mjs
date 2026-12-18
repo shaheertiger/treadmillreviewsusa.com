@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-10-09',
-  modified: '2026-12-07',
+  modified: '2026-12-18',
   socialProof: '2.3k',
   h1: ['Does Incline Walking', 'Build Glutes?'],
   standfirst:
@@ -90,6 +90,84 @@ export default {
             whole movement resembles a long series of low step-ups. That is the honest mechanism
             behind the glute claim: not a special property of treadmills, just the physics of
             walking uphill.
+          </p>`,
+    },
+    {
+      id: 'evidence',
+      heading: 'What Does Research Show About Incline Walking and Glute Activation?',
+      html: `          <p>
+            The laboratory studies that have measured it agree on the direction: gluteus maximus
+            activity rises as the treadmill tilts upwards, and the rise is clearest at steeper
+            grades. They also show something the "glute workout" reputation leaves out — in young,
+            healthy adults the glutes still work well below their maximum, even on a steep climb.
+          </p>
+          <p>
+            These studies use electromyography (EMG), which shows how hard a muscle is being driven
+            during a movement. It does not measure muscle growth.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Study</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Who and what</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Glute-relevant finding</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Franz &amp; Kram, <em>Gait &amp; Posture</em>, 2012</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10 young adults; treadmill at 0, 3, 6 and 9 degrees up and down, at three speeds</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Gluteus maximus activity rose with uphill grade; the rise was statistically significant only at grades steeper than 3 degrees</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Franz &amp; Kram, <em>Gait &amp; Posture</em>, 2013</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10 older (about 72) and 10 young (about 25) adults; same grades at 1.25 m/s</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">At +9 degrees, glute activity was about 33% of a maximal contraction in the young group and about 73% in the older group</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lange et al., <em>JOSPT</em>, 1996</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6 adults; 0, 12 and 24% grade at self-selected speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Glutes not measured; quadriceps and biceps femoris (a hamstring) activity rose with grade while chosen speed fell</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What the grade study found</h3>
+          <p>
+            The most useful study for this question is
+            <a href="https://pubmed.ncbi.nlm.nih.gov/21962846/" rel="nofollow noopener" target="_blank" class="text-[#0F62FE] font-medium">Franz and Kram (2012)</a>.
+            Ten young adults walked on a treadmill at level and at 3, 6 and 9 degrees up and down —
+            roughly 5%, 10.5% and 16% grade in treadmill terms — at speeds of about 1.7, 2.8 and 3.9
+            mph. Compared with level walking, the authors report a 345% increase in gluteus maximus
+            activity to walk up 9 degrees, alongside bigger rises in the biceps femoris, one of the
+            hamstrings. They describe a "pronounced role" of the hip extensors in walking uphill.
+          </p>
+          <p>
+            Two details are worth taking into a workout. First, the increase in glute activity over
+            level walking was statistically significant only at grades steeper than 3 degrees — in
+            other words, at about 10% and 16%, not at about 5%. That lines up reasonably well with
+            the 8 to 12% range trainers tend to suggest, and it is a reason not to expect much glute
+            emphasis from a gentle 3 to 5%. Second, for the gluteus maximus the effect of grade did
+            not grow significantly with speed, unlike most of the other muscles measured. Faster
+            walking still raised glute activity, but it supports the practical advice to slow down
+            and keep the grade rather than the other way round.
+          </p>
+          <p>
+            Research gives gradients in degrees, while treadmills show percent grade; our explainer
+            on <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium">treadmill incline percent vs degrees</a>
+            covers the conversion.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Why the age study matters</h3>
+          <p>
+            A follow-up by the same researchers,
+            <a href="https://pubmed.ncbi.nlm.nih.gov/22940542/" rel="nofollow noopener" target="_blank" class="text-[#0F62FE] font-medium">Franz and Kram (2013)</a>,
+            compared active older adults with young adults walking at 1.25 m/s, about 2.8 mph. At
+            the steepest uphill grade, gluteus maximus activity reached about 33% of a maximal
+            voluntary contraction in the young group but about 73% in the older group, who leaned
+            more heavily on the hips and less on the calves. The authors describe the older
+            adults' glute activity as approaching their maximum isometric capacity.
+          </p>
+          <p>
+            So how much of a glute challenge incline walking is depends on who is walking. For
+            young adults in this study, a steep walk asked the glutes for about a third of their
+            maximum; for the older adults, it came close to a strength effort.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Limits of the evidence</h3>
+          <p>
+            These are small studies — ten and twenty participants — that measured short bouts of
+            walking, not months of training. None of them measured glute size or strength before
+            and after an incline walking programme, so they show that the glutes work harder
+            uphill, not how much they grow. The
+            <a href="https://pubmed.ncbi.nlm.nih.gov/8728527/" rel="nofollow noopener" target="_blank" class="text-[#0F62FE] font-medium">Lange (1996)</a>
+            study went up to 24% grade but did not record the glutes. Treat the numbers as a guide
+            to direction and relative effort rather than a precise map of your own muscles.
           </p>`,
     },
     {
@@ -296,6 +374,73 @@ export default {
           </p>`,
     },
     {
+      id: 'progression-plan',
+      heading: 'An Example 8-Week Incline Progression for Glutes',
+      html: `          <p>
+            The plan below is one example of how a beginner might build to rail-free walking in the
+            commonly suggested 8 to 12% range over eight weeks. It follows the conventions on this
+            page — start low, raise the grade a percent or two at a time — and is an illustration,
+            not a research-tested protocol.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Week</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Time at incline</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Walks per week</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Focus</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 to 5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 to 3.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 to 20 min</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hands off the rails from the first minute</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 to 6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 to 3.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 min</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 to 3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Full stride, upright trunk</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6 to 7%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 to 3.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 to 25 min</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Notice where you feel it: hips or calves</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 to 3.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">25 min</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 to 3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hold steady; let calves and Achilles catch up</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8 to 9%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 to 3.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">25 min</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">First week in the glute range</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9 to 10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 to 3.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">25 to 30 min</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Push the floor away behind you</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10 to 11%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 to 3.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 min</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 to 3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Optionally make one walk a hill-interval session</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10 to 12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.5 to 3.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 to 40 min</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 to 3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rail-free at the top of the range</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Add a five-minute warm-up and cool-down at 0 to 3% around each session. Run the plan alongside lower-body
+            strength work rather than instead of it. NHS guidance for adults is to do
+            strengthening activities that work all the major muscle groups — legs and hips
+            included — on
+            <a href="https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/" rel="nofollow noopener" target="_blank" class="text-[#0F62FE] font-medium">at least 2 days a week</a>,
+            so two strength sessions plus two or three incline walks is a structure that fits
+            those guidelines.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">When to move up a week</h3>
+          <ul>
+            <li><strong>You finished every walk hands-free.</strong> If you needed the rails for
+            any part of the working block, repeat the week.</li>
+            <li><strong>Your posture held to the end.</strong> If you were folding at the waist or
+            shuffling in the last five minutes, the grade is still a little high for you.</li>
+            <li><strong>Your calves and Achilles feel normal the next morning.</strong> General
+            muscle tiredness is expected; stiffness or pain at the back of the ankle that lingers
+            is a sign to hold or drop back a week.</li>
+          </ul>
+          <p>
+            Repeating a week is not failure; the plan can stretch to ten or twelve weeks if your
+            lower legs need it. If you already walk comfortably at 5 to 7%, start at week 3 or 4.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What to do after week 8</h3>
+          <p>
+            By now the treadmill has nearly run out of easy progressions: the grade is near the
+            point where form tends to suffer. This is the plateau described earlier, and the moment
+            to let the strength work carry the progression. On the treadmill, keep
+            two or three incline walks as conditioning, swap one for a
+            <a href="/treadmill-hill-workout/" class="text-[#0F62FE] font-medium">hill workout</a>,
+            or try a steeper grade only for short blocks. If you are curious how a steady 10% or
+            15% compares, see our pages on
+            <a href="/what-is-10-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 10% incline is like</a>
+            and <a href="/what-is-15-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 15% incline is like</a>.
+          </p>`,
+    },
+    {
       id: 'twelve-three-thirty',
       heading: 'Is the 12-3-30 Workout Good for Glutes?',
       html: `          <p>
@@ -342,6 +487,82 @@ export default {
             Achilles heavily, so build into intervals gradually. And check that your treadmill can
             change incline quickly enough to make short intervals practical: some motors take
             a while to move between grades, which eats into a one-minute effort.
+          </p>`,
+    },
+    {
+      id: 'vs-stairs-step-ups',
+      heading: 'Incline Walking vs Stair Climber vs Step-Ups for Glutes',
+      html: `          <p>
+            All three ask the hip to extend from a bent position while lifting your body weight,
+            which is why they get grouped together. The difference is how much load each step
+            carries and how easily you can keep increasing it. In short: incline walking is the
+            gentlest and most sustainable, a stair climber sits in the middle, and step-ups are
+            the one you can turn into genuine strength training.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4"></th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline walking</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Stair climber</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Step-ups</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">What lifts you</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A small rise on every stride</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A full stair height on every step</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A box or bench, often higher than a stair</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">How you progress</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Grade, speed, time — limited by form</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Step rate and time</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Box height, added weight, repetitions</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">Type of work</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Continuous endurance</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Continuous, harder endurance</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sets of repetitions with rests</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700 font-bold">Best use for glutes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Conditioning and a starting point</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Harder conditioning in less time</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Building strength</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Incline walking</h3>
+          <p>
+            In the 2013 Franz and Kram study, the young adults' gluteus maximus activity
+            at the steepest grade tested — about 16% — was roughly a third of a maximal
+            contraction. That is real work, repeated for a long time, which is why incline walking
+            is a strong conditioning tool and a modest strength one. It is also easy to learn and to
+            scale down.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Stair climber</h3>
+          <p>
+            Climbing stairs is a steeper version of the same movement. A fine-wire EMG study of hip muscles by
+            <a href="https://pubmed.ncbi.nlm.nih.gov/6622534/" rel="nofollow noopener" target="_blank" class="text-[#0F62FE] font-medium">Lyons and colleagues (1983)</a>
+            found that when climbing stairs, the lower portion of the gluteus maximus was the main
+            hip extensor in the first half of each step. The NHS lists
+            <a href="https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/" rel="nofollow noopener" target="_blank" class="text-[#0F62FE] font-medium">walking up the stairs</a>
+            among its examples of vigorous activity, alongside running and riding a bike fast or on
+            hills, while brisk walking and hiking appear among its moderate examples. It is still continuous body-weight work, so the same ceiling applies: it builds
+            endurance more than size. Our
+            <a href="/stairmaster-vs-treadmill/" class="text-[#0F62FE] font-medium">StairMaster vs treadmill</a>
+            comparison covers the machines themselves, including cost and space.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Step-ups</h3>
+          <p>
+            Step-ups are where the movement becomes strength training. A 2020 systematic review of
+            gluteus maximus activation during loaded strength exercises,
+            <a href="https://pubmed.ncbi.nlm.nih.gov/32132843/" rel="nofollow noopener" target="_blank" class="text-[#0F62FE] font-medium">Neto and colleagues</a>,
+            pooled 16 studies and classed exercises above 60% of a maximal voluntary isometric
+            contraction as very high activation. Step-ups and their variations — lateral, diagonal
+            and crossover — showed the highest activation of all, followed by deadlifts, hip
+            thrusts, lunges and squats. Unlike walking, a step-up can be made harder almost
+            indefinitely with a higher box or more weight, and you can work in sets that end close
+            to fatigue. The NHS describes that as the point of strength work: doing an activity
+            until you need a short rest before repeating it.
+          </p>
+          <p>
+            The walking and step-up figures come from different studies and methods, so they are
+            not a precise head-to-head, but the direction is consistent: loaded step-ups ask more of
+            the glutes per repetition than walking uphill does per stride.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Which should you choose?</h3>
+          <p>
+            Usually a combination: incline walking or a stair climber for conditioning, and
+            step-ups or other loaded hip exercises for strength. With a treadmill at home and no
+            gym, step-ups need only a sturdy box, which makes them the simplest complement. For a
+            hip exercise you can load heavily at home, see our
+            <a href="/best-hip-thrust-machines/" class="text-[#0F62FE] font-medium">hip thrust machine guide</a>;
+            for fitness more broadly, see
+            <a href="/incline-walking-vs-running/" class="text-[#0F62FE] font-medium">incline walking vs running</a>.
           </p>`,
     },
     {
@@ -397,6 +618,10 @@ export default {
     {
       q: 'How long should I incline walk for glutes?',
       a: `Twenty to forty minutes at a challenging but sustainable grade, two or three times a week, is a common structure, alongside two strength sessions. Beginners should start with shorter blocks at lower grades. Duration matters less than consistent, rail-free walking with good posture and a gradual increase in grade over weeks.`,
+    },
+    {
+      q: 'Is incline walking or a stair climber better for glutes?',
+      a: `A stair climber is usually the harder of the two, because each step lifts you further from a more bent hip; the NHS lists walking up stairs as vigorous activity. Both are still continuous body-weight endurance work. For glute strength, loaded step-ups rank among the highest-activation exercises in a 2020 systematic review, so pair either machine with strength work.`,
     },
     {
       q: 'Does incline walking make your glutes bigger or smaller?',
