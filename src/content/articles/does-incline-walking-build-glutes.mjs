@@ -102,10 +102,8 @@ export default {
             healthy adults the glutes still work well below their maximum, even on a steep climb.
           </p>
           <p>
-            These studies use electromyography (EMG), which records the electrical activity of a
-            muscle through sensors on the skin. EMG tells you how hard a muscle is being driven
-            during a movement. It does not measure muscle growth, and a higher EMG reading on its
-            own does not prove an exercise will build more muscle over months.
+            These studies use electromyography (EMG), which shows how hard a muscle is being driven
+            during a movement. It does not measure muscle growth.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead>
@@ -157,11 +155,9 @@ export default {
             adults' glute activity as approaching their maximum isometric capacity.
           </p>
           <p>
-            That is the clearest evidence for the point made above: how much of a glute challenge
-            incline walking is depends on who is walking. For a young, fit person, a steep walk
-            asks the glutes for roughly a third of what they can produce. For an older or
-            deconditioned person, the same walk may be close to a strength effort. It is also why
-            building up gradually matters so much for older walkers.
+            So how much of a glute challenge incline walking is depends on who is walking. For
+            young adults in this study, a steep walk asked the glutes for about a third of their
+            maximum; for the older adults, it came close to a strength effort.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Limits of the evidence</h3>
           <p>
@@ -381,11 +377,10 @@ export default {
       id: 'progression-plan',
       heading: 'An Example 8-Week Incline Progression for Glutes',
       html: `          <p>
-            The plan below is one example of how a beginner might build from gentle incline walking
-            to rail-free sessions in the commonly suggested 8 to 12% range over eight weeks. It is
-            an illustration built on the conventions described on this page — start low, raise the
-            grade a percent or two at a time, keep the speed modest — not a research-tested
-            protocol. Treat the numbers as starting points and adjust them to how you respond.
+            The plan below is one example of how a beginner might build to rail-free walking in the
+            commonly suggested 8 to 12% range over eight weeks. It follows the conventions on this
+            page — start low, raise the grade a percent or two at a time — and is an illustration,
+            not a research-tested protocol.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead>
@@ -410,8 +405,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Add a five-minute warm-up and cool-down at 0 to 3% around each session; the times in
-            the table are the time spent at the working grade. Run the plan alongside lower-body
+            Add a five-minute warm-up and cool-down at 0 to 3% around each session. Run the plan alongside lower-body
             strength work rather than instead of it. NHS guidance for adults is to do
             strengthening activities that work all the major muscle groups — legs and hips
             included — on
@@ -523,11 +517,11 @@ export default {
           </table></div>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Incline walking</h3>
           <p>
-            As covered above, in the Franz and Kram study of young adults, gluteus maximus activity
+            In the 2013 Franz and Kram study, the young adults' gluteus maximus activity
             at the steepest grade tested — about 16% — was roughly a third of a maximal
             contraction. That is real work, repeated for a long time, which is why incline walking
-            is a strong conditioning tool and a modest strength one. Its advantages are that it is
-            easy to learn, easy to scale down and low in impact.
+            is a strong conditioning tool and a modest strength one. It is also easy to learn and to
+            scale down.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Stair climber</h3>
           <p>
@@ -556,20 +550,18 @@ export default {
             until you need a short rest before repeating it.
           </p>
           <p>
-            One caution when comparing these figures: the walking and step-up numbers come from
-            different studies, with different people, sensors and methods, so they are not a
-            precise head-to-head. The direction is consistent, though — loaded step-ups ask more of
-            the glutes per repetition than walking up a slope does per stride.
+            The walking and step-up figures come from different studies and methods, so they are
+            not a precise head-to-head, but the direction is consistent: loaded step-ups ask more of
+            the glutes per repetition than walking uphill does per stride.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Which should you choose?</h3>
           <p>
             Usually a combination: incline walking or a stair climber for conditioning, and
             step-ups or other loaded hip exercises for strength. With a treadmill at home and no
-            gym, step-ups need only a sturdy box, which makes them the simplest complement. If you want a hip exercise that is easy to load heavily at
-            home, our
-            <a href="/best-hip-thrust-machines/" class="text-[#0F62FE] font-medium">hip thrust machine guide</a>
-            covers the options. And if you are weighing incline walking against running for
-            fitness more broadly, see
+            gym, step-ups need only a sturdy box, which makes them the simplest complement. For a
+            hip exercise you can load heavily at home, see our
+            <a href="/best-hip-thrust-machines/" class="text-[#0F62FE] font-medium">hip thrust machine guide</a>;
+            for fitness more broadly, see
             <a href="/incline-walking-vs-running/" class="text-[#0F62FE] font-medium">incline walking vs running</a>.
           </p>`,
     },
