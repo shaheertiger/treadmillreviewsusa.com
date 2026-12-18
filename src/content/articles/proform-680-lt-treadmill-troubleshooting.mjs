@@ -160,7 +160,7 @@ export default {
           </ol>
           <h3 class="${h3}">The reset/off breaker has an off position too</h3>
           <p>
-            The 680 LT&rsquo;s breaker doubles as its power switch. The manual&rsquo;s shutdown routine ends with
+            The 680 LT&rsquo;s breaker doubles as its <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a>. The manual&rsquo;s shutdown routine ends with
             switching the reset/off circuit breaker to &ldquo;off&rdquo; and unplugging the cord, because leaving
             it energised can wear the electrical parts early. So a treadmill that &ldquo;suddenly&rdquo; will not
             start is often one whose breaker was simply left in the off position by the last person to use it.
@@ -398,7 +398,7 @@ export default {
           <p>
             Both the finish routine and the folding instructions say to lower the incline to its lowest setting
             before folding, because folding with the incline raised can damage the treadmill. Many &ldquo;incline
-            stopped working&rdquo; stories on folding treadmills start with a fold at a raised setting.
+            stopped working&rdquo; stories on <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>folding treadmills</a> start with a fold at a raised setting.
           </p>`,
     },
     {

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-11-06',
-  modified: '2026-12-04',
+  modified: '2026-12-18',
   socialProof: '1.6k',
   h1: ['Best Treadmills for', 'Low Ceilings'],
   standfirst:

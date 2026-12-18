@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Product Review',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-10-16',
-  modified: '2026-12-12',
+  modified: '2026-12-18',
   socialProof: '1.7k',
   h1: ["GymProLuxe Review:", "Is It Legit, and Is It Any Good?"],
   standfirst:
@@ -78,7 +78,7 @@ export default {
             cannot be returned. Orders to the US ship from the UK. None of that makes GymProLuxe a
             scam; all of it means you should get the terms that will apply to your order in writing
             before you pay. The rest of this page shows what we checked and how.
-           For every exercise the kit can do, organised by body part, plus how to do a band leg press, see our guide to <a href="/gymproluxe-exercises/">GymProLuxe exercises</a>.
+           For every exercise the kit can do, organised by body part, plus how to do a band <a href="/best-leg-press-machines/" class="text-[#0F62FE] font-medium" data-autolink>leg press</a>, see our guide to <a href="/gymproluxe-exercises/">GymProLuxe exercises</a>.
           </p>
           <p>
             GymProLuxe sells through its own UK and US stores and UK retailers, not on Amazon.com, so

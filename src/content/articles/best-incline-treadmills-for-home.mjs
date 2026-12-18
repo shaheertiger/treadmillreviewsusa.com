@@ -41,11 +41,11 @@ export default {
           </p>
           <ul>
             <li><strong>Best overall for heavy home use:</strong> <a href="/horizon-7-8-at-treadmill/" class="text-[#0F62FE] font-medium">Horizon 7.8 AT</a>, $1,999, lifetime frame and motor warranty with 5 years on parts and 2 on labor, per Horizon.</li>
-            <li><strong>Best for low ceilings and tight rooms:</strong> Echelon Stride-6, $1,699.99 at Echelon, a 7-inch step-up height and an auto-fold that lays the whole machine flat at about 10.5 inches tall.</li>
+            <li><strong>Best for low ceilings and tight rooms:</strong> Echelon <a href="/echelon-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Stride-6</a>, $1,699.99 at Echelon, a 7-inch step-up height and an auto-fold that lays the whole machine flat at about 10.5 inches tall.</li>
             <li><strong>Best with a big screen:</strong> <a href="/sole-f85-treadmill/" class="text-[#0F62FE] font-medium">SOLE F85</a>, $1,999.99 on Amazon and at SOLE, a 15.6-inch touchscreen, 0 to 15% incline and a 22 by 60-inch deck.</li>
-            <li><strong>Best full-size under $1,000:</strong> Horizon 7.0 AT, $934.99 on Amazon, a 20 by 60-inch deck and a 325 lb rating.</li>
+            <li><strong>Best full-size under $1,000:</strong> <a href="/horizon-7-0-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.0 AT</a>, $934.99 on Amazon, a 20 by 60-inch deck and a 325 lb rating.</li>
             <li><strong>Best with no assembly:</strong> Sunny Health &amp; Fitness Auto Incline Treadmill (Fully Assembled), $699.99, 15% incline and a fold down to 11.4 inches tall.</li>
-            <li><strong>Steepest compact pick:</strong> Vitalwalk Apollo 11 Ultimate+, $829.97, up to 25% incline on a 53.9 by 29.5-inch footprint.</li>
+            <li><strong>Steepest compact pick:</strong> <a href="/vitalwalk-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>Vitalwalk Apollo 11</a> Ultimate+, $829.97, up to 25% incline on a 53.9 by 29.5-inch footprint.</li>
           </ul>
           <p>
             This page goes deeper on one question from our main
@@ -386,7 +386,7 @@ export default {
           </p>
           <p>
             We also kept away, where we could, from the machines already picked on our other incline roundups, so that
-            this page adds options rather than repeating them. That is why the SOLE F80, NordicTrack Commercial 2450
+            this page adds options rather than repeating them. That is why the SOLE F80, <a href="/nordictrack-commercial-2450-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack Commercial 2450</a>
             and Horizon 7.4 AT, which appear on other incline pages, are not here. A NordicTrack model was considered,
             but NordicTrack's site would not load for us on 18 December 2026 and the Amazon listing did not state the
             dimensions or weight rating, so it was left out rather than guessed at.

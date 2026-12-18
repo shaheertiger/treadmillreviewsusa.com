@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-12-02',
-  modified: '2026-12-11',
+  modified: '2026-12-18',
   socialProof: '1.2k',
   h1: ["Treadmill Won't Speed Up:", 'Speed Caps, Power, Belt Drag and Electronics'],
   standfirst:

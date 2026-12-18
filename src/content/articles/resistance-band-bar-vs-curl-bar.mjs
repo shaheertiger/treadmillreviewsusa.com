@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-12-12',
-  modified: '2026-12-12',
+  modified: '2026-12-18',
   h1: ['Resistance Band Bar vs Curl Bar:', 'Which One Should You Buy?'],
   standfirst:
     'A resistance band bar (GymProLuxe, Gorilla Bow and similar kits) wins on space, travel and price for range; an EZ curl bar or short barbell with plates wins on known, exactly repeatable load and on heavy lower-body work. For curls and presses in a small flat, either works; for squats and deadlifts that keep getting heavier, buy iron.',
@@ -135,7 +135,7 @@ export default {
       html: `          <p>
             The phrase covers three different pieces of kit, and it helps to separate them before
             comparing anything.
-           For every exercise the kit can do, organised by body part, plus how to do a band leg press, see our guide to <a href="/gymproluxe-exercises/">GymProLuxe exercises</a>.
+           For every exercise the kit can do, organised by body part, plus how to do a band <a href="/best-leg-press-machines/" class="text-[#0F62FE] font-medium" data-autolink>leg press</a>, see our guide to <a href="/gymproluxe-exercises/">GymProLuxe exercises</a>.
           </p>
           <ul>
             <li><strong>A resistance band bar.</strong> A short steel or aluminum bar (or a long curved

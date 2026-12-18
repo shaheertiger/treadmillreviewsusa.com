@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-10-06',
-  modified: '2026-12-13',
+  modified: '2026-12-18',
   socialProof: '2.1k',
   h1: ['Treadmill Console', 'Not Working?'],
   standfirst:

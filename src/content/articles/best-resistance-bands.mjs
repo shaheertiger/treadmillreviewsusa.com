@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-10-19',
-  modified: '2026-12-11',
+  modified: '2026-12-18',
   socialProof: '1.9k',
   h1: ['Best Resistance Bands', 'for Every Kind of Home Workout'],
   standfirst:

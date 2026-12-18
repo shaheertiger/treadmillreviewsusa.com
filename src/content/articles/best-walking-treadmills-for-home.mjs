@@ -44,7 +44,7 @@ export default {
             <li><strong>Best overall:</strong> <a href="/horizon-t101-treadmill/" class="text-[#0F62FE] font-medium">Horizon T101</a> Connect, $739.99 on Amazon ($699 on Horizon's store, shown sold out), the lowest step-on height Horizon lists and the only pick with a lifetime frame and motor warranty.</li>
             <li><strong>Best for seniors and balance:</strong> Lastforever Walking Treadmill with Extended Handrails, $379.99, side rails along the deck, 0.5 to 6 mph and a 310 lb rating.</li>
             <li><strong>Slowest start:</strong> UMAY Quiet Recovery Treadmill, $399.99, starts at 0.1 mph and adds a waist safety belt to the handrails.</li>
-            <li><strong>Best for heavy walkers:</strong> THERUN 16% Folding Incline Treadmill, $449.98, rated for 400 lb with a 0 to 16% auto incline.</li>
+            <li><strong>Best for heavy walkers:</strong> THERUN 16% <a href="/best-folding-treadmills-with-incline/" class="text-[#0F62FE] font-medium" data-autolink>Folding Incline Treadmill</a>, $449.98, rated for 400 lb with a 0 to 16% auto incline.</li>
             <li><strong>Best for small rooms:</strong> Sunny Health &amp; Fitness One-Click Folding Treadmill (SF-T726025), $549.99, arrives assembled and folds flat to about 7.7 inches high; Echelon Stride, $1,299.99, auto-folds to 10 inches with a 20 by 55-inch deck.</li>
           </ul>
           <p>
@@ -239,8 +239,8 @@ export default {
       navLabel: 'By walker need',
       html: `          <p>
             The second way to choose is by the person who will walk on it. A household with a fit 40-year-old who
-            walks fast on an incline needs a different machine from one with an 80-year-old relearning to walk after a
-            hip replacement. The table matches each common walker to the picks that suit them, and to the pages on
+            walks fast on an incline needs a different machine from one with an 80-year-old relearning to walk <a href="/treadmill-after-hip-replacement/" class="text-[#0F62FE] font-medium" data-autolink>after a
+            hip replacement</a>. The table matches each common walker to the picks that suit them, and to the pages on
             this site that go further.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">

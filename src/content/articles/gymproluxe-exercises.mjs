@@ -220,7 +220,7 @@ export default {
             Read together, that means the base set alone covers the pressing, rowing, curling and
             squatting moves; for the pulley-style ones, budget for the anchor. GymProLuxe says you can
             move the anchor to the top, middle or bottom of the door to pull from high, chest or low
-            height, and that the ankle straps are for donkey kicks, leg curls, leg extensions and leg
+            height, and that the ankle straps are for donkey kicks, leg curls, <a href="/best-leg-extension-machines/" class="text-[#0F62FE] font-medium" data-autolink>leg extensions</a> and leg
             raises.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The extra moves in GymProLuxe's video library</h3>

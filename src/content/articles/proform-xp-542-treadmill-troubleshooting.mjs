@@ -139,7 +139,7 @@ export default {
             <li><strong>Rule out power first.</strong> An incline motor needs a steady supply. The manual
             blames a missing or faulty surge suppressor for control-system damage and erratic behaviour, and
             says the treadmill is not compatible with GFCI outlets. If your XP 542 runs straight from the wall,
-            from a power strip or from an extension cord, fix that and calibrate again.</li>
+            from a power strip or from an <a href="/treadmill-extension-cord/" class="text-[#0F62FE] font-medium" data-autolink>extension cord</a>, fix that and calibrate again.</li>
             <li><strong>Check it is not in demo mode.</strong> If the display stays lit with the key out and
             the buttons do nothing, the console is in demo mode and will not move anything. See the display
             section for how to turn it off.</li>
@@ -197,7 +197,7 @@ export default {
           <p>
             Sources: the ProForm XP 542s (831.295050) and XP 542e (831.29525.3) user&rsquo;s manuals on ManualsLib,
             read 18 December 2026. Both state that anyone weighing more than 300 pounds should not use the
-            treadmill. The pages we read do not give a top speed or a maximum incline percentage, so we do not
+            treadmill. The pages we read do not give a top speed or a maximum <a href="/treadmill-incline-percent-vs-degrees/" class="text-[#0F62FE] font-medium" data-autolink>incline percentage</a>, so we do not
             quote one; the console moves the incline in 0.5% steps and starts the belt at 1 mph.
           </p>
           <p>

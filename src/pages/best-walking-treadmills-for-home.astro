@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "Lastforever",
     category: "Best Walking Treadmill for Seniors",
     badge: "Best for Seniors",
-    amazonUrl: "https://www.amazon.com/s?k=Lastforever%20Walking%20Treadmill%20with%20Extended%20Handrails+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GCJNSR21?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41nO0EOLl3L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $380 (Amazon, 18 Dec 2026)",
     priceBounds: {"low":380,"high":380},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "UMAY",
     category: "Best Slow-Start Walking Treadmill",
     badge: "Slowest Start",
-    amazonUrl: "https://www.amazon.com/s?k=UMAY%20Quiet%20Recovery%20Treadmill%20for%20Seniors+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HJ85LVBS?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41NUXR24CQL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $400 (Amazon, 18 Dec 2026)",
     priceBounds: {"low":400,"high":400},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "Sunny Health & Fitness",
     category: "Best Walking Treadmill for Small Rooms",
     badge: "Best for Small Rooms",
-    amazonUrl: "https://www.amazon.com/s?k=Sunny%20Health%20%26%20Fitness%20One-Click%20Folding%20Treadmill%20SF-T726025+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HMFPV6FK?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41rzEcT6EdL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $550 (Amazon and Sunny, 18 Dec 2026)",
     priceBounds: {"low":550,"high":550},
@@ -347,10 +347,10 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <figure class="ed-hero">
         <div class="ed-hero-collage">
           <a href="#horizon-t101-connect"><img src="https://m.media-amazon.com/images/I/31pAWKay09L._SL500_.jpg" alt="Horizon T101 Connect" width="500" height="500" decoding="async" /></a>
-          <a href="#therun-16-incline-400lb"><img src="https://m.media-amazon.com/images/I/41HAdIkHr8L._SL500_.jpg" alt="THERUN 16% Folding Incline Treadmill" width="500" height="500" decoding="async" /></a>
-          <a href="#echelon-stride"><img src="https://m.media-amazon.com/images/I/41q-d1iPlwL._SL500_.jpg" alt="Echelon Stride Treadmill" width="461" height="500" decoding="async" /></a>
+          <a href="#lastforever-extended-handrails"><img src="https://m.media-amazon.com/images/I/41nO0EOLl3L._SL500_.jpg" alt="Lastforever Walking Treadmill with Extended Handrails" width="500" height="500" decoding="async" /></a>
+          <a href="#umay-quiet-recovery"><img src="https://m.media-amazon.com/images/I/41NUXR24CQL._SL500_.jpg" alt="UMAY Quiet Recovery Treadmill for Seniors" width="500" height="500" decoding="async" /></a>
         </div>
-        <figcaption>Horizon T101 Connect · THERUN 16% Folding Incline Treadmill · Echelon Stride Treadmill</figcaption>
+        <figcaption>Horizon T101 Connect · Lastforever Walking Treadmill with Extended Handrails · UMAY Quiet Recovery Treadmill for Seniors</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -423,7 +423,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><strong>Best overall:</strong> <a href="/horizon-t101-treadmill/" class="text-[#0F62FE] font-medium">Horizon T101</a> Connect, $739.99 on Amazon ($699 on Horizon's store, shown sold out), the lowest step-on height Horizon lists and the only pick with a lifetime frame and motor warranty.</li>
             <li><strong>Best for seniors and balance:</strong> Lastforever Walking Treadmill with Extended Handrails, $379.99, side rails along the deck, 0.5 to 6 mph and a 310 lb rating.</li>
             <li><strong>Slowest start:</strong> UMAY Quiet Recovery Treadmill, $399.99, starts at 0.1 mph and adds a waist safety belt to the handrails.</li>
-            <li><strong>Best for heavy walkers:</strong> THERUN 16% Folding Incline Treadmill, $449.98, rated for 400 lb with a 0 to 16% auto incline.</li>
+            <li><strong>Best for heavy walkers:</strong> THERUN 16% <a href="/best-folding-treadmills-with-incline/" class="text-[#0F62FE] font-medium" data-autolink>Folding Incline Treadmill</a>, $449.98, rated for 400 lb with a 0 to 16% auto incline.</li>
             <li><strong>Best for small rooms:</strong> Sunny Health &amp; Fitness One-Click Folding Treadmill (SF-T726025), $549.99, arrives assembled and folds flat to about 7.7 inches high; Echelon Stride, $1,299.99, auto-folds to 10 inches with a 20 by 55-inch deck.</li>
           </ul>
           <p>
@@ -662,8 +662,8 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <h2>Which Walking Treadmill Suits Which Walker</h2>
 <p>
             The second way to choose is by the person who will walk on it. A household with a fit 40-year-old who
-            walks fast on an incline needs a different machine from one with an 80-year-old relearning to walk after a
-            hip replacement. The table matches each common walker to the picks that suit them, and to the pages on
+            walks fast on an incline needs a different machine from one with an 80-year-old relearning to walk <a href="/treadmill-after-hip-replacement/" class="text-[#0F62FE] font-medium" data-autolink>after a
+            hip replacement</a>. The table matches each common walker to the picks that suit them, and to the pages on
             this site that go further.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">

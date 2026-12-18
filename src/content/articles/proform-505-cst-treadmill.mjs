@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'ProForm 505 CST',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-09-15',
-  modified: '2026-12-17',
+  modified: '2026-12-18',
   socialProof: '1.9k',
   h1: ['ProForm 505 CST', 'Treadmill Review'],
   standfirst:

@@ -227,7 +227,7 @@ export default {
       id: 'bluetooth-app',
       heading: 'Bluetooth Consoles: the iFIT App on Your Phone Is Driving',
       html: `          <p>
-            Many current ProForm treadmills have an LCD console with no built-in screen for classes. Instead, the
+            Many current <a href="/proform-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>ProForm treadmills</a> have an LCD console with no built-in screen for classes. Instead, the
             PFTL79925.1 manual says the console &ldquo;offers access to a large and varied library of iFIT workouts
             when you download the iFIT app to your smart device and connect it to the console.&rdquo; You pair by
             pressing the iFIT Sync button, and the console LED turns solid blue when the connection is made.
@@ -565,7 +565,7 @@ export default {
           <ul>
             <li>Model PFTL16925.1, PFTL79925.1, PFTL90924.1 and PFTL12820.8 (PDFs hosted by Lowe&rsquo;s).</li>
             <li>Model PFTL67723.2 (PDF hosted by Costco), PFTL79515.0 (PDF hosted by Abt), PFTL10916.0 (PDF hosted
-            by Home Depot) and PFTL30012.0 (PDF in the Internet Archive).</li>
+            by <a href="/home-depot-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Home Depot</a>) and PFTL30012.0 (PDF in the Internet Archive).</li>
             <li>ProForm 540s HeartRateControl, models 831.294050, 831.294051 and 831.294052, and other Sears-era
             ProForm manuals (PDFs on Sears PartsDirect).</li>
             <li>Reed switch prices from Amazon listings, 18 December 2026.</li>

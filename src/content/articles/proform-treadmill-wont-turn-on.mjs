@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 18, 2026',
   published: '2026-12-13',
-  modified: '2026-12-17',
+  modified: '2026-12-18',
   h1: ["ProForm Treadmill Won't Turn On:", 'Where the Safety Key Goes, the Breaker and the Outlet'],
   standfirst:
     'When a ProForm shows no sign of life, ProForm\'s own manuals give three checks in this order: the outlet and surge suppressor, the safety key in the console, and the power switch on the frame by the cord, which doubles as a circuit breaker and needs a five-minute wait before you press it back in. Here is each check in detail, where the key goes on each console type, and the point where it stops being a home fix.',
