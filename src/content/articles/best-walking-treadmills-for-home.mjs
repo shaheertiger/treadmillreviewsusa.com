@@ -306,7 +306,7 @@ export default {
           <p>
             <strong>1. The bottom of the speed range, and how finely it changes.</strong> A walker spends almost every
             minute between about 1 and 4 mph, so what matters is how slowly the belt can start and how small the steps
-            between speeds are. Five picks start at 0.5 to 0.6 mph; the UMAY starts at 0.1 mph. Top speed hardly
+            between speeds are. Four picks start at 0.5 to 0.6 mph, the UMAY starts at 0.1 mph, and the Echelon listing does not give a minimum. Top speed hardly
             matters: the Lastforever stops at 6 mph, which is a brisk jog, and that is plenty for a walking machine.
             Our guide to
             <a href="/what-speed-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what speed to walk on a treadmill</a>
@@ -397,7 +397,7 @@ export default {
             <strong>Delivery and moving.</strong> Horizon gives 180 lb for the T101 Connect and Sunny gives 102.1 lb
             for the SF-T726025, so even the lighter one is a two-person carry up stairs. The Sunny arrives with no
             traditional assembly needed, per Sunny; the THERUN listing says it arrives mostly assembled and sets up in
-            under 20 minutes; Horizon says the T101 Connect assembles in 30 minutes or less. Unbox it in the room it
+            under 20 minutes; the Horizon listing says the T101 Connect assembles in 30 minutes or less. Unbox it in the room it
             will live in if you can.
           </p>
           <p>
@@ -442,11 +442,11 @@ export default {
             <li><strong>Waist safety belt:</strong> the UMAY Quiet Recovery adds a protective waist belt to its
             handrails, per its listing.</li>
             <li><strong>Long side rails:</strong> the Lastforever and UMAY describe handrails along the deck.</li>
-            <li><strong>Controls on the rails:</strong> the Horizon (EasyDial), Sunny (handrail controls) and UMAY
-            (handlebar buttons on its sister model) let you change speed without letting go to reach the console.</li>
+            <li><strong>Controls on the rails:</strong> the Horizon (EasyDial on the hand grips) and Sunny (handrail
+            controls) let you change speed without letting go to reach the console.</li>
             <li><strong>Under-deck guard:</strong> the Echelon listing describes a metal safety bar under the running
             deck to stop objects being pulled under, and says the machine meets UL 1647 and EN 20957.</li>
-            <li><strong>Slow start:</strong> the UMAY starts at 0.1 mph; the others at 0.5 to 0.6 mph, where stated.</li>
+            <li><strong>Slow start:</strong> the UMAY starts at 0.1 mph; the others at 0.5 to 0.6 mph, where the listing states it.</li>
           </ul>
           <p>
             Keep children and pets away from a running belt, unplug the machine when you are not using it if small
@@ -693,7 +693,7 @@ export default {
     },
     {
       title: 'Buying without a written warranty',
-      body: 'Three of the six listings here state no warranty term. Ask the seller for the warranty in writing, and keep it with the receipt, before a 100 lb-plus machine is in your home.',
+      body: 'Four of the six listings here state no warranty term. Ask the seller for the warranty in writing, and keep it with the receipt, before a 100 lb-plus machine is in your home.',
     },
   ],
   relatedHeading: 'Related Buying Guides',
