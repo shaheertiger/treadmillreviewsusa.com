@@ -1,0 +1,858 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "ProForm 680 LT Troubleshooting: 8 Fixes From the Owner’s Manual";
+const description =
+  "Most ProForm 680 LT faults are 1 of 5: outlet, key, reset/off breaker (wait 5 minutes), belt tension or incline calibration. Exact manual steps here.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Fault Diagnosis", item: "https://www.treadmillreviewsusa.com/problems/" },
+        { "@type": "ListItem", position: 3, name: "ProForm 680 LT Troubleshooting", item: "https://www.treadmillreviewsusa.com/proform-680-lt-treadmill-troubleshooting/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "How do I troubleshoot a ProForm 680 LT treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Start with power: plug it into a single-outlet surge suppressor on a grounded, non-GFCI outlet, insert the key, and if the reset/off breaker by the power cord sticks out, wait five minutes and press it in. Then match the symptom: demo mode for a console that stays lit, the reed switch gap for wrong readings, the idler roller bolts for the belt, and the key-pull recalibration for the incline.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Where is the reset button on a ProForm 680 LT?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It is the reset/off circuit breaker on the frame near where the power cord enters. If it sticks out, it has tripped; the manual says wait five minutes and press it back in. It also has an off position, which the manual's shutdown routine uses, so make sure it is set to reset before you start.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do I recalibrate the incline on a ProForm 680 LT?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "With the key in the console, press an Incline button, remove the key while the incline is moving, and reinsert it after a few seconds. The treadmill rises to its maximum incline and returns to the minimum, which recalibrates the incline system. Keep everyone off the deck while it runs.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Why does my ProForm 680 LT display stay on when the key is out?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It is in demo mode, a store-display setting in which the displays stay lit but the buttons do not work with the key removed. Hold Stop for a few seconds. If it stays lit, hold Stop while inserting the key to open information mode, press Speed decrease until the \"d\" disappears, then remove the key.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How tight should the belt be on a ProForm 680 LT?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The manual says you should be able to lift each edge of the walking belt 2 to 3 inches (5 to 7 cm) off the walking platform. Adjust both idler roller bolts by the same quarter turn, with the key out and the cord unplugged, and test between turns.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Should I lubricate my ProForm 680 LT treadmill belt?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. The 680 LT manual says the belt is pre-lubricated and not to apply silicone spray or any other substance to the belt or platform, because they deteriorate the belt and cause excessive wear. If the belt still slips at the correct tension, it is probably worn.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the weight limit on a ProForm 680 LT?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The manual says only people weighing 300 lb (136 kg) or less should use the treadmill, and only one person at a time.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-18",
+      dateModified: "2026-12-18",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/proform-680-lt-treadmill-troubleshooting/";
+const HUB = SECTIONS.find((s) => s.slug === "problems");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-18",
+    modifiedTime: "2026-12-18",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "proform 680 lt troubleshooting",
+      "proform 680 lt treadmill troubleshooting",
+      "proform 680 lt manual",
+      "proform 680 lt belt slipping",
+      "proform 680 lt incline not working",
+      "pftl96008 troubleshooting",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Find Your Symptom", link: "#short-answer" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/problems/">Fault Diagnosis</a>
+        <span aria-hidden="true">›</span>
+        <span>Troubleshooting</span>
+      </nav>
+      <h1 class="ed-title">ProForm 680 LT Troubleshooting: Power, Display, Belt and Incline Fixes From the Manual</h1>
+      <p class="ed-dek">
+        The ProForm 680 LT is a folding, button-console treadmill from the iFit card era, model number PFTL96008.0 on its user&rsquo;s manual. That manual lists a short set of faults: no power, power cutting out, a console that stays lit or misbehaves, a wrong speed reading, an incline that does not change correctly, and a belt that slows, slips or drifts. Every fix below comes from that manual, with its exact turn amounts, gaps, wait times and part key numbers, plus the console settings that make a working 680 LT look broken.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 18, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on manufacturer manuals and service guidance, and the faults owners report most.</span>
+        </div>
+        <a href="#short-answer" class="btn-ghost">Find Your Symptom</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          The 680 LT comes from the generation of ProForm treadmills made by ICON Health &amp; Fitness before
+          touchscreens and Wi-Fi: a button console with numbered Quick Speed and Quick Incline keys, sixteen
+          preset workouts, a slot for iFit workout cards, a handgrip pulse sensor, a three-setting fan and a
+          deck that folds up and locks with a latch knob. We read its 32-page user&rsquo;s manual (model
+          PFTL96008.0) on ManualsLib on 18 December 2026 and have written only what it says. Where the manual
+          is silent, for example on error codes, top speed, maximum incline or part prices, we say so rather
+          than fill the gap from memory.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="Jump to">
+          <h2>Jump to</h2>
+          <ol>
+            <li><a href="#short-answer">ProForm 680 LT Not Working? The Short Answer</a></li>
+            <li><a href="#which-model">Which 680 LT Do You Have? Model Numbers and What the Manual Says</a></li>
+            <li><a href="#wont-turn-on">ProForm 680 LT Will Not Turn On</a></li>
+            <li><a href="#shuts-off">680 LT Turns Off During a Workout</a></li>
+            <li><a href="#display">680 LT Display Problems: Demo Mode, Units and Wrong Speed</a></li>
+            <li><a href="#belt">680 LT Belt Slows, Slips or Runs Off-Centre</a></li>
+            <li><a href="#incline">680 LT Incline Not Working, Stuck or Wrong</a></li>
+            <li><a href="#console-extras">Pulse Sensor, Fan, iFit Card and Speaker Problems</a></li>
+            <li><a href="#folding">680 LT Will Not Fold, Latch or Lower</a></li>
+            <li><a href="#parts">680 LT Parts: Key Numbers, Belt Prices and How to Order</a></li>
+            <li><a href="#when-to-call">When to Stop and Get Help, and Whether a 680 LT Is Worth Fixing</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>ProForm 680 LT Not Working? The Short Answer</h2>
+<p>
+            <strong>Plug the 680 LT into a single-outlet surge suppressor on a grounded, non-GFCI outlet, push
+            the key into the console, and check the reset/off circuit breaker on the frame next to the power
+            cord: if it sticks out, wait five minutes and press it back in.</strong> That is the manual&rsquo;s
+            whole answer to &ldquo;the power does not turn on&rdquo;, and it fixes more dead 680 LTs than any
+            part. For anything else, match your symptom in the table below. This page goes deep on one model;
+            for every ProForm, old and new, start with our main guide to <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">proform treadmill troubleshooting</a>.
+          </p>
+          <ul>
+            <li><strong>Dead:</strong> GFCI outlet, no surge suppressor, key not in, breaker tripped.</li>
+            <li><strong>Cuts out mid-workout:</strong> breaker, then unplug for five minutes, then reseat the key.</li>
+            <li><strong>Display lit with the key out:</strong> demo mode. Hold Stop for a few seconds, or switch it off in information mode.</li>
+            <li><strong>Speed reading wrong:</strong> the reed switch should sit about 1/8 inch from the magnet on the drive pulley.</li>
+            <li><strong>Incline wrong:</strong> press an Incline button, pull the key while it moves, reinsert it after a few seconds.</li>
+            <li><strong>Belt slows, slips or drifts:</strong> quarter turns on both idler roller bolts for tension, half turns on the left bolt for centring.</li>
+          </ul>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Symptom on a 680 LT</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Most likely cause</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Fix from the manual</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing lights up</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GFCI outlet, key, tripped breaker</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Suppressor into a grounded non-GFCI outlet; key in; breaker in after 5 minutes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Switches off during a workout</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Breaker trip or power glitch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reset breaker; unplug 5 minutes; reseat key; then call service</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Displays stay lit after the key is removed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Demo (store display) mode</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hold Stop a few seconds; or information mode, press Speed decrease until the &ldquo;d&rdquo; goes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console displays not working properly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed sensor (reed switch) out of position</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drop the belly pan screws, remove the motor hood, set the reed switch gap to about 1/8 inch</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Distance in kilometres</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Units set to &ldquo;M&rdquo;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hold Stop while inserting the key; press Speed increase</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline stuck or wrong</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lost calibration</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Key-pull recalibration: rises to maximum, returns to minimum</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt slows when you step on</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No suppressor, or belt over-tight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Both idler bolts counterclockwise 1/4 turn</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt slips</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt too loose</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Both idler bolts clockwise 1/4 turn, to a 2 to 3 inch edge lift</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt drifts left or right</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Idler roller out of square</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Left idler bolt 1/2 turn (clockwise if it drifts left)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            If you own a different button-console ProForm from the same era, our guide to <a href="/old-proform-treadmill-problems/" class="text-[#0F62FE] font-medium">old ProForm treadmill problems</a> compares
+            several of those manuals side by side, and the <a href="/proform-xp-550-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm XP 550 troubleshooting</a> page covers a close cousin. Stop using the treadmill and get help if it smells hot, the breaker trips
+            the moment the belt starts, or the belt does not slow to a stop when you pull the key.
+          </p>
+        </div>
+
+        <div id="which-model" class="scroll-mt-24">
+          <h2>Which 680 LT Do You Have? Model Numbers and What the Manual Says</h2>
+<p>
+            &ldquo;680 LT&rdquo; is the name on the console. The manual, the part list and any parts seller work
+            from the model number printed on the serial number decal, and the manual&rsquo;s cover has a space
+            to write the serial number down. The manual we read is for <strong>model PFTL96008.0</strong>.
+            Replacement walking belts on Amazon are listed for the 680 LT under PFTL960080, PFTL960081,
+            PFTL960082 and PFTL960083, which tells you several production revisions exist. Check that the
+            number on your decal matches the manual before trusting a drawing or a part key number.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the 680 LT manual states</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Figure</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why it matters when troubleshooting</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maximum user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb (136 kg)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heavier use loads the motor and belt and can trip the breaker</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nominal 120 V, grounded circuit rated 15 A or more, not GFCI</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wrong outlet is the commonest &ldquo;dead treadmill&rdquo; cause</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Surge suppressor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Single outlet, UL 1449 TVSS, 400 V or less, 450 J minimum, 120 V AC 15 A, monitoring light</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Without one the manual warns the belt can slow, speed up or stop unexpectedly</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Clearance</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 8 ft (2.4 m) behind, 2 ft (0.6 m) each side</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Blocked air openings and cramped placement add heat</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed buttons</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.1 mph per press, 0.5 mph steps when held; starts at 1 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lets you check whether a speed complaint is the console or the drive</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline buttons</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5% per press, plus numbered Quick Incline keys</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The treadmill can take a moment to reach a setting; that is normal</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 presets (4 weight loss, 4 aerobic, 4 endurance, 4 performance) plus iFit cards</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Programs change speed and incline on their own each minute</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lift to fold or move</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">You must be able to lift 45 lb (20 kg)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding a raised deck is a damage risk the manual names</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty printed in the manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frame lifetime; drive motor 25 years; parts and labour 1 year; original purchaser only</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Any surviving cover is for the original owner and needs ICON preauthorisation</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Source: ProForm 680 LT user&rsquo;s manual, model PFTL96008.0, ManualsLib, read 18 December 2026.
+            The pages we read do not give a top speed, a maximum incline percentage or a motor horsepower, so we
+            do not quote any. Each preset and iFit workout flashes its own maximum speed and incline when you
+            select it, which is the closest the manual comes.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How the manual is laid out</h3>
+          <p>
+            The manual runs to 32 pages: precautions from page 3, &ldquo;Before You Begin&rdquo; on page 5 (with a
+            labelled drawing of the idler roller adjustment bolts, the reset/off circuit breaker, the key and
+            clip, and the platform cushions), assembly from page 6, operation from page 13, folding on pages 20
+            and 21, troubleshooting on pages 22 to 24, the part list from page 26, the exploded drawing from page
+            28, and ordering parts and the warranty on page 32. If you are searching for it yourself, use the
+            model number rather than &ldquo;680 LT&rdquo;, because ProForm reused similar names over the years.
+          </p>
+        </div>
+
+        <div id="wont-turn-on" class="scroll-mt-24">
+          <h2>ProForm 680 LT Will Not Turn On</h2>
+<p>
+            The manual gives three checks for &ldquo;the power does not turn on&rdquo;. Work through them in
+            order; the first is both the most common cause and free to fix.
+          </p>
+          <ol>
+            <li><strong>The outlet and surge suppressor.</strong> The power cord goes into a single-outlet surge
+            suppressor that meets the page 13 specification, and the suppressor goes into a properly grounded
+            outlet. The manual says the treadmill is not compatible with GFCI-equipped outlets, tells you not to
+            use an extension cord, and asks for a circuit rated for 15 amps or more that no other appliance
+            shares. Garages, basements and bathrooms are often GFCI-protected, which is why a 680 LT that ran
+            fine in one room can be dead in another. Our guide to a <a href="/treadmill-gfci-outlet/" class="text-[#0F62FE] font-medium">treadmill on a GFCI outlet</a> explains the clash.</li>
+            <li><strong>The key.</strong> Insert the key into the console after the power cord is plugged in.
+            The key is the safety feature: with it out, the 680 LT will not run. If yours is lost, see our page
+            on a <a href="/lost-treadmill-safety-key/" class="text-[#0F62FE] font-medium">lost treadmill safety key</a>.</li>
+            <li><strong>The reset/off circuit breaker.</strong> It sits on the frame near the power cord. If the
+            switch sticks out, it has tripped. The manual says to wait five minutes, then press it back in.</li>
+          </ol>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The reset/off breaker has an off position too</h3>
+          <p>
+            The 680 LT&rsquo;s breaker doubles as its power switch. The manual&rsquo;s shutdown routine ends with
+            switching the reset/off circuit breaker to &ldquo;off&rdquo; and unplugging the cord, because leaving
+            it energised can wear the electrical parts early. So a treadmill that &ldquo;suddenly&rdquo; will not
+            start is often one whose breaker was simply left in the off position by the last person to use it.
+            Before you start, check it is set to <em>reset</em>.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Bring a cold treadmill up to room temperature</h3>
+          <p>
+            The first line of the manual&rsquo;s &ldquo;How to Turn On the Power&rdquo; section says that if the
+            treadmill has been exposed to cold temperatures, you should let it warm to room temperature before
+            switching on, to avoid damaging the console displays or other electrical parts. That matters for a
+            680 LT stored folded in an unheated room over winter. The manual separately says to keep the
+            treadmill indoors and out of garages and covered patios.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The surge suppressor the manual asks for</h3>
+          <p>
+            The 680 LT manual is unusually specific: a single-outlet suppressor listed under UL 1449 as a
+            transient voltage surge suppressor, a suppressed voltage rating of 400 volts or less, at least 450
+            joules, a 120-volt AC 15-amp rating and a monitoring light that shows whether it is still working.
+            It gives ProForm part number 146148 for one. A multi-outlet power strip is not the same thing. Our <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium">treadmill surge protector</a> guide covers what to
+            look for. If all three checks pass and the console still stays dark, our wider guide to a <a href="/proform-treadmill-wont-turn-on/" class="text-[#0F62FE] font-medium">ProForm treadmill that won&rsquo;t turn on</a> covers the next steps.
+          </p>
+        </div>
+
+        <div id="shuts-off" class="scroll-mt-24">
+          <h2>680 LT Turns Off During a Workout</h2>
+<p>
+            For &ldquo;the power turns off during use&rdquo;, the manual lists four steps. They are cheap, so do
+            all of them before assuming a failed part:
+          </p>
+          <ol>
+            <li>Check the reset/off circuit breaker. If it has tripped, wait five minutes and press it back in.</li>
+            <li>Make sure the power cord is plugged in. If it is, unplug it, wait five minutes, and plug it back in.</li>
+            <li>Remove the key from the console and reinsert it.</li>
+            <li>If the treadmill still will not run, the manual sends you to the customer service number on its
+            front cover.</li>
+          </ol>
+          <p>
+            Two things on this list deserve a closer look. First, the key: the clip on the key attaches to your
+            waistband, and the manual has you take a few careful steps backward to test that the key pulls out
+            when you drift too far back. If the clip sits loose, a normal stride can tug the key partly out and
+            stop the belt, which looks exactly like a power cut. Reposition the clip rather than fixing a
+            fault that is not there.
+          </p>
+          <p>
+            Second, a breaker that trips is protecting something. The manual&rsquo;s own advice on a belt that
+            slows when walked on is to make sure it is not over-tightened (see the belt section below), and an
+            over-tight or worn belt dragging on the platform makes the motor work harder. A breaker that trips
+            repeatedly, especially at higher speeds or with a heavier user, points at that load. Our guide to a <a href="/treadmill-trips-breaker/" class="text-[#0F62FE] font-medium">treadmill that trips the breaker</a> goes through the
+            likely causes, and the <a href="/proform-treadmill-stops-after-a-few-minutes/" class="text-[#0F62FE] font-medium">ProForm treadmill that stops after a few minutes</a> page covers the timing pattern.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Shutting it down the way the manual intends</h3>
+          <p>
+            The manual&rsquo;s finish routine is: step onto the foot rails, press Stop, set the incline to the
+            lowest setting, remove the key and store it, switch the reset/off breaker to off, and unplug the cord.
+            Doing this every time also gives you a known starting state next time something goes wrong: if the
+            breaker was off, you know why it would not start.
+          </p>
+        </div>
+
+        <div id="display" class="scroll-mt-24">
+          <h2>680 LT Display Problems: Demo Mode, Units and Wrong Speed</h2>
+<p>
+            Three of the 680 LT&rsquo;s &ldquo;display faults&rdquo; are settings, not failures. The manual puts
+            them all in the <strong>information mode</strong>, which you open by holding down Stop, inserting the
+            key, and then releasing Stop. Remove the key to leave it.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">In information mode</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where it shows</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Button that changes it</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hours of use</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Upper left of the lower display</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Read only</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Odometer (miles or km the belt has moved)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lower right</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Read only</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Units: &ldquo;E&rdquo; miles, &ldquo;M&rdquo; kilometres</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Upper right corner</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed increase</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Volume level</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lower left corner</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline increase</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Demo mode on (&ldquo;d&rdquo; showing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Upper display</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed decrease</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFit trainer audio: &ldquo;P&rdquo; for detailed instructions</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Upper display</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline decrease</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Displays stay lit after the key is removed</h3>
+          <p>
+            This is demo mode, meant for store displays. With it on, the console works normally while the cord is
+            plugged in, the breaker is in reset and the key is in; with the key out, the displays stay lit but the
+            buttons do nothing. The manual&rsquo;s fix is to hold Stop for a few seconds. If the displays still
+            stay lit, open information mode and press Speed decrease until the &ldquo;d&rdquo; disappears. A
+            second-hand 680 LT that came from a shop floor is a likely candidate.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Distance or speed in the wrong units</h3>
+          <p>
+            If distance looks too high or speed reads in km/h, the units are set to &ldquo;M&rdquo;. Open
+            information mode and press Speed increase until &ldquo;E&rdquo; shows. The hours and odometer readings
+            on the same screen are also a quick way to judge how hard a used 680 LT has worked before you buy
+            parts for it.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Console displays do not work properly or speed reads wrong</h3>
+          <p>
+            For a console that does not function properly, the manual sends you to the speed sensor. Its steps,
+            in order:
+          </p>
+          <ol>
+            <li>Remove the key and unplug the power cord.</li>
+            <li>With a helper, carefully tip the uprights (key numbers 77 and 79) down. If there are up to three
+            #8 x 2&Prime; screws (24) in the bottom of the belly pan (70), remove them; this needs a Phillips
+            screwdriver at least 5 inches (13 cm) long. Raise the uprights again.</li>
+            <li>Remove the three #8 x 3/4&Prime; screws and carefully pivot the motor hood (63) off.</li>
+            <li>Turn the drive pulley (47) until the magnet (48) on its left side lines up with the reed switch (68).</li>
+            <li>Make sure the gap between the magnet and the reed switch is about 1/8 inch (3 mm). If it is not,
+            loosen the screw holding the reed switch, move the switch, and retighten.</li>
+            <li>Refit the hood, plug in, and run the treadmill for a few minutes to check the speed reading.</li>
+          </ol>
+          <p>
+            The reed switch counts each pass of the magnet, and the console turns that count into speed and
+            distance. A switch knocked out of position by vacuuming, a loose screw or a past repair gives a zero,
+            jumpy or wrong reading. Our page on the <a href="/treadmill-speed-sensor/" class="text-[#0F62FE] font-medium">treadmill speed sensor</a> explains how it works, and <a href="/proform-treadmill-display-not-working/" class="text-[#0F62FE] font-medium">ProForm treadmill display not working</a> covers newer consoles.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Resetting the displays between workouts</h3>
+          <p>
+            The manual&rsquo;s way to clear the time, distance and calorie readings is simple: press Stop, remove
+            the key, then reinsert it. You do not need to unplug the treadmill to start a fresh workout.
+          </p>
+        </div>
+
+        <div id="belt" class="scroll-mt-24">
+          <h2>680 LT Belt Slows, Slips or Runs Off-Centre</h2>
+<p>
+            The 680 LT adjusts its walking belt at the rear idler roller (key 61), using two idler roller bolts
+            (key 19) and the hex key supplied with the treadmill. The manual gives three separate problems, and
+            the fixes go in different directions, so identify which you have first. For every adjustment: remove
+            the key and unplug the power cord before you put a tool on a bolt.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt problem</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Which bolt</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Direction and amount</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Stop when</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Slows when you walk on it</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Both idler bolts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Counterclockwise 1/4 turn (only if over-tight)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Each edge lifts 2 to 3 in (5 to 7 cm)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Slips under your feet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Both idler bolts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Clockwise 1/4 turn</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Each edge lifts 2 to 3 in (5 to 7 cm)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drifted to the left</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Left idler bolt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Clockwise 1/2 turn</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt runs centred</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drifted to the right</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Left idler bolt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Counterclockwise 1/2 turn</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt runs centred</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Belt slows when you step on it</h3>
+          <p>
+            The manual&rsquo;s first check is electrical, not mechanical: use only a single-outlet surge suppressor
+            that meets the page 13 specification. Then, if the belt is over-tightened, unplug the cord and turn
+            both idler roller bolts counterclockwise a quarter turn. The belt is correctly tensioned when you can
+            lift each edge 2 to 3 inches (5 to 7 cm) off the walking platform. Keep it centred as you go, and
+            repeat until it is right. If it still slows, the manual sends you to customer service.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Belt slips</h3>
+          <ol>
+            <li>Remove the key and unplug the power cord.</li>
+            <li>Turn both idler roller bolts clockwise a quarter turn each, by the same amount.</li>
+            <li>Check the tension: you should be able to lift each edge 2 to 3 inches off the platform.</li>
+            <li>Keep the belt centred while you adjust.</li>
+            <li>Plug in, insert the key, and carefully walk on the treadmill for a few minutes.</li>
+            <li>Repeat until the belt is properly tightened.</li>
+          </ol>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Belt is off-centre</h3>
+          <ol>
+            <li>Remove the key and unplug the power cord.</li>
+            <li>If the belt has moved to the left, turn the left idler roller bolt clockwise half a turn; if it has
+            moved to the right, turn it counterclockwise half a turn. Be careful not to over-tighten the belt.</li>
+            <li>Plug in, insert the key, and run the treadmill for a few minutes.</li>
+            <li>Repeat until the belt is centred.</li>
+          </ol>
+          <p>
+            The manual also tells you to check the belt&rsquo;s alignment the first time you use the treadmill,
+            so a belt that drifts on a newly moved or newly bought 680 LT is normal set-up, not a fault. Our
+            general guide on <a href="/how-to-center-treadmill-belt/" class="text-[#0F62FE] font-medium">how to center a treadmill belt</a> has more on reading the drift, and <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium">treadmill belt slipping</a> covers the other causes, such as a slipping motor belt.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Do not lubricate the 680 LT belt</h3>
+          <p>
+            The manual says the walking belt is pre-lubricated and that you should not apply silicone spray or
+            other substances to the belt or walking platform, because they deteriorate the belt and cause
+            excessive wear. That conflicts with general treadmill advice, and with some aftermarket belts that
+            ship with a sachet of lube, so follow the manual for this model. If an old belt still slips at the
+            correct 2 to 3 inch lift, it is more likely worn out than dry; see <a href="/how-to-replace-treadmill-belt/" class="text-[#0F62FE] font-medium">how to replace a treadmill belt</a>.
+          </p>
+        </div>
+
+        <div id="incline" class="scroll-mt-24">
+          <h2>680 LT Incline Not Working, Stuck or Wrong</h2>
+<p>
+            The manual&rsquo;s problem is worded &ldquo;the incline of the treadmill does not change
+            correctly&rdquo;, and it has a single fix, a recalibration you trigger with the key:
+          </p>
+          <ol>
+            <li>With the key in the console, press one of the Incline buttons.</li>
+            <li>While the incline is changing, remove the key.</li>
+            <li>After a few seconds, reinsert the key.</li>
+            <li>The treadmill automatically rises to the maximum incline and then returns to the minimum, which
+            recalibrates the incline system.</li>
+          </ol>
+          <p>
+            Keep everyone, including pets, off and away from the deck while it travels the full range. If the
+            incline will not move at all during the recalibration, stops partway, or makes a grinding noise,
+            stop: the manual has no further step for that, and it points to the incline drive itself, the lift
+            motor (key 81). Our <a href="/proform-incline-not-working/" class="text-[#0F62FE] font-medium">ProForm incline not working</a> guide covers what to check next, and <a href="/treadmill-calibration/" class="text-[#0F62FE] font-medium">treadmill calibration</a> explains why calibration drifts.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Normal incline behaviour that looks like a fault</h3>
+          <ul>
+            <li><strong>Slow response:</strong> each Incline button press moves 0.5%, and the manual says the
+            treadmill may take a moment to reach a Quick Incline setting.</li>
+            <li><strong>Incline changes on its own:</strong> in a preset or iFit card workout, every one-minute
+            segment has its own speed and incline. You can override a setting, but the treadmill returns to the
+            program at the next segment. A tone sounds at the end of each segment.</li>
+            <li><strong>Incline flashes at the start:</strong> selecting a workout flashes its maximum speed and
+            maximum incline for a few seconds. That is information, not an error.</li>
+          </ul>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Always fold at the lowest incline</h3>
+          <p>
+            Both the finish routine and the folding instructions say to lower the incline to its lowest setting
+            before folding, because folding with the incline raised can damage the treadmill. Many &ldquo;incline
+            stopped working&rdquo; stories on folding treadmills start with a fold at a raised setting.
+          </p>
+        </div>
+
+        <div id="console-extras" class="scroll-mt-24">
+          <h2>Pulse Sensor, Fan, iFit Card and Speaker Problems</h2>
+<p>
+            The 680 LT&rsquo;s extras are simple, and the manual&rsquo;s operating pages answer most complaints
+            about them.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Feature</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Complaint</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the manual says</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handgrip pulse sensor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No reading, or it jumps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Peel the clear plastic off the metal contacts, use clean hands, stand on the foot rails, hold both contacts still for at least 15 seconds</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fan</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Will not go to auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Auto can only be selected while the belt is moving</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fan</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Turns itself off</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">With the belt stopped, the fan switches off after a few minutes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFit card</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Card not recognised</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Insert metal contacts face down; the iFit logo lights when it is seated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFit card</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Trainer says too little or too much</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Information mode, Incline decrease toggles the &ldquo;P&rdquo; detailed-instruction setting</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speakers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No sound from a music player</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Audio wire fully into the jack by the iFit slot and the player; adjust volume on the player</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speakers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">CD player skips</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Put the player on the floor or a flat surface, not on the console</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The manual also tells you to take iFit cards out of the slot when you are not using them. And it is
+            clear that the pulse sensor is not a medical device: movement and other factors affect its accuracy,
+            so treat it as an exercise aid for general trends. If you need an accurate heart rate for a health
+            reason, talk to your doctor about what to use.
+          </p>
+          <p>
+            Note that the 680 LT&rsquo;s iFit support is the old card system, not the app. The <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFit treadmill troubleshooting</a> guide is for
+            the touchscreen, Wi-Fi models and will not apply here.
+          </p>
+        </div>
+
+        <div id="folding" class="scroll-mt-24">
+          <h2>680 LT Will Not Fold, Latch or Lower</h2>
+<p>
+            The 680 LT locks in its storage position with a latch knob (key 51). The manual says you must be able
+            to safely lift 45 lb (20 kg) to raise, lower or move it.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Folding up</h3>
+          <ol>
+            <li>Lower the incline to its lowest position, remove the key and unplug the cord.</li>
+            <li>Hold the metal frame firmly where the manual&rsquo;s drawing shows, never the plastic foot rails.
+            Bend your legs, keep your back straight, and raise the frame about halfway to vertical.</li>
+            <li>Keep raising it until the latch knob locks into the storage position, and check that it is fully
+            locked.</li>
+          </ol>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Lowering for use</h3>
+          <ol>
+            <li>Hold the upper end with your right hand, pull the latch knob to the left and keep holding it. You
+            may need to push the frame forward slightly to release the latch.</li>
+            <li>Pivot the frame down, then let go of the knob.</li>
+            <li>Hold the metal frame with both hands and lower it to the floor, bending your legs. Do not grip only
+            the foot rails or drop the frame.</li>
+          </ol>
+          <p>
+            A latch that will not release is usually under load: the &ldquo;push the frame forward&rdquo; step
+            takes the weight off it. To move the folded treadmill, hold a handrail, put a foot against a wheel,
+            tilt it back until it rolls, and avoid uneven floors. The manual also says not to leave it folded in
+            temperatures above 85&deg;F (30&deg;C), to keep it out of direct sunlight and to put a mat under it.
+          </p>
+        </div>
+
+        <div id="parts" class="scroll-mt-24">
+          <h2>680 LT Parts: Key Numbers, Belt Prices and How to Order</h2>
+<p>
+            The manual&rsquo;s part list identifies each part by a <strong>key number</strong>, which matches the
+            exploded drawing. ICON&rsquo;s parts process asks for the model number, serial number, product name,
+            and the key number and description of each part you need. These are the key numbers for the parts
+            most often involved in the faults above (part list, model PFTL96008.0):
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Part</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Key no.</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Linked fault</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">42</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Slipping at correct tension, worn or frayed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking platform</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drag, belt slowing under load</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Platform cushion (2)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Deck noise or harsh feel</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drive roller/pulley</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Carries the speed magnet</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Magnet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">48</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed reading</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reed switch (clamp is 69)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">68</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed reading, display problems</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Idler roller</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">61</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt tension and tracking</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Idler roller bolt (2)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">19</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt tension and tracking</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drive motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">67</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt will not move, breaker trips</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drive motor belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">66</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor runs, walking belt hesitates</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Controller</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">74</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No drive, erratic speed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lift motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">81</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline will not move</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reset/off circuit breaker</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">71</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No power, will not reset</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power cord</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">73</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No power, damaged cord</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console (base is 96)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">97</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dead or faulty buttons</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor hood</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">63</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Removed for reed switch access</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belly pan</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">70</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Screws removed for display fix</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Latch knob</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Will not lock or release</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Replacement walking belt prices on Amazon</h3>
+          <p>
+            The walking belt is the one 680 LT part with several aftermarket listings that name the model. Prices
+            from Amazon on 18 December 2026:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Listing</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Models named in the listing</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price (Amazon, 18 Dec 2026)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TreadLife Fitness walking belt, part no. 262854</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL960080, PFTL960082, PFTL960083</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$109.95</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">FitnessPartsLLC walking belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL960081</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$129.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingBeltsLLC 1-ply sand blast walking belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PFTL960082</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$139.99</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Match the PFTL number in the listing to your decal, and note that these are third-party belts, not
+            ICON originals. We did not find model-specific listings for the motor, controller or lift motor that
+            we could confirm, so we give no prices for them. For typical costs, see <a href="/treadmill-belt-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill belt replacement cost</a> and <a href="/treadmill-motor-control-board/" class="text-[#0F62FE] font-medium">treadmill motor control board</a>.
+          </p>
+        </div>
+
+        <div id="when-to-call" class="scroll-mt-24">
+          <h2>When to Stop and Get Help, and Whether a 680 LT Is Worth Fixing</h2>
+<p>
+            The manual ends several of its troubleshooting entries with &ldquo;see the front cover of this
+            manual&rdquo;, which is where its customer care details are printed. On our copy the cover lists a
+            toll-free number, 1-888-533-1333, and the website www.proformservice.com, and says not to contact the
+            store. That is the number printed in an older manual; ProForm&rsquo;s support arrangements may have
+            changed since, so check the current details on ProForm&rsquo;s own website before you rely on it.
+            Have the model number, serial number and the key numbers of any parts ready.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Stop and do not keep resetting it if</h3>
+          <ul>
+            <li>The breaker trips the instant the belt starts, every time.</li>
+            <li>You smell hot electrics or see scorching near the motor hood.</li>
+            <li>The belt does not slow to a stop when the key is pulled.</li>
+            <li>The power cord or plug is damaged. The manual says not to operate the treadmill if either is
+            damaged or if it is not working properly.</li>
+            <li>The motor hums but the belt does not move; see <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">ProForm treadmill humming but won&rsquo;t move</a> and <a href="/how-to-tell-if-treadmill-motor-is-bad/" class="text-[#0F62FE] font-medium">how to tell if a treadmill motor is bad</a>.</li>
+          </ul>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The warranty</h3>
+          <p>
+            The manual&rsquo;s limited warranty covers the frame for life, the drive motor for 25 years and parts
+            and labour for one year from purchase, for the original purchaser only. Repairs must be preauthorised
+            by ICON, the owner pays freight, and parts and in-home service carry handling and trip charges.
+            Commercial or rental use, store display models and repairs by non-authorised service centres are
+            excluded. If you bought your 680 LT second-hand, assume none of it applies to you.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Is it worth fixing?</h3>
+          <p>
+            Most of the faults on this page cost nothing: an outlet, a key, a breaker, a recalibration, a few
+            quarter turns. A worn walking belt is a known cost (see the prices above). A failed controller, drive
+            motor or lift motor on a treadmill this old is a bigger decision, and parts for older ICON models can
+            be hard to source. Our <a href="/proform-treadmill-repair/" class="text-[#0F62FE] font-medium">ProForm treadmill repair</a> guide covers service routes, and <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">how to reset a ProForm treadmill</a> walks through a full reset before you spend anything.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>4 Mistakes Fixing a ProForm 680 LT</h2>
+          <p>The 680 LT is simple to troubleshoot. These four mistakes make it harder or cause new damage.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Plugging it into a GFCI outlet, power strip or extension cord</h3>
+              <p>The manual says the 680 LT is not compatible with GFCI outlets and asks for a single-outlet UL 1449 surge suppressor on a grounded 15-amp circuit, with no extension cord. Get that right before blaming the controller.</p>
+            </li>
+            <li>
+              <h3>Leaving the breaker on off and calling it dead</h3>
+              <p>The reset/off breaker is also the power switch, and the manual tells you to set it to off after every workout. Check it is in reset before you start pulling covers off.</p>
+            </li>
+            <li>
+              <h3>Cranking the belt tight to stop slipping</h3>
+              <p>The manual answers "belt slows when walked on" by loosening an over-tight belt. Work in quarter turns on both bolts and stop at a 2 to 3 inch lift; an over-tight belt loads the motor and can trip the breaker.</p>
+            </li>
+            <li>
+              <h3>Folding it with the incline raised</h3>
+              <p>The manual warns that folding with the incline above its lowest setting can damage the treadmill. Lower the incline, pull the key and unplug before you fold, every time.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The fix, in short</h2>
+          <p>
+            <strong class="text-white">Most ProForm 680 LT faults are fixed with the manual&rsquo;s own steps: the
+            right outlet and surge suppressor, the key in the console, and the reset/off breaker pressed in after
+            five minutes.</strong> A console that stays lit with dead buttons is demo mode, wrong speed readings
+            usually mean the reed switch has moved from its 1/8 inch gap, and an incline that misbehaves needs the
+            key-pull recalibration.
+          </p>
+          <p>
+            For the belt, work in quarter turns on both idler roller bolts to a 2 to 3 inch lift, centre it with
+            half turns on the left bolt, and never add silicone. Always fold at the lowest incline. Past those
+            steps, the manual says call service; our <a href="/proform-treadmill-troubleshooting/" class="text-[#5AA9FF] font-bold no-underline">ProForm troubleshooting guide</a> and <a href="/proform-treadmill-repair/" class="text-[#5AA9FF] font-bold no-underline">ProForm repair guide</a> cover the next steps.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/proform-treadmill-troubleshooting/">ProForm Treadmill Troubleshooting</a></li>
+            <li><a href="/old-proform-treadmill-problems/">Old ProForm Treadmill Problems</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>How do I troubleshoot a ProForm 680 LT treadmill?</h3></summary>
+            <p class="faq-a">
+              Start with power: plug it into a single-outlet surge suppressor on a grounded, non-GFCI outlet, insert the key, and if the reset/off breaker by the power cord sticks out, wait five minutes and press it in. Then match the symptom: demo mode for a console that stays lit, the reed switch gap for wrong readings, the idler roller bolts for the belt, and the key-pull recalibration for the incline.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Where is the reset button on a ProForm 680 LT?</h3></summary>
+            <p class="faq-a">
+              It is the reset/off circuit breaker on the frame near where the power cord enters. If it sticks out, it has tripped; the manual says wait five minutes and press it back in. It also has an off position, which the manual's shutdown routine uses, so make sure it is set to reset before you start.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How do I recalibrate the incline on a ProForm 680 LT?</h3></summary>
+            <p class="faq-a">
+              With the key in the console, press an Incline button, remove the key while the incline is moving, and reinsert it after a few seconds. The treadmill rises to its maximum incline and returns to the minimum, which recalibrates the incline system. Keep everyone off the deck while it runs.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Why does my ProForm 680 LT display stay on when the key is out?</h3></summary>
+            <p class="faq-a">
+              It is in demo mode, a store-display setting in which the displays stay lit but the buttons do not work with the key removed. Hold Stop for a few seconds. If it stays lit, hold Stop while inserting the key to open information mode, press Speed decrease until the "d" disappears, then remove the key.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How tight should the belt be on a ProForm 680 LT?</h3></summary>
+            <p class="faq-a">
+              The manual says you should be able to lift each edge of the walking belt 2 to 3 inches (5 to 7 cm) off the walking platform. Adjust both idler roller bolts by the same quarter turn, with the key out and the cord unplugged, and test between turns.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Should I lubricate my ProForm 680 LT treadmill belt?</h3></summary>
+            <p class="faq-a">
+              No. The 680 LT manual says the belt is pre-lubricated and not to apply silicone spray or any other substance to the belt or platform, because they deteriorate the belt and cause excessive wear. If the belt still slips at the correct tension, it is probably worn.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the weight limit on a ProForm 680 LT?</h3></summary>
+            <p class="faq-a">
+              The manual says only people weighing 300 lb (136 kg) or less should use the treadmill, and only one person at a time.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Fault Diagnosis">
+          <h2 class="section-title">More in Fault Diagnosis</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/problems/" class="btn-ghost">See all Fault Diagnosis</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related ProForm Fault Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/proform-treadmill-troubleshooting/" class="card">
+            <div class="c-kicker">Parent guide</div>
+            <div class="c-title">ProForm Treadmill Troubleshooting</div>
+            <p class="c-blurb">Every ProForm, old and new: power, belt, incline and iFIT fixes.</p>
+          </a>
+          <a href="/old-proform-treadmill-problems/" class="card">
+            <div class="c-kicker">Older models</div>
+            <div class="c-title">Old ProForm Treadmill Problems</div>
+            <p class="c-blurb">Button-console ProForm manuals compared, model by model.</p>
+          </a>
+          <a href="/proform-xp-550-treadmill-troubleshooting/" class="card">
+            <div class="c-kicker">Close cousin</div>
+            <div class="c-title">ProForm XP 550 Troubleshooting</div>
+            <p class="c-blurb">The same-era XP 550s and XP 550e, fixed from their manuals.</p>
+          </a>
+          <a href="/how-to-reset-proform-treadmill/" class="card">
+            <div class="c-kicker">Reset</div>
+            <div class="c-title">How to Reset a ProForm Treadmill</div>
+            <p class="c-blurb">The breaker, the key and a clean power cycle, in order.</p>
+          </a>
+          <a href="/proform-incline-not-working/" class="card">
+            <div class="c-kicker">Incline</div>
+            <div class="c-title">ProForm Incline Not Working</div>
+            <p class="c-blurb">Calibration and what to check when the incline will not move.</p>
+          </a>
+          <a href="/proform-treadmill-repair/" class="card">
+            <div class="c-kicker">Repair</div>
+            <div class="c-title">ProForm Treadmill Repair</div>
+            <p class="c-blurb">Service routes, parts and what to have ready before you call.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
