@@ -74,6 +74,7 @@ export default {
       html: `          <p>
             Search for "walking machine" and you will see the phrase used in at least four
             different ways. None of them is wrong; they just describe different equipment.
+           If you are choosing by the room it has to fit, our guide to the <a href="/best-walking-treadmills-for-home/">best walking treadmills for home</a> sorts six folding and compact machines by room size and by walker.
           </p>
           <p>
             <strong>1. A treadmill used for walking.</strong> This is the commonest meaning. Many

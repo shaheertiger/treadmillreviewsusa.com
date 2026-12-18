@@ -62,6 +62,7 @@ export default {
             Seven folding treadmills with a motorized incline of at least 10%, each chosen because it is the
             best answer to a different question. Every price is the one Amazon showed on 1 December 2026,
             the day after Cyber Monday.
+           If your machine needs to climb as well as fit the room, our guide to the <a href="/best-incline-treadmills-for-home/" class="text-[#0F62FE] font-medium">best incline treadmills for home</a> works out the ceiling height and floor space for six picks.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

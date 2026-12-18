@@ -135,6 +135,7 @@ export default {
       html: `          <p>
             The phrase covers three different pieces of kit, and it helps to separate them before
             comparing anything.
+           For every exercise the kit can do, organised by body part, plus how to do a band leg press, see our guide to <a href="/gymproluxe-exercises/">GymProLuxe exercises</a>.
           </p>
           <ul>
             <li><strong>A resistance band bar.</strong> A short steel or aluminum bar (or a long curved

@@ -63,6 +63,7 @@ export default {
             Each kit below answers a different question: the most resistance, the lowest price for a real bow, the
             most portable full-length bar, the closest match to a belt-and-tube system, or the strongest stated bar
             rating. All prices are the ones Amazon showed on Friday 11 December 2026.
+           For every exercise the kit can do, organised by body part, plus how to do a band leg press, see our guide to <a href="/gymproluxe-exercises/">GymProLuxe exercises</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

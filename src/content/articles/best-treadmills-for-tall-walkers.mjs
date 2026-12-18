@@ -63,6 +63,7 @@ export default {
             price for a long belt, the lowest deck, the widest deck, the most weight capacity, and the only listing that
             names a maximum user height. Every price is the one Amazon or the maker's store showed on Friday
             4 December 2026.
+           If you are choosing by the room it has to fit, our guide to the <a href="/best-walking-treadmills-for-home/">best walking treadmills for home</a> sorts six folding and compact machines by room size and by walker.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

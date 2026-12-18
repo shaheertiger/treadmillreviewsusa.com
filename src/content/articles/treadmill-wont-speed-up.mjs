@@ -88,6 +88,7 @@ export default {
             Two minutes of watching saves an hour of guessing. With the treadmill plugged in and nobody on the belt,
             press start and raise the speed slowly. Watch three things: the number on the display, the belt itself, and
             what happens when you step on.
+           If your belt gets faster without you touching anything, our guide to a <a href="/proform-treadmill-speeds-up-on-its-own/">ProForm treadmill that speeds up on its own</a> sorts the cause by console type.
           </p>
           <ol>
             <li><strong>Does the number on the display keep rising?</strong> If it stops at a round figure, such as

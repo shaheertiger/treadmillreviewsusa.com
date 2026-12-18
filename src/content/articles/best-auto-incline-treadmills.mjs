@@ -67,6 +67,7 @@ export default {
             which climb to 30% or more. If you want incline mainly on a walking pad, the
             <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">walking pads with incline</a>
             roundup compares powered and fixed designs in more depth. The <a href="/yesoul-treadmills/" class="text-[#0F62FE] font-medium">Yesoul T5 series</a> is another route to 30%, with a 60-inch deck from $1,399.99. Our <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus review</a> looks at that machine in full.
+           If your machine needs to climb as well as fit the room, our guide to the <a href="/best-incline-treadmills-for-home/" class="text-[#0F62FE] font-medium">best incline treadmills for home</a> works out the ceiling height and floor space for six picks.
           </p>`,
     },
     {
