@@ -7,7 +7,7 @@ export default {
   slug: 'proform-treadmill-speeds-up-on-its-own',
   title: 'ProForm Treadmill Speeds Up on Its Own: 8 Causes by Console Type',
   description:
-    "A ProForm that speeds up on its own is usually 1 of 8 things: an iFIT class, Smart Adjust, a programme segment, a heart rate workout, an app, or a fault.",
+    "A ProForm that speeds up on its own is usually running 1 of 7 features, from iFIT classes to heart rate programmes. If it surges in manual mode, pull the key.",
   crumbLabel: 'ProForm Treadmill Speeds Up on Its Own',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
@@ -461,10 +461,10 @@ export default {
           </p>
           <h3 class="${h3}">1. The surge suppressor</h3>
           <p>
-            Every ProForm manual we read requires a surge suppressor, and the 540s and PFTL16925.1 manuals give the
-            same specification: single-outlet, UL 1449 listed as a transient voltage surge suppressor (TVSS), a
-            suppressed voltage rating of 400 volts or less, a minimum surge dissipation of 450 joules and a
-            monitoring light. The older 540s manual also says the treadmill &ldquo;is not compatible with
+            Every PFTL-series manual we read requires a surge suppressor, and the 540s and PFTL16925.1 manuals give
+            the same core specification: UL 1449 listed as a transient voltage surge suppressor (TVSS), a suppressed
+            voltage rating of 400 volts or less, a minimum surge dissipation of 450 joules and a monitoring light.
+            The 540s manual adds that it must be a single-outlet suppressor, and that the treadmill &ldquo;is not compatible with
             GFCI-equipped outlets.&rdquo; Because ProForm links a damaged control system to a belt that may
             &ldquo;accelerate&rdquo; unexpectedly, check this first. Our
             <a href="/treadmill-surge-protector/" class="${a}">treadmill surge protector guide</a> explains the
@@ -488,8 +488,8 @@ export default {
             fix for displays that do not work properly is to unplug, remove the motor hood, turn the pulley until the
             magnet lines up with the reed switch, and set the gap to about 1/8 inch, then run the treadmill to check
             for a correct speed reading. A weak or intermittent signal can make the controller add power and then
-            pull it back. Newer manuals say never to remove the motor hood unless an authorised service
-            representative tells you to, so describe the symptom to support first. ProForm-compatible reed switches
+            pull it back. ProForm&rsquo;s manuals, old and new, say never to remove the motor hood unless an
+            authorised service representative tells you to, so describe the symptom to support first. ProForm-compatible reed switches
             on Amazon on 18 December 2026 included:
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
@@ -505,7 +505,7 @@ export default {
               <tr><td class="${td}">Speed RPM Sensor Reed Switch 40&Prime;, NordicTrack/ProForm</td><td class="${td}">157504</td><td class="${td}">$29.76</td></tr>
               <tr><td class="${td}">ICON RPM Speed Sensor Reed Switch, NordicTrack/Weslo/ProForm 400e</td><td class="${td}">183185</td><td class="${td}">$29.99</td></tr>
               <tr><td class="${td}">ICON Reed Switch RPM Speed Sensor, ProForm/NordicTrack</td><td class="${td}">185207</td><td class="${td}">$37.47</td></tr>
-              <tr><td class="${td}">ICON RPM Speed Sensor Reed Switch, ProForm 725EX (PFTL72582)</td><td class="${td}">183185 family; 2-terminal</td><td class="${td}">$45.99</td></tr>
+              <tr><td class="${td}">ICON RPM Speed Sensor Reed Switch, ProForm 725EX (PFTL72582)</td><td class="${td}">Not stated in title</td><td class="${td}">$45.99</td></tr>
             </tbody>
           </table></div>
           <p>
@@ -517,7 +517,7 @@ export default {
           <p>
             If the speed number on the display climbs in manual mode with nothing connected, a key may be
             registering as pressed. ProForm&rsquo;s cleaning instructions say not to spray liquids directly onto the
-            treadmill and to keep liquids away from the console, because sweat and spray can reach the keypad.
+            treadmill and, to avoid damage to the console, to keep liquids away from it.
             Unplug, dry the console, and if it continues, ask support about the Button Test screen on LCD models.
           </p>
           <h3 class="${h3}">5. The motor control board</h3>
@@ -596,7 +596,7 @@ export default {
     },
     {
       q: 'Can a bad surge protector make a ProForm speed up?',
-      a: `ProForm says that without a properly functioning surge suppressor the control system can be damaged, and a damaged control system can make the belt slow, accelerate or stop unexpectedly. Use a single-outlet UL 1449 suppressor rated 400 volts or less with at least 450 joules and a monitoring light.`,
+      a: `ProForm says that without a properly functioning surge suppressor the control system can be damaged, and a damaged control system can make the belt slow, accelerate or stop unexpectedly. The manuals specify a UL 1449 suppressor rated 400 volts or less, with at least 450 joules and a monitoring light.`,
     },
     {
       q: 'How do I stop my ProForm from changing speed?',
@@ -616,7 +616,7 @@ export default {
     },
     {
       title: 'Running on a power strip',
-      body: 'ProForm requires a single-outlet UL 1449 surge suppressor with a working monitoring light, and ties a damaged control system to a belt that may accelerate. A plain power strip does not meet that.',
+      body: 'ProForm requires a UL 1449 surge suppressor with a working monitoring light, and ties a damaged control system to a belt that may accelerate. A plain power strip does not meet that.',
     },
     {
       title: 'Riding out a surge in manual mode',
