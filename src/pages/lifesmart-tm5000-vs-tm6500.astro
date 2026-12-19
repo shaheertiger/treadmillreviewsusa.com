@@ -1,0 +1,827 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "LifeSmart TM5000 vs TM6500 (2026): 16 vs 22-Inch Screen Compared";
+const description =
+  "LifeSmart TM5000 vs TM6500: same 4.0 HP, 14 mph and 20 x 60 in. belt. The TM6500 adds a 22 in. screen and 325 lb; the TM5000 is $1,699 on Amazon.";
+
+const PRODUCTS = [
+  {
+    id: "lifesmart-tm6500",
+    name: "LifeSmart TM6500",
+    brand: "LifeSmart",
+    category: "Big-Screen PowerTouch (Costco Only)",
+    badge: "Bigger Screen, Higher Rating",
+    amazonUrl: "https://www.amazon.com/s?k=folding+treadmill+with+touchscreen&tag=sktiger-20",
+    amazonLabel: "Shop Similar on Amazon",
+    image: null,
+    reviewUrl: null,
+    priceRange: "Check Costco: price could not be read on 19 Dec 2026",
+    priceBounds: null,
+    specs: "22 in. pivoting touchscreen · 4.0 HP brushless · 0.6–14 mph · -3% to 15% (manual) · 20 x 60 in. belt · 325 lb · 30 programs · PowerTouch auto-fold · 1 yr warranty",
+    pros: [
+      "A 22-inch HD touchscreen that pivots, the largest screen in the LifeSmart range we found",
+      "Rated for 325 lb on Costco’s listing, 15 lb more than the TM5000",
+      "The manual describes AirPlay, Miracast and wired USB casting, Wi-Fi workout history and heart-rate control",
+      "Bought through Costco, whose returns policy offsets the one-year warranty",
+    ],
+    cons: [
+      "Costco members only, online only; not sold on Amazon or LifeSmart’s store",
+      "Costco’s listing gives incline as both 10% and 15%; the manual settles it at -3% to 15%",
+      "We could not confirm a Costco price on 19 December 2026",
+      "Heavier at 231 lb, and assembled and folded sizes are not published",
+    ],
+    bottomLine: "The pick for a Costco member who wants the biggest screen and the 325 lb rating, and values Costco’s returns over a long warranty.",
+    description: "The TM6500 is LifeSmart’s Costco-only big-screen PowerTouch treadmill (Costco item 1975952). Costco lists a 22-inch HD pivoting touchscreen with casting, a 4.0 HP quiet brushless motor, a 20 by 60-inch two-ply belt, 30 programs, a 325 lb maximum user weight and a 231 lb machine weight. The TM6500 operating manual gives 0.6 to 14 mph and -3% to 15% incline, AirPlay, Miracast and USB CAST casting, Kinomap over Bluetooth FTMS, Zwift, Wi-Fi workout history and a heart-rate control mode. It carries a one-year limited warranty.",
+  },
+  {
+    id: "lifesmart-tm5000",
+    name: "LifeSmart TM5000",
+    brand: "LifeSmart",
+    category: "Big-Screen PowerTouch (Amazon and LifeSmart)",
+    badge: "Buyable Without a Membership",
+    amazonUrl: "https://www.amazon.com/dp/B0GP7L3Z99?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/4105NgoIU0L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $1,699 (Amazon, 19 Dec 2026)",
+    priceBounds: {"low":1699,"high":1699},
+    specs: "16 in. full-colour TFT screen · 4.0 HP brushless · 0.6–14 mph · 15% incline / -3% decline · 20 x 60 in. belt · 310 lb (LifeSmart store) · PowerTouch auto-fold · 1 yr warranty",
+    pros: [
+      "Sold on Amazon and LifeSmart’s store: no club membership needed",
+      "A clean 15% incline and -3% decline on its listing, with no conflicting figure",
+      "Published size and weight: 76.4 x 34.9 x 59.1 in. and 211.6 lb (LifeSmart store)",
+      "Oversized 40 x 158 mm uprights, aluminium side rails, wireless charging and Bluetooth speakers, per the listing",
+    ],
+    cons: [
+      "A 16-inch screen against the TM6500’s 22 inches, and no pivot is mentioned",
+      "Rated 310 lb on LifeSmart’s store; the Amazon listing does not state a limit",
+      "One-year warranty, and Amazon delivery has been to the curb",
+    ],
+    bottomLine: "The pick if you are not a Costco member, or want published dimensions and a single incline figure; the running hardware matches the TM6500.",
+    description: "The TM5000 is LifeSmart’s top PowerTouch treadmill outside Costco. Its Amazon listing, read on 19 December 2026 at $1,699.00, gives a 4.0 HP brushless motor, 0.6 to 14 mph, a 15% power incline and -3% power decline, a 20 by 60-inch embossed two-ply belt on a full-length cushioned deck, a commercial-grade base frame with 40 by 158 mm uprights and aluminium side rails, a 16-inch full-colour TFT screen with smart-device mirroring, a multi-colour speed dial and LED intensity meter, Bluetooth for Kinomap and Zwift, USB, USB-C and wireless charging, dual fans and Bluetooth speakers, and PowerTouch automatic folding. LifeSmart’s store gave 310 lb, 30 programs, 76.4 by 34.9 by 59.1 inches and 211.6 lb.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Comparisons", item: "https://www.treadmillreviewsusa.com/compare/" },
+        { "@type": "ListItem", position: 3, name: "LifeSmart TM5000 vs TM6500", item: "https://www.treadmillreviewsusa.com/lifesmart-tm5000-vs-tm6500/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is the difference between the LifeSmart TM5000 and TM6500?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The screen, the weight rating and where you buy. The TM6500 has a 22-inch pivoting touchscreen and a 325 lb rating and is sold only on Costco.com; the TM5000 has a 16-inch screen, a 310 lb rating (LifeSmart store) and is sold on Amazon and LifeSmart's store. Motor, speed, incline, belt, folding and warranty are the same on paper.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is the LifeSmart TM6500 better than the TM5000?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It is better equipped on screen and capacity, not on running hardware. Both have a 4.0 HP brushless motor, 0.6 to 14 mph, -3% to 15% incline and a 20 by 60-inch belt. Whether it is the better buy depends on Costco's price on the day against the TM5000's $1,699 on Amazon (19 December 2026).",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is the LifeSmart TM6500 sold on Amazon?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. Amazon's search for the TM6500 on 19 December 2026 returned the TM5000, TM3000 and AT1 Pro, not the TM6500. It is a Costco Direct item sold on Costco.com; the TM5000 is the closest LifeSmart on Amazon.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the LifeSmart TM6500 have 10% or 15% incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "15%. Costco's listing gives 10% in its highlights and 15% in its specification table, but the TM6500 operating manual gives an incline range of -3% to 15% with a 15% quick key. The TM5000's Amazon listing gives 15% and -3% with no conflict.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the weight limit on the LifeSmart TM5000 and TM6500?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Costco lists the TM6500 at 325 lb. LifeSmart's store gave the TM5000 310 lb on 5 November 2026; its Amazon listing does not state a limit. If you are near either figure, confirm with the seller before ordering.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do the TM5000 and TM6500 need a subscription?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No subscription is named for either. Both mirror or cast content from your own device, and both work with Kinomap and Zwift over Bluetooth, which have their own subscriptions on your device. You can set speed and incline yourself without any app.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What warranty do the LifeSmart TM5000 and TM6500 have?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Both have LifeSmart's one-year limited warranty, claimed through the retailer you bought from. LifeSmart sold extended plans of up to five years for $99.99 (recorded 5 November 2026); TM6500 buyers rely on Costco's returns policy.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-19",
+      dateModified: "2026-12-19",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 2,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/lifesmart-tm5000-vs-tm6500/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/lifesmart-tm5000-vs-tm6500/";
+const HUB = SECTIONS.find((s) => s.slug === "compare");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-19",
+    modifiedTime: "2026-12-19",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "lifesmart tm5000 vs tm6500",
+      "lifesmart tm6500 vs tm5000",
+      "tm5000 vs tm6500",
+      "lifesmart tm 6500 treadmill comparison",
+      "lifesmart tm6500",
+      "lifesmart tm5000",
+      "lifesmart powertouch treadmill comparison",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Bigger Screen, Higher Rating: LifeSmart TM6500", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/compare/">Comparisons</a>
+        <span aria-hidden="true">›</span>
+        <span>Comparison</span>
+      </nav>
+      <h1 class="ed-title">LifeSmart TM5000 vs TM6500</h1>
+      <p class="ed-dek">
+        The TM5000 and TM6500 are the same class of LifeSmart PowerTouch treadmill: a 4.0 HP brushless motor, 0.6 to 14 mph, -3% to 15% incline, a 20 by 60-inch belt and a deck that folds itself. The TM6500 adds a 22-inch pivoting touchscreen and a 325 lb rating and is sold only through Costco; the TM5000 has a 16-inch screen, a 310 lb rating and is $1,699 on Amazon. Both carry a one-year warranty.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 19, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on both makers’ published specifications and warranty terms, and owner reports.</span>
+        </div>
+        <a href="#lifesmart-tm6500" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Some links on this page are affiliate links: we may earn a commission at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#lifesmart-tm5000"><img src="https://m.media-amazon.com/images/I/4105NgoIU0L._SL500_.jpg" alt="LifeSmart TM5000" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>LifeSmart TM5000</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          LifeSmart sells two big-screen PowerTouch treadmills, and they are easy to mix up: the TM5000, sold on Amazon
+          and LifeSmart&rsquo;s own store, and the TM6500, sold only through Costco. On the headline running figures they are
+          the same machine class. The differences are the screen, the weight rating, a handful of console features and,
+          above all, where you can buy each one. We have not tested either treadmill hands-on. Every TM5000 figure here comes
+          from its Amazon listing as it read on 19 December 2026 or from LifeSmart&rsquo;s store as our LifeSmart guide
+          recorded it on 5 November 2026; every TM6500 figure comes from Costco&rsquo;s listing or the TM6500 operating
+          manual, as our TM6500 review recorded them. We say which, and we leave out what neither source states.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this comparison">
+          <h2>In this comparison</h2>
+          <ol>
+            <li><a href="#short-answer">LifeSmart TM5000 vs TM6500: The Short Answer</a></li>
+            <li><a href="#side-by-side">Side-by-Side Specs</a></li>
+            <li><a href="#screen">The Screen: 16-Inch TFT vs 22-Inch Pivoting Touchscreen</a></li>
+            <li><a href="#incline-motor">Incline, Speed and Motor: The Same Running Hardware</a></li>
+            <li><a href="#capacity-size">Weight Capacity, Size and Delivery</a></li>
+            <li><a href="#powertouch">PowerTouch Folding on Both</a></li>
+            <li><a href="#price-where">Price and Where to Buy Each</a></li>
+            <li><a href="#warranty">Warranty and Returns: The Same One Year</a></li>
+            <li><a href="#who-buys-which">Who Should Buy Which</a></li>
+            <li><a href="#neither">Neither? Consider These LifeSmarts Instead</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>LifeSmart TM5000 vs TM6500: The Short Answer</h2>
+<p>
+            <strong>Buy the TM6500 if you are a Costco member who wants the 22-inch pivoting screen and the 325 lb rating;
+            buy the TM5000 if you are not a member, or if you want a machine whose size, weight and incline are all published
+            without contradiction.</strong> Underneath the screens they are the same class of treadmill: 4.0 HP brushless,
+            0.6 to 14 mph, -3% to 15% incline, a 20 by 60-inch belt, PowerTouch self-folding and a one-year warranty. Neither
+            gives you more running hardware than the other.
+          </p>
+          <ul>
+            <li><strong>Price:</strong> TM5000 $1,699.00 on Amazon (19 Dec 2026). TM6500: Costco only; we could not read a Costco price on 19 December 2026, so check Costco.com.</li>
+            <li><strong>Screen:</strong> TM6500 22 in. HD pivoting touchscreen; TM5000 16 in. full-colour TFT screen.</li>
+            <li><strong>Max user:</strong> TM6500 325 lb (Costco); TM5000 310 lb (LifeSmart store; not on the Amazon listing).</li>
+            <li><strong>Same on both:</strong> 4.0 HP brushless, 0.6&ndash;14 mph, -3% to 15%, 20 x 60 in. belt, PowerTouch, Kinomap and Zwift, one-year warranty.</li>
+            <li><strong>Where to buy:</strong> TM6500 Costco.com only; TM5000 Amazon and LifeSmart&rsquo;s store.</li>
+          </ul>
+          <p>
+            This page goes deeper on one question than our full <a href="/lifesmart-tm6500-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM6500 treadmill</a> review does. For the TM5000 on its own, see our <a href="/lifesmart-tm5000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 review</a>; for the
+            whole range side by side, our <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium">LifeSmart treadmills guide</a>.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="side-by-side" class="scroll-mt-24">
+          <h2>TM5000 vs TM6500: Side-by-Side Specs</h2>
+<p>
+            TM5000 figures are from its Amazon listing on 19 December 2026 unless marked &ldquo;LifeSmart store&rdquo;
+            (5 November 2026). TM6500 figures are from Costco&rsquo;s listing unless marked &ldquo;manual&rdquo;. Where a
+            source does not state a figure, the table says so rather than filling it in.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Specification</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">LifeSmart TM5000</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">LifeSmart TM6500</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Difference</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699.00 (Amazon, 19 Dec 2026); $1,699 from $2,299 (LifeSmart store, 5 Nov)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not shown to us; check Costco.com</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Compare on the day</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Where sold</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon; LifeSmart&rsquo;s store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco.com only (Costco Direct)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Membership needed for the TM6500</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Screen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 in. full-colour TFT, smart-device mirroring</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 in. HD pivoting touchscreen with casting</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM6500: 6 in. larger, pivots</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.0 HP quiet brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same figure; neither labelled continuous or peak</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;14 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6&ndash;14 mph (manual)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline / decline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15% power incline; -3% power decline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3% to 15% (manual); Costco shows 10% and 15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same on the manual&rsquo;s figure</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in., embossed 2-ply, full-length cushioned deck</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in., two-ply commercial-grade</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same size</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frame</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40 x 158 mm uprights; aluminium side rails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Only the TM5000 publishes it</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 (LifeSmart store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 built-in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same count</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">310 lb (LifeSmart store); not on Amazon listing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM6500: +15 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Machine weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">211.6 lb (LifeSmart store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">231 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM6500: about 19 lb heavier</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Size in use</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">76.4 x 34.9 x 59.1 in. (LifeSmart store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not confirmed by Costco, LifeSmart or the manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Measure for the TM6500</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folded size</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ask before ordering</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PowerTouch automatic fold and unfold</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">PowerTouch automatic folding system</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same system</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth; Kinomap and Zwift named</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Kinomap (Bluetooth FTMS) and Zwift (manual)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same pair</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Charging and audio</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">USB, USB-C, wireless charging; Bluetooth speakers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">USB charging; wireless charging pad (manual)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Similar</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1-year limited</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1-year limited</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read down the last column and the pattern is plain. <strong>Seven of the core running figures are the same</strong>:
+            motor rating, speed range, incline and decline, belt size, program count, folding system and warranty. The real
+            differences are three: <strong>screen size</strong>, <strong>weight rating</strong> and <strong>where you can buy
+            it</strong>. Everything else is a gap in what one maker or retailer chose to publish, not a known difference in the
+            machine.
+          </p>
+        </div>
+
+        <div id="screen" class="scroll-mt-24">
+          <h2>The Screen: 16-Inch TFT vs 22-Inch Pivoting Touchscreen</h2>
+<p>
+            The screen is the main reason the TM6500 exists, and the main reason to pay whatever Costco charges for it. Here
+            is what each source says about each screen.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Screen feature</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM5000 (Amazon listing)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM6500 (Costco and manual)</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Size</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Type</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Full-colour TFT; the title calls it a touchscreen, the bullets do not say which functions are touch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">HD touchscreen</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Moves</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not mentioned</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pivots; on-screen button switches portrait and landscape (manual)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Show your own device</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&ldquo;Smart device mirroring&rdquo;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AirPlay, Miracast and wired USB CAST, cable included (manual)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wi-Fi and history</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not mentioned</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wi-Fi login saves workouts to the cloud; My Data page (manual)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heart rate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not mentioned</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hand-pulse sensors, Bluetooth monitor, heart-rate control mode (manual)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Media from USB</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not mentioned</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Default music and video apps; USB drive media (manual)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Effort feedback</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Multi-colour speed dial; LED intensity meter</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed knob; quick keys for incline and speed (manual)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Subscription</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None named</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None named</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Be careful how you read the &ldquo;not mentioned&rdquo; cells. The TM6500 column draws on a full operating
+            manual; the TM5000 column draws on an Amazon listing&rsquo;s nine bullets. A listing that does not mention Wi-Fi or
+            heart-rate control does not prove the TM5000 lacks them, only that LifeSmart has not said so where we could read
+            it. If either feature decides your purchase, ask LifeSmart before ordering a TM5000, or download its manual if one
+            is offered with the listing.
+          </p>
+          <p>
+            What is certain is size and movement. Six extra inches of diagonal is a noticeably larger picture for video, and
+            a pivoting console lets you turn the screen to face floor work beside the deck, which a fixed screen cannot do. If
+            you only want to see speed, time and distance, or you watch a tablet on the shelf anyway, the 16-inch screen does
+            the job and the extra size buys you little. If the treadmill is going to double as the screen for classes, films
+            or virtual routes, the TM6500 is the more comfortable choice. Our <a href="/best-treadmills-with-screens/" class="text-[#0F62FE] font-medium">best treadmills with screens</a> roundup compares other large-screen machines, and <a href="/best-folding-treadmills-with-touchscreen/" class="text-[#0F62FE] font-medium">folding treadmills with a touchscreen</a> narrows it to ones that fold.
+          </p>
+          <p>
+            Neither machine ties its screen to a paid class platform. The content is whatever you bring: your own streaming
+            app mirrored from a phone, or Kinomap and Zwift running on your own device with their own subscriptions. The TM6500
+            manual warns that some apps restrict screen sharing &ldquo;due to app-specific policies, not a treadmill
+            malfunction&rdquo;, and the same will apply to any mirroring screen, the TM5000&rsquo;s included.
+          </p>
+        </div>
+
+        <div id="incline-motor" class="scroll-mt-24">
+          <h2>Incline, Speed and Motor: The Same Running Hardware</h2>
+<p>
+            On the running figures, the two treadmills match. Both reach 14 mph from a 0.6 mph start, both incline to 15% and
+            decline to -3%, and both quote a 4.0 HP brushless motor. That makes this comparison unusual: you are not trading
+            performance for a screen, as you would between the TM5000 and the cheaper TM4000C.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The TM6500&rsquo;s incline figure</h3>
+          <p>
+            Costco&rsquo;s TM6500 listing gives &ldquo;10% Incline / -3% Decline&rdquo; in its highlights and a 15% maximum in
+            its specification table. The TM6500 operating manual settles it: an incline range of -3% to 15%, with quick-incline
+            keys at -3, 0, 2, 4, 6, 10, 12 and 15. The TM5000&rsquo;s Amazon listing gives 15% and -3% with no conflicting
+            figure. So on the best evidence both reach 15%, but only the TM5000 says so consistently. If steep incline walking
+            is why you are buying, the TM5000 is the safer bet on paper, and a TM6500 buyer should check the quick keys when it
+            arrives, while still inside Costco&rsquo;s return window.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Setting</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Approx. angle</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM5000</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM6500</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-3%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">-1.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes (quick key)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.7&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes (quick key)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.8&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes (quick key)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8.5&deg;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, per the manual (quick key)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Both are among the few LifeSmarts that reach 12%, the grade used in the popular 12-3-30 walk; our guide to <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">12% incline on a treadmill</a> covers that workout, and <a href="/what-is-15-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium">what 15% incline feels like</a> covers the top setting. If you are new to
+            steep walking, build up over weeks, hold the rails only for balance, and if you have heart, joint or balance
+            problems, talk to your doctor before training on steep grades.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The motor: same number, same caveat</h3>
+          <p>
+            Both are sold as 4.0 HP brushless, and neither LifeSmart, Amazon nor Costco says whether that is a continuous or a
+            peak rating. On LifeSmart&rsquo;s TM3000, the one model whose Amazon listing splits it, the headline 3.0 HP is the
+            peak figure and the continuous rating is 1.5 HP. That does not tell you the TM5000&rsquo;s or TM6500&rsquo;s
+            continuous figure, but it is a reason not to compare 4.0 HP directly with a rival quoted in continuous horsepower.
+            Between these two, the motor is not a reason to choose one over the other. Our <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a> explains the difference.
+          </p>
+          <p>
+            <strong>Top speed.</strong> 14 mph is a 4:17-per-mile pace, far beyond what most home runners hold. On both
+            machines its value is headroom for sprint intervals. The TM6500 manual gives speed quick keys at 2, 4, 6, 8, 10, 12,
+            13 and 14 mph plus a speed knob; the TM5000 listing describes a multi-colour speed dial.
+          </p>
+        </div>
+
+        <div id="capacity-size" class="scroll-mt-24">
+          <h2>Weight Capacity, Size and Delivery</h2>
+<p>
+            <strong>Weight capacity.</strong> Costco rates the TM6500 for 325 lb, the highest figure we found anywhere in the
+            LifeSmart range, shared only with Costco&rsquo;s TM22X. LifeSmart&rsquo;s store gave the TM5000 310 lb on
+            5 November 2026; the TM5000&rsquo;s Amazon listing, read again on 19 December 2026, still states no limit. A 15 lb
+            gap matters only if you are close to it. The usual advice is to leave a margin between your weight and the rating;
+            our <a href="/treadmill-weight-capacity-guide/" class="text-[#0F62FE] font-medium">treadmill weight capacity guide</a> explains why. If you are above
+            about 280 lb, the TM6500 gives more headroom, and if you are near 325 lb, neither leaves much and our <a href="/best-treadmills-for-heavy-people/" class="text-[#0F62FE] font-medium">treadmills for heavier users</a> list machines rated higher.
+          </p>
+          <p>
+            <strong>Size.</strong> Only the TM5000 has published dimensions: 76.4 by 34.9 by 59.1 inches in use, and 211.6 lb,
+            per LifeSmart&rsquo;s store. We could not confirm the TM6500&rsquo;s assembled or folded size from Costco, LifeSmart
+            or the manual; Costco gives its weight, 231 lb. Neither has a published folded size. The TM6500 manual asks for at
+            least 240 cm (about 7 ft 10 in.) free behind the deck and 60 cm (about 2 ft) each side, and that clearance is a
+            sensible plan for the TM5000 too.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Check</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM5000</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM6500</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Floor space in use</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 77 x 35 in. (LifeSmart store) plus clearance</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not published; ask Costco and measure generously</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Clearance behind</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated in what we read</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">At least 240 cm / 7 ft 10 in. (manual)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Machine weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">211.6 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">231 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon: to the curb, as recorded in our TM6500 review</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco Direct: to the door or a ground-floor room; paid White Glove assembly offered</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Outlet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A wall socket, not a power strip</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Grounded wall socket; never GFCI, generator or UPS (manual)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Delivery is a quiet point in the TM6500&rsquo;s favour. Getting a 210 to 230 lb carton from the curb into a room is
+            a two-person job at least, and Costco&rsquo;s delivery to a ground-floor room, with assembly as a paid option,
+            removes the hardest part. For the TM5000, budget for help or a local assembly service. Our <a href="/treadmill-delivery-guide/" class="text-[#0F62FE] font-medium">treadmill delivery guide</a> explains what each delivery level includes, and <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">treadmill space requirements</a> shows how to measure a room,
+            including ceiling height at full incline.
+          </p>
+        </div>
+
+        <div id="powertouch" class="scroll-mt-24">
+          <h2>PowerTouch Folding on Both</h2>
+<p>
+            Both treadmills use LifeSmart&rsquo;s PowerTouch system: press a button and the deck lifts itself to the stored
+            position; press it again and it lowers. You never lift the deck by hand. For heavy machines like these it is the
+            feature that makes folding practical at all.
+          </p>
+          <p>
+            The TM6500 manual describes the system in more detail than the TM5000&rsquo;s listing, and because it is the same
+            named system, its guidance is a fair guide to what to expect on either. The FOLD/UNFOLD button sits on the right of
+            the console; an infrared sensor pauses the unfold with a warning if a person or pet is in its detection area, then
+            carries on 2 to 4 seconds after the area is clear; an obstruction while folding stops the deck or returns it to the
+            unfolded position. The manual also warns that lifting or lowering the deck by hand can damage the motor and void
+            the warranty. On either machine, if the deck will not move, clear the area and press and hold the button; do not
+            force it.
+          </p>
+          <ul>
+            <li><strong>Plan for the motor, not portability.</strong> At 211.6 and 231 lb, these fold to save floor space, not
+              to be wheeled from room to room daily.</li>
+            <li><strong>Keep the floor clear.</strong> The sensors stop the fold for a box, bag or pet bed under or in front of the deck.</li>
+            <li><strong>Expect some noise.</strong> The TM6500 manual says noise while folding is normal; unusual noise after
+              long use means the actuator shaft may need mechanical oil.</li>
+            <li><strong>Know the E15 reset (TM6500).</strong> The manual&rsquo;s E15 code disables incline and folding; its
+              recalibration is to remove the safety key and hold Incline&minus; and Speed&minus; for 3 seconds. We have not seen a
+              TM5000 manual, so we do not say whether the same code applies there.</li>
+          </ul>
+          <p>
+            Our TM6500 review walks through every fold check in its section on <a href="/lifesmart-tm6500-treadmill/#will-not-unfold" class="text-[#0F62FE] font-medium">the TM6500 that will not fold or unfold</a>, and our <a href="/best-folding-treadmills/" class="text-[#0F62FE] font-medium">best folding treadmills</a> compares other folding designs.
+          </p>
+        </div>
+
+        <div id="price-where" class="scroll-mt-24">
+          <h2>Price and Where to Buy Each</h2>
+<p>
+            This is the comparison&rsquo;s biggest practical difference. The two treadmills are sold through different
+            channels, and only one has a price we could check.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Route</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM5000</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM6500</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699.00 (19 Dec 2026; also $1,699 on 7, 11 and 15 Dec)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not sold; Amazon&rsquo;s search for it returned the TM5000, TM3000 and AT1 Pro on 19 Dec 2026</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LifeSmart&rsquo;s store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699, regular $2,299 (5 Nov 2026); site unreachable from our tools 19 Dec</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not sold</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco.com</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not sold</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sold online only (item 1975952); no price shown to us on 5 or 30 Nov 2026; not readable by our tools 7&ndash;19 Dec</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Open box / resale</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None found</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One &ldquo;like new&rdquo; unit at $900, no returns, sold out (7 Dec 2026)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Extended cover</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LifeSmart plans $49.99 (1 yr) to $99.99 (5 yr), recorded 5 Nov 2026</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco&rsquo;s returns policy; check Costco for any protection plan</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>We cannot tell you which is cheaper.</strong> Costco&rsquo;s TM6500 page did not show us a price on 5 or
+            30 November 2026, refused our requests on 7, 11 and 15 December, and Costco&rsquo;s search page returned no product data to us on 19 December 2026.
+            Use the TM5000&rsquo;s $1,699 as your benchmark when you see Costco&rsquo;s figure: if the TM6500 is at or below it,
+            you get the bigger screen, the higher rating and Costco&rsquo;s returns for the same money or less. If it is well
+            above, you are paying mainly for six inches of screen. For a second Costco reference point, our TM6500 review
+            records the TM22X, Costco&rsquo;s other 22-inch LifeSmart, at $1,599.99 delivered in January 2026 via a Slickdeals post.
+          </p>
+          <p>
+            The TM5000&rsquo;s price has been steady: $1,699 across every check from 5 November through Black Friday, Cyber
+            Monday and 19 December 2026. LifeSmart&rsquo;s store shows it against a $2,299 regular price, so a listing showing
+            &ldquo;from $2,299&rdquo; is not a special discount. Our <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="text-[#0F62FE] font-medium">LifeSmart price guide</a> tracks every model by seller and date, and our guide to <a href="/buying-a-treadmill-at-costco/" class="text-[#0F62FE] font-medium">buying a treadmill at Costco</a> explains Costco Direct delivery and returns for large items.
+          </p>
+        </div>
+
+        <div id="warranty" class="scroll-mt-24">
+          <h2>Warranty and Returns: The Same One Year</h2>
+<p>
+            <strong>Both treadmills carry LifeSmart&rsquo;s one-year limited warranty.</strong> LifeSmart&rsquo;s warranty page,
+            as our LifeSmart guide recorded it on 5 November 2026, states &ldquo;a 1 year limited warranty on all products&rdquo;,
+            covering functional parts for personal use, with claims made through the place of purchase. The TM6500 manual carries
+            the same one-year limited warranty and says the purchaser prepays shipping for parts.
+          </p>
+          <p>
+            Because claims go through the retailer, <strong>where you buy changes what happens when something fails</strong>.
+            A TM6500 fault in the first year goes to Costco, and Costco&rsquo;s returns policy can cover a machine that
+            disappoints in ways a parts warranty does not. A TM5000 bought on Amazon goes through Amazon and LifeSmart Global,
+            within Amazon&rsquo;s own return window; after that, you rely on the one-year warranty or a LifeSmart plan.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cover</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM5000</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">TM6500</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maker warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year limited</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year limited</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Claimed through</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon / LifeSmart Global, or LifeSmart&rsquo;s store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Longer cover</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LifeSmart plans to 5 years ($99.99, 5 Nov 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco&rsquo;s returns policy</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Voided by</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check the plan and warranty terms</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifting or lowering the deck by hand (manual)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            One year is short for either. Each has a touchscreen, a lift motor for 15% incline and decline, a fold motor with
+            sensors, and a brushless drive: four things to fail that a basic treadmill lacks. Horizon&rsquo;s 7.4 AT, by comparison,
+            carried lifetime frame and motor cover on Horizon&rsquo;s comparison table on 21 November 2026, as our <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium">Horizon 7.4 AT review</a> records, though it folds by hand and has no decline.
+            Our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> covers what to keep on file: receipt, model and
+            serial number.
+          </p>
+        </div>
+
+        <div id="who-buys-which" class="scroll-mt-24">
+          <h2>Who Should Buy Which</h2>
+<p><strong>Choose the TM6500 if:</strong></p>
+          <ul>
+            <li>You are a Costco member and the treadmill will double as your screen for video, classes or virtual routes.</li>
+            <li>You want a screen that pivots towards floor work beside the deck.</li>
+            <li>You weigh between about 280 and 325 lb and want the extra 15 lb of rating.</li>
+            <li>You want Costco to deliver into a room, and value Costco&rsquo;s returns over a longer warranty.</li>
+            <li>Costco&rsquo;s price on the day is at or below the TM5000&rsquo;s $1,699.</li>
+          </ul>
+          <p><strong>Choose the TM5000 if:</strong></p>
+          <ul>
+            <li>You are not a Costco member, or you want to buy now on Amazon without a membership.</li>
+            <li>Steep incline walking is the main use and you want 15% stated without contradiction.</li>
+            <li>You need published dimensions to plan a tight room: 76.4 x 34.9 x 59.1 in.</li>
+            <li>A 16-inch screen is enough because you mostly watch numbers, or a tablet on the shelf.</li>
+            <li>You want the option of a LifeSmart extended plan of up to five years.</li>
+          </ul>
+          <p>
+            If you are torn and can buy either, decide on the screen. Everything else that matters for running and walking is
+            the same on paper, and both share the same weak point, the one-year warranty. The full reviews go further: <a href="/lifesmart-tm6500-treadmill/" class="text-[#0F62FE] font-medium">our TM6500 review</a> covers error codes, assembly and maintenance from the
+            manual, and <a href="/lifesmart-tm5000-treadmill/" class="text-[#0F62FE] font-medium">our TM5000 review</a> covers its frame, warranty maths and price history.
+          </p>
+        </div>
+
+        <div id="neither" class="scroll-mt-24">
+          <h2>Neither? Consider These LifeSmarts Instead</h2>
+<p>
+            If you like PowerTouch but neither big-screen model fits the budget, the room or the way you train, the rest of
+            the range keeps the self-folding deck at lower prices. Figures are from each model&rsquo;s Amazon listing on
+            19 December 2026 where marked, otherwise from our model reviews with the date given.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Key figures</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Against the TM5000 / TM6500</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM4000C</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199 (LifeSmart, 5 Nov; Amazon, 30 Nov 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in., 0&ndash;14 mph, 10% / -3%, 3.5 HP brushless, 300 lb, LED console</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same deck and speed; 10% incline; no touchscreen</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM3000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,199.00 (Amazon, 19 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in., 0.6&ndash;12.5 mph, 10% / -3%, 3.0 HP brushless (1.5 HP continuous), 300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shorter belt, slower; a walking-first machine</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AT1 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599.00 (Amazon, 19 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 x 47 in., 0.6&ndash;7.5 mph, 10% / -1%, 2.5 HP brushless, 250 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Compact walking treadmill; not for running</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TM4500</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Discontinued</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in., 14 mph, 10% / -3%, 3.5 HP; LifeSmart names the TM4000C as its replacement</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Only worth it used, well under the TM4000C&rsquo;s price</td></tr>
+            </tbody>
+          </table></div>
+          <ul>
+            <li><strong>You run on the flat and do not need a screen:</strong> the TM4000C keeps the 20 by 60-inch belt, 14 mph
+              and -3% decline for about $500 less than the TM5000. See our <a href="/lifesmart-tm4000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM4000 review</a>.</li>
+            <li><strong>You remember the Costco TM4500:</strong> it is discontinued and has effectively no warranty second-hand;
+              our <a href="/lifesmart-tm4500-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM4500 review</a> covers its status and what replaced it.</li>
+            <li><strong>You only walk and have little space:</strong> the <a href="/lifesmart-at1-pro-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart AT1 Pro</a> has the same automatic fold on a smaller frame for $599.</li>
+            <li><strong>You want a middle step:</strong> the <a href="/lifesmart-tm3000-treadmill/" class="text-[#0F62FE] font-medium">LifeSmart TM3000</a> at $1,199
+              is a walking-first PowerTouch with a 55-inch belt.</li>
+          </ul>
+          <p>
+            And if the one-year warranty is what puts you off both, look outside LifeSmart. Our <a href="/best-treadmills-with-long-warranty/" class="text-[#0F62FE] font-medium">longest-warranty treadmills</a> and <a href="/best-treadmills-with-decline/" class="text-[#0F62FE] font-medium">treadmills with decline</a> roundups list machines with longer cover, most of
+            which fold by hand rather than with a motor.
+          </p>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Avoid These When Choosing Between the TM5000 and TM6500</h2>
+          <p>Most come from treating the two as a good-better pair when they are really one machine class sold two ways.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Paying more for the TM6500 expecting a faster or stronger treadmill</h3>
+              <p>The TM6500 and TM5000 quote the same 4.0 HP brushless motor, 14 mph and -3% to 15% incline on the same 20 by 60-inch belt. Any premium buys the 22-inch pivoting screen and 15 lb more rating, not running performance. Decide whether you need those two things before paying for them.</p>
+            </li>
+            <li>
+              <h3>Taking Costco’s 10% incline figure at face value</h3>
+              <p>Costco’s TM6500 listing shows both 10% and 15%. The manual gives -3% to 15%. If you are buying for steep walking, check the console’s 15% quick key on delivery, while you are still inside Costco’s return window, or buy the TM5000, whose 15% is stated without contradiction.</p>
+            </li>
+            <li>
+              <h3>Ordering without measuring for the TM6500</h3>
+              <p>The TM5000 has published in-use dimensions; the TM6500 does not, and neither has a published folded size. The TM6500 manual asks for at least 240 cm behind the deck. Measure the room and ceiling, and ask Costco for the carton and folded sizes before ordering.</p>
+            </li>
+            <li>
+              <h3>Treating either as covered for years</h3>
+              <p>Both carry a one-year limited warranty, claimed through the retailer, on a machine with a touchscreen, lift motor and fold motor. Keep the receipt, model and serial number, consider LifeSmart’s five-year plan for a TM5000, and never force a PowerTouch deck by hand: the TM6500 manual says that can void the warranty.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Which one to buy</h2>
+          <p>
+            <strong class="text-white">The LifeSmart TM5000 and TM6500 are one class of treadmill sold two ways.</strong> Both quote a 4.0 HP brushless motor, 0.6 to 14 mph, -3% to 15% incline, a 20 by 60-inch belt, PowerTouch folding
+            and a one-year warranty. The TM6500 adds a 22-inch pivoting touchscreen and a 325 lb rating and is sold only on
+            Costco.com; the TM5000 has a 16-inch screen, a 310 lb rating and is $1,699 on Amazon (19 December 2026).
+          </p>
+          <p>
+            Costco members who want the big screen should compare Costco&rsquo;s price with that $1,699 and choose the TM6500 if
+            it is close. Everyone else should buy the TM5000. For the full picture of the Costco model, see our <a href="/lifesmart-tm6500-treadmill/" class="text-[#5AA9FF] font-bold no-underline">LifeSmart TM6500 treadmill review</a>.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/lifesmart-tm6500-treadmill/">LifeSmart TM6500 Treadmill</a></li>
+            <li><a href="/lifesmart-tm5000-treadmill/">LifeSmart TM5000 Treadmill</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>What is the difference between the LifeSmart TM5000 and TM6500?</h3></summary>
+            <p class="faq-a">
+              The screen, the weight rating and where you buy. The TM6500 has a 22-inch pivoting touchscreen and a 325 lb rating and is sold only on Costco.com; the TM5000 has a 16-inch screen, a 310 lb rating (LifeSmart store) and is sold on Amazon and LifeSmart's store. Motor, speed, incline, belt, folding and warranty are the same on paper.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is the LifeSmart TM6500 better than the TM5000?</h3></summary>
+            <p class="faq-a">
+              It is better equipped on screen and capacity, not on running hardware. Both have a 4.0 HP brushless motor, 0.6 to 14 mph, -3% to 15% incline and a 20 by 60-inch belt. Whether it is the better buy depends on Costco's price on the day against the TM5000's $1,699 on Amazon (19 December 2026).
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is the LifeSmart TM6500 sold on Amazon?</h3></summary>
+            <p class="faq-a">
+              No. Amazon's search for the TM6500 on 19 December 2026 returned the TM5000, TM3000 and AT1 Pro, not the TM6500. It is a Costco Direct item sold on Costco.com; the TM5000 is the closest LifeSmart on Amazon.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the LifeSmart TM6500 have 10% or 15% incline?</h3></summary>
+            <p class="faq-a">
+              15%. Costco's listing gives 10% in its highlights and 15% in its specification table, but the TM6500 operating manual gives an incline range of -3% to 15% with a 15% quick key. The TM5000's Amazon listing gives 15% and -3% with no conflict.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the weight limit on the LifeSmart TM5000 and TM6500?</h3></summary>
+            <p class="faq-a">
+              Costco lists the TM6500 at 325 lb. LifeSmart's store gave the TM5000 310 lb on 5 November 2026; its Amazon listing does not state a limit. If you are near either figure, confirm with the seller before ordering.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Do the TM5000 and TM6500 need a subscription?</h3></summary>
+            <p class="faq-a">
+              No subscription is named for either. Both mirror or cast content from your own device, and both work with Kinomap and Zwift over Bluetooth, which have their own subscriptions on your device. You can set speed and incline yourself without any app.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What warranty do the LifeSmart TM5000 and TM6500 have?</h3></summary>
+            <p class="faq-a">
+              Both have LifeSmart's one-year limited warranty, claimed through the retailer you bought from. LifeSmart sold extended plans of up to five years for $99.99 (recorded 5 November 2026); TM6500 buyers rely on Costco's returns policy.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Comparisons">
+          <h2 class="section-title">More in Comparisons</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/compare/" class="btn-ghost">See all Comparisons</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related LifeSmart Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/lifesmart-tm6500-treadmill/" class="card">
+            <div class="c-kicker">Parent Review</div>
+            <div class="c-title">LifeSmart TM6500 Treadmill</div>
+            <p class="c-blurb">The full TM6500 review: specs, Costco buying, error codes and maintenance from the manual.</p>
+          </a>
+          <a href="/lifesmart-tm5000-treadmill/" class="card">
+            <div class="c-kicker">Review</div>
+            <div class="c-title">LifeSmart TM5000 Treadmill</div>
+            <p class="c-blurb">The TM5000 in full: 15% incline, frame, warranty maths and price history on Amazon.</p>
+          </a>
+          <a href="/lifesmart-treadmills/" class="card">
+            <div class="c-kicker">Brand Guide</div>
+            <div class="c-title">LifeSmart Treadmills</div>
+            <p class="c-blurb">Every LifeSmart model, where each is sold and how the range fits together.</p>
+          </a>
+          <a href="/how-much-does-a-lifesmart-treadmill-cost/" class="card">
+            <div class="c-kicker">Price</div>
+            <div class="c-title">How Much Does a LifeSmart Treadmill Cost?</div>
+            <p class="c-blurb">Every LifeSmart priced by seller and date.</p>
+          </a>
+          <a href="/lifesmart-tm4000-treadmill/" class="card">
+            <div class="c-kicker">Review</div>
+            <div class="c-title">LifeSmart TM4000 (TM4000C)</div>
+            <p class="c-blurb">The same deck and 14 mph with an LED console, for about $500 less.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

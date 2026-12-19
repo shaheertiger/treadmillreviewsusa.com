@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-10-13',
-  modified: '2026-12-13',
+  modified: '2026-12-19',
   socialProof: '2.1k',
   h1: ['Can You Use a NordicTrack', 'Without iFIT?'],
   standfirst:
@@ -21,7 +21,7 @@ export default {
     { label: 'What Works Without It', href: '#what-works' },
     { label: 'What Stops Working', href: '#what-stops' },
   ],
-  tags: ['can you use nordictrack without ifit', 'can you use a nordictrack treadmill without ifit', 'nordictrack t series 8 without ifit', 'does nordictrack ifit still exist', 'nordictrack without subscription', 'nordictrack manual mode', 'ifit membership required', 'nordictrack cancel ifit'],
+  tags: ['can you use nordictrack without ifit', 'can you use a nordictrack treadmill without ifit', 'nordictrack t series 8 without ifit', 'does nordictrack ifit still exist', 'nordictrack without subscription', 'nordictrack manual mode', 'ifit membership required', 'nordictrack cancel ifit', 'starting a nordictrack without ifit account', 'do you need ifit to use nordictrack t10', 'nordictrack commercial 2450 without ifit', 'do i have to register my nordictrack x16'],
   stickyCta: { text: 'See What Still Works', link: '#what-works' },
   lead: `A NordicTrack without iFIT is still a treadmill. Press start and the belt moves; press
           the speed and incline buttons and they respond. That much is not in dispute, and
@@ -193,6 +193,81 @@ export default {
             offered a trial, and decide on the trial separately. A free account and a paid
             membership are different things, and setting up the first does not commit you to the
             second.
+          </p>`,
+    },
+    {
+      id: 'first-start',
+      heading: 'How to Start a NordicTrack Without Signing Up for a Plan, Step by Step',
+      html: `          <p>
+            <strong>Power it on, work through the console setup, log into or create a free iFIT
+            account when the screen asks, then touch Manual Start.</strong> That is the sequence
+            NordicTrack's own owner's manual lays out for a current touchscreen machine, and at no
+            point does it ask you to choose a paid plan. The steps below follow the Commercial 2450
+            manual (model NTL17219.2) as published on ManualsLib; the Commercial X22i manual
+            (NTL29019.1) describes the same setup and the same manual-mode start, so the pattern
+            holds across the touchscreen range. Your exact screens may differ with the software
+            version.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">1. Turn on the power</h3>
+          <p>
+            Plug in the power cord, then press the power switch on the frame, near the cord, into
+            the reset position. Clip the safety key to your waistband and insert it into the
+            console. If the treadmill has been in the cold, the manual says to let it warm to room
+            temperature first, because powering up cold can damage the console displays or other
+            electrical parts. It also warns that the console may take some time to be ready. If
+            nothing lights at all, our guide on
+            <a href="/how-to-turn-on-a-nordictrack-treadmill/" class="text-[#0F62FE] font-medium">how to turn on a NordicTrack treadmill</a>
+            covers the switch, the key and demo mode.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">2. Work through the console setup</h3>
+          <p>
+            The manual says to set up the console before using the treadmill for the first time,
+            in this order:
+          </p>
+          <ol>
+            <li><strong>Wireless network.</strong> Follow the on-screen prompts to connect to your
+            Wi-Fi. The manual gives the reason: the connection is needed to access the internet,
+            download iFIT workouts and use other console features.</li>
+            <li><strong>Settings.</strong> Fill in the on-screen form for your unit of measurement
+            and time zone.</li>
+            <li><strong>iFIT account.</strong> Enter your email address and follow the prompts to
+            sign up for or log into an iFIT account. This is the free account, not a membership.
+            Neither manual describes a way to skip this step, so plan on doing it.</li>
+            <li><strong>Console tour.</strong> On first start, dialogue boxes walk you through the
+            screen's features.</li>
+            <li><strong>Firmware update.</strong> Touch your name in the upper-left corner, then
+            Settings, Maintenance and Update.</li>
+            <li><strong>Incline calibration.</strong> In the same Maintenance menu, touch Calibrate
+            Incline and then Begin. The manual says the incline system must be calibrated before
+            first use; the X22i manual warns that the deck rises to its maximum incline while it
+            does this, so keep clear of it.</li>
+          </ol>
+          <p>
+            When a trial offer appears, it is a separate decision from the account. Declining it,
+            or letting a bundled trial lapse, leaves the setup above in place.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">3. Start a manual workout</h3>
+          <p>
+            Insert the key and wait for the main menu. Then either touch the <strong>Manual
+            Start</strong> button in the upper-right corner of the screen or press the
+            <strong>Start</strong> button on the console; the belt begins at a low speed. Each
+            press of the speed increase or decrease button changes the speed by 0.1 mph, and
+            holding it changes it in 0.5 mph steps; the numbered speed and incline buttons take the
+            belt or deck straight to that setting, gradually. To stop, press Stop or tap the middle
+            of the screen; press Start to carry on. Drag down on the screen, or touch the + button
+            in the lower-right corner, to change what the display shows: incline, vertical gain,
+            elapsed time, calories, heart rate and distance are among the options.
+          </p>
+          <p>
+            Two notes from the manual: on machines with decline, the highest speed settings are not available below 0%, and if you lower the
+            deck below 0% while the belt is moving fast, the belt may slow by itself. And if you use
+            a chest heart-rate strap, put it on before you start the belt, because the console
+            looks for it for 30 seconds at the start of each workout. If the console hangs at the
+            sign-in screen instead of reaching the main menu, that is a connection or software
+            problem; our
+            <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">iFIT troubleshooting guide</a>
+            and <a href="/how-to-reset-nordictrack-treadmill/" class="text-[#0F62FE] font-medium">reset guide</a>
+            cover the fixes.
           </p>`,
     },
     {
@@ -420,6 +495,147 @@ export default {
           </p>`,
     },
     {
+      id: 'model-by-model',
+      heading: 'Do You Need iFIT on a T10, 1750, 2450 or X16? Model by Model',
+      html: `          <p>
+            <strong>No. On every current model, Amazon's listing text describes the treadmill as
+            working out of the box, with iFIT Pro at $39 a month as an add-on.</strong> The T Series
+            10, Commercial 1750 and Commercial 2450 listings, checked on 19 December 2026, each open
+            with the same line: "A full-featured treadmill that works great out of the box. Add an
+            iFIT Pro Membership ($39/mo) to unlock 10,000+ guided workouts, auto-adjusting speed and
+            incline, and streaming for your whole household." Each then marks the same features as
+            "iFIT Pro Membership Required": streaming shows and movies, SmartAdjust, ActivePulse
+            heart-rate control, and syncing workouts to Strava, Garmin Connect and Apple Health.
+            That last one is easy to miss: without Pro, your runs do not flow to your watch or
+            phone apps from the treadmill.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Model</th>
+                <th class="${th}">Amazon price, 19 Dec 2026</th>
+                <th class="${th}">Yours with no plan</th>
+                <th class="${th}">Listed as Pro-only</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}"><strong>T Series 10</strong></td><td class="${td}">$989.98</td><td class="${td}">0–12 mph, 0–12% incline, SelectFlex cushioning, folding frame, 10-inch tilting touchscreen in manual mode</td><td class="${td}">Streaming, SmartAdjust, ActivePulse, app sync</td></tr>
+              <tr><td class="${td}"><strong>Commercial 1750</strong></td><td class="${td}">$1,799.00</td><td class="${td}">0–12 mph, -3% to 12%, RunFlex cushioning, folding frame, 16-inch pivoting touchscreen in manual mode</td><td class="${td}">Streaming, SmartAdjust, ActivePulse, app sync</td></tr>
+              <tr><td class="${td}"><strong>Commercial 2450</strong></td><td class="${td}">$2,299.00</td><td class="${td}">0–14 mph, -3% to 12%, RunFlex cushioning, folding frame, 24-inch tilting and pivoting touchscreen in manual mode</td><td class="${td}">Streaming, SmartAdjust, ActivePulse, app sync</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>The T10.</strong> "Do you need iFIT to use a NordicTrack T10?" has two answers,
+            because two different machines carry the name. The current T Series 10 is the
+            touchscreen model in the table: it runs in manual mode with no plan, after the
+            free-account setup described above. The older T 10.0 has a button console, and its
+            manual (NETL12916.1) describes a manual mode, a selection of onboard workouts that set
+            the speed and incline for you, and a Bluetooth link to a tablet through the iFIT
+            Bluetooth Tablet app. Its onboard-workout steps mention no account at all; more on that
+            below. Our
+            <a href="/nordictrack-t-series-10-treadmill/" class="text-[#0F62FE] font-medium">T Series 10 review</a>
+            covers the current model in full.
+          </p>
+          <p>
+            <strong>The 1750.</strong> The same split applies. The current Commercial 1750 is a
+            touchscreen machine that works in manual mode with no plan; see our
+            <a href="/nordictrack-commercial-1750-treadmill/" class="text-[#0F62FE] font-medium">Commercial 1750 review</a>.
+            Older 1750s (model NTL14010) had onboard workouts, covered in the next-but-one section.
+          </p>
+          <p>
+            <strong>The X16 and other X Series incline trainers.</strong> We could not find an X16
+            manual to fetch, so we checked the Commercial X22i manual (NTL29019.1), from the same
+            touchscreen generation. Its setup is the one above: connect to Wi-Fi, set units and time
+            zone, sign up for or log into an iFIT account, calibrate the incline. Manual mode then
+            starts from the Manual Start button or the console's Start button. "Do I have to
+            register my X16?" mixes up two things: the iFIT account the console asks for, and
+            product registration for the warranty, which the X22i manual points to a NordicTrack
+            website for. Neither is a paid plan. Our
+            <a href="/nordictrack-x24-treadmill/" class="text-[#0F62FE] font-medium">X24 review</a>
+            covers the current X Series hardware.
+          </p>
+          <p>
+            <strong>Looking for a NordicTrack with no iFIT at all?</strong> None of the current
+            treadmills ships without it; the cheapest models simply have no touchscreen for it to
+            occupy. Our guide to
+            <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium">NordicTrack treadmills without iFIT</a>
+            goes through all nine on Amazon and what each one loses with no plan.
+          </p>`,
+    },
+    {
+      id: 'commercial-2450',
+      heading: 'Can You Use the NordicTrack Commercial 2450 Without iFIT?',
+      html: `          <p>
+            <strong>Yes, though it is the model where going without wastes the most screen.</strong> At $2,299 on Amazon on 19
+            December 2026, it is a treadmill with a 0–14 mph belt, a -3% to 12% deck and RunFlex
+            cushioning, all of which work in manual mode. Its 24-inch screen tilts and pivots for
+            off-treadmill classes such as yoga and strength, which are iFIT content.
+          </p>
+          <p>
+            <strong>Can the 2450 stream shows without iFIT?</strong> No. The Amazon listing says it
+            plainly: "With the iFIT Pro Membership*, stream your favorite shows and movies (Pro
+            Membership Required)." iFIT's own membership page lists streaming apps on the embedded
+            screen as a Pro feature, and the individual services may need their own subscriptions
+            on top. Without Pro, a tablet on a holder is the way to watch something; our guide to
+            <a href="/can-you-watch-netflix-on-nordictrack/" class="text-[#0F62FE] font-medium">watching Netflix on a NordicTrack</a>
+            covers which apps Pro includes.
+          </p>
+          <p>
+            <strong>What the 2450's manual says needs a connection.</strong> The owner's manual
+            for model NTL17219.2 is useful here because it separates what the console does on its
+            own from what it needs from outside:
+          </p>
+          <ul>
+            <li><strong>Works on its own:</strong> manual mode, the speed and incline buttons, the
+            workout display with its quarter-mile track, the handgrip heart-rate monitor, Bluetooth
+            Smart chest straps, the fan and the sound system for your music.</li>
+            <li><strong>Needs Wi-Fi:</strong> map workouts and draw-your-own-map workouts. The
+            manual says the console must be connected to a wireless network to use either.</li>
+            <li><strong>Needs Wi-Fi and an iFIT account:</strong> distance or time workouts
+            downloaded from iFIT. The manual adds: "An iFit account is also required."</li>
+          </ul>
+          <p>
+            The manual describes features rather than plans, and newer software may differ, so
+            treat this as a guide to which features depend on iFIT's servers at all. For the full picture of the hardware you keep, see our
+            <a href="/nordictrack-commercial-2450-treadmill/" class="text-[#0F62FE] font-medium">Commercial 2450 review</a>.
+          </p>`,
+    },
+    {
+      id: 'older-onboard',
+      heading: 'Older NordicTrack Models: Onboard Workouts That Need No Account',
+      html: `          <p>
+            <strong>If your NordicTrack has a button console rather than a touchscreen, you may have
+            more without iFIT than a new owner does.</strong> The manuals for these earlier machines
+            tell a different story from the current range.
+          </p>
+          <p>
+            <strong>T 10.0 (manual NETL12916.1).</strong> The console offers manual mode and "a
+            selection of onboard workouts", each of which controls the speed and incline for you.
+            To run one, insert the key, enter your weight, then press the Incline, Intensity or
+            Speed button repeatedly until the workout you want appears; the display shows how long
+            it lasts, and Start begins it. Each workout is split into segments with their own speed
+            and incline. You can override a setting with the buttons, but the treadmill returns to
+            the programmed setting when the next segment starts. The steps mention the key, your
+            weight and the console buttons, and nothing else.
+          </p>
+          <p>
+            <strong>Commercial 1750 (manual NTL14010.1).</strong> This earlier 1750 lists manual
+            mode, a Set-A-Goal workout, Calorie Burn and All-Terrain Trails workouts, and a separate
+            iFit Live mode that connects to your wireless network and lets you log into an iFit Live
+            account from the settings. The preset workouts are described with no reference to an
+            account; iFit Live was the connected extra.
+          </p>
+          <p>
+            That fits what iFIT said when it ended support for older-generation machines in 2023:
+            owners could keep using manual mode and any workouts preloaded on the machine. So if
+            you own one of these, the console's own programmes are your free workout library. If
+            yours has stopped responding, our
+            <a href="/old-nordictrack-treadmill-problems/" class="text-[#0F62FE] font-medium">old NordicTrack problems guide</a>
+            and <a href="/how-to-reset-nordictrack-treadmill/" class="text-[#0F62FE] font-medium">reset guide</a>
+            are the places to start.
+          </p>`,
+    },
+    {
       id: 'cancelling',
       heading: 'If You Are Thinking of Cancelling',
       html: `          <p>
@@ -543,8 +759,8 @@ export default {
       a: 'Yes. NordicTrack says manual mode is always available without a subscription. You start the belt and set speed and incline yourself, and the motor, deck and incline work exactly as they do with a membership. The workout library, automatic speed and incline control and streaming features need the paid membership. Confirm the behaviour for your exact model and software version.',
     },
     {
-      q: 'What happens if I cancel iFIT on my NordicTrack?',
-      a: 'NordicTrack says that if you do not renew, you keep access to a limited number of iFIT workouts and can always use the treadmill in manual mode. You lose the full class library, automatic control and streaming. Your workout history lives in the iFIT account, so note anything you want to keep before cancelling. The warranty is separate from the membership.',
+      q: 'How do you start a NordicTrack without signing up for a plan?',
+      a: 'Follow the console setup in the owner’s manual: connect to Wi-Fi, set units and time zone, and sign up for or log into a free iFIT account when asked; the manual describes no skip. Calibrate the incline, then touch Manual Start in the upper-right corner of the screen or press Start on the console. No paid plan is needed for any of these steps, and a trial offer can be declined separately.',
     },
     {
       q: 'Does NordicTrack iFIT still exist?',
@@ -563,8 +779,8 @@ export default {
       a: 'The basic screen, yes: the console runs in manual mode and shows time, distance, speed and incline. The streaming apps, no: iFIT lists them as an iFIT Pro feature, so they go when Pro does. Installing other apps has not been officially supported since a late-2021 update blocked the hidden privileged mode; for anything else, use a tablet in manual mode. Our guide to watching Netflix on a NordicTrack covers which apps Pro includes.',
     },
     {
-      q: 'Is a used NordicTrack worth buying if I do not want iFIT?',
-      a: 'It can be, priced as a manual treadmill. Value it on the deck, motor, incline range and condition, see it run in manual mode first, and confirm the seller has removed it from their iFIT account. Machines that use an external iFIT Wi-Fi module lost iFIT support in 2023 but still run in manual mode.',
+      q: 'Do you need iFIT to use a NordicTrack T10, Commercial 2450 or X16?',
+      a: 'No. Amazon’s T Series 10, Commercial 1750 and Commercial 2450 listings each call the machine full-featured out of the box, with iFIT Pro at $39 a month as an add-on, and all of them run in manual mode with no plan. Pro is listed as required for streaming shows, SmartAdjust, ActivePulse and syncing to Strava, Garmin Connect and Apple Health. The X22i manual shows the same setup for the X Series: a free iFIT account, then Manual Start.',
     },
   ],
   mistakesHeading: 'Common Mistakes About NordicTrack and iFIT',
