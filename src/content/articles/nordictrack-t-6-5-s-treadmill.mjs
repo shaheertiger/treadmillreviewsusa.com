@@ -1,14 +1,14 @@
 export default {
   slug: 'nordictrack-t-6-5-s-treadmill',
-  title: 'NordicTrack T 6.5 S Treadmill Review (2026): Worth It on Sale?',
+  title: 'NordicTrack T 6.5 S Treadmill: 20 x 55 Deck, 10% Incline, 2.6 CHP',
   description:
-    'Worth it on sale for walkers, not runners: the NordicTrack T 6.5 S has a 20 x 55 in. deck, 10 mph, 10% incline and 2.6 CHP. iFIT, size, warranty and rivals.',
+    'The NordicTrack T 6.5 S suits walkers, not runners: 20 x 55 in. deck, 10 mph, 10% incline, 2.6 CHP. Price, iFIT cost, size, warranty and better rivals.',
   crumbLabel: 'NordicTrack T 6.5 S',
   kicker: 'Model Review',
   updated: 'December 2026',
   updatedLong: 'December 7, 2026',
   published: '2026-09-15',
-  modified: '2026-12-07',
+  modified: '2026-12-19',
   socialProof: '2.1k',
   h1: ['NordicTrack T 6.5 S', 'Treadmill Review'],
   standfirst:
