@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-24',
-  modified: '2026-12-12',
+  modified: '2026-12-19',
   socialProof: '1.2k',
   h1: ['Best Walking Pads With a Remote', 'and What to Do If It Goes Missing'],
   standfirst:

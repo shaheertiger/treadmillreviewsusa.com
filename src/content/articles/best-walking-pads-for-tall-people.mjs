@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-10-14',
-  modified: '2026-12-13',
+  modified: '2026-12-19',
   socialProof: '1.7k',
   h1: ['Best Walking Pad for Tall People', 'Six Long-Belt Picks'],
   standfirst:

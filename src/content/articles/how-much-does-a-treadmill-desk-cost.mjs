@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2026-12-19',
   h1: ['How Much Does a', 'Treadmill Desk Cost?'],
   standfirst:
     'A treadmill desk costs about $150 to $350 if you slide a walking pad under a standing desk you already own, about $215 to $1,000 if you buy a pad and a new desk together, and $2,048 to $3,840 for an integrated office treadmill desk from LifeSpan, InMovement or iMovR. Every price below is from Amazon or the maker on 24 November 2026, with the totals for each setup, what the extra money buys and what it costs to run.',

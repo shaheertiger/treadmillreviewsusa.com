@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-07',
-  modified: '2026-12-13',
+  modified: '2026-12-19',
   h1: ['Walking Pad Incline Not Working?', 'Remote, Calibration, Lift Motor and Manual Feet'],
   standfirst:
     'When a walking pad will not incline, the lift motor is rarely the first thing at fault. Check which kind of incline your pad has, whether the remote and mode can send an incline command, and whether the pad has lost track of its deck angle, before you suspect the motor. This guide takes you through those checks in order, using the makers’ own manuals.',

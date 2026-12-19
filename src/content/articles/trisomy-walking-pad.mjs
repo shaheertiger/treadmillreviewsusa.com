@@ -213,7 +213,7 @@ export default {
       heading: 'Which Trisomy Walking Pads Are on Amazon?',
       navLabel: 'The Models',
       html: `          <p>
-            Searches of Amazon US for “Trisomy treadmill” and “Trisomy walking pad” on 19 December 2026 returned eight
+            Searches of Amazon US for “Trisomy treadmill” and “Trisomy <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a>” on 19 December 2026 returned eight
             walking pads with Trisomy in the brand field. Amazon gives each a long descriptive title rather than a model
             number, so we name them by their incline and handle. Every figure is as the listing states it; “not stated”
             means the listing does not give it.

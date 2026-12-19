@@ -43,7 +43,7 @@ export default {
             <li><strong>Best overall:</strong> <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium">Horizon T202</a>, $799.99: 0.5 mph start, 7 1/4-inch step-on, 12% incline, a 20 by 60-inch running area, lifetime frame and motor warranty.</li>
             <li><strong>Lowest step-on:</strong> Horizon T101 Connect, $777.23: a 7 1/8-inch step-on height, the lowest Horizon publishes for these models, with a 10% incline and a 300 lb rating.</li>
             <li><strong>Best wide deck:</strong> Horizon 7.4 AT, $1,499.99: a 22 by 60-inch deck, 0 to 15% incline, 350 lb, and 5 years on parts and 2 on labor from Horizon.</li>
-            <li><strong>Best budget with high capacity:</strong> WELLFIT 400 lb 15% Auto Incline, $399.98: a 400 lb rating, a safety handrail and a stated emergency-stop safety key.</li>
+            <li><strong>Best budget with high capacity:</strong> <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> 400 lb 15% Auto Incline, $399.98: a 400 lb rating, a safety handrail and a stated emergency-stop safety key.</li>
             <li><strong>Gentlest start:</strong> CIIHI Walking Treadmill for Seniors, $319.99: a 0.3 mph start in 0.1 mph steps, long front and side rails and a 0 to 2% manual incline.</li>
           </ul>
           <p>
@@ -82,7 +82,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            We deliberately left out the machines our other senior guides already lead with, such as the Sole F63 and
+            We deliberately left out the machines our other senior guides already lead with, such as the <a href="/sole-f63-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F63</a> and
             the low-deck flat walkers, so that this page adds choices rather than repeating them. Where the right
             answer is a flat machine with long rails, our
             <a href="/best-treadmills-with-handrails/" class="text-[#0F62FE] font-medium">best treadmills with handrails</a>

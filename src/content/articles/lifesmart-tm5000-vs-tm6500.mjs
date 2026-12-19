@@ -97,14 +97,14 @@ export default {
             <strong>Buy the TM6500 if you are a Costco member who wants the 22-inch pivoting screen and the 325 lb rating;
             buy the TM5000 if you are not a member, or if you want a machine whose size, weight and incline are all published
             without contradiction.</strong> Underneath the screens they are the same class of treadmill: 4.0 HP brushless,
-            0.6 to 14 mph, -3% to 15% incline, a 20 by 60-inch belt, PowerTouch self-folding and a one-year warranty. Neither
+            0.6 to 14 mph, -3% to 15% incline, a 20 by <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch belt</a>, PowerTouch self-folding and a one-year warranty. Neither
             gives you more running hardware than the other.
           </p>
           <ul>
             <li><strong>Price:</strong> TM5000 $1,699.00 on Amazon (19 Dec 2026). TM6500: Costco only; we could not read a Costco price on 19 December 2026, so check Costco.com.</li>
             <li><strong>Screen:</strong> TM6500 22 in. HD pivoting touchscreen; TM5000 16 in. full-colour TFT screen.</li>
             <li><strong>Max user:</strong> TM6500 325 lb (Costco); TM5000 310 lb (LifeSmart store; not on the Amazon listing).</li>
-            <li><strong>Same on both:</strong> 4.0 HP brushless, 0.6&ndash;14 mph, -3% to 15%, 20 x 60 in. belt, PowerTouch, Kinomap and Zwift, one-year warranty.</li>
+            <li><strong>Same on both:</strong> 4.0 HP brushless, 0.6&ndash;14 mph, -3% to 15%, 20 x 60 in. belt, PowerTouch, <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium" data-autolink>Kinomap</a> and Zwift, one-year warranty.</li>
             <li><strong>Where to buy:</strong> TM6500 Costco.com only; TM5000 Amazon and LifeSmart&rsquo;s store.</li>
           </ul>
           <p>
@@ -146,7 +146,7 @@ export default {
           </table></div>
           <p>
             Read down the last column and the pattern is plain. <strong>Seven of the core running figures are the same</strong>:
-            motor rating, speed range, incline and decline, belt size, program count, folding system and warranty. The real
+            motor rating, speed range, incline and decline, <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium" data-autolink>belt size</a>, program count, folding system and warranty. The real
             differences are three: <strong>screen size</strong>, <strong>weight rating</strong> and <strong>where you can buy
             it</strong>. Everything else is a gap in what one maker or retailer chose to publish, not a known difference in the
             machine.
@@ -191,7 +191,7 @@ export default {
           </p>
           <p>
             Neither machine ties its screen to a paid class platform. The content is whatever you bring: your own streaming
-            app mirrored from a phone, or Kinomap and Zwift running on your own device with their own subscriptions. The TM6500
+            app mirrored from a phone, or Kinomap and <a href="/zwift-treadmill-guide/" class="text-[#0F62FE] font-medium" data-autolink>Zwift running</a> on your own device with their own subscriptions. The TM6500
             manual warns that some apps restrict screen sharing &ldquo;due to app-specific policies, not a treadmill
             malfunction&rdquo;, and the same will apply to any mirroring screen, the TM5000&rsquo;s included.
           </p>`,
@@ -201,7 +201,7 @@ export default {
       heading: 'Incline, Speed and Motor: The Same Running Hardware',
       html: `          <p>
             On the running figures, the two treadmills match. Both reach 14 mph from a 0.6 mph start, both incline to 15% and
-            decline to -3%, and both quote a 4.0 HP brushless motor. That makes this comparison unusual: you are not trading
+            decline to -3%, and both quote a 4.0 HP <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a>. That makes this comparison unusual: you are not trading
             performance for a screen, as you would between the TM5000 and the cheaper TM4000C.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The TM6500&rsquo;s incline figure</h3>

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-24',
-  modified: '2026-12-10',
+  modified: '2026-12-19',
   socialProof: '1.2k',
   h1: ['Best Walking Pads With an App', 'What Each App Actually Does'],
   standfirst:

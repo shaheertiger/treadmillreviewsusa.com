@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 18, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-10',
-  modified: '2026-12-18',
+  modified: '2026-12-19',
   socialProof: '1.1k',
   h1: ['What Is a', 'Walking Machine?'],
   standfirst:

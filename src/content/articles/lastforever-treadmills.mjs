@@ -300,7 +300,7 @@ export default {
       html: `          <p>
             <strong>Lastforever is a real Amazon seller brand whose treadmills are sold through Amazon’s normal checkout,
             but it publishes very little about itself outside those listings.</strong> A search of Amazon US for
-            “Lastforever treadmill”, “Lastforever walking pad” and a 15% incline query on 19 December 2026 returned 14
+            “Lastforever treadmill”, “Lastforever <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a>” and a 15% incline query on 19 December 2026 returned 14
             treadmill listings carrying the Lastforever brand name, and Amazon’s product data names the brand as
             Lastforever on every one. Read closely, the 14 listings are six machines.
           </p>
@@ -398,7 +398,7 @@ export default {
             <li><strong>A safety key.</strong> Every rail model lists a safety key for an instant stop. Clip it to your
             clothing every time.</li>
             <li><strong>Slow starts.</strong> All three start at 0.5 mph. That is slow enough for most recovery walking,
-            though UMAY and Redliro rivals claim 0.1 mph steps and a 0.3 mph start.</li>
+            though UMAY and <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a> rivals claim 0.1 mph steps and a 0.3 mph start.</li>
           </ul>
           <p>
             What long rails do not do is make a treadmill suitable for everyone. If you are walking after surgery, a fall

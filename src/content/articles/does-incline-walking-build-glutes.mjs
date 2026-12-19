@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 18, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-10-09',
-  modified: '2026-12-18',
+  modified: '2026-12-19',
   socialProof: '2.3k',
   h1: ['Does Incline Walking', 'Build Glutes?'],
   standfirst:

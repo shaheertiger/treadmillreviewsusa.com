@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "Lastforever",
     category: "The Best-Value Lastforever: Full-Length Rails for $299.99",
     badge: "Best Lastforever Value",
-    amazonUrl: "https://www.amazon.com/s?k=Lastforever%20Walking%20Treadmill%20with%20Extra-Long%20Safety%20Handrails+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GVDMTBJG?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41oojzA9J0L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $300 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":300,"high":300},
@@ -69,9 +69,9 @@ const PRODUCTS = [
     brand: "Lastforever",
     category: "The Most Complete Lastforever Listing: Stated Belt, 7.5 mph, 1-Year Warranty",
     badge: "Best Documented",
-    amazonUrl: "https://www.amazon.com/s?k=Lastforever%20Walking%20Treadmill%20with%2016.5-Inch%20Belt+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GVDL1BF2?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41KgtA2ZoyL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $380 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":380,"high":380},
@@ -97,9 +97,9 @@ const PRODUCTS = [
     brand: "Lastforever",
     category: "The Conventional Lastforever: Folding, 7.5 mph and a Three-Step Incline",
     badge: "Best With Incline and Speed",
-    amazonUrl: "https://www.amazon.com/s?k=Lastforever%20Folding%20Treadmill%20with%208%25%20Manual%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GK8DMZ2C?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41wh2FBnSNL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $270 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":270,"high":270},
@@ -125,9 +125,9 @@ const PRODUCTS = [
     brand: "Lastforever",
     category: "The Cheapest Lastforever: A $139.99 Desk Pad",
     badge: "Cheapest Lastforever",
-    amazonUrl: "https://www.amazon.com/s?k=Lastforever%20Under%20Desk%20Walking%20Pad%20with%206%25%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GF23YTXT?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41TFK+LOmTL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $140 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":140,"high":140},
@@ -153,9 +153,9 @@ const PRODUCTS = [
     brand: "Lastforever",
     category: "The Incline Lastforever: Powered 15% and a 420 lb Claim",
     badge: "Best for Incline Walking",
-    amazonUrl: "https://www.amazon.com/s?k=Lastforever%2015%25%20Auto%20Incline%20Under%20Desk%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HB9RH52D?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41Cnn4BNC0L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $260–$280 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":260,"high":280},
@@ -181,9 +181,9 @@ const PRODUCTS = [
     brand: "UMAY",
     category: "Alternative: Long Rails, 400 lb and 0.1 mph Steps for Less",
     badge: "Cheaper Long-Rail Rival",
-    amazonUrl: "https://www.amazon.com/s?k=UMAY%20Fitness%20Rehab%20Treadmill%20with%20Extended%20Handrails+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HJ8H1CVQ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41w19ZQ2J5L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $280 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":280,"high":280},
@@ -208,9 +208,9 @@ const PRODUCTS = [
     brand: "Redliro",
     category: "Alternative: Side and Front Rails, Auto Lubrication",
     badge: "Rails Front and Side",
-    amazonUrl: "https://www.amazon.com/s?k=Redliro%20Walking%20Treadmill%20for%20Seniors%20with%200.3%20MPH%20Slow%20Start+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0B7664DJB?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41emAn7tXiL._SL500_.jpg","width":425,"height":500},
     reviewUrl: null,
     priceRange: "About $351 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":351,"high":351},
@@ -431,10 +431,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 
       <figure class="ed-hero">
         <div class="ed-hero-collage">
+          <a href="#lastforever-extra-long-safety-handrails"><img src="https://m.media-amazon.com/images/I/41oojzA9J0L._SL500_.jpg" alt="Lastforever Walking Treadmill with Extra-Long Safety Handrails" width="500" height="500" decoding="async" /></a>
           <a href="#lastforever-extended-handrails"><img src="https://m.media-amazon.com/images/I/41nO0EOLl3L._SL500_.jpg" alt="Lastforever Walking Treadmill with Extended Handrails" width="500" height="500" decoding="async" /></a>
-          <a href="#sunny-low-deck-extended-safety-handrails"><img src="https://m.media-amazon.com/images/I/414YnsLq55L._SL500_.jpg" alt="Sunny Health &amp; Fitness Low Deck Treadmill with Extended Safety Handrails" width="500" height="500" decoding="async" /></a>
+          <a href="#lastforever-walking-treadmill-16-5-belt"><img src="https://m.media-amazon.com/images/I/41KgtA2ZoyL._SL500_.jpg" alt="Lastforever Walking Treadmill with 16.5-Inch Belt" width="500" height="500" decoding="async" /></a>
         </div>
-        <figcaption>Lastforever Walking Treadmill with Extended Handrails · Sunny Health &amp; Fitness Low Deck Treadmill with Extended Safety Handrails</figcaption>
+        <figcaption>Lastforever Walking Treadmill with Extra-Long Safety Handrails · Lastforever Walking Treadmill with Extended Handrails · Lastforever Walking Treadmill with 16.5-Inch Belt</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -545,7 +546,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 <p>
             <strong>Lastforever is a real Amazon seller brand whose treadmills are sold through Amazon’s normal checkout,
             but it publishes very little about itself outside those listings.</strong> A search of Amazon US for
-            “Lastforever treadmill”, “Lastforever walking pad” and a 15% incline query on 19 December 2026 returned 14
+            “Lastforever treadmill”, “Lastforever <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a>” and a 15% incline query on 19 December 2026 returned 14
             treadmill listings carrying the Lastforever brand name, and Amazon’s product data names the brand as
             Lastforever on every one. Read closely, the 14 listings are six machines.
           </p>
@@ -700,7 +701,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><strong>A safety key.</strong> Every rail model lists a safety key for an instant stop. Clip it to your
             clothing every time.</li>
             <li><strong>Slow starts.</strong> All three start at 0.5 mph. That is slow enough for most recovery walking,
-            though UMAY and Redliro rivals claim 0.1 mph steps and a 0.3 mph start.</li>
+            though UMAY and <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a> rivals claim 0.1 mph steps and a 0.3 mph start.</li>
           </ul>
           <p>
             What long rails do not do is make a treadmill suitable for everyone. If you are walking after surgery, a fall

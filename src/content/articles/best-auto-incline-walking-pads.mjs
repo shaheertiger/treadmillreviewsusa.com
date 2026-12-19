@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-14',
-  modified: '2026-12-16',
+  modified: '2026-12-19',
   socialProof: '1.1k',
   h1: ['Best Auto Incline', 'Walking Pads'],
   standfirst:

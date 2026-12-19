@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 18, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-12',
-  modified: '2026-12-18',
+  modified: '2026-12-19',
   h1: ['Best Heavy Duty', 'Incline Treadmills'],
   standfirst:
     'A heavy-duty incline treadmill has to climb with a big load on the deck, every day, for years. The Spirit XT685 does that best on paper, with a 425 lb rating, 15 levels of incline, a 4.0 HP motor, 3-inch rollers, a 1-inch deck and a lifetime frame, motor and deck warranty; the Horizon 7.4 AT is the value pick and the only one whose listing states a continuous-duty motor.',
