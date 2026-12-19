@@ -91,6 +91,7 @@ export default {
             ${A('/horizon-t202-treadmill/', 'T202')}, ${A('/horizon-7-0-at-treadmill/', '7.0 AT')},
             ${A('/horizon-7-4-at-treadmill/', '7.4 AT')} and ${A('/horizon-7-8-at-treadmill/', '7.8 AT')}.
             Horizon does not publish a continuous motor rating for every model.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>`,
     },
     {

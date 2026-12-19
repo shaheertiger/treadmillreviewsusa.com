@@ -75,6 +75,7 @@ export default {
             carried. Amazon labels its reference price either “List Price” or “Typical price”; we give whichever the
             listing used. Every “Cyber Monday Deal” below was open to all shoppers, not only Prime members. Specifications
             are from each listing’s title and feature bullets.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Walking pads with auto incline</h3>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">

@@ -71,6 +71,7 @@ export default {
             where the model is no longer sold new, with its direct replacement. The final column is simple division of
             the two figures shown, so you can see where the ratio comes from. We only included pairs where both numbers
             came from a seller&rsquo;s own page or a dated source already cited on this site.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
             <thead>

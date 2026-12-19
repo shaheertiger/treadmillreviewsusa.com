@@ -70,6 +70,7 @@ export default {
             This table sorts the folding treadmills on sale on 1 December 2026 into four tiers. The tiers overlap at the
             edges, because a $600 fold-flat machine and a $600 upright-folding runner are different things at the same
             price; what separates them is deck size, motor, incline and how the frame folds.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>

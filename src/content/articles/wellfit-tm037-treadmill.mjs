@@ -81,6 +81,7 @@ export default {
             warranty terms in writing. Do not buy it to run on, to carry a heavy user every day for
             hours, or in the expectation of long manufacturer support. The rest of this page explains
             why each of those conditions is there.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
           </p>`,
     },
     {

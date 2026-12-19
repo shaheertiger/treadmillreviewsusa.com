@@ -76,6 +76,9 @@ export default {
             or folding handrail, and 2-in-1 pads that raise a front bar to unlock a faster running
             mode. Each type has its own price band, and the bands overlap more than you might
             expect: a pad with incline can cost less than a premium flat pad. If you own one, our guide to a <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium">walking pad incline not working</a> covers common faults.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>
           <p>
             The table gives typical US ranges for new pads, with example listings from the makers'

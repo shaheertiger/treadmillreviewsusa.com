@@ -63,6 +63,7 @@ export default {
             heavy daily user, a low basement ceiling, a spare room that has to stay a spare room, a budget, no
             assembly, a small floor. Prices are the ones Amazon or the maker's own store showed on Friday 18 December
             2026.
+           If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

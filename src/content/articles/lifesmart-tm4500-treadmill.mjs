@@ -123,6 +123,7 @@ export default {
             and will not be restocked&rdquo; and recommended the TM4000C as its direct replacement, with the same 3.5 HP
             brushless motor and PowerTouch fold. On 7 December 2026 our connection to LifeSmart&rsquo;s site failed, so we
             have no newer reading of that page; nothing we found since contradicts it.
+           Our <a href="/lifesmart-tm5000-vs-tm6500/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 vs TM6500</a> comparison sets the two side by side, row by row.
           </p>
           <p>
             Three things can make the TM4500 look current when it is not:

@@ -71,6 +71,8 @@ export default {
             says who it suits and what it gives up. The specification line on each card carries only
             figures that the brand's own listing and at least one other source agree on, which is
             why one card has no capacity at all: on that product, the sources disagreed.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>`,
     },
     {

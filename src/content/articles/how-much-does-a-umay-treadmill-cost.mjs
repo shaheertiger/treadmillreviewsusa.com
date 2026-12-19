@@ -76,6 +76,8 @@ export default {
             bullets. UMAY’s Amazon titles mostly describe a feature (“20% Auto Incline”, “32% Incline”) rather than a
             model name, so the “closest store model” column is our match on belt, incline, speed and capacity, not a
             model number printed on the listing.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Walking pads</h3>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">

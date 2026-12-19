@@ -75,6 +75,7 @@ export default {
             Search for "walking machine" and you will see the phrase used in at least four
             different ways. None of them is wrong; they just describe different equipment.
            If you are choosing by the room it has to fit, our guide to the <a href="/best-walking-treadmills-for-home/">best walking treadmills for home</a> sorts six folding and compact machines by room size and by walker.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>
           <p>
             <strong>1. A treadmill used for walking.</strong> This is the commonest meaning. Many

@@ -70,6 +70,7 @@ export default {
             are, not by the words in their titles, which are long and overlap. Several Amazon listings are the same machine in
             a different colour, so the count of listings is higher than the count of models: we found 17 distinct models on
             Amazon. Prices exclude sales tax. If you are also weighing the GYMAX name, our <a href="/gymax-treadmills/" class="text-[#0F62FE] font-medium">GYMAX treadmill guide</a> sets out that range model by model.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>

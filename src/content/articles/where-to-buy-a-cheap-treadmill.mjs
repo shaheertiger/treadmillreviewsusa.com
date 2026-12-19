@@ -76,6 +76,8 @@ ${row('8. Gym closeouts and surplus auctions (GovDeals, liquidators)', 'Can be v
             describes. Those two pages explain the markets themselves. This one is about getting the
             lowest real cost out of each.
            If your budget stops at $200, our guide to the <a href="/best-cheap-walking-pads-with-incline/">best cheap walking pads with incline</a> compares seven pads from $99.98 to $195.99, including 12% and 15% auto incline models.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>`,
     },
     {

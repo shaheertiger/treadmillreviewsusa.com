@@ -68,6 +68,7 @@ export default {
             The prices below are what Sunny’s store listed on 27 November 2026, before tax and any code entered at
             checkout. Sunny names most machines by description; we give the SF model number from the listing so you can
             find the same machine elsewhere.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Manual and walking pads</h3>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">

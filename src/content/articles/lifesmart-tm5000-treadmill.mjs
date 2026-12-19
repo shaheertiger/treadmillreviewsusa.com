@@ -96,6 +96,7 @@ export default {
             From the Amazon listing on 7 December 2026 unless marked. Rows marked &ldquo;LifeSmart store&rdquo; are figures
             LifeSmart&rsquo;s own product page gave on 5 November 2026, as recorded in our
             ${A('/lifesmart-treadmills/', 'LifeSmart guide')}; LifeSmart&rsquo;s site was not reachable from our tools on 7 December.
+           For every figure side by side, see our <a href="/lifesmart-tm5000-vs-tm6500/" class="text-[#0F62FE] font-medium">TM5000 vs TM6500 comparison</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LifeSmart TM5000</th></tr></thead>

@@ -169,6 +169,7 @@ export default {
             product title.</strong> We searched Amazon’s product API for "<a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> Bosch motor", "treadmill powered by
             Bosch", "Bosch motor treadmill" and the brand names, then read every matching listing’s title and bullet points.
             The table lists all of them with the price shown that day.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

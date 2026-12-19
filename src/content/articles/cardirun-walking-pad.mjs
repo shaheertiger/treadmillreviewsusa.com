@@ -169,7 +169,7 @@ export default {
     },
     {
       id: 'urevo-strol-2e-pro',
-      name: 'UREVO Strol 2E Pro Smart Walking Pad',
+      name: 'UREVO Strol 2E Pro Smart Walking Pad With Incline and Handle',
       category: 'A 12% Handle Pad From a Bigger Brand',
       badge: 'Bigger-Brand Alternative',
       priceRange: 'About $198 (Amazon, 19 Dec 2026)',

@@ -91,6 +91,7 @@ export default {
             &ldquo;Walking pad with incline&rdquo; covers three different designs, and which one you own decides what
             &ldquo;not working&rdquo; can mean. Owners of manual-incline pads search for this fault surprisingly often, because
             nothing on the remote lifts the deck. Our <a href="/vitalwalk-walking-pad/" class="text-[#0F62FE] font-medium">Vitalwalk walking pad guide</a> covers one brand whose pads all use a motorised lift. If you are shopping for a replacement that climbs steeper, see our picks for the <a href="/best-15-percent-incline-walking-pads/" class="text-[#0F62FE] font-medium">best 15% incline walking pads</a>.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>
           <ul>
             <li><strong>Powered (auto) incline.</strong> A lift motor under the front of the deck raises it while you walk. You

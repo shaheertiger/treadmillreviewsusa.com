@@ -70,6 +70,7 @@ export default {
             We priced 6 flat manual treadmills and 21 curved self-powered models on 2 December 2026, taking the cheapest
             price we found from Amazon or the maker&rsquo;s own store for each. The tiers below follow what you actually
             get for the money rather than round numbers.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>

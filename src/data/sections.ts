@@ -573,6 +573,13 @@ export const SECTIONS: Section[] = [
             url: '/best-incline-treadmills/',
           },
           {
+            title: 'Best Incline Treadmills for Seniors (2026): 6 Picks From 0.3 mph',
+            description:
+              'The Horizon T202 is the best incline treadmill for seniors: 0.5 mph start, 7 1/4 in. step-on, 12% incline, 325 lb, $799.99 on 19 Dec 2026. Six picks.',
+            badge: 'Roundup',
+            url: '/best-incline-treadmills-for-seniors/',
+          },
+          {
             title: 'Best Incline Treadmills for Home (2026): 6 Picks Sized to Fit',
             description:
               'The Horizon 7.8 AT is the best incline treadmill for home: 375 lb rating, 22 x 60 in. deck, folds to 42 in. long, $1,999 on 18 Dec 2026. Six room-fit picks.',
@@ -1171,6 +1178,13 @@ export const SECTIONS: Section[] = [
               'Typical US prices from walking pads to gym machines, what each tier buys, and the costs after checkout.',
             badge: 'Price tiers',
             url: '/how-much-does-a-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a Small Treadmill Cost? (2026): $190 to $1,100',
+            description:
+              'A small treadmill with rails and a console cost $190 to $700 on 19 Dec 2026, median about $540; compact models with a 10-inch touchscreen ran $990 to $1,100.',
+            badge: 'Cost guide',
+            url: '/how-much-does-a-small-treadmill-cost/',
           },
           {
             title: 'Treadmill Price List 2026: 84 Models From $133 to $7,829',
@@ -1853,6 +1867,27 @@ export const SECTIONS: Section[] = [
             description: 'The full C-Series, Commercial Series and X Series lineup, explained.',
             badge: 'Brand guide',
             url: '/nordictrack/',
+          },
+          {
+            title: 'Lastforever Treadmill Reviews (2026): 6 Models, Long Rails',
+            description:
+              'Lastforever sells 6 treadmills on Amazon at $139.99 to $379.99 (19 Dec 2026). The $299.99 long-rail walker is the value pick; every spec is a listing claim.',
+            badge: 'Review',
+            url: '/lastforever-treadmills/',
+          },
+          {
+            title: 'Cardirun Walking Pad Reviews (2026): 4 Models, Specs and Prices',
+            description:
+              '4 Cardirun walking pads cost $139.99 to $299.99 on Amazon on 19 Dec 2026. The $140 10% pad is the value pick; only the $300 12% model states a warranty.',
+            badge: 'Review',
+            url: '/cardirun-walking-pad/',
+          },
+          {
+            title: 'Trisomy Walking Pad Review (2026): 12% and 15% Pads Checked',
+            description:
+              'Trisomy walking pads cost $95.99 to $195.99 on Amazon on 19 Dec 2026. The $195.99 pad has 15% auto incline, a handle bar, 450 lb and 6 mph.',
+            badge: 'Review',
+            url: '/trisomy-walking-pad/',
           },
           {
             title: 'JumpSport Rebounder Reviews (2026): 6 Models, Prices, Limits',
@@ -3028,6 +3063,13 @@ export const SECTIONS: Section[] = [
               'The two formats compared on deck, incline, noise, storage and true cost per year.',
             badge: 'Format',
             url: '/walking-pad-vs-treadmill/',
+          },
+          {
+            title: 'LifeSmart TM5000 vs TM6500 (2026): 16 vs 22-Inch Screen Compared',
+            description:
+              'LifeSmart TM5000 vs TM6500: same 4.0 HP, 14 mph and 20 x 60 in. belt. The TM6500 adds a 22 in. screen and 325 lb; the TM5000 is $1,699 on Amazon.',
+            badge: 'Comparison',
+            url: '/lifesmart-tm5000-vs-tm6500/',
           },
           {
             title: 'Mini Trampoline vs Rebounder: Same Thing? 6 Real Differences',

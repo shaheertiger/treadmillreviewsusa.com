@@ -64,6 +64,7 @@ export default {
             chosen because it is the best answer to a different question: the widest range, the highest bar, the most
             positions, the only tilting bar, the lowest price. Every price is the one Amazon showed on Monday 7 December
             2026; the WalkingPad X214 was the same price on WalkingPad's own store that day.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "Cardirun",
     category: "The Best-Value Cardirun: 10%, 350 lb and a Handle for $140",
     badge: "Best Cardirun Walking Pad",
-    amazonUrl: "https://www.amazon.com/s?k=Cardirun%20Walking%20Pad%20With%2010%25%20Incline%20%26%20Handle%20Bar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FT38DHTT?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41jiC3XB86L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $140 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":140,"high":140},
@@ -41,9 +41,9 @@ const PRODUCTS = [
     brand: "Cardirun",
     category: "The Powered-Incline Cardirun, With a Stated 2-Year Warranty",
     badge: "Best for Incline",
-    amazonUrl: "https://www.amazon.com/s?k=Cardirun%20Walking%20Pad%20With%2012%25%20Auto%20Incline%20%26%20Handle%20Bar%2C%20Powered%20by%20Bosch+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H6PLWDJZ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41HBXeQYIoL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $300 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":300,"high":300},
@@ -69,9 +69,9 @@ const PRODUCTS = [
     brand: "Cardirun",
     category: "The Heaviest-Duty Cardirun: 400 lb and Full Handrails",
     badge: "Highest Capacity",
-    amazonUrl: "https://www.amazon.com/s?k=Cardirun%20Foldable%20Treadmill%20With%2010%25%20Incline%2C%20Powered%20by%20Bosch+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DHLB1PWT?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/411FK8v3aaL._SL500_.jpg","width":460,"height":500},
     reviewUrl: null,
     priceRange: "About $250 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":250,"high":250},
@@ -123,9 +123,9 @@ const PRODUCTS = [
     brand: "WELLFIT",
     category: "The Near-Twin That States Its Warranty",
     badge: "Closest Alternative",
-    amazonUrl: "https://www.amazon.com/s?k=WELLFIT%20Christmas%20Edition%20Walking%20Pad%20With%2010%25%20Incline%20%26%20Handle%20Bar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HKWCVSW7?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/417Aw3jt-nL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $160 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":160,"high":160},
@@ -145,13 +145,13 @@ const PRODUCTS = [
   },
   {
     id: "urevo-strol-2e-pro",
-    name: "UREVO Strol 2E Pro Smart Walking Pad",
+    name: "UREVO Strol 2E Pro Smart Walking Pad With Incline and Handle",
     brand: "UREVO",
     category: "A 12% Handle Pad From a Bigger Brand",
     badge: "Bigger-Brand Alternative",
-    amazonUrl: "https://www.amazon.com/dp/B0B2ZK7NDB?tag=sktiger-20&linkCode=ll1",
+    amazonUrl: "https://www.amazon.com/dp/B0HG98DQCP?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: {"url":"https://m.media-amazon.com/images/I/41egHsi8qeL._SL500_.jpg","width":500,"height":500},
+    image: {"url":"https://m.media-amazon.com/images/I/41E2Pt7L+3L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $198 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":198,"high":198},
@@ -346,10 +346,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 
       <figure class="ed-hero">
         <div class="ed-hero-collage">
-          <a href="#cardirun-pink-10-incline-handle-bar"><img src="https://m.media-amazon.com/images/I/41fC96LrMvL._SL500_.jpg" alt="Cardirun Pink Walking Pad With 10% Incline &amp; Handle Bar" width="500" height="500" decoding="async" /></a>
-          <a href="#urevo-strol-2e-pro"><img src="https://m.media-amazon.com/images/I/41egHsi8qeL._SL500_.jpg" alt="UREVO Strol 2E Pro Smart Walking Pad" width="500" height="500" decoding="async" /></a>
+          <a href="#cardirun-10-incline-handle-bar-walking-pad"><img src="https://m.media-amazon.com/images/I/41jiC3XB86L._SL500_.jpg" alt="Cardirun Walking Pad With 10% Incline &amp; Handle Bar" width="500" height="500" decoding="async" /></a>
+          <a href="#cardirun-12-auto-incline-walking-pad-bosch"><img src="https://m.media-amazon.com/images/I/41HBXeQYIoL._SL500_.jpg" alt="Cardirun Walking Pad With 12% Auto Incline &amp; Handle Bar, Powered by Bosch" width="500" height="500" decoding="async" /></a>
+          <a href="#cardirun-foldable-treadmill-10-incline-bosch"><img src="https://m.media-amazon.com/images/I/411FK8v3aaL._SL500_.jpg" alt="Cardirun Foldable Treadmill With 10% Incline, Powered by Bosch" width="460" height="500" decoding="async" /></a>
         </div>
-        <figcaption>Cardirun Pink Walking Pad With 10% Incline &amp; Handle Bar · UREVO Strol 2E Pro Smart Walking Pad</figcaption>
+        <figcaption>Cardirun Walking Pad With 10% Incline &amp; Handle Bar · Cardirun Walking Pad With 12% Auto Incline &amp; Handle Bar, Powered by Bosch · Cardirun Foldable Treadmill With 10% Incline, Powered by Bosch</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -387,7 +388,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <a href={PRODUCTS[4].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
-              <span class="tp-label"><span class="tp-award">Bigger-Brand Alternative:</span> <a href="#urevo-strol-2e-pro">UREVO Strol 2E Pro Smart Walking Pad</a></span>
+              <span class="tp-label"><span class="tp-award">Bigger-Brand Alternative:</span> <a href="#urevo-strol-2e-pro">UREVO Strol 2E Pro Smart Walking Pad With Incline and Handle</a></span>
               <a href={PRODUCTS[5].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
           </ul>

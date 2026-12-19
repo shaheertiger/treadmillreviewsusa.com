@@ -77,6 +77,8 @@ export default {
             We have not tested these walking pads. They were chosen from published specifications,
             brand and retailer listings, warranty terms and independent coverage, and the claims on
             this page stay within what those sources support.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>
           <p>
             We started from one hard filter: a belt or walking area of at least 47 inches, stated by

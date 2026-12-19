@@ -69,6 +69,7 @@ export default {
             There is no industry definition, so this page uses three measurements you can check on any listing or spec
             sheet. A treadmill counts as small here if it meets at least two of them, and it must still have side rails
             or a handlebar and a console; a flat pad with only a remote is a walking pad.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
             <thead>

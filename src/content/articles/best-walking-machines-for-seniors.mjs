@@ -86,6 +86,8 @@ export default {
             clinical assessment: a doctor or physiotherapist who knows you can tell you which row you are
             really in, and that conversation is worth having before you spend several hundred dollars.
            If you are choosing by the room it has to fit, our guide to the <a href="/best-walking-treadmills-for-home/">best walking treadmills for home</a> sorts six folding and compact machines by room size and by walker.
+           If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>
           ${table(
             ['If the walker…', 'Choose', 'Avoid'],

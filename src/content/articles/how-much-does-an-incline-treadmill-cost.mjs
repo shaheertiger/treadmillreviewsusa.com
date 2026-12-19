@@ -72,6 +72,7 @@ export default {
             figures each listing or maker page states. It is a price survey, not a ranking: a dearer machine is not
             always the better one for you. Where we found the same model on Amazon and the maker&rsquo;s store, both prices
             are shown.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
             <thead>

@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "Abonow",
     category: "Cheapest Compact With Rails ($200-$300)",
     badge: "Manual Compact Tier",
-    amazonUrl: "https://www.amazon.com/s?k=Abonow%20Treadmill%20with%20Manual%208%25%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FF41W2KT?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41TRFJr2N-L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $200 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":200,"high":200},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "UMAY",
     category: "Cheapest Auto-Incline Compact ($290)",
     badge: "Budget Auto-Incline Tier",
-    amazonUrl: "https://www.amazon.com/s?k=UMAY%20Fitness%20Treadmill%20with%202-20%25%20Auto%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HQ43CN3J?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41QOFLtlskL._SL500_.jpg","width":400,"height":500},
     reviewUrl: null,
     priceRange: "About $290 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":290,"high":290},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "MERACH",
     category: "Upright Compact With Incline ($360)",
     badge: "Mid Auto-Incline Tier",
-    amazonUrl: "https://www.amazon.com/s?k=MERACH%20T12%20Foldable%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0F1L2BF59?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/414xvELvcgL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $360 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":360,"high":360},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "XTERRA",
     category: "Compact With a Full Spec Sheet ($550-$636)",
     badge: "Spec-Sheet Compact Tier",
-    amazonUrl: "https://www.amazon.com/s?k=XTERRA%20Fitness%20TRX1200%20Compact%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FLSLPYS6?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41QdXIuP-yL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $636 (Amazon, 19 Dec 2026); $549.99 at XTERRA",
     priceBounds: {"low":549.99,"high":636},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "Sunny Health & Fitness",
     category: "Roomiest Compact Deck ($700)",
     badge: "Premium Compact Tier",
-    amazonUrl: "https://www.amazon.com/s?k=Sunny%20Health%20%26%20Fitness%20Auto%20Incline%20Treadmill%2C%20Fully%20Assembled%20(20%22%20Belt)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CR6WB19J?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41d+dkPxClL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $700 (Amazon, 19 Dec 2026)",
     priceBounds: {"low":700,"high":700},
@@ -345,9 +345,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 
       <figure class="ed-hero">
         <div class="ed-hero-collage">
-          <a href="#nordictrack-t-series-10"><img src="https://m.media-amazon.com/images/I/31wLaGglpFL._SL500_.jpg" alt="NordicTrack T Series 10 Treadmill" width="500" height="500" decoding="async" /></a>
+          <a href="#abonow-8-incline"><img src="https://m.media-amazon.com/images/I/41TRFJr2N-L._SL500_.jpg" alt="Abonow Treadmill with Manual 8% Incline" width="500" height="500" decoding="async" /></a>
+          <a href="#umay-2-20-auto-incline"><img src="https://m.media-amazon.com/images/I/41QOFLtlskL._SL500_.jpg" alt="UMAY Fitness Treadmill with 2-20% Auto Incline" width="400" height="500" decoding="async" /></a>
+          <a href="#merach-t12"><img src="https://m.media-amazon.com/images/I/414xvELvcgL._SL500_.jpg" alt="MERACH T12 Foldable Treadmill" width="500" height="500" decoding="async" /></a>
         </div>
-        <figcaption>NordicTrack T Series 10 Treadmill</figcaption>
+        <figcaption>Abonow Treadmill with Manual 8% Incline · UMAY Fitness Treadmill with 2-20% Auto Incline · MERACH T12 Foldable Treadmill</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -438,6 +440,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             There is no industry definition, so this page uses three measurements you can check on any listing or spec
             sheet. A treadmill counts as small here if it meets at least two of them, and it must still have side rails
             or a handlebar and a console; a flat pad with only a remote is a walking pad.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
             <thead>

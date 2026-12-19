@@ -65,6 +65,8 @@ export default {
             Six pads, each the best answer to a different question: the best all-round pad, the best for working at
             a desk, the steepest climb, the most support for jogging, the longest warranty and the smallest
             footprint. Every price below is the one Amazon showed on Monday 14 December 2026.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

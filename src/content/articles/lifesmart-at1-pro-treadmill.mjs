@@ -96,6 +96,7 @@ export default {
             From the Amazon listing (ASIN B0FG9VM8HG, brand LifeSmart Global), read on 7 December 2026, unless marked.
             The listing&rsquo;s title spells the model &ldquo;AT1Pro&rdquo;; an older listing spells it &ldquo;AT1 Pro&rdquo;
             with the same bullets.
+           Our <a href="/lifesmart-tm5000-vs-tm6500/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 vs TM6500</a> comparison sets the two side by side, row by row.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LifeSmart AT1 Pro</th></tr></thead>
