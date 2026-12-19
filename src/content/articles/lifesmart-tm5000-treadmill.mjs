@@ -144,7 +144,7 @@ export default {
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}"></th><th class="${th}">AT1 Pro</th><th class="${th}">TM3000</th><th class="${th}">TM4000C</th><th class="${th}">TM5000</th><th class="${th}">TM6500 (Costco)</th></tr></thead>
             <tbody>
-              <tr><td class="${td}">Price</td><td class="${td}">$599 (Amazon, 7 Dec)</td><td class="${td}">$1,199 (Amazon, 7 Dec)</td><td class="${td}">$1,199 (Amazon, 30 Nov)</td><td class="${td}"><strong>$1,699 (Amazon, 7 Dec)</strong></td><td class="${td}">$1,549.99 (Costco)</td></tr>
+              <tr><td class="${td}">Price</td><td class="${td}">$599 (Amazon, 7 Dec)</td><td class="${td}">$1,199 (Amazon, 7 Dec)</td><td class="${td}">$1,199 (Amazon, 30 Nov)</td><td class="${td}"><strong>$1,699 (Amazon, 7 Dec)</strong></td><td class="${td}">Not confirmed (Costco; check its page)</td></tr>
               <tr><td class="${td}">Belt</td><td class="${td}">16 x 47 in.</td><td class="${td}">20 x 55 in.</td><td class="${td}">20 x 60 in.</td><td class="${td}">20 x 60 in.</td><td class="${td}">20 x 60 in.</td></tr>
               <tr><td class="${td}">Speed</td><td class="${td}">0.6&ndash;7.5 mph</td><td class="${td}">0.6&ndash;12.5 mph</td><td class="${td}">0&ndash;14 mph</td><td class="${td}">0.6&ndash;14 mph</td><td class="${td}">Up to 14 mph</td></tr>
               <tr><td class="${td}">Incline / decline</td><td class="${td}">10% / -1%</td><td class="${td}">10% / -3%</td><td class="${td}">10% / -3%</td><td class="${td}"><strong>15% / -3%</strong></td><td class="${td}">Costco gives two figures</td></tr>
