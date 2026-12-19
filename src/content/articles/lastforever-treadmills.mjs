@@ -15,7 +15,7 @@ const table = (min, cols, rows) => `<div class="not-prose overflow-x-auto my-8">
 export default {
   slug: 'lastforever-treadmills',
   method: 'Based on Lastforever’s Amazon US listings and rival listings, checked 19 December 2026. Not tested hands-on.',
-  title: 'Lastforever Treadmill Reviews (2026): 6 Models, Long Rails Checked',
+  title: 'Lastforever Treadmill Reviews (2026): 6 Models, Long Rails',
   description:
     'Lastforever sells 6 treadmills on Amazon at $139.99 to $379.99 (19 Dec 2026). The $299.99 long-rail walker is the value pick; every spec is a listing claim.',
   crumbLabel: 'Lastforever Treadmills',
