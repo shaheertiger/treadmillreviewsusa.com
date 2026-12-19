@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-07',
-  modified: '2026-12-15',
+  modified: '2026-12-19',
   socialProof: '1.0k',
   h1: ['LifeSmart TM6500', 'PowerTouch Treadmill Review'],
   standfirst:
@@ -124,6 +124,7 @@ export default {
       html: `          <p>
             From Costco&rsquo;s listing (item 1975952) as recorded in our LifeSmart guide in November 2026 and as search
             engines held it on 7 December 2026, and from the TM6500 operating manual, unless marked.
+           Our <a href="/lifesmart-tm5000-vs-tm6500/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 vs TM6500</a> comparison sets the two side by side, row by row.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LifeSmart TM6500</th><th class="${th}">Source</th></tr></thead>

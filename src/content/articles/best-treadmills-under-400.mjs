@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-26',
-  modified: '2026-12-09',
+  modified: '2026-12-19',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'Under $400'],
   standfirst:
@@ -61,6 +61,8 @@ export default {
             Six folding treadmills, each with handrails and a console, chosen so that no two are
             the best answer to the same question. Every price is the one Amazon showed on
             26 November 2026, the day before Black Friday.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

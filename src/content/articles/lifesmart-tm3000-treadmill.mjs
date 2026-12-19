@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-19',
   socialProof: '1.0k',
   h1: ['LifeSmart TM3000', 'Treadmill Review'],
   standfirst:
@@ -92,7 +92,8 @@ export default {
     {
       id: 'specifications',
       heading: 'LifeSmart TM3000 Specifications',
-      html: `          <p>From the Amazon listing (seller brand LifeSmart Global), read through Amazon&rsquo;s product API on 7 December 2026, unless marked.</p>
+      html: `          <p>From the Amazon listing (seller brand LifeSmart Global), read through Amazon&rsquo;s product API on 7 December 2026, unless marked. Our <a href="/lifesmart-tm5000-vs-tm6500/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 vs TM6500</a> comparison sets the two side by side, row by row.
+          </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LifeSmart TM3000</th></tr></thead>
             <tbody>

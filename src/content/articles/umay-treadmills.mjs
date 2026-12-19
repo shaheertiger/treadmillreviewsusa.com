@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-05',
-  modified: '2026-12-10',
+  modified: '2026-12-19',
   socialProof: '1.5k',
   h1: ['UMAY Treadmills:', 'What the Figures Really Say'],
   standfirst:
@@ -165,6 +165,7 @@ export default {
             What UMAY does not give you is much independent evidence. We found no hands-on review of the
             SF20, U20F or L20. Our cards below therefore carry only the figures we could confirm against
             a manual or a second retailer, and say plainly where UMAY contradicts itself.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>`,
     },
     {

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-04',
-  modified: '2026-12-16',
+  modified: '2026-12-19',
   socialProof: '1.1k',
   h1: ['Best Walking Pads', 'for Jogging'],
   standfirst:
@@ -68,6 +68,8 @@ export default {
             Amazon showed on 4 December 2026. The order is by belt length, because for jogging that matters more than any
             other figure.
            If you want a pad that both tilts and reaches running speed, our guide to the <a href="/fastest-walking-pads-with-incline/">fastest walking pads with incline</a> compares seven 2-in-1 pads that reach 6 to 8 mph.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[820px] w-full text-sm border-collapse">
             <thead>

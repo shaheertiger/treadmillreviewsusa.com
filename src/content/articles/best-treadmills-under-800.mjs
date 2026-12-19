@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills Under $800',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-09-08',
-  modified: '2026-12-11',
+  modified: '2026-12-19',
   socialProof: '5.4k',
   h1: ['Best Treadmills', 'Under $800'],
   standfirst:
@@ -39,6 +39,8 @@ export default {
             <strong>Continuous-duty horsepower reaches 2.5 to 2.75.</strong> Up from 1.5 to 2.25.
             More importantly, the motor now has margin — it is not working near its limit during
             ordinary use, which is what determines whether it survives rising belt friction.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>
           <p>
             <strong>Assembled weight passes about 180 lbs.</strong> Up from 60 to 130. The frame

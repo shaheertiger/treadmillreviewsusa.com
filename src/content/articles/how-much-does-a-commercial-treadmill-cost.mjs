@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-21',
-  modified: '2026-12-15',
+  modified: '2026-12-19',
   socialProof: '1.2k',
   h1: ['How Much Does a', 'Commercial Treadmill Cost?'],
   standfirst: `A new full-commercial gym treadmill listed at roughly $9,000 to $14,000 at US dealers in November 2026, and a remanufactured one from about $2,500 to $4,000. Here is what each brand charges, where the light-commercial and used prices fall, and what delivery, service and leasing add.`,
@@ -75,6 +75,7 @@ export default {
             November 2026 unless the row says otherwise. Where a maker publishes no price at all, the
             table says so rather than filling the gap with a guess, because a made-up figure is worse
             than none when you are about to ask a dealer for a quote.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-23',
-  modified: '2026-12-10',
+  modified: '2026-12-19',
   socialProof: '1.1k',
   h1: ['Walking Pad vs Treadmill', 'for Seniors: Which Is Safer?'],
   standfirst:
@@ -78,6 +78,8 @@ export default {
             a typical example of each. Figures are the makers' or the Amazon listings' published ones;
             prices are the Amazon prices shown on 23 November 2026 and move often, especially in the week
             of <a href="/treadmill-black-friday-deals/" class="text-[#0F62FE] font-medium" data-autolink>Black Friday</a>.
+           If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
             <thead>

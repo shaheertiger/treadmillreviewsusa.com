@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-19',
   socialProof: '1.1k',
   h1: ['LifeSmart TM4000', 'PowerTouch Treadmill Review'],
   standfirst:
@@ -166,6 +166,7 @@ export default {
             warranty from LifeSmart&rsquo;s own pages as recorded on 5 November 2026. Rows marked &ldquo;not stated&rdquo; are
             figures we could not find in a LifeSmart or Amazon source; LifeSmart&rsquo;s store refused our connection on
             7 December, so we could not read its spec sheet again.
+           Our <a href="/lifesmart-tm5000-vs-tm6500/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 vs TM6500</a> comparison sets the two side by side, row by row.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LifeSmart TM4000C</th><th class="${th}">Source</th></tr></thead>

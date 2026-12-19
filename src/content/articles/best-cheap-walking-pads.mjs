@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-01',
-  modified: '2026-12-16',
+  modified: '2026-12-19',
   method:
     'How we chose: Amazon listings (titles and bullet points) read through Amazon’s product API on 1 Dec 2026, plus makers’ own pages where they loaded. Not tested hands-on.',
   h1: ['Best Cheap', 'Walking Pads'],
@@ -91,6 +91,8 @@ export default {
             For one budget brand whose listings make big claims, see our
             <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a>.
            If your budget stops at $200, our guide to the <a href="/best-cheap-walking-pads-with-incline/">best cheap walking pads with incline</a> compares seven pads from $99.98 to $195.99, including 12% and 15% auto incline models.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>`,
     },
     {

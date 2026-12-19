@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-01',
-  modified: '2026-12-12',
+  modified: '2026-12-19',
   h1: ['Toputure Walking Pad Review:', 'Five Models, Checked'],
   standfirst:
     'Toputure sells five walking pads on Amazon US, listed seven times, from $164.99 to $399.99 on 1 December 2026. The $164.99 10% incline pad is the best value: a 3.0 HP brushless motor, 300 lb, 6.2 mph and a stated belt size. The $269.99 model is the one to buy for a powered 15% incline. Every listing that states a warranty says one year.',
@@ -249,6 +249,8 @@ export default {
             little about itself outside its listings.</strong> A search of Amazon US for “Toputure” on 1 December 2026
             returned seven walking pad listings carrying the brand, and nothing else: no ellipticals, dumbbells or
             accessories, which makes it narrower than most Amazon-first fitness brands. Our <a href="/vitalwalk-walking-pad/" class="text-[#0F62FE] font-medium">Vitalwalk walking pad review</a> covers another Amazon brand selling incline pads.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>
           <p>
             We tried the brand’s website, toputure.com, on 1 December 2026. It answered with a “verifying your connection”

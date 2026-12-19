@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-30',
-  modified: '2026-12-12',
+  modified: '2026-12-19',
   h1: ['Yagud Walking Pad Review:', 'Four Models, Checked'],
   standfirst:
     'Yagud is an Amazon home-fitness brand that sells four walking pads, from $93.49 to $339 on Cyber Monday, 30 November 2026. The $135.99 folding model with handrails is the one to consider: it is the only cheap Yagud that states its belt size, 300 lb capacity and top speed. The $339 auto-incline pad lists the same 12%, 450 lb and app features as rival listings costing $162 to $265.',
@@ -228,6 +228,8 @@ export default {
             Yagud under-desk elliptical leg exercisers at $50.99, a Yagud adjustable dumbbell set at $216.59, an <a href="/best-adjustable-kettlebells/" class="text-[#0F62FE] font-medium" data-autolink>adjustable
             kettlebell</a> and a two-in-one hip abductor machine. That pattern, a wide catalogue of compact home equipment sold
             mainly through Amazon, is typical of the brands that now fill Amazon’s walking pad results. Our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a> looks at another name from those results.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>
           <p>
             We tried to read Yagud’s own website, yagud.com, on 30 November 2026. It returned a “verifying your connection”

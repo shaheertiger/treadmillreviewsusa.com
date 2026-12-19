@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-07',
-  modified: '2026-12-12',
+  modified: '2026-12-19',
   socialProof: '1.1k',
   h1: ['Best Walking Pads', 'With Desk'],
   standfirst:
@@ -64,6 +64,8 @@ export default {
             Seven pads that come with a removable desk, each the best answer to a different question: the clearest
             figures, the biggest desk, the powered incline, the steepest grade, the highest rating, the stated warranty
             and the lowest price. Every price is the one Amazon showed on Monday 7 December 2026.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-17',
-  modified: '2026-12-07',
+  modified: '2026-12-19',
   socialProof: '1.3k',
   h1: ['How Long Should Seniors Walk', 'on a Treadmill?'],
   standfirst:
@@ -65,6 +65,8 @@ export default {
             Both the US Centers for Disease Control and Prevention and the World Health
             Organization publish physical activity guidance for adults aged 65 and over. They are
             closely aligned, and both have three parts, not one.
+           If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>
           <p>
             <strong>Aerobic activity.</strong> The CDC recommends that adults 65 and older get at

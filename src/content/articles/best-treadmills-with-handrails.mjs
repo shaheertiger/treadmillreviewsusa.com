@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-06',
-  modified: '2026-12-10',
+  modified: '2026-12-19',
   socialProof: '1.7k',
   h1: ['The Best Treadmills', 'With Handrails'],
   standfirst:
@@ -68,6 +68,8 @@ export default {
             <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium">walking pads with a handrail</a>
             covers pads with a fold-up bar. Those usually give you one bar at the front, not rails down
             both sides, which is the difference this page is about.
+           If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>`,
     },
     {

@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Wellfit TM037',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-10-08',
-  modified: '2026-12-07',
+  modified: '2026-12-19',
   socialProof: '1.9k',
   h1: ['Wellfit Treadmill Reviews:', 'The TM037 Walking Pad'],
   standfirst:
@@ -81,6 +81,7 @@ export default {
             warranty terms in writing. Do not buy it to run on, to carry a heavy user every day for
             hours, or in the expectation of long manufacturer support. The rest of this page explains
             why each of those conditions is there.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
           </p>`,
     },
     {

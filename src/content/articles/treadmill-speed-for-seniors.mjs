@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-17',
-  modified: '2026-12-10',
+  modified: '2026-12-19',
   socialProof: '1.4k',
   h1: ['What Speed Should a Senior', 'Walk on a Treadmill?'],
   standfirst:
@@ -75,6 +75,8 @@ export default {
             apparently healthy adults walking at their normal, comfortable pace over short
             measured courses, and reported average speeds by decade and sex. The figures below
             are those averages, converted from metres per second to miles per hour and rounded.
+           If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
+           If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

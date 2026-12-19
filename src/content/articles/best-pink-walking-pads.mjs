@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-02',
-  modified: '2026-12-07',
+  modified: '2026-12-19',
   socialProof: '1.1k',
   h1: ['Best Pink', 'Walking Pads'],
   standfirst:
@@ -66,6 +66,7 @@ export default {
             with the lightest stated weight, a budget pad with the widest belt, the cheapest pink pad we found, a pad
             with a vibration plate, a pad with a desk tabletop and the pad with the longest stated warranty. Prices are
             what Amazon showed on 2 December 2026.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
             <thead>

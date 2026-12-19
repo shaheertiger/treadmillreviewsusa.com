@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-27',
-  modified: '2026-12-07',
+  modified: '2026-12-19',
   socialProof: '1.0k',
   h1: ['UREVO Walking Pad', 'Troubleshooting'],
   standfirst:
@@ -69,6 +69,7 @@ export default {
       html: `          <p>
             Most “dead” UREVO pads are not broken. Work through these in order, with the pad unplugged for anything that
             involves the belt or the motor cover.
+           Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
           </p>
           <ol>
             <li><strong>Outlet and cord.</strong> UREVO’s Foldi 3S manual lists three causes when the pad will not work at

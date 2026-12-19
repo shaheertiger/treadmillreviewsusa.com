@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 18, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-10-09',
-  modified: '2026-12-18',
+  modified: '2026-12-19',
   socialProof: '2.3k',
   h1: ['Does Incline Walking', 'Build Glutes?'],
   standfirst:
@@ -54,6 +54,7 @@ export default {
             do far more for the glutes themselves. If you want the broader picture of what a
             session uphill does for the heart, calories and joints, see our companion page on
             <a href="/what-does-incline-walking-do/" class="text-[#0F62FE] font-medium">what incline walking does</a>.
+           Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
           </p>`,
     },
     {

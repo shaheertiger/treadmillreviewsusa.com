@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-25',
-  modified: '2026-12-15',
+  modified: '2026-12-19',
   h1: ['How Much Does a', 'Used Treadmill Cost?'],
   standfirst:
     'It depends far more on who is selling than on the brand. On 25 November 2026 maker scratch-and-dent units were selling at about 87% of the new price, remanufactured gym treadmills cost $3,799 to $10,599 at one specialist dealer, and one resale marketplace put a typical used Peloton Tread sale at about $1,800. With Black Friday cutting new prices this week, a used home treadmill is only a bargain once moving, wear parts and the missing warranty are counted. Here are the dated pairs, the hidden costs and the sums.',
@@ -71,6 +71,7 @@ export default {
             where the model is no longer sold new, with its direct replacement. The final column is simple division of
             the two figures shown, so you can see where the ratio comes from. We only included pairs where both numbers
             came from a seller&rsquo;s own page or a dated source already cited on this site.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
             <thead>

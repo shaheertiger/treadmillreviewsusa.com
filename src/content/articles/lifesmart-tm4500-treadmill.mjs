@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-19',
   socialProof: '1.2k',
   h1: ['LifeSmart TM4500', 'PowerTouch Treadmill Review'],
   standfirst:
@@ -123,6 +123,7 @@ export default {
             and will not be restocked&rdquo; and recommended the TM4000C as its direct replacement, with the same 3.5 HP
             brushless motor and PowerTouch fold. On 7 December 2026 our connection to LifeSmart&rsquo;s site failed, so we
             have no newer reading of that page; nothing we found since contradicts it.
+           Our <a href="/lifesmart-tm5000-vs-tm6500/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 vs TM6500</a> comparison sets the two side by side, row by row.
           </p>
           <p>
             Three things can make the TM4500 look current when it is not:

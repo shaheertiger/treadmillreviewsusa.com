@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 18, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-12',
-  modified: '2026-12-18',
+  modified: '2026-12-19',
   h1: ['Best Heavy Duty', 'Incline Treadmills'],
   standfirst:
     'A heavy-duty incline treadmill has to climb with a big load on the deck, every day, for years. The Spirit XT685 does that best on paper, with a 425 lb rating, 15 levels of incline, a 4.0 HP motor, 3-inch rollers, a 1-inch deck and a lifetime frame, motor and deck warranty; the Horizon 7.4 AT is the value pick and the only one whose listing states a continuous-duty motor.',
@@ -63,6 +63,7 @@ export default {
             most capacity, the best-specified drive, the longest warranty, the steepest grade or the lowest price for a
             high rating. Every price is the one Amazon showed on Saturday 12 December 2026. For machines that list a 40% grade, see our <a href="/best-40-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">40% incline treadmills</a> roundup. For machines rated to 25% and above, see our <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25 percent incline treadmills</a> guide.
            If your machine needs to climb as well as fit the room, our guide to the <a href="/best-incline-treadmills-for-home/" class="text-[#0F62FE] font-medium">best incline treadmills for home</a> works out the ceiling height and floor space for six picks.
+           If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

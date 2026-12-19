@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-28',
-  modified: '2026-12-01',
+  modified: '2026-12-19',
   socialProof: '1.0k',
   h1: ['How Much Does an', 'XTERRA Treadmill Cost?'],
   standfirst:
@@ -73,6 +73,7 @@ export default {
             its Sport-series runners and two of its Hikers carried a single price with no regular figure on
             28 November. The table gives both, the Amazon price where we could find a listing, the headline
             specifications from XTERRA’s own product pages, and whether you could order the machine that day.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
             <thead>

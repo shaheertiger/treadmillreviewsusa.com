@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2026-12-19',
   h1: ['How Much Does a', 'Treadmill Desk Cost?'],
   standfirst:
     'A treadmill desk costs about $150 to $350 if you slide a walking pad under a standing desk you already own, about $215 to $1,000 if you buy a pad and a new desk together, and $2,048 to $3,840 for an integrated office treadmill desk from LifeSpan, InMovement or iMovR. Every price below is from Amazon or the maker on 24 November 2026, with the totals for each setup, what the extra money buys and what it costs to run.',
@@ -67,6 +67,7 @@ export default {
             This table adds up complete setups from real listings, cheapest first. Each line is a pairing that works,
             not a recommendation for everyone: check the desk height column against your own height in the section on
             desks below before you buy. The cheapest all-in-one route is a pad with the desk attached, such as the <a href="/funmily-treadmills/" class="text-[#0F62FE] font-medium">FUNMILY treadmill desk</a>, though its listing figures are the seller’s claims.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>

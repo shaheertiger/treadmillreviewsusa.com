@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-19',
   socialProof: '1.0k',
   h1: ['LifeSmart TM5000', 'PowerTouch Treadmill Review'],
   standfirst:
@@ -96,6 +96,7 @@ export default {
             From the Amazon listing on 7 December 2026 unless marked. Rows marked &ldquo;LifeSmart store&rdquo; are figures
             LifeSmart&rsquo;s own product page gave on 5 November 2026, as recorded in our
             ${A('/lifesmart-treadmills/', 'LifeSmart guide')}; LifeSmart&rsquo;s site was not reachable from our tools on 7 December.
+           For every figure side by side, see our <a href="/lifesmart-tm5000-vs-tm6500/" class="text-[#0F62FE] font-medium">TM5000 vs TM6500 comparison</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LifeSmart TM5000</th></tr></thead>
@@ -144,7 +145,7 @@ export default {
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}"></th><th class="${th}">AT1 Pro</th><th class="${th}">TM3000</th><th class="${th}">TM4000C</th><th class="${th}">TM5000</th><th class="${th}">TM6500 (Costco)</th></tr></thead>
             <tbody>
-              <tr><td class="${td}">Price</td><td class="${td}">$599 (Amazon, 7 Dec)</td><td class="${td}">$1,199 (Amazon, 7 Dec)</td><td class="${td}">$1,199 (Amazon, 30 Nov)</td><td class="${td}"><strong>$1,699 (Amazon, 7 Dec)</strong></td><td class="${td}">$1,549.99 (Costco)</td></tr>
+              <tr><td class="${td}">Price</td><td class="${td}">$599 (Amazon, 7 Dec)</td><td class="${td}">$1,199 (Amazon, 7 Dec)</td><td class="${td}">$1,199 (Amazon, 30 Nov)</td><td class="${td}"><strong>$1,699 (Amazon, 7 Dec)</strong></td><td class="${td}">Not confirmed (Costco; check its page)</td></tr>
               <tr><td class="${td}">Belt</td><td class="${td}">16 x 47 in.</td><td class="${td}">20 x 55 in.</td><td class="${td}">20 x 60 in.</td><td class="${td}">20 x 60 in.</td><td class="${td}">20 x 60 in.</td></tr>
               <tr><td class="${td}">Speed</td><td class="${td}">0.6&ndash;7.5 mph</td><td class="${td}">0.6&ndash;12.5 mph</td><td class="${td}">0&ndash;14 mph</td><td class="${td}">0.6&ndash;14 mph</td><td class="${td}">Up to 14 mph</td></tr>
               <tr><td class="${td}">Incline / decline</td><td class="${td}">10% / -1%</td><td class="${td}">10% / -3%</td><td class="${td}">10% / -3%</td><td class="${td}"><strong>15% / -3%</strong></td><td class="${td}">Costco gives two figures</td></tr>

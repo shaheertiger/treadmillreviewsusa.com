@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-03',
-  modified: '2026-12-15',
+  modified: '2026-12-19',
   h1: ['How Much Does a', 'Heavy Duty Treadmill Cost?'],
   standfirst:
     'A heavy duty treadmill costs about $250 to $900 for an Amazon-brand listing that claims a 400 to 500 lb capacity, and about $1,200 to $4,250 for a machine from Sole, Horizon, BowFlex, Spirit or 3G Cardio rated 350 lb or more. The median of the 17 established-brand models we priced at 350 lb and up was $2,299; the median of the 13 Amazon-brand 400 lb-plus listings was $569.99. Every price below is from Amazon or the maker on 3 December 2026, with delivery, running and repair costs added.',
@@ -70,6 +70,7 @@ export default {
             states. Walking pads are left out (they are covered in our
             <a href="/best-walking-pads-for-heavy-people/" class="${lk}">walking pads for heavy people</a> guide), and so are
             models whose listing does not state a capacity. Each model is counted once, at the lowest price we saw that day.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>

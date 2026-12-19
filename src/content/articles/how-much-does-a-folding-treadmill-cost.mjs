@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 19, 2026',
   published: '2026-12-01',
-  modified: '2026-12-15',
+  modified: '2026-12-19',
   h1: ['How Much Does a', 'Folding Treadmill Cost?'],
   standfirst:
     'A folding treadmill costs about $127 to $600 for a fold-flat walking pad or 2-in-1, $238 to $600 for a budget full-size folder, $616 to $1,100 for a mid-range folding treadmill with power incline, and $1,199 to $2,700 for a premium model from Sole, NordicTrack or Horizon. The median full-size folding treadmill we priced was about $875. Every price below is from Amazon or the maker on 1 December 2026, with delivery, assembly and running costs added.',
@@ -70,6 +70,7 @@ export default {
             This table sorts the folding treadmills on sale on 1 December 2026 into four tiers. The tiers overlap at the
             edges, because a $600 fold-flat machine and a $600 upright-folding runner are different things at the same
             price; what separates them is deck size, motor, incline and how the frame folds.
+           A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
