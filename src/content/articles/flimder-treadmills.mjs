@@ -308,8 +308,8 @@ export default {
             network of a bigger brand. Only two of its six designs state a warranty, the brand’s site was not reachable,
             and the listings leave out figures (belt size, motor size, deck height) that matter for some buyers. The same
             pattern runs through the Amazon brands we have read this way, including
-            <a href="/toputure-walking-pad/" class="${a}">Toputure</a> and
-            <a href="/wellfit-tm037-treadmill/" class="${a}">WELLFIT</a>.
+            Toputure and
+            WELLFIT.
           </p>
           <p>
             FLIMDER also sells a dog treadmill (a “Pet Pacer” at $215.99 on 20 December 2026, with three deck sizes and
@@ -330,7 +330,7 @@ export default {
             ['Walking Pad (green, blue, black, pink)', '$129.99 / $129.99 / $139.99 / no price', '0.5–4.0 mph', '6% adjustable', '35.46 x 14.775 in.', '300 lb', 'Brushless, HP not stated', 'Flat, 4.13 in.', 'None'],
             ['Walking Pad, 6% Manual Incline, 310 lb (3 listings)', '$139.99 each', '0.5–4.0 mph', '6% manual', '35 x 15 in.', '310 lb', '2.5 HP (title)', 'Flat, 4.13 in.', 'None'],
             ['Foldable Treadmill With Handle Bar', '$209.99', '0.5–6.0 mph', 'Not stated', '39.40 x 14.78 in.', '300 lb', '2.5 HP', 'Yes', 'Anti-slip handrails'],
-            ['FLIMDEER Folding Treadmill', '$249.99 (copy: $269.99)', '0.5–7.5 mph', '3 manual levels', '39.4 x 15.4 in.', '265 lb', '2.5 HP', 'Yes, 8.67 in.', 'Pulse grips (handle not described)'],
+            ['FLIMDEER Folding Treadmill', '$249.99 (copy: $269.99)', '0.5–7.5 mph', '3 manual levels', '39.4 x 15.4 in.', '265 lb', '2.5 HP', 'Yes, 8.67 in.', 'Not described'],
             ['Compact Home Treadmill (gray, black)', '$269.99 each', '0.5–6.0 mph', 'Manual, 3 levels', 'Not stated', '220 lb', 'Not stated', 'Not stated', 'Grip heart rate sensors'],
             ['Senior Treadmill With Handrail (3 listings)', '$319.99 / $389.99 / $399.99', '0.5–6 mph; Model 02 to 7.5 mph', 'Model 01: manual 2-level', 'Not stated', '300 lb', '2.5 HP', 'Yes, vertical', 'Extra-long handrails'],
           ])}
@@ -389,10 +389,9 @@ export default {
             one for bullets that are word for word the same.
           </p>
           <p>
-            For a wider view of what each price band of pad buys, our
-            <a href="/best-cheap-walking-pads/" class="${a}">best cheap walking pads</a> and
-            <a href="/best-treadmills-under-300/" class="${a}">best treadmills under $300</a> guides cover the rest of the
-            market at these prices.
+            None of these prices includes delivery to an upstairs room or removal of the old machine, and Amazon prices
+            on budget fitness brands move often, sometimes daily. Check the price in your basket, not the one in a search
+            result, before you order.
           </p>`,
     },
     {
@@ -422,8 +421,8 @@ export default {
             height, so you cannot compare the claim with a treadmill that states one. The CIIHI at the same $319.99 states a
             front rail as well as side rails, a 0.3 mph start in 0.1 mph steps and a 41.5 by 16-inch deck; FLIMDER states a
             0.5 mph start and no deck size. For an older walker, a slower first step and a wider deck are worth as much as a
-            longer rail. Our <a href="/best-treadmills-with-handrails/" class="${a}">best treadmills with handrails</a> guide
-            ranks machines by the rails their makers actually describe.
+            longer rail. Ask the seller for the rail length and the deck height before you
+            order if either matters to you.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How much walking is the target?</h3>
           <p>
@@ -461,9 +460,8 @@ export default {
           <p>
             A 35.5-inch belt is short. The usual figure quoted for walking-only pads is 36 to 40 inches, and a belt this
             length suits a steady walk at a desk better than a long, brisk stride. The width, just under 15 inches, leaves
-            less room for the drift that happens when you are typing and walking at once. If you are tall or walk fast, our
-            guide to the <a href="/walking-pad-buying-guide/" class="${a}">walking pad buying guide</a> explains how belt
-            length and speed fit together.
+            less room for the drift that happens when you are typing and walking at once. If you are tall or walk fast, measure your stride at your usual pace
+            before you choose a 35-inch belt.
           </p>
           <p>
             The 6% incline is modest. Pads from other brands at the same price claim 8% to 10% and, in the Cardirun’s case,
@@ -573,10 +571,9 @@ export default {
           <p>
             The weakest case is the Senior Treadmill at its higher prices. Paying $389.99 or $399.99 for a listing that does
             not say which of three models you get, or give a belt size, is hard to justify when the CIIHI and Lastforever
-            listings name their rails, decks and speeds for the same money or less. If you are buying for a parent, see our
-            <a href="/best-walking-pads-for-seniors/" class="${a}">best walking pads for seniors</a> and
-            <a href="/walking-pad-vs-treadmill-for-seniors/" class="${a}">walking pad vs treadmill for seniors</a> before
-            choosing between a pad and a railed treadmill.
+            listings name their rails and speeds for the same money or less. If you are buying for a parent, see our
+            <a href="/best-walking-pads-for-seniors/" class="${a}">best walking pads for seniors</a> before choosing
+            between a pad and a railed treadmill.
           </p>`,
     },
     {
@@ -609,8 +606,7 @@ export default {
             up incline (2% at most) and speed (5.5 mph), which few older walkers will miss. If colour is part of the choice,
             the pink FLIMDER is set against seven other pink pads in our
             <a href="/best-pink-walking-pads/" class="${a}">best pink walking pads</a> guide; for every brand at once, go
-            back to the <a href="/best-walking-pads/" class="${a}">best walking pads</a> overview or the pads you can order
-            today in <a href="/best-walking-pads-on-amazon/" class="${a}">best walking pads on Amazon</a>.
+            back to the <a href="/best-walking-pads/" class="${a}">best walking pads</a> overview.
           </p>`,
     },
   ],
@@ -690,7 +686,7 @@ export default {
     {
       kicker: 'Roundup',
       title: 'Best Treadmills With Handrails',
-      blurb: 'Treadmills ranked by the rails their makers describe.',
+      blurb: 'Treadmills with side and front rails for steadier walking.',
       url: '/best-treadmills-with-handrails/',
     },
     {

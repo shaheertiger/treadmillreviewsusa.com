@@ -150,10 +150,10 @@ export default {
           </p>
           <h3>How to tell whether a rail height will suit you</h3>
           <p>
-            Stand in your walking shoes with your arms relaxed and measure from the floor to your wrist crease, then add
-            the treadmill's step-up height to your own height off the floor in your head: on the belt you stand that much
-            taller. On the Jogtica 400 lb model, the rail is 37.8 inches above the belt, so a walker whose wrist crease is
-            around 34 to 38 inches from the floor will rest a hand on it with a slight bend at the elbow. A rail that sits
+            Stand in your walking shoes with your arms relaxed and measure from the floor to your wrist crease. On the
+            belt, that is the figure to compare with the rail's height above the belt, not above the floor. On the Jogtica
+            400 lb model the rail is 37.8 inches above the belt, so it suits a walker whose wrist crease sits a little below
+            that, leaving a slight bend at the elbow. A rail that sits
             too low makes you stoop; one that sits too high hunches the shoulders. Our
             <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium">guide to holding treadmill handrails</a>
             explains how light a touch should be once you are steady.
@@ -192,11 +192,8 @@ export default {
           <p>
             The most overlooked item is the safety key. It only works when it is clipped to your clothing, every session,
             from the first step. Several listings here describe it as the thing that stops the belt if you slip or drift
-            back; none of that helps if the clip is in a drawer. If yours goes missing, our guide to the
-            <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">best treadmill safety keys</a>
-            covers replacements, and our wider
-            <a href="/treadmill-safety-tips/" class="text-[#0F62FE] font-medium">treadmill safety tips</a>
-            cover the room, the cord and the habits around the machine.
+            back; none of that helps if the clip is in a drawer. If yours goes missing, stop using the treadmill until you have a
+            replacement from the maker, and keep a spare once you do.
           </p>`,
     },
     {
@@ -212,7 +209,7 @@ export default {
             each side, and if you drift towards the back of the belt the rail is still under your hand. Best for walkers
             who want a light touch for confidence.</li>
             <li><strong>Side rails plus a front bar (Redliro).</strong> The front bar gives something to hold squarely
-            while you stand on the side rails' footing, start the belt and find your pace, and a natural place to grip
+            in front of you while you start the belt and find your pace, and a natural place to grip
             when you slow down to stop. Best for walkers who feel least steady at the start and end of a session.</li>
             <li><strong>Multi-grip rails (Ksports).</strong> The listing describes grip positions along the top, middle and
             sides. A lower grip lets a shorter walker, or someone who prefers a forearm rest, find a comfortable
@@ -301,7 +298,7 @@ export default {
           <p>
             Warranty is a better guide to a maker's confidence than stars. Of these listings, only the two Jogticas state
             terms in their bullets: a 30-day replacement and one year of free parts. For the rest, ask the seller in
-            writing before you buy. Full-size treadmills from Horizon, Sole and Spirit carry far longer cover; our
+            writing before you buy. Full-size treadmills such as Horizon's carry longer frame and motor cover; our
             <a href="/best-incline-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best incline treadmills for seniors</a>
             compares them.
           </p>`,
@@ -332,8 +329,7 @@ export default {
             fall.</li>
           </ol>
           <p>
-            Our <a href="/treadmill-workout-for-seniors/" class="text-[#0F62FE] font-medium">treadmill workout for seniors</a>
-            gives a week-by-week plan once the basics feel easy. If you have had a fall, an operation or a new diagnosis,
+            Once the basics feel easy, add time before you add speed, a few minutes a week. If you have had a fall, an operation or a new diagnosis,
             talk to your doctor or physical therapist before you start and follow their limits on speed and time.
           </p>`,
     },
@@ -346,9 +342,7 @@ export default {
           </p>
           <ul>
             <li><strong>Room either side.</strong> Leave space beside each rail to step on from the side if needed, and
-            space behind the deck in case you step off the back. Our guide to
-            <a href="/treadmill-dimensions-space-requirements/" class="text-[#0F62FE] font-medium">treadmill dimensions and space</a>
-            gives the clearances.</li>
+            space behind the deck in case you step off the back. Your manual gives the clearances the maker requires.</li>
             <li><strong>Who will fold it.</strong> If the rails must come off to fold, decide who will refit them and how
             often. A machine that stays set up in one spot is safer for a walker who lives alone.</li>
             <li><strong>Moving it.</strong> The Redliro listing says its front wheels let you move it without removing the
@@ -359,9 +353,7 @@ export default {
           </ul>
           <p>
             If a machine with rails will not fit, a walking pad with a fold-up front bar is a smaller compromise, though it
-            offers far less to hold. Our guide to the
-            <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium">best walking pads with handrail</a>
-            compares them.
+            offers far less to hold. Weigh that trade-off honestly for a walker who needs support.
           </p>`,
     },
     {
