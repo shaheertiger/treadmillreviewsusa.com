@@ -173,11 +173,12 @@ const schema = {
         },
         {
           "@type": "Question",
-          name: "Should an older walker use the handrails on a treadmill?",
+          name: "What is the best treadmill for seniors at home?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Light contact for balance is sensible and worth doing. Leaning on the rails and supporting your weight through them is not, because it reduces the workload substantially and encourages a stooped posture. The useful distinction is a hand resting on the rail versus a hand gripping it, and if you cannot walk without gripping, the speed is too high.",
+            text: "For most older walkers at home we would choose the Sole F63: long side rails, a large-digit console and no app needed to start a walk. If balance or joint problems are the reason for buying, the Life Fitness T3 is worth its premium; on a tight budget, the Exerpeutic Senior Fitness Treadmill suits walking only. Before buying any of them, measure the room against the clearance in the owner's manual, confirm a suitable wall outlet, and arrange for someone else to assemble it.",
           },
+        },
         },
         {
           "@type": "Question",
@@ -195,6 +196,14 @@ const schema = {
             text: "It is more controlled, which is its main advantage: an even surface, no kerbs or uneven paving, a handrail within reach, and no weather. Outdoor walking has its own benefits and neither replaces the other. For anyone whose walking has been limited by fear of falling on uneven ground or by winter conditions, a treadmill removes the specific obstacle that was stopping them.",
           },
         },
+        {
+          "@type": "Question",
+          name: "Is a manual treadmill safer than a powered one for seniors?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually not. On a manual treadmill your feet drive the belt, so the hardest push comes at the start when balance is least settled, the speed follows your stride instead of a setting, and there is no motor for a safety key to stop. A powered treadmill with a slow starting speed, a safety key and long rails is the safer choice for most older walkers. Talk to your doctor or physical therapist before choosing either if balance is a concern.",
+          },
+        },
       ],
     },
     {
@@ -203,7 +212,7 @@ const schema = {
       description: description,
       author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
       datePublished: "2026-09-03",
-      dateModified: "2026-12-13",
+      dateModified: "2026-12-20",
       publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
     },
     ...PRODUCTS.map((product) => ({
@@ -223,7 +232,7 @@ const schema = {
   ogType="article"
   article={{
     publishedTime: "2026-09-03",
-    modifiedTime: "2026-12-13",
+    modifiedTime: "2026-12-20",
     author: "Shaheer Ali Khan",
     section: "Fitness Equipment",
     tags: [
@@ -255,7 +264,7 @@ const schema = {
             Buyer's Guide
           </span>
           <span class="bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">
-            Updated September 2026
+            Updated December 2026
           </span>
         </div>
         <h1 class="text-4xl lg:text-6xl font-black text-white leading-tight mb-8">
@@ -288,7 +297,7 @@ const schema = {
         </div>
         <div class="hidden sm:block w-px h-8 bg-gray-200"></div>
         <p class="text-gray-500 text-sm">
-          Last Updated: <strong class="text-gray-700">November 28, 2026</strong>
+          Last Updated: <strong class="text-gray-700">December 20, 2026</strong>
         </p>
         <div class="ml-auto">
           <SocialProof users="2.8k" />
@@ -319,12 +328,15 @@ const schema = {
           <a href="#criteria" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">2. The Four Specs That Decide Safety</a>
           <a href="#how-we-tested" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">3. How We Chose Them</a>
           <a href="#picks" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">4. The 5 Best Treadmills for Seniors</a>
-          <a href="#setup" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">5. Setting the Machine Up Safely</a>
-          <a href="#routine" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">6. A Sensible First Month</a>
-          <a href="#incline" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">7. Incline, Handrails and Effort</a>
-          <a href="#alternatives" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">8. When a Treadmill Isn't the Answer</a>
-          <a href="#verdict" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">9. Final Recommendations</a>
-          <a href="#faq" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">10. Frequently Asked Questions</a>
+          <a href="#home" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">5. Choosing a Treadmill for Home</a>
+          <a href="#safety-features" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">6. Safety Features Ranked</a>
+          <a href="#setup" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">7. Setting the Machine Up Safely</a>
+          <a href="#routine" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">8. A Sensible First Month</a>
+          <a href="#incline" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">9. Incline, Handrails and Effort</a>
+          <a href="#powered-vs-manual" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">10. Powered or Manual?</a>
+          <a href="#alternatives" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">11. When a Treadmill Isn't the Answer</a>
+          <a href="#verdict" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">12. Final Recommendations</a>
+          <a href="#faq" class="flex items-start gap-2 text-[#0F62FE] no-underline font-medium text-sm hover:underline">13. Frequently Asked Questions</a>
         </nav>
       </div>
     </div>
@@ -515,8 +527,175 @@ const schema = {
       </div>
 
       <div class="prose prose-lg prose-blue max-w-none text-gray-700 leading-relaxed">
+        <div id="home" class="scroll-mt-24">
+          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">5. Choosing the Best Treadmill for Seniors at Home</h2>
+          <p>
+            A machine that feels right in a store can be wrong at home: it does not fit the room, has no suitable outlet nearby or arrives in a box nobody can lift. Answer five home questions before choosing a model.
+          </p>
+          <p>
+            <strong>Will it fit the room, not just the floor plan?</strong>
+            Take the footprint from the maker's spec sheet and add the clearance the owner's manual asks for behind and beside the deck; it differs between brands, so use your model's figure. In a basement or
+            under a sloping ceiling, also allow for the user's height plus the
+            step-up height plus whatever lift the incline adds at the front. For a folding machine, ask who will lift the deck; if that is hard, leave it unfolded or choose a power-fold model. Measure doorways and stairs for the delivery box too. Where floor space is the real limit, our
+            <a href="/best-small-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best small treadmills for seniors</a>
+            guide sticks to compact machines that still keep a rail, and our
+            look at
+            <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a>
+            sets out the price range.
+          </p>
+          <p>
+            <strong>What floor will it stand on?</strong> A hard, level floor on
+            the ground level is the ideal. Use the levelling feet so the frame cannot rock, and a firm mat rather than a rug. An upstairs room works, but means a heavy carry and belt noise in the room below.
+          </p>
+          <p>
+            <strong>Is there a suitable outlet?</strong> Many makers ask for a
+            dedicated circuit and warn against extension cords, and some say
+            their machines do not work well on GFCI-protected outlets. Our
+            <a href="/treadmill-outlet-requirements/" class="text-[#0F62FE] font-medium">treadmill outlet requirements guide</a>
+            explains 15- and 20-amp circuits and what the major brands
+            specify. Place the machine so its cord does not cross a walkway; a trailing cable is a trip hazard.
+          </p>
+          <p>
+            <strong>Where in the house should it go?</strong> In a well-lit room the person uses every day, not a cold garage. A machine out of sight gets forgotten, and a room others pass through means someone is nearby if help is needed. That matters: the CDC's older
+            adult falls statistics page (reviewed September 2026) says that
+            more than one out of four older people falls each year, and that
+            less than half tell their doctor. The NHS falls guidance (reviewed
+            March 2025) recommends wearing a personal alarm or carrying a
+            mobile phone, so keep one within reach of the deck.
+          </p>
+          <p>
+            <strong>Who will assemble it?</strong> Assembly means lifting a heavy deck and console mast into place, which is not a job for the older user alone; the NHS advises not trying tasks such as lifting or reaching
+            that you find difficult, and asking someone to help. Ask a relative, add the retailer's paid assembly, or book a handyman, who should follow the manual for belt
+            centring and tension, tighten every bolt, and test the safety key
+            and stop button before the first walk.
+          </p>
+          <div class="not-prose my-8 bg-blue-50 border border-blue-100 rounded-2xl p-6">
+            <p class="text-lg font-black text-gray-900 mt-0 mb-3">Home safety checklist before the first walk</p>
+            <ul class="space-y-2 list-disc pl-5 text-sm text-gray-700 leading-relaxed m-0">
+              <li>Clearance behind and beside the deck measured against the figure in the owner's manual.</li>
+              <li>Frame level on a hard floor, on a firm mat rather than a rug.</li>
+              <li>Plugged straight into a suitable wall outlet, with no extension cord and the cord routed away from where people walk.</li>
+              <li>No clutter, loose rugs or wires around the machine; the NHS lists all three as things you could trip on.</li>
+              <li>Light good enough to see the belt edges and read the console.</li>
+              <li>Shoes that fit well, do not slip off and have a good grip, as the NHS advises; not socks or loose slippers.</li>
+              <li>A phone or personal alarm within reach of the deck.</li>
+              <li>The safety key kept with the user and taken out after each walk, so visiting grandchildren cannot start the belt.</li>
+              <li>Someone else at home for the first few sessions.</li>
+            </ul>
+          </div>
+          <p>
+            The CDC's
+            guidelines for adults 65 and older (page dated December 2025) call
+            for at least 150 minutes a week of moderate-intensity aerobic
+            activity such as brisk walking, for example 30 minutes a day, five
+            days a week, plus muscle-strengthening activity on at least two
+            days and activities to improve balance. A treadmill covers only the first, so leave space for simple strength and balance work. Our guide to
+            <a href="/how-long-should-seniors-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">how long seniors should walk on a treadmill</a>
+            explains how to build towards those minutes. Talk to your doctor or
+            physical therapist about where to start, particularly after a
+            fall, an operation or a change in medication.
+          </p>
+        </div>
+
+        <div id="safety-features" class="scroll-mt-24">
+          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">6. Safety Features Ranked: What Makes a Treadmill Safest for Seniors</h2>
+          <p>
+            We give no star ratings and have not tested these machines, but we can rank the features. The table lists the safety features that matter for an older walker, roughly in the order we weigh them, with how to check each before you pay. Section 2 covers four of them in more depth.
+          </p>
+        </div>
+      </div>
+
+      <div class="not-prose my-8 overflow-x-auto">
+        <table class="min-w-[560px] w-full text-sm border border-gray-200 rounded-2xl overflow-hidden">
+          <thead class="bg-gray-900 text-white">
+            <tr>
+              <th class="text-left px-4 py-3 font-black">Feature</th>
+              <th class="text-left px-4 py-3 font-black">What to Look For</th>
+              <th class="text-left px-4 py-3 font-black">Why It Matters</th>
+              <th class="text-left px-4 py-3 font-black">How to Check</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="bg-white">
+              <td class="px-4 py-3 font-bold text-gray-900 align-top">Safety key (tether clip)</td>
+              <td class="px-4 py-3 text-gray-700 align-top">A magnetic key on a cord that clips to clothing and stops the belt when pulled</td>
+              <td class="px-4 py-3 text-gray-700 align-top">The only feature that acts on its own at the moment something goes wrong</td>
+              <td class="px-4 py-3 text-gray-500 align-top">Clip it on and step back to the rear of the deck at the lowest speed; the belt should stop</td>
+            </tr>
+            <tr class="bg-gray-50">
+              <td class="px-4 py-3 font-bold text-gray-900 align-top">Starting speed</td>
+              <td class="px-4 py-3 text-gray-700 align-top">A low minimum speed and small steps, ideally 0.1 mph (the Exerpeutic above starts at 0.3 mph)</td>
+              <td class="px-4 py-3 text-gray-700 align-top">The first seconds on a moving belt are the least steady; a slow start gives time to settle</td>
+              <td class="px-4 py-3 text-gray-500 align-top">Read the speed range in the manual or listing; watch how the belt starts after pressing Start</td>
+            </tr>
+            <tr class="bg-white">
+              <td class="px-4 py-3 font-bold text-gray-900 align-top">Step-up height</td>
+              <td class="px-4 py-3 text-gray-700 align-top">As low as you can find; rarely published</td>
+              <td class="px-4 py-3 text-gray-700 align-top">Every session starts and ends with this step</td>
+              <td class="px-4 py-3 text-gray-500 align-top">Measure floor to belt top in a showroom, or ask the retailer for the figure</td>
+            </tr>
+            <tr class="bg-gray-50">
+              <td class="px-4 py-3 font-bold text-gray-900 align-top">Rail length</td>
+              <td class="px-4 py-3 text-gray-700 align-top">Side rails that run along the deck, not stubs beside the console</td>
+              <td class="px-4 py-3 text-gray-700 align-top">Support for the whole stride, and something to hold while stepping on and off</td>
+              <td class="px-4 py-3 text-gray-500 align-top">Stand at the back of the deck and check you can still reach a rail</td>
+            </tr>
+            <tr class="bg-white">
+              <td class="px-4 py-3 font-bold text-gray-900 align-top">Emergency stop button</td>
+              <td class="px-4 py-3 text-gray-700 align-top">A large, clearly marked stop that can be hit without looking</td>
+              <td class="px-4 py-3 text-gray-700 align-top">A small or hidden stop gets missed under stress</td>
+              <td class="px-4 py-3 text-gray-500 align-top">From a walking position, find and press it with one hand</td>
+            </tr>
+            <tr class="bg-gray-50">
+              <td class="px-4 py-3 font-bold text-gray-900 align-top">Controls on the rails</td>
+              <td class="px-4 py-3 text-gray-700 align-top">Speed, incline and stop buttons within reach of a hand on the rail</td>
+              <td class="px-4 py-3 text-gray-700 align-top">Nobody has to let go and lean forward to slow down</td>
+              <td class="px-4 py-3 text-gray-500 align-top">Look at the rail ends in product photos or in person</td>
+            </tr>
+            <tr class="bg-white">
+              <td class="px-4 py-3 font-bold text-gray-900 align-top">Auto-stop and pause</td>
+              <td class="px-4 py-3 text-gray-700 align-top">A clear description of what happens on Pause, Stop and after a period with no input</td>
+              <td class="px-4 py-3 text-gray-700 align-top">Behaviour varies by brand; the user should know whether the belt slows gradually or stops</td>
+              <td class="px-4 py-3 text-gray-500 align-top">Read the console section of the owner's manual before the first walk</td>
+            </tr>
+            <tr class="bg-gray-50">
+              <td class="px-4 py-3 font-bold text-gray-900 align-top">Console legibility</td>
+              <td class="px-4 py-3 text-gray-700 align-top">Large, high-contrast digits and physical buttons</td>
+              <td class="px-4 py-3 text-gray-700 align-top">A walker who cannot read the speed stops adjusting it</td>
+              <td class="px-4 py-3 text-gray-500 align-top">Read it from a walking position, wearing the glasses you would walk in</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="prose prose-lg prose-blue max-w-none text-gray-700 leading-relaxed">
+        <div class="scroll-mt-24">
+          <p>
+            Why rank the safety key first? Because when a treadmill fall does
+            happen, it tends to be more serious for older users. A 2018 study in
+            <em>Brain Injury</em> by Catapano and colleagues used US National
+            Electronic Injury Surveillance System data from 1997 to 2014 and
+            estimated that 4,929 adults went to US emergency departments with a
+            head injury while exercising on a treadmill over that period, with
+            a more than 1,000% increase across the years studied. Patients over
+            50 had 14 times greater risk of admission than younger patients.
+            The study counted injuries, not rates per user, and the authors said the cause of the increase was unclear and called for education on proper treadmill use. The practical reading: wear the key, keep the space behind the deck clear, and start slow.
+          </p>
+          <p>
+            Our guide to
+            <a href="/treadmill-speed-for-seniors/" class="text-[#0F62FE] font-medium">treadmill speed for seniors</a>
+            covers where to begin and how to use the talk test. If rail length
+            is the feature that decides it for you, our
+            <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">best treadmills for seniors with handrails</a>
+            guide compares machines on their rails first. And because rails
+            only help when they are used well, read
+            <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium">whether you should hold the handrails</a>
+            before the first session.
+          </p>
+        </div>
+
         <div id="setup" class="scroll-mt-24">
-          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">5. Setting the Machine Up Safely</h2>
+          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">7. Setting the Machine Up Safely</h2>
           <p>
             Where the treadmill goes matters as much as which one it is. Leave
             at least a metre of clear floor behind the machine — the safety
@@ -546,7 +725,7 @@ const schema = {
         </div>
 
         <div id="routine" class="scroll-mt-24">
-          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">6. A Sensible First Month</h2>
+          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">8. A Sensible First Month</h2>
           <p>
             The most common way this goes wrong is not a fall. It is doing too
             much in week one, being sore or exhausted for three days, and never
@@ -582,7 +761,7 @@ const schema = {
         </div>
 
         <div id="incline" class="scroll-mt-24">
-          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">7. Incline, Handrails and Effort</h2>
+          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">9. Incline, Handrails and Effort</h2>
           <p>
             Incline is the best tool available for making a walk harder without
             making it faster, and for an older walker that trade is close to
@@ -614,8 +793,43 @@ const schema = {
           </p>
         </div>
 
+        <div id="powered-vs-manual" class="scroll-mt-24">
+          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">10. Powered or Manual? The Best Powered Treadmill for a Senior</h2>
+          <p>
+            Manual treadmills look gentler: no motor, no plug, a lower price. For most older walkers they are the harder and less safe choice, which is why every pick here is powered.
+          </p>
+          <p>
+            On a manual treadmill there is no motor driving the belt; your feet
+            do. Many are set at a fixed slope so the belt moves more easily
+            under the walker. That has three consequences for an older user.
+            First, the effort needed to get the belt moving comes at the start
+            of the walk, the moment balance is least settled. Second, the belt
+            speed follows your stride rather than a number you chose, so there
+            is no way to lock in a slow, steady pace and let the machine hold
+            it. Third, a manual machine has no motor for a safety key to cut,
+            so the main protection on this page is not part of the design. A fixed-slope model also cannot be walked on the flat, where beginners should start.
+          </p>
+          <p>
+            A powered treadmill reverses all three. It starts the belt for you
+            at a speed you set, holds that speed exactly, and stops when the
+            key is pulled or the stop button is pressed.  Walking at 2 to 3 mph asks little of a treadmill
+            motor, which is why motor power did not make our list. Pay
+            instead for a low starting speed, small speed steps, one-touch
+            speed buttons, a clear stop button and long rails.  If powered incline matters, our
+            <a href="/best-incline-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best incline treadmills for seniors</a>
+            guide ranks machines that combine a slow start with a motorised
+            incline.
+          </p>
+          <p>
+            A manual treadmill suits only a steady, confident walker with no outlet nearby who has cleared it with their doctor or physical therapist, not someone buying because balance outdoors has become a worry. The same logic applies to
+            walking pads, which are powered but usually have no rail; our
+            <a href="/walking-pad-vs-treadmill-for-seniors/" class="text-[#0F62FE] font-medium">walking pad vs treadmill for seniors</a>
+            comparison sets out when each is the safer buy.
+          </p>
+        </div>
+
         <div id="alternatives" class="scroll-mt-24">
-          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">8. When a Treadmill Isn't the Answer</h2>
+          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">11. When a Treadmill Isn't the Answer</h2>
           <p>
             A treadmill is not automatically the right machine, and the honest
             version of this guide has to say when it is not.
@@ -655,7 +869,7 @@ const schema = {
         </div>
 
         <div id="verdict" class="scroll-mt-24">
-          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">9. Final Recommendations</h2>
+          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">12. Final Recommendations</h2>
           <p>
             For most older walkers, the <strong>Sole F63</strong> is the machine
             to buy: long rails, a legible display and no subscription or app
@@ -681,7 +895,7 @@ const schema = {
 
         <!-- FAQ -->
         <div id="faq" class="scroll-mt-24">
-          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">10. Frequently Asked Questions</h2>
+          <h2 class="text-3xl font-black text-gray-900 mt-16 mb-6">13. Frequently Asked Questions</h2>
           <div class="space-y-6">
             <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
               <h3 class="font-bold text-gray-900 mb-2">What should seniors look for in a treadmill?</h3>
@@ -717,14 +931,16 @@ const schema = {
               </p>
             </div>
             <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
-              <h3 class="font-bold text-gray-900 mb-2">Should an older walker use the handrails on a treadmill?</h3>
+              <h3 class="font-bold text-gray-900 mb-2">What is the best treadmill for seniors at home?</h3>
               <p class="text-gray-700 text-sm leading-relaxed">
-                Light contact for balance is sensible and worth doing. Leaning
-                on the rails and supporting your weight through them is not,
-                because it reduces the workload substantially and encourages a
-                stooped posture. The useful distinction is a hand resting on the
-                rail versus a hand gripping it, and if you cannot walk without
-                gripping, the speed is too high.
+                For most older walkers at home we would choose the Sole F63:
+                long side rails, a large-digit console and no app needed to
+                start a walk. If balance or joint problems are the reason for
+                buying, the Life Fitness T3 is worth its premium; on a tight
+                budget, the Exerpeutic Senior Fitness Treadmill suits walking
+                only. Before buying any of them, measure the room against the
+                clearance in the owner's manual, confirm a suitable wall outlet,
+                and arrange for someone else to assemble it.
               </p>
             </div>
             <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
@@ -746,6 +962,19 @@ const schema = {
                 replaces the other. For anyone whose walking has been limited by
                 fear of falling on uneven ground or by winter conditions, a
                 treadmill removes the specific obstacle that was stopping them.
+              </p>
+            </div>
+            <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+              <h3 class="font-bold text-gray-900 mb-2">Is a manual treadmill safer than a powered one for seniors?</h3>
+              <p class="text-gray-700 text-sm leading-relaxed">
+                Usually not. On a manual treadmill your feet drive the belt, so
+                the hardest push comes at the start when balance is least
+                settled, the speed follows your stride instead of a setting, and
+                there is no motor for a safety key to stop. A powered treadmill
+                with a slow starting speed, a safety key and long rails is the
+                safer choice for most older walkers. Talk to your doctor or
+                physical therapist before choosing either if balance is a
+                concern.
               </p>
             </div>
           </div>
