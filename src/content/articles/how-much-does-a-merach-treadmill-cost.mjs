@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-11-28',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'MERACH Treadmill Cost?'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             listing used. Every “Cyber Monday Deal” below was open to all shoppers, not only Prime members. Specifications
             are from each listing’s title and feature bullets.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Walking pads with auto incline</h3>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>

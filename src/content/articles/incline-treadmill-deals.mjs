@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Re-checked 2 Dec 2026',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-11-30',
-  modified: '2026-12-14',
+  modified: '2026-12-20',
   h1: ['Incline Treadmill Deals', 'Cyber Monday 2026'],
   standfirst:
     'We read the price of every incline treadmill on this page on Cyber Monday, 30 November 2026, and again on Wednesday 2 December, after Amazon’s Cyber Monday deal labels had ended, from Amazon and from Sole’s and Horizon’s own stores. Two deals are still clearly better than anything we recorded before Cyber Monday: the NordicTrack Commercial LE (12% incline, -3% decline), still $999.99, and the 45% Sunny Health & Fitness Versatile, now $1,840.70. The budget THERUN and MERACH folders went back up by $70 to $180, while Sole’s and Horizon’s sale prices are unchanged and run to 5 and 6 December.',
@@ -88,7 +88,7 @@ export default {
             useful dated price we had already recorded on this site before Cyber Monday, with its source and
             date. A deal label means Amazon’s data attached one to the listing on 30 November; on 2 December
             none of these Amazon listings carried one.
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[1080px] w-full text-sm border-collapse">
             <thead>
               <tr>

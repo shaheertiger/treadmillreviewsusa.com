@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Small Spaces',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-09-08',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   socialProof: '4.4k',
   h1: ['Best Treadmills for', 'Small Spaces'],
   standfirst:
@@ -49,7 +49,7 @@ export default {
            If your machine needs to climb as well as fit the room, our guide to the <a href="/best-incline-treadmills-for-home/" class="text-[#0F62FE] font-medium">best incline treadmills for home</a> works out the ceiling height and floor space for six picks.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
            If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
-          </p>`,
+           If floor space is tight, our guide to the <a href="/best-small-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best small treadmills for seniors</a> compares six compact machines with handrails, from a 46.8 by 22.6-inch rail walker to a full treadmill that folds flat to 7.7 inches.</p>`,
     },
     {
       id: 'measure',

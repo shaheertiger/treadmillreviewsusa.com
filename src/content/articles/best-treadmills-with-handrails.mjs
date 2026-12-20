@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-11-06',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   socialProof: '1.7k',
   h1: ['The Best Treadmills', 'With Handrails'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             both sides, which is the difference this page is about.
            If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
            If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
-          </p>`,
+           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed. If floor space is tight, our guide to the <a href="/best-small-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best small treadmills for seniors</a> compares six compact machines with handrails, from a 46.8 by 22.6-inch rail walker to a full treadmill that folds flat to 7.7 inches.</p>`,
     },
     {
       id: 'picks',

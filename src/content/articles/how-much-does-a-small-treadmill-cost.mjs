@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-12-19',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   h1: ['How Much Does a', 'Small Treadmill Cost?'],
   standfirst: `On 19 December 2026 a small folding treadmill with handrails and a console cost about $200 to $300 with manual or no incline, $290 to $700 with automatic incline, and $990 to $1,100 with a 10-inch touchscreen. The median of the 19 compact treadmills priced here was about $540. Under-desk 2-in-1s with a fold-down handlebar start at $189.99. Every figure is from an Amazon listing or the maker&rsquo;s own store on that date.`,
   ctas: [
@@ -70,7 +70,7 @@ export default {
             sheet. A treadmill counts as small here if it meets at least two of them, and it must still have side rails
             or a handlebar and a console; a flat pad with only a remote is a walking pad.
            If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
-          </p>
+           If floor space is tight, our guide to the <a href="/best-small-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best small treadmills for seniors</a> compares six compact machines with handrails, from a 46.8 by 22.6-inch rail walker to a full treadmill that folds flat to 7.7 inches.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
             <thead>
               <tr>

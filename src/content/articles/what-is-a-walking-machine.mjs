@@ -4,16 +4,16 @@ const L = (href, text) => `<a href="${href}" class="text-[#0F62FE] font-medium">
 
 export default {
   slug: 'what-is-a-walking-machine',
-  title: 'What Is a Walking Machine? 6 Types, Prices and Who Each Suits',
+  title: 'What Is a Walking Machine? 6 Types From $76, and Who Each Suits',
   description:
-    'A walking machine is usually a walking treadmill or walking pad (about $76-$800 on Amazon); the name also covers manual treadmills, ellipticals and air walkers.',
+    'A walking machine is a treadmill or walking pad built for walking, about $76 to $800 on Amazon. Six types, from manual treadmills to air walkers, compared.',
   crumbLabel: 'What Is a Walking Machine?',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Explainer',
   updated: 'December 2026',
   updatedLong: 'December 19, 2026',
   published: '2026-12-10',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   socialProof: '1.1k',
   h1: ['What Is a', 'Walking Machine?'],
   standfirst:

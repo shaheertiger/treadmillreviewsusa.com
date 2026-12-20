@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-10-15',
-  modified: '2026-12-07',
+  modified: '2026-12-20',
   socialProof: '2.2k',
   h1: ['Best Quiet Walking Pads', 'for Apartments'],
   standfirst:
@@ -72,7 +72,7 @@ export default {
             range we saw and who each machine suits. You will not find a decibel figure in any
             specification line: no two listings measure noise the same way, and the figures that do
             appear are discussed in the descriptions as claims.
-          </p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
           <p>
             Three of the five are WalkingPad models. That is not a preference for the brand: its
             product pages, a long-running independent reviewer and a second retailer agreed with each

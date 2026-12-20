@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-10-13',
-  modified: '2026-12-15',
+  modified: '2026-12-20',
   socialProof: '1.7k',
   h1: ['Best Dog Treadmills', 'Sized for Your Dog'],
   standfirst:
@@ -75,7 +75,7 @@ export default {
             show the closest machines Amazon sells. Those cards' figures are the sellers' listing claims,
             which we could not confirm independently, and most of those listings give no running length;
             ask the seller for it before ordering.
-          </p>`,
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>`,
     },
     {
       id: 'how-we-chose',

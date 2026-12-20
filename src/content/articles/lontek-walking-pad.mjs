@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-11-21',
-  modified: '2026-12-13',
+  modified: '2026-12-20',
   h1: ['LONTEK Walking Pad Review:', '15% and 32% Incline Checked'],
   standfirst:
     'A LONTEK walking pad is a cheap, credible choice for incline walking at home if you buy the right listing: the 15% and 32% figures belong to two different machines, both set by hand with fold-out legs rather than a motor, and the listing warranty is one year. This page reads every current LONTEK listing on Amazon and says which figures hold together and which do not.',
@@ -184,7 +184,7 @@ export default {
             Amazon storefront called <strong>TODOYONUS</strong>. Two colour options, the red 15% pad and one X5FD
             variant, were also offered by Woot, Amazon's deals site (checked November 2026). That matters because the
             seller, not the brand name, is who you deal with for a return on Amazon.
-          </p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
           <p>
             We could not find a maker's website. The domain lontek.com redirected to a domain-for-sale page when we
             checked it in November 2026, so there is no brand site to cross-check the Amazon figures against, no

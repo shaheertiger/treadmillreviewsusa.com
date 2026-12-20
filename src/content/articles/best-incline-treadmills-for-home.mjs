@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-12-18',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   h1: ['Best Incline Treadmills', 'for Home'],
   standfirst:
     'A home incline treadmill has to do two jobs: climb, and fit the room you actually have. The Horizon 7.8 AT does both best for most homes, with a 375 lb rating, a 22 by 60-inch deck, an 8 3/4-inch step-on height and a fold to 42 inches long; the Echelon Stride-6 folds flat to about 10.5 inches for low ceilings and under-bed storage, and the Sunny fully assembled auto-incline model costs $699.99 and needs no tools.',
@@ -64,7 +64,7 @@ export default {
             assembly, a small floor. Prices are the ones Amazon or the maker's own store showed on Friday 18 December
             2026.
            If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

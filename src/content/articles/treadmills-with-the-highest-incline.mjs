@@ -6,9 +6,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-10-14',
-  modified: '2026-12-14',
+  modified: '2026-12-20',
   socialProof: '1.9k',
   h1: ['The Treadmill With the Highest Incline', 'Every Grade From 40% Down to 15%'],
   standfirst:
@@ -190,7 +190,7 @@ export default {
             One more thing to settle before you compare numbers: treadmill incline is a percentage,
             not an angle. A machine sold as "15 incline" is 15 per cent, which is 8.5 degrees. A true
             15 degree incline treadmill needs about 26.8 per cent, which only incline trainers reach. For every percentage converted to degrees, see our <a href="/treadmill-incline-chart/" class="text-[#0F62FE] font-medium">treadmill incline chart</a>.
-          </p>`,
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>`,
     },
     {
       id: 'quick-picks',

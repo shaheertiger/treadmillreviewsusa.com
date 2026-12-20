@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-11-27',
-  modified: '2026-12-09',
+  modified: '2026-12-20',
   h1: ['CURSOR FITNESS Treadmills:', 'Walking Pads, Specs and Warranty'],
   standfirst:
     'CURSOR FITNESS is an Amazon-first budget brand: fourteen walking pads and folding treadmills listed under its name, almost all sold by one storefront, RUNHOME, with a one-year warranty. On Black Friday, 27 November 2026, its pads cost $94.99 to $199.99 and its auto-incline treadmills $254.99 to $289.99. They are reasonable incline walkers with handles, but several listings contradict themselves, so this guide sets out which figures hold and what to check before you order.',
@@ -208,7 +208,7 @@ export default {
             listings and a consistent storefront behind them. It is not a brand you can research much beyond Amazon,
             though, and whether its machines are any good depends on what you ask of them: they are cheap incline walkers,
             not running machines.</strong>
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Who is behind CURSOR FITNESS</h3>
           <p>
             We could find very little about the company itself. The obvious domain, cursorfitness.com, was a parked

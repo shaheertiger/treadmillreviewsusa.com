@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-12-07',
-  modified: '2026-12-12',
+  modified: '2026-12-20',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'With Manual Incline'],
   standfirst:
@@ -62,7 +62,7 @@ export default {
             Seven machines, each the best answer to a different question: the best all-round manual incline treadmill,
             the cheapest full-size frame, the longest belt, the steepest grade, and the best walking pads for a desk.
             Every price is the one Amazon showed on Monday 7 December 2026.
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

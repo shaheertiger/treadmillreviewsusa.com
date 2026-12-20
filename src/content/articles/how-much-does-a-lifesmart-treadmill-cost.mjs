@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-11-30',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'LifeSmart Treadmill Cost?'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             2026 and the price LifeSmart’s own store showed when we read it on 5 November 2026. Every Amazon listing below was
             sold by LifeSmart Global, the brand’s own seller account, and was the featured offer. Prices are before tax.
            Our <a href="/lifesmart-tm5000-vs-tm6500/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 vs TM6500</a> comparison sets the two side by side, row by row.
-          </p>
+           For every spec side by side, plus who each one suits, see our full <a href="/lifesmart-tm6500-vs-yesoul-t5-plus/" class="text-[#0F62FE] font-medium">LifeSmart TM6500 vs Yesoul T5 Plus comparison</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Model</th><th class="${th}">Amazon, 30 Nov 2026</th><th class="${th}">Stock line on Amazon</th><th class="${th}">LifeSmart store, 5 Nov 2026</th></tr></thead>
             <tbody>

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-12-07',
-  modified: '2026-12-13',
+  modified: '2026-12-20',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'for 12-3-30'],
   standfirst:
@@ -63,7 +63,7 @@ export default {
             Seven treadmills that reach at least 12%, each the best answer to a different question: the best-built
             12% machine for the money, the most headroom above 12%, the best screen, the best folding pad and the
             lowest price. Every price is the one Amazon showed on Monday 7 December 2026.
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

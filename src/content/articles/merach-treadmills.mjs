@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-11-21',
-  modified: '2026-12-14',
+  modified: '2026-12-20',
   h1: ['Merach Treadmills:', 'Are They Any Good?'],
   standfirst:
     'Merach treadmills are decent value for walking, not for serious running. Its US store sells two incline walking pads at $299.99 and four compact T12 treadmills from $369.99 to $599.99, all topping out at 7.5 mph or below, with a one-year warranty that becomes two years if you register. This guide sets out every current model, which published figures disagree, and which Merach, if any, to buy.',
@@ -234,7 +234,7 @@ export default {
             gives a registered address on Weiye Road in Hangzhou (checked November 2026). A business database lists the
             company as MERACH (Hangzhou) Health Technology Co., Ltd. It sells under the Merach name, with stores at
             merachfit.com for the United States and separate storefronts for the UK, Germany and Australia.
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <p>
             Treadmills are a small part of what it makes. On 21 November 2026 its US walking-pad and treadmill
             collection listed six machines, beside eleven rowing machines, eight exercise bikes, two vibration plates, a

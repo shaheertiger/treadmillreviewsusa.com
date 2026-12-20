@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-10-09',
-  modified: '2026-12-07',
+  modified: '2026-12-20',
   socialProof: '1.6k',
   h1: ['Should You Hold the Handrails', 'on a Treadmill?'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
             usual fix is not to grit your teeth and let go at the same settings, but to lower the
             speed or the incline to a level you can manage without holding on, and build back up
             from there.
-          </p>
+           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed.</p>
           <p>
             One genuine exception: the metal pads on many consoles and handlebars are heart-rate grip
             sensors, and they only work while you hold them. Holding them briefly to take a reading is

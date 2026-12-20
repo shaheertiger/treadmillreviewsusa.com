@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-12-19',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   h1: ['Trisomy Walking Pad Review:', '12% and 15% Incline Pads'],
   standfirst:
     'Trisomy sells at least eight walking pads on Amazon, from $95.99 to $195.99 on 19 December 2026. The one to buy for incline is the $195.99 15% auto-incline pad with a handle bar: 12 powered levels, a 450 lb rating, 6 mph with the bar up and a stated two-year warranty. For a cheap 12% pad, the $109.99 model with a six-height handlebar is the best-described Trisomy.',
@@ -185,7 +185,7 @@ export default {
             long keyword titles and no model numbers, is typical of the Amazon-first brands that dominate cheap walking pad
             search results. Our <a href="/yagud-walking-pad/" class="${a}">Yagud walking pad review</a> and
             <a href="/toputure-walking-pad/" class="${a}">Toputure walking pad review</a> look at two others.
-          </p>
+           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down. Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
           <p>
             We tried to reach a Trisomy website on 19 December 2026 and could not: the addresses we tried either reset the
             connection or failed to connect. So there is no maker page to check a listing against, no published manual we

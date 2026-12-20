@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best FitShow Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-11-27',
-  modified: '2026-11-28',
+  modified: '2026-12-20',
   socialProof: '1.1k',
   h1: ['Best FitShow', 'Treadmills'],
   standfirst:
@@ -64,7 +64,7 @@ export default {
             Seven machines, chosen so that no two answer the same need. The last column is the part that
             matters most on this page: where on the listing FitShow is named, because a treadmill that
             only says &ldquo;smart app&rdquo; may use FitShow, the maker&rsquo;s own app, or something else.
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
               <tr>

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-12-19',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   socialProof: '1.0k',
   h1: ['LifeSmart TM5000', 'vs TM6500'],
   standfirst:
@@ -121,7 +121,7 @@ export default {
             TM5000 figures are from its Amazon listing on 19 December 2026 unless marked &ldquo;LifeSmart store&rdquo;
             (5 November 2026). TM6500 figures are from Costco&rsquo;s listing unless marked &ldquo;manual&rdquo;. Where a
             source does not state a figure, the table says so rather than filling it in.
-          </p>
+           For every spec side by side, plus who each one suits, see our full <a href="/lifesmart-tm6500-vs-yesoul-t5-plus/" class="text-[#0F62FE] font-medium">LifeSmart TM6500 vs Yesoul T5 Plus comparison</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LifeSmart TM5000</th><th class="${th}">LifeSmart TM6500</th><th class="${th}">Difference</th></tr></thead>
             <tbody>
