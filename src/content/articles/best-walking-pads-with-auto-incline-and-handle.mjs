@@ -44,7 +44,7 @@ export default {
             <li><strong>Best overall:</strong> Cardirun 12% Auto Incline &amp; Handle Bar, Powered by Bosch, $299.99, the only pick that states belt size, top speed and a 2-year warranty together.</li>
             <li><strong>Best value and steepest common grade:</strong> Trisomy 15% Auto Incline with Handle Bar, $195.99, 0 to 15% in 12 levels, 450 lb and a stated 2-year warranty.</li>
             <li><strong>Best adjustable handle:</strong> HILLO 15% Auto Incline with Handle Bar, $339.99, a bar that sets from 35 to 43 inches, 7.5 mph bar up and a 40 by 16-inch belt.</li>
-            <li><strong>Most control options:</strong> WELLFIT 12% Auto Incline with Handle Bar, $299.98, extended dual handrails and console, remote, voice and app control.</li>
+            <li><strong>Most control options:</strong> <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> 12% Auto Incline with Handle Bar, $299.98, extended dual handrails and console, remote, voice and app control.</li>
             <li><strong>Longest belt from a major brand:</strong> Sunny Health &amp; Fitness Treadpad 7% Auto Incline, $589.99, a 45.7 by 16-inch running surface.</li>
           </ul>
           <p>
@@ -87,7 +87,7 @@ export default {
             figures that matter most once a handle is involved: the belt length (40 inches), the top speed with the
             bar raised (7.6 mph) and a written warranty (2 years). The Trisomy is the better buy if the grade is the
             point and you are under about 5 feet 10, because its listing gives the belt width but not its length.
-            Cardirun and WELLFIT pads share a lot: both state a Bosch brushless motor, 375 lb, a 40 by 16-inch belt
+            Cardirun and WELLFIT pads share a lot: both state a Bosch <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a>, 375 lb, a 40 by 16-inch belt
             and 7.6 mph, and the Cardirun listing even names the WELLFIT app. The Cardirun is our pick of the two
             because it states a 2-year warranty and the WELLFIT listing states none. Our
             <a href="/cardirun-walking-pad/" class="text-[#0F62FE] font-medium">Cardirun walking pad review</a>
@@ -105,7 +105,7 @@ export default {
             says so; where the title and bullets disagree, the card gives both. We have not tested these pads
             hands-on. Two rules decided what made the list: the listing has to call the incline automatic or
             motorized and adjustable while the belt runs, and the pad has to ship with a handle or handlebar that
-            you raise for support. Pads with a handle but fold-out incline feet, such as the HADMAX, CURSOR FITNESS
+            you raise for support. Pads with a handle but fold-out incline feet, such as the HADMAX, <a href="/cursor-fitness-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>CURSOR FITNESS</a>
             2%/16%, Acezoe and UREVO Strol 2E Pro, were left out because their own listings call the incline manual.
           </p>`,
     },
@@ -192,7 +192,7 @@ export default {
             is safest to assume the top of the range needs the bar up, as it does on every pad here that states a
             split, and to ask the seller before buying if you plan to walk faster than about 3.5 mph at a desk.
             For what those speeds feel like, our
-            walking pad speed guide
+            <a href="/what-speed-to-walk-on-a-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>walking pad speed</a> guide
             sets out the usual paces.
           </p>`,
     },
@@ -389,7 +389,7 @@ export default {
             it showed $219.49 on 20 December. If the Trisomy is out of stock, that is the closest alternative, but its
             listing states no warranty. For a powered incline and a handle, $200 to $300 is the going rate this
             month. Below $200 you will mostly find handle-bar pads with manual incline; see the
-            best cheap walking pads with incline
+            <a href="/best-cheap-walking-pads-with-incline/" class="text-[#0F62FE] font-medium" data-autolink>best cheap walking pads with incline</a>
             for those. For what pads cost across the whole category, see
             how much a walking pad costs.
           </p>`,
@@ -412,7 +412,7 @@ export default {
             first, then the trade-offs in
             walking pad vs folding treadmill.
             If a powered incline ever stops moving, our
-            walking pad incline not working
+            <a href="/walking-pad-incline-not-working/" class="text-[#0F62FE] font-medium" data-autolink>walking pad incline not working</a>
             guide covers the first checks.
           </p>`,
     },

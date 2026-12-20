@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treaflow Walking Pad',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-20',
   socialProof: '1.8k',
   h1: ['Treaflow Walking Pad', 'Review: The 3100W'],
   standfirst:

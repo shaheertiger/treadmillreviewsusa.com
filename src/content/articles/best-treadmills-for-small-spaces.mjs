@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Small Spaces',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-09-08',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   socialProof: '4.4k',
   h1: ['Best Treadmills for', 'Small Spaces'],
   standfirst:

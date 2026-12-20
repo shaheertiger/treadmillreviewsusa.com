@@ -265,7 +265,7 @@ export default {
           ])}
           <p>
             JAGJOG is one of many Amazon brands competing on incline per dollar, and on that measure its listings are
-            fair but not the cheapest: CURSOR FITNESS listed a 20% treadmill at the same $299.99 as the best 15% JAGJOG,
+            fair but not the cheapest: <a href="/cursor-fitness-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>CURSOR FITNESS</a> listed a 20% treadmill at the same $299.99 as the best 15% JAGJOG,
             and TREAFLOW a 25% model for less than the 24% JAGJOG. If you have not settled on a brand, start with our
             <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium">best incline treadmills</a>, which ranks
             incline machines from every brand and price band. If JAGJOG is already on your shortlist, the sections below
@@ -348,7 +348,7 @@ export default {
       html: `          <p>
             The five JAGJOG machines come first, ordered by how much each listing tells you and how well its figures
             suit the price. Three alternatives follow, each matched to a JAGJOG at a similar price: a 20% treadmill for
-            the cost of the best 15% JAGJOG, an 18% MERACH with a stated warranty, and a 25% TREAFLOW for less than the
+            the cost of the best 15% JAGJOG, an 18% MERACH with a stated warranty, and a 25% <a href="/treaflow-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>TREAFLOW</a> for less than the
             24% JAGJOG. Prices are Amazon’s on 20 December 2026 and change often.
           </p>`,
     },
@@ -416,13 +416,13 @@ export default {
           </p>
           <p>
             <strong>Brushless motors.</strong> Two listings, the $299.99 15% model and the 18% model, describe their
-            motors as brushless. Brushless motors have no carbon brushes to wear out and tend to run quieter, which is
+            motors as brushless. Brushless motors have no <a href="/treadmill-motor-brushes/" class="text-[#0F62FE] font-medium" data-autolink>carbon brushes</a> to wear out and tend to run quieter, which is
             why budget brands advertise them. The 3.0 HP 15% model and the 24% model do not say either way, so do not
             assume.
           </p>
           <p>
             <strong>Deck length and running.</strong> A longer deck gives a runner room to stride without drifting off
-            the back. The 24% model’s 49.6 inches and the 18% model’s 47 inches are typical of folding budget treadmills
+            the back. The 24% model’s 49.6 inches and the 18% model’s 47 inches are typical of folding <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>budget treadmills</a>
             and fine for walking, jogging and short runs for average-height users. Taller runners and anyone planning
             regular runs at 8 mph or more should look at a longer deck. The two 15% models give no belt size at all,
             which is the single biggest gap in JAGJOG’s cheaper listings: you cannot judge the walking space without
@@ -466,7 +466,7 @@ export default {
           </p>
           <p>
             <strong>Delivery and setup.</strong> The 15% and 18% listings say no assembly is needed; the 24% model needs
-            a four-step setup; the walking pad arrives “mostly assembled”. None of the listings gives a shipping weight
+            a four-step setup; the walking pad arrives “mostly assembled”. None of the listings gives a <a href="/how-much-does-a-treadmill-weigh/" class="text-[#0F62FE] font-medium" data-autolink>shipping weight</a>
             except the 24% model’s 134 lb frame. That is a lot for one person to carry upstairs, so plan for help on
             delivery day, and keep the box until you are sure the treadmill works as described.
           </p>
@@ -503,7 +503,7 @@ export default {
           <p>
             <strong>Incline and the ceiling.</strong> A steep incline raises the front of the deck and you with it. On a
             24% treadmill the front of the deck lifts noticeably, and a tall user standing near the console sits higher
-            than on a flat machine. In a room with a low ceiling, or a basement with beams, check the head height
+            than on a flat machine. In a room with a <a href="/best-treadmills-for-low-ceilings/" class="text-[#0F62FE] font-medium" data-autolink>low ceiling</a>, or a basement with beams, check the head height
             before you order. JAGJOG gives no step-up height for any model.
           </p>
           <p>

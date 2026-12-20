@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best No-Assembly Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-11-29',
-  modified: '2026-11-29',
+  modified: '2026-12-20',
   socialProof: '1.1k',
   h1: ['Best No-Assembly', 'Treadmills'],
   standfirst:

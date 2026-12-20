@@ -151,7 +151,7 @@ export default {
             assembly and maintenance.
           </p>
           <ul>
-            <li><strong>Price (20 Dec 2026):</strong> T5 Plus $1,399.99 at Yesoul (regular $1,899.99). TM6500: Costco only, and Costco&rsquo;s site refused our request that day (&ldquo;too many requests&rdquo;), so check Costco.com.</li>
+            <li><strong>Price (20 Dec 2026):</strong> T5 Plus $1,399.99 at Yesoul (regular $1,899.99). TM6500: <a href="/buying-a-treadmill-at-costco/" class="text-[#0F62FE] font-medium" data-autolink>Costco</a> only, and Costco&rsquo;s site refused our request that day (&ldquo;too many requests&rdquo;), so check Costco.com.</li>
             <li><strong>Running:</strong> TM6500 0.6&ndash;14 mph and -3% to 15%; T5 Plus 0.5&ndash;12.4 mph and 0&ndash;30%, with speed capped at 6 mph above 15%.</li>
             <li><strong>Screen:</strong> TM6500 22 in. pivoting touchscreen with wireless casting; T5 Plus 21.5 in. swivel screen, not touch, wired mirroring only.</li>
             <li><strong>Capacity and warranty:</strong> TM6500 325 lb, 1 year; T5 Plus 350 lb, 5 yr frame / 3 yr motor / 12 mo parts.</li>
@@ -255,7 +255,7 @@ export default {
             If you are new to steep walking, build up over weeks and hold the rails only for balance. If you have heart, joint
             or balance problems, talk to your doctor or physical therapist before training on steep grades or decline. Our
             treadmills with the highest incline shows where 30% sits
-            against the rest of the market, and best treadmills with decline lists
+            against the rest of the market, and <a href="/treadmill-reviews-2026/" class="text-[#0F62FE] font-medium" data-autolink>best treadmills</a> with decline lists
             machines that go downhill.
           </p>`,
     },
@@ -264,7 +264,7 @@ export default {
       heading: 'Motor and Top Speed: 4.0 HP and 14 mph vs 2.0 CHP and 12.4 mph',
       html: `          <p>
             The motor figures cannot be set side by side, because they are not the same kind of number. Yesoul publishes two:
-            4.5 HP peak and 2.0 HP continuous, with a rated power of 1500 W in the manual. Costco and LifeSmart publish one,
+            4.5 HP peak and 2.0 HP continuous, with a rated power of 1500 W in the manual. Costco and <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>LifeSmart</a> publish one,
             4.0 HP, and do not say whether it is continuous or peak.
           </p>
           <ul>
@@ -289,8 +289,8 @@ export default {
           </table></div>
           <p>
             Pace is our arithmetic. Both top speeds are far beyond what most home runners hold, so for most buyers the speed
-            difference is headroom for sprint intervals rather than a daily limit. The motor rating matters more for heavier
-            runners: someone near 300 lb who runs often should weigh the T5 Plus&rsquo;s 2.0 CHP and three-year motor cover
+            difference is headroom for sprint intervals rather than a daily limit. The motor rating matters more for <a href="/best-treadmills-for-heavy-runners/" class="text-[#0F62FE] font-medium" data-autolink>heavier
+            runners</a>: someone near 300 lb who runs often should weigh the T5 Plus&rsquo;s 2.0 CHP and three-year motor cover
             against the TM6500&rsquo;s unlabelled 4.0 HP and one-year cover. Neither is a clear win there. Our
             best treadmills for heavy people lists machines with both a higher
             rating and a stronger stated continuous motor.
@@ -331,7 +331,7 @@ export default {
             Kinomap users should note that Yesoul names neither for the T5 Plus, while it does for the cheaper T3S Plus.
           </p>
           <p>
-            Where the T5 Plus pulls ahead is heart-rate training. Yesoul says ZoneFinder estimates your personal Zone 2 range
+            Where the T5 Plus pulls ahead is heart-rate training. Yesoul says ZoneFinder estimates your personal <a href="/zone-2-training-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Zone 2</a> range
             from workout data and ZoneSync uses live heart rate to adjust belt speed, though not incline, during a Zone 2
             session. The TM6500 manual describes a more general heart-rate control mode within a speed and incline limit you
             set, using a Bluetooth monitor. Both makers describe their heart-rate readings as a reference, not a medical
@@ -453,7 +453,7 @@ export default {
           </ul>
           <p>
             Read the most recent reviews first, and treat a single dramatic one with care in either direction. For the brand
-            question, our is Yesoul a good brand page sets out Yesoul&rsquo;s policies and
+            question, our <a href="/is-yesoul-a-good-brand/" class="text-[#0F62FE] font-medium" data-autolink>is Yesoul a good brand</a> page sets out Yesoul&rsquo;s policies and
             recall record.
           </p>`,
     },

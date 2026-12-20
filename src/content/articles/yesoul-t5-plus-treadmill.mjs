@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-20',
   h1: ['Yesoul T5 Plus', 'Treadmill Review'],
   standfirst:
     'The T5 Plus is the cheapest of Yesoul’s three full-size T5 treadmills: a 20 by 60-inch deck, a 30% incline, 12.4 mph and a 21.5-inch screen that shows what your phone sends it. Here is what Yesoul’s product page, specification sheet and user manual say, what it costs today, what the optional membership costs, and whether Consumer Reports has rated it.',

@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-11-30',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   h1: ['Yagud Walking Pad Review:', 'Four Models, Checked'],
   standfirst:
     'Yagud is an Amazon home-fitness brand that sells four walking pads, from $93.49 to $339 on Cyber Monday, 30 November 2026. The $135.99 folding model with handrails is the one to consider: it is the only cheap Yagud that states its belt size, 300 lb capacity and top speed. The $339 auto-incline pad lists the same 12%, 450 lb and app features as rival listings costing $162 to $265.',

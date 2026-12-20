@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-12-12',
-  modified: '2026-12-16',
+  modified: '2026-12-20',
   h1: ['FOUSAE Walking Pad Review:', '6.2 MPH and 10% Incline, Checked'],
   standfirst:
     'FOUSAE sells four walking pad designs on Amazon US, from $149.99 to $199.99 on 12 December 2026. The $159.99 third-generation pad is the one most buyers want: 0.6 to 6.2 mph, a 10% incline you set by hand, a 40 by 16-inch belt and a 350 lb rating, all stated on the listing. What no FOUSAE listing states is a warranty term, and the 10% is a manual setting, not a motor.',

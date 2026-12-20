@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-12-07',
-  modified: '2026-12-19',
+  modified: '2026-12-20',
   socialProof: '1.0k',
   h1: ['LifeSmart TM3000', 'Treadmill Review'],
   standfirst:

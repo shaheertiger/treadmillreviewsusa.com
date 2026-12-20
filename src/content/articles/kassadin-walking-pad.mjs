@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-12-11',
-  modified: '2026-12-12',
+  modified: '2026-12-20',
   socialProof: '1.1k',
   h1: ['KASSADIN Walking Pads:', 'Every Model and What the Listings Really Say'],
   standfirst:

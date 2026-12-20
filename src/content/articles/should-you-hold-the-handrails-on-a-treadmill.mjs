@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 20, 2026',
   published: '2026-10-09',
-  modified: '2026-12-07',
+  modified: '2026-12-20',
   socialProof: '1.6k',
   h1: ['Should You Hold the Handrails', 'on a Treadmill?'],
   standfirst:

@@ -40,11 +40,11 @@ export default {
             for $269.99 on Amazon on 20 December 2026.</strong>
           </p>
           <ul>
-            <li><strong>Smallest footprint:</strong> Redliro Treadmill for Seniors, $269.99: 46.8 x 22.6 in. assembled, full-length rails, 0.5 to 5 mph, 0 to 2% manual incline.</li>
+            <li><strong>Smallest footprint:</strong> <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a> Treadmill for Seniors, $269.99: 46.8 x 22.6 in. assembled, full-length rails, 0.5 to 5 mph, 0 to 2% manual incline.</li>
             <li><strong>Best compact full-size treadmill:</strong> Sunny Health &amp; Fitness One-Click Folding Treadmill, $669.99: no assembly, 58.9 x 30.7 in., folds flat to 7.7 in. high, 0.5 mph start, speed and incline buttons on the handrails.</li>
-            <li><strong>Highest weight rating:</strong> UMAY Walking Treadmill for Seniors, $279.99: 400 lb, 0.5 mph start in 0.1 mph steps, extended handrails that detach for a vertical fold.</li>
+            <li><strong>Highest weight rating:</strong> <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a> Walking Treadmill for Seniors, $279.99: 400 lb, 0.5 mph start in 0.1 mph steps, extended handrails that detach for a vertical fold.</li>
             <li><strong>Lowest price:</strong> KEY2FUN Walking Treadmill, $208.99: floor-mounted rails for four-point support, 0.6 to 5 mph, 300 lb.</li>
-            <li><strong>Most incline in a small frame:</strong> Sunny Health &amp; Fitness Foldable 12% Auto Incline Treadmill, $539.99: 62.6 x 28.1 in., 15 auto incline levels, but a 1 mph start.</li>
+            <li><strong>Most incline in a small frame:</strong> Sunny Health &amp; Fitness Foldable 12% <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Auto Incline Treadmill</a>, $539.99: 62.6 x 28.1 in., 15 auto incline levels, but a 1 mph start.</li>
           </ul>
           <p>
             If room is not the limit, our guide to the
@@ -80,7 +80,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            We deliberately left out the machines our other senior guides already lead with, such as the Sole F63, the
+            We deliberately left out the machines our other senior guides already lead with, such as the <a href="/sole-f63-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F63</a>, the
             Exerpeutic Senior Fitness Treadmill, the Horizon T101 Connect and the CIIHI walking treadmill. They are good
             choices, but at 70 inches or more long the full-size ones fail the "small" test, and the others are covered
             in full elsewhere. For small-room treadmills aimed at any age, see our guide to the
@@ -106,7 +106,7 @@ export default {
       navLabel: 'Room fit table',
       html: `          <p>
             Floor space is the reason you are reading this page, so here are the stated sizes side by side. Three of the
-            six publish assembled dimensions; the three walking treadmills sold only on Amazon do not, and we have not
+            six publish assembled dimensions; the three <a href="/best-walking-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>walking treadmills</a> sold only on Amazon do not, and we have not
             guessed them. The floor area column is simple arithmetic from the maker's length and width.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
@@ -223,7 +223,7 @@ export default {
             UMAY, KEY2FUN and Lastforever, run alongside the belt. "Handrails" on an ordinary treadmill usually means two
             short grips by the console. Look at the photos and check which you are getting.</li>
             <li><strong>A slow, fine start.</strong> Four of the six start at 0.5 mph, and the UMAY says it adjusts in
-            0.1 mph steps. The KEY2FUN starts at 0.6 mph and the Sunny 12% incline model at 1 mph. Our guide to
+            0.1 mph steps. The KEY2FUN starts at 0.6 mph and the Sunny <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% incline</a> model at 1 mph. Our guide to
             <a href="/treadmill-speed-for-seniors/" class="text-[#0F62FE] font-medium">treadmill speed for seniors</a>
             covers the speeds older adults typically walk at.</li>
             <li><strong>Controls where your hands are.</strong> Buttons on the rails let you slow down or stop without letting
