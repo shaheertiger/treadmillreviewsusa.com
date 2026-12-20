@@ -230,7 +230,7 @@ export default {
             mainly through Amazon, is typical of the brands that now fill Amazon’s walking pad results. Our <a href="/kassadin-walking-pad/" class="text-[#0F62FE] font-medium">KASSADIN walking pad review</a> looks at another name from those results.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-          </p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
           <p>
             We tried to read Yagud’s own website, yagud.com, on 30 November 2026. It returned a “verifying your connection”
             check rather than a page, so we could not see a product catalogue, a warranty policy or a company address there.

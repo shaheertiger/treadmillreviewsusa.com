@@ -98,7 +98,7 @@ export default {
             the checks that decide whether a treadmill purchase goes well. The table sets out each one, what we
             found on 8 December 2026 and where we found it. There are no star ratings here, because we did not
             test the machines and we will not borrow scores we have not seen.
-          </p>
+           If you are weighing it against Costco's big-screen LifeSmart, our <a href="/lifesmart-tm6500-vs-yesoul-t5-plus/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs LifeSmart TM6500 comparison</a> sets 30% incline against 14 mph and -3% decline.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
               <tr><th class="${TH}">Check</th><th class="${TH}">What we found (8 Dec 2026)</th><th class="${TH}">Source</th><th class="${TH}">How it reads</th></tr>

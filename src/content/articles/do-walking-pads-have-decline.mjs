@@ -77,7 +77,7 @@ export default {
             (one bullet each), so we have left them out: the $199.99 Rockare below lists the same
             9% to -4% range with full details. Everything in this table comes from the Amazon
             listings themselves.
-          </p>
+           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
               <tr>

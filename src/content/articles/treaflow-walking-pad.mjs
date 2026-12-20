@@ -86,7 +86,7 @@ export default {
             with the clearest return terms, use the return window properly, keep sessions moderate,
             and expect to replace it rather than repair it if the motor or controller fails after the
             first year.
-          </p>`,
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>`,
     },
     {
       id: 'what-it-is',

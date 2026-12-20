@@ -238,7 +238,7 @@ export default {
             we tried it on 11 December 2026. As with many marketplace
             <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium">treadmill brands</a>, Amazon is
             the shop window and the listing is the only official description of each machine.
-          </p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
           <p>
             What sets Vitalwalk apart is a consistent design idea rather than a long history. All four pads use
             what the listings call a full-deck design, which reduces the bulky front motor cover so that more of

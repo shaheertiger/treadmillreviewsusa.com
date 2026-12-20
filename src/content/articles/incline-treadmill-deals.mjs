@@ -88,7 +88,7 @@ export default {
             useful dated price we had already recorded on this site before Cyber Monday, with its source and
             date. A deal label means Amazon’s data attached one to the listing on 30 November; on 2 December
             none of these Amazon listings carried one.
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[1080px] w-full text-sm border-collapse">
             <thead>
               <tr>

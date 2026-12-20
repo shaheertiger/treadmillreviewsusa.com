@@ -123,7 +123,7 @@ export default {
             or &ldquo;T5 is rated for 2.0 HP continuous power&rdquo;, they mean all three. So a search for the
             &ldquo;Yesoul T5 treadmill&rdquo; is, in practice, a search for one of these three, and the T5 Plus is the
             entry point.
-          </p>
+           If you are weighing it against Costco's big-screen LifeSmart, our <a href="/lifesmart-tm6500-vs-yesoul-t5-plus/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs LifeSmart TM6500 comparison</a> sets 30% incline against 14 mph and -3% decline.</p>
           <p>
             All three went on sale in Yesoul&rsquo;s US store in June 2026. They share the same frame, deck, motor, speed
             range, 30% maximum incline, 350 lb limit and warranty. The differences are the screen and two extras:

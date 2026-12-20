@@ -125,7 +125,7 @@ export default {
             display shows true percent. Common console maximums and incline-trainer maximums are in
             bold. The columns are explained under the table.
            For a closer look at the gentle end of the console, including how 1% to 5% compare, see <a href="/what-is-3-incline-on-a-treadmill/">what 3% incline is on a treadmill</a>.
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

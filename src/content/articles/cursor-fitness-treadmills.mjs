@@ -208,7 +208,7 @@ export default {
             listings and a consistent storefront behind them. It is not a brand you can research much beyond Amazon,
             though, and whether its machines are any good depends on what you ask of them: they are cheap incline walkers,
             not running machines.</strong>
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Who is behind CURSOR FITNESS</h3>
           <p>
             We could find very little about the company itself. The obvious domain, cursorfitness.com, was a parked

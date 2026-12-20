@@ -75,7 +75,7 @@ export default {
             in a cupboard; we have rounded it to one decimal place in square feet. The "share of unfolded"
             column divides the folded area by the unfolded area, where the maker gives both, so you can see
             how much the fold actually saves.
-          </p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
             <thead>
               <tr>

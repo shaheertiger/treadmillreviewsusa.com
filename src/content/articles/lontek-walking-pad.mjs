@@ -184,7 +184,7 @@ export default {
             Amazon storefront called <strong>TODOYONUS</strong>. Two colour options, the red 15% pad and one X5FD
             variant, were also offered by Woot, Amazon's deals site (checked November 2026). That matters because the
             seller, not the brand name, is who you deal with for a return on Amazon.
-          </p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
           <p>
             We could not find a maker's website. The domain lontek.com redirected to a domain-for-sale page when we
             checked it in November 2026, so there is no brand site to cross-check the Amazon figures against, no

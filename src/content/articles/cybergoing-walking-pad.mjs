@@ -189,7 +189,7 @@ export default {
             however, new to treadmills, and that is the main thing to weigh.</strong> It runs its own online store at
             cybergoing.com, sells its <a href="/best-walking-pads-on-amazon/" class="text-[#0F62FE] font-medium" data-autolink>walking pads on Amazon</a> under the CYBERGOING brand, and publishes a contact address,
             a support email and written return, shipping and warranty policies.
-          </p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">An e-scooter brand that added walking pads</h3>
           <p>
             Cybergoing's own About Us page (checked 25 November 2026) does not mention treadmills at all. It describes the

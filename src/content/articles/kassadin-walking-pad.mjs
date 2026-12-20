@@ -153,7 +153,7 @@ export default {
             kassadin.com on 11 December 2026 it redirected to a HugeDomains page offering the domain for sale.
             So, as with many marketplace <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium">treadmill brands</a>,
             the Amazon listing is the only official description of each machine, and Amazon is the only shop.
-          </p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
           <p>
             A few clues come from other sellers. Third-party replacement remotes on Amazon are sold as fitting
             the “Kassadin V300 Walking Pad Treadmill”, one of them as “Kassadin Electric Treadmills V300

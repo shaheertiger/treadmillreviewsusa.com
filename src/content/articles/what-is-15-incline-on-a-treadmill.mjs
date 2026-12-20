@@ -74,7 +74,7 @@ export default {
             Every figure below follows from that one ratio and is computed, not measured on any
             machine.
            For a closer look at the gentle end of the console, including how 1% to 5% compare, see <a href="/what-is-3-incline-on-a-treadmill/">what 3% incline is on a treadmill</a>.
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <ul>
             <li><strong>Angle:</strong> arctan(0.15) = 8.5308 degrees, which rounds to 8.53 or
             8.5. The quick rule of dividing the percent by 1.75 gives 8.57, close enough for

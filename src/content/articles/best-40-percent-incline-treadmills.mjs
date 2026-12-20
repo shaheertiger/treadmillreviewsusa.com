@@ -61,7 +61,7 @@ export default {
       html: `          <p>
             Six machines whose Amazon listing states a maximum incline of 40% or more, each picked to answer a
             different question. Every price is the one Amazon showed on Monday 14 December 2026.
-          </p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

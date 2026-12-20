@@ -253,7 +253,7 @@ export default {
             <strong>FOUSAE is a real fitness brand that sells walking pads, folding treadmills and ellipticals through
             Amazon in several countries. Its own website is a catalogue that sends buyers to Amazon rather than a shop.</strong>
            If your budget stops at $200, our guide to the <a href="/best-cheap-walking-pads-with-incline/">best cheap walking pads with incline</a> compares seven pads from $99.98 to $195.99, including 12% and 15% auto incline models.
-          </p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
           <p>
             We read fousae.com on 12 December 2026. It describes the brand as making “walking pads, treadmills and
             ellipticals for home” and lists eleven models under four headings: Walking Pads, <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Folding Treadmills</a>,

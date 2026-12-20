@@ -75,7 +75,7 @@ export default {
             show the closest machines Amazon sells. Those cards' figures are the sellers' listing claims,
             which we could not confirm independently, and most of those listings give no running length;
             ask the seller for it before ordering.
-          </p>`,
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>`,
     },
     {
       id: 'how-we-chose',

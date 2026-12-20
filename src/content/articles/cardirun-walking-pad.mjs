@@ -227,7 +227,7 @@ export default {
             and “Cardirun treadmill” on 19 December 2026 returned eight listings carrying the Cardirun brand, all of them
             walking pads or treadmills. Amazon’s product data gives the brand as “Cardirun” on every one, though some titles
             write it “CARDIRUN”.
-          </p>
+           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down. Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
           <p>
             We tried to reach a Cardirun website on 19 December 2026 and got no response from our connection, so we could not
             read a catalogue, a warranty policy, a manual or a company address there. That is not proof there is no site, only

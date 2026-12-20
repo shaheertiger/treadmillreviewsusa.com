@@ -94,7 +94,7 @@ export default {
     {
       id: 'specifications',
       heading: 'Yesoul T3S Plus Specifications',
-      html: `          <p>From the specification table on Yesoul&rsquo;s US product page, checked 7 December 2026, unless marked.</p>
+      html: `          <p>From the specification table on Yesoul&rsquo;s US product page, checked 7 December 2026, unless marked. If you are weighing it against Costco's big-screen LifeSmart, our <a href="/lifesmart-tm6500-vs-yesoul-t5-plus/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs LifeSmart TM6500 comparison</a> sets 30% incline against 14 mph and -3% decline.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">Yesoul T3S Plus</th></tr></thead>
             <tbody>
