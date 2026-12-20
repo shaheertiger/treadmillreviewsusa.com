@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "Redliro",
     category: "Smallest Treadmill for Seniors With Full-Length Rails",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=Redliro%20Treadmill%20for%20Seniors+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H6VXPK1R?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41KwRoDNYVL._SL500_.jpg","width":425,"height":500},
     reviewUrl: null,
     priceRange: "About $270 (Amazon, 20 Dec 2026)",
     priceBounds: {"low":270,"high":270},
@@ -40,9 +40,9 @@ const PRODUCTS = [
     brand: "Sunny Health & Fitness",
     category: "Best Compact Full-Size Treadmill for Seniors",
     badge: "Best Folding",
-    amazonUrl: "https://www.amazon.com/s?k=Sunny%20Health%20%26%20Fitness%20One-Click%20Folding%20Treadmill%20with%2018%22%20Wide%20Belt+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HMFPV6FK?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41rzEcT6EdL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $670 (Amazon, 20 Dec 2026)",
     priceBounds: {"low":670,"high":670},
@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "UMAY",
     category: "Best Small Treadmill for Heavier Seniors",
     badge: "Highest Capacity",
-    amazonUrl: "https://www.amazon.com/s?k=UMAY%20Walking%20Treadmill%20for%20Seniors+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HMC9HD74?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41w19ZQ2J5L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $280 (Amazon, 20 Dec 2026)",
     priceBounds: {"low":280,"high":280},
@@ -94,9 +94,9 @@ const PRODUCTS = [
     brand: "KEY2FUN",
     category: "Best Budget Small Treadmill for Seniors",
     badge: "Best Budget",
-    amazonUrl: "https://www.amazon.com/s?k=KEY2FUN%20Walking%20Treadmill%20with%20Long%20Handrail+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FF4L2MGV?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41BVxDdPzpL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $209 (Amazon, 20 Dec 2026)",
     priceBounds: {"low":209,"high":209},
@@ -121,9 +121,9 @@ const PRODUCTS = [
     brand: "Lastforever",
     category: "Best Rail Walker With Handrail Controls",
     badge: "Best Controls",
-    amazonUrl: "https://www.amazon.com/s?k=Lastforever%20Walking%20Treadmill%20(0.5%E2%80%936%20MPH)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GVDMTBJG?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41oojzA9J0L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $300 (Amazon, 20 Dec 2026)",
     priceBounds: {"low":300,"high":300},
@@ -337,9 +337,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 
       <figure class="ed-hero">
         <div class="ed-hero-collage">
-          <a href="#sunny-foldable-12-auto-incline"><img src="https://m.media-amazon.com/images/I/41iydC2dmdL._SL500_.jpg" alt="Sunny Health &amp; Fitness Foldable 12% Auto Incline Treadmill" width="500" height="500" decoding="async" /></a>
+          <a href="#redliro-treadmill-for-seniors"><img src="https://m.media-amazon.com/images/I/41KwRoDNYVL._SL500_.jpg" alt="Redliro Treadmill for Seniors" width="425" height="500" decoding="async" /></a>
+          <a href="#sunny-one-click-folding-treadmill"><img src="https://m.media-amazon.com/images/I/41rzEcT6EdL._SL500_.jpg" alt="Sunny Health &amp; Fitness One-Click Folding Treadmill with 18&quot; Wide Belt" width="500" height="500" decoding="async" /></a>
+          <a href="#umay-walking-treadmill-for-seniors"><img src="https://m.media-amazon.com/images/I/41w19ZQ2J5L._SL500_.jpg" alt="UMAY Walking Treadmill for Seniors" width="500" height="500" decoding="async" /></a>
         </div>
-        <figcaption>Sunny Health &amp; Fitness Foldable 12% Auto Incline Treadmill</figcaption>
+        <figcaption>Redliro Treadmill for Seniors · Sunny Health &amp; Fitness One-Click Folding Treadmill with 18" Wide Belt · UMAY Walking Treadmill for Seniors</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">

@@ -303,7 +303,7 @@ export default {
             “Lastforever treadmill”, “Lastforever <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a>” and a 15% incline query on 19 December 2026 returned 14
             treadmill listings carrying the Lastforever brand name, and Amazon’s product data names the brand as
             Lastforever on every one. Read closely, the 14 listings are six machines.
-           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed.</p>
+           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed. If floor space is tight, our guide to the <a href="/best-small-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best small treadmills for seniors</a> compares six compact machines with handrails, from a 46.8 by 22.6-inch rail walker to a full treadmill that folds flat to 7.7 inches.</p>
           <p>
             We tried lastforever.com on 19 December 2026. It returned a placeholder page titled “Hello!” that simply
             frames another, unrelated website, not a treadmill catalogue. We found no brand site with manuals, a warranty

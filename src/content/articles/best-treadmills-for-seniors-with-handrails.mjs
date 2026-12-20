@@ -66,7 +66,7 @@ export default {
             which is lowest to the floor, which adds a front bar, which gives the most places to hold, which carries the
             most weight, which is cheapest, and which is the most complete treadmill with long rails. Every price is the
             one Amazon showed on Sunday 20 December 2026.
-          </p>
+           If floor space is tight, our guide to the <a href="/best-small-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best small treadmills for seniors</a> compares six compact machines with handrails, from a 46.8 by 22.6-inch rail walker to a full treadmill that folds flat to 7.7 inches.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
             <thead>
               <tr>

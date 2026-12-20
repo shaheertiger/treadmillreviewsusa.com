@@ -395,6 +395,20 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-seniors/',
           },
           {
+            title: 'Best Small Treadmills for Seniors (2026): 6 Compact Picks',
+            description:
+              'The Redliro Treadmill for Seniors is the smallest pick: 46.8 x 22.6 in. with full-length rails, $269.99 on 20 Dec 2026. Six compact treadmills compared.',
+            badge: 'Roundup',
+            url: '/best-small-treadmills-for-seniors/',
+          },
+          {
+            title: 'Senior Treadmill With Rails (2026): 7 Best Long-Handrail Picks',
+            description:
+              'The Jogtica 400 lb senior treadmill has full-length rails 41.3 in. off the floor and a 3.5 in. step-on for $389.99. Seven rail treadmills from $209.',
+            badge: 'Roundup',
+            url: '/best-treadmills-for-seniors-with-handrails/',
+          },
+          {
             title: 'Best Walking Machines for Seniors',
             description:
               'Rail treadmills, low-deck walkers, walking pads and seated steppers, matched to balance and mobility.',
@@ -447,6 +461,13 @@ export const SECTIONS: Section[] = [
               'Walking pads that add a powered or fixed incline, and how much grade a pad can realistically give you.',
             badge: 'Incline pad',
             url: '/best-walking-pads-with-incline/',
+          },
+          {
+            title: 'Best Walking Pad With Auto Incline and Handle (2026): 6 Picks',
+            description:
+              'The best walking pad with auto incline and handle is the Cardirun 12% Bosch pad at $299.99; the Trisomy climbs to 15% for $195.99. Six picks from $195.99.',
+            badge: 'Roundup',
+            url: '/best-walking-pads-with-auto-incline-and-handle/',
           },
           {
             title: 'Best Cheap Walking Pads With Incline (2026): 7 Under $200',
@@ -1863,6 +1884,20 @@ export const SECTIONS: Section[] = [
         name: 'Consumer brands',
         pages: [
           {
+            title: 'FLIMDER Treadmill Reviews (2026): Senior, Folding and Pad Models',
+            description:
+              'FLIMDER sells 6 treadmills and walking pads on Amazon, $129.99 to $399.99 on 20 Dec 2026. The $139.99 pad suits a desk; the Senior handrail model costs more.',
+            badge: 'Review',
+            url: '/flimder-treadmills/',
+          },
+          {
+            title: 'JAGJOG Treadmill Reviews (2026): 15% to 24% Incline Models',
+            description:
+              '5 JAGJOG treadmills cost $249.99 to $468.29 on Amazon on 20 Dec 2026, with 15%, 18% or 24% auto incline. None of the listings states a warranty term.',
+            badge: 'Review',
+            url: '/jagjog-treadmills/',
+          },
+          {
             title: 'NordicTrack Treadmills',
             description: 'The full C-Series, Commercial Series and X Series lineup, explained.',
             badge: 'Brand guide',
@@ -3057,6 +3092,13 @@ export const SECTIONS: Section[] = [
       {
         name: 'Format decisions',
         pages: [
+          {
+            title: 'LifeSmart TM6500 vs Yesoul T5 Treadmill Comparison (2026)',
+            description:
+              'The LifeSmart TM6500 reaches 14 mph with a -3% decline; the Yesoul T5 Plus reaches 30% incline and 350 lb for $1,399.99 at Yesoul. Neither is on Amazon.',
+            badge: 'Comparison',
+            url: '/lifesmart-tm6500-vs-yesoul-t5-plus/',
+          },
           {
             title: 'Walking Pad vs. Treadmill',
             description:

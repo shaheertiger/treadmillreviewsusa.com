@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "FLIMDER",
     category: "The FLIMDER for a Desk: 6% Incline, 300 lb and an App",
     badge: "Best FLIMDER Walking Pad",
-    amazonUrl: "https://www.amazon.com/s?k=FLIMDER%20Walking%20Pad%20(Black)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H1V1FNR6?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41lov1h1mkL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $140 (Amazon, 20 Dec 2026)",
     priceBounds: {"low":140,"high":140},
@@ -41,9 +41,9 @@ const PRODUCTS = [
     brand: "FLIMDER",
     category: "The FLIMDER Pad With a Stated Motor: 2.5 HP and 310 lb",
     badge: "Best for Heavier Walkers",
-    amazonUrl: "https://www.amazon.com/s?k=FLIMDER%20Walking%20Pad%20Treadmill%20With%206%25%20Manual%20Incline%2C%20310%20lb+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GZY4G5MX?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31v33szuqOL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $140 (Amazon, 20 Dec 2026)",
     priceBounds: {"low":140,"high":140},
@@ -69,9 +69,9 @@ const PRODUCTS = [
     brand: "FLIMDER",
     category: "The Cheapest FLIMDER With Something to Hold",
     badge: "Best Folding FLIMDER",
-    amazonUrl: "https://www.amazon.com/s?k=FLIMDER%20Foldable%20Treadmill%20With%20Handle%20Bar+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D143VW11?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/413ApnZbeOL._SL500_.jpg","width":451,"height":500},
     reviewUrl: null,
     priceRange: "About $210 (Amazon, 20 Dec 2026)",
     priceBounds: {"low":210,"high":210},
@@ -97,9 +97,9 @@ const PRODUCTS = [
     brand: "FLIMDER",
     category: "The FLIMDER Built Around Extra-Long Handrails",
     badge: "Best FLIMDER for Seniors",
-    amazonUrl: "https://www.amazon.com/s?k=FLIMDER%20Senior%20Treadmill%20With%20Handrail+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GVJDHJTQ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41AN5bfIT2L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $320 (Amazon, 20 Dec 2026)",
     priceBounds: {"low":320,"high":320},
@@ -125,9 +125,9 @@ const PRODUCTS = [
     brand: "FLIMDER",
     category: "The Compact FLIMDER With Grip Sensors and a 3-Level Incline",
     badge: "Most Compact Treadmill",
-    amazonUrl: "https://www.amazon.com/s?k=FLIMDER%20Compact%20Home%20Treadmill+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H25BLC7J?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41byuoyMYeL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $270 (Amazon, 20 Dec 2026)",
     priceBounds: {"low":270,"high":270},
@@ -153,9 +153,9 @@ const PRODUCTS = [
     brand: "FLIMDEER",
     category: "The Fastest FLIMDER: 7.5 mph and a 15.4-Inch Deck",
     badge: "Best for Light Jogging",
-    amazonUrl: "https://www.amazon.com/s?k=FLIMDEER%20Folding%20Treadmill%20With%203-Level%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DHTQMCNQ?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41LmqSUQNVL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $250 (Amazon, 20 Dec 2026)",
     priceBounds: {"low":250,"high":250},
@@ -399,10 +399,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 
       <figure class="ed-hero">
         <div class="ed-hero-collage">
-          <a href="#cardirun-handle-bar-alternative"><img src="https://m.media-amazon.com/images/I/41jiC3XB86L._SL500_.jpg" alt="Cardirun Walking Pad With 10% Incline &amp; Handle Bar" width="500" height="500" decoding="async" /></a>
-          <a href="#ciihi-senior-alternative"><img src="https://m.media-amazon.com/images/I/41EnojRd75L._SL500_.jpg" alt="CIIHI Walking Treadmill for Seniors" width="425" height="500" decoding="async" /></a>
+          <a href="#flimder-walking-pad-black"><img src="https://m.media-amazon.com/images/I/41lov1h1mkL._SL500_.jpg" alt="FLIMDER Walking Pad (Black)" width="500" height="500" decoding="async" /></a>
+          <a href="#flimder-walking-pad-310-lb"><img src="https://m.media-amazon.com/images/I/31v33szuqOL._SL500_.jpg" alt="FLIMDER Walking Pad Treadmill With 6% Manual Incline, 310 lb" width="500" height="500" decoding="async" /></a>
+          <a href="#flimder-foldable-treadmill-handle-bar"><img src="https://m.media-amazon.com/images/I/413ApnZbeOL._SL500_.jpg" alt="FLIMDER Foldable Treadmill With Handle Bar" width="451" height="500" decoding="async" /></a>
         </div>
-        <figcaption>Cardirun Walking Pad With 10% Incline &amp; Handle Bar · CIIHI Walking Treadmill for Seniors</figcaption>
+        <figcaption>FLIMDER Walking Pad (Black) · FLIMDER Walking Pad Treadmill With 6% Manual Incline, 310 lb · FLIMDER Foldable Treadmill With Handle Bar</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
