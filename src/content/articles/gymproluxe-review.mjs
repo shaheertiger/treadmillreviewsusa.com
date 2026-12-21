@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Product Review',
   updated: 'December 2026',
-  updatedLong: 'December 18, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-16',
-  modified: '2026-12-18',
+  modified: '2026-12-21',
   socialProof: '1.7k',
   h1: ["GymProLuxe Review:", "Is It Legit, and Is It Any Good?"],
   standfirst:
@@ -109,7 +109,7 @@ export default {
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Link between store and company</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The GymProLuxe app is published under Gym Pro Group Ltd; the store's own pages that we read do not name the company</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Strong but indirect</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Age of the brand</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brand says it began in 2020; store listings date back to 2021; review profile claimed in September 2021</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Consistent</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Contact details</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Support email and a contact form; no phone number or postal address on the contact pages we read</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Email only</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Governing law</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Terms of service are governed by the laws of the United Kingdom</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Verified</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Governing law</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Terms of service are governed by the laws of England and Wales (terms page, rechecked 21 December 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Verified</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Third-party retail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A UK fitness retailer lists the set 2.0 with a lifetime manufacturer warranty; search results show listings at other large UK retailers that we could not open</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Partly verified</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon.com</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No current US listing found; Amazon's search pages did not load for us on the day</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not verified</td></tr>
             </tbody>
@@ -127,6 +127,47 @@ export default {
             warehouse, so a dispute would sit under UK terms and a return would mean an international
             parcel. Neither is unusual for a small brand. Both are reasons to keep your order
             confirmation, screenshots of the terms and every support email.
+          </p>`,
+    },
+    {
+      id: 'contact-number',
+      heading: 'GymProLuxe Contact Number: Is There One?',
+      html: `          <p>
+            No. On 21 December 2026 we read every contact route GymProLuxe publishes, on both the UK
+            store and the US storefront, and none of them gives a customer service phone number. This
+            is what each page offers instead.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">GymProLuxe page (checked 21 Dec 2026)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it gives you</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Phone number?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Contact us page (UK and US stores)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The support email address and a contact form; says you should get a reply within one business day and asks you to include your order number or checkout email</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None. The form has a box for your phone number, not theirs</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Contact information policy page</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One line: for any enquiries, email support@gymproluxe.com</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Help centre (linked from the store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Written answers on orders, shipping, returns, the app and the warranty, then the same support email</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Terms of service</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sends questions about the terms to support through a link; a text-message section tells you to text HELP to the number the brand's marketing texts came from</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No published support line</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Store footer and product pages</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Copyright line and links; no postal address</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Trustpilot's profile for the store, which the company has claimed, also lists only the
+            support email and the store's web address, and says the company typically replies within
+            48 hours. So the practical answer to "what is the GymProLuxe contact number" is that there
+            is not one to call: support is by email, and the one-business-day reply on the contact
+            page is the brand's own target, not a guarantee.
+          </p>
+          <p>
+            Two consequences follow. First, if you see a phone number attributed to GymProLuxe on
+            another website, it is not one the brand publishes on any of the pages above, so do not
+            give order or card details to anyone who answers it. Second, because email is the only
+            route, write your messages so they stand on their own: put the order number in the subject
+            line, attach photos for any fault, quote the policy wording you are relying on, and keep
+            the thread. If a reply does not come, contact whoever handled your payment. The help
+            centre lists card, Google Pay and Shop Pay, plus instalments through Klarna and Clearpay.
           </p>`,
     },
     {
@@ -249,6 +290,93 @@ export default {
             <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium">how to read reviews</a>
             explains how to tell a hands-on review from repackaged marketing; the same tests apply to
             any fitness product. Our page on <a href="/zofdim-treadmills/" class="text-[#0F62FE] font-medium">Zofdim treadmills</a> applies the same checks to a brand with no maker’s website at all.
+          </p>`,
+    },
+    {
+      id: 'where-reviews-are',
+      heading: 'GymProLuxe Reviews: Where They Are and What They Say',
+      html: `          <p>
+            People search for "gymproluxe reviews", "gymprolux reviews" and "reviews of Gym Pro Luxe"
+            (the brand itself writes the name as Gym Pro Luxe in its product FAQs). The reviews that
+            exist sit in a few distinct places, and they are not equally useful. This table records
+            what we could open and read on 21 December 2026. The figures are each platform's own; we
+            do not give the product a rating of our own.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it showed on 21 Dec 2026</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">How much weight to give it</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Trustpilot (gymproluxestore.com profile)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6,781 reviews; 72% five-star, 14% four-star, 4% three-star, 2% two-star, 8% one-star; TrustScore shown as 4.3 (the star graphic is labelled 4.5); profile claimed September 2021, on a paid Trustpilot subscription, United Kingdom; replied to 98% of negative reviews</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The largest pool. Trustpilot notes the company has not invited customers recently, so reviews may not be representative</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apple App Store (GymProLuxe app, US store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.7 out of 5 from 125 ratings; seller Gym Pro Group Ltd; in-app subscriptions of $4.99 a month and $39.99 a year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rates the app, not the bands, bar or delivery</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GymProLuxe product pages</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Short testimonials signed with a first name and initial, plus a Trustpilot widget</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Chosen by the seller; read as marketing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Independent press</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The hands-on and trade reviews described above, read on 16 October 2026</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The most detailed on the kit itself; one disclosed a free sample</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sitejabber and Reviews.io</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No GymProLuxe profile at the addresses we tried; both returned "not found"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing to read</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What the latest 20 Trustpilot reviews say</h3>
+          <p>
+            Averages hide the detail, so we read the 20 reviews at the top of the Trustpilot list on 21
+            December 2026, most of them posted in the previous three weeks. Every one was labelled as
+            an unprompted review. Thirteen came from UK reviewers and seven from US reviewers, and the
+            split by country was the most striking thing about them.
+          </p>
+          <ul>
+            <li><strong>UK reviewers:</strong> eleven of the thirteen gave five stars. They praised how much work the kit gives for its size, portability for holidays and travel, the app's workouts and videos, and in one case a broken band that was replaced straight away. Several were written by people in their fifties and sixties. The two lower scores were a two-star review about slow replies and a delayed replacement for a faulty band, and a three-star review about a Black Friday order held up by low stock, which ended in a refund.</li>
+            <li><strong>US reviewers:</strong> four of the seven gave one star. Three of those were about delivery: parcels stuck in transit for weeks, no tracking updates, and a risk of missing Christmas. The fourth said the bands snapped one after another within four months. Of the other three, one gave three stars because accessories had not arrived, one gave four stars while noting lettering coming off the kit, and one gave five stars for the equipment and the range of exercises.</li>
+          </ul>
+          <p>
+            Twenty reviews in a busy December are a small sample, and Christmas parcels are delayed
+            for many sellers. But the pattern fits the brand's own pages: US delivery is described
+            three different ways (see the USA section below), and a band failure is the one problem
+            the warranty is built for. If you are in the US, read the US reviews first and treat
+            delivery time as the main risk, not build quality.
+          </p>`,
+    },
+    {
+      id: 'is-it-any-good',
+      heading: 'Is GymProLuxe Any Good, and Is Gym Pro Luxe a Good Brand?',
+      html: `          <p>
+            These are two questions. "Is GymProLuxe any good" is about the kit; "is Gym Pro Luxe a
+            good brand" is about the company you would be dealing with for delivery, returns and
+            warranty claims. The evidence we have answers them differently.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The kit: good at a narrow job</h3>
+          <p>
+            Independent reviewers and most owners agree the Band and Bar Set 2.0 does what a
+            band-and-bar kit is meant to do. The six tubes give a real working range for upper-body
+            pressing, rowing and curling, load changes take seconds, and the whole set folds into a
+            bag. The brand's help centre puts the standard set at 90 kg combined and says the maximum
+            it sells is 120 kg, reached by buying an extra set of six 20 kg tubes, which it lists as
+            available only in the UK and Europe, with US buyers asked to request a manual order. Its
+            weaknesses are the ones that show up in every hands-on review: limited loading for legs,
+            a belt pad and handles that some people find uncomfortable on particular lifts, and band
+            tension that varies with your height. If those limits suit you, it is a reasonable tool.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The brand: real, but the paperwork is inconsistent</h3>
+          <p>
+            On the company side, the positives are solid: a traceable UK company behind the app, a
+            Trustpilot profile it has held since 2021 with thousands of reviews and replies to almost
+            every negative one, a written warranty, and a help centre that answers most questions in
+            detail. The negatives are about consistency. The brand's pages give three different
+            accounts of US delivery, and the product page's no-hassle 30-day money-back promise sits
+            beside a refund policy that says international sales are final. The help centre now says
+            the app's premium content needs a subscription of £4.99 a month or £39.99 a year in the
+            UK (the US App Store lists $4.99 and $39.99), while the product page still promises free
+            lifetime app access. The help centre does say the Start Strong and Get Stronger programmes
+            stay free and that workouts are on YouTube.
+          </p>
+          <p>
+            Put together: GymProLuxe is a legitimate brand selling a kit that most owners are happy
+            with, and it is a better bet for UK buyers than for US buyers, because UK orders get the
+            return policy and short delivery times while US orders get neither with any certainty.
+            Whether it is good value depends on what you compare it with; our
+            <a href="/best-resistance-band-bars/" class="text-[#0F62FE] font-medium">resistance band bar comparison</a>
+            lists alternatives sold by US sellers.
           </p>`,
     },
     {
