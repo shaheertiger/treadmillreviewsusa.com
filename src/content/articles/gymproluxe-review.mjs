@@ -457,6 +457,106 @@ export default {
             dispatch, not from your order, and the policy says big changes and cancellations are not
             possible once an order is placed. Owner reports include some long waits, so do not order
             against a deadline.
+          </p>
+          <p>
+            When we reread these pages on 21 December 2026, the bundle page no longer showed the
+            100-day promise; it now carried a "transform your body in 60 days or your money back"
+            banner alongside the 30-day guarantee. The two sections below set out the current US
+            terms and the current warranty wording side by side.
+          </p>`,
+    },
+    {
+      id: 'gym-pro-luxe-usa',
+      heading: 'Gym Pro Luxe in the USA: Shipping, Currency and Returns',
+      html: `          <p>
+            GymProLuxe runs a US storefront at us.gymproluxestore.com, and it does ship to the United
+            States. What its pages do not agree on is where US orders come from, how long they take,
+            and whether you can send one back. This table sets out what each of the brand's own pages
+            said on 21 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Question</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What GymProLuxe's pages say (21 Dec 2026)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Consistent?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Where US orders ship from</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shipping policy: orders outside the UK ship from the UK warehouse within 24 to 48 hours. Help centre: US orders go by UPS tracked from a warehouse in Virginia or Columbus</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">US delivery time</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shipping policy: 4 to 5 working days from dispatch. Product page: USPS tracked, 3 to 5 business days, "Ships by Tomorrow". Help centre: 5 to 7 working days plus up to 2 working days to process</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No; plan on the longest</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Currency</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">US storefront prices in US dollars; the page code converts from sterling at a rate of 1.27747</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price of the Band and Bar Set 2.0 (Xmas bundle)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$147.00, shown against $224.00, in a Christmas sale; the UK store showed £115 against £175. £115 at that rate is about $146.91</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes; the dollar price is the sterling price converted</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shipping cost</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Store banners (also on the US storefront) offer free shipping over £100. Help centre: free shipping applies only within the UK; international orders pay shipping and may pay a fuel surcharge</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No; check the checkout total</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Import duties</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shipping policy: orders shipped outside the UK and USA may face duties and taxes, so it does not say US buyers will pay them. Help centre returns answer: duties and taxes are the customer's and are collected at checkout</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unclear for the US</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Returns from the US</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Product page: no-hassle 30-day money-back guarantee, "no questions asked". Refund policy page: "For International Orders: All sales are final". Help centre: no returns or exchanges on any orders outside the UK</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cancelling an order</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Help centre and shipping policy: orders cannot be cancelled or changed once placed, including the delivery address</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The return rows matter most. The US product page promises a no-questions-asked 30-day
+            money-back guarantee, while the refund policy on the same US storefront and the help
+            centre both say orders from outside the UK cannot be returned. We do not know which one
+            GymProLuxe applies to a US customer in practice, and the brand's terms are governed by the
+            law of England and Wales. A US buyer should therefore assume they may not be able to
+            return the set for a change of mind, and should email support before ordering to ask
+            whether the product-page guarantee applies to a US order, where a return would go and who
+            pays for it. Ask also which warehouse your order will ship from and by which carrier, then
+            keep that reply with your order confirmation.
+          </p>
+          <p>
+            Because orders cannot be cancelled or the address changed once placed, double-check the
+            shipping address before paying. And given the US delivery complaints in the latest
+            Trustpilot reviews, do not buy it as a gift that has to arrive by a fixed date. If you want
+            a similar kit with a US seller and a familiar returns process, the Gorilla Bow card at the
+            top of this page is the closest Amazon option we found.
+          </p>`,
+    },
+    {
+      id: 'warranty-december-2026',
+      heading: 'GymProLuxe Warranty: The Terms on 21 December 2026',
+      html: `          <p>
+            The GymProLuxe warranty is described on three of the brand's own pages: a dedicated
+            lifetime warranty page, the warranty paragraph inside the refund policy page, and the
+            warranty answers in the help centre. The same text appears on the UK store and the US
+            storefront. Read together on 21 December 2026, they add conditions that the product page's
+            "lifetime guarantee" badge does not mention.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Term</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the brand's pages say</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source page</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">What is covered</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manufacturing defects and quality issues from normal use; not damage from improper use, negligence or modification</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime warranty page</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Which products</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The resistance band kits range only; not other product ranges the brand sells</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Refund policy page, help centre</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">How long "lifetime" means</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The expected normal lifetime of the product, not the lifetime of the buyer</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Refund policy page, help centre</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">How many claims</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Described as a limited lifetime replacement warranty, valid for up to 2 replacements in a 365-day period, subject to review case by case</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Refund policy page, help centre</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Who can claim</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The original owner only, with proof of order; items must have been bought new from the brand's online store or its Amazon storefront, so eBay and second-hand purchases do not qualify</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Refund policy page, help centre</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">How to claim</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Email support with a photo of the damaged item and, ideally, how it happened; the help centre adds that you will be sent a form to fill in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime warranty page, help centre</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Who pays postage</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The replacement part is free; shipping costs £3 to £6 in the UK depending on the part and more outside the UK, unless you claim within 30 days of purchase and the defect is confirmed, when the brand covers delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime warranty page</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Substitutes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The brand may replace a discontinued model or colour with an equivalent product</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime warranty page</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Compared with what we read in October, the core of the warranty page is unchanged. The
+            refund policy page and the help centre now add the limits: two replacements a year, the
+            product's normal lifetime rather than yours, original owners only, and purchases from
+            the brand's own channels only. The help centre's answer on how long bands should last
+            also talks about wear and tear over time, and lists overstretching, incorrect anchoring
+            and sharp edges as things that shorten band life. In practice, that gives the brand room
+            to treat a worn band as wear rather than a defect.
+          </p>
+          <p>
+            For a US owner, the useful reading is this: a band that fails in the first 30 days should
+            be replaced with postage paid, so test every tube under load as soon as the kit arrives
+            and report any fault at once. After that, expect to pay international postage for each
+            replacement, and keep the order confirmation, because you will need it to claim. Our
+            <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">warranty guide</a>
+            explains how to read conditions like these for any product.
           </p>`,
     },
     {
