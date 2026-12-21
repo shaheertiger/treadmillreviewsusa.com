@@ -14,16 +14,22 @@ Built 2026-12-21 by `node scripts/perf-report.mjs` from 199 export(s) in `resear
 
 The daily run writes these six. Each engine's picks come from the page types that engine rewards (its own visitors per page; for Bing also its click-through rate). If a pick turns out to be covered by an existing page, mark it skipped and take the next item in that engine's ranking.
 
-**Bing (also Yahoo, MSN, Copilot)** (223 visitors, 2026-12-14 to 2026-12-21; top types: health/fitness question 3.06x, roundup: treadmills & pads 2.17x, guide/question 1.89x, fix 1.52x)
+**Bing (also Yahoo, MSN, Copilot)** (Vercel 14–20 Dec: Bing 327, Yahoo 129; top types: health/fitness question 3.06x, roundup 2.17x, guide 1.89x, fix 1.52x)
 
-- **PICK** `best-walking-pads-with-decline`: roundup: treadmills & pads (roundup-queue.md)
-- **PICK** `tempo-treadmill-troubleshooting`: fix (queue.md)
-- **PICK** `lifesmart-60ts-proflex-treadmill`: model review (queue.md)
+- **PICK** `yesoul-t5-max-treadmill` → parent /yesoul-treadmills/ (frozen; 10 Bing visitors) — "yesoul t5 max treadmill review(s)" (2 clicks), "yesoul t5 max treadmill test"
+- **PICK** `nordictrack-t-series-16-vs-commercial-2450` → parent /nordictrack-commercial-2450-treadmill/ — "nordictrack commercial 2450 vs t series 16" + 2 variants (3 clicks), "various levels of nordic track t series" (1 click)
+- **PICK** `landice-l7-vs-l8` → parent /landice-l7-treadmill/ — "landice l7/l8" (2 clicks), "what makes a landice l7 treadmill desirable" (1 click)
 
-**DuckDuckGo** (443 visitors, 2026-12-14 to 2026-12-21; top types: roundup: treadmills & pads 1.89x, fix 1.52x, guide/question 1.43x, brand 1.05x)
+**DuckDuckGo** (586 visitors, 14–20 Dec; top types: roundup 1.89x, fix 1.52x, guide 1.43x, brand 1.05x)
 
-- **PICK** `best-2-5-hp-treadmills`: roundup: treadmills & pads (roundup-queue.md)
-- **PICK** `how-much-does-a-famistar-treadmill-cost`: cost/price (queue.md)
+- **PICK** `exerpeutic-senior-fitness-treadmill` → parent /best-treadmills-for-seniors/ (9 DDG) — "senior fitness treadmill reviews"
+- **PICK** `best-walking-treadmills-without-subscription` → parent /best-treadmills-without-subscriptions/ (frozen; 11 DDG) — "treadmills with no app or membership required", "best basic treadmill without a subscription" (roundup-queue item)
+- **PICK** `can-you-use-nordictrack-2450-without-ifit` → parent /can-you-use-nordictrack-without-ifit/ (20 DDG, #1 page, rising) — "can you use nordic track 2450 treadmill without ifit", "2450 touch screen without ifit"
+
+**Skipped:** auto-picks (walking pads with decline, Tempo, LifeSmart 60TS: not on Amazon and lifesmart.com unreachable, 2.5 HP, Famistar cost); "who makes livestrong treadmills" (/livestrong-treadmill/ answers it); "is gymproluxe legit / warranty" (/gymproluxe-review/); "what height is gym pro luxe best for" (/gymproluxe-exercises/); "proform 35 reset button" (/how-to-reset-proform-treadmill/); "proform runs then stops" (/proform-treadmill-stops-after-a-few-minutes/); "proform display" (/proform-treadmill-display-not-working/); "horizon t101 connect" (frozen /horizon-t101-treadmill/ covers it); "500 vs 2500 dollar treadmill" (/cheap-vs-premium-treadmill/); "best hiking and walking treadmill" (/best-treadmills-for-hiking/); static shock with socks (/do-shoes-cause-treadmill-static-shock/); "treadmill incline levels" (/treadmill-incline-chart/); walking pad Consumer Reports queries (source not fetchable).
+
+**CTR fix:** /livestrong-ls10-0t-treadmill/ (884 Bing impressions, position 2.0, 0 clicks; "livestrong treadmill ls10.0t" 4,179 impressions).
+**Expand:** /gymproluxe-review/ (rising 8 → 13).
 
 ### Queue order (for reference)
 
