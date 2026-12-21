@@ -543,7 +543,7 @@ export default {
           </table></div>
           <p>
             Compared with what we read in October, the core of the warranty page is unchanged. The
-            refund policy page and the help centre now add the limits: two replacements a year, the
+            refund policy page and the help centre add the limits that page leaves out: two replacements a year, the
             product's normal lifetime rather than yours, original owners only, and purchases from
             the brand's own channels only. The help centre's answer on how long bands should last
             also talks about wear and tear over time, and lists overstretching, incorrect anchoring
@@ -552,8 +552,8 @@ export default {
           </p>
           <p>
             For a US owner, the useful reading is this: a band that fails in the first 30 days should
-            be replaced with postage paid, so test every tube under load as soon as the kit arrives
-            and report any fault at once. After that, expect to pay international postage for each
+            be replaced with postage paid, so inspect every tube and clip, and try each one at light
+            stretch, as soon as the kit arrives, and report any fault at once. After that, expect to pay international postage for each
             replacement, and keep the order confirmation, because you will need it to claim. Our
             <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">warranty guide</a>
             explains how to read conditions like these for any product.
