@@ -150,7 +150,7 @@ export default {
           <p>
             Two figures are worth reading twice. The <strong>2.0 HP continuous</strong> rating is modest for a 60-inch deck:
             many running treadmills between $1,000 and $2,000 quote 3 HP continuous or more, and our
-            <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a> explains why
+            treadmill horsepower guide explains why
             the continuous number is the one to compare. For steep walking, which is what the T5 is built around, it matters
             less than for long runs at speed. The <strong>11.02-inch deck height</strong> is high, so measure your ceiling:
             a 6 ft user standing on the deck has the top of their head about 83 inches up before any bounce in their stride.
@@ -234,7 +234,7 @@ export default {
             streaming services on the screen, and says most features work without the optional subscription. If watching
             shows while you walk is the main point, our guides to
             <a href="/best-treadmills-with-netflix/" class="text-[#0F62FE] font-medium">treadmills with Netflix</a> and
-            <a href="/best-treadmills-with-screens/" class="text-[#0F62FE] font-medium">treadmills with screens</a> show the
+            treadmills with screens show the
             other machines that run streaming apps natively.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The camera, and what Yesoul says it does</h3>
@@ -299,7 +299,7 @@ export default {
           <p>
             He does not discuss noise or the camera. One review after two weeks on a supplied machine is useful for setup and
             day-to-day handling, but it says nothing about how the T5 Max holds up after a year of daily steep walking. For the
-            brand-level picture, including Yesoul&rsquo;s complaint record and the T3S Plus&rsquo;s Consumer Reports page, see
+            brand-level picture, including Yesoul&rsquo;s recall check and the T3S Plus&rsquo;s Consumer Reports page, see
             <a href="/is-yesoul-a-good-brand/" class="text-[#0F62FE] font-medium">is Yesoul a good brand</a>.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Reading Yesoul&rsquo;s own review figures</h3>
@@ -333,7 +333,7 @@ export default {
             Box&rdquo; list showed only the treadmill, the screen and the power adapter, and offered Yesoul&rsquo;s heart-rate
             chest strap as an add-on at $99.99. ZoneSync needs a live heart-rate source, so if you do not own a compatible Apple
             Watch, Garmin, Polar, Wahoo, COROS or WHOOP device, budget for a strap. Our guide to
-            <a href="/chest-strap-vs-wrist-heart-rate/" class="text-[#0F62FE] font-medium">chest straps vs wrist heart rate</a>
+            chest straps vs wrist heart rate
             explains why a strap reads steadier.
           </p>
           <p>
@@ -410,7 +410,7 @@ export default {
             period Yesoul covers parts and shipping. The five-year frame and three-year motor terms are generous for a
             $1,600 treadmill from a new line; 12 months of parts and labour is ordinary. Our
             <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> and
-            <a href="/treadmill-return-policies/" class="text-[#0F62FE] font-medium">treadmill return policies</a> show how
+            treadmill return policies show how
             those terms compare with other brands.
           </p>
           <p>
@@ -451,7 +451,7 @@ export default {
             take medication that affects your heart rate, or are returning to exercise after illness or injury, ask your doctor
             or physical therapist what range and grade suit you before letting any treadmill set the pace. Our guides to
             <a href="/zone-2-training-on-a-treadmill/" class="text-[#0F62FE] font-medium">Zone 2 training on a treadmill</a> and
-            the <a href="/12-3-30-treadmill-workout/" class="text-[#0F62FE] font-medium">12-3-30 workout</a> explain how to use
+            the 12-3-30 workout explain how to use
             a steep grade sensibly; this site reviews equipment and does not give medical advice.
           </p>`,
     },
@@ -481,7 +481,7 @@ export default {
             iFIT. The T5 Max folds, costs about $1,400 less at the prices Yesoul quotes, and does not need a subscription. If
             decline matters, compare the X24 with the T5 Ultra rather than the Max. Our
             <a href="/nordictrack-x24-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack X24 review</a> and
-            <a href="/best-incline-trainers/" class="text-[#0F62FE] font-medium">best incline trainers</a> cover the options.
+            best incline trainers cover the options.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">T5 Max vs T3S Plus</h3>
           <p>
@@ -513,7 +513,7 @@ export default {
             <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">T5 Plus</a> is the same treadmill for $200 less.</li>
             <li>You want downhill training or a built-in fan: the T5 Ultra, $200 more.</li>
             <li>You mainly run fast on the flat and want the strongest motor for the money: a 2.0 HP continuous motor is modest
-            at this price; see our <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium">best treadmill brands</a>.</li>
+            at this price; see our best treadmill brands.</li>
             <li>You want to buy on Amazon or second-hand: the T5 warranty excludes both.</li>
             <li>You need years of independent reviews before spending $1,600: they do not exist yet for any T5.</li>
           </ul>`,
