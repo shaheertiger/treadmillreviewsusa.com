@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-21',
   socialProof: '1.2k',
   h1: ['Scenic Treadmill Routes', 'Without a Subscription'],
   standfirst:

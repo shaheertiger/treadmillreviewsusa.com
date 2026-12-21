@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-11-23',
-  modified: '2026-12-20',
+  modified: '2026-12-21',
   socialProof: '1.1k',
   h1: ['Walking Pad vs Treadmill', 'for Seniors: Which Is Safer?'],
   standfirst:

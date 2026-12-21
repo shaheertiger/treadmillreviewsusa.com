@@ -7,9 +7,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-06',
-  modified: '2026-12-17',
+  modified: '2026-12-21',
   socialProof: '1.9k',
   h1: ['NordicTrack vs', 'ProForm'],
   standfirst:

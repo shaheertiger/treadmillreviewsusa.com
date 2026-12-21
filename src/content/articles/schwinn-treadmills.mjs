@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Schwinn Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-11-05',
-  modified: '2026-11-29',
+  modified: '2026-12-21',
   socialProof: '1.5k',
   h1: ['Schwinn Treadmills:', 'The Current Range and the Models You Will See Used'],
   standfirst:

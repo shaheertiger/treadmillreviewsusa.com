@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-19',
-  modified: '2026-12-20',
+  modified: '2026-12-21',
   h1: ['Lastforever Treadmill Reviews:', 'Six Models, Long Rails Checked'],
   standfirst:
     'Lastforever sells six treadmills on Amazon US, spread over 14 listings, from $139.99 to $379.99 on 19 December 2026. Three are walking treadmills with long side handrails for seniors and recovery walkers; the $299.99 one is the best value of those. The other three are a folding treadmill with an 8% manual incline, a $139.99 desk pad and a 15% auto-incline pad. Only two of the six listings state a warranty.',

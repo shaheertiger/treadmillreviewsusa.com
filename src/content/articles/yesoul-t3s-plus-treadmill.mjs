@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-07',
-  modified: '2026-12-20',
+  modified: '2026-12-21',
   socialProof: '1.3k',
   h1: ['Yesoul T3S Plus', 'Treadmill Review'],
   standfirst:

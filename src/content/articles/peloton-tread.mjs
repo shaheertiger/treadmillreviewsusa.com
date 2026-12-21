@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Peloton Tread',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-20',
-  modified: '2026-11-28',
+  modified: '2026-12-21',
   socialProof: '1.4k',
   h1: ['Peloton Treadmill Review:', 'Tread Flex, Tread Vision and Tread+ Vision'],
   standfirst:

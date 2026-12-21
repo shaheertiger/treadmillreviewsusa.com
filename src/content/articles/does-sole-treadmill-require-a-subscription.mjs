@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-07',
-  modified: '2026-12-15',
+  modified: '2026-12-21',
   socialProof: '1.2k',
   h1: ['Does a Sole Treadmill', 'Require a Subscription?'],
   standfirst:

@@ -204,7 +204,7 @@ export default {
             train for hilly races or hikes, because downhill walking and running load the legs differently from the flat;
             our <a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium">treadmills with the highest incline</a>
             list shows how few home machines offer both. If you only ever walk uphill, the Max gives you the same 30% top and
-            the same screen, and a pedestal fan costs a fraction of $200. Yesoul badges the Ultra &ldquo;Most Popular&rdquo;,
+            the same screen, and a <a href="/best-treadmill-fans/" class="text-[#0F62FE] font-medium" data-autolink>pedestal fan</a> costs a fraction of $200. Yesoul badges the Ultra &ldquo;Most Popular&rdquo;,
             which is Yesoul&rsquo;s label, not a sales figure we could check.
           </p>`,
     },
@@ -339,7 +339,7 @@ export default {
           <p>
             <strong>Holiday offer terms.</strong> Yesoul&rsquo;s holiday page says GIFT50 gives one $50 gift card per order with
             any individual T5 treadmill, not bundles, from 4 to 31 December 2026, while supplies last. A separate HOLIDAYGIFTS
-            code gives a $50 gift card, a yoga mat and a massage gun with eligible bundles, including T5 bundles; the banner&rsquo;s
+            code gives a $50 gift card, a <a href="/best-yoga-mats/" class="text-[#0F62FE] font-medium" data-autolink>yoga mat</a> and a massage gun with eligible bundles, including T5 bundles; the banner&rsquo;s
             &ldquo;Free Yoga Mat &amp; Massage Gun&rdquo; refers to that bundle offer, not to a single T5 Max. The $100-off
             HOLIDAY100 code excludes T5 products, and the offers cannot be combined.
           </p>
@@ -369,7 +369,7 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Is the Yesoul T5 Max on Amazon?</h3>
           <p>
-            Not on 21 December 2026. An Amazon search for &ldquo;Yesoul T5 Max&rdquo; returned a third-party dust cover made
+            Not on 21 December 2026. An Amazon search for &ldquo;Yesoul T5 Max&rdquo; returned a third-party <a href="/best-treadmill-covers/" class="text-[#0F62FE] font-medium" data-autolink>dust cover</a> made
             for it, the Yesoul T3S Plus and other brands, but not the treadmill. Yesoul&rsquo;s T5 policy says products bought
             through third-party marketplaces, unauthorised resellers or second-hand sellers are not covered by the warranty, so
             a T5 Max offered on a marketplace should be assumed to carry no Yesoul warranty unless Yesoul confirms otherwise.
@@ -511,7 +511,7 @@ export default {
           <ul>
             <li>Your phone already mirrors to a screen and you do not care about the camera: the
             <a href="/yesoul-t5-plus-treadmill/" class="text-[#0F62FE] font-medium">T5 Plus</a> is the same treadmill for $200 less.</li>
-            <li>You want downhill training or a built-in fan: the T5 Ultra, $200 more.</li>
+            <li>You want downhill training or a <a href="/best-treadmills-with-fan/" class="text-[#0F62FE] font-medium" data-autolink>built-in fan</a>: the T5 Ultra, $200 more.</li>
             <li>You mainly run fast on the flat and want the strongest motor for the money: a 2.0 HP continuous motor is modest
             at this price; see our best treadmill brands.</li>
             <li>You want to buy on Amazon or second-hand: the T5 warranty excludes both.</li>

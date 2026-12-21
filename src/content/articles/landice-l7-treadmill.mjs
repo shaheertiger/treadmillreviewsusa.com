@@ -18,10 +18,10 @@ export default {
     'The Landice L7 treadmill checked against Landice’s store and independent sources on 5 November 2026: 20 x 58 in. deck, 400 lb, every console price, how it differs from the L8 (and the old L890 Cardio), the L7 RTM rehab version and its mounts.',
   crumbLabel: 'Landice L7 Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-21',
   socialProof: '0.9k',
   h1: ['Landice L7', 'Treadmill Review'],
   standfirst:

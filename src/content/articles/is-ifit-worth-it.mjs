@@ -7,9 +7,9 @@ export default {
   kicker: 'Ownership Cost',
   breadcrumb: { name: 'By Price', url: '/price/' },
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-06',
-  modified: '2026-12-15',
+  modified: '2026-12-21',
   socialProof: '3.2k',
   h1: ['Is iFIT', 'Worth It?'],
   standfirst:

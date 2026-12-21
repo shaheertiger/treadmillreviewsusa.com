@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Best Treadmills for Heavy People',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-09-08',
-  modified: '2026-12-12',
+  modified: '2026-12-21',
   socialProof: '3.4k',
   h1: ['Best Treadmills for', 'Heavy People'],
   standfirst:

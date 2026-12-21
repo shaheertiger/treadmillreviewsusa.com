@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-20',
-  modified: '2026-12-20',
+  modified: '2026-12-21',
   h1: ['Best Small Treadmills', 'for Seniors'],
   standfirst:
     'A small treadmill for an older walker still needs something to hold, a console you can read standing up and a belt that starts slowly. The Redliro Treadmill for Seniors packs full-length rails into a 46.8 by 22.6-inch frame for $269.99, and Sunny’s One-Click Folding Treadmill is the compact full-size choice that folds flat to 7.7 inches.',

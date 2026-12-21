@@ -182,7 +182,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Why the listing title can confuse you</h3>
           <p>
             The listing title reads “Senior Fitness Treadmill, 400 lb Capacity, Safe Design with Full-Length Rails, Low
-            Step-Up Height, 0.3–4 MPH Motorized Walking Treadmill for Elderly, Recovery &amp; Home Exercise”. The
+            Step-Up Height, 0.3–4 MPH Motorized Walking <a href="/is-a-treadmill-good-for-seniors/" class="text-[#0F62FE] font-medium" data-autolink>Treadmill for Elderly</a>, Recovery &amp; Home Exercise”. The
             Exerpeutic name is not in it; it appears in the brand field and in the last bullet. That matters when you
             search, because several other brands also call their machines a “treadmill for seniors”. The one reviewed
             here is Amazon ASIN B0DJB6N28H. If the listing you are looking at has a different speed range, belt size or
@@ -318,7 +318,7 @@ export default {
             side of the display hold keys or a phone.
           </p>
           <p>
-            The listing does not say how pulse is measured. On most treadmills it comes from metal grip sensors on the
+            The listing does not say how pulse is measured. On most treadmills it comes from metal <a href="/treadmill-heart-rate-not-working/" class="text-[#0F62FE] font-medium" data-autolink>grip sensors</a> on the
             rails or console, and those readings are rough at best. Treat the number as a guide, not a medical reading,
             and if a doctor has given you a heart-rate limit, use a chest strap or a reliable wrist device.
           </p>
@@ -354,7 +354,7 @@ export default {
           </p>
           <p>
             The price moves. Our earlier checks of the same listing, recorded on our other senior guides, found $399 on
-            6 November 2026, $339.15 on 28 November during Cyber Monday, and $399.00 again on 20 December. The
+            6 November 2026, $339.15 on 28 November during <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium" data-autolink>Cyber Monday</a>, and $399.00 again on 20 December. The
             $349.00 seen on 21 December is the lowest we have recorded outside that Cyber Monday price. If you are not
             in a hurry, it has been at $399 more often than not, so $349 is a reasonable moment to buy.
           </p>
@@ -466,14 +466,14 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">UMAY: when it has to be put away</h3>
           <p>
-            UMAY’s listing describes full-size handrails that detach, a deck that lifts upright on wheels, speed and
+            <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a>’s listing describes full-size handrails that detach, a deck that lifts upright on wheels, speed and
             start/stop buttons on the handlebar, a safety strap and the same 400 lb rating, from a 0.5 mph start in 0.1
             mph steps. At $279.99 it was about $69 cheaper than the Exerpeutic. The bullets do not give the belt size or
             step-up height, and detachable rails need checking for tightness before each walk.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Redliro and Ksports: the cheaper rail walkers</h3>
           <p>
-            Redliro’s Treadmill for Seniors ($269.99) folds, has wheels, a 0–2% manual incline and one-touch mute and
+            <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a>’s Treadmill for Seniors ($269.99) folds, has wheels, a 0–2% manual incline and one-touch mute and
             screen-off controls, rated 300 lb; its bullets do not give a speed range. The Ksports Advanced Rehab ($264.99)
             has multi-grip rails at the top, middle and sides, a safety key, 0.4 to 8.0 mph, three incline levels and a
             287 lb rating, and its long rails come off to make it an ordinary treadmill. Our Ksports treadmill reviews, linked below, cover it in
@@ -530,7 +530,7 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The first sessions</h3>
           <p>
-            Stand on the side rails, not the belt, when pressing Start. Hold the rails, step on once the belt is moving
+            Stand on the side rails, not the belt, when pressing Start. <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Hold the rails</a>, step on once the belt is moving
             at 0.3 mph, and raise the speed a tenth at a time only once the pace feels steady. Keep sessions short at
             first and stop if you feel dizzy, short of breath or in pain. Press Stop and let the belt come to a halt
             before stepping off, and step off onto the side rails before stepping down to the floor.

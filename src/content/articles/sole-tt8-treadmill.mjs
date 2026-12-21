@@ -5,10 +5,10 @@ export default {
     "The Sole TT8 is Sole's only current treadmill with decline: 4.0 HP, a 22 x 60 in. deck, 400 lb and a 15.6 in. touchscreen. Why it is sold out, and alternatives.",
   crumbLabel: 'Sole TT8 Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-21',
   socialProof: '1.6k',
   h1: ['Sole TT8', 'Treadmill Review'],
   standfirst:

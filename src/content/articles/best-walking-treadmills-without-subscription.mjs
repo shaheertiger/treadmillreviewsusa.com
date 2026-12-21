@@ -43,10 +43,10 @@ export default {
           </p>
           <ul>
             <li><strong>Best overall:</strong> Schwinn SFT4.1, $691.96 (Schwinn&rsquo;s own store: $699.00).</li>
-            <li><strong>Best budget full-size:</strong> Schwinn Fitness SFT3.1, $423.84, five programs and two manual incline levels on a 16 by 50-inch area.</li>
-            <li><strong>Simplest controls:</strong> Exerpeutic Senior Fitness Treadmill, $349.00: Start, Stop, Speed Up and Speed Down, 0.3 to 4 mph, full-length handrails and a 400 lb rating.</li>
-            <li><strong>Most incline under $400:</strong> WELLFIT Home Treadmill, $399.98, 15-level auto incline from the console and a 400 lb rating.</li>
-            <li><strong>Arrives assembled:</strong> XTERRA WS300 WalkSlim, $609.38 on Amazon but $499.99 on XTERRA&rsquo;s own site the same day.</li>
+            <li><strong>Best budget full-size:</strong> Schwinn Fitness SFT3.1, $423.84, five programs and two manual <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>incline levels</a> on a 16 by 50-inch area.</li>
+            <li><strong>Simplest controls:</strong> Exerpeutic Senior Fitness Treadmill, $349.00: Start, Stop, Speed Up and Speed Down, 0.3 to 4 mph, <a href="/best-treadmills-with-handrails/" class="text-[#0F62FE] font-medium" data-autolink>full-length handrails</a> and a 400 lb rating.</li>
+            <li><strong>Most incline under $400:</strong> <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> Home Treadmill, $399.98, 15-level auto incline from the console and a 400 lb rating.</li>
+            <li><strong>Arrives assembled:</strong> <a href="/xterra-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>XTERRA</a> WS300 WalkSlim, $609.38 on Amazon but $499.99 on XTERRA&rsquo;s own site the same day.</li>
           </ul>
           <p>
             This page narrows our main guide to the
@@ -232,7 +232,7 @@ export default {
           </p>
           <ol>
             <li><strong>A low, fine starting speed.</strong> Walkers spend their time between about 1 and 4 mph.
-            A machine that starts at 0.3 or 0.6 mph and moves in 0.1 mph steps, as the Exerpeutic, Redliro, WELLFIT
+            A machine that starts at 0.3 or 0.6 mph and moves in 0.1 mph steps, as the Exerpeutic, <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a>, WELLFIT
             and XTERRA listings describe, lets a new or recovering walker ease in. At 3 mph a mile takes 20 minutes; at 4 mph, 15.</li>
             <li><strong>Incline you can reach without an app.</strong> Incline is the cheapest way to make a walk
             harder without walking faster. On the SFT4.1, WELLFIT, WS300 and Sunny it is on the console; on the
@@ -350,7 +350,7 @@ export default {
             <li><strong>XTERRA TR260.</strong> Amazon listed it at $660.25 with a 16 by 50-inch area and power incline,
             but it was not on XTERRA&rsquo;s own US treadmill page on 21 December 2026, so we could not confirm its
             warranty or support.</li>
-            <li><strong>Machines already picked on our sibling pages</strong>, such as the Horizon T202, Schwinn 810
+            <li><strong>Machines already picked on our sibling pages</strong>, such as the <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon T202</a>, Schwinn 810
             and SFT3.5 and the Sole F63 and F65, so that this page adds options rather than repeating them.</li>
           </ul>`,
     },

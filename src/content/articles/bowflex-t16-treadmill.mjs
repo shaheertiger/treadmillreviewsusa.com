@@ -4,10 +4,10 @@ export default {
   description: "The Bowflex T16 is a $1,899–$2,299 folding treadmill with a 16 in. touchscreen and no required subscription: 22 x 60 in. deck, 15% incline, 375 lb. T9 vs T6.",
   crumbLabel: 'Bowflex T16 Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-21',
   socialProof: '1.6k',
   h1: ['Bowflex T16', 'Treadmill Review'],
   standfirst:

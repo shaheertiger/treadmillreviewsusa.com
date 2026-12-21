@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'TRUE Fitness Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer\'s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-20',
-  modified: '2026-11-30',
+  modified: '2026-12-21',
   socialProof: '1.2k',
   h1: ['TRUE Fitness Treadmills:', 'What to Buy, and What to Check First'],
   standfirst:

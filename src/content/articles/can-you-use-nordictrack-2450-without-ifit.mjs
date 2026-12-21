@@ -154,7 +154,7 @@ export default {
             the 2450's touch screen works "without Fitbit". Most likely that means iFIT, and the
             answer above applies. If you do mean a Fitbit tracker or watch: none of the 2450 manuals
             we read mentions Fitbit. The console's documented heart-rate links are its handgrip
-            contacts and "any Bluetooth Smart heart rate monitor", with a chest strap sold
+            contacts and "any Bluetooth Smart <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>heart rate monitor</a>", with a chest strap sold
             separately. Whether a particular wrist device broadcasts heart rate in that standard
             way is a question for the device's maker. The app integrations the 2450 listing does
             name are Strava, Garmin Connect and Apple Health, and it marks all three "iFIT Pro
@@ -283,7 +283,7 @@ export default {
             NTL17219.2 manual, with the newer NTL17217.2 edition agreeing step for step:
           </p>
           <ol>
-            <li><strong>Power on.</strong> Plug in the cord and press the power switch on the frame,
+            <li><strong>Power on.</strong> Plug in the cord and press the <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> on the frame,
             near the cord, to the reset position. If the treadmill has been somewhere cold, let it
             reach room temperature first; the manual says powering up cold can damage the console
             displays or other electrical parts.</li>
@@ -374,7 +374,7 @@ export default {
             What the manual does not describe is the console acting as a Bluetooth receiver for
             third-party training apps that control the belt. The Amazon listing's only app links
             are Strava, Garmin Connect and Apple Health, all through iFIT and all marked Pro. If
-            app control of the belt from Zwift or a similar app matters to you, nothing we read
+            app control of the belt from <a href="/zwift-treadmill-guide/" class="text-[#0F62FE] font-medium" data-autolink>Zwift</a> or a similar app matters to you, nothing we read
             documents it for the 2450, so do not buy on that assumption.
           </p>`,
     },
@@ -529,7 +529,7 @@ export default {
           </p>
           <p>
             <strong>Should you buy one to use without iFIT?</strong> Usually not. Strip away the
-            subscription and what the 2450 offers over the Commercial 1750 ($1,799 on Amazon on 21
+            subscription and what the 2450 offers over the <a href="/nordictrack-commercial-1750-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 1750</a> ($1,799 on Amazon on 21
             December 2026, $500 less), on the two Amazon listings, is 14 mph instead of 12 mph and a 24-inch tilting and pivoting screen instead
             of a 16-inch pivoting one; incline range, RunFlex cushioning and the folding frame
             match. The pivot exists for off-treadmill classes, which are iFIT content. So without

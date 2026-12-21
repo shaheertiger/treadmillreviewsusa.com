@@ -10,9 +10,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-09',
-  modified: '2026-12-09',
+  modified: '2026-12-21',
   h1: ['NordicTrack Commercial LE', 'vs Commercial 1250'],
   standfirst:
     'The same deck, speed, incline, decline, capacity and warranty on paper; the real differences are a 10-inch touchscreen, the iFIT plan each one uses and $500 on Amazon. On noise, NordicTrack publishes no decibel figure for either machine, so neither can honestly be called the quieter one.',

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-11',
-  modified: '2026-12-15',
+  modified: '2026-12-21',
   socialProof: '1.1k',
   h1: ['Best Budget Treadmills', 'Without Subscription'],
   standfirst:

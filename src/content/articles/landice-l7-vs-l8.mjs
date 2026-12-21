@@ -221,7 +221,7 @@ export default {
             row(['Deck', '1 in., reversible', '1 in., reversible']),
           ])}
           <p>
-            The extra 90 lb of shipping weight on the L8 is mostly the longer, wider frame and deck. It does not change how
+            The extra 90 lb of <a href="/how-much-does-a-treadmill-weigh/" class="text-[#0F62FE] font-medium" data-autolink>shipping weight</a> on the L8 is mostly the longer, wider frame and deck. It does not change how
             you use the machine, but it does affect delivery: both need a clear route and a crew, and neither folds. Landice
             sells L-Series treadmills with white-glove delivery and installation, which its shipping FAQ says covers
             unloading, unpacking, assembly in the room you choose and removing the packaging. Our Landice price guide recorded
@@ -305,7 +305,7 @@ export default {
           <p>
             <strong>Which upgrade is worth more?</strong> For the same $900, you could have an L8 with the Pro Sports console
             or an L7 with the Achieve console plus $400 to spare. The L8 buys hardware you cannot add later; the console buys
-            programs, profiles and Zwift. If the bigger deck or rating matters to you at all, spend on the frame and keep the
+            programs, profiles and <a href="/zwift-treadmill-guide/" class="text-[#0F62FE] font-medium" data-autolink>Zwift</a>. If the bigger deck or rating matters to you at all, spend on the frame and keep the
             simpler console, which also carries the longer console warranty.
           </p>`,
     },

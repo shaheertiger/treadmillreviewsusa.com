@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Tall Runners',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-09-08',
-  modified: '2026-12-13',
+  modified: '2026-12-21',
   socialProof: '2.9k',
   h1: ['Best Treadmills for', 'Tall Runners'],
   standfirst:
