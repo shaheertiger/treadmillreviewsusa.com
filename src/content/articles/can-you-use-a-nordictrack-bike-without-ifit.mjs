@@ -74,7 +74,7 @@ export default {
             the handlebars, and the incline of the frame with the Incline/Decline increase and
             decrease buttons on the left handlebar. Nothing in that section mentions an iFIT account,
             a membership or a wireless connection.
-          </p>
+           On the 24-inch Commercial 2450 specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro.</p>
           <p>
             While you ride, the manual says the console shows continuous exercise feedback, offers
             several display modes and lets you monitor watts and RPM directly on the console. It also

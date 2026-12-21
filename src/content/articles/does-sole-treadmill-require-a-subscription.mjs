@@ -74,7 +74,7 @@ export default {
             price, console and connectivity exactly as its product page described them that day.
             Several pages still showed a “Cyber Monday price, ends Dec 6” banner, so the sale
             prices may revert to the regular figures shortly; both are shown.
-          </p>
+           For walkers who want a handrail treadmill that runs entirely from its console, see our <a href="/best-walking-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best walking treadmills without a subscription</a>, from $349 to about $692 on Amazon.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

@@ -63,7 +63,7 @@ export default {
             26 November 2026, the day before Black Friday.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
            If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
-          </p>
+           For everything its listing states and leaves out, from the 0.3 mph start to the missing step-up figure, see our <a href="/exerpeutic-senior-fitness-treadmill/" class="text-[#0F62FE] font-medium">Exerpeutic Senior Fitness Treadmill review</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

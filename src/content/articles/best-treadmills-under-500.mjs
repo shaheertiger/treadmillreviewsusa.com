@@ -45,7 +45,7 @@ export default {
             motor cannot hold for more than a few seconds. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">horsepower guide</a>
             explains the distinction, and our roundup of <a href="/best-3-hp-treadmills/" class="text-[#0F62FE] font-medium">3 HP treadmills</a> shows how few listings state a continuous rating.
-          </p>
+           For everything its listing states and leaves out, from the 0.3 mph start to the missing step-up figure, see our <a href="/exerpeutic-senior-fitness-treadmill/" class="text-[#0F62FE] font-medium">Exerpeutic Senior Fitness Treadmill review</a>.</p>
           <p>
             <strong>A frame that does not move.</strong> Assembled weights are 60 to 130 lbs
             against 250 lbs and up for mid-range machines. Light frames flex, and above a brisk

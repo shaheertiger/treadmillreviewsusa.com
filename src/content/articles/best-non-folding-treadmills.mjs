@@ -72,7 +72,7 @@ export default {
             each carries only figures that the maker and at least one independent source agree on,
             and "non-folding" appears on a card only where the maker itself says so — in a
             specification table, a product description or its own buying advice.
-          </p>
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>
           <p>
             That last rule sounds pedantic, but it removed one well-known machine from the list,
             and it is a useful habit when you shop: listings and reviews sometimes describe a machine

@@ -209,7 +209,7 @@ export default {
             a single storefront behind them. It is not a brand you can research much beyond Amazon, and whether its
             machines are any good depends on the job: they suit slow and steady walking, with or without an app, not
             serious running.</strong>
-           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed.</p>
+           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed. For everything its listing states and leaves out, from the 0.3 mph start to the missing step-up figure, see our <a href="/exerpeutic-senior-fitness-treadmill/" class="text-[#0F62FE] font-medium">Exerpeutic Senior Fitness Treadmill review</a>.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Who is behind Ksports</h3>
           <p>
             We could find almost nothing about the company outside Amazon. On 28 November 2026, ksports.com loaded a

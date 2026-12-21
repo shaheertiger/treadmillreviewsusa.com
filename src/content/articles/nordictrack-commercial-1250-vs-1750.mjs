@@ -103,7 +103,7 @@ export default {
             a heavier user — get it in writing for the exact model year before you order. The
             section on <a href="#confirm-specs" class="text-[#0F62FE] font-medium">confirming the specs</a>
             sets out how.
-          </p>`,
+           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline.</p>`,
     },
     {
       id: 'side-by-side',

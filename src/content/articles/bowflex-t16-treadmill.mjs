@@ -86,7 +86,7 @@ export default {
             rating. At the prices on bowflex.com on 14 October 2026, the T16 cost $500 more. If you would
             happily prop a tablet on a shelf, that $500 buys very little else. We have not tested the T16;
             what follows is what the published figures and independent coverage show.
-          </p>`,
+           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline.</p>`,
     },
     {
       id: 'specifications',

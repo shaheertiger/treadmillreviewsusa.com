@@ -112,7 +112,7 @@ export default {
             lists the LE's motor as 4.25. The section on
             <a href="#motor-deck-warranty" class="text-[#0F62FE] font-medium">motor, deck and warranty</a>
             explains why we treat the maker's figure as the working one.
-          </p>`,
+           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline.</p>`,
     },
     {
       id: 'side-by-side',

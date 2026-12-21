@@ -131,7 +131,7 @@ export default {
             <a href="#versions" class="text-[#0F62FE] font-medium">versions section</a> below sets out
             the differences. We have not tested the TT8; what follows is what Sole’s figures and
             independent coverage show.
-          </p>`,
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>`,
     },
     {
       id: 'specifications',

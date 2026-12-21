@@ -91,7 +91,7 @@ export default {
             covers that decision on its own, and our
             <a href="/nordictrack-commercial-1750-treadmill/" class="text-[#0F62FE] font-medium">Commercial 1750 review</a>
             covers the machine above.
-          </p>`,
+           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline. On the 24-inch Commercial 2450 specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro.</p>`,
     },
     {
       id: 'which-1250',

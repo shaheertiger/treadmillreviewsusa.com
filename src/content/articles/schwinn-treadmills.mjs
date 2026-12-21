@@ -175,7 +175,7 @@ export default {
             is sold by Bowflex rather than on Amazon, so the step-up card below shows the Horizon 7.0 AT, another Johnson
             Health Tech machine with 15% incline that Amazon does sell. We
             have not tested any of these treadmills. The T6 itself was $899 on Bowflex’s store on 24 November 2026, against a regular $1,299, according to our <a href="/how-much-does-a-bowflex-treadmill-cost/" class="text-[#0F62FE] font-medium">Bowflex cost breakdown</a>.
-          </p>`,
+           For walkers who want a handrail treadmill that runs entirely from its console, see our <a href="/best-walking-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best walking treadmills without a subscription</a>, from $349 to about $692 on Amazon.</p>`,
     },
     {
       id: 'who-owns',

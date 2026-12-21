@@ -82,7 +82,7 @@ export default {
             We do not print Amazon star ratings or review counts. They change daily, and on running
             machines they mix the experience of light walkers with heavy runners, which tells you little
             about how a treadmill copes with the second group.
-          </p>`,
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>`,
     },
     {
       id: 'picks',
