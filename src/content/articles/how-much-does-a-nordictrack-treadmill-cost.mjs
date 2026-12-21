@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-11-21',
-  modified: '2026-12-19',
+  modified: '2026-12-21',
   socialProof: '2.1k',
   h1: ['How Much Does a', 'NordicTrack Treadmill Cost?'],
   standfirst: `Most NordicTrack treadmills sell for $1,599 to $2,999 this Black Friday, against list prices of $1,999 to $4,299, and the touchscreen models add an iFIT Pro membership at $39 a month or $396 a year. Here is every current model, the real three- and five-year cost, and where each is cheapest.`,
@@ -76,7 +76,7 @@ export default {
             load NordicTrack's main storefront to read its own sale prices, so where we have an
             earlier NordicTrack sale price we say so below the table rather than mixing it in.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
-          </p>
+           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline. On the 24-inch Commercial 2450 specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

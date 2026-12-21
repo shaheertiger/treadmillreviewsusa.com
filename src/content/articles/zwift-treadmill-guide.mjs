@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Zwift Treadmill Guide',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-08',
-  modified: '2026-11-29',
+  modified: '2026-12-21',
   socialProof: '1.7k',
   h1: ['Using Zwift With a Treadmill:', 'What You Need and What to Expect'],
   standfirst:
@@ -54,7 +54,7 @@ export default {
             are deciding between a connected machine and a plain one, our comparison of
             <a href="/smart-treadmill-vs-regular/" class="text-[#0F62FE] font-medium">smart and regular treadmills</a>
             is the place to start; Zwift does not need you to buy the smart one.
-          </p>`,
+           On the 24-inch Commercial 2450 specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro.</p>`,
     },
     {
       id: 'what-zwift-needs',

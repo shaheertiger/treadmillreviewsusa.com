@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-11-28',
-  modified: '2026-12-20',
+  modified: '2026-12-21',
   h1: ['Ksports Treadmills:', 'Rehab, Folding and Walking Pad Models'],
   standfirst:
     'Ksports is a small Amazon brand selling a rehab walking treadmill with long handrails, two folding home treadmills, a treadmill bundle and four walking pads, every one sold by the same storefront, Spreetail, with a one-year warranty. On 28 November 2026 they cost $112.99 to $419.99, and the rehab treadmill carried a Cyber Monday Deal price of $211.99. They are budget walking machines with app support, not running treadmills, and several listings leave out the figures you most need, so this guide sets out what each one states and what to check.',
@@ -209,7 +209,7 @@ export default {
             a single storefront behind them. It is not a brand you can research much beyond Amazon, and whether its
             machines are any good depends on the job: they suit slow and steady walking, with or without an app, not
             serious running.</strong>
-           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed.</p>
+           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed. For everything its listing states and leaves out, from the 0.3 mph start to the missing step-up figure, see our <a href="/exerpeutic-senior-fitness-treadmill/" class="text-[#0F62FE] font-medium">Exerpeutic Senior Fitness Treadmill review</a>.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Who is behind Ksports</h3>
           <p>
             We could find almost nothing about the company outside Amazon. On 28 November 2026, ksports.com loaded a

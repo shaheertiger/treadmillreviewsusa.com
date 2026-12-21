@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-21',
   socialProof: '1.2k',
   h1: ['NordicTrack T10', 'vs T16'],
   standfirst:
@@ -122,7 +122,7 @@ export default {
             2026, and NordicTrack's own product pages as recorded in our T Series review on 14 October 2026.
             NordicTrack's site refused our request on 7 December, so where a figure appears only on NordicTrack's
             page, the table says so. Rows in bold are the ones that differ.
-          </p>
+           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

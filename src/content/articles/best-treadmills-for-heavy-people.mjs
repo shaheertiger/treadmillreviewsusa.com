@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Best Treadmills for Heavy People',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-09-08',
-  modified: '2026-12-12',
+  modified: '2026-12-21',
   socialProof: '3.4k',
   h1: ['Best Treadmills for', 'Heavy People'],
   standfirst:
@@ -49,7 +49,7 @@ export default {
             machines rated 350 lbs and above rather than machines rated 300. That single
             adjustment does more for your experience and the machine's lifespan than any other
             decision on this page. By that rule, a budget pad from <a href="/akluer-treadmills/" class="text-[#0F62FE] font-medium">AKLUER</a>, which rates every current model for 330 lb, suits users up to roughly 255 to 280 lb.
-          </p>`,
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>`,
     },
     {
       id: 'criteria',

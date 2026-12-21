@@ -18,10 +18,10 @@ export default {
     'The Landice L7 treadmill checked against Landice’s store and independent sources on 5 November 2026: 20 x 58 in. deck, 400 lb, every console price, how it differs from the L8 (and the old L890 Cardio), the L7 RTM rehab version and its mounts.',
   crumbLabel: 'Landice L7 Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-21',
   socialProof: '0.9k',
   h1: ['Landice L7', 'Treadmill Review'],
   standfirst:
@@ -139,7 +139,7 @@ export default {
             rehabilitation treadmill at home. If you mostly want a good running treadmill, our
             <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium">Landice brand guide</a>
             and the alternatives below explain where your money goes further. We have not tested the L7. <a href="/true-fitness-treadmills/" class="text-[#0F62FE] font-medium">TRUE Fitness</a>, a family-owned Missouri maker, is the obvious rival, with three Performance models at $5,199 to $6,999.
-          </p>
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>
           <p>
             Landice sells its treadmills direct and through dealers, not on Amazon, so the cards below show
             the nearest alternatives Amazon does sell: the <a href="/sole-tt8-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>SOLE TT8</a> for the L7, the Spirit XT485 for the L8

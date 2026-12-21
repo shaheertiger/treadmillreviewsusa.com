@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-07',
-  modified: '2026-12-20',
+  modified: '2026-12-21',
   h1: ['Yesoul T5 Plus', 'Treadmill Review'],
   standfirst:
     'The T5 Plus is the cheapest of Yesoul’s three full-size T5 treadmills: a 20 by 60-inch deck, a 30% incline, 12.4 mph and a 21.5-inch screen that shows what your phone sends it. Here is what Yesoul’s product page, specification sheet and user manual say, what it costs today, what the optional membership costs, and whether Consumer Reports has rated it.',
@@ -123,7 +123,7 @@ export default {
             or &ldquo;T5 is rated for 2.0 HP continuous power&rdquo;, they mean all three. So a search for the
             &ldquo;Yesoul T5 treadmill&rdquo; is, in practice, a search for one of these three, and the T5 Plus is the
             entry point.
-           If you are weighing it against Costco's big-screen LifeSmart, our <a href="/lifesmart-tm6500-vs-yesoul-t5-plus/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs LifeSmart TM6500 comparison</a> sets 30% incline against 14 mph and -3% decline.</p>
+           If you are weighing it against Costco's big-screen LifeSmart, our <a href="/lifesmart-tm6500-vs-yesoul-t5-plus/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs LifeSmart TM6500 comparison</a> sets 30% incline against 14 mph and -3% decline. If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus.</p>
           <p>
             All three went on sale in Yesoul&rsquo;s US store in June 2026. They share the same frame, deck, motor, speed
             range, 30% maximum incline, 350 lb limit and warranty. The differences are the screen and two extras:

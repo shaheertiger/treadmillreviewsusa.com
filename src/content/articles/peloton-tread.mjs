@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Peloton Tread',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-20',
-  modified: '2026-11-28',
+  modified: '2026-12-21',
   socialProof: '1.4k',
   h1: ['Peloton Treadmill Review:', 'Tread Flex, Tread Vision and Tread+ Vision'],
   standfirst:
@@ -132,7 +132,7 @@ export default {
             writing. And Peloton's own pages disagree with each other on several practical details
             — the warranty, the assembly fee and the ceiling height — which we set out below rather
             than pick one. Peloton’s treadmill prices, $2,195 to $6,695 at list and $1,995 to $5,395 in the Black Friday sale, are set out in our <a href="/how-much-does-a-peloton-tread-cost/" class="text-[#0F62FE] font-medium">Peloton Tread cost guide</a>.
-          </p>`,
+           If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus.</p>`,
     },
     {
       id: 'lineup',

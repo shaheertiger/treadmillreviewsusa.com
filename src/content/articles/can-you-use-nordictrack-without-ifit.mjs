@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-13',
-  modified: '2026-12-19',
+  modified: '2026-12-21',
   socialProof: '2.1k',
   h1: ['Can You Use a NordicTrack', 'Without iFIT?'],
   standfirst:
@@ -59,7 +59,7 @@ export default {
             membership stops, our
             <a href="/best-smart-treadmills/" class="text-[#0F62FE] font-medium">smart treadmill roundup</a>
             covers iFIT alongside Peloton, Echelon, JRNY and open-app machines, model by model. Echelon, for example, says every Stride runs in manual mode without its membership, as our <a href="/how-much-does-an-echelon-treadmill-cost/" class="text-[#0F62FE] font-medium">Echelon cost guide</a> notes.
-          </p>`,
+           On the 24-inch Commercial 2450 specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro.</p>`,
     },
     {
       id: 'what-works',

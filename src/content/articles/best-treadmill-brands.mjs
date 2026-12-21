@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-06',
-  modified: '2026-12-04',
+  modified: '2026-12-21',
   socialProof: '2.6k',
   h1: ['The Best Treadmill Brands', 'and How to Judge Them'],
   standfirst:
@@ -62,7 +62,7 @@ export default {
       html: `          <p>
             Five things separate brands in ways that individual spec sheets do not show. They are
             the questions we ask of every brand we cover.
-          </p>
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>
           <p>
             <strong>Warranty terms.</strong> Not the headline frame warranty, which most brands make
             long, but the motor, parts and labour terms — and whether labour means a technician in

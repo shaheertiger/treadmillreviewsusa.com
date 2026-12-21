@@ -4,16 +4,16 @@ const a = 'text-[#0F62FE] font-medium';
 
 export default {
   slug: 'livestrong-ls10-0t-treadmill',
-  title: 'LiveStrong LS10.0T Treadmill: 2.75 CHP, 325 lb, Manual and Parts',
+  title: 'LiveStrong LS10.0T Treadmill: 12 mph, 12% Incline, Manual & Parts',
   description:
-    'The LiveStrong LS10.0T is a discontinued Johnson-built folding treadmill: 2.75 CHP motor, 325 lb limit. Manual, 4 versions, parts from $125 (7 Dec 2026).',
+    'The LiveStrong LS10.0T is a discontinued 2010-2012 Johnson treadmill: 12 mph, 12% incline, 20 x 55 in. belt, 325 lb limit. Parts from $125 (7 Dec 2026).',
   crumbLabel: 'LiveStrong LS10.0T Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
   updatedLong: 'December 17, 2026',
   published: '2026-12-07',
-  modified: '2026-12-17',
+  modified: '2026-12-21',
   socialProof: '1.6k',
   h1: ['LiveStrong LS10.0T', 'Treadmill: Specs, Size and Warranty'],
   standfirst:

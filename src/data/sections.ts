@@ -723,6 +723,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-without-subscriptions/',
           },
           {
+            title: 'Best Walking Treadmills Without a Subscription (2026): 7 Picks',
+            description:
+              'The Schwinn SFT4.1 ($691.96) walks from its own console: 5 programs, 10% incline, no membership. Seven handrail treadmills from $349, checked 21 Dec 2026.',
+            badge: 'Roundup',
+            url: '/best-walking-treadmills-without-subscription/',
+          },
+          {
             title: 'Best Treadmills Without Apps (2026): 7 Picks That Need No Phone',
             description:
               'The Horizon T202 ($799.99) runs fully from its console: no app, account or Wi-Fi. Seven treadmills and pads from $139.99, checked on 15 Dec 2026.',
@@ -2493,6 +2500,20 @@ export const SECTIONS: Section[] = [
         name: 'NordicTrack',
         pages: [
           {
+            title: 'Yesoul T5 Max Treadmill Review (2026): $1,599.99, 30% Incline',
+            description:
+              'The Yesoul T5 Max is $1,599.99 at Yesoul (21 Dec 2026): the T5 Plus treadmill plus a touchscreen, built-in apps and a 4MP camera, for $200 more.',
+            badge: 'Review',
+            url: '/yesoul-t5-max-treadmill/',
+          },
+          {
+            title: 'Senior Fitness Treadmill Reviews (2026): Exerpeutic 4002 Checked',
+            description:
+              'The Exerpeutic Senior Fitness Treadmill was $349 on Amazon on 21 Dec 2026: full-length rails, 0.3–4 mph, 400 lb. Who it suits, what the listing leaves out.',
+            badge: 'Review',
+            url: '/exerpeutic-senior-fitness-treadmill/',
+          },
+          {
             title: 'NordicTrack Commercial 1750',
             description: 'Our pick for most home users who want commercial-grade durability.',
             badge: 'Top pick',
@@ -3093,6 +3114,20 @@ export const SECTIONS: Section[] = [
         name: 'Format decisions',
         pages: [
           {
+            title: 'Landice L7 vs L8 (2026): Deck, 500 lb Rating and the $900 Gap',
+            description:
+              'Landice L7 vs L8: the same 4 HP motor, 12 mph and 15% incline. The L8 adds a 22 x 63 in. deck and a 500 lb rating for $900 to $1,000 more (21 Dec 2026).',
+            badge: 'Comparison',
+            url: '/landice-l7-vs-l8/',
+          },
+          {
+            title: 'NordicTrack Commercial 2450 vs T Series 16 (2026): $1,000 Apart',
+            description:
+              'NordicTrack Commercial 2450 vs T Series 16: the 2450 adds 14 mph, -3% decline, a 24 in. screen and lifetime motor cover for $1,000 more on Amazon.',
+            badge: 'Comparison',
+            url: '/nordictrack-t-series-16-vs-commercial-2450/',
+          },
+          {
             title: 'LifeSmart TM6500 vs Yesoul T5 Treadmill Comparison (2026)',
             description:
               'The LifeSmart TM6500 reaches 14 mph with a -3% decline; the Yesoul T5 Plus reaches 30% incline and 350 lb for $1,399.99 at Yesoul. Neither is on Amazon.',
@@ -3360,6 +3395,13 @@ export const SECTIONS: Section[] = [
       {
         name: 'Start here',
         pages: [
+          {
+            title: 'Can You Use NordicTrack 2450 Without iFIT? What the Screen Shows',
+            description:
+              'Yes. The Commercial 2450 runs in manual mode with no iFIT plan: 0-14 mph, -3% to 12% incline and live stats on screen. Streaming needs $39/mo Pro.',
+            badge: 'Guide',
+            url: '/can-you-use-nordictrack-2450-without-ifit/',
+          },
           {
             title: 'The Complete Treadmill Buying Guide',
             description:

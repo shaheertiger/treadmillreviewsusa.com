@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-13',
-  modified: '2026-12-15',
+  modified: '2026-12-21',
   socialProof: '1.1k',
   h1: ['Best Running Treadmills', 'Without a Subscription'],
   standfirst:
@@ -62,7 +62,7 @@ export default {
             the cheapest 60-inch deck, the most console programs, the widest deck, the only decline, the lowest
             price and the steepest climb. Every one reaches 12 mph. Every price is the one Amazon showed on Sunday
             13 December 2026.
-          </p>
+           For walkers who want a handrail treadmill that runs entirely from its console, see our <a href="/best-walking-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best walking treadmills without a subscription</a>, from $349 to about $692 on Amazon.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

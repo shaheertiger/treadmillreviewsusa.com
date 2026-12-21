@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-18',
-  modified: '2026-12-19',
+  modified: '2026-12-21',
   socialProof: '1.0k',
   h1: ['Best Walking Treadmills', 'for Home'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             walker and the walker with very little floor. Every price is the one Amazon showed on Friday 18
             December 2026.
            If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
-          </p>
+           For walkers who want a handrail treadmill that runs entirely from its console, see our <a href="/best-walking-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best walking treadmills without a subscription</a>, from $349 to about $692 on Amazon.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

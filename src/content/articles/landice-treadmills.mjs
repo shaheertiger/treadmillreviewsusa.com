@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-14',
-  modified: '2026-12-08',
+  modified: '2026-12-21',
   socialProof: '1.4k',
   h1: ['Landice Treadmills:', 'Models, Warranty and Where to Buy'],
   standfirst:
@@ -130,7 +130,7 @@ export default {
             installation by a dealer near you. The rest of this page works through both, and
             through where to try one — which, for many readers, is a
             <a href="/scheels-treadmills/" class="text-[#0F62FE] font-medium">Scheels store</a>.
-          </p>
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>
           <p>
             Landice's machines are sold through its dealers and its own store, not on Amazon, so the
             cards below show the nearest Amazon alternatives to the L7, L8 and M2 Genesis: the

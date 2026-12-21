@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-11',
-  modified: '2026-12-15',
+  modified: '2026-12-21',
   socialProof: '1.1k',
   h1: ['Best Budget Treadmills', 'Without Subscription'],
   standfirst:
@@ -60,7 +60,7 @@ export default {
       html: `          <p>
             Six treadmills, each the best answer to a slightly different budget question. Every price is the one
             Amazon showed on Friday 11 December 2026; maker store prices, where they differ, are in the cards.
-          </p>
+           For walkers who want a handrail treadmill that runs entirely from its console, see our <a href="/best-walking-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best walking treadmills without a subscription</a>, from $349 to about $692 on Amazon.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

@@ -1,14 +1,14 @@
 export default {
   slug: 'gymproluxe-review',
-  title: "GymProLuxe Review (2026): Legit UK Seller, $133 Kit, 1 Big Catch",
-  description: "GymProLuxe is legit: a real UK company selling a $133 band-and-bar kit that suits upper-body work. The catch: its 30-day and 100-day return terms conflict.",
+  title: "GymProLuxe Review (2026): Legit UK Seller, $147 Kit, 1 Big Catch",
+  description: "GymProLuxe is legit: a real UK company selling a $147 band-and-bar kit that suits upper-body work. The catch: its 30-day and 100-day return terms conflict.",
   crumbLabel: 'GymProLuxe Review',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Product Review',
   updated: 'December 2026',
-  updatedLong: 'December 18, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-16',
-  modified: '2026-12-18',
+  modified: '2026-12-21',
   socialProof: '1.7k',
   h1: ["GymProLuxe Review:", "Is It Legit, and Is It Any Good?"],
   standfirst:
@@ -109,7 +109,7 @@ export default {
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Link between store and company</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The GymProLuxe app is published under Gym Pro Group Ltd; the store's own pages that we read do not name the company</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Strong but indirect</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Age of the brand</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brand says it began in 2020; store listings date back to 2021; review profile claimed in September 2021</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Consistent</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Contact details</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Support email and a contact form; no phone number or postal address on the contact pages we read</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Email only</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Governing law</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Terms of service are governed by the laws of the United Kingdom</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Verified</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Governing law</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Terms of service are governed by the laws of England and Wales (terms page, rechecked 21 December 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Verified</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Third-party retail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A UK fitness retailer lists the set 2.0 with a lifetime manufacturer warranty; search results show listings at other large UK retailers that we could not open</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Partly verified</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon.com</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No current US listing found; Amazon's search pages did not load for us on the day</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not verified</td></tr>
             </tbody>
@@ -127,6 +127,38 @@ export default {
             warehouse, so a dispute would sit under UK terms and a return would mean an international
             parcel. Neither is unusual for a small brand. Both are reasons to keep your order
             confirmation, screenshots of the terms and every support email.
+          </p>`,
+    },
+    {
+      id: 'contact-number',
+      heading: 'GymProLuxe Contact Number: Is There One?',
+      html: `          <p>
+            No. On 21 December 2026 none of the contact routes on GymProLuxe's UK or US stores gave a
+            customer service phone number. Here is what each page offers instead.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">GymProLuxe page (checked 21 Dec 2026)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it gives you</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Phone number?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Contact us page (UK and US stores)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The support email address and a contact form; says you should get a reply within one business day and asks you to include your order number or checkout email</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None. The form has a box for your phone number, not theirs</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Contact information policy page</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One line: for any enquiries, email support@gymproluxe.com</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Help centre (linked from the store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Written answers on orders, shipping, returns, the app and the warranty, then the same support email</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Terms of service</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sends questions about the terms to support through a link; a text-message section tells you to text HELP to the number the brand's marketing texts came from</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No published support line</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Store footer and product pages</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Copyright line and links; no postal address</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Trustpilot's profile for the store also lists only the support email and web address. So
+            there is no GymProLuxe number to call: support is by email. If you see a phone number
+            attributed to the brand on another website, it is not one the brand publishes, so do not
+            give order or card details to anyone who answers it. Put your order number in the subject
+            line, attach photos of any fault, quote the policy wording you rely on, and keep the
+            thread. If no reply comes, contact whoever handled your payment.
           </p>`,
     },
     {
@@ -252,6 +284,82 @@ export default {
           </p>`,
     },
     {
+      id: 'where-reviews-are',
+      heading: 'GymProLuxe Reviews: Where They Are and What They Say',
+      html: `          <p>
+            People search for "gymproluxe reviews", "gymprolux reviews" and "reviews of Gym Pro Luxe"
+            (the brand itself writes the name as Gym Pro Luxe in its product FAQs). The reviews that
+            exist sit in a few distinct places, and they are not equally useful. This table records
+            what we could open and read on 21 December 2026. The figures are each platform's own; we
+            do not give the product a rating of our own.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it showed on 21 Dec 2026</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">How much weight to give it</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Trustpilot (gymproluxestore.com profile)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6,781 reviews; 72% five-star, 14% four-star, 4% three-star, 2% two-star, 8% one-star; TrustScore shown as 4.3 (the star graphic is labelled 4.5); profile claimed September 2021, on a paid Trustpilot subscription, United Kingdom; replied to 98% of negative reviews</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The largest pool. Trustpilot notes the company has not invited customers recently, so reviews may not be representative</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apple App Store (GymProLuxe app, US store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.7 out of 5 from 125 ratings; seller Gym Pro Group Ltd; in-app subscriptions of $4.99 a month and $39.99 a year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rates the app, not the bands, bar or delivery</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">GymProLuxe product pages</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Short testimonials signed with a first name and initial, plus a Trustpilot widget</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Chosen by the seller; read as marketing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sitejabber and Reviews.io</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No GymProLuxe profile at the addresses we tried; both returned "not found"</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing to read</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What the latest 20 Trustpilot reviews say</h3>
+          <p>
+            We read the 20 reviews at the top of the Trustpilot list on 21 December 2026, most posted
+            in the previous three weeks, all labelled unprompted: thirteen from UK reviewers and seven
+            from US reviewers. The split by country stood out.
+          </p>
+          <ul>
+            <li><strong>UK reviewers:</strong> eleven of the thirteen gave five stars. They praised how much work the kit gives for its size, portability for holidays and travel, the app's workouts and videos, and in one case a broken band that was replaced straight away. The two lower scores were a two-star review about slow replies and a delayed replacement for a faulty band, and a three-star review about a <a href="/treadmill-black-friday-deals/" class="text-[#0F62FE] font-medium" data-autolink>Black Friday</a> order held up by low stock, which ended in a refund.</li>
+            <li><strong>US reviewers:</strong> four of the seven gave one star. Three of those were about delivery: parcels stuck in transit for weeks, no tracking updates, and a risk of missing Christmas. The fourth said the bands snapped one after another within four months. Of the other three, one gave three stars because accessories had not arrived, one gave four stars while noting lettering coming off the kit, and one gave five stars for the equipment and the range of exercises.</li>
+          </ul>
+          <p>
+            Twenty reviews in a busy December are a small sample, but the pattern fits the brand's own
+            pages, which describe US delivery three different ways. If you are in the US, treat
+            delivery time, not build quality, as the main risk.
+          </p>`,
+    },
+    {
+      id: 'is-it-any-good',
+      heading: 'Is GymProLuxe Any Good, and Is Gym Pro Luxe a Good Brand?',
+      html: `          <p>
+            One question is about the kit; the other is about the company you deal with for delivery,
+            returns and warranty claims. The evidence answers them differently.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The kit: good at a narrow job</h3>
+          <p>
+            Independent reviewers and most owners agree the Band and Bar Set 2.0 does what a
+            band-and-bar kit should: real resistance for upper-body pressing, rowing and curling,
+            quick load changes, and a set that folds into a bag. The help centre puts the standard set
+            at 90 kg combined, with 120 kg possible by buying six extra 20 kg tubes, which it says are
+            sold only in the UK and Europe. The limits are the same in every hands-on review: modest
+            loading for legs, a belt pad and handles some find uncomfortable, and tension that varies
+            with your height.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The brand: real, but the paperwork is inconsistent</h3>
+          <p>
+            The company side has real positives: a traceable UK company, a Trustpilot profile held
+            since 2021 with replies to almost every negative review, a written warranty and a detailed
+            help centre. The negatives are about consistency. US delivery is described three ways,
+            the product page's 30-day money-back promise sits beside a policy saying international
+            sales are final, and the product page still promises free lifetime app access while the
+            help centre says premium content costs £4.99 a month or £39.99 a year (the Start Strong
+            and Get Stronger programmes stay free).
+          </p>
+          <p>
+            Put together: a legitimate brand selling a kit most reviewers are happy with, and a
+            better bet for UK buyers, who get the return policy and short delivery times, than for US
+            buyers. Our
+            <a href="/best-resistance-band-bars/" class="text-[#0F62FE] font-medium">resistance band bar comparison</a>
+            lists alternatives sold by US sellers.
+          </p>`,
+    },
+    {
       id: 'unverified-claims',
       heading: 'Claims We Could Not Verify',
       html: `          <p>
@@ -329,6 +437,87 @@ export default {
             dispatch, not from your order, and the policy says big changes and cancellations are not
             possible once an order is placed. Owner reports include some long waits, so do not order
             against a deadline.
+          </p>
+          <p>
+            When we reread these pages on 21 December 2026, the bundle page no longer showed the
+            100-day promise; it now carried a "transform your body in 60 days or your money back"
+            banner alongside the 30-day guarantee. The two sections below set out the current US
+            terms and the current warranty wording side by side.
+          </p>`,
+    },
+    {
+      id: 'gym-pro-luxe-usa',
+      heading: 'Gym Pro Luxe in the USA: Shipping, Currency and Returns',
+      html: `          <p>
+            GymProLuxe ships to the United States through a US storefront at us.gymproluxestore.com.
+            Its pages disagree on where US orders come from, how long they take and whether you can
+            return one. This is what each page said on 21 December 2026.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Question</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What GymProLuxe's pages say (21 Dec 2026)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Consistent?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Where US orders ship from</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shipping policy: orders outside the UK ship from the UK warehouse within 24 to 48 hours. Help centre: US orders go by UPS tracked from a warehouse in Virginia or Columbus</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">US delivery time</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shipping policy: 4 to 5 working days from dispatch. Product page: USPS tracked, 3 to 5 business days, "Ships by Tomorrow". Help centre: 5 to 7 working days plus up to 2 working days to process</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No; plan on the longest</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Currency</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">US storefront prices in US dollars; the page code converts from sterling at a rate of 1.27747</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price of the Band and Bar Set 2.0 (Xmas bundle)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$147.00, shown against $224.00, in a Christmas sale; the UK store showed £115 against £175. £115 at that rate is about $146.91</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes; the dollar price is the sterling price converted</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shipping cost</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Store banners (also on the US storefront) offer free shipping over £100. Help centre: free shipping applies only within the UK; international orders pay shipping and may pay a fuel surcharge</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No; check the checkout total</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Import duties</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shipping policy: orders shipped outside the UK and USA may face duties and taxes, so it does not say US buyers will pay them. Help centre returns answer: duties and taxes are the customer's and are collected at checkout</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unclear for the US</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Returns from the US</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Product page: no-hassle 30-day money-back guarantee, "no questions asked". Refund policy page: "For International Orders: All sales are final". Help centre: no returns or exchanges on any orders outside the UK</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cancelling an order</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Help centre and shipping policy: orders cannot be cancelled or changed once placed, including the delivery address</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The return rows matter most. We do not know which statement GymProLuxe applies to a US
+            customer, so assume you may not be able to return the set for a change of mind. Before
+            ordering, email support to ask whether the product-page guarantee covers a US order,
+            where a return would go, who pays for it, and which warehouse and carrier your order will
+            use. Check the address carefully, since orders cannot be changed once placed, and do not
+            rely on it for a gift that must arrive by a fixed date. The Gorilla Bow card at the top of
+            this page is the closest option with a US seller.
+          </p>`,
+    },
+    {
+      id: 'warranty-december-2026',
+      heading: 'GymProLuxe Warranty: The Terms on 21 December 2026',
+      html: `          <p>
+            Three of the brand's pages describe the warranty, with the same text on the UK and US
+            stores: the lifetime warranty page, the refund policy page and the help centre. Read on 21
+            December 2026, they add conditions the product page's "lifetime guarantee" badge omits.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Term</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the brand's pages say</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source page</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">What is covered</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manufacturing defects and quality issues from normal use; not damage from improper use, negligence or modification</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime warranty page</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Which products</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The resistance band kits range only; not other product ranges the brand sells</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Refund policy page, help centre</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">How long "lifetime" means</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The expected normal lifetime of the product, not the lifetime of the buyer</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Refund policy page, help centre</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">How many claims</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Described as a limited lifetime replacement warranty, valid for up to 2 replacements in a 365-day period, subject to review case by case</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Refund policy page, help centre</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Who can claim</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The original owner only, with proof of order; items must have been bought new from the brand's online store or its Amazon storefront, so eBay and second-hand purchases do not qualify</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Refund policy page, help centre</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">How to claim</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Email support with a photo of the damaged item and, ideally, how it happened; the help centre adds that you will be sent a form to fill in</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime warranty page, help centre</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Who pays postage</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The replacement part is free; shipping costs £3 to £6 in the UK depending on the part and more outside the UK, unless you claim within 30 days of purchase and the defect is confirmed, when the brand covers delivery</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime warranty page</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Substitutes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The brand may replace a discontinued model or colour with an equivalent product</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime warranty page</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The core of the warranty page is unchanged since October; the refund policy page and the
+            help centre add the limits it leaves out. The help centre also attributes band failure to
+            wear and tear, overstretching and incorrect anchoring, which leaves room to treat a worn
+            band as wear rather than a defect. For a US owner: inspect every tube and clip as soon as
+            the kit arrives and report any fault within 30 days, when postage is covered. After that,
+            expect to pay international postage per replacement, and keep your order confirmation.
+            Our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">warranty guide</a>
+            explains how to read conditions like these.
           </p>`,
     },
     {
@@ -463,24 +652,28 @@ export default {
       a: `It is a real business. Its domains lead to one long-running store, the UK company register lists an active company behind its app, and the product has been reviewed independently and stocked by UK retailers. The caution is not about legitimacy but about terms: its refund policy, product pages and warranty page describe returns and replacements differently, so confirm the terms for your order in writing.`,
     },
     {
-      q: 'Where is GymProLuxe based?',
-      a: `In the United Kingdom. Its terms are governed by UK law, the company linked to its app has a registered office in London, and its shipping policy says international orders, including US orders, are sent from its UK warehouse. That affects delivery times and means a US return is an international parcel, so ask where returns go and who pays postage before ordering.`,
+      q: 'What do GymProLuxe reviews say?',
+      a: `On 21 December 2026 Trustpilot showed 6,781 reviews, 72% five-star and 8% one-star. In its 20 latest reviews, UK buyers were mostly very positive, while four of seven US reviewers gave one star, mainly over stalled deliveries. These are Trustpilot's figures, not our rating.`,
     },
     {
-      q: 'Is GymProLuxe sold on Amazon?',
-      a: `We could not confirm a current GymProLuxe listing on Amazon.com on 16 October 2026; our searches found none and Amazon search pages did not load for us that day. A UK newspaper article mentioned the set on Amazon, possibly the UK site. The brand sells directly through its UK store and a US storefront, and through several UK retailers. If you want a similar band-and-bar system on Amazon, the Gorilla Bow Original carded on this page is the closest we found.`,
+      q: 'What is the GymProLuxe contact number?',
+      a: `It does not publish one. On 21 December 2026 its contact page, policies, help centre and footer gave no phone number, only support@gymproluxe.com and a contact form, with a stated reply within one business day.`,
+    },
+    {
+      q: 'Does GymProLuxe ship to the USA?',
+      a: `Yes, through a US storefront priced in dollars converted from sterling; the Band and Bar Set 2.0 bundle was $147 on 21 December 2026. Its shipping policy says non-UK orders leave its UK warehouse, but its help centre says US orders ship by UPS from Virginia or Columbus.`,
     },
     {
       q: 'Does GymProLuxe have a lifetime warranty?',
-      a: `Yes, on its bands, with conditions. The warranty page covers manufacturing defects and quality issues from normal use, not misuse or modification. Claims are made by emailing a photo. The replacement part is free, but the brand charges shipping on it unless the claim is made within 30 days of purchase and the defect is confirmed. Product pages describe the cover more broadly than that.`,
+      a: `On its band kits, with limits: manufacturing defects only, for the product's normal lifetime, up to 2 replacements in 365 days, original owners with proof of purchase. Parts are free, but you pay postage unless you claim within 30 days and the defect is confirmed.`,
     },
     {
       q: 'Can you return a GymProLuxe band and bar set?',
-      a: `The formal refund policy allows a return request within 30 days of receipt for unused items in original packaging, may charge a restocking fee for change of mind, and says sale items cannot be returned. Product pages promise a no-questions-asked 30-day money-back guarantee, and one bundle page mentions 100 days. Ask support which applies to your order before you buy.`,
+      a: `UK orders can be returned within 30 days in original condition and packaging. For international orders, including the US, the refund policy says all sales are final, although the US product page promises a 30-day money-back guarantee. Ask support in writing first.`,
     },
     {
-      q: 'How much resistance does the GymProLuxe set give?',
-      a: `The set 2.0 has six clip-on tubes, two each rated at 10, 15 and 20 kg, which is 22, 33 and 44 lb, for a combined 90 kg, described as about 200 lb. Band tension rises as the band stretches, so the load you feel depends on your height and the exercise. It will not feel like a 90 kg barbell.`,
+      q: 'Where is GymProLuxe based?',
+      a: `In the United Kingdom. Its terms are governed by the law of England and Wales, and the company linked to its app has a registered office in London. Its help centre names US warehouses for US orders, so ask where yours will ship from.`,
     },
   ],
   mistakesHeading: 'Common Mistakes Buying GymProLuxe',

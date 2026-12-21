@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-15',
-  modified: '2026-12-15',
+  modified: '2026-12-21',
   h1: ['Best Treadmills', 'for Long Walks'],
   standfirst:
     'A treadmill for long walks needs a maker who says, in writing, how long it can run. The LifeSpan TR5000B Pro+ has the longest stated rating we could find, 9 hours of use a day; the LifeSpan TX6 (7 hours) and TR1200B Pro (6 hours) cost less, the WalkingPad C2 and X21 are rated for 2 hours a session, and the Horizon 7.4 AT is the full-size treadmill with a stated continuous-duty motor.',
@@ -66,7 +66,7 @@ export default {
             interchangeable: three are <a href="/under-desk-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>under-desk treadmills</a> built for all-day walking at 4 mph or less, two are
             compact WalkingPad machines rated in 2-hour blocks, and one is a full-size folding treadmill with a
             continuous-duty motor. Every price is the one Amazon showed on 15 December 2026.
-          </p>
+           For walkers who want a handrail treadmill that runs entirely from its console, see our <a href="/best-walking-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best walking treadmills without a subscription</a>, from $349 to about $692 on Amazon.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

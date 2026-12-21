@@ -1,0 +1,968 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Senior Fitness Treadmill Reviews (2026): Exerpeutic 4002 Checked";
+const description =
+  "The Exerpeutic Senior Fitness Treadmill was $349 on Amazon on 21 Dec 2026: full-length rails, 0.3–4 mph, 400 lb. Who it suits, what the listing leaves out.";
+
+const PRODUCTS = [
+  {
+    id: "exerpeutic-senior-fitness-treadmill",
+    name: "Exerpeutic Senior Fitness Treadmill",
+    brand: "Exerpeutic",
+    category: "Full-Rail Walking Treadmill for Seniors",
+    badge: "Reviewed Here",
+    amazonUrl: "https://www.amazon.com/dp/B0DJB6N28H?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41s4hBtFBAL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $349 (Amazon, 21 Dec 2026)",
+    priceBounds: {"low":349,"high":349},
+    specs: "Full-length padded rails + forward rail · 0.3–4 mph in 0.1 mph steps · 43.5 x 16 in. belt · 400 lb · manual incline · model/SKU 4002",
+    pros: [
+      "Full-length assistant handrails on both sides with soft foam padding, plus an extra forward rail, per the listing",
+      "Starts at 0.3 mph and changes in 0.1 mph steps, so the belt never jumps under your feet",
+      "Console reduced to Start, Stop, Speed Up and Speed Down, with a backlit LCD",
+      "400 lb maximum user weight and six shock-absorbing deck cushions, per the listing",
+      "A 43.5-inch-long belt, longer than most walking pads with rails",
+    ],
+    cons: [
+      "Tops out at 4 mph: a brisk walk, never a jog",
+      "The belt is 16 inches wide, narrower than the 18 to 20 inches of many full-size treadmills",
+      "Incline is manual and the listing gives no range",
+      "The listing says “low step-up height” but gives no figure; warranty, weight, footprint and folding are not in the bullets either",
+    ],
+    bottomLine: "A sound, inexpensive choice for an older walker who wants to hold a rail the whole time and never go faster than a brisk walk. Not for anyone who wants to jog, needs a wide belt or wants the step-up height in writing before buying.",
+    description: "The Amazon listing (title “Senior Fitness Treadmill”, brand field Exerpeutic) describes a treadmill for seniors, people with limited mobility and people in recovery. It gives full-length assistant handrails with foam padding and an extra forward position rail, six shock-absorbing deck cushions with extra reinforcement, a 400 lb capacity, a backlit LCD showing elapsed time, distance, calories, speed and pulse, two pockets beside the display, speeds from 0.3 to 4 mph in 0.1 mph increments, a 43.5 by 16-inch belt, a simplified Start, Stop, Speed Up and Speed Down console and a manual incline for a gentle slope. Exerpeutic’s own website, which now redirects to its owner XPlus Outdoor Inc., lists it as the Exerpeutic Senior Fitness Treadmill, SKU 4002, and sends buyers to the Exerpeutic store on Amazon. Amazon listed it at $349.00 on 21 December 2026.",
+  },
+  {
+    id: "jogtica-400-lb",
+    name: "Jogtica Treadmill for Seniors with Long Handrails, 400 lb",
+    brand: "Jogtica",
+    category: "Alternative: Faster, With a Stated Step-On Height",
+    badge: "If You Want 3.5 in. in Writing",
+    amazonUrl: "https://www.amazon.com/dp/B0HPKF9HZ5?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41fvWivmCnL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $390 (Amazon, 21 Dec 2026)",
+    priceBounds: {"low":390,"high":390},
+    specs: "41.4 x 16.5 in. deck · 0.5–7.5 mph · 400 lb · 3.5 in. step-on · rails 41.3 in. off the floor · keys on the rail",
+    pros: [
+      "States the numbers the Exerpeutic leaves out: a 3.5-inch deck height and rails 37.8 inches above the belt",
+      "Start and stop keys sit on the handrail, so you never let go to reach the console",
+      "Safety key named in the listing, and a fixed frame with no hinge",
+      "Goes to 7.5 mph if a brisk walk later turns into a light jog",
+    ],
+    cons: [
+      "About $41 more than the Exerpeutic on 21 Dec 2026",
+      "Belt is 41.4 inches long, about 2 inches shorter than the Exerpeutic’s",
+      "Listing gives a 30-day replacement and one year of free parts",
+    ],
+    bottomLine: "The pick for a buyer who wants the step-up height and rail height stated before ordering, and controls on the rail itself.",
+    description: "The Jogtica listing describes two thick full-length handrails at 41.3 inches off the floor and 37.8 inches above the belt, start and stop keys on the rail, a 0.5 mph start with small speed steps, a safety key, a deck 3.5 inches off the floor on a fixed, hinge-free frame, a 41.4 by 16.5-inch deck, a 2.5 HP motor said to run under 45 dB, up to 7.5 mph, a 400 lb frame rating, transport wheels, an optional app with 12 programs, and a 30-day replacement with one year of free parts. It is one of the picks in our senior handrail guide.",
+  },
+  {
+    id: "umay-extended-handrails",
+    name: "UMAY Walking Treadmill for Seniors with Extended Long Handrails",
+    brand: "UMAY",
+    category: "Alternative: Cheaper, Folds Upright",
+    badge: "If Storage Matters",
+    amazonUrl: "https://www.amazon.com/dp/B0HMC9HD74?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41w19ZQ2J5L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $280 (Amazon, 21 Dec 2026)",
+    priceBounds: {"low":280,"high":280},
+    specs: "Detachable full-size rails · 0.5–8.7 mph in 0.1 mph steps · 400 lb · vertical fold with wheels · handlebar controls",
+    pros: [
+      "About $69 less than the Exerpeutic on 21 Dec 2026",
+      "Rails detach and the deck lifts vertically on wheels for storage, per the listing",
+      "Speed and start/stop buttons on the handlebar, plus a safety strap",
+      "Same 400 lb rating as the Exerpeutic",
+    ],
+    cons: [
+      "Starts at 0.5 mph, not 0.3 mph",
+      "Belt size, step-up height and warranty are not in the bullets",
+      "Detachable rails mean checking the fixings are tight before each walk",
+    ],
+    bottomLine: "The cheaper choice when the treadmill has to be stored away between walks; check the rail fixings and belt size before buying.",
+    description: "UMAY’s listing describes full-size detachable handrails with thick foam grips, 0.1 mph speed steps from a 0.5 mph start, a safety strap, quick-control start/stop and speed buttons on the handlebar, handlebar heart-rate contacts, an LED console with a BMI function, a vertical fold with built-in wheels, a 3.0 HP brushless motor, speeds up to 8.7 mph and a 400 lb capacity. Its listing title also mentions an extra-wide safety belt and incline but the bullets give no belt figure or incline range.",
+  },
+  {
+    id: "sunny-low-deck-handrails",
+    name: "Sunny Health & Fitness Low Deck Treadmill with Extended Safety Handrails",
+    brand: "Sunny Health & Fitness",
+    category: "Alternative: Wider Belt, 4 in. Step",
+    badge: "If Width Matters",
+    amazonUrl: "https://www.amazon.com/dp/B0BV5FMX74?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/414YnsLq55L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $800 (Amazon, 21 Dec 2026)",
+    priceBounds: {"low":800,"high":800},
+    specs: "4 in. floor-to-deck · 18.9 in. wide deck · up to 8.5 mph · extended safety rails · safety clip · Bluetooth",
+    pros: [
+      "A stated 4-inch floor-to-deck height",
+      "An 18.9-inch-wide deck, almost 3 inches wider than the Exerpeutic’s belt",
+      "Bigger, easy-to-press console buttons and a safety clip, per the listing",
+    ],
+    cons: [
+      "More than twice the Exerpeutic’s price on 21 Dec 2026",
+      "The listing bullets give no starting speed, capacity or warranty",
+      "Bluetooth and an app library many older walkers will never use",
+    ],
+    bottomLine: "Worth the extra money only when a wider belt and a stated low step matter more than price.",
+    description: "The Sunny Health & Fitness listing describes extended safety railings, a 4-inch low-step platform, a safety clip for emergency stops, a non-slip deck, an 18.9-inch-wide deck, speeds up to 8.5 mph, a shock absorption system, Bluetooth with app workouts, a console with bigger, easy-to-press buttons and pulse sensors. The bullets do not give a starting speed, maximum user weight or warranty, so check those on the listing’s details before ordering.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Reviews", item: "https://www.treadmillreviewsusa.com/reviews/" },
+        { "@type": "ListItem", position: 3, name: "Exerpeutic Senior Fitness Treadmill", item: "https://www.treadmillreviewsusa.com/exerpeutic-senior-fitness-treadmill/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is the Exerpeutic Senior Fitness Treadmill any good?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "For its intended buyer, yes on paper: full-length padded rails on both sides plus a front rail, a 0.3 mph start in 0.1 mph steps, a four-button console and a 400 lb rating, for $349.00 on Amazon on 21 December 2026. Its limits are a 4 mph top speed, a 16-inch-wide belt and a listing that does not state the step-up height or warranty. We have not tested it hands-on.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Who makes the Senior Fitness Treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It is sold under the Exerpeutic brand. On 21 December 2026, exerpeutic.com redirected to the website of XPlus Outdoor Inc., which lists the Exerpeutic Senior Fitness Treadmill as SKU 4002 and links to the Exerpeutic store on Amazon. The Amazon listing title leaves out the brand name; the brand field says Exerpeutic.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the step-up height of the Exerpeutic Senior Fitness Treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The listing describes a “low step-up height” but gives no figure, and the maker’s website does not either. Ask the seller for the floor-to-belt height in inches before ordering, or measure it on arrival while the return window is open. If a stated low step is essential, the Jogtica 400 lb model lists 3.5 inches and Sunny’s low-deck model lists 4 inches.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the weight limit on the Exerpeutic Senior Fitness Treadmill?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The Amazon listing gives a 400 lb maximum user weight, with six shock-absorbing deck cushions. As with any treadmill, leave a margin below the rating if the user is heavy and walks every day.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How fast does the Exerpeutic Senior Fitness Treadmill go?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "From 0.3 to 4 mph, in steps of 0.1 mph. That makes it a walking-only machine: 4 mph is a brisk walk. Anyone who wants to jog should look at the Jogtica (up to 7.5 mph) or UMAY (up to 8.7 mph) alternatives.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the Exerpeutic Senior Fitness Treadmill fold?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The listing bullets we read on 21 December 2026 do not mention folding, and the maker’s website gives no specifications. Ask the seller before buying if storage matters. The UMAY alternative states a vertical fold with wheels and detachable rails, and Redliro’s senior treadmill states a foldable frame.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What warranty does the Exerpeutic Senior Fitness Treadmill have?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "We could not confirm a warranty term on 21 December 2026: it is not in the listing’s feature bullets and the maker’s website has no warranty page. Check the product details on the listing or ask the seller before ordering, and keep your order confirmation.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-21",
+      dateModified: "2026-12-21",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 4,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/exerpeutic-senior-fitness-treadmill/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/exerpeutic-senior-fitness-treadmill/";
+const HUB = SECTIONS.find((s) => s.slug === "reviews");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-21",
+    modifiedTime: "2026-12-21",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "senior fitness treadmill reviews",
+      "exerpeutic senior fitness treadmill",
+      "exerpeutic senior fitness treadmill review",
+      "exerpeutic 4002 treadmill",
+      "senior fitness treadmill",
+      "exerpeutic treadmill for seniors",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Reviewed Here: Exerpeutic Senior Fitness Treadmill", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/reviews/">Reviews</a>
+        <span aria-hidden="true">›</span>
+        <span>Model Review</span>
+      </nav>
+      <h1 class="ed-title">Senior Fitness Treadmill Reviews: The Exerpeutic 4002</h1>
+      <p class="ed-dek">
+        Exerpeutic’s Senior Fitness Treadmill is a walking-only machine with padded rails along both sides, an extra front rail, a 0.3 mph start and a 400 lb rating. At $349 on Amazon on 21 December 2026 it is one of the cheapest full-rail treadmills sold for older walkers. Here is what its listing and its maker actually say, what they leave out, and who should buy it.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 21, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on the maker’s specification sheet and manual, retailer listings and owner reports. Not tested hands-on.</span>
+        </div>
+        <a href="#top-picks" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Nobody pays to be reviewed here. If you buy through our links we may earn a commission, at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#exerpeutic-senior-fitness-treadmill"><img src="https://m.media-amazon.com/images/I/41s4hBtFBAL._SL500_.jpg" alt="Exerpeutic Senior Fitness Treadmill" width="500" height="500" decoding="async" /></a>
+          <a href="#jogtica-400-lb"><img src="https://m.media-amazon.com/images/I/41fvWivmCnL._SL500_.jpg" alt="Jogtica Treadmill for Seniors with Long Handrails, 400 lb" width="500" height="500" decoding="async" /></a>
+          <a href="#umay-extended-handrails"><img src="https://m.media-amazon.com/images/I/41w19ZQ2J5L._SL500_.jpg" alt="UMAY Walking Treadmill for Seniors with Extended Long Handrails" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>Exerpeutic Senior Fitness Treadmill · Jogtica Treadmill for Seniors with Long Handrails, 400 lb · UMAY Walking Treadmill for Seniors with Extended Long Handrails</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          The Exerpeutic Senior Fitness Treadmill is a motorised walking treadmill built around three things older
+          walkers ask for: rails they can hold the whole way along the belt, a very slow start, and a console with
+          four jobs. Its Amazon listing gives full-length padded handrails plus a forward rail, 0.3 to 4 mph in
+          0.1 mph steps, a 43.5 by 16-inch belt and a 400 lb maximum user weight, and it was $349.00 on
+          21 December 2026. We have not tested it hands-on. Every figure on this page comes from the Amazon listing
+          or from the maker’s own website, both read on 21 December 2026, and where neither gives a figure we say so
+          rather than guess.
+        </p>
+
+        <section id="top-picks" class="ed-toppicks not-prose">
+          <h2>Our top picks:</h2>
+          <ul>
+            <li>
+              <span class="tp-label"><span class="tp-award">Reviewed Here:</span> <a href="#exerpeutic-senior-fitness-treadmill">Exerpeutic Senior Fitness Treadmill</a></span>
+              <a href={PRODUCTS[0].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">If You Want 3.5 in. in Writing:</span> <a href="#jogtica-400-lb">Jogtica Treadmill for Seniors with Long Handrails, 400 lb</a></span>
+              <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">If Storage Matters:</span> <a href="#umay-extended-handrails">UMAY Walking Treadmill for Seniors with Extended Long Handrails</a></span>
+              <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">If Width Matters:</span> <a href="#sunny-low-deck-handrails">Sunny Health & Fitness Low Deck Treadmill with Extended Safety Handrails</a></span>
+              <a href={PRODUCTS[3].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+          </ul>
+        </section>
+
+        <nav class="ed-toc not-prose" aria-label="In this review">
+          <h2>In this review</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#what-it-is">What Is the Exerpeutic Senior Fitness Treadmill?</a></li>
+            <li><a href="#specifications">Specifications</a></li>
+            <li><a href="#rails-step-up-speed">Rails, step-up and speed</a></li>
+            <li><a href="#console-belt-incline">Console, Belt and Incline</a></li>
+            <li><a href="#price-warranty">Price Today and Warranty</a></li>
+            <li><a href="#who-it-suits">Who it suits</a></li>
+            <li><a href="#alternatives">Alternatives</a></li>
+            <li><a href="#before-you-buy">Before you buy</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>The Exerpeutic Senior Fitness Treadmill is a good fit for an older walker who wants rails on both
+            sides the whole length of the belt, a 0.3 mph start and nothing more complicated than four buttons, and it
+            cost $349.00 on Amazon on 21 December 2026.</strong> It is the budget pick in our guide to the <a href="/best-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best treadmills for seniors</a>,
+            and this page is the full review behind that card.
+          </p>
+          <ul>
+            <li><strong>Rails:</strong> full-length assistant handrails on both sides with foam padding, plus an extra forward rail.</li>
+            <li><strong>Speed:</strong> 0.3 to 4 mph in 0.1 mph steps. Walking only.</li>
+            <li><strong>Belt and capacity:</strong> 43.5 by 16 inches; 400 lb maximum user weight.</li>
+            <li><strong>Console:</strong> Start, Stop, Speed Up, Speed Down, with a backlit LCD for time, distance, calories, speed and pulse.</li>
+            <li><strong>Not stated in the listing bullets:</strong> the step-up height in inches, the incline range, the warranty, the machine’s weight and footprint, and whether it folds.</li>
+          </ul>
+          <p>
+            Its real limits are deliberate ones. Four miles an hour is a brisk walk, the belt is narrower than on most
+            full-size treadmills, and the listing promises a “low step-up height” without giving a number. If those
+            three points do not worry you, it does the core job well for the money. If they do, the alternatives below
+            state the figures it leaves out. If you have a heart condition, balance problems, recent surgery or a joint
+            replacement, talk to your doctor or physical therapist before you start walking on any treadmill.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="what-it-is" class="scroll-mt-24">
+          <h2>What Is the Exerpeutic Senior Fitness Treadmill?</h2>
+<p>
+            <strong>It is a motorised walking treadmill sold under the Exerpeutic brand, model or SKU 4002, aimed at
+            seniors, people with limited mobility and people in recovery.</strong> The Amazon listing says so in its
+            first bullet: it is “specially designed for seniors and those with limited mobility or undergoing recovery”.
+            It is not a running treadmill with rails bolted on, and it is not a walking pad. It sits between the two: a
+            full deck with rails on both sides, a motor that only goes as fast as a brisk walk, and a console with
+            almost nothing on it.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Who makes it</h3>
+          <p>
+            Exerpeutic describes itself on the listing as “an American brand that has been serving our customers for
+            almost 15 years”. On 21 December 2026, exerpeutic.com redirected to thexplus.com, the website of XPlus
+            Outdoor Inc. That site lists three Exerpeutic products, among them the “Exerpeutic Senior Fitness
+            Treadmill” with SKU 4002 and UPC 850054379290, and its Shop link goes to the Exerpeutic store on Amazon. It
+            has no separate product page for the treadmill, no specification sheet and no warranty page; the only
+            contact it gives is a service email address, service@thexplus.com. In practice, then, the Amazon listing is
+            the specification, and Amazon is where you buy it.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Why the listing title can confuse you</h3>
+          <p>
+            The listing title reads “Senior Fitness Treadmill, 400 lb Capacity, Safe Design with Full-Length Rails, Low
+            Step-Up Height, 0.3–4 MPH Motorized Walking <a href="/is-a-treadmill-good-for-seniors/" class="text-[#0F62FE] font-medium" data-autolink>Treadmill for Elderly</a>, Recovery &amp; Home Exercise”. The
+            Exerpeutic name is not in it; it appears in the brand field and in the last bullet. That matters when you
+            search, because several other brands also call their machines a “treadmill for seniors”. The one reviewed
+            here is Amazon ASIN B0DJB6N28H. If the listing you are looking at has a different speed range, belt size or
+            weight rating, it is a different machine.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What “senior fitness treadmill reviews” can and cannot tell you</h3>
+          <p>
+            Most people searching for reviews of this treadmill want two things: whether the rails and slow start are as
+            good as they sound, and whether the machine will last. The first can be judged from what the listing states,
+            and the sections below do that point by point. The second cannot be judged honestly from a listing at all.
+            We have not used this treadmill, we do not have a count or summary of owner ratings to quote, and we will not
+            invent one. What we can do is tell you which parts are stated, which are missing, and what to ask before you
+            buy.
+          </p>
+        </div>
+
+        <div id="specifications" class="scroll-mt-24">
+          <h2>Exerpeutic Senior Fitness Treadmill Specifications</h2>
+<p>
+            <strong>The listing states the speed range, belt size, capacity, rails, console and deck cushioning; it
+            leaves out the step-up height, incline range, warranty, weight and footprint.</strong> The table separates
+            the two, so you know which numbers you are buying on and which you still need to ask about.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Specification</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Exerpeutic Senior Fitness Treadmill</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Model / SKU</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4002 (UPC 850054379290)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maker’s site (XPlus Outdoor)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handrails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Full-length assistant rails both sides, foam padded, plus an extra forward rail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.3–4 mph, in 0.1 mph steps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">43.5 x 16 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maximum user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Deck cushioning</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6 shock-absorbing cushions with extra reinforcement</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Backlit LCD: time, distance, calories, speed, pulse. Buttons: Start, Stop, Speed Up, Speed Down</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Storage</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Two pockets either side of the display</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manual, “a gentle slope”; no range given</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Step-up height</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Low”; no figure given</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing title</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor rating</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Safety key</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not mentioned in the bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not mentioned in the bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Machine weight / footprint</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in the bullets or on the maker’s site</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$349.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, 21 Dec 2026</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two gaps are worth taking seriously. The first is the safety key. Nearly every motorised treadmill has a clip
+            that stops the belt if you drift back, and this one may well have it, but the bullets we read do not say so.
+            Ask the seller, or check the product images and manual, before buying for someone whose balance is the
+            reason they want rails. The second is the step-up height, which we come back to in the next section.
+          </p>
+          <p>
+            The missing motor rating matters less here than on a running treadmill. A machine that never goes above
+            4 mph asks much less of its motor than one built for 10 or 12 mph, and the listing does not try to sell it
+            on horsepower. What the 400 lb rating does not tell you is how the machine holds up at that weight every
+            day; as with any treadmill, leave a margin below the rated figure.
+          </p>
+        </div>
+
+        <div id="rails-step-up-speed" class="scroll-mt-24">
+          <h2>Handrails, Step-Up Height and Starting Speed</h2>
+<p>
+            <strong>These three features are why people buy this treadmill, and two of the three are stated clearly:
+            the rails run the full length on both sides, and the belt starts at 0.3 mph.</strong> The third, the
+            step-up height, is described but not measured.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The handrails</h3>
+          <p>
+            The listing describes “full-length assistant handrails” with soft foam padding that is “easy to grip during a
+            session”, and “an extra forward position hand rail for users wanting additional safety”. Full-length is the
+            important word. On most treadmills the side rails are short stubs near the console, so a walker who drifts
+            back on the belt loses the rail at exactly the wrong moment. Rails that run the length of the belt let you
+            keep a light hand on them wherever you are, and the forward rail gives a second grip straight ahead.
+          </p>
+          <p>
+            What the listing does not give is the rail height or the gap between the rails. Those decide whether the
+            rails support you at a comfortable elbow bend or make you stoop or reach. The Jogtica alternative below
+            gives its rail height as 37.8 inches above the belt; the Exerpeutic gives no figure. If the user is
+            particularly tall or short, ask before ordering. Our guide to the <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">best treadmills for seniors with handrails</a> explains how to judge rail height and grip against the user’s own height.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The step-up height</h3>
+          <p>
+            “Low Step-Up Height” is in the listing title, but no number is. Every walk begins and ends with that step, so
+            for anyone with stiff hips or knees it is one of the most useful figures a treadmill can publish, and many
+            makers do not publish it. Two of the alternatives on this page do: Jogtica states 3.5 inches and Sunny
+            Health &amp; Fitness states 4 inches. If the step matters to you, ask the seller through the listing’s
+            question box for the floor-to-belt height of the Exerpeutic in inches, and if you cannot get one, measure
+            it the day it arrives, while the return window is open.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The starting speed</h3>
+          <p>
+            The belt starts at 0.3 mph and moves in tenths of a mile per hour up to 4 mph. That is slower than most
+            treadmills for older walkers, which tend to start at 0.5 mph, and much slower than standard home treadmills.
+            The first few seconds on a moving belt are the least steady part of any walk, so a very slow start gives the
+            walker time to settle before the pace rises. The small steps mean each press of Speed Up changes very little,
+            so nobody gets surprised by a jump.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Feature</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Exerpeutic (listing)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What to check before buying</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Side rails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Full length, both sides, foam padded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rail height above the belt for the user’s height</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Front rail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Extra forward position rail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Whether the console buttons are reachable while holding it</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Step-up height</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Low”, no figure</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ask the seller for inches, or measure on arrival</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Start speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.3 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing; it is stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed steps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.1 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nothing; it is stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Emergency stop</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not mentioned in the bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Safety key or clip, and where it attaches</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            For how fast an older walker should go once they are settled, see our guide to <a href="/treadmill-speed-for-seniors/" class="text-[#0F62FE] font-medium">treadmill speed for seniors</a>.
+            The short version for this machine is that its 4 mph ceiling is above the pace most older walkers use, so the
+            top speed is rarely the limit in practice.
+          </p>
+        </div>
+
+        <div id="console-belt-incline" class="scroll-mt-24">
+          <h2>Console, Belt and Incline</h2>
+<p>
+            <strong>The console is the simplest you will find on a motorised treadmill, the belt is long but narrow, and
+            the incline is set by hand with no range given.</strong> Each of those is a trade-off rather than a flaw.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The console</h3>
+          <p>
+            The listing calls it a “simplified computer”: Start, Stop, Speed Up and Speed Down. It says the machine is
+            “purposefully designed to be easy to use” and “great for those who are older or have trouble figuring out
+            complicated electronics”. There are no programs, no app and no Bluetooth listed, and for this buyer that is
+            the point. A walker who has to scroll through menus to slow down is a walker who will stop using the
+            treadmill. The backlit LCD shows elapsed time, distance, calories, speed and pulse, and two pockets either
+            side of the display hold keys or a phone.
+          </p>
+          <p>
+            The listing does not say how pulse is measured. On most treadmills it comes from metal <a href="/treadmill-heart-rate-not-working/" class="text-[#0F62FE] font-medium" data-autolink>grip sensors</a> on the
+            rails or console, and those readings are rough at best. Treat the number as a guide, not a medical reading,
+            and if a doctor has given you a heart-rate limit, use a chest strap or a reliable wrist device.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The belt</h3>
+          <p>
+            At 43.5 by 16 inches, the belt is longer than the decks on most walking pads with rails (the Jogtica
+            alternative is 41.4 inches long) and the listing calls it “the perfect size for taller users”. Length matters
+            for walking because a longer belt gives more room before your heel reaches the back edge. Width is the weaker
+            number. Sixteen inches is narrower than the 18.9 inches of the Sunny low-deck model below and the 20 inches
+            of many full-size treadmills. Full-length rails partly make up for it, because a hand on the rail keeps the
+            walker centred, but anyone with a wide gait, a walking frame habit or a tendency to drift sideways should
+            weigh the narrower belt seriously.
+          </p>
+          <p>
+            The six shock-absorbing deck cushions are described as having “extra reinforcement to reduce joint impact
+            while walking”. The listing gives no measurement of how much they absorb, and no treadmill listing really
+            does; walking at these speeds is low-impact on almost any cushioned deck.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The incline</h3>
+          <p>
+            The incline is manual: the treadmill “can be put at an incline to simulate walking up a gentle slope”. On a
+            manual incline you stop, step off and change the setting by hand, so it is a set-and-leave adjustment, not
+            something to change mid-walk. No range is given. If walking uphill is part of the plan, ask the seller how
+            many settings there are and what slope they give, or look at a powered-incline treadmill instead.
+          </p>
+        </div>
+
+        <div id="price-warranty" class="scroll-mt-24">
+          <h2>Price Today and Warranty</h2>
+<p>
+            <strong>The Exerpeutic Senior Fitness Treadmill was $349.00 on Amazon on 21 December 2026. The warranty is
+            not given in the listing bullets or on the maker’s website, so confirm it before you order.</strong>
+          </p>
+          <p>
+            The price moves. Our earlier checks of the same listing, recorded on our other senior guides, found $399 on
+            6 November 2026, $339.15 on 28 November during <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium" data-autolink>Cyber Monday</a>, and $399.00 again on 20 December. The
+            $349.00 seen on 21 December is the lowest we have recorded outside that Cyber Monday price. If you are not
+            in a hurry, it has been at $399 more often than not, so $349 is a reasonable moment to buy.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Date checked (2026)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon price</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Note</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6 November</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Recorded in our senior treadmill guide</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">28 November</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$339.15</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cyber Monday deal price</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 December</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Recorded in our small treadmills for seniors guide</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21 December</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$349.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Checked for this review</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What we could and could not confirm about the warranty</h3>
+          <p>
+            The nine feature bullets we read on 21 December contain no warranty term, and the maker’s website has no
+            warranty page. We have not stated a term on this page because we could not confirm one from either source on
+            the day of checking. Before ordering, open the listing’s product details and look for a warranty line, or ask
+            the seller through the listing; afterwards, keep the order confirmation, because on a marketplace the
+            seller named on your order decides who handles a return. The maker’s only published contact is the
+            service@thexplus.com address. If the warranty you are offered is short, the return window is your real
+            protection: use the treadmill at your normal pace and session length in the first days, not just for a
+            two-minute trial.
+          </p>
+          <p>
+            Delivery and assembly are not described in the bullets either. A full-rail treadmill is a heavy, bulky box.
+            Plan for two people to carry it in and put it together, and do not ask the person it is for to do the
+            assembly alone.
+          </p>
+        </div>
+
+        <div id="who-it-suits" class="scroll-mt-24">
+          <h2>Who It Suits, and Who Should Buy Something Else</h2>
+<p>
+            <strong>It suits a walker who wants to hold a rail the whole time, walk at up to a brisk pace and press as
+            few buttons as possible. It does not suit anyone who wants to jog, needs a wide belt or a stated step-up
+            height, or wants to store the treadmill away.</strong>
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Situation</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Good fit?</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wants rails on both sides the whole length</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Full-length padded rails plus a front rail</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Needs a very slow start</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.3 mph start, 0.1 mph steps</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dislikes complicated electronics</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Four buttons, no programs or app</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heavier user, up to about 350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, with margin</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Rated 400 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Taller walker with a long stride</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Probably</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">43.5 in. belt length; check rail height</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wants to jog sometimes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Top speed is 4 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wide gait or drifts sideways</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Think twice</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16 in. belt width</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Needs a known, very low step</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ask first</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Low” step-up, no figure stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Needs to fold it away</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not shown</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding not mentioned in the bullets</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wants powered incline or programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manual incline, no programs</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The buyer it was built for</h3>
+          <p>
+            Picture someone who used to walk outside but stopped because of uneven pavements, winter weather or a fall,
+            and who wants to walk most days without worrying about either. They do not want an app, a touchscreen or a
+            workout library. They want to step on, hold a rail, press Start and walk at a pace they choose. That buyer is
+            exactly who this machine is designed around, and at $349 it costs a fraction of the commercial-grade rail
+            treadmills that do the same job with more polish.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The buyers who should look elsewhere</h3>
+          <p>
+            A fitter older adult who walks briskly now and might want to jog later will outgrow 4 mph. A walker whose
+            feet tend to wander sideways will feel the 16-inch width. Someone in a small flat who needs the treadmill out
+            of sight between walks gets no folding feature in the listing to rely on. And anyone for whom the step-up is
+            the deciding factor should buy a machine that states its step height, because “low” on a listing is not a
+            measurement. The section below names an alternative for each of those cases.
+          </p>
+          <p>
+            If balance is the reason for buying, the rails help but do not replace advice. A physical therapist can tell
+            you whether walking on a moving belt suits you yet, and how to use the rails. Our page on <a href="/treadmill-safety-tips/" class="text-[#0F62FE] font-medium">treadmill safety tips</a> covers getting on, getting off and setting up the room.
+          </p>
+        </div>
+
+        <div id="alternatives" class="scroll-mt-24">
+          <h2>Alternatives to the Exerpeutic Senior Fitness Treadmill</h2>
+<p>
+            <strong>For a stated step-on height, buy the Jogtica 400 lb; to save money and fold it upright, the UMAY;
+            for a wider belt, the Sunny Health &amp; Fitness low-deck model.</strong> All five machines in the table come
+            from our guides to the <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">best treadmills for seniors with handrails</a> and the <a href="/best-small-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best small treadmills for seniors</a>,
+            with prices and figures rechecked on Amazon on 21 December 2026 and taken only from each listing’s title and
+            bullets.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price (21 Dec)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Capacity</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Step-up</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Stands out for</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Exerpeutic Senior Fitness</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$349.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.3–4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Low”, no figure</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Slowest start, longest belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Jogtica Long Handrails, 400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$389.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Keys on the rail, rail height stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UMAY Extended Long Handrails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$279.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5–8.7 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Detachable rails, upright fold</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Redliro Treadmill for Seniors</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$269.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folds, 0–2% manual incline</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ksports Advanced Rehab</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$264.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.4–8.0 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">287 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Several grip heights, 3 incline levels</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny Low Deck, Extended Rails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.96</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 8.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18.9 in. wide deck</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Jogtica: when you want the numbers in writing</h3>
+          <p>
+            The Jogtica listing states what the Exerpeutic does not: a 3.5-inch step-on height, rails 41.3 inches off
+            the floor and 37.8 inches above the belt, start and stop keys on the rail itself, and a safety key that stops
+            the belt if it pulls free. It starts at 0.5 mph rather than 0.3 and goes up to 7.5 mph, so it leaves room for
+            a light jog. Its deck is a little shorter (41.4 inches) and a little wider (16.5 inches). It cost $389.99 on
+            21 December, about $41 more.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">UMAY: when it has to be put away</h3>
+          <p>
+            <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a>’s listing describes full-size handrails that detach, a deck that lifts upright on wheels, speed and
+            start/stop buttons on the handlebar, a safety strap and the same 400 lb rating, from a 0.5 mph start in 0.1
+            mph steps. At $279.99 it was about $69 cheaper than the Exerpeutic. The bullets do not give the belt size or
+            step-up height, and detachable rails need checking for tightness before each walk.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Redliro and Ksports: the cheaper rail walkers</h3>
+          <p>
+            <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a>’s Treadmill for Seniors ($269.99) folds, has wheels, a 0–2% manual incline and one-touch mute and
+            screen-off controls, rated 300 lb; its bullets do not give a speed range. The Ksports Advanced Rehab ($264.99)
+            has multi-grip rails at the top, middle and sides, a safety key, 0.4 to 8.0 mph, three incline levels and a
+            287 lb rating, and its long rails come off to make it an ordinary treadmill. Our Ksports treadmill reviews, linked below, cover it in
+            detail. Both are cheaper than the Exerpeutic but carry lighter users.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Sunny low deck: when width and a low step matter most</h3>
+          <p>
+            Sunny Health &amp; Fitness lists a 4-inch floor-to-deck height, an 18.9-inch-wide deck, extended safety
+            railings, a safety clip and bigger console buttons. It is the only machine here meaningfully wider than the
+            Exerpeutic, but at $799.96 it costs more than twice as much, and its bullets give no starting speed, capacity
+            or warranty.
+          </p>
+        </div>
+
+        <div id="before-you-buy" class="scroll-mt-24">
+          <h2>Before You Buy: Setup and Getting Started</h2>
+<p>
+            <strong>Confirm the four missing figures with the seller, plan the room and the delivery, and start slower and
+            shorter than you think you need.</strong> None of this is specific to the Exerpeutic, but its listing leaves
+            more to ask than most.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Questions to put to the seller</h3>
+          <ul>
+            <li><strong>Step-up height:</strong> the floor-to-belt height in inches.</li>
+            <li><strong>Emergency stop:</strong> whether there is a safety key or clip and where it attaches.</li>
+            <li><strong>Size and weight:</strong> the assembled length, width and height, and the box weight.</li>
+            <li><strong>Warranty:</strong> the term for frame, motor and parts, and who handles a claim.</li>
+          </ul>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Room and power</h3>
+          <p>
+            Put the treadmill on a level floor with clear space behind the belt and to the sides, as the owner’s manual
+            specifies, and away from rugs, cables and furniture someone could trip on. Plug it straight into a wall
+            outlet rather than an extension lead unless the manual says otherwise. Make sure there is light enough to
+            see the belt edge clearly, and something stable to hold near the step-on point.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How much walking the guidelines suggest</h3>
+          <p>
+            The CDC’s guidelines for adults 65 and older (page dated 4 December 2025) recommend at least 150 minutes a
+            week of moderate-intensity activity, which it says “could be 30 minutes a day, 5 days a week”, plus at least
+            two days of muscle-strengthening activity and activities to improve balance. For people who cannot meet that,
+            the CDC says to “be as physically active as your abilities and conditions allow”, and that “some physical
+            activity is better than none at all.” The NHS guidance for older adults (reviewed 15 August 2024) gives the
+            same 150-minute weekly figure, adds strength, balance and flexibility work on at least two days a week,
+            advises breaking up long periods of sitting, and says that for people who have fallen or worry about falling,
+            exercises to improve strength, balance and flexibility “will help make you stronger.”
+          </p>
+          <p>
+            A treadmill like this covers the walking part. It does not cover strength or balance work, which the
+            guidelines list separately. For how long each session should be at the start, see our guide to treadmill speed for seniors, linked below.
+            This site reviews equipment and does not give medical advice: talk to your doctor or physical therapist
+            before starting, especially with heart or lung conditions, diabetes, balance problems, recent surgery or a
+            joint replacement, and ask them what pace and session length are right for you.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The first sessions</h3>
+          <p>
+            Stand on the side rails, not the belt, when pressing Start. <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Hold the rails</a>, step on once the belt is moving
+            at 0.3 mph, and raise the speed a tenth at a time only once the pace feels steady. Keep sessions short at
+            first and stop if you feel dizzy, short of breath or in pain. Press Stop and let the belt come to a halt
+            before stepping off, and step off onto the side rails before stepping down to the floor.
+          </p>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Buying the Exerpeutic Senior Fitness Treadmill? Avoid These 4 Mistakes</h2>
+          <p>Most problems with a rail treadmill for an older walker come from assuming what the listing does not say. These are the four that matter most with this one.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Reading “low step-up” as a measurement</h3>
+              <p>The listing promises a low step-up height without giving inches. For someone with stiff hips or knees, a step that is an inch or two higher than expected can make the treadmill hard to use. Ask the seller for the figure, or measure it on the first day while you can still return it.</p>
+            </li>
+            <li>
+              <h3>Assuming a safety key without checking</h3>
+              <p>The feature bullets do not mention an emergency stop clip. Most motorised treadmills have one, but if the user’s balance is the reason for buying, confirm it from the seller, the images or the manual, and clip it to clothing at every walk once you have it.</p>
+            </li>
+            <li>
+              <h3>Buying for a walker who will want to jog</h3>
+              <p>The 4 mph ceiling is a deliberate design choice. If the user already walks briskly or hopes to jog, they will outgrow it. Buy a machine with a higher top speed and long rails, such as the Jogtica or UMAY, instead.</p>
+            </li>
+            <li>
+              <h3>Using a short trial in the return window</h3>
+              <p>A two-minute test tells you little. Walk at the user’s normal pace for their normal session length in the first days, check the rail height and belt width feel right, and listen for noise or belt drift. The warranty term is not stated in the listing, so the return window is the protection you know you have.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Our verdict</h2>
+          <p>
+            <strong class="text-white">Buy the Exerpeutic Senior Fitness Treadmill if the walker wants to hold a rail
+            the whole time, start very slowly and press only four buttons.</strong> Full-length padded rails on both
+            sides, a front rail, a 0.3 mph start and a 400 lb rating for $349.00 on 21 December 2026 make it one of the
+            most sensible low-cost treadmills for an older walker, provided a 4 mph ceiling and a 16-inch belt are
+            acceptable.
+          </p>
+          <p>
+            Before ordering, get the step-up height, safety key and warranty from the seller, because the listing does
+            not state them. If you would rather have those figures in writing, or need a wider belt or a fold-away
+            frame, the alternatives in the <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#5AA9FF] font-bold no-underline">senior handrail treadmill guide</a> state them.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/best-treadmills-for-seniors/">Best Treadmills for Seniors</a></li>
+            <li><a href="/best-treadmills-for-seniors-with-handrails/">Best Treadmills for Seniors with Handrails</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Is the Exerpeutic Senior Fitness Treadmill any good?</h3></summary>
+            <p class="faq-a">
+              For its intended buyer, yes on paper: full-length padded rails on both sides plus a front rail, a 0.3 mph start in 0.1 mph steps, a four-button console and a 400 lb rating, for $349.00 on Amazon on 21 December 2026. Its limits are a 4 mph top speed, a 16-inch-wide belt and a listing that does not state the step-up height or warranty. We have not tested it hands-on.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Who makes the Senior Fitness Treadmill?</h3></summary>
+            <p class="faq-a">
+              It is sold under the Exerpeutic brand. On 21 December 2026, exerpeutic.com redirected to the website of XPlus Outdoor Inc., which lists the Exerpeutic Senior Fitness Treadmill as SKU 4002 and links to the Exerpeutic store on Amazon. The Amazon listing title leaves out the brand name; the brand field says Exerpeutic.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the step-up height of the Exerpeutic Senior Fitness Treadmill?</h3></summary>
+            <p class="faq-a">
+              The listing describes a “low step-up height” but gives no figure, and the maker’s website does not either. Ask the seller for the floor-to-belt height in inches before ordering, or measure it on arrival while the return window is open. If a stated low step is essential, the Jogtica 400 lb model lists 3.5 inches and Sunny’s low-deck model lists 4 inches.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the weight limit on the Exerpeutic Senior Fitness Treadmill?</h3></summary>
+            <p class="faq-a">
+              The Amazon listing gives a 400 lb maximum user weight, with six shock-absorbing deck cushions. As with any treadmill, leave a margin below the rating if the user is heavy and walks every day.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How fast does the Exerpeutic Senior Fitness Treadmill go?</h3></summary>
+            <p class="faq-a">
+              From 0.3 to 4 mph, in steps of 0.1 mph. That makes it a walking-only machine: 4 mph is a brisk walk. Anyone who wants to jog should look at the Jogtica (up to 7.5 mph) or UMAY (up to 8.7 mph) alternatives.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the Exerpeutic Senior Fitness Treadmill fold?</h3></summary>
+            <p class="faq-a">
+              The listing bullets we read on 21 December 2026 do not mention folding, and the maker’s website gives no specifications. Ask the seller before buying if storage matters. The UMAY alternative states a vertical fold with wheels and detachable rails, and Redliro’s senior treadmill states a foldable frame.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What warranty does the Exerpeutic Senior Fitness Treadmill have?</h3></summary>
+            <p class="faq-a">
+              We could not confirm a warranty term on 21 December 2026: it is not in the listing’s feature bullets and the maker’s website has no warranty page. Check the product details on the listing or ask the seller before ordering, and keep your order confirmation.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Reviews">
+          <h2 class="section-title">More in Reviews</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/reviews/" class="btn-ghost">See all Reviews</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Reviews &amp; Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/best-treadmills-for-seniors/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Treadmills for Seniors</div>
+            <p class="c-blurb">The full senior shortlist, with the Exerpeutic as the budget pick.</p>
+          </a>
+          <a href="/best-treadmills-for-seniors-with-handrails/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Treadmills for Seniors with Handrails</div>
+            <p class="c-blurb">Long-rail walkers with stated rail heights, start speeds and step-on figures.</p>
+          </a>
+          <a href="/best-small-treadmills-for-seniors/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Small Treadmills for Seniors</div>
+            <p class="c-blurb">Compact and folding rail treadmills for older walkers short on space.</p>
+          </a>
+          <a href="/best-treadmills-with-handrails/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Treadmills with Handrails</div>
+            <p class="c-blurb">Full-rail treadmills for walkers of any age, compared on rails and controls.</p>
+          </a>
+          <a href="/ksports-treadmills/" class="card">
+            <div class="c-kicker">Brand Review</div>
+            <div class="c-title">Ksports Treadmills</div>
+            <p class="c-blurb">The Ksports Advanced Rehab and its multi-grip rails, checked against rivals.</p>
+          </a>
+          <a href="/treadmill-speed-for-seniors/" class="card">
+            <div class="c-kicker">Guide</div>
+            <div class="c-title">Treadmill Speed for Seniors</div>
+            <p class="c-blurb">Where to start, how to build, and what pace most older walkers settle at.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

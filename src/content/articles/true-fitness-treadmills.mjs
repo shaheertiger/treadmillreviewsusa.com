@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'TRUE Fitness Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer\'s Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-20',
-  modified: '2026-11-30',
+  modified: '2026-12-21',
   socialProof: '1.2k',
   h1: ['TRUE Fitness Treadmills:', 'What to Buy, and What to Check First'],
   standfirst:
@@ -150,7 +150,7 @@ export default {
             than a thousand dollars between sellers for what looks like the same machine, so the
             console and delivery terms in a quote matter more than the headline figure. The table
             and sections below give the agreed figures for each TRUE model. Matrix is another commercial maker whose home price turns on the console; see <a href="/how-much-does-a-matrix-treadmill-cost/" class="text-[#0F62FE] font-medium">what Matrix treadmills cost</a>.
-          </p>
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>
           <p>
             TRUE's home treadmills are sold through dealers and TRUE's own store, not on Amazon, so
             the cards here show the nearest Amazon alternatives, one for each TRUE model's role: the

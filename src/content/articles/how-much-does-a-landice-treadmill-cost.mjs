@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-11-27',
-  modified: '2026-12-07',
+  modified: '2026-12-21',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Landice Treadmill Cost?'],
   standfirst:
@@ -71,7 +71,7 @@ export default {
             Landice prices each L-Series treadmill by console and belt. The table gives the list price Landice’s
             store showed on 27 November 2026 and the price the cart showed after its Black Friday discount was
             applied automatically. Both exclude delivery and tax.
-          </p>
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">L7 and L8 residential treadmills</h3>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>

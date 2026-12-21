@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer\'s Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-20',
-  modified: '2026-12-07',
+  modified: '2026-12-21',
   socialProof: '1.1k',
   h1: ['Woodway Treadmills:', 'Slat Belts, Prices and Who Should Buy One'],
   standfirst:
@@ -102,7 +102,7 @@ export default {
             Woodway says is built to the same commercial standard whether it goes into a gym or a
             house. What it does not buy is a long warranty: the 4Front's is five years on the drive,
             motor and belt, three years on other components and one year on labour.
-          </p>
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>
           <p>
             A Woodway also asks more of your house than most treadmills: a dedicated 20-amp circuit,
             a floor that can take a 445 lb machine plus a runner, a temperature-controlled room, and

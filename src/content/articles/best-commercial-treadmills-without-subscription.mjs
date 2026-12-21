@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-08',
-  modified: '2026-12-15',
+  modified: '2026-12-21',
   socialProof: '1.1k',
   h1: ['Commercial Grade Treadmills', 'Without Membership'],
   standfirst:
@@ -60,7 +60,7 @@ export default {
             Six treadmills, each the best answer to a different version of the question. Prices are the ones Amazon or
             the maker's own store showed on Tuesday 8 December 2026. "Commercial warranty" means the maker publishes a
             separate warranty for use outside a private home; where it does not, the table says home warranty only.
-          </p>
+           On the 24-inch Commercial 2450 specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro. For walkers who want a handrail treadmill that runs entirely from its console, see our <a href="/best-walking-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best walking treadmills without a subscription</a>, from $349 to about $692 on Amazon.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

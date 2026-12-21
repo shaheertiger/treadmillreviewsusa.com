@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Tall Runners',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-09-08',
-  modified: '2026-12-13',
+  modified: '2026-12-21',
   socialProof: '2.9k',
   h1: ['Best Treadmills for', 'Tall Runners'],
   standfirst:
@@ -48,7 +48,7 @@ export default {
             specification compensates. Our
             <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">belt size guide</a>
             works through the full sizing table.
-          </p>`,
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>`,
     },
     {
       id: 'usable-length',

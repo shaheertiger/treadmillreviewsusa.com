@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-21',
   socialProof: '1.2k',
   h1: ['Scenic Treadmill Routes', 'Without a Subscription'],
   standfirst:
@@ -74,7 +74,7 @@ export default {
       html: `          <p>
             “Scenic route” covers three quite different things, and the difference decides whether
             you can have it for free.
-          </p>
+           For walkers who want a handrail treadmill that runs entirely from its console, see our <a href="/best-walking-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best walking treadmills without a subscription</a>, from $349 to about $692 on Amazon.</p>
           <ul>
             <li><strong>Plain route videos.</strong> Someone walked or ran a trail, a city or a
             beach with a camera, and you play the footage while you run. The video plays at its own

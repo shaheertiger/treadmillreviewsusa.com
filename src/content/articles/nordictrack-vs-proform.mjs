@@ -7,9 +7,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-06',
-  modified: '2026-12-17',
+  modified: '2026-12-21',
   socialProof: '1.9k',
   h1: ['NordicTrack vs', 'ProForm'],
   standfirst:
@@ -48,7 +48,7 @@ export default {
             rating, deck size, weight capacity, warranty and screen, and buy the one that wins on
             the factors you care about — which is sometimes the ProForm.
            If yours is an XP 550s or XP 550e, our <a href="/proform-xp-550-treadmill-troubleshooting/">ProForm XP 550 treadmill troubleshooting</a> guide has the full manual steps, part key numbers and the demo-mode fix.
-          </p>`,
+           On the 24-inch Commercial 2450 specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro.</p>`,
     },
     {
       id: 'same-company',

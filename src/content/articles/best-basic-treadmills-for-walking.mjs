@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-12-07',
-  modified: '2026-12-19',
+  modified: '2026-12-21',
   socialProof: '1.1k',
   h1: ['Best Basic Treadmills', 'for Walking'],
   standfirst:
@@ -65,7 +65,7 @@ export default {
             A machine had to pass all five to get a card.
            If you are choosing by the room it has to fit, our guide to the <a href="/best-walking-treadmills-for-home/">best walking treadmills for home</a> sorts six folding and compact machines by room size and by walker.
            If you want rails along the whole deck for under $400, our <a href="/lastforever-treadmills/">Lastforever treadmill reviews</a> check all six Lastforever models and their listing gaps.
-          </p>
+           For walkers who want a handrail treadmill that runs entirely from its console, see our <a href="/best-walking-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best walking treadmills without a subscription</a>, from $349 to about $692 on Amazon.</p>
           <ol>
             <li><strong>A real treadmill, not a walking pad.</strong> A deck with a console upright and something to hold, a belt at least 16 inches wide and 47 inches long, and a speed range that reaches past a brisk walk. Under-desk pads with 40-inch belts and remote controls are a different purchase; see <a href="/walking-pad-vs-treadmill/" class="text-[#0F62FE] font-medium">walking pad vs. treadmill</a>.</li>
             <li><strong>A plain console.</strong> An LCD or LED readout with buttons or dials. No built-in touchscreen.</li>

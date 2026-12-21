@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Commercial 1250 vs 1750',
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 21, 2026',
   published: '2026-10-08',
-  modified: '2026-11-28',
+  modified: '2026-12-21',
   socialProof: '2.2k',
   h1: ['NordicTrack Commercial 1250', 'vs Commercial 1750'],
   standfirst:
@@ -103,7 +103,7 @@ export default {
             a heavier user — get it in writing for the exact model year before you order. The
             section on <a href="#confirm-specs" class="text-[#0F62FE] font-medium">confirming the specs</a>
             sets out how.
-          </p>`,
+           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline.</p>`,
     },
     {
       id: 'side-by-side',
