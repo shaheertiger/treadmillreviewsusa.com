@@ -258,21 +258,21 @@ export default {
             incline treadmills, a senior walking treadmill and dog treadmills. Outside its listings it publishes very
             little we could read.</strong> Searches of Amazon US for “CIIHI treadmill”, “CIIHI”, “CIIHI incline
             treadmill” and “CIIHI treadmill for seniors” on 22 December 2026 returned five treadmills for people and two
-            dog treadmills with that brand field, plus accessories from other sellers, such as a replacement remote and a
+            <a href="/best-dog-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>dog treadmills</a> with that brand field, plus accessories from other sellers, such as a replacement remote and a
             cover sold as compatible with CIIHI machines.
           </p>
           <p>
             We tried to open ciihi.com on 22 December 2026 and the address did not resolve from our connection, so we
             could not read a catalogue, a manual, a company address or a warranty policy there. Everything on this page
             therefore comes from Amazon’s product data for the CIIHI listings on that date. That is the same position as
-            most Amazon-first treadmill brands: the listing is the spec sheet, and Amazon’s checkout and return window are
+            most Amazon-first <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium" data-autolink>treadmill brands</a>: the listing is the spec sheet, and Amazon’s checkout and return window are
             the buyer’s main protection.
           </p>
           <p>
             One small clue to where the hardware comes from: a third-party replacement remote on Amazon lists itself as
             compatible with “Buztrio/Rellfit/CIIHI/Aiteid” treadmills and a string of other brand names. A shared remote
             suggests shared control boards across several Amazon brands, which is common, but it does not prove the
-            treadmills themselves are the same. Similarly, the CIIHI 450 lb listing and the Redliro senior listing share
+            treadmills themselves are the same. Similarly, the CIIHI 450 lb listing and the <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a> senior listing share
             the exact warranty sentence (“We stand behind… with a full 1-year warranty for your peace of mind”), the kind
             of shared listing copy that appears across many Amazon fitness brands.
           </p>
@@ -281,7 +281,7 @@ export default {
             Amazon’s return terms, and three of the five listings promise a one-year warranty with a 24-hour reply. What
             CIIHI does not offer, on the evidence we could read, is the published support of a bigger brand: no readable
             website, no manual we could find, and warranty claims that go through the seller. Our
-            FLIMDER treadmill reviews read another Amazon brand that sells a
+            <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>FLIMDER treadmill reviews</a> read another Amazon brand that sells a
             senior handrail model the same way.
           </p>`,
     },
@@ -319,7 +319,7 @@ export default {
             same machine: side panels, a 360° rotating display, a remote, a 1.5 HP motor, 0.5 to 4.0 mph, a 36.22 by
             14.17-inch belt and a 265 lb capacity, with the panels and armrests removable so a person can walk on it. Only
             the $249.99 listing states a one-year warranty. They are outside the scope of this page; our
-            best dog treadmills for medium dogs compares
+            <a href="/best-dog-treadmills-for-medium-dogs/" class="text-[#0F62FE] font-medium" data-autolink>best dog treadmills for medium dogs</a> compares
             pet treadmills across brands.
           </p>`,
     },
@@ -578,7 +578,7 @@ export default {
           <p>
             For a slow, railed walker, the Redliro models are the nearest rivals on Amazon, one cheaper with a lower
             rating and one dearer with a longer belt. Our
-            best small treadmills for seniors adds compact
+            <a href="/best-small-treadmills-for-seniors/" class="text-[#0F62FE] font-medium" data-autolink>best small treadmills for seniors</a> adds compact
             options for rooms where a full senior walker will not fit.
           </p>`,
     },

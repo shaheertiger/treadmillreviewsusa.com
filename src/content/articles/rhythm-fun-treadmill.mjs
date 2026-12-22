@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-11-05',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '710',
   h1: ['RHYTHM FUN Treadmill:', 'What We Could Confirm'],
   standfirst:

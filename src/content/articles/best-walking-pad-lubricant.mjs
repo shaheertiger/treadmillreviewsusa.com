@@ -56,7 +56,7 @@ export default {
           <ul>
             <li><strong>Type:</strong> 100% silicone, non-petroleum. WalkingPad’s own guide says to avoid
             WD-40, vegetable oil and general-purpose silicone sprays.</li>
-            <li><strong>Amount:</strong> UREVO’s Strol 2E and SpaceWalk E1L manuals say 5 to 10 ml per
+            <li><strong>Amount:</strong> <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a>’s Strol 2E and SpaceWalk E1L manuals say 5 to 10 ml per
             application and warn that too much makes the belt slip. WalkingPad’s guide says 1 to 2
             drops.</li>
             <li><strong>Interval:</strong> both UREVO manuals recommend lubricating every 125 miles;
@@ -85,7 +85,7 @@ export default {
             Each pick below is a silicone lubricant that was in stock on Amazon on 22 December 2026, from
             a named brand, with a listing that says what is in the bottle and what applicator comes with
             it. We chose them for walking pads specifically: small volumes, long or precise applicators,
-            and, where possible, listings that name walking pads or under-desk treadmills. Prices are the
+            and, where possible, listings that name walking pads or <a href="/under-desk-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>under-desk treadmills</a>. Prices are the
             ones Amazon showed that day and change often, so check the live price before you buy.
           </p>
           <p>
@@ -172,8 +172,8 @@ export default {
           <p>
             <strong>Where they agree.</strong> Every source says silicone, unplugged, under the belt
             rather than on top of it, a small amount, then a few minutes at low speed to spread it. Every
-            source also warns that too much oil causes problems: UREVO’s manuals say it makes the belt
-            slip, and WalkingPad says excess oil can leak onto the floor or reach electronic parts.
+            source also warns that too much oil causes problems: UREVO’s manuals say it makes the <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium" data-autolink>belt
+            slip</a>, and WalkingPad says excess oil can leak onto the floor or reach electronic parts.
           </p>
           <p>
             <strong>Where they disagree.</strong> The amount differs by an order of magnitude: UREVO’s
@@ -419,7 +419,7 @@ export default {
             brand name in a listing title does not mean the maker supplies or endorses it.
           </p>
           <p>
-            Spot On’s listing names the treadmill brands it says it suits, including LifeSpan, which
+            Spot On’s listing names the <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium" data-autolink>treadmill brands</a> it says it suits, including LifeSpan, which
             makes under-desk treadmills, as well as NordicTrack, Sole, ProForm, Horizon and others. IMPRESA’s listing, which we did not pick, names NordicTrack and Schwinn. Of our picks, Godora, IDMIDM, SEKODAY, Cunyuer and Herdear name walking pads or desk treadmills in general instead, which is as specific as they get.
           </p>
           <p>

@@ -99,7 +99,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Sources: model, TM code, year and folding or non-folding from Johnson&rsquo;s parts site; weight limits from
+            Sources: model, TM code, year and <a href="/folding-vs-non-folding-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>folding or non-folding</a> from Johnson&rsquo;s parts site; weight limits from
             the warranty or safety pages of each model&rsquo;s Johnson owner&rsquo;s guide or manual (the LS10.0T and
             LS13.0T 2010 guide, Rev. 1.2; the LS10.0T, LS13.0T and LS15.0T 2012 manual, Rev. 1.4; the LS8.0T 2010
             manual, Rev. 1.2; the LS8.0T-C2 manual, Rev. 1.5, &copy; 2013; the LS9.9T and LS12.9T guide, Rev. 1.3; the
@@ -204,7 +204,7 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The T1xLS</h3>
           <p>
-            The T1xLS is the exception. Its 49-page owner&rsquo;s manual is &copy; 2012 Matrix Fitness, Johnson&rsquo;s
+            The T1xLS is the exception. Its 49-page owner&rsquo;s manual is &copy; 2012 <a href="/matrix-fitness/" class="text-[#0F62FE] font-medium" data-autolink>Matrix Fitness</a>, Johnson&rsquo;s
             commercial brand, and its product specification page prints 84.6 inches long, 34 inches wide and 52 inches
             high, 346 lb (440 lb shipping), a 60 by 20-inch running area, a 7.5-inch deck step height and a 350 lb user
             limit, with a NEMA 5-20R 120-volt receptacle on a dedicated 20-amp circuit. It has no folding section in its
@@ -258,7 +258,7 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Carton size</h3>
           <p>
-            Not stated for any folding model. The T1xLS manual gives a 440 lb shipping weight but no carton size.
+            Not stated for any folding model. The T1xLS manual gives a 440 lb <a href="/how-much-does-a-treadmill-weigh/" class="text-[#0F62FE] font-medium" data-autolink>shipping weight</a> but no carton size.
           </p>`,
     },
     {
@@ -280,7 +280,7 @@ export default {
           <p>
             The rear zone is the one people skimp on, and it is the one that matters most: Johnson describes it as a
             clear exit path, to be kept free of any obstruction. Its general guide also says the treadmill should not
-            stand in a garage, on a covered patio, near water or outdoors, and should not block any vent or air
+            stand in a garage, on a <a href="/outdoor-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>covered patio</a>, near water or outdoors, and should not block any vent or air
             opening, and the 2012 manuals add that children under 13 and pets should never be within 10 feet of the
             machine.
           </p>
@@ -337,7 +337,7 @@ export default {
             lock to release it, grasp the handlebars and move the treadmill slowly. At the new spot, push down on the
             bottom levers to lock both rear wheels; the guide says both must be locked before use.</li>
             <li><strong>Non-folding (LSPRO2).</strong> The LSPRO Treadmill Guide describes only the folding method. Johnson&rsquo;s
-            general Treadmill Guide, for non-folding treadmills, says to grasp the rear frame, tilt the treadmill up and
+            general Treadmill Guide, for <a href="/best-non-folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>non-folding treadmills</a>, says to grasp the rear frame, tilt the treadmill up and
             roll it.</li>
           </ol>
           <p>
@@ -362,7 +362,7 @@ export default {
             circuit. The 2010 LS8.0T and LS10.0T/LS13.0T documents ask for a minimum 15-amp circuit; the 2012
             LS10.0T/LS13.0T/LS15.0T manual, the LS8.0T-C2 manual and the LSPRO guide ask for 20 amps; the LS16.9T
             recommends a dedicated 20-amp circuit; and the T1xLS needs a 20-amp NEMA 5-20R receptacle. Johnson&rsquo;s
-            guide also says not to plug the machine into a power strip, surge protector or extension cord, so the
+            guide also says not to plug the machine into a power strip, <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium" data-autolink>surge protector</a> or extension cord, so the
             outlet has to be within reach of the treadmill&rsquo;s own cord, ideally at the front where the one-foot
             clearance is meant for it.
           </p>`,

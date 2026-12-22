@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Reference',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-07',
-  modified: '2026-12-10',
+  modified: '2026-12-22',
   socialProof: '1.1k',
   h1: ['Treadmill Speed Chart km/h:', 'Pace per km, mph and Race Times'],
   standfirst:

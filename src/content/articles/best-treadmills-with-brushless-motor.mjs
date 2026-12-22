@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '1.0k',
   h1: ['Best Treadmills With Brushless Motors', 'What the Label Buys, and the Picks Worth It'],
   standfirst:

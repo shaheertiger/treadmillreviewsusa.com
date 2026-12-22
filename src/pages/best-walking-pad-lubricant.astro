@@ -13,9 +13,9 @@ const PRODUCTS = [
     brand: "Godora",
     category: "100% Silicone With a Stated Viscosity and Long Tube",
     badge: "Best Overall",
-    amazonUrl: "https://www.amazon.com/s?k=Godora%20Treadmill%20Lubricant%20for%20Belt%2C%20100%25%20Silicone%20Oil%2C%204%20oz+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B08SBTYKS8?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41eiaxYAkRL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $8.98 (Amazon, 22 Dec 2026)",
     priceBounds: {"low":8.98,"high":8.98},
@@ -39,9 +39,9 @@ const PRODUCTS = [
     brand: "IDMIDM",
     category: "Cheapest 100% Silicone Bottle",
     badge: "Best Budget",
-    amazonUrl: "https://www.amazon.com/s?k=IDMIDM%20Treadmill%20Lubricant%20for%20Belt%2C%20100%25%20Silicone%20Oil%2C%204%20fl%20oz+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0G331CBH3?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41wVwk+4a7L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $6.98 (Amazon, 22 Dec 2026)",
     priceBounds: {"low":6.98,"high":6.98},
@@ -65,9 +65,9 @@ const PRODUCTS = [
     brand: "SEKODAY",
     category: "Most Complete Small Kit",
     badge: "Best Kit for Small Pads",
-    amazonUrl: "https://www.amazon.com/s?k=SEKODAY%20Treadmill%20Belt%20Lubricant%2C%20Premium%20Silicone%20Treadmill%20Oil%2C%204.2%20oz+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B093FXMJ53?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41acoh7ONXL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $8.79 (Amazon, 22 Dec 2026)",
     priceBounds: {"low":8.79,"high":8.79},
@@ -91,9 +91,9 @@ const PRODUCTS = [
     brand: "Action",
     category: "Longest Applicator Tube",
     badge: "Longest Tube",
-    amazonUrl: "https://www.amazon.com/s?k=Action%20Fitness%20100%25%20Silicone%20Treadmill%20Lubricant%20-%204oz%20Bottle+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BKN2FC7B?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/411V7hTgMSL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $9.99 (Amazon, 22 Dec 2026)",
     priceBounds: {"low":9.99,"high":9.99},
@@ -117,9 +117,9 @@ const PRODUCTS = [
     brand: "Spot",
     category: "Made in the USA, Names Under-Desk Brands",
     badge: "Made in USA",
-    amazonUrl: "https://www.amazon.com/s?k=Spot%20On%20Premium%20Treadmill%20Belt%20Lubricant%2C%20100%25%20Pure%20Silicone+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0153WN84E?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31SZwlDugBL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $9.95 (Amazon, 22 Dec 2026)",
     priceBounds: {"low":9.95,"high":9.95},
@@ -143,9 +143,9 @@ const PRODUCTS = [
     brand: "Cunyuer",
     category: "Three Small Bottles",
     badge: "Smallest Bottles",
-    amazonUrl: "https://www.amazon.com/s?k=Cunyuer%203%20x%2030ml%20Silicone%20Treadmill%20Belt%20Lubricant+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0F43L2GXL?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/31V4VxcPuSL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $7.99 (Amazon, 22 Dec 2026)",
     priceBounds: {"low":7.99,"high":7.99},
@@ -169,9 +169,9 @@ const PRODUCTS = [
     brand: "Herdear",
     category: "Large Kit With a Measuring Syringe",
     badge: "Best for Measuring",
-    amazonUrl: "https://www.amazon.com/s?k=Herdear%20700ml%20Treadmill%20Lubricant%20for%20Belt%20with%20Syringe%20Adapter%20and%202%20Tubes+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HN4YYGJL?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41vV515jpUL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $23.99 (Amazon, 22 Dec 2026)",
     priceBounds: {"low":23.99,"high":23.99},
@@ -363,6 +363,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         Some links on this page are affiliate links: we may earn a commission at no cost to you. <a href="/editorial-standards/">How we review.</a>
       </p>
 
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#godora-4oz"><img src="https://m.media-amazon.com/images/I/41eiaxYAkRL._SL500_.jpg" alt="Godora Treadmill Lubricant for Belt, 100% Silicone Oil, 4 oz" width="500" height="500" decoding="async" /></a>
+          <a href="#idmidm-4oz"><img src="https://m.media-amazon.com/images/I/41wVwk+4a7L._SL500_.jpg" alt="IDMIDM Treadmill Lubricant for Belt, 100% Silicone Oil, 4 fl oz" width="500" height="500" decoding="async" /></a>
+          <a href="#sekoday-4-2oz"><img src="https://m.media-amazon.com/images/I/41acoh7ONXL._SL500_.jpg" alt="SEKODAY Treadmill Belt Lubricant, Premium Silicone Treadmill Oil, 4.2 oz" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>Godora Treadmill Lubricant for Belt, 100% Silicone Oil, 4 oz · IDMIDM Treadmill Lubricant for Belt, 100% Silicone Oil, 4 fl oz · SEKODAY Treadmill Belt Lubricant, Premium Silicone Treadmill Oil, 4.2 oz</figcaption>
+      </figure>
+
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">
           The best walking pad lubricant is a plain 100% silicone treadmill oil in a small squeeze
@@ -440,7 +449,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <ul>
             <li><strong>Type:</strong> 100% silicone, non-petroleum. WalkingPad’s own guide says to avoid
             WD-40, vegetable oil and general-purpose silicone sprays.</li>
-            <li><strong>Amount:</strong> UREVO’s Strol 2E and SpaceWalk E1L manuals say 5 to 10 ml per
+            <li><strong>Amount:</strong> <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a>’s Strol 2E and SpaceWalk E1L manuals say 5 to 10 ml per
             application and warn that too much makes the belt slip. WalkingPad’s guide says 1 to 2
             drops.</li>
             <li><strong>Interval:</strong> both UREVO manuals recommend lubricating every 125 miles;
@@ -466,7 +475,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             Each pick below is a silicone lubricant that was in stock on Amazon on 22 December 2026, from
             a named brand, with a listing that says what is in the bottle and what applicator comes with
             it. We chose them for walking pads specifically: small volumes, long or precise applicators,
-            and, where possible, listings that name walking pads or under-desk treadmills. Prices are the
+            and, where possible, listings that name walking pads or <a href="/under-desk-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>under-desk treadmills</a>. Prices are the
             ones Amazon showed that day and change often, so check the live price before you buy.
           </p>
           <p>
@@ -609,8 +618,8 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <p>
             <strong>Where they agree.</strong> Every source says silicone, unplugged, under the belt
             rather than on top of it, a small amount, then a few minutes at low speed to spread it. Every
-            source also warns that too much oil causes problems: UREVO’s manuals say it makes the belt
-            slip, and WalkingPad says excess oil can leak onto the floor or reach electronic parts.
+            source also warns that too much oil causes problems: UREVO’s manuals say it makes the <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium" data-autolink>belt
+            slip</a>, and WalkingPad says excess oil can leak onto the floor or reach electronic parts.
           </p>
           <p>
             <strong>Where they disagree.</strong> The amount differs by an order of magnitude: UREVO’s
@@ -840,7 +849,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             brand name in a listing title does not mean the maker supplies or endorses it.
           </p>
           <p>
-            Spot On’s listing names the treadmill brands it says it suits, including LifeSpan, which
+            Spot On’s listing names the <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium" data-autolink>treadmill brands</a> it says it suits, including LifeSpan, which
             makes under-desk treadmills, as well as NordicTrack, Sole, ProForm, Horizon and others. IMPRESA’s listing, which we did not pick, names NordicTrack and Schwinn. Of our picks, Godora, IDMIDM, SEKODAY, Cunyuer and Herdear name walking pads or desk treadmills in general instead, which is as specific as they get.
           </p>
           <p>

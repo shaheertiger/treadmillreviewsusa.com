@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '1.1k',
   h1: ['How to Clean', 'a Walking Pad'],
   standfirst:

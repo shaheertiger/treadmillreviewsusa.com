@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-19',
-  modified: '2026-12-20',
+  modified: '2026-12-22',
   h1: ['Trisomy Walking Pad Review:', '12% and 15% Incline Pads'],
   standfirst:
     'Trisomy sells at least eight walking pads on Amazon, from $95.99 to $195.99 on 19 December 2026. The one to buy for incline is the $195.99 15% auto-incline pad with a handle bar: 12 powered levels, a 450 lb rating, 6 mph with the bar up and a stated two-year warranty. For a cheap 12% pad, the $109.99 model with a six-height handlebar is the best-described Trisomy.',

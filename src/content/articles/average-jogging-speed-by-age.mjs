@@ -264,7 +264,7 @@ export default {
           <p>
             The 2024 Adult Compendium of Physical Activities (Herrmann and colleagues, <em>Journal of
             Sport and Health Science</em>, 2024), which lists the energy cost of activities for
-            adults aged 19 to 59, gives "jogging, general, self-selected pace" a value of 7.5 METs.
+            adults aged 19 to 59, gives "jogging, general, self-selected pace" a value of 7.5 <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>METs</a>.
             Its running entries include 6.5 METs at 4 to 4.2 mph (13 minutes per mile), 8.5 METs at
             5.0 to 5.2 mph (12 minutes per mile) and 9.3 METs at 6 to 6.3 mph (10 minutes per
             mile). The CDC classes anything at 6.0 METs or more as vigorous, so by that measure even
@@ -277,8 +277,8 @@ export default {
       id: 'pace-table',
       heading: 'Treadmill Jogging Pace Table: mph, Minutes per Mile and 5K Time',
       html: `          <p>
-            Treadmills in the US show speed in miles per hour, while race results and running
-            watches usually show pace in minutes per mile or per kilometre. The conversion is plain
+            Treadmills in the US show speed in miles per hour, while race results and <a href="/best-running-watches-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>running
+            watches</a> usually show pace in minutes per mile or per kilometre. The conversion is plain
             arithmetic: 60 divided by the speed in mph gives minutes per mile. The table covers the
             range that the research above suggests most joggers use, from the walk-run switch to a
             brisk recreational race pace.
@@ -346,7 +346,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">A 15-minute treadmill test</h3>
           <ol>
             <li><strong>Warm up for 5 minutes</strong> walking at a brisk pace, roughly 3 to 3.5
-            mph, at 0 or 1% incline.</li>
+            mph, at 0 or <a href="/treadmill-vs-running-outside/" class="text-[#0F62FE] font-medium" data-autolink>1% incline</a>.</li>
             <li><strong>Start jogging at 4.0 mph</strong>, or at the speed where walking starts to
             feel awkward. That is near the walk-run transition for most adults.</li>
             <li><strong>Every minute, add 0.2 mph.</strong> At each step, say a sentence out loud

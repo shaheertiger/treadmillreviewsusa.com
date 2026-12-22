@@ -18,9 +18,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-21',
-  modified: '2026-12-21',
+  modified: '2026-12-22',
   socialProof: '0.9k',
   h1: ['Landice L7', 'vs L8'],
   standfirst:

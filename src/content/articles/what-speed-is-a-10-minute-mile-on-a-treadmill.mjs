@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-11-21',
-  modified: '2026-12-10',
+  modified: '2026-12-22',
   socialProof: '1.0k',
   h1: ['What Speed Is a 10-Minute Mile', 'On a Treadmill?'],
   standfirst:

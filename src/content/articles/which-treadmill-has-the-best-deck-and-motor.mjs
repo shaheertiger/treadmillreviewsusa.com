@@ -47,11 +47,11 @@ export default {
             cover.</strong>
           </p>
           <ul>
-            <li><strong>Best overall:</strong> Landice L8, 4 HP continuous duty, 22 x 63 in., 1 in. reversible deck, lifetime parts (landice.com, $8,129 sale price shown on 22 Dec 2026).</li>
+            <li><strong>Best overall:</strong> <a href="/landice-l7-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Landice L8</a>, 4 HP continuous duty, 22 x 63 in., 1 in. reversible deck, lifetime parts (landice.com, $8,129 sale price shown on 22 Dec 2026).</li>
             <li><strong>Biggest rollers:</strong> TRUE Performance 1000, 3-inch rollers and 25 years on the motor ($5,199 to $6,199 at TRUE).</li>
             <li><strong>Best on Amazon under $2,500:</strong> Spirit XT385, 3.5 HP, 1-inch deck, lifetime motor and deck, ten years on parts.</li>
-            <li><strong>Most motor on Amazon here:</strong> Sole F89, 3.75 HP with a 2.75-inch front roller, $2,799.99.</li>
-            <li><strong>Best under $2,000:</strong> Horizon 7.8 AT, tapered 60/46 mm rollers, five years on parts and two of labour.</li>
+            <li><strong>Most motor on Amazon here:</strong> <a href="/sole-f89-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F89</a>, 3.75 HP with a 2.75-inch front roller, $2,799.99.</li>
+            <li><strong>Best under $2,000:</strong> <a href="/horizon-7-8-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.8 AT</a>, tapered 60/46 mm rollers, five years on parts and two of labour.</li>
           </ul>
           <p>
             What &ldquo;best&rdquo; means here: a motor rating the maker calls continuous, not peak, with a lifetime
@@ -116,7 +116,7 @@ export default {
           <p>
             <strong>Continuous versus peak horsepower.</strong> A continuous rating is the power a motor can deliver
             for a sustained session; a peak figure is what it reaches briefly. Many listings give a bare
-            &ldquo;HP&rdquo; with no label, and of the six makers here only Landice uses the words
+            &ldquo;HP&rdquo; with no label, and of the six makers here only <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Landice</a> uses the words
             &ldquo;continuous duty&rdquo; on its product page, with a footnote that the figure was measured in a
             laboratory and that real output is limited by a home electrical supply. Sole, Spirit, TRUE and 3G Cardio
             give a number with no rating type; Horizon gives none for the 7.8 AT. That does not mean their figures
@@ -175,7 +175,7 @@ export default {
           </table></div>
           <p>
             Sources, all read 22 December 2026: Landice&rsquo;s L8 page; TRUE&rsquo;s Performance 1000 page on its
-            home store; Spirit&rsquo;s XT385 and XT685 pages; Sole&rsquo;s F80 and F89 pages; Horizon&rsquo;s 7.8 AT
+            home store; Spirit&rsquo;s XT385 and <a href="/spirit-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>XT685</a> pages; Sole&rsquo;s F80 and F89 pages; Horizon&rsquo;s 7.8 AT
             page; 3G Cardio&rsquo;s Pro Runner X page; and the Amazon listings for the XT385, F80, F89, Pro Runner X
             and Commercial 2450. NordicTrack&rsquo;s site does not load for us, so its figures come from our own
             dated review of the Commercial 2450 (see why it is not carded below).
@@ -283,7 +283,7 @@ export default {
             its cushioning absorbs, so the names in the table are marketing labels rather than comparable specs. The
             measurable parts of a deck are its size, its thickness, its rollers and its warranty, and those are what
             this ranking uses. If cushioning is your main concern, our guide to the
-            best cushioned treadmills covers that separately.
+            best <a href="/best-cushioned-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>cushioned treadmills</a> covers that separately.
           </p>
           <p>
             <strong>Running area.</strong> All six picks except the Sole F80 (20 by 60 inches) and TRUE (21 by 60)

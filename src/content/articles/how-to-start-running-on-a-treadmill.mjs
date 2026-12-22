@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-10-18',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '1.2k',
   h1: ['How to Start Running', 'on a Treadmill'],
   standfirst:
