@@ -14,16 +14,22 @@ Built 2026-12-22 by `node scripts/perf-report.mjs` from 205 export(s) in `resear
 
 The daily run writes these six. Each engine's picks come from the page types that engine rewards (its own visitors per page; for Bing also its click-through rate). If a pick turns out to be covered by an existing page, mark it skipped and take the next item in that engine's ranking.
 
-**Bing (also Yahoo, MSN, Copilot)** (212 visitors, 2026-12-15 to 2026-12-22; top types: health/fitness question 3.27x, roundup: treadmills & pads 2.05x, guide/question 1.84x, fix 1.62x)
+**Bing (also Yahoo, MSN, Copilot)** (Vercel 15–21 Dec: Bing 311, Yahoo 130)
 
-- **PICK** `best-walking-pads-with-decline`: roundup: treadmills & pads (roundup-queue.md)
-- **PICK** `tempo-treadmill-troubleshooting`: fix (queue.md)
-- **PICK** `lifesmart-60ts-proflex-treadmill`: model review (queue.md)
+- **PICK** `average-jogging-speed-by-age` → parent /what-speed-should-i-walk-on-a-treadmill/ — "average jogging by age treadmill" (2 clicks)
+- **PICK** `livestrong-treadmill-dimensions` → parent /livestrong-treadmill/ (top Bing parent, 6,346 impressions) — "livestrong treadmill 10 dimensions when apart" (1 click), "livestrong treadmill 10 dimensions"
+- **PICK** `which-treadmill-has-the-best-deck-and-motor` → parent /treadmill-horsepower-guide/ (frozen) — "which treadmill has the best deck and motor?" (2 clicks)
 
-**DuckDuckGo** (465 visitors, 2026-12-15 to 2026-12-22; top types: roundup: treadmills & pads 1.88x, fix 1.58x, guide/question 1.47x, maintenance/how-to 0.99x)
+**DuckDuckGo** (607 visitors, 15–21 Dec)
 
-- **PICK** `best-2-5-hp-treadmills`: roundup: treadmills & pads (roundup-queue.md)
-- **PICK** `how-much-does-a-famistar-treadmill-cost`: cost/price (queue.md)
+- **PICK** `walking-pad-brands-compared` → parent /best-walking-pads/ (27 DDG) — "compare brands of walking pads"
+- **PICK** `best-walking-pad-lubricant` → parent /how-to-lubricate-a-walking-pad/ (12 DDG, rising) — "how to apply lubricant to a walk pad" (1 click), "waik pad for lubrificant"
+- **PICK** `ciihi-treadmills` → parent /best-incline-treadmills/ (frozen; 9 DDG) — "CIIHI treadmill" (roundup-queue fallback)
+
+**Skipped:** Bing parents' open queries already covered by yesterday's and earlier pages (Yesoul T5, LIVESTRONG maker, GymProLuxe legit/where made, ProForm reset/display/stops, NordicTrack without iFIT models); "horizon ct7.1 belt will not start" (/horizon-treadmill-troubleshooting/ belt sections); "long dog treadmill" (/best-dog-treadmills-for-large-dogs/); "does reebok make treadmills anymore" (/reebok-treadmills/); "gymkit treadmills" (/what-is-apple-gymkit/); static-shock and subscription variants (existing pages); LifeSmart 60TS (no source).
+
+**CTR fix:** /treadmill-weight-capacity-guide/ (202 Bing impressions, position 3.0, 0 clicks).
+**Expand:** /nordictrack-vs-proform/ (rising 0 → 5).
 
 ### Queue order (for reference)
 
