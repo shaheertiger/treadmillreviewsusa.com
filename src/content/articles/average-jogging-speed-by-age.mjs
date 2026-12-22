@@ -108,15 +108,15 @@ export default {
           <p>
             <strong>What the table shows.</strong> The decline is gentle through the forties and
             steeper after the mid-fifties. Between the 18-to-23 group and the 50-to-54 group, the
-            average woman slowed by about 0.4 mph and the average man by about 0.7 mph. Over the
-            next ten years or so it is roughly another 0.4 to 0.8 mph. At every age the men's
+            average woman slowed by about 0.4 mph and the average man by about 0.7 mph. From
+            50 to 54 to 60 to 64 it fell by about another 0.4 mph for both sexes. At every age the men's
             average was faster, by about 0.7 to 1.2 mph.
           </p>
           <p>
             <strong>What it does not show.</strong> These are averages of very different people.
             The standard deviation in every group was more than a minute per kilometre, which is
-            close to two minutes per mile either side of the average. In plain terms, a large
-            share of 60-year-olds in the race ran faster than a large share of 30-year-olds. The
+            roughly 1.7 to 2.1 minutes per mile. In plain terms, the age groups overlap heavily:
+            plenty of older runners finished ahead of plenty of younger ones. The
             table describes a crowd, not you.
           </p>
           <p>
@@ -435,7 +435,7 @@ export default {
             group notice a difference first, so keep easy days genuinely easy.
           </p>
           <p>
-            <strong>55 to 64.</strong> The averages fall faster here: in Oslo, about 0.3 to 0.4 mph
+            <strong>55 to 64.</strong> The averages fall faster here: in Oslo, about 0.4 mph
             between the 50-to-54 and 60-to-64 groups. A returning runner should expect to jog
             slower than they did decades ago and should build up gradually. The 2010 walk-run
             study is a good reminder that the same speed is relatively harder work in this age
@@ -576,7 +576,7 @@ export default {
     },
     {
       title: 'Using an old personal best as a target',
-      body: 'A pace you held at 30 is not a fair target at 60. In the Oslo data, average 10K race pace was about 1 mph slower at 60 to 64 than at 18 to 23 for both men and women. Build from where you are today and measure progress against your own last test.',
+      body: 'A pace you held at 30 is not a fair target at 60. In the Oslo data, average 10K race pace was about 0.8 mph (women) to 1.1 mph (men) slower at 60 to 64 than at 18 to 23. Build from where you are today and measure progress against your own last test.',
     },
     {
       title: 'Skipping the doctor check when starting late',
