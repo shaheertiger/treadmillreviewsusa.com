@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-10-18',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '1.2k',
   h1: ['How to Start Running', 'on a Treadmill'],
   standfirst:
@@ -53,7 +53,7 @@ export default {
             are that running time is built before speed, and that your heart and lungs adapt faster
             than your bones and tendons. Feeling able to do more is not, on its own, a reason to do
             more.
-          </p>`,
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>`,
     },
     {
       id: 'doctor-first',

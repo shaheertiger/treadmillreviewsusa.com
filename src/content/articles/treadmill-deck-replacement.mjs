@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Maintenance',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-10-08',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '1.6k',
   h1: ['Treadmill Deck Replacement:', 'Worn Decks, Flipping and What It Costs'],
   standfirst:
@@ -49,7 +49,7 @@ export default {
             what the deck is and how to tell it has worn, and the rest of the page walks through
             the flip, the replacement, the cost and the decision about whether the machine is worth
             it.
-          </p>`,
+           If you are choosing on build quality alone, our guide to <a href="/which-treadmill-has-the-best-deck-and-motor/" class="text-[#0F62FE] font-medium">which treadmill has the best deck and motor</a> compares continuous motor ratings, roller sizes, deck thickness and motor warranties across nine home treadmills.</p>`,
     },
     {
       id: 'what-the-deck-is',

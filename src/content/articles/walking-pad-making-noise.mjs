@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-11-27',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '1.1k',
   h1: ['Walking Pad Making Noise?', 'Squeak, Click and Hum Fixes'],
   standfirst:
@@ -79,7 +79,7 @@ export default {
             No <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> is silent, so before chasing a noise it helps to know what you are comparing against. A pad that
             is working properly makes three kinds of sound, and all three are steady and predictable: they rise and fall with
             speed and with your footsteps, and they do not change from one week to the next.
-          </p>
+           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing.</p>
           <ul>
             <li><strong>A motor note.</strong> A smooth whirr or soft hum from the front of the pad that climbs in pitch as the
             speed goes up. It should be the same every time you use the pad at the same speed.</li>

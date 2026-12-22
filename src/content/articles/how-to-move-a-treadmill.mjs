@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Ownership',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '2.1k',
   h1: ['How to Move', 'a Treadmill'],
   standfirst:
@@ -53,7 +53,7 @@ export default {
             exact model, and it is worth looking up before you decide how many people you need. If
             you no longer have the manual, the model number is usually on a sticker near the front
             of the frame or under the motor hood, and most manufacturers keep manuals online.
-          </p>`,
+           For the size of every model, folded and taken apart, see our guide to <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a>.</p>`,
     },
     {
       id: 'measure-the-route',

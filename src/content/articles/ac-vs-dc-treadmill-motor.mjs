@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '1.6k',
   h1: ['AC vs DC', 'Treadmill Motor'],
   standfirst:
@@ -49,7 +49,7 @@ export default {
             and how heavy the users are. A well-specified DC motor with headroom will outlast a
             marginal one by years, and that difference is much larger than anything the AC or DC
             label tells you on a home machine.
-          </p>`,
+           If you are choosing on build quality alone, our guide to <a href="/which-treadmill-has-the-best-deck-and-motor/" class="text-[#0F62FE] font-medium">which treadmill has the best deck and motor</a> compares continuous motor ratings, roller sizes, deck thickness and motor warranties across nine home treadmills.</p>`,
     },
     {
       id: 'how-dc-works',

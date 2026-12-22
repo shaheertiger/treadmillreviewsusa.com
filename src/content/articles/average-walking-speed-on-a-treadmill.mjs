@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '1.1k',
   h1: ['Average Walking Speed', 'on a Treadmill'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             slightly different questions. The table below sets four well-known sources side by
             side, converted from metres per second (the unit gait researchers use) into mph and
             km/h.
-          </p>
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

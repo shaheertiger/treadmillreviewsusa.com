@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-07',
-  modified: '2026-12-16',
+  modified: '2026-12-22',
   socialProof: '1.1k',
   h1: ['Should You Run at 1% Incline', 'on a Treadmill?'],
   standfirst:
@@ -69,7 +69,7 @@ export default {
       html: `          <p>
             The answer depends on how your console counts incline. There are four common systems,
             and the display tells you which one you have.
-          </p>
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>
           <p>
             <strong>Percent display in 0.5% steps.</strong> This is the most common layout on
             powered-incline home and gym treadmills. The display reads 0.0, 0.5, 1.0, 1.5 and so

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Reference',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-07',
-  modified: '2026-12-10',
+  modified: '2026-12-22',
   socialProof: '1.1k',
   h1: ['Treadmill Speed Chart km/h:', 'Pace per km, mph and Race Times'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             is what the same belt speed would read on a machine set to imperial units. Rows run
             in 0.5 km/h steps, which is the step most metric training plans use; your console will
             usually adjust in 0.1 km/h steps between them. If a ProForm seems to stop short of its top speed, our guide to a <a href="/proform-treadmill-wont-speed-up/" class="text-[#0F62FE] font-medium">ProForm treadmill that won’t speed up</a> explains how a console set to km/h can look like a fault.
-          </p>
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[460px] w-full text-sm border-collapse">
             <thead>
               <tr><th class="${th}">km/h</th><th class="${th}">Min / km</th><th class="${th}">Min / mile</th><th class="${th}">mph</th></tr>

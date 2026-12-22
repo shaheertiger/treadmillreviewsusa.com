@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-20',
-  modified: '2026-12-21',
+  modified: '2026-12-22',
   socialProof: '1.1k',
   h1: ['Senior Treadmills', 'With Rails'],
   standfirst:
@@ -66,7 +66,7 @@ export default {
             which is lowest to the floor, which adds a front bar, which gives the most places to hold, which carries the
             most weight, which is cheapest, and which is the most complete treadmill with long rails. Every price is the
             one Amazon showed on Sunday 20 December 2026.
-           If floor space is tight, our guide to the <a href="/best-small-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best small treadmills for seniors</a> compares six compact machines with handrails, from a 46.8 by 22.6-inch rail walker to a full treadmill that folds flat to 7.7 inches. For everything its listing states and leaves out, from the 0.3 mph start to the missing step-up figure, see our <a href="/exerpeutic-senior-fitness-treadmill/" class="text-[#0F62FE] font-medium">Exerpeutic Senior Fitness Treadmill review</a>.</p>
+           If floor space is tight, our guide to the <a href="/best-small-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best small treadmills for seniors</a> compares six compact machines with handrails, from a 46.8 by 22.6-inch rail walker to a full treadmill that folds flat to 7.7 inches. For everything its listing states and leaves out, from the 0.3 mph start to the missing step-up figure, see our <a href="/exerpeutic-senior-fitness-treadmill/" class="text-[#0F62FE] font-medium">Exerpeutic Senior Fitness Treadmill review</a>. Amazon brand CIIHI sells 15% and 18% auto-incline treadmills from $199.99, a 450 lb model and a senior walker with front and side rails; our <a href="/ciihi-treadmills/" class="text-[#0F62FE] font-medium">CIIHI treadmill reviews</a> check each listing's specs and warranty.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
             <thead>
               <tr>

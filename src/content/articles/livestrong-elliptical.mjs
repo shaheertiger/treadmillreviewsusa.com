@@ -18,9 +18,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-17',
-  modified: '2026-12-17',
+  modified: '2026-12-22',
   socialProof: '1.6k',
   h1: ['LIVESTRONG Elliptical:', 'The LS13.0E, Every Model, Parts and Status'],
   standfirst:
@@ -94,7 +94,7 @@ export default {
             ones say "© 2010 Johnson Health Tech" and "© 2012 Johnson Health Tech". Johnson took
             the LIVESTRONG licence for fitness equipment in 2009, and the first products were
             treadmills, ellipticals and an indoor cycle.
-          </p>
+           For the size of every model, folded and taken apart, see our guide to <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a>.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Where they were sold</h3>
           <p>
             The US Consumer Product Safety Commission's 2010 recall notice, as reproduced by the

@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmill Lubricant',
   kicker: 'Maintenance',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-09-08',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '5.7k',
   h1: ['Best Treadmill', 'Lubricant'],
   standfirst:
@@ -42,7 +42,7 @@ export default {
             the two do not coexist, and the result is a contaminated surface that has to be
             replaced rather than cleaned. Some are genuinely maintenance-free for their life; some
             take a proprietary wax stick or paraffin-based product. If you would rather choose a machine with less upkeep from the start, see our pick of the <a href="/best-low-maintenance-treadmills/" class="text-[#0F62FE] font-medium">best low-maintenance treadmills</a>.
-          </p>
+           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing.</p>
           <p>
             <strong>Self-lubricating decks</strong> use an impregnated low-friction layer, and the
             manufacturer will usually say plainly that no lubrication is required.

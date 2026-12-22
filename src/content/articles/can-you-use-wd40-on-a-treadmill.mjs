@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Can You Use WD-40 on a Treadmill?',
   kicker: 'Maintenance',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-09-08',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '7.3k',
   h1: ['Can You Use WD-40', 'on a Treadmill?'],
   standfirst:
@@ -46,7 +46,7 @@ export default {
             something noisy is that the noise stops, and people reasonably conclude it lubricated.
             What it did was dissolve the deposit causing the noise. Days later the noise returns,
             usually worse.
-          </p>`,
+           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a> and WalkingPad manuals say about amount and timing.</p>`,
     },
     {
       id: 'what-it-does-to-deck',

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-10-13',
-  modified: '2026-12-19',
+  modified: '2026-12-22',
   socialProof: '2.3k',
   h1: ['Best Walking Pads', 'for Heavy People'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             why one card has no capacity at all: on that product, the sources disagreed.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-          </p>`,
+           If you are still choosing between makers, our <a href="/walking-pad-brands-compared/" class="text-[#0F62FE] font-medium">walking pad brands compared</a> guide lines up 11 brands, from UREVO and WalkingPad to Trisomy and MERACH, on Amazon price, incline, weight limit and warranty.</p>`,
     },
     {
       id: 'how-we-chose',

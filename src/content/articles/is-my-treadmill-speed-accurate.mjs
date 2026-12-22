@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-10-06',
-  modified: '2026-12-11',
+  modified: '2026-12-22',
   socialProof: '1.9k',
   h1: ['Is My Treadmill', 'Speed Accurate?'],
   standfirst:
@@ -50,7 +50,7 @@ export default {
             is 3% off, the distance is 3% off as well. And if your watch disagrees with the
             treadmill, both of them are estimating — the treadmill is not automatically the one
             that is right.
-          </p>`,
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>`,
     },
     {
       id: 'how-speed-is-measured',

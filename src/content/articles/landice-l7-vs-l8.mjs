@@ -18,9 +18,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-21',
-  modified: '2026-12-21',
+  modified: '2026-12-22',
   socialProof: '0.9k',
   h1: ['Landice L7', 'vs L8'],
   standfirst:
@@ -127,7 +127,7 @@ export default {
       html: `          <p>
             Every figure below is from the "L7 Specifications" and "L8 Specifications" lists on Landice’s product pages,
             read on 21 December 2026, unless the row says otherwise. Read down the last column: most rows say "same".
-          </p>
+           If you are choosing on build quality alone, our guide to <a href="/which-treadmill-has-the-best-deck-and-motor/" class="text-[#0F62FE] font-medium">which treadmill has the best deck and motor</a> compares continuous motor ratings, roller sizes, deck thickness and motor warranties across nine home treadmills.</p>
           ${table(['Specification', 'Landice L7', 'Landice L8', 'Difference'], [
             row(['Running area', '20 x 58 in.', '22 x 63 in.', 'L8: 2 in. wider, 5 in. longer']),
             row(['Maximum user weight', '400 lb', '500 lb', 'L8: +100 lb']),

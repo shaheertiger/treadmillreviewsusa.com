@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-01',
-  modified: '2026-12-20',
+  modified: '2026-12-22',
   h1: ['Toputure Walking Pad Review:', 'Five Models, Checked'],
   standfirst:
     'Toputure sells five walking pads on Amazon US, listed seven times, from $164.99 to $399.99 on 1 December 2026. The $164.99 10% incline pad is the best value: a 3.0 HP brushless motor, 300 lb, 6.2 mph and a stated belt size. The $269.99 model is the one to buy for a powered 15% incline. Every listing that states a warranty says one year.',
@@ -251,7 +251,7 @@ export default {
             accessories, which makes it narrower than most Amazon-first fitness brands. Our <a href="/vitalwalk-walking-pad/" class="text-[#0F62FE] font-medium">Vitalwalk walking pad review</a> covers another Amazon brand selling incline pads.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model. If you are still choosing between makers, our <a href="/walking-pad-brands-compared/" class="text-[#0F62FE] font-medium">walking pad brands compared</a> guide lines up 11 brands, from UREVO and WalkingPad to Trisomy and MERACH, on Amazon price, incline, weight limit and warranty.</p>
           <p>
             We tried the brand’s website, toputure.com, on 1 December 2026. It answered with a “verifying your connection”
             check and a 403 error rather than a page, so we could not read a catalogue, a warranty policy, a manual or a

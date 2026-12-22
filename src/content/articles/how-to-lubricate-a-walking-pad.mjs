@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-10-09',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '1.2k',
   h1: ['How to Lubricate', 'a Walking Pad'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
             maintenance-free deck and should not be lubricated at all. Use only 100% silicone
             lubricant made for treadmills — never WD-40, household oil or general-purpose sprays.
             And unplug at the wall before you touch anything.
-          </p>
+           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing.</p>
           <p>
             If you own a full-size treadmill as well, the general method is in our guide to
             <a href="/treadmill-belt-lubrication/" class="text-[#0F62FE] font-medium">treadmill belt lubrication</a>.

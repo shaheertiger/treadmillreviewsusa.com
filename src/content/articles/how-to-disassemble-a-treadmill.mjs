@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How to Disassemble a Treadmill',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-10-09',
-  modified: '2026-11-28',
+  modified: '2026-12-22',
   socialProof: '2.1k',
   h1: ['How Do You Disassemble', 'a Treadmill?'],
   standfirst:
@@ -48,7 +48,7 @@ export default {
           </p>
           <p>
             Three habits make the difference:
-          </p>
+           For the size of every model, folded and taken apart, see our guide to <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a>.</p>
           <ul>
             <li><strong>Photograph each stage</strong> before you undo it, especially every
             connector.</li>

@@ -21,9 +21,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-11-30',
-  modified: '2026-12-01',
+  modified: '2026-12-22',
   h1: ['KingSmith WalkingPad:', 'Every Model, Price and Which to Buy'],
   standfirst:
     'KingSmith is the company behind WalkingPad, the fold-in-half walking pad. On Cyber Monday, 30 November 2026, its pads and folding treadmills ran from $265 (Z1) to $1,234 (X218) on Amazon, and Amazon undercut WalkingPad’s own store on every model we could match. For most under-desk walkers the Z1 is the one to buy; heavier walkers should look at the 300 lb A1 Pro or the 330 lb R3. Every WalkingPad carries a one-year warranty.',
@@ -231,7 +231,7 @@ export default {
             innovation”, calling WalkingPad “the original” and the “creator of the walking pad category”. Those are the
             company’s own words, not something we can verify, but the fold-in-half pad is clearly the design the rest of
             the market copied.
-          </p>
+           If you are still choosing between makers, our <a href="/walking-pad-brands-compared/" class="text-[#0F62FE] font-medium">walking pad brands compared</a> guide lines up 11 brands, from UREVO and WalkingPad to Trisomy and MERACH, on Amazon price, incline, weight limit and warranty.</p>
           <p>
             You will see the name written several ways in searches: KingSmith, Kingsmith, King Smith. They all mean the
             same company. On Amazon the brand field reads “WALKINGPAD”, not KingSmith, which is why a search for

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Cushioned Treadmills',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-22',
   socialProof: '2.3k',
   h1: ['Best Cushioned Treadmills', 'For Low-Impact Walking and Running'],
   standfirst:
@@ -201,7 +201,7 @@ export default {
             Six machines, each with a cushioning system its manufacturer names and describes. The
             table puts each in one line; the cards below carry the confirmed specifications and the
             caveats.
-          </p>
+           If you are choosing on build quality alone, our guide to <a href="/which-treadmill-has-the-best-deck-and-motor/" class="text-[#0F62FE] font-medium">which treadmill has the best deck and motor</a> compares continuous motor ratings, roller sizes, deck thickness and motor warranties across nine home treadmills.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead><tr>
               <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pick</th>

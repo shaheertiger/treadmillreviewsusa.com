@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-22',
   socialProof: '1.1k',
   h1: ['What Speed Should I Run', 'on a Treadmill?'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             age, fitness, heat and how you slept all move the number by several tenths of a mile
             per hour. Use the column that matches your experience as a starting point, then adjust
             by feel.
-          </p>
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-21",
+  "built": "2026-12-22",
   "enginePicks": {
     "bing": [
       {
@@ -9,7 +9,7 @@
         "exists": false,
         "lane": "Money lane",
         "order": 4,
-        "score": 2.1733923358050293
+        "score": 2.0539566279432524
       },
       {
         "slug": "tempo-treadmill-troubleshooting",
@@ -18,7 +18,7 @@
         "exists": false,
         "lane": "Traffic lane",
         "order": 0,
-        "score": 1.518810325804849
+        "score": 1.6169585941151152
       },
       {
         "slug": "lifesmart-60ts-proflex-treadmill",
@@ -27,7 +27,7 @@
         "exists": false,
         "lane": "Traffic lane",
         "order": 2,
-        "score": 1.0075125965298257
+        "score": 0.9735028816393123
       }
     ],
     "duckduckgo": [
@@ -38,7 +38,7 @@
         "exists": false,
         "lane": "Money lane",
         "order": 6,
-        "score": 1.8936747264870828
+        "score": 1.8847283406754771
       },
       {
         "slug": "how-much-does-a-famistar-treadmill-cost",
@@ -47,7 +47,7 @@
         "exists": false,
         "lane": "Traffic lane",
         "order": 1,
-        "score": 0.10687785388127853
+        "score": 0.06929148311306901
       }
     ]
   },
@@ -56,68 +56,68 @@
       {
         "type": "health/fitness question",
         "live": 18,
-        "visitors": 2,
-        "index": 3.058611157144847
+        "visitors": 4,
+        "index": 3.268076983049029
       },
       {
         "type": "roundup: treadmills & pads",
-        "live": 149,
-        "visitors": 70,
-        "index": 2.1733923358050293
+        "live": 150,
+        "visitors": 57,
+        "index": 2.0539566279432524
       },
       {
         "type": "guide/question",
-        "live": 68,
-        "visitors": 40,
-        "index": 1.8910498535335916
+        "live": 70,
+        "visitors": 37,
+        "index": 1.836716251459356
       },
       {
         "type": "fix",
-        "live": 82,
-        "visitors": 42,
-        "index": 1.518810325804849
+        "live": 83,
+        "visitors": 45,
+        "index": 1.6169585941151152
       },
       {
         "type": "compare",
         "live": 30,
         "visitors": 3,
-        "index": 1.0900209596526684
-      },
-      {
-        "type": "model review",
-        "live": 75,
-        "visitors": 16,
-        "index": 1.0075125965298257
+        "index": 1.096334105668776
       },
       {
         "type": "maintenance/how-to",
         "live": 37,
-        "visitors": 10,
-        "index": 0.9166331593683941
+        "visitors": 11,
+        "index": 0.9888859405252848
+      },
+      {
+        "type": "model review",
+        "live": 76,
+        "visitors": 14,
+        "index": 0.9735028816393123
       },
       {
         "type": "brand",
         "live": 70,
-        "visitors": 22,
-        "index": 0.8555760963868988
+        "visitors": 21,
+        "index": 0.8573462136724814
       },
       {
         "type": "cost/price",
         "live": 48,
-        "visitors": 4,
-        "index": 0.7004226949547079
+        "visitors": 7,
+        "index": 0.8200716675574476
       },
       {
         "type": "speed/incline explainer",
-        "live": 30,
+        "live": 31,
         "visitors": 6,
-        "index": 0.5885745062705512
+        "index": 0.5944916411315658
       },
       {
         "type": "roundup: home gym & accessories",
         "live": 67,
-        "visitors": 2,
-        "index": 0.4886729931874744
+        "visitors": 3,
+        "index": 0.5324656805808559
       },
       {
         "type": "deals",
@@ -129,81 +129,81 @@
         "type": "workouts/training",
         "live": 54,
         "visitors": 2,
-        "index": 0.12410760013563815
+        "index": 0.12735105885854892
       }
     ],
     "duckduckgo": [
       {
         "type": "roundup: treadmills & pads",
-        "live": 149,
-        "visitors": 165,
-        "index": 1.8936747264870828
+        "live": 150,
+        "visitors": 170,
+        "index": 1.8847283406754771
       },
       {
         "type": "fix",
-        "live": 82,
-        "visitors": 73,
-        "index": 1.5223577235772356
+        "live": 83,
+        "visitors": 79,
+        "index": 1.5828512287033596
       },
       {
         "type": "guide/question",
-        "live": 68,
-        "visitors": 57,
-        "index": 1.4334206285253828
-      },
-      {
-        "type": "brand",
         "live": 70,
-        "visitors": 43,
-        "index": 1.0504566210045663
+        "visitors": 62,
+        "index": 1.4729389553178098
       },
       {
         "type": "maintenance/how-to",
         "live": 37,
-        "visitors": 21,
-        "index": 0.9705664568678266
+        "visitors": 22,
+        "index": 0.9888081914513632
+      },
+      {
+        "type": "brand",
+        "live": 70,
+        "visitors": 37,
+        "index": 0.8790119572057897
       },
       {
         "type": "compare",
         "live": 30,
-        "visitors": 17,
-        "index": 0.9690258751902587
+        "visitors": 15,
+        "index": 0.8314977973568282
       },
       {
         "type": "health/fitness question",
         "live": 18,
-        "visitors": 8,
-        "index": 0.7600202942668696
+        "visitors": 9,
+        "index": 0.8314977973568282
       },
       {
         "type": "model review",
-        "live": 75,
-        "visitors": 31,
-        "index": 0.7068188736681887
+        "live": 76,
+        "visitors": 35,
+        "index": 0.7658532344076049
       },
       {
         "type": "workouts/training",
         "live": 54,
         "visitors": 16,
-        "index": 0.506680196177913
+        "index": 0.49273943547071297
       },
       {
         "type": "speed/incline explainer",
-        "live": 30,
+        "live": 31,
         "visitors": 4,
-        "index": 0.22800608828006086
-      },
-      {
-        "type": "cost/price",
-        "live": 48,
-        "visitors": 3,
-        "index": 0.10687785388127853
+        "index": 0.21458007673724597
       },
       {
         "type": "roundup: home gym & accessories",
         "live": 67,
-        "visitors": 0,
-        "index": 0
+        "visitors": 3,
+        "index": 0.07446248931553684
+      },
+      {
+        "type": "cost/price",
+        "live": 48,
+        "visitors": 2,
+        "index": 0.06929148311306901
       },
       {
         "type": "deals",
@@ -213,42 +213,42 @@
       }
     ]
   },
-  "siteVpp": 1.0427236315086783,
+  "siteVpp": 1.03841059602649,
   "bingTypes": [
     {
       "type": "roundup: treadmills & pads",
-      "pages": 31,
-      "imp": 3240,
+      "pages": 30,
+      "imp": 3238,
       "clk": 161,
-      "ctr": 0.04969135802469136
+      "ctr": 0.04972205064854849
     },
     {
       "type": "brand",
-      "pages": 24,
-      "imp": 8753,
+      "pages": 25,
+      "imp": 8755,
       "clk": 101,
-      "ctr": 0.011538900948246316
+      "ctr": 0.011536264991433466
     },
     {
       "type": "model review",
-      "pages": 33,
-      "imp": 3775,
+      "pages": 32,
+      "imp": 3777,
       "clk": 88,
-      "ctr": 0.023311258278145695
+      "ctr": 0.023298914482393435
     },
     {
       "type": "guide/question",
       "pages": 25,
-      "imp": 2523,
+      "imp": 2519,
       "clk": 81,
-      "ctr": 0.03210463733650416
+      "ctr": 0.03215561730845574
     },
     {
       "type": "fix",
-      "pages": 22,
-      "imp": 2187,
+      "pages": 23,
+      "imp": 2189,
       "clk": 51,
-      "ctr": 0.023319615912208505
+      "ctr": 0.023298309730470534
     },
     {
       "type": "deals",
@@ -259,10 +259,10 @@
     },
     {
       "type": "compare",
-      "pages": 7,
-      "imp": 750,
+      "pages": 8,
+      "imp": 752,
       "clk": 25,
-      "ctr": 0.03333333333333333
+      "ctr": 0.03324468085106383
     },
     {
       "type": "maintenance/how-to",
@@ -301,10 +301,10 @@
     },
     {
       "type": "roundup: home gym & accessories",
-      "pages": 3,
-      "imp": 63,
+      "pages": 2,
+      "imp": 61,
       "clk": 1,
-      "ctr": 0.015873015873015872
+      "ctr": 0.01639344262295082
     }
   ],
   "bingPageOne": [
@@ -359,14 +359,14 @@
       "pos": 2.2
     },
     {
-      "slug": "treadmill-calibration",
-      "imp": 106,
-      "pos": 4.96
-    },
-    {
       "slug": "livestrong-elliptical",
       "imp": 103,
       "pos": 4
+    },
+    {
+      "slug": "treadmill-calibration",
+      "imp": 102,
+      "pos": 5
     },
     {
       "slug": "can-you-run-on-a-walking-pad",
@@ -386,136 +386,136 @@
   ],
   "types": [
     {
-      "type": "roundup: treadmills & pads",
-      "live": 149,
-      "hit": 27,
-      "visitors": 285,
-      "vpp": 1.912751677852349,
-      "hitRate": 0.18120805369127516,
-      "index": 1.8343802902834947,
-      "aiIndex": 0.35153610576994004,
+      "type": "guide/question",
+      "live": 70,
+      "hit": 12,
+      "visitors": 129,
+      "vpp": 1.8428571428571427,
+      "hitRate": 0.17142857142857143,
+      "index": 1.7746902332361516,
+      "aiIndex": 1.7985553861392751,
       "verdict": "WORKS"
     },
     {
-      "type": "guide/question",
-      "live": 68,
-      "hit": 9,
-      "visitors": 117,
-      "vpp": 1.7205882352941178,
-      "hitRate": 0.1323529411764706,
-      "index": 1.6500903818633728,
-      "aiIndex": 1.8094086135194192,
+      "type": "roundup: treadmills & pads",
+      "live": 150,
+      "hit": 26,
+      "visitors": 270,
+      "vpp": 1.8,
+      "hitRate": 0.17333333333333334,
+      "index": 1.733418367346939,
+      "aiIndex": 0.35203980604241203,
       "verdict": "WORKS"
     },
     {
       "type": "fix",
-      "live": 82,
-      "hit": 19,
-      "visitors": 141,
-      "vpp": 1.7195121951219512,
-      "hitRate": 0.23170731707317074,
-      "index": 1.6490584304050466,
-      "aiIndex": 1.097266978955014,
+      "live": 83,
+      "hit": 17,
+      "visitors": 140,
+      "vpp": 1.6867469879518073,
+      "hitRate": 0.20481927710843373,
+      "index": 1.6243545611015493,
+      "aiIndex": 1.1052278034698024,
       "verdict": "WORKS"
     },
     {
       "type": "brand",
       "live": 70,
-      "hit": 14,
-      "visitors": 86,
-      "vpp": 1.2285714285714286,
-      "hitRate": 0.2,
-      "index": 1.1782330345710628,
-      "aiIndex": 0.09258268754742328,
+      "hit": 10,
+      "visitors": 75,
+      "vpp": 1.0714285714285714,
+      "hitRate": 0.14285714285714285,
+      "index": 1.0317966472303208,
+      "aiIndex": 0.09325438781983506,
       "verdict": "WATCH"
-    },
-    {
-      "type": "model review",
-      "live": 75,
-      "hit": 8,
-      "visitors": 58,
-      "vpp": 0.7733333333333333,
-      "hitRate": 0.10666666666666667,
-      "index": 0.7416474605206999,
-      "aiIndex": 1.1292313107255345,
-      "verdict": "WATCH"
-    },
-    {
-      "type": "compare",
-      "live": 30,
-      "hit": 3,
-      "visitors": 20,
-      "vpp": 0.6666666666666666,
-      "hitRate": 0.1,
-      "index": 0.6393512590695688,
-      "aiIndex": 2.151975987406311,
-      "verdict": "WORKS"
     },
     {
       "type": "health/fitness question",
       "live": 18,
-      "hit": 3,
-      "visitors": 12,
-      "vpp": 0.6666666666666666,
-      "hitRate": 0.16666666666666666,
-      "index": 0.6393512590695688,
-      "aiIndex": 0.5902146331148235,
+      "hit": 4,
+      "visitors": 17,
+      "vpp": 0.9444444444444444,
+      "hitRate": 0.2222222222222222,
+      "index": 0.9095096371882087,
+      "aiIndex": 0.5632074211750564,
       "verdict": "WATCH"
     },
     {
       "type": "maintenance/how-to",
       "live": 37,
-      "hit": 3,
-      "visitors": 24,
-      "vpp": 0.6486486486486487,
-      "hitRate": 0.08108108108108109,
-      "index": 0.622071495310932,
-      "aiIndex": 3.1903493681882344,
+      "hit": 4,
+      "visitors": 30,
+      "vpp": 0.8108108108108109,
+      "hitRate": 0.10810810810810811,
+      "index": 0.7808190843905131,
+      "aiIndex": 3.213495796494316,
+      "verdict": "WORKS"
+    },
+    {
+      "type": "model review",
+      "live": 76,
+      "hit": 9,
+      "visitors": 60,
+      "vpp": 0.7894736842105263,
+      "hitRate": 0.11842105263157894,
+      "index": 0.7602712137486575,
+      "aiIndex": 1.1226523001211095,
+      "verdict": "WATCH"
+    },
+    {
+      "type": "compare",
+      "live": 30,
+      "hit": 4,
+      "visitors": 23,
+      "vpp": 0.7666666666666667,
+      "hitRate": 0.13333333333333333,
+      "index": 0.7383078231292518,
+      "aiIndex": 2.053505247576543,
       "verdict": "WORKS"
     },
     {
       "type": "workouts/training",
       "live": 54,
-      "hit": 7,
-      "visitors": 22,
-      "vpp": 0.4074074074074074,
-      "hitRate": 0.12962962962962962,
-      "index": 0.39071465832029206,
-      "aiIndex": 0.38457057713242954,
+      "hit": 4,
+      "visitors": 17,
+      "vpp": 0.3148148148148148,
+      "hitRate": 0.07407407407407407,
+      "index": 0.30316987906273624,
+      "aiIndex": 0.3873606901466914,
       "verdict": "DOESN'T"
     },
     {
       "type": "speed/incline explainer",
-      "live": 30,
+      "live": 31,
       "hit": 2,
-      "visitors": 8,
-      "vpp": 0.26666666666666666,
-      "hitRate": 0.06666666666666667,
-      "index": 0.2557405036278276,
-      "aiIndex": 1.7166373316084735,
+      "visitors": 7,
+      "vpp": 0.22580645161290322,
+      "hitRate": 0.06451612903225806,
+      "index": 0.21745391705069125,
+      "aiIndex": 1.7290917741594416,
       "verdict": "WATCH"
     },
     {
       "type": "cost/price",
       "live": 48,
-      "hit": 1,
-      "visitors": 5,
-      "vpp": 0.10416666666666667,
-      "hitRate": 0.020833333333333332,
-      "index": 0.09989863422962014,
-      "aiIndex": 2.6137464290008663,
+      "hit": 2,
+      "visitors": 9,
+      "vpp": 0.1875,
+      "hitRate": 0.041666666666666664,
+      "index": 0.18056441326530615,
+      "aiIndex": 2.6327095228025654,
       "verdict": "WATCH"
     },
     {
       "type": "roundup: home gym & accessories",
       "live": 67,
-      "hit": 1,
-      "visitors": 3,
-      "vpp": 0.04477611940298507,
-      "hitRate": 0.014925373134328358,
-      "index": 0.042941502474821786,
-      "aiIndex": 0.004026805489087489,
-      "verdict": "DOESN'T"
+      "hit": 2,
+      "visitors": 7,
+      "vpp": 0.1044776119402985,
+      "hitRate": 0.029850746268656716,
+      "index": 0.10061300639658849,
+      "aiIndex": 0.004056020522865632,
+      "verdict": "WATCH (pages rising)"
     },
     {
       "type": "deals",
@@ -525,7 +525,7 @@
       "vpp": 0,
       "hitRate": 0,
       "index": 0,
-      "aiIndex": 0.8244267891127692,
+      "aiIndex": 0.8304081201099598,
       "verdict": "WATCH"
     }
   ],
@@ -546,17 +546,17 @@
     },
     {
       "type": "compare",
-      "pages": 36,
+      "pages": 38,
       "cited": 16,
       "citations": 1772,
-      "perPage": 49.22222222222222
+      "perPage": 46.63157894736842
     },
     {
       "type": "guide/question",
-      "pages": 75,
+      "pages": 76,
       "cited": 41,
       "citations": 3104,
-      "perPage": 41.38666666666666
+      "perPage": 40.8421052631579
     },
     {
       "type": "speed/incline explainer",
@@ -567,10 +567,10 @@
     },
     {
       "type": "model review",
-      "pages": 76,
+      "pages": 77,
       "cited": 30,
       "citations": 1963,
-      "perPage": 25.82894736842105
+      "perPage": 25.493506493506494
     },
     {
       "type": "fix",
@@ -588,10 +588,10 @@
     },
     {
       "type": "health/fitness question",
-      "pages": 18,
+      "pages": 19,
       "cited": 8,
       "citations": 243,
-      "perPage": 13.5
+      "perPage": 12.789473684210526
     },
     {
       "type": "workouts/training",
@@ -602,10 +602,10 @@
     },
     {
       "type": "roundup: treadmills & pads",
-      "pages": 172,
+      "pages": 173,
       "cited": 26,
       "citations": 1383,
-      "perPage": 8.040697674418604
+      "perPage": 7.994219653179191
     },
     {
       "type": "brand",
@@ -778,73 +778,73 @@
   ],
   "risers": [
     {
-      "s": "can-you-use-nordictrack-without-ifit",
-      "was": 47,
-      "now": 52,
-      "diff": 5
-    },
-    {
-      "s": "gymproluxe-review",
-      "was": 8,
-      "now": 13,
-      "diff": 5
-    },
-    {
-      "s": "matrix-treadmill-troubleshooting",
+      "s": "nordictrack-vs-proform",
       "was": 0,
       "now": 5,
       "diff": 5
     },
     {
-      "s": "best-cushioned-treadmills",
+      "s": "treadmill-reviews-2026",
+      "was": 0,
+      "now": 5,
+      "diff": 5
+    },
+    {
+      "s": "how-to-lubricate-a-walking-pad",
+      "was": 13,
+      "now": 17,
+      "diff": 4
+    },
+    {
+      "s": "can-you-use-proform-without-ifit",
       "was": 0,
       "now": 4,
       "diff": 4
     },
     {
-      "s": "best-wide-walking-pads",
+      "s": "proform-incline-not-working",
       "was": 0,
       "now": 4,
       "diff": 4
     },
     {
-      "s": "treadmill-clicking-noise",
+      "s": "treadmill-extension-cord",
       "was": 0,
       "now": 4,
       "diff": 4
     },
     {
-      "s": "walking-pad-buying-guide",
-      "was": 22,
-      "now": 25,
+      "s": "used-peloton-tread",
+      "was": 0,
+      "now": 4,
+      "diff": 4
+    },
+    {
+      "s": "wellfit-tm037-treadmill",
+      "was": 10,
+      "now": 13,
       "diff": 3
     },
     {
-      "s": "treadmill-belt-size-guide",
-      "was": 4,
-      "now": 7,
+      "s": "best-treadmill-workout-apps",
+      "was": 3,
+      "now": 6,
       "diff": 3
     },
     {
-      "s": "academy-sports-treadmills",
+      "s": "ac-vs-dc-treadmill-motor",
       "was": 0,
       "now": 3,
       "diff": 3
     },
     {
-      "s": "best-converging-chest-press-machines",
+      "s": "are-treadmill-calories-accurate",
       "was": 0,
       "now": 3,
       "diff": 3
     },
     {
-      "s": "best-treadmill-tablet-holders",
-      "was": 0,
-      "now": 3,
-      "diff": 3
-    },
-    {
-      "s": "best-treadmills-under-800",
+      "s": "best-rebounders",
       "was": 0,
       "now": 3,
       "diff": 3
@@ -852,73 +852,73 @@
   ],
   "fallers": [
     {
-      "s": "treadmill-reviews-2026",
-      "was": 8,
-      "now": 0,
-      "diff": -8
-    },
-    {
       "s": "best-walking-pads-with-incline",
-      "was": 54,
-      "now": 49,
-      "diff": -5
+      "was": 49,
+      "now": 42,
+      "diff": -7
     },
     {
-      "s": "proform-treadmill-troubleshooting",
-      "was": 28,
-      "now": 24,
+      "s": "lifesmart-tm6500-treadmill",
+      "was": 12,
+      "now": 8,
       "diff": -4
     },
     {
-      "s": "best-rebounders",
-      "was": 4,
-      "now": 0,
-      "diff": -4
-    },
-    {
-      "s": "nordictrack-vs-proform",
-      "was": 4,
-      "now": 0,
-      "diff": -4
-    },
-    {
-      "s": "treadmill-shaking-or-wobbling",
-      "was": 4,
-      "now": 0,
-      "diff": -4
-    },
-    {
-      "s": "wellfit-tm037-treadmill",
-      "was": 13,
-      "now": 10,
-      "diff": -3
-    },
-    {
-      "s": "commercial-treadmills",
+      "s": "best-walking-pads-for-tall-people",
       "was": 8,
-      "now": 5,
+      "now": 4,
+      "diff": -4
+    },
+    {
+      "s": "costco-walking-pad",
+      "was": 4,
+      "now": 0,
+      "diff": -4
+    },
+    {
+      "s": "nordictrack-treadmill-troubleshooting",
+      "was": 4,
+      "now": 0,
+      "diff": -4
+    },
+    {
+      "s": "treadmill-incline-chart",
+      "was": 4,
+      "now": 0,
+      "diff": -4
+    },
+    {
+      "s": "treadmill-squeaking-noise",
+      "was": 4,
+      "now": 0,
+      "diff": -4
+    },
+    {
+      "s": "best-walking-pads",
+      "was": 41,
+      "now": 38,
       "diff": -3
     },
     {
-      "s": "ac-vs-dc-treadmill-motor",
+      "s": "academy-sports-treadmills",
       "was": 3,
       "now": 0,
       "diff": -3
     },
     {
-      "s": "best-trap-bars",
+      "s": "average-time-on-treadmill-stress-test-by-age",
       "was": 3,
       "now": 0,
       "diff": -3
     },
     {
-      "s": "best-treadmill-cup-holders",
+      "s": "best-converging-chest-press-machines",
       "was": 3,
       "now": 0,
       "diff": -3
     },
     {
-      "s": "best-treadmills-with-long-warranty",
+      "s": "best-treadmill-settings-for-fat-loss",
       "was": 3,
       "now": 0,
       "diff": -3
@@ -927,57 +927,63 @@
   "newByType": [
     {
       "type": "roundup: treadmills & pads",
-      "pages": 47,
-      "found": 6,
-      "visitors": 70
+      "pages": 45,
+      "found": 4,
+      "visitors": 56
     },
     {
-      "type": "brand",
-      "pages": 21,
-      "found": 1,
-      "visitors": 13
+      "type": "guide/question",
+      "pages": 16,
+      "found": 2,
+      "visitors": 10
+    },
+    {
+      "type": "health/fitness question",
+      "pages": 2,
+      "found": 0,
+      "visitors": 0
     },
     {
       "type": "compare",
-      "pages": 10,
+      "pages": 12,
       "found": 1,
       "visitors": 18
     },
     {
-      "type": "cost/price",
-      "pages": 20,
+      "type": "model review",
+      "pages": 14,
+      "found": 3,
+      "visitors": 146
+    },
+    {
+      "type": "brand",
+      "pages": 19,
       "found": 1,
-      "visitors": 1
+      "visitors": 13
+    },
+    {
+      "type": "cost/price",
+      "pages": 18,
+      "found": 0,
+      "visitors": 0
     },
     {
       "type": "roundup: home gym & accessories",
       "pages": 11,
       "found": 3,
-      "visitors": 55
+      "visitors": 63
     },
     {
       "type": "fix",
-      "pages": 39,
-      "found": 12,
-      "visitors": 322
-    },
-    {
-      "type": "guide/question",
-      "pages": 15,
-      "found": 1,
-      "visitors": 3
+      "pages": 37,
+      "found": 10,
+      "visitors": 368
     },
     {
       "type": "speed/incline explainer",
       "pages": 18,
       "found": 2,
       "visitors": 78
-    },
-    {
-      "type": "model review",
-      "pages": 13,
-      "found": 3,
-      "visitors": 135
     },
     {
       "type": "maintenance/how-to",
@@ -987,37 +993,25 @@
     },
     {
       "type": "workouts/training",
-      "pages": 14,
+      "pages": 13,
       "found": 2,
       "visitors": 19
-    },
-    {
-      "type": "health/fitness question",
-      "pages": 1,
-      "found": 0,
-      "visitors": 0
-    },
-    {
-      "type": "deals",
-      "pages": 3,
-      "found": 0,
-      "visitors": 0
     }
   ],
   "kwThemes": [
     {
       "theme": "other",
-      "kw": 134,
-      "imp": 9878,
+      "kw": 139,
+      "imp": 9889,
       "clk": 110,
-      "ctr": 0.011135857461024499
+      "ctr": 0.011123470522803115
     },
     {
       "theme": "brand/model",
-      "kw": 81,
-      "imp": 414,
+      "kw": 79,
+      "imp": 404,
       "clk": 80,
-      "ctr": 0.1932367149758454
+      "ctr": 0.19801980198019803
     },
     {
       "theme": "incline/decline",
@@ -1028,17 +1022,17 @@
     },
     {
       "theme": "fix/troubleshoot",
-      "kw": 29,
-      "imp": 68,
+      "kw": 31,
+      "imp": 73,
       "clk": 28,
-      "ctr": 0.4117647058823529
+      "ctr": 0.3835616438356164
     },
     {
       "theme": "walking pad",
-      "kw": 20,
-      "imp": 72,
+      "kw": 21,
+      "imp": 74,
       "clk": 24,
-      "ctr": 0.3333333333333333
+      "ctr": 0.32432432432432434
     },
     {
       "theme": "deals",
@@ -1049,10 +1043,10 @@
     },
     {
       "theme": "cost/price",
-      "kw": 10,
-      "imp": 88,
+      "kw": 11,
+      "imp": 90,
       "clk": 12,
-      "ctr": 0.13636363636363635
+      "ctr": 0.13333333333333333
     },
     {
       "theme": "best roundup",
@@ -1063,17 +1057,17 @@
     },
     {
       "theme": "seniors/health",
-      "kw": 9,
-      "imp": 24,
+      "kw": 7,
+      "imp": 20,
       "clk": 6,
-      "ctr": 0.25
+      "ctr": 0.3
     },
     {
       "theme": "speed/pace",
-      "kw": 5,
-      "imp": 8,
+      "kw": 2,
+      "imp": 2,
       "clk": 2,
-      "ctr": 0.25
+      "ctr": 1
     }
   ],
   "ctrFixes": [
@@ -1218,12 +1212,6 @@
           "slug": "hoelll-walking-pad",
           "type": "brand",
           "verdict": "WATCH",
-          "exists": false
-        },
-        {
-          "slug": "best-walking-treadmills-without-subscription",
-          "type": "roundup: treadmills & pads",
-          "verdict": "WORKS",
           "exists": false
         },
         {

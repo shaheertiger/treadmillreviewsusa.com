@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-11-21',
-  modified: '2026-12-03',
+  modified: '2026-12-22',
   socialProof: '1.3k',
   h1: ['Best Treadmills With', 'the Longest Warranty'],
   standfirst:
@@ -82,7 +82,7 @@ export default {
             Each card links to the Amazon listing we matched by ASIN. The ranking follows the warranty, not the
             features: parts and labour terms first, then motor and frame. Where a machine is also covered in
             one of our full reviews, the card links to it.
-          </p>
+           If you are choosing on build quality alone, our guide to <a href="/which-treadmill-has-the-best-deck-and-motor/" class="text-[#0F62FE] font-medium">which treadmill has the best deck and motor</a> compares continuous motor ratings, roller sizes, deck thickness and motor warranties across nine home treadmills.</p>
           <p>
             Two brands that sell long warranties mostly through dealers are not here, because they are hard to
             buy on Amazon: <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Landice</a> and Life Fitness. Our

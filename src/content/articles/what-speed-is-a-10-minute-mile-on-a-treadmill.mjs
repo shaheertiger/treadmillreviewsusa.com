@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-11-21',
-  modified: '2026-12-10',
+  modified: '2026-12-22',
   socialProof: '1.0k',
   h1: ['What Speed Is a 10-Minute Mile', 'On a Treadmill?'],
   standfirst:
@@ -59,7 +59,7 @@ export default {
       html: `          <p>
             There are 60 minutes in an hour, so the number of miles you cover in an hour is 60
             divided by the number of minutes each mile takes. That is the whole conversion:
-          </p>
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>
           <ul>
             <li><strong>Pace to speed:</strong> mph = 60 ÷ minutes per mile</li>
             <li><strong>Speed to pace:</strong> minutes per mile = 60 ÷ mph</li>
