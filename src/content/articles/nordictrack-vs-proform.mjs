@@ -1,3 +1,6 @@
+const th = 'text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4';
+const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
+
 export default {
   slug: 'nordictrack-vs-proform',
   title: 'NordicTrack vs ProForm (2026): Same Owner, Which One to Buy?',
@@ -7,9 +10,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 22, 2026',
   published: '2026-10-06',
-  modified: '2026-12-21',
+  modified: '2026-12-22',
   socialProof: '1.9k',
   h1: ['NordicTrack vs', 'ProForm'],
   standfirst:
@@ -39,7 +42,7 @@ export default {
             on their touchscreen models. NordicTrack is positioned as the premium line: on its
             flagship machines you generally get heavier frames, larger screens and steeper incline
             and decline ranges. ProForm is positioned as the value line: similar features at lower
-            prices, achieved mostly through lighter-duty frames and motors. Whether that trade suits you is the subject of our <a href="/is-proform-a-good-brand/" class="text-[#0F62FE] font-medium">honest assessment of ProForm as a brand</a>, which weighs its short motor warranties and 12% incline ceiling. On Amazon on 22 November 2026 a ProForm cost $479 for the Carbon TL to about $1,665 for the Pro 9000, per our <a href="/how-much-does-a-proform-treadmill-cost/" class="text-[#0F62FE] font-medium">guide to ProForm treadmill prices</a>.
+            prices, achieved mostly through lighter-duty frames and motors. Whether that trade suits you is the subject of our <a href="/is-proform-a-good-brand/" class="text-[#0F62FE] font-medium">honest assessment of ProForm as a brand</a>, which weighs its short motor warranties and 12% incline ceiling. On Amazon on 22 December 2026 the current ProForm range ran from $599 for the Carbon TL to $1,599 for the Carbon Pro 9000, while NordicTrack's treadmills ran from $599 for the T Series 5 and T Series 6.5 S to $2,299 for the Commercial 2450 — the full model-by-model ladder is <a href="#price-ladder" class="text-[#0F62FE] font-medium">below</a>, and our <a href="/how-much-does-a-proform-treadmill-cost/" class="text-[#0F62FE] font-medium">guide to ProForm treadmill prices</a> tracks the ProForm side over time.
           </p>
           <p>
             The important qualification is that the two price ladders overlap. A NordicTrack near the
@@ -75,6 +78,68 @@ export default {
             and
             <a href="/proform-treadmill/" class="text-[#0F62FE] font-medium">ProForm brand guide</a>
             walk through each current lineup tier by tier if you want the detail. If you already own a ProForm and it has stopped responding, our guide to <a href="/how-to-reset-proform-treadmill/" class="text-[#0F62FE] font-medium">resetting a ProForm treadmill</a> walks through the options.
+          </p>`,
+    },
+    {
+      id: 'price-ladder',
+      heading: 'NordicTrack vs ProForm Prices, Model by Model',
+      html: `          <p>
+            The quickest way to see how the two brands relate is to put their current treadmills
+            on one price ladder. These are the prices Amazon showed on 22 December 2026, with the
+            speed, incline and screen each listing states. Prices move weekly, so treat them as a
+            snapshot of where each model sits relative to the others rather than a quote.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Model</th>
+                <th class="${th}">Brand</th>
+                <th class="${th}">Amazon price (22 Dec 2026)</th>
+                <th class="${th}">Speed / incline</th>
+                <th class="${th}">Screen</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">T Series 5</td><td class="${td}">NordicTrack</td><td class="${td}">$599.00</td><td class="${td}">0–10 mph / 0–10%</td><td class="${td}">LCD + your own device</td></tr>
+              <tr><td class="${td}">T Series 6.5 S</td><td class="${td}">NordicTrack</td><td class="${td}">$599.00</td><td class="${td}">0–10 mph / 0–10%</td><td class="${td}">LCD + your own device</td></tr>
+              <tr><td class="${td}">Carbon TL</td><td class="${td}">ProForm</td><td class="${td}">$599.00</td><td class="${td}">0–10 mph / 0–10%</td><td class="${td}">5 in. LCD + device shelf</td></tr>
+              <tr><td class="${td}">Carbon TLS</td><td class="${td}">ProForm</td><td class="${td}">$754.97</td><td class="${td}">0–10 mph / 0–12%</td><td class="${td}">5 in. LCD + device shelf</td></tr>
+              <tr><td class="${td}">T Series 8</td><td class="${td}">NordicTrack</td><td class="${td}">$799.99</td><td class="${td}">0–12 mph / 0–12%</td><td class="${td}">7 in. LCD + device shelf</td></tr>
+              <tr><td class="${td}">T Series 7</td><td class="${td}">NordicTrack</td><td class="${td}">$899.00</td><td class="${td}">0–10 mph / 0–10%</td><td class="${td}">LCD + your own device</td></tr>
+              <tr><td class="${td}">T Series 10</td><td class="${td}">NordicTrack</td><td class="${td}">$989.98</td><td class="${td}">0–12 mph / 0–12%</td><td class="${td}">10 in. tilting touchscreen</td></tr>
+              <tr><td class="${td}">Carbon TLX</td><td class="${td}">ProForm</td><td class="${td}">$999.00</td><td class="${td}">0–12 mph / 0–12%</td><td class="${td}">7 in. LCD + device shelf</td></tr>
+              <tr><td class="${td}">Commercial LE</td><td class="${td}">NordicTrack</td><td class="${td}">$999.99</td><td class="${td}">0–12 mph / -3% to 12%</td><td class="${td}">7 in. LCD + device shelf</td></tr>
+              <tr><td class="${td}">T Series 16</td><td class="${td}">NordicTrack</td><td class="${td}">$1,299.00</td><td class="${td}">0–12 mph / 0–12%</td><td class="${td}">16 in. tilting touchscreen</td></tr>
+              <tr><td class="${td}">Carbon Pro 2000</td><td class="${td}">ProForm</td><td class="${td}">$1,299.00</td><td class="${td}">0–12 mph / 0–12%</td><td class="${td}">10 in. pivoting touchscreen</td></tr>
+              <tr><td class="${td}">Commercial 1250</td><td class="${td}">NordicTrack</td><td class="${td}">$1,499.99</td><td class="${td}">0–12 mph / -3% to 12%</td><td class="${td}">10 in. tilting touchscreen</td></tr>
+              <tr><td class="${td}">Carbon Pro 9000</td><td class="${td}">ProForm</td><td class="${td}">$1,599.00</td><td class="${td}">0–12 mph / 0–12%</td><td class="${td}">16 in. pivoting touchscreen</td></tr>
+              <tr><td class="${td}">Commercial 1750</td><td class="${td}">NordicTrack</td><td class="${td}">$1,799.00</td><td class="${td}">0–12 mph / -3% to 12%</td><td class="${td}">16 in. pivoting touchscreen</td></tr>
+              <tr><td class="${td}">Pro 9000 (earlier model)</td><td class="${td}">ProForm</td><td class="${td}">$1,815.22</td><td class="${td}">0–12 mph / -3% to 12%</td><td class="${td}">22 in. tilting touchscreen</td></tr>
+              <tr><td class="${td}">Commercial 2450</td><td class="${td}">NordicTrack</td><td class="${td}">$2,299.00</td><td class="${td}">0–14 mph / -3% to 12%</td><td class="${td}">24 in. tilting, pivoting touchscreen</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Three things stand out.</strong> First, the bottom rung is a tie: the Carbon TL,
+            T Series 5 and T Series 6.5 S were all $599 on the day, with the same 10 mph and 10%
+            listed ranges, so at entry level the badge buys you nothing on paper. Second, the two
+            brands interleave almost all the way up. The T Series 10 at $989.98 undercut ProForm's
+            Carbon TLX at $999 while adding a 10-inch touchscreen, and the T Series 16 and Carbon Pro
+            2000 were both $1,299 — the NordicTrack with a 16-inch screen, the ProForm with a
+            10-inch one. On this snapshot, the value line was not the cheaper way to buy a given
+            screen size. Third, decline is where NordicTrack pulls away: every Commercial model in
+            the table lists -3% to 12%, starting with the $999.99 Commercial LE, while no current
+            Carbon model declines at all. Only ProForm's earlier Pro 9000, still listed at $1,815.22,
+            declines.
+          </p>
+          <p>
+            One oddity is worth flagging: the NordicTrack T Series 7 was priced above the T Series 8
+            on the day ($899 against $799.99), even though the T Series 8 lists the higher 12 mph and
+            12% ranges and a 7-inch LCD. Amazon pricing on individual models drifts, which is exactly
+            why you should check the specification before assuming the dearer machine is the better
+            one. NordicTrack's incline trainers (the X16 and X24, with -6% to 40% ranges per our
+            <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">NordicTrack price guide</a>)
+            did not appear as treadmill listings in our Amazon search, so they are not in the table;
+            ProForm has no equivalent to them.
           </p>`,
     },
     {
@@ -136,6 +201,31 @@ export default {
             check what the console does without one before you buy. Our assessment of
             <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">whether iFIT is worth it</a>
             covers the honest version of that trade-off.
+          </p>
+          <p>
+            <strong>Which iFIT tier each model needs is the same rule on both brands.</strong> The
+            Amazon listings checked on 22 December 2026 tie models with an LCD and a device shelf —
+            ProForm's Carbon TL, TLS and TLX, NordicTrack's T Series 5, 6.5 S, 7 and 8 and the
+            Commercial LE — to the iFIT Train membership, which runs classes on your own phone or
+            tablet. Models with a built-in touchscreen — ProForm's Carbon Pro 2000 and 9000,
+            NordicTrack's T Series 10 and 16 and the Commercial 1250, 1750 and 2450 — list the iFIT
+            Pro membership at $39 a month, covering the whole household. iFIT's own membership page,
+            as recorded on our pages on 1 December 2026, listed Train at $15 a month or $144 a year
+            and Pro at $39 a month or $396 a year. Over five years that is $720 on yearly Train and
+            $1,980 on yearly Pro, which on a touchscreen model can exceed the price of the treadmill.
+          </p>
+          <p>
+            <strong>Without a membership, both brands run in manual mode.</strong> You start the
+            belt and set speed and incline yourself, and the motor, deck and incline range all work.
+            What you lose is the class library, the automatic speed and incline control and, on
+            touchscreen models, the streaming apps. Both brands still ask you to create a free iFIT
+            account during setup. The details for each are in our guides to
+            <a href="/can-you-use-nordictrack-without-ifit/" class="text-[#0F62FE] font-medium">using a NordicTrack without iFIT</a>
+            and
+            <a href="/can-you-use-proform-without-ifit/" class="text-[#0F62FE] font-medium">using a ProForm without iFIT</a>.
+            If you expect to cancel after the trial, that tilts the decision toward an LCD model
+            from either brand: you are not paying for a large touchscreen that mostly shows a
+            manual-mode readout.
           </p>
           <p>
             If you already know you will never subscribe, it is worth asking whether either brand is
@@ -238,7 +328,7 @@ export default {
     },
     {
       id: 'warranty',
-      heading: 'Reading the Warranty, Not the Headline',
+      heading: 'NordicTrack vs ProForm Warranty, Line by Line',
       html: `          <p>
             <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium" data-autolink>Treadmill warranties</a> are written as several separate promises, and the headline figure is
             almost always the longest one — usually the frame, which is the part least likely to
@@ -246,20 +336,134 @@ export default {
             because a free part is of limited use if you are paying for the visit to fit it.
           </p>
           <p>
-            Between these two brands, warranty terms are often similar on paper at comparable price
-            points, and they can change between model years. Do not assume one brand is always more
-            generous. Read the warranty document for each exact model, and note three things: how
-            long labour is covered, whether in-home service is included, and whether any extended or
-            upgraded cover depends on registering the machine or holding a membership.
+            The table below sets out the terms as recorded on our own dated pages: the NordicTrack
+            column from NordicTrack's product pages as summarised in our
+            <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">NordicTrack price guide</a>
+            (updated 21 December 2026) and our
+            <a href="/nordictrack-commercial-1250-vs-1750/" class="text-[#0F62FE] font-medium">Commercial 1250 vs 1750 comparison</a>
+            (21 December 2026); the ProForm column from ProForm's pages as summarised in our
+            <a href="/is-proform-a-good-brand/" class="text-[#0F62FE] font-medium">ProForm brand assessment</a>
+            (18 December 2026). We could not re-check either manufacturer's site today, so confirm the
+            terms for the exact model at checkout.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Term</th>
+                <th class="${th}">NordicTrack</th>
+                <th class="${th}">ProForm</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Frame</td><td class="${td}">10 years</td><td class="${td}">10 years</td></tr>
+              <tr><td class="${td}">Motor</td><td class="${td}">Lifetime on Commercial 1750, 2450, X16 and X24; 2 years on T Series 10 and Commercial 1250</td><td class="${td}">2 years on the touchscreen (Pro) models; 2 years or 1 year on the Carbon Series, as ProForm's pages disagree</td></tr>
+              <tr><td class="${td}">Parts</td><td class="${td}">2 years</td><td class="${td}">2 years per ProForm (1 year on the Carbon Series per independent reviews)</td></tr>
+              <tr><td class="${td}">Labour</td><td class="${td}">1 year</td><td class="${td}">1 year</td></tr>
+              <tr><td class="${td}">Extended cover</td><td class="${td}">3-year plan at checkout: 13-year frame, 5-year parts, 4-year labour, yearly maintenance check</td><td class="${td}">Not recorded on our pages</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Below about $1,500 the terms are effectively the same.</strong> Ten years on the
+            frame, a year of labour and a short motor term apply to both the T Series and the Carbon
+            range, so warranty is not a reason to pay more for the NordicTrack badge on an entry or
+            mid-range machine. <strong>From the Commercial 1750 up, NordicTrack is clearly
+            better</strong>: a lifetime motor warranty is something no current ProForm offers, and
+            the motor is the expensive component in a treadmill that is used hard. If you run
+            several times a week, that single line is one of the strongest arguments for stretching
+            to a 1750 rather than buying a Carbon Pro 9000 at a similar price. Note that
+            NordicTrack's footnote says terms and conditions apply, so read them before relying on
+            the lifetime figure.
           </p>
           <p>
-            It is also worth registering whichever machine you buy as soon as it arrives. Owners of
-            both brands report that support is busiest in January, and having the machine registered
-            with a proof of purchase on file makes any claim faster. If you are weighing a used
-            machine from either brand instead, bear in mind that warranty cover often does not
-            transfer to a second owner; our
+            It is also worth registering whichever machine you buy as soon as it arrives, with proof
+            of purchase on file, so any claim is faster. Our guides to
+            <a href="/nordictrack-treadmill-repair/" class="text-[#0F62FE] font-medium">NordicTrack treadmill repair</a>
+            and <a href="/proform-treadmill-repair/" class="text-[#0F62FE] font-medium">ProForm treadmill repair</a>
+            explain how a claim works for each brand and what out-of-warranty repairs involve. If you are weighing a used machine from either brand instead, bear
+            in mind that warranty cover often does not transfer to a second owner; our
             <a href="/new-vs-used-treadmill/" class="text-[#0F62FE] font-medium">new vs used guide</a>
             covers what that changes.
+          </p>`,
+    },
+    {
+      id: 'reliability',
+      heading: 'Reliability and Troubleshooting: Mostly Shared',
+      html: `          <p>
+            We do not have failure-rate data for either brand, and we will not invent a reliability
+            score. What we can say is that, because the two brands share consoles, controllers,
+            incline systems and the iFIT platform, the faults owners report and the fixes that work
+            are largely the same on both. The most common problems are not hardware failures at
+            all: a safety key not fully seated, a tripped reset breaker beside the power switch, an
+            iFIT workout changing speed and incline as designed, or a console stuck on a software
+            update over weak Wi-Fi.
+          </p>
+          <p>
+            The shared first steps are the same on either badge. Remove the safety key, switch off,
+            unplug and wait, then restart and let the console boot fully before inserting the key.
+            Check the reset breaker. If the belt slips, lubricate the deck with the silicone your
+            manual specifies before touching the tension bolts. If the incline reads wrong, run the
+            calibration with nobody on the deck. Our
+            <a href="/nordictrack-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">NordicTrack treadmill troubleshooting</a>
+            and
+            <a href="/proform-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">ProForm treadmill troubleshooting</a>
+            guides take each symptom in turn. Where they differ is in the detail: calibration and
+            factory-reset button sequences vary by model, so a sequence from one brand's manual is
+            not safe to assume on the other.
+          </p>
+          <p>
+            The meaningful reliability signal at the buying stage is therefore the warranty above,
+            plus the headroom you leave the machine. A treadmill used well within its listed weight
+            rating, on its own grounded circuit, with the deck lubricated on schedule, has a far
+            easier life than the same machine run near its limits. That applies equally to both
+            brands, and it is a better guide than the badge to how long either will last.
+          </p>`,
+    },
+    {
+      id: 'by-budget',
+      heading: 'Which to Buy at Each Budget',
+      html: `          <p>
+            Using the 22 December 2026 Amazon prices above, this is how we would choose between the
+            brands at each budget. The reasoning matters more than the picks, because prices move.
+          </p>
+          <p>
+            <strong>Around $600.</strong> The ProForm Carbon TL and NordicTrack T Series 5 and 6.5 S
+            share a price and the same listed 10 mph and 10% ranges. Choose on deck size, folding
+            and cushioning for the exact listing, and expect these to suit walking and light jogging
+            rather than regular running. If you want 12% incline at the lowest price, the Carbon
+            TLS at $754.97 adds it; the shorter 18 by 55-inch belt on the TLS noted in our
+            <a href="/proform-carbon-tls-treadmill/" class="text-[#0F62FE] font-medium">Carbon TL and TLS review</a>
+            makes it a walking machine.
+          </p>
+          <p>
+            <strong>$800 to $1,000.</strong> The NordicTrack T Series 8 at $799.99 lists 12 mph and
+            12% incline with a 7-inch LCD, undercutting ProForm's Carbon TLX at $999 on the same
+            listed ranges. For a little less than the TLX, the T Series 10 at $989.98 adds a 10-inch
+            touchscreen. And at $999.99 the Commercial LE is the cheapest machine in either range
+            with decline. In this band, on these prices and listed ranges, NordicTrack offered more for the money.
+          </p>
+          <p>
+            <strong>Around $1,300.</strong> T Series 16 or Carbon Pro 2000, both at $1,299. The
+            NordicTrack has the larger 16-inch screen against the ProForm's 10-inch; both are
+            listed at 12 mph and 0–12%. Unless you find the ProForm discounted, the NordicTrack gives
+            more for the same money.
+          </p>
+          <p>
+            <strong>$1,500 to $1,800.</strong> This is the most interesting comparison: the Carbon
+            Pro 9000 ($1,599) gives you a 16-inch screen and a 3.6 CHP motor rating per our ProForm
+            brand assessment, while the NordicTrack Commercial 1250 ($1,499.99) adds decline and a
+            400 lb rating on NordicTrack's spec sheet, and the Commercial 1750 ($1,799) adds a
+            16-inch screen, decline and a lifetime motor warranty. For a runner, the extra $200 for
+            the 1750 over the Carbon Pro 9000 buys the warranty and decline; for a walker who wants
+            the big screen, the Carbon Pro 9000 is the cheaper way to get it.
+          </p>
+          <p>
+            <strong>$2,000 and up.</strong> NordicTrack only. The Commercial 2450 ($2,299) adds 14
+            mph and a 24-inch screen, and the X-series incline trainers go to 40% incline. ProForm's
+            range stops below this level. Our ranking of the
+            <a href="/best-nordictrack-treadmills/" class="text-[#0F62FE] font-medium">best NordicTrack treadmills</a>
+            and our list of the
+            <a href="/best-proform-treadmills/" class="text-[#0F62FE] font-medium">best ProForm treadmills</a>
+            go further into each model.
           </p>`,
     },
     {
@@ -349,6 +553,10 @@ export default {
       a: `Yes. Touchscreen models from both brands run iFIT, with the same classes and the same automatic speed and incline control. What differs is the hardware it runs on — screen size and incline range shape the experience more than the badge does. The subscription question applies equally to both.`,
     },
     {
+      q: 'Is ProForm actually cheaper than NordicTrack?',
+      a: `Not always. On Amazon on 22 December 2026 the cheapest models from both brands were $599, the NordicTrack T Series 10 ($989.98) undercut the ProForm Carbon TLX ($999), and the T Series 16 and Carbon Pro 2000 were both $1,299. ProForm is positioned as the value line, but compare the exact models on the day rather than assuming the badge.`,
+    },
+    {
       q: 'Why is ProForm cheaper than NordicTrack?',
       a: `Mostly lighter-duty hardware: frames and motors engineered for moderate household use rather than heavy, frequent running, plus generally smaller screens and narrower incline ranges. That is a deliberate positioning choice, not a sign of poor quality, and for walking and moderate running it is often a sensible trade.`,
     },
@@ -358,7 +566,7 @@ export default {
     },
     {
       q: 'Is the NordicTrack warranty better than ProForm?',
-      a: `Not reliably. At comparable price points the terms are often similar on paper, and they change between model years. Read the warranty for each exact model, comparing motor, parts and labour separately rather than the headline frame figure, and check whether in-home service is included.`,
+      a: `Below about $1,500, no: both give 10 years on the frame, a year of labour and a motor term of two years or less on their entry and mid-range models. From the Commercial 1750 up, yes: NordicTrack lists a lifetime motor warranty on the 1750, 2450, X16 and X24, which no current ProForm offers. Confirm the terms for the exact model at checkout.`,
     },
   ],
   mistakesHeading: 'Common Mistakes Comparing NordicTrack and ProForm',
