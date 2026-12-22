@@ -228,7 +228,7 @@ export default {
               <tr><td class="${td}">LS10.0T, LS13.0T, LS15.0T, 2012 (Rev. 1.4)</td><td class="${td}">Console assembly, 2 console masts, 2 sets of mast covers, 2 heart rate grip bars; 2 base frame covers (LS13.0T and LS15.0T)</td><td class="${td}">As above</td></tr>
               <tr><td class="${td}">LS8.0T-C2 (Rev. 1.5)</td><td class="${td}">Console assembly, 2 console masts</td><td class="${td}">As above</td></tr>
               <tr><td class="${td}">LSPRO1 and LSPRO2</td><td class="${td}">Console assembly, 2 console masts, 2 handlebars</td><td class="${td}">As above</td></tr>
-              <tr><td class="${td}">LS16.9T (Rev. 1.1)</td><td class="${td}">Console masts and console (with mast boots and handlebar covers shown in its parts drawing)</td><td class="${td}">As above, with wheel locks</td></tr>
+              <tr><td class="${td}">LS16.9T (Rev. 1.1)</td><td class="${td}">Console masts and console; its drawings also label console mast boots and handlebar covers</td><td class="${td}">As above, with rear wheel locks</td></tr>
             </tbody>
           </table></div>
           <p>
@@ -239,9 +239,9 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What the manuals say about moving it in pieces</h3>
           <p>
-            Every folding LIVESTRONG owner&rsquo;s manual we read carries a version of the same unpacking warning: once
-            the banding straps are cut, do not lift or transport the unit unless it is fully assembled and in the
-            upright folded position with the lock latch secure; never open the box on its side; and never grab any
+            Every folding LIVESTRONG owner&rsquo;s manual we read carries a version of the same unpacking warning (the LSPRO
+            guide&rsquo;s shorter version just says fully assembled): once the banding straps are cut, do not lift or
+            transport the unit unless it is fully assembled and in the upright folded position with the lock latch secure; never open the box on its side; and never grab any
             part of the incline frame to lift or move it. The reason is printed beside it: the deck is held up by
             high-pressure shocks and may spring open if mishandled. Johnson also tells owners to unpack and assemble
             the unit where it will be used.
@@ -336,8 +336,9 @@ export default {
             <li><strong>Folding, four wheels with locks (LS16.9T).</strong> Push down on the top lever of each rear wheel
             lock to release it, grasp the handlebars and move the treadmill slowly. At the new spot, push down on the
             bottom levers to lock both rear wheels; the guide says both must be locked before use.</li>
-            <li><strong>Non-folding (LSPRO2).</strong> Johnson&rsquo;s general guide for non-folding treadmills says to grasp
-            the rear frame, tilt the treadmill up and roll it.</li>
+            <li><strong>Non-folding (LSPRO2).</strong> The LSPRO Treadmill Guide describes only the folding method. Johnson&rsquo;s
+            general Treadmill Guide, for non-folding treadmills, says to grasp the rear frame, tilt the treadmill up and
+            roll it.</li>
           </ol>
           <p>
             The Treadmill Guide adds a plain warning: Johnson&rsquo;s treadmills are heavy, so use care and extra help
@@ -409,8 +410,8 @@ export default {
           </p>
           <p>
             The LS10.0T sizes are the dated figures from our LS10.0T review (7 December 2026), which took them from an
-            Amazon listing for the 2012 LS10.0T-2, a December 2010 review and a 2012 European owner&rsquo;s manual. We have
-            not been able to re-read that listing; it no longer appears in Amazon search results.
+            Amazon listing for the 2012 LS10.0T-2, a December 2010 review and a 2012 European owner&rsquo;s manual. We could not
+            re-read that listing: it did not appear in an Amazon search for &ldquo;livestrong treadmill&rdquo; on 22 December 2026.
           </p>`,
     },
   ],
