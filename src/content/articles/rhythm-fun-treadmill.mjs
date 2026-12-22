@@ -166,7 +166,7 @@ export default {
             are looking for the AP01 or AP02, the
             <a href="#discontinued" class="text-[#0F62FE] font-medium">section on discontinued models</a>
             explains what happened to them.
-          </p>`,
+           If you are still choosing between makers, our <a href="/walking-pad-brands-compared/" class="text-[#0F62FE] font-medium">walking pad brands compared</a> guide lines up 11 brands, from UREVO and WalkingPad to Trisomy and MERACH, on Amazon price, incline, weight limit and warranty.</p>`,
     },
     {
       id: 'who-is-rhythm-fun',

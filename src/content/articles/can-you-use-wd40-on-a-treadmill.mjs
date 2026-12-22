@@ -46,7 +46,7 @@ export default {
             something noisy is that the noise stops, and people reasonably conclude it lubricated.
             What it did was dissolve the deposit causing the noise. Days later the noise returns,
             usually worse.
-          </p>`,
+           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing.</p>`,
     },
     {
       id: 'what-it-does-to-deck',

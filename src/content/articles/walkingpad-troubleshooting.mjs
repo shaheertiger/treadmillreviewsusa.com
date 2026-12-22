@@ -68,7 +68,7 @@ export default {
       html: `          <p>
             WalkingPad’s troubleshooting article starts with power, and gives a short table for a black screen. Work
             through it in order:
-          </p>
+           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">What you see</th><th class="${th}">Likely cause (WalkingPad)</th><th class="${th}">What to do</th></tr></thead>
             <tbody>

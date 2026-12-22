@@ -53,7 +53,7 @@ export default {
             are that running time is built before speed, and that your heart and lungs adapt faster
             than your bones and tendons. Feeling able to do more is not, on its own, a reason to do
             more.
-          </p>`,
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>`,
     },
     {
       id: 'doctor-first',

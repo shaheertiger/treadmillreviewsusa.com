@@ -53,7 +53,7 @@ export default {
             exact model, and it is worth looking up before you decide how many people you need. If
             you no longer have the manual, the model number is usually on a sticker near the front
             of the frame or under the motor hood, and most manufacturers keep manuals online.
-          </p>`,
+           For the size of every model, folded and taken apart, see our guide to <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a>.</p>`,
     },
     {
       id: 'measure-the-route',

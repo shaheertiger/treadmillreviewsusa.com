@@ -96,7 +96,7 @@ export default {
             page offers a separate downloadable manual for each model (TM037, TM037 Pro, TM037 Pink, TM007, TM015,
             TM032, TM029 Pro and TM029 FOLD). Here is what the sources we read on 3 December 2026 state about the
             walking pads.
-          </p>
+           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

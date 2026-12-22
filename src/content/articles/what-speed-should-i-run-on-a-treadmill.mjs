@@ -73,7 +73,7 @@ export default {
             age, fitness, heat and how you slept all move the number by several tenths of a mile
             per hour. Use the column that matches your experience as a starting point, then adjust
             by feel.
-          </p>
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

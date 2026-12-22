@@ -91,7 +91,7 @@ export default {
       html: `          <p>
             Three things save time on any LIVESTRONG repair: knowing the exact version, having the right
             manual open, and working safely on a machine that is now well over a decade old.
-          </p>
+           For the size of every model, folded and taken apart, see our guide to <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a>.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Find the TM number</h3>
           <p>
             LIVESTRONG model names hide several hardware versions. The LS10.0T alone exists as TM406, TM406B,

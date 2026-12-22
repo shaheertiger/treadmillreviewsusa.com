@@ -82,7 +82,7 @@ export default {
             hours, or in the expectation of long manufacturer support. The rest of this page explains
             why each of those conditions is there.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
-          </p>`,
+           Amazon brand CIIHI sells 15% and 18% auto-incline treadmills from $199.99, a 450 lb model and a senior walker with front and side rails; our <a href="/ciihi-treadmills/" class="text-[#0F62FE] font-medium">CIIHI treadmill reviews</a> check each listing's specs and warranty.</p>`,
     },
     {
       id: 'is-wellfit-legit',

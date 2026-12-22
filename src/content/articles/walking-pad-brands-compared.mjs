@@ -5,7 +5,7 @@ export default {
   slug: 'walking-pad-brands-compared',
   title: 'Compare Brands of Walking Pads (2026): 11 Brands Side by Side',
   description:
-    'Walking pad brands compared on Amazon, 22 Dec 2026: 11 brands from $94.99 (Yagud) to $1,299 (WalkingPad), with top speed, incline, 220 to 450 lb limits and warranty.',
+    'Walking pad brands compared: 11 brands on Amazon from $94.99 (Yagud) to $1,299 (WalkingPad), with top speed, incline, 220 to 450 lb limits and warranty.',
   crumbLabel: 'Walking Pad Brands Compared',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Comparison',

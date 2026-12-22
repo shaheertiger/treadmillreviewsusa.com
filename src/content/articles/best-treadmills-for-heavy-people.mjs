@@ -49,7 +49,7 @@ export default {
             machines rated 350 lbs and above rather than machines rated 300. That single
             adjustment does more for your experience and the machine's lifespan than any other
             decision on this page. By that rule, a budget pad from <a href="/akluer-treadmills/" class="text-[#0F62FE] font-medium">AKLUER</a>, which rates every current model for 330 lb, suits users up to roughly 255 to 280 lb.
-           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>`,
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>. Amazon brand CIIHI sells 15% and 18% auto-incline treadmills from $199.99, a 450 lb model and a senior walker with front and side rails; our <a href="/ciihi-treadmills/" class="text-[#0F62FE] font-medium">CIIHI treadmill reviews</a> check each listing's specs and warranty.</p>`,
     },
     {
       id: 'criteria',

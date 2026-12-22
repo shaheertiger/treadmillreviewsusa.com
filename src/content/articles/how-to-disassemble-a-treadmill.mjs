@@ -48,7 +48,7 @@ export default {
           </p>
           <p>
             Three habits make the difference:
-          </p>
+           For the size of every model, folded and taken apart, see our guide to <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a>.</p>
           <ul>
             <li><strong>Photograph each stage</strong> before you undo it, especially every
             connector.</li>

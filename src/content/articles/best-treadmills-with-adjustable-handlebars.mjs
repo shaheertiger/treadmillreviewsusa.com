@@ -65,7 +65,7 @@ export default {
             positions, the only tilting bar, the lowest price. Every price is the one Amazon showed on Monday 7 December
             2026; the WalkingPad X214 was the same price on WalkingPad's own store that day.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-          </p>
+           Amazon brand CIIHI sells 15% and 18% auto-incline treadmills from $199.99, a 450 lb model and a senior walker with front and side rails; our <a href="/ciihi-treadmills/" class="text-[#0F62FE] font-medium">CIIHI treadmill reviews</a> check each listing's specs and warranty.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

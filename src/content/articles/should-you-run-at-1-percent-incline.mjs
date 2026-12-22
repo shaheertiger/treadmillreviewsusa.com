@@ -69,7 +69,7 @@ export default {
       html: `          <p>
             The answer depends on how your console counts incline. There are four common systems,
             and the display tells you which one you have.
-          </p>
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>
           <p>
             <strong>Percent display in 0.5% steps.</strong> This is the most common layout on
             powered-incline home and gym treadmills. The display reads 0.0, 0.5, 1.0, 1.5 and so

@@ -68,6 +68,13 @@ export const SECTIONS: Section[] = [
         name: 'Home & everyday running',
         pages: [
           {
+            title: 'Which Treadmill Has the Best Deck and Motor? (2026): 6 Picks',
+            description:
+              'The Landice L8 has the best deck and motor we found: a 4 HP continuous-duty motor, a 1-inch reversible 22 x 63 in. deck and lifetime parts. Six picks compared.',
+            badge: 'Roundup',
+            url: '/which-treadmill-has-the-best-deck-and-motor/',
+          },
+          {
             title: 'Best Treadmills for Home',
             description:
               'Seven home treadmills ranked on motor, deck, incline and warranty, and which type of home buyer you are.',
@@ -1891,6 +1898,20 @@ export const SECTIONS: Section[] = [
         name: 'Consumer brands',
         pages: [
           {
+            title: 'Compare Brands of Walking Pads (2026): 11 Brands Side by Side',
+            description:
+              'Walking pad brands compared: 11 brands on Amazon from $94.99 (Yagud) to $1,299 (WalkingPad), with top speed, incline, 220 to 450 lb limits and warranty.',
+            badge: 'Review',
+            url: '/walking-pad-brands-compared/',
+          },
+          {
+            title: 'CIIHI Treadmill Reviews (2026): Incline, 450 lb and Senior Models',
+            description:
+              'CIIHI sells 5 treadmills on Amazon, $199.99 to $499.99 on 22 Dec 2026: an 18% model, three 15% auto-incline models up to 450 lb, and a senior walker.',
+            badge: 'Review',
+            url: '/ciihi-treadmills/',
+          },
+          {
             title: 'FLIMDER Treadmill Reviews (2026): Senior, Folding and Pad Models',
             description:
               'FLIMDER sells 6 treadmills and walking pads on Amazon, $129.99 to $399.99 on 20 Dec 2026. The $139.99 pad suits a desk; the Senior handrail model costs more.',
@@ -3396,6 +3417,13 @@ export const SECTIONS: Section[] = [
         name: 'Start here',
         pages: [
           {
+            title: 'LIVESTRONG Treadmill Dimensions: LS10.0T 72 x 35 in., All Models',
+            description:
+              'LIVESTRONG treadmill dimensions: the LS10.0T is about 72 x 35 x 63 in. in use and 43 in. deep folded. Johnson manuals for the other models print no size.',
+            badge: 'Guide',
+            url: '/livestrong-treadmill-dimensions/',
+          },
+          {
             title: 'Can You Use NordicTrack 2450 Without iFIT? What the Screen Shows',
             description:
               'Yes. The Commercial 2450 runs in manual mode with no iFIT plan: 0-14 mph, -3% to 12% incline and live stats on screen. Streaming needs $39/mo Pro.',
@@ -4735,6 +4763,13 @@ export const SECTIONS: Section[] = [
             url: '/how-to-lubricate-a-walking-pad/',
           },
           {
+            title: 'Best Walking Pad Lubricant (2026): 7 Silicone Picks From $6.98',
+            description:
+              'The best walking pad lubricant is 100% silicone in a bottle with a long tube: Godora’s 4 oz, 1000 cSt bottle was $8.98. UREVO manuals say 5–10 ml a time.',
+            badge: 'Guide',
+            url: '/best-walking-pad-lubricant/',
+          },
+          {
             title: 'Walking Pad Not Working',
             description:
               'Power, safety key, remote, belt and auto-stop: walking pad fixes in the order worth checking.',
@@ -5459,6 +5494,13 @@ export const SECTIONS: Section[] = [
               'Typical easy, brisk and fast walking speeds, and how to find yours with the talk test.',
             badge: 'Speed',
             url: '/what-speed-should-i-walk-on-a-treadmill/',
+          },
+          {
+            title: 'Average Jogging Speed by Age on a Treadmill: 5.1 to 7.3 mph',
+            description:
+              'Recreational 10K runners averaged 7.3 mph (men) and 6.1 mph (women) at 18-23, falling to 5.8 and 5.1 mph at 65+. Easy treadmill jogs sit slower than that.',
+            badge: 'Guide',
+            url: '/average-jogging-speed-by-age/',
           },
           {
             title: 'Average Walking Speed on a Treadmill: mph and km/h by Age and Sex',

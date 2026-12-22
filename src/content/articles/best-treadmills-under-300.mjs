@@ -74,7 +74,7 @@ export default {
             is missing from all five spec lines for the same reason: on every pad where an independent
             source has checked, the advertised figure did
             not match the manual, the motor label or both. For the rest of that brand’s range, see <a href="/how-much-does-a-deerrun-walking-pad-cost/" class="text-[#0F62FE] font-medium">how much a DeerRun walking pad costs</a>.
-          </p>`,
+           Amazon brand CIIHI sells 15% and 18% auto-incline treadmills from $199.99, a 450 lb model and a senior walker with front and side rails; our <a href="/ciihi-treadmills/" class="text-[#0F62FE] font-medium">CIIHI treadmill reviews</a> check each listing's specs and warranty.</p>`,
     },
     {
       id: 'how-we-chose',

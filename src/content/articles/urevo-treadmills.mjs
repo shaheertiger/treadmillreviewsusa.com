@@ -242,7 +242,7 @@ export default {
             or Amazon listings put at 242 to 300 lb. Our
             <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium">best walking pads</a>
             roundup shows how three of these pads compare with WalkingPad and MERACH. <a href="/funmily-treadmills/" class="text-[#0F62FE] font-medium">FUNMILY</a> has the same habit, with one pad listed at 300, 350 or 400 lb depending on the page. For pads whose incline changes from a remote or app, see our <a href="/best-auto-incline-walking-pads/" class="text-[#0F62FE] font-medium">best auto incline walking pads</a> guide. If you want more climb than a walking pad gives, see our <a href="/best-25-percent-incline-treadmills/" class="text-[#0F62FE] font-medium">best 25% incline treadmills</a> guide.
-          </p>`,
+           If you are still choosing between makers, our <a href="/walking-pad-brands-compared/" class="text-[#0F62FE] font-medium">walking pad brands compared</a> guide lines up 11 brands, from UREVO and WalkingPad to Trisomy and MERACH, on Amazon price, incline, weight limit and warranty.</p>`,
     },
     {
       id: 'who-is-urevo',

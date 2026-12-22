@@ -63,7 +63,7 @@ export default {
             pace at roughly 3 mph, with a wide spread around it. Younger adults commonly walk a
             little faster than that, and average walking speeds tend to decline gradually with age,
             so someone in their seventies walking at 2 to 2.5 mph is entirely typical.
-          </p>
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>
           <p>
             Two caveats are worth knowing. First, "average" here means the speed people choose
             when walking somewhere, not a workout speed. Your natural pace getting from the car to
