@@ -5,7 +5,7 @@ export default {
   slug: 'how-many-miles-should-i-walk-on-a-treadmill-a-day',
   title: 'How Many Miles Should I Walk on a Treadmill a Day? By Goal',
   description:
-    'Most adults need about 1.5 to 3 treadmill miles a day: 30 to 60 minutes at 3 mph meets the 150 to 300 weekly minutes. Step targets equal 2.5 to 4.5 miles.',
+    'Most adults need about 1.5 to 3 treadmill miles a day: 30 to 60 minutes at 3 mph meets the 150 to 300 weekly minutes. Step targets equal 2.5 to 4 miles.',
   crumbLabel: 'Miles to Walk on a Treadmill a Day',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
@@ -16,7 +16,7 @@ export default {
   socialProof: '1.0k',
   h1: ['How Many Miles Should I Walk', 'on a Treadmill a Day?'],
   standfirst:
-    'For most adults, about 1.5 to 3 miles a day on five days a week. That is 30 to 60 minutes at a brisk 3 mph, which covers the 150 to 300 minutes of moderate activity US guidelines ask for. If you count steps instead, the research-backed targets work out to roughly 2.5 to 4.5 miles of total walking a day, treadmill and everything else combined.',
+    'For most adults, about 1.5 to 3 miles a day on five days a week. That is 30 to 60 minutes at a brisk 3 mph, which covers the 150 to 300 minutes of moderate activity US guidelines ask for. If you count steps instead, the research-backed targets work out to roughly 2.5 to 4 miles of total walking a day at an average stride, treadmill and everything else combined.',
   ctas: [
     { label: 'Miles by Goal', href: '#miles-by-goal' },
     { label: 'Time per Mile', href: '#minutes-per-mile' },
@@ -178,7 +178,7 @@ export default {
             not treadmill steps. The people in the lowest quarter of Paluch's study were still
             taking about 3,500 steps a day just living their lives. So if your goal is 8,000 steps
             and your ordinary day already gives you 3,000 to 4,000, the treadmill only needs to
-            supply the remaining 4,000 to 5,000, which at a 26-inch step is roughly 2 to 2.4 miles.
+            supply the remaining 4,000 to 5,000, which at a 26-inch step is roughly 1.6 to 2 miles.
             A step counter worn all day tells you your own background number; subtract it from your
             target and the gap is your treadmill distance.
           </p>`,
@@ -547,7 +547,7 @@ export default {
     },
     {
       title: 'Counting treadmill miles as your whole step total',
-      body: 'Step research counts every step of the day. If your target is 8,000 steps and you already take 3,500 around the house and office, the treadmill only needs to cover the gap, about 2 miles at a 26-inch step. Wear a counter for a normal week before setting the treadmill share.',
+      body: 'Step research counts every step of the day. If your target is 8,000 steps and you already take 3,500 around the house and office, the treadmill only needs to cover the gap of 4,500 steps, a little under 2 miles at a 26-inch step. Wear a counter for a normal week before setting the treadmill share.',
     },
     {
       title: 'Jumping straight to the full distance',

@@ -310,8 +310,8 @@ export default {
           </p>
           <p>
             Before you do, two practical checks. Find the model number on the frame sticker and
-            download that exact manual, since NordicTrack and ProForm reuse names across years with
-            different hardware. And if the machine is under warranty, read the warranty terms in
+            download the manual for that exact number, not just the model name: one name can cover
+            several versions (ManualsLib lists five separate manuals under "Sole F80" alone). And if the machine is under warranty, read the warranty terms in
             the manual for anything about who may service it, given the instruction above about
             the motor hood.
           </p>`,
@@ -380,6 +380,65 @@ export default {
             <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>Walking pads</a> are the exception: at 50 to 75 lb, one person can carry one, but the
             length still makes a stair turn awkward and a second person on the bottom end is a
             sensible precaution.
+          </p>`,
+    },
+    {
+      id: 'stairs-kit',
+      heading: 'Moving a Heavy Treadmill Up the Stairs: Kit, Crew and Weight per Person',
+      html: `          <p>
+            Going up is harder than coming down. You are lifting the full weight against gravity
+            on every step rather than controlling a descent, and the people doing the work tire as
+            the flight goes on. Plan it as a short job with the right equipment, not a long one
+            with willpower.
+          </p>
+          <p>
+            <strong>The dolly.</strong> A standard two-wheel hand truck is the wrong tool for a
+            full-size treadmill. What you want is an appliance dolly: taller, with a ratchet strap
+            and rails or skids on the back that ride over each stair nosing. As one example of what
+            a rental counter offers, U-Haul's rental page on 23 December 2026 listed its appliance
+            dolly as "Heavy-duty, 700 lb. capacity", with a "Nylon strap to secure items" and rub
+            rails, at $10 for an in-town rental. Its standard utility hand truck was listed at
+            "500 lb. capacity" for $7. Every machine in our weights table is well within the
+            appliance dolly's rating. Powered stair-climbing dollies also exist; if you hire one,
+            follow its instructions on load limits and stair angle.
+          </p>
+          <p>
+            <strong>Straps.</strong> Bring at least two ratchet straps or heavy cam straps beyond
+            the one on the dolly: one around the folded deck and upright frame so the deck cannot
+            open, and one fixing the treadmill to the dolly at a second height so it cannot pivot
+            sideways around a single strap. Pad the straps where they cross plastic covers or the
+            console.
+          </p>
+          <p>
+            <strong>Do the arithmetic for each person.</strong> Divide the unit weight by the
+            number of people lifting — not counting the spotter — and then assume the person on
+            the heavy end takes more than that, because the motor sits at the front. A Sole F85 at
+            its listed 250 lb is 125 lb each for two people even if the load were perfectly
+            balanced, which it is not. A Horizon 7.0 AT at 277 lb is over 90 lb each for three
+            lifters before you account for the motor end. On a dolly, the dolly carries the weight
+            and the people control it, which is precisely why the dolly is worth $10.
+          </p>
+          <p>
+            <strong>Crew.</strong> For a machine in the 180 to 280 lb range, a workable crew is
+            three: one on the dolly handle above, one below steadying the load from the side, and
+            one spotter calling steps and watching the walls, the ceiling and the bannister. Add a
+            fourth if the staircase turns, so that someone can stand on the landing and guide the
+            pivot.
+          </p>
+          <p>
+            <strong>The sequence.</strong> Fold, lock and strap the deck. Stand the treadmill on the
+            dolly's toe plate with the heavy motor end down, strap it at two points, and tip it back
+            until the dolly carries the weight. At the bottom step, the handle operator goes up
+            first and pulls the dolly up one step at a time, letting the rails ride over each
+            nosing; the helper below keeps it straight and never stands directly beneath it. Pause
+            on every landing. At the top, roll it clear of the stairs before anyone lets go, then
+            switch back to the treadmill's own transport wheels on the flat.
+          </p>
+          <p>
+            <strong>Coming down</strong> reverses the roles: the handle operator stays above and
+            lets the dolly down one step at a time, and the helper below guides rather than holds.
+            The same rule applies in both directions — if anyone loses grip, the dolly should stop
+            on the stairs, and nobody should be in the path to catch it.
           </p>`,
     },
     {
