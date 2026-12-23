@@ -14,16 +14,22 @@ Built 2026-12-23 by `node scripts/perf-report.mjs` from 211 export(s) in `resear
 
 The daily run writes these six. Each engine's picks come from the page types that engine rewards (its own visitors per page; for Bing also its click-through rate). If a pick turns out to be covered by an existing page, mark it skipped and take the next item in that engine's ranking.
 
-**Bing (also Yahoo, MSN, Copilot)** (220 visitors, 2026-12-16 to 2026-12-23; top types: health/fitness question 3.26x, roundup: treadmills & pads 2.11x, guide/question 1.78x, fix 1.57x)
+**Bing (also Yahoo, MSN, Copilot)** (Vercel 16–22 Dec: Bing 313, Yahoo 131)
 
-- **PICK** `best-walking-pads-with-decline`: roundup: treadmills & pads (roundup-queue.md)
-- **PICK** `tempo-treadmill-troubleshooting`: fix (queue.md)
-- **PICK** `how-much-does-a-famistar-treadmill-cost`: cost/price (queue.md)
+- **PICK** `treadmill-motor-voltage` → parent /ac-vs-dc-treadmill-motor/ — "are treadmill motors 12 v" (1 click)
+- **PICK** `how-much-does-a-famistar-treadmill-cost` → parent /famistar-treadmill/ — "famistar f70 treadmill reviews", "famistar.net discount codes" (queue fallback)
+- **PICK** `heart-rate-too-high-on-treadmill` → parent /what-speed-should-i-walk-on-a-treadmill/ (4 Bing) — health question, Bing's best type (queue fallback)
 
-**DuckDuckGo** (465 visitors, 2026-12-16 to 2026-12-23; top types: fix 1.76x, roundup: treadmills & pads 1.69x, guide/question 1.42x, maintenance/how-to 1.21x)
+**DuckDuckGo** (619 visitors, 16–22 Dec)
 
-- **PICK** `best-2-5-hp-treadmills`: roundup: treadmills & pads (roundup-queue.md)
-- **PICK** `lifesmart-60ts-proflex-treadmill`: model review (queue.md)
+- **PICK** `how-to-adjust-a-walking-pad-belt` → parent /how-to-lubricate-a-walking-pad/ (14 DDG, rising 17 → 21)
+- **PICK** `treadmill-walking-when-overweight` → parent /best-walking-treadmills/ (frozen; 14 DDG)
+- **PICK** `how-many-miles-should-i-walk-on-a-treadmill-a-day` → parent /best-walking-pads/ (23 DDG)
+
+**Skipped (already answered):** Yesoul T3S (/yesoul-t3s-plus-treadmill/), old ProForm problems (/old-proform-treadmill-problems/), most incline on a treadmill (/treadmills-with-the-highest-incline/), ProForm reset button (/how-to-reset-proform-treadmill/), Commercial LE vs 1250 quiet, NordicTrack X24, Precor price, moving a treadmill upstairs (/can-you-put-a-treadmill-upstairs/), drive belt cost, LifeSmart 4500, jogging walking pads; LifeSmart 60TS ProFlex (no reachable source).
+
+**CTR fix:** /treadmill-warranty-guide/ (114 impressions, position 3.0, 0 clicks).
+**Expand:** /how-to-move-a-treadmill/ (rising 0 → 4; Bing "moving heavy treadmill up the stairs" 1 click, "how to take nordic track treadmill apart before moving").
 
 ### Queue order (for reference)
 
