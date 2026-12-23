@@ -1074,6 +1074,13 @@ export const SECTIONS: Section[] = [
         name: 'Budget tiers',
         pages: [
           {
+            title: 'How Much Does a Famistar Treadmill Cost? (2026): Every Model',
+            description:
+              'Famistar treadmills cost $268.99 to $799.99 on famistar.net on 23 Dec 2026, and its walking pad $165.99. Every model priced, plus shipping and warranty.',
+            badge: 'Cost',
+            url: '/how-much-does-a-famistar-treadmill-cost/',
+          },
+          {
             title: 'Best Treadmills Under $500',
             description:
               'What this budget genuinely buys — and why a walking pad is usually the better product here.',
@@ -3667,6 +3674,13 @@ export const SECTIONS: Section[] = [
             badge: 'Spec',
             url: '/ac-vs-dc-treadmill-motor/',
           },
+          {
+            title: 'Are Treadmill Motors 12 V? Treadmill Motor Voltage Explained',
+            description:
+              'No. Home treadmill drive motors are rated 90, 130 or 180 volts DC, not 12 V. The 12 V figure comes from slow belt speeds and low-voltage console circuits.',
+            badge: 'Guide',
+            url: '/treadmill-motor-voltage/',
+          },
         ],
       },
       {
@@ -4763,6 +4777,13 @@ export const SECTIONS: Section[] = [
             url: '/how-to-lubricate-a-walking-pad/',
           },
           {
+            title: 'How to Adjust a Walking Pad Belt: Center It and Tighten It',
+            description:
+              'Adjust a walking pad belt at the 2 rear roller bolts: a 1/4 turn clockwise on the side it drifts toward to center it, equal turns on both to tighten it.',
+            badge: 'Guide',
+            url: '/how-to-adjust-a-walking-pad-belt/',
+          },
+          {
             title: 'Best Walking Pad Lubricant (2026): 7 Silicone Picks From $6.98',
             description:
               'The best walking pad lubricant is 100% silicone in a bottle with a long tube: Godora’s 4 oz, 1000 cSt bottle was $8.98. UREVO manuals say 5–10 ml a time.',
@@ -5069,6 +5090,20 @@ export const SECTIONS: Section[] = [
       {
         name: 'Start here',
         pages: [
+          {
+            title: 'How Many Miles Should I Walk on a Treadmill a Day? By Goal',
+            description:
+              'Most adults need about 1.5 to 3 treadmill miles a day: 30 to 60 minutes at 3 mph meets the 150 to 300 weekly minutes. Step targets equal 2.5 to 4 miles.',
+            badge: 'Guide',
+            url: '/how-many-miles-should-i-walk-on-a-treadmill-a-day/',
+          },
+          {
+            title: 'Treadmill Walking When Overweight: A Gentle 8-Week Start Plan',
+            description:
+              'Start with 5-minute walks at an easy pace, build to 10 minutes three times a day, then 150 minutes a week. Slower speed plus incline eases knee load.',
+            badge: 'Guide',
+            url: '/treadmill-walking-when-overweight/',
+          },
           {
             title: 'Treadmill Workouts',
             description:
@@ -5494,6 +5529,13 @@ export const SECTIONS: Section[] = [
               'Typical easy, brisk and fast walking speeds, and how to find yours with the talk test.',
             badge: 'Speed',
             url: '/what-speed-should-i-walk-on-a-treadmill/',
+          },
+          {
+            title: 'Why Is My Heart Rate So High on the Treadmill? 9 Common Causes',
+            description:
+              'Heart rate too high on a treadmill? Usually pace or incline is too hard, the room is hot, or the sensor is off. 9 causes, zones by age and when to slow down.',
+            badge: 'Guide',
+            url: '/heart-rate-too-high-on-treadmill/',
           },
           {
             title: 'Average Jogging Speed by Age on a Treadmill: 5.1 to 7.3 mph',

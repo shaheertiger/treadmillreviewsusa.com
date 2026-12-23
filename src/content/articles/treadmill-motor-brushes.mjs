@@ -48,7 +48,7 @@ export default {
             an over-tight belt causes the same symptoms far more often, so check lubrication and
             tension before ordering parts. And if the commutator under the brushes is grooved,
             burnt or pitted, new brushes will not fix the motor; that is a motor-shop job. On a ProForm, our guide to a <a href="/proform-treadmill-humming-but-wont-move/" class="text-[#0F62FE] font-medium">treadmill that hums but won’t move</a> puts brushes in context with the other causes.
-           If you are choosing on build quality alone, our guide to <a href="/which-treadmill-has-the-best-deck-and-motor/" class="text-[#0F62FE] font-medium">which treadmill has the best deck and motor</a> compares continuous motor ratings, roller sizes, deck thickness and motor warranties across nine home treadmills.</p>`,
+           If you are choosing on build quality alone, our guide to <a href="/which-treadmill-has-the-best-deck-and-motor/" class="text-[#0F62FE] font-medium">which treadmill has the best deck and motor</a> compares continuous motor ratings, roller sizes, deck thickness and motor warranties across nine home treadmills. Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>`,
     },
     {
       id: 'which-motors',

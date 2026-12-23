@@ -77,7 +77,7 @@ export default {
             listed was in stock except two TM037 Pink colours.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
-          </p>
+           Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
               <tr>

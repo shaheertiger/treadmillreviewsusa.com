@@ -75,7 +75,7 @@ export default {
             Each card links to the Amazon listing we matched by ASIN. We ranked on three questions: does the treadmill
             read a chest strap, does it come with one, and does it have programs that use your heart rate rather than
             just showing it. Hand-grip sensors alone did not qualify a machine, for the reasons below.
-          </p>
+           If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop.</p>
           <p>
             If you already own a strap, the receiver matters more than the bundle. Our
             <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium">best heart rate monitors for treadmill</a>

@@ -72,7 +72,7 @@ export default {
             deck&rsquo;s size, thickness, rollers and warranty. Three are sold on Amazon (Spirit XT385, Sole F89,
             Sole F80); three are sold by their makers and dealers (Landice L8, TRUE Performance 1000, Horizon
             7.8 AT), so their prices are from the maker&rsquo;s own store on 22 December 2026.
-          </p>
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>
           <p>
             We deliberately left out the machines that already top our other heavy-duty lists. The Spirit XT485 and
             XT285 and the Horizon 7.4 AT lead our

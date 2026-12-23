@@ -78,7 +78,7 @@ export default {
             <a href="/treadmill-weight-capacity-guide/" class="text-[#0F62FE] font-medium">treadmill weight capacity guide</a>:
             50 lb over your weight for walking and 75 to 100 lb over for running. Read across the
             row for your heaviest regular user, not the average of the household.
-          </p>
+           If you are starting at a higher body weight, our guide to <a href="/treadmill-walking-when-overweight/" class="text-[#0F62FE] font-medium">treadmill walking when overweight</a> sets out an 8-week plan that starts with 5-minute walks and uses incline instead of speed.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

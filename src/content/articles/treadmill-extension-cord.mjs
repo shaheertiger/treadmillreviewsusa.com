@@ -55,7 +55,7 @@ export default {
             trips the moment the belt starts. The sections below cover each of those in turn, along
             with replacing a damaged power cord and the placement choices that make the whole
             question go away.
-          </p>`,
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>`,
     },
     {
       id: 'why-no',

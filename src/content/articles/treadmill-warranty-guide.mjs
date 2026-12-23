@@ -44,7 +44,7 @@ export default {
           <p>
             If you read only three things, read the labour term, whether service is in-home, and the
             exclusions. Those decide what a failure in year three actually costs you. <a href="/serenelife-treadmills/" class="text-[#0F62FE] font-medium">SereneLife’s treadmills</a>, for example, list a one-year warranty, which has long ended by year three.
-          </p>`,
+           Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price.</p>`,
     },
     {
       id: 'tiers',

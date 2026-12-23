@@ -50,7 +50,7 @@ export default {
           <p>
             And before any of it: heart rate on a treadmill is a training aid, not a health
             measurement. The note above explains why that distinction matters.
-          </p>`,
+           If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop.</p>`,
     },
     {
       id: 'three-sources',

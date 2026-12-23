@@ -74,7 +74,7 @@ export default {
       html: `          <p>
             The real cost depends far more on which route you take than on the belt itself. The table puts the five
             routes side by side with the prices we could confirm on Monday 7 December 2026, before tax and shipping.
-          </p>
+           For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

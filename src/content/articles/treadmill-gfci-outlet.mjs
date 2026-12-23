@@ -84,7 +84,7 @@ export default {
             the hot wire and the current coming back on the neutral. In a healthy circuit those two
             are the same. If some current is missing, it has found another route home — through the
             ground wire, through water, or through a person — and the GFCI cuts the power.
-          </p>
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>
           <p>
             The threshold is tiny. The US Office of Congressional Workplace Rights, summarising the
             National Electrical Code's definition, describes GFCIs as devices that stop current flow

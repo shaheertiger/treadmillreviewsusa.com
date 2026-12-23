@@ -51,7 +51,7 @@ export default {
             The rest of this page works through each pattern in turn, starting with the test that
             sorts them, and links out to the neighbouring guides where a cause already has its own
             page rather than repeating it here.
-          </p>`,
+           For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>.</p>`,
     },
     {
       id: 'sort-by-rhythm',

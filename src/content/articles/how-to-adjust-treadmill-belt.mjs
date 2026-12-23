@@ -55,7 +55,7 @@ export default {
             <a href="#lift-test" class="text-[#0F62FE] font-medium">lift test section</a> below;
             if the belt is wandering and the tension is already right, go straight to
             <a href="/how-to-center-treadmill-belt/" class="text-[#0F62FE] font-medium">how to centre a treadmill belt</a>.
-          </p>`,
+           For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>.</p>`,
     },
     {
       id: 'tension-vs-tracking',

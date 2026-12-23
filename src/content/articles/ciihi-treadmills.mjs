@@ -260,7 +260,7 @@ export default {
             treadmill” and “CIIHI treadmill for seniors” on 22 December 2026 returned five treadmills for people and two
             <a href="/best-dog-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>dog treadmills</a> with that brand field, plus accessories from other sellers, such as a replacement remote and a
             cover sold as compatible with CIIHI machines.
-          </p>
+           Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price.</p>
           <p>
             We tried to open ciihi.com on 22 December 2026 and the address did not resolve from our connection, so we
             could not read a catalogue, a manual, a company address or a warranty policy there. Everything on this page

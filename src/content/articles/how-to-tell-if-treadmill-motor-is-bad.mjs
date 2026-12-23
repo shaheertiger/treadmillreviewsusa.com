@@ -96,7 +96,7 @@ export default {
             None of these signs proves the motor has failed on its own. Each one is a reason to test. Note
             when the symptom appears, at what speed, and whether someone is on the belt; those three details
             narrow the cause more than anything else.
-          </p>
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>
           <p>
             <strong>1. It hums or tries to start but the belt does not move.</strong> You press start, the
             console counts, and you hear a hum, a click or a brief strain from under the hood, but the belt

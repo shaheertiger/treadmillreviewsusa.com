@@ -53,7 +53,7 @@ export default {
             <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium">best heart rate monitors for treadmill training</a>
             covers straps and arm bands that work with treadmill consoles, watches and apps; this
             page is about which type to choose and why.
-          </p>`,
+           If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop.</p>`,
     },
     {
       id: 'how-chest-straps-work',

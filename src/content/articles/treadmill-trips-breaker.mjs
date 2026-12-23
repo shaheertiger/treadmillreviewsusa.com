@@ -57,7 +57,7 @@ export default {
             If none of them tripped and the machine simply stopped, you are looking at a different
             problem — see
             <a href="/treadmill-shuts-off-by-itself/" class="text-[#0F62FE] font-medium">treadmill shuts off by itself</a>.
-          </p>`,
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>`,
     },
     {
       id: 'when-it-trips',

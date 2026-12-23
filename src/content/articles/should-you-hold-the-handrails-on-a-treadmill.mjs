@@ -52,7 +52,7 @@ export default {
             usual fix is not to grit your teeth and let go at the same settings, but to lower the
             speed or the incline to a level you can manage without holding on, and build back up
             from there.
-           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed.</p>
+           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed. If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop.</p>
           <p>
             One genuine exception: the metal pads on many consoles and handlebars are heart-rate grip
             sensors, and they only work while you hold them. Holding them briefly to take a reading is
