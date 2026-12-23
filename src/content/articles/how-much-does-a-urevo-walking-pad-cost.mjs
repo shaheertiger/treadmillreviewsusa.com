@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-11-27',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'UREVO Walking Pad Cost?'],
   standfirst:
@@ -68,7 +68,7 @@ export default {
       html: `          <p>
             The table gives the price and the “compare at” price on UREVO’s US store on 27 November 2026, before tax and
             any code entered at checkout, with the headline features UREVO lists for each model.
-           Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price.</p>
+           <a href="/famistar-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Famistar</a>'s own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
               <tr>

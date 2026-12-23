@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   h1: ['Treadmill on a GFCI Outlet:', 'Why It Trips and What to Do'],
   standfirst:
     'Many treadmill manuals say the machine is not compatible with GFCI outlets, because a GFCI cuts the power when only a few thousandths of an amp go missing, and a treadmill can get near that in normal running. But a GFCI trip can also be a real fault, and the outlet is often required by code. Here is how to tell which you have, and what to do without removing the protection.',

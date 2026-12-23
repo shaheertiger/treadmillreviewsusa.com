@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Chest Strap vs Wrist Heart Rate',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Comparison',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-23',
   socialProof: '2.1k',
   h1: ['Chest Strap vs Wrist', 'Heart Rate Monitors'],
   standfirst:

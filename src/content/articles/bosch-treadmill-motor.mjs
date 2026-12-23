@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-07',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   method:
     'Based on Amazon listings (titles and bullet points) read through Amazon’s product API on 7 Dec 2026, Cybergoing’s own store catalogue and Bosch’s company page, both read on 7 Dec 2026. Not tested hands-on.',
   h1: ['Bosch Treadmill Motor:', 'Which Walking Pads Use One'],

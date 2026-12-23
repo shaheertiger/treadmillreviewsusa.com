@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'How Long Do Treadmill Motors Last?',
   kicker: 'Ownership',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-09-08',
-  modified: '2026-12-14',
+  modified: '2026-12-23',
   socialProof: '3.0k',
   h1: ['How Long Do', 'Treadmill Motors Last?'],
   standfirst:

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-08',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   socialProof: '1.7k',
   h1: ['Treadmill Extension Cords:', 'What the Manual Says and Why'],
   standfirst:

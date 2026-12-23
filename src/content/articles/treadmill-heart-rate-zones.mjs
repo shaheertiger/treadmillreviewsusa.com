@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treadmill Heart Rate Zones',
   kicker: 'Training Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-09-08',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   socialProof: '3.8k',
   h1: ['Treadmill', 'Heart Rate Zones'],
   standfirst:

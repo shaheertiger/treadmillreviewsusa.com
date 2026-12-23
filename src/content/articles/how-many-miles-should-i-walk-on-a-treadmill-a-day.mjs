@@ -236,7 +236,7 @@ export default {
       heading: 'How Long It Takes to Walk 1 to 5 Miles',
       html: `          <p>
             Once you have a distance in mind, the next question is how much of your day it costs.
-            Minutes per mile is 60 divided by your speed in mph, and the table multiplies that out.
+            <a href="/treadmill-pace-and-speed-chart/" class="text-[#0F62FE] font-medium" data-autolink>Minutes per mile</a> is 60 divided by your speed in mph, and the table multiplies that out.
             Times are rounded to the nearest minute.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
@@ -264,7 +264,7 @@ export default {
             45 minutes, that becomes 1.5, about 1.9, 2.25, about 2.6 and 3 miles. These are the
             distances the belt reports, which is usually close to what your body actually walked;
             if your console and your watch disagree, the distance-accuracy discussion on our
-            fitness tracker page (linked below) explains why.
+            <a href="/best-fitness-trackers/" class="text-[#0F62FE] font-medium" data-autolink>fitness tracker</a> page (linked below) explains why.
           </p>
           <p>
             A useful habit is to pick the time you can reliably give the treadmill first, then let
@@ -312,7 +312,7 @@ export default {
             Tudor-Locke and published in the <em>International Journal of Behavioral Nutrition and
             Physical Activity</em> in 2020, had 80 healthy adults aged 41 to 60 walk on a treadmill
             in 5-minute stages from 0.5 mph upward while their oxygen use was measured. It settled on
-            100 steps a minute as a practical threshold for moderate intensity (3 METs) and 130 steps
+            100 steps a minute as a practical threshold for moderate intensity (3 <a href="/what-are-mets-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>METs</a>) and 130 steps
             a minute for vigorous, matching the group's earlier findings in 21 to 40-year-olds. A
             2023 paper from the same study (McAvoy and colleagues), in 97 adults aged 61 to 85,
             found that 105 steps a minute or more best matched moderate intensity measured against
@@ -407,7 +407,7 @@ export default {
             with a cool-down gap rather than one long one.
           </p>
           <p>
-            <strong>Desk walking.</strong> Walking while working is usually slow, often 1.5 to 2 mph,
+            <strong>Desk walking.</strong> <a href="/treadmill-desk-guide/" class="text-[#0F62FE] font-medium" data-autolink>Walking while working</a> is usually slow, often 1.5 to 2 mph,
             because typing and reading at speed is hard. That still adds up: two hours at 1.5 mph
             is 3 miles. Those miles count fully toward step totals, and they cut sitting time, which
             the ODPHP lists first among the adult guidelines. Whether they also count as
@@ -490,7 +490,7 @@ export default {
             A treadmill can hide fatigue because the belt keeps the pace for you. If your form
             starts to slip, your feet start to scuff, or you find yourself holding the rails to keep
             up, slow down or stop; that is the session telling you it has gone on long enough. Good
-            walking shoes matter more as daily mileage climbs, and so does rotating in rest or
+            <a href="/best-walking-shoes-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>walking shoes</a> matter more as daily mileage climbs, and so does rotating in rest or
             easier days rather than pushing the same distance seven days in a row while you build
             up.
           </p>

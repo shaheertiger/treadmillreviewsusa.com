@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-11-27',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   socialProof: '1.0k',
   h1: ['WalkingPad', 'Troubleshooting'],
   standfirst:

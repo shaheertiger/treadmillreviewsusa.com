@@ -57,8 +57,8 @@ export default {
             <li><strong>Which bolts:</strong> the left and right rear roller bolts, reached through the end caps at the back of the pad.</li>
             <li><strong>Centering:</strong> one bolt only, on the side the belt has moved toward, 1/4 turn clockwise (WalkingPad's A1 and P1 manual says 1/2 turn).</li>
             <li><strong>Tightening:</strong> both bolts, equal turns, clockwise; stop as soon as the slip stops.</li>
-            <li><strong>Test:</strong> run 1 to 2 minutes after each change. UREVO tests a slip fix at under 1.0 mph or 2 to 3 mph depending on the model; WELLFIT checks drift at 2.0 to 3.6 mph.</li>
-            <li><strong>How tight:</strong> WELLFIT says the belt should pull 0.2 to 0.3 inch off the deck; UREVO and WalkingPad warn against over-tightening.</li>
+            <li><strong>Test:</strong> run 1 to 2 minutes after each change. UREVO tests a slip fix at under 1.0 mph or 2 to 3 mph depending on the model; <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> checks drift at 2.0 to 3.6 mph.</li>
+            <li><strong>How tight:</strong> WELLFIT says the belt should pull 0.2 to 0.3 inch off the deck; <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a> and WalkingPad warn against over-tightening.</li>
           </ul>
           <p>
             A belt that slips is often dry before it is loose, so check the lubrication first. Our guide to
@@ -179,8 +179,8 @@ export default {
           <h3 class="${h3}">The tool</h3>
           <p>
             Use the hex key that came with the pad. UREVO's manuals say you must use the associated hex tool; WELLFIT
-            packs a 5 mm Allen wrench with the TM037. The other makers we checked do not print a size, so if you have lost
-            the key, try metric hex keys in the bolt head until one fits snugly with no play. A key that is slightly too
+            packs a 5 mm Allen wrench with the TM037. The other makers we checked do not print a size, so if you have <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium" data-autolink>lost
+            the key</a>, try metric hex keys in the bolt head until one fits snugly with no play. A key that is slightly too
             small rounds the bolt head, and a rounded bolt on a walking pad usually means a call to support. Avoid power
             drivers: the job is measured in quarter turns, and a driver cannot do that.
           </p>
@@ -235,7 +235,7 @@ export default {
           </ol>
           <h3 class="${h3}">WalkingPad's CALI mode</h3>
           <p>
-            The KingSmith manual for the A1, A1 Pro and P1 adds a step other brands do not have. Press and hold the Mode
+            The KingSmith manual for the A1, <a href="/walkingpad-a1-pro-review/" class="text-[#0F62FE] font-medium" data-autolink>A1 Pro</a> and P1 adds a step other brands do not have. Press and hold the Mode
             Switch button and the Acceleration button on the remote together for more than 3 seconds. The front panel
             shows &ldquo;CALI&rdquo; and the belt runs at 4 km/h (2.5 mph). You then turn the screw on the side the belt
             has drifted toward a half turn clockwise, keep the pad running for 1 to 2 minutes, and check whether it needs
@@ -293,7 +293,7 @@ export default {
             None of the manuals sets a maximum. The practical limit is that a belt which needs turn after turn to stop
             slipping is telling you something else is wrong: the deck is still dry, there is too much lubricant on it,
             the belt has stretched past its adjustment range, or the drive side is slipping. UREVO's lubrication pages
-            warn that spraying too much lubricant causes belt slip, so a slip that began right after you lubricated is
+            warn that spraying too much lubricant causes <a href="/treadmill-belt-slipping/" class="text-[#0F62FE] font-medium" data-autolink>belt slip</a>, so a slip that began right after you lubricated is
             more likely too much oil than too little tension. Walk the lubricant in for a few minutes before you reach for
             the hex key.
           </p>`,
@@ -347,7 +347,7 @@ export default {
       heading: 'Walking Pad vs Full-Size Treadmill: What Changes',
       html: `          <p>
             The principle is the same on any treadmill: two rear bolts, one bolt to steer, both bolts to tension. Three
-            things are different on a walking pad.
+            things are different on a <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a>.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

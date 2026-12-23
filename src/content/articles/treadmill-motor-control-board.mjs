@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-07',
-  modified: '2026-12-14',
+  modified: '2026-12-23',
   socialProof: '1.1k',
   h1: ['Treadmill Motor Control Board:', '8 Signs It Has Failed'],
   standfirst:

@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Famistar Treadmill',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-23',
   socialProof: '1.3k',
   h1: ['Famistar Treadmill:', 'Models, Claims and Warranty'],
   standfirst:

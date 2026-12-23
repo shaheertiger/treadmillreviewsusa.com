@@ -165,7 +165,7 @@ export default {
       id: 'heat-airflow',
       heading: 'Causes 2 and 3: A Warm Room, No Airflow and Cardiac Drift',
       html: `          <p>
-            Running or walking outdoors creates its own breeze. On a treadmill you stay in one
+            Running or <a href="/is-walking-on-a-treadmill-the-same-as-walking-outside/" class="text-[#0F62FE] font-medium" data-autolink>walking outdoors</a> creates its own breeze. On a treadmill you stay in one
             place, so unless there is a fan or air conditioning, the warm, moist air your body
             gives off stays around you. Your body has to send more blood to the skin to shed heat
             and you sweat more, which means fluid loss. Both make your heart work harder at the

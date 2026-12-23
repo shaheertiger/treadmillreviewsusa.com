@@ -45,9 +45,9 @@ export default {
           </p>
           <ul>
             <li><strong>90 VDC:</strong> the rating on the Bowflex T6 drive motor in its 2025 service manual,
-            on Landice's 110-volt machines, and on replacement motors listed for the Sole F85 and Spirit XT285.</li>
+            on <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Landice</a>'s 110-volt machines, and on replacement motors listed for the Sole F85 and Spirit XT285.</li>
             <li><strong>130 VDC:</strong> the rating on the replacement motors listed for NordicTrack, ProForm,
-            Gold's Gym and FreeMotion (iFIT-family) machines on Amazon on 23 Dec 2026.</li>
+            Gold's Gym and <a href="/freemotion-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>FreeMotion</a> (iFIT-family) machines on Amazon on 23 Dec 2026.</li>
             <li><strong>180 VDC:</strong> Landice's 220-volt club machines, and generic ZYT-series motors sold
             for imported treadmills.</li>
             <li><strong>About 12 V:</strong> what a DC drive motor receives at roughly 1 mph. Precor's
@@ -139,7 +139,7 @@ export default {
           <p>
             <strong>The wall supply</strong> is what the plug and the power cord are rated for. Sole's 2026 F80
             manual asks for "a 120-volt, 15-amp grounded outlet with only the treadmill plugged into the
-            circuit," and the Bowflex T6 service manual likewise wants a dedicated 15-amp circuit. This is the
+            circuit," and the <a href="/bowflex-t6-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Bowflex T6</a> service manual likewise wants a dedicated 15-amp circuit. This is the
             only voltage the owner chooses, by choosing the outlet.
           </p>
           <p>
@@ -241,7 +241,7 @@ export default {
             becomes a small generator, so with the treadmill unplugged and the motor disconnected from the
             board, walking the belt by hand should make a meter across the motor leads read a few volts that
             rise with speed. Very low or zero voltage, Landice says, means checking the brushes first, since
-            "motor brushes are the leading cause for drive motor failure," and replacing them if they are worn
+            "<a href="/treadmill-motor-brushes/" class="text-[#0F62FE] font-medium" data-autolink>motor brushes</a> are the leading cause for drive motor failure," and replacing them if they are worn
             below a quarter inch.
           </p>`,
     },
@@ -271,7 +271,7 @@ export default {
             but 2.6 HP continuous at 110 volts. Our
             <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a>
             explains which rating to trust when you buy.</li>
-            <li><strong>RPM.</strong> The motor's speed at its rated voltage, such as 4,000 RPM for the Sole F85
+            <li><strong>RPM.</strong> The motor's speed at its rated voltage, such as 4,000 RPM for the <a href="/sole-f85-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F85</a>
             motor or 5,125 RPM for the FreeMotion motor in the table. Pulleys convert that into belt speed, so
             RPM matters when matching a replacement, not when comparing treadmills.</li>
             <li><strong>Part number.</strong> The single most useful line. Replacement sellers list motors by
@@ -351,7 +351,7 @@ export default {
             "will only achieve approximately 7 mph but shows higher speed on display," and gives the cause as
             low AC voltage to the treadmill, with the advice not to use an extension cord and to call an
             electrician if household voltage is low. The logic follows from the previous sections: top speed
-            needs top motor voltage, and if the supply sags, the board cannot reach it. The 2026 F80 console
+            needs top motor voltage, and if the supply sags, the board cannot reach it. The 2026 <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F80</a> console
             also has dedicated error codes for it, E05 for undervoltage and E06 for overvoltage, both of which
             start with checking the input power.
           </p>

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   socialProof: '1.6k',
   h1: ['How Many Steps in a Mile', 'on a Treadmill?'],
   standfirst:

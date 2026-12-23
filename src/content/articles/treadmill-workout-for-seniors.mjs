@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-11-17',
-  modified: '2026-12-21',
+  modified: '2026-12-23',
   socialProof: '1.2k',
   h1: ['Treadmill Workout', 'for Seniors'],
   standfirst:

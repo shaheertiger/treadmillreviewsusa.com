@@ -176,7 +176,7 @@ export default {
           <p>
             Three machines share this band, and they are closer than their names suggest. The T70 lists a
             2.5 HP motor, 0.6 to 7.5 mph, three manual incline levels, a 42.12 by 15.74-inch belt and a
-            300 lb limit, with the FitShow app, Bluetooth speakers and a knee brace in the box. The $299.99
+            300 lb limit, with the FitShow app, Bluetooth speakers and a <a href="/best-knee-braces-for-walking/" class="text-[#0F62FE] font-medium" data-autolink>knee brace</a> in the box. The $299.99
             Smart Foldable Treadmill lists 3.5 HP and a 15.7 by 43-inch belt with the same speed range,
             incline and capacity, which is the T70 with a larger motor figure. The other $299.99 machine,
             the 3.65 HP model, is the one that differs: it lists a faster 9 mph top speed, a slightly wider
@@ -194,7 +194,7 @@ export default {
           <p>
             The 4 HP Folding Electric Treadmill is the cheapest Famistar with powered incline: 15%
             automatic incline, 0.6 to 9 mph, 300 lb, a brushless motor according to its title, and the
-            FitShow app. Its belt (42.3 by 16.9 inches) and its folded size (29.5 by 26.8 by 48 inches) are
+            <a href="/best-treadmills-with-fitshow/" class="text-[#0F62FE] font-medium" data-autolink>FitShow app</a>. Its belt (42.3 by 16.9 inches) and its folded size (29.5 by 26.8 by 48 inches) are
             listed exactly as on the $299.99 3.65 HP machine, so the extra $80 buys the motorized incline and
             a higher motor figure rather than a bigger deck. Its capacity is listed lower, at 300 lb against
             330 lb. That is worth paying for if you want to walk uphill without stopping to change a manual
@@ -251,8 +251,8 @@ export default {
       heading: 'Famistar Discount Codes and Sales: What the Store Says',
       html: `          <p>
             Searches for Famistar discount codes for 2026 are common, so here is exactly what the store showed
-            on 23 December 2026. Its home page title advertised a “2026 New Year Sale on Smart Folding
-            Treadmills with Incline”. The sale prices are the selling prices in the table above. We found no
+            on 23 December 2026. Its home page title advertised a “2026 New Year Sale on Smart <a href="/best-folding-treadmills-with-incline/" class="text-[#0F62FE] font-medium" data-autolink>Folding
+            Treadmills with Incline</a>”. The sale prices are the selling prices in the table above. We found no
             discount code, coupon or promo code printed anywhere on the home page, the product listings, the
             shipping policy, the refund policy, the warranty page or the contact page.
           </p>
@@ -377,7 +377,7 @@ export default {
           <p>
             Famistar also sells through Walmart.com, which our brand guide covers. We did not check Walmart
             prices for this page. If you buy there, the price, the return terms and who handles a claim depend
-            on the seller of that listing, as our Walmart treadmills page explains,
+            on the seller of that listing, as our <a href="/walmart-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Walmart treadmills</a> page explains,
             so compare the delivered price and the returns line before choosing between the two.
           </p>
           <p>
@@ -414,11 +414,11 @@ export default {
           <p>
             <strong>At the walking-pad price</strong>, Famistar’s 45-inch running area is longer than either
             alternative, and that is a real advantage for a long stride. The UREVO costs less for the same
-            capacity and speed, and the Cybergoing costs less with a higher capacity and a stated 12-month
+            capacity and speed, and the <a href="/cybergoing-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>Cybergoing</a> costs less with a higher capacity and a stated 12-month
             warranty. Our best cheap walking pads guide lists more at this price.
           </p>
           <p>
-            <strong>At the $270 to $300 compact price</strong>, our best treadmills under $300 guide
+            <strong>At the $270 to $300 compact price</strong>, our <a href="/treadmill-reviews-2026/" class="text-[#0F62FE] font-medium" data-autolink>best treadmills</a> under $300 guide
             compares the alternatives; most are walking pads or compact treadmills with similar 42 to 43-inch
             belts, so Famistar’s 9 mph, 330 lb 3.65 HP model is competitive on paper here.
           </p>
