@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-11-27',
-  modified: '2026-12-19',
+  modified: '2026-12-23',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Sunny Treadmill Cost?'],
   standfirst:
@@ -69,7 +69,7 @@ export default {
             checkout. Sunny names most machines by description; we give the SF model number from the listing so you can
             find the same machine elsewhere.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
-          </p>
+           Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Manual and walking pads</h3>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Model (as Sunny names it)</th><th class="${th}">SF number</th><th class="${th}">Store price</th><th class="${th}">In stock</th></tr></thead>

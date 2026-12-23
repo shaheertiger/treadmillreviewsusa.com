@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-06',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   socialProof: '1.6k',
   h1: ['AC vs DC', 'Treadmill Motor'],
   standfirst:
@@ -49,7 +49,7 @@ export default {
             and how heavy the users are. A well-specified DC motor with headroom will outlast a
             marginal one by years, and that difference is much larger than anything the AC or DC
             label tells you on a home machine.
-           If you are choosing on build quality alone, our guide to <a href="/which-treadmill-has-the-best-deck-and-motor/" class="text-[#0F62FE] font-medium">which treadmill has the best deck and motor</a> compares continuous motor ratings, roller sizes, deck thickness and motor warranties across nine home treadmills.</p>`,
+           If you are choosing on build quality alone, our guide to <a href="/which-treadmill-has-the-best-deck-and-motor/" class="text-[#0F62FE] font-medium">which treadmill has the best deck and motor</a> compares continuous motor ratings, roller sizes, deck thickness and motor warranties across nine home treadmills. Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>`,
     },
     {
       id: 'how-dc-works',

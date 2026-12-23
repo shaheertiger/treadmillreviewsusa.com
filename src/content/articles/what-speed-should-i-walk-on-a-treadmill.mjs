@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-06',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   socialProof: '2.1k',
   h1: ['What Speed Should I Walk', 'On a Treadmill?'],
   standfirst:
@@ -63,7 +63,7 @@ export default {
             pace at roughly 3 mph, with a wide spread around it. Younger adults commonly walk a
             little faster than that, and average walking speeds tend to decline gradually with age,
             so someone in their seventies walking at 2 to 2.5 mph is entirely typical.
-           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>. If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop. If you'd rather set a distance target, our guide to <a href="/how-many-miles-should-i-walk-on-a-treadmill-a-day/" class="text-[#0F62FE] font-medium">how many miles you should walk on a treadmill a day</a> converts the 150-minute guideline and daily step goals into miles at 2.5, 3 and 3.5 mph.</p>
           <p>
             Two caveats are worth knowing. First, "average" here means the speed people choose
             when walking somewhere, not a workout speed. Your natural pace getting from the car to

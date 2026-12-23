@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treadmill Surge Protector',
   kicker: 'Setup',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-06',
-  modified: '2026-12-13',
+  modified: '2026-12-23',
   socialProof: '1.9k',
   h1: ['Do You Need a Surge', 'Protector for a Treadmill?'],
   standfirst:
@@ -47,7 +47,7 @@ export default {
             because that matters more than anything you plug into them. Third, if the manual allows
             or recommends it, add a surge protector rated for the job — not the power strip from
             under the desk.
-          </p>
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>
           <p>
             The rest of this guide explains each step, starting with the part that varies most
             between brands.

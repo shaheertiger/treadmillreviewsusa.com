@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-06',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   socialProof: '2.1k',
   h1: ["How to Get to Zone 2", "on a Treadmill"],
   standfirst: "For most people, zone 2 on a treadmill is a brisk walk at 3 to 3.8 mph on a 3 to 10% incline: easy enough to talk in full sentences, held for 30 to 60 minutes. Here is how to find your own settings, how long to stay there and how to tell it is working.",
@@ -63,7 +63,7 @@ export default {
             "Zone 2" is a label from heart-rate training systems that divide effort into bands. The
             catch, which most zone 2 content glosses over, is that different systems define the
             zones differently.
-           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>.</p>
+           For sourced figures by age group, from 16,315 recreational 10K runners, see our guide to the <a href="/average-jogging-speed-by-age/" class="text-[#0F62FE] font-medium">average jogging speed by age</a>. If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop.</p>
           <p>
             <strong>In the common five-zone model</strong> based on maximum heart rate, zone 2 is
             roughly 60 to 70% of maximum — easy aerobic work. <strong>In models based on lab

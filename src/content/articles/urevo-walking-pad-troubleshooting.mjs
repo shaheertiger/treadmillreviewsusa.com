@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-11-27',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   socialProof: '1.0k',
   h1: ['UREVO Walking Pad', 'Troubleshooting'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             Most “dead” UREVO pads are not broken. Work through these in order, with the pad unplugged for anything that
             involves the belt or the motor cover.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
-           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing.</p>
+           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing. For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>.</p>
           <ol>
             <li><strong>Outlet and cord.</strong> UREVO’s Foldi 3S manual lists three causes when the pad will not work at
             all: a faulty power rocker switch, an interrupted power supply and a damaged power cord. Plug the pad straight

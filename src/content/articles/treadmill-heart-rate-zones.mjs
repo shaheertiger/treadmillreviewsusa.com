@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Treadmill Heart Rate Zones',
   kicker: 'Training Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-09-08',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   socialProof: '3.8k',
   h1: ['Treadmill', 'Heart Rate Zones'],
   standfirst:
@@ -42,7 +42,7 @@ export default {
             The framework's weakness is that every zone is calculated from your maximum heart
             rate, and almost nobody knows theirs. What most people use is an estimate, and the
             estimate is poor for individuals — which is the next section.
-          </p>`,
+           If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop.</p>`,
     },
     {
       id: 'max-heart-rate',

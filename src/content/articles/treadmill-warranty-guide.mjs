@@ -1,14 +1,14 @@
 export default {
   slug: 'treadmill-warranty-guide',
-  title: 'Treadmill Warranty Explained: What It Covers and What Voids It',
-  description: "A treadmill warranty is four terms: frame (often 10 years to lifetime), motor, parts (1–5 years) and labour (often 1 year). What voids it, and how to claim.",
+  title: "Treadmill Warranty Guide: 4 Terms, What's Covered, What Voids It",
+  description: "Every treadmill warranty splits into 4 terms: frame (often 10 years to lifetime), motor, parts (1–5 years) and labour (often 1 year). See what voids each.",
   crumbLabel: 'Treadmill Warranty Guide',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
   updatedLong: 'December 3, 2026',
   published: '2026-10-06',
-  modified: '2026-12-03',
+  modified: '2026-12-23',
   socialProof: '2.6k',
   h1: ['Treadmill Warranties', 'Explained'],
   standfirst:
@@ -44,7 +44,7 @@ export default {
           <p>
             If you read only three things, read the labour term, whether service is in-home, and the
             exclusions. Those decide what a failure in year three actually costs you. <a href="/serenelife-treadmills/" class="text-[#0F62FE] font-medium">SereneLife’s treadmills</a>, for example, list a one-year warranty, which has long ended by year three.
-          </p>`,
+           Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price.</p>`,
     },
     {
       id: 'tiers',

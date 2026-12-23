@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   socialProof: '1.6k',
   h1: ['How Many Steps in a Mile', 'on a Treadmill?'],
   standfirst:
@@ -53,7 +53,7 @@ export default {
       html: `          <p>
             A mile is 5,280 feet, or 63,360 inches. The number of steps you take to cover it is
             simply that distance divided by the length of one step:
-          </p>
+           If you'd rather set a distance target, our guide to <a href="/how-many-miles-should-i-walk-on-a-treadmill-a-day/" class="text-[#0F62FE] font-medium">how many miles you should walk on a treadmill a day</a> converts the 150-minute guideline and daily step goals into miles at 2.5, 3 and 3.5 mph.</p>
           <p>
             <strong>Steps per mile = 63,360 ÷ step length in inches</strong><br />
             (or 5,280 ÷ step length in feet)

@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   socialProof: '1.2k',
   h1: ['Walking Pad Belt Replacement Cost:', 'New Belt, Labor or a New Pad'],
   standfirst: `Replacing a walking pad belt costs $0 while the pad is under warranty, and anywhere from about $60 for a belt you fit yourself to roughly $380 for a belt plus a technician once it is not. The catch is supply: on 7 December 2026 none of the walking pad stores we checked (UREVO, WalkingPad, MERACH, DeerRun, Goplus) listed a replacement belt for sale, so out of warranty you either get a quote from the maker, order a belt made to your measurements, or put the money toward a new pad that starts at $88.03 on Amazon.`,
@@ -74,7 +74,7 @@ export default {
       html: `          <p>
             The real cost depends far more on which route you take than on the belt itself. The table puts the five
             routes side by side with the prices we could confirm on Monday 7 December 2026, before tax and shipping.
-          </p>
+           For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

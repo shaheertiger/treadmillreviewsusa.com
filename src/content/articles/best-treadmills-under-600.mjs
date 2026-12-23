@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Treadmills by Budget', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-11-21',
-  modified: '2026-12-10',
+  modified: '2026-12-23',
   socialProof: '1.4k',
   h1: ['Best Treadmills Under $600', 'Real Treadmills, Not Walking Pads'],
   standfirst:
@@ -82,7 +82,7 @@ export default {
             We do not print Amazon <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium" data-autolink>star ratings</a> or review counts. They change daily, and several of these
             listings pool reviews across more than one version of the machine, so a figure printed here
             would not describe the treadmill you receive.
-          </p>`,
+           Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price.</p>`,
     },
     {
       id: 'picks',

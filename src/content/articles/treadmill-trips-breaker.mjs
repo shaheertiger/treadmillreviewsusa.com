@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   socialProof: '1.9k',
   h1: ['Treadmill Tripping', 'the Breaker?'],
   standfirst:
@@ -57,7 +57,7 @@ export default {
             If none of them tripped and the machine simply stopped, you are looking at a different
             problem — see
             <a href="/treadmill-shuts-off-by-itself/" class="text-[#0F62FE] font-medium">treadmill shuts off by itself</a>.
-          </p>`,
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>`,
     },
     {
       id: 'when-it-trips',

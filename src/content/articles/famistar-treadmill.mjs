@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Famistar Treadmill',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-14',
-  modified: '2026-11-30',
+  modified: '2026-12-23',
   socialProof: '1.3k',
   h1: ['Famistar Treadmill:', 'Models, Claims and Warranty'],
   standfirst:
@@ -51,7 +51,7 @@ export default {
             undercut most of the alternatives. It makes them machines to buy on terms you control:
             the lowest figure on any listing, a written warranty, a return window you have read, and
             a price that is fair even if the claims turn out optimistic.
-          </p>`,
+           Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price.</p>`,
     },
     {
       id: 'who-is-famistar',

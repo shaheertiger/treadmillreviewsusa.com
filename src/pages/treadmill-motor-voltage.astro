@@ -1,0 +1,727 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Are Treadmill Motors 12 V? Treadmill Motor Voltage Explained";
+const description =
+  "No. Home treadmill drive motors are rated 90, 130 or 180 volts DC, not 12 V. The 12 V figure comes from slow belt speeds and low-voltage console circuits.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Buying Guides", item: "https://www.treadmillreviewsusa.com/guides/" },
+        { "@type": "ListItem", position: 3, name: "Treadmill Motor Voltage", item: "https://www.treadmillreviewsusa.com/treadmill-motor-voltage/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Are treadmill motors 12V?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. The drive motors in home treadmills are DC motors rated at about 90, 130 or 180 volts, and some commercial and older machines use 115- to 120-volt AC motors. A DC treadmill motor does see roughly 10 to 12 volts at about 1 mph, and some consoles run on a 12-volt supply, which is where the 12-volt idea comes from.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What voltage is a treadmill motor?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Most home treadmill drive motors are 90 VDC or 130 VDC on machines that plug into a 120-volt outlet, and 180 VDC on machines built for 220 to 240 volts. NordicTrack and ProForm replacement motors listed on 23 Dec 2026 were 130 VDC; Sole, Spirit and Bowflex motors in our sources were 90 VDC. Check the label on your motor for the exact figure.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the difference between a 90V and a 130V treadmill motor?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Both run from a 120-volt supply; they are designed for boards that deliver different maximum DC voltages. For the same power, the 130-volt motor draws less current. They are not interchangeable: a 90-volt motor on a 130-volt board, or the reverse, will not run properly, so match the voltage and part number on the old motor.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I run a treadmill motor on 12 volts?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It will turn, but slowly and with little power, because a DC motor's speed and power scale with the voltage it receives. By Landice's rule of about 10 volts per mph for a 90-volt motor, 12 volts is roughly walking-start speed. Repair guides use 9- to 18-volt batteries only to check that a disconnected motor can spin.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does a treadmill motor run on AC or DC?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Almost all home treadmills use a DC drive motor; the motor control board converts the 120-volt AC wall supply to a variable DC voltage. Many commercial treadmills use AC induction motors driven by more complex electronics. The incline motor on the machines we checked runs on AC line voltage in both cases.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What voltage does a treadmill console use?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A low DC voltage supplied by the lower board. Landice's service manual describes a 12 VDC supply for its display board, with 9 to 18 volts acceptable when tested, while a Precor model sends +8.5 volts DC to the console and regulates it to +5 volts. Check your model's service manual for its exact figure.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it safe to test a treadmill motor with a multimeter?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Only with the treadmill unplugged and the motor disconnected from the board, for example to read the label, check brushes or measure the small voltage the motor generates when the belt is pushed by hand. Live voltage tests with the hood off expose you to shock and moving parts, and maker manuals reserve them for trained service staff.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-23",
+      dateModified: "2026-12-23",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/treadmill-motor-voltage/";
+const HUB = SECTIONS.find((s) => s.slug === "guides");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-23",
+    modifiedTime: "2026-12-23",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "treadmill motor voltage",
+      "are treadmill motors 12v",
+      "what voltage is a treadmill motor",
+      "90v treadmill motor",
+      "130v treadmill motor",
+      "180v treadmill motor",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See the Motor Voltages", link: "#voltages-found" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/guides/">Buying Guides</a>
+        <span aria-hidden="true">›</span>
+        <span>Spec Explainer</span>
+      </nav>
+      <h1 class="ed-title">Are Treadmill Motors 12 V? Treadmill Motor Voltage Explained</h1>
+      <p class="ed-dek">
+        No. The drive motor in a home treadmill is a 90-, 130- or 180-volt DC motor, fed from a 120-volt wall outlet through the motor control board. Twelve volts is what that motor sees at about 1 mph, and roughly what some consoles run on, which is where the confusion starts.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 23, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on manufacturer service and owner’s manuals, and replacement-motor listings checked on 23 Dec 2026. Not tested hands-on.</span>
+        </div>
+        <a href="#voltages-found" class="btn-ghost">Motor Voltages Found</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          Search for treadmill motor voltage and you will find three numbers that seem to contradict each
+          other: the 120 volts printed on the power cord, a 90, 130 or 180 VDC rating on the motor label, and
+          12 volts mentioned in repair forums. All three are real. They describe different parts of the
+          machine, and in one case the same motor at a different speed. This page sorts them out using the
+          voltages printed in maker service manuals and on replacement-motor listings, and explains what each
+          figure on a motor label means before you buy a replacement or test one.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this guide">
+          <h2>In this guide</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#voltages-found">Motor Voltages Found</a></li>
+            <li><a href="#three-voltages">Three Different Voltages</a></li>
+            <li><a href="#where-12v-comes-from">Where 12 V Comes From</a></li>
+            <li><a href="#speed-and-voltage">Voltage and Belt Speed</a></li>
+            <li><a href="#motor-label">Reading the Motor Label</a></li>
+            <li><a href="#why-different-voltages">90 V vs 130 V vs 180 V</a></li>
+            <li><a href="#wall-supply">What the Outlet Must Supply</a></li>
+            <li><a href="#incline-motor">Incline Motor Voltage</a></li>
+            <li><a href="#safety">Safety First</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>No, home treadmill drive motors are not 12-volt motors. They are permanent-magnet DC motors
+            rated at about 90, 130 or 180 volts DC, and the motor control board makes that voltage from the
+            120-volt (or, outside North America and on some club machines, 220- to 240-volt) wall supply.</strong> Commercial treadmills often use AC motors instead, which is the subject of our guide to <a href="/ac-vs-dc-treadmill-motor/" class="text-[#0F62FE] font-medium">AC vs DC treadmill motor</a> designs.
+          </p>
+          <ul>
+            <li><strong>90 VDC:</strong> the rating on the Bowflex T6 drive motor in its 2025 service manual,
+            on <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Landice</a>'s 110-volt machines, and on replacement motors listed for the Sole F85 and Spirit XT285.</li>
+            <li><strong>130 VDC:</strong> the rating on the replacement motors listed for NordicTrack, ProForm,
+            Gold's Gym and <a href="/freemotion-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>FreeMotion</a> (iFIT-family) machines on Amazon on 23 Dec 2026.</li>
+            <li><strong>180 VDC:</strong> Landice's 220-volt club machines, and generic ZYT-series motors sold
+            for imported treadmills.</li>
+            <li><strong>About 12 V:</strong> what a DC drive motor receives at roughly 1 mph. Precor's
+            service manual expects "approximately 12 Vdc" across the motor terminals at 1 mph, and Landice
+            gives a rule of thumb of about 10 VDC per mph.</li>
+            <li><strong>Low-voltage DC:</strong> the console and control circuits. Landice used a 12 VDC power
+            supply for its display board; a Precor model sends +8.5 Vdc to its console.</li>
+          </ul>
+          <p>
+            So if you saw "12 V" on a meter, in a forum or on a wiring diagram, it was almost certainly the
+            console supply, a slow-speed motor reading or a battery used to bench-test a motor, not the
+            motor's rating. Everything inside the motor hood can carry mains or near-mains voltage, so the
+            safety section below matters more than any number on this page.
+          </p>
+        </div>
+
+        <div id="voltages-found" class="scroll-mt-24">
+          <h2>Treadmill Motor Voltages We Found in Manuals and Listings</h2>
+<p>
+            The table lists every treadmill drive motor whose voltage we could confirm from a document we read:
+            a maker service or owner's manual, or a replacement-motor listing on Amazon checked on 23 December
+            2026. Horsepower is the listing's or manual's own figure; where a source gives watts instead, that
+            is shown. Prices are the listing price on that date and change often.
+          </p>
+          <div class="not-prose overflow-x-auto my-6">
+          <table class="w-full min-w-[520px] text-sm">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Motor / machine</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Voltage</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Power and current</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source (checked 23 Dec 2026)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bowflex T6 (TM1043), part 1000465934</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">90 V DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1,890 W, 21 A; board rated 2.0-2.75 HP (110 V)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bowflex T6 service manual, issued 11 Sep 2025</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Landice 8700 series, 110 VAC models</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">90 V DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Landice 8700 diagnostic and service manual (2001)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Landice 8700 series, 220 VAC club models</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">180 V DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Landice 8700 diagnostic and service manual (2001)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Spirit XT285 replacement, P/N G080605B</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">90 V DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP, 24 A, 4,600 RPM</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon (Hydra Fitness Exchange), $486.36</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F85 replacement, P/N 003164-G020036</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">90 V DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP, 30 A, 4,000 RPM</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon (Hydra Fitness Exchange), $391.71</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NordicTrack / ProForm M-405560</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">130 V DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP, 2,238 W</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon (generic aftermarket), $213.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NordicTrack / ProForm M-405565 (camicinta)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">130 V DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.8 HP treadmill duty; 2.6 HP continuous at 110 V DC (1,939 W)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, $190.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">FreeMotion / NordicTrack P/N 321628</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">130 V DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.25 HP, 24.4 A, 5,125 RPM</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon (H.F Exchange), $364.92</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Generic ZYT110-30 (TABODD)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">180 V DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP, 4,500 RPM</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, $189.04</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Generic ZYT102 (SQJZWOD)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">180 V DC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.5 HP, 14.5 A, 5,400 RPM</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon, $301.88</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Weslo Cadence 2300 replacement, P/N 104104</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">115 V AC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 HP, 12.4 A, 1,725 RPM, 60 Hz</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon (Hydra Fitness Exchange), $143.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Magnum Fitness RunFit 99 replacement, P/N NG860019</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">120 V AC</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 A</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon (Hydra Fitness Exchange), $136.99</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three patterns come out of it. First, <strong>not one drive motor was rated at 12 volts</strong>;
+            the lowest DC rating we found was 90 volts. Second, <strong>the voltage follows the brand family
+            more than the horsepower</strong>: every NordicTrack, ProForm and FreeMotion replacement we found
+            was a 130-volt motor, whether it was rated 2.8 or 4.25 HP, while the Sole, Spirit, Bowflex and
+            110-volt Landice motors were 90-volt designs. Third, <strong>the two AC motors in the table plug
+            straight into wall voltage</strong>: their listings give 115 and 120 volts AC, the same as the
+            outlet, because an AC motor of that type is run from line voltage rather than from a variable DC
+            supply.
+          </p>
+          <p>
+            A note on the listings. The aftermarket M-405560 and M-405565 motors are copies sold by third-party
+            sellers, not original parts, and several of the Hydra Fitness Exchange and H.F Exchange listings
+            use near-identical boilerplate across very different motors. Use them for the voltage, amps and
+            part number printed in the title and bullets, and confirm against the label on your own motor
+            before you order. Our guide to <a href="/treadmill-motor-replacement-cost/" class="text-[#0F62FE] font-medium">treadmill motor replacement cost</a> covers prices by brand, including original parts.
+          </p>
+        </div>
+
+        <div id="three-voltages" class="scroll-mt-24">
+          <h2>Wall Voltage, Motor Voltage and Low-Voltage Circuits Are Three Different Things</h2>
+<p>
+            A DC treadmill has at least three separate voltage levels inside it, and most confusion about
+            "treadmill voltage" comes from mixing them up. The motor control board, the lower board under the
+            motor hood, sits in the middle and makes the other two from the first.
+          </p>
+          <div class="not-prose overflow-x-auto my-6">
+          <table class="w-full min-w-[520px] text-sm">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Circuit</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Typical voltage</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it powers</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where the figure comes from</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Wall supply (AC)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">120 V AC in the US; 200-250 V AC on some club models</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Everything; enters at the power switch and breaker</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F80 manual (2026); Landice 8700 manual</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drive motor (DC)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0 up to about 90, 130 or 180 V DC, rising with belt speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The motor that turns the belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Landice manual; Bowflex T6 manual; Amazon listings</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console / display supply (DC)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 V DC (Landice, 9-18 V acceptable); +8.5 V DC regulated to +5 V (Precor TRM 10)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Upper display board and console electronics</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Landice manual; Precor TRM 10 service documentation</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">USB charging port</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 V DC, up to 1.5 A</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Phones and tablets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F80 manual (2026)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline position sensor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0 to +3.3 V DC signal</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Tells the board the deck angle</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Precor TRM 10 service documentation</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline / lift motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">110-120 V AC (or 220-240 V AC) on the machines we checked</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Raises and lowers the deck</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bowflex T6, Landice and Precor documents</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>The wall supply</strong> is what the plug and the power cord are rated for. Sole's 2026 F80
+            manual asks for "a 120-volt, 15-amp grounded outlet with only the treadmill plugged into the
+            circuit," and the <a href="/bowflex-t6-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Bowflex T6</a> service manual likewise wants a dedicated 15-amp circuit. This is the
+            only voltage the owner chooses, by choosing the outlet.
+          </p>
+          <p>
+            <strong>The motor voltage</strong> is produced by the motor control board. Landice's service manual
+            describes the process in one sentence: the board "takes the AC voltage from the wall outlet and
+            changes it to DC voltage to run the drive motor." The board then varies that DC voltage to set the
+            belt speed, so the motor's label voltage is a maximum, not a constant.
+          </p>
+          <p>
+            <strong>The low-voltage circuits</strong> run the console, the keypad, the speed sensor and the
+            safety key. On older Landice machines a small transformer, labelled a "12 VDC power supply" in the
+            manual, fed the upper display board. Precor's TRM 10 documentation describes the lower control
+            module sending +8.5 Vdc up to the console, which regulates it down to +5 Vdc for its electronics.
+            These are the voltages you will find on the console cable, and they are the most likely source of
+            the idea that a treadmill "runs on 12 volts." When the console goes dark, a missing low-voltage
+            supply from the lower board is one of the first suspects, as our guide to the <a href="/treadmill-motor-control-board/" class="text-[#0F62FE] font-medium">treadmill motor control board</a> explains.
+          </p>
+        </div>
+
+        <div id="where-12v-comes-from" class="scroll-mt-24">
+          <h2>Where the "12-Volt Treadmill Motor" Idea Comes From</h2>
+<p>
+            Because so many people ask whether treadmill motors are 12-volt, it helps to look at the four
+            places where a genuine 12-volt figure turns up around a treadmill. None of them is the motor's
+            rating.
+          </p>
+          <ul>
+            <li><strong>The motor at walking-start speed.</strong> A DC motor's speed follows the voltage it is
+            given. Precor's 9.23 service manual tells technicians to run the treadmill at 1 mph in manual mode
+            and measure across the motor terminals on the lower board: "The reading should be approximately 12
+            Vdc." Someone who measured their motor at a slow speed could easily conclude it was a 12-volt motor.
+            Turn the speed up and the reading climbs toward the motor's full rating.</li>
+            <li><strong>The console supply.</strong> As above, Landice's display board ran from a 12 VDC power
+            supply, with anything from 9.0 to 18.0 VDC counted as acceptable when tested. Other makers use
+            different figures, such as Precor's +8.5 Vdc, but a console line in the 5 to 15 volt range is
+            common, and it is often the only voltage printed on a wiring diagram's console connector.</li>
+            <li><strong>Bench-testing a motor with a battery.</strong> Repair guides check a suspect motor by
+            disconnecting it and connecting a battery. Landice's manual suggests a 9-volt battery and says
+            "there should be motor movement"; other guides use an 18-volt drill battery or a 12-volt car
+            battery. The motor turns slowly on 12 volts because 12 volts is a small fraction of its rating; it
+            does not mean the motor is designed for it. Our guide on <a href="/how-to-tell-if-treadmill-motor-is-bad/" class="text-[#0F62FE] font-medium">how to tell if a treadmill motor is bad</a> walks through that test step by step.</li>
+            <li><strong>Reusing a treadmill motor for a project.</strong> Old treadmill motors are popular for
+            lathes, grinders and small generators, and hobby projects are often built around 12-volt batteries
+            or supplies. On 12 volts a 90- or 130-volt motor will run, but slowly and with far less power than
+            its label promises, because both speed and power scale with the voltage it receives.</li>
+          </ul>
+          <p>
+            The short version: if a source says a treadmill motor is 12 volts, check which of those four it is
+            describing. A drive motor that genuinely ran on 12 volts at full speed would need roughly ten times
+            the current of a 130-volt motor to deliver the same power, which is why no mains-powered treadmill
+            we found uses one.
+          </p>
+        </div>
+
+        <div id="speed-and-voltage" class="scroll-mt-24">
+          <h2>Why Motor Voltage Rises With Belt Speed</h2>
+<p>
+            A permanent-magnet DC motor behaves very simply: more voltage, more speed. That is why home
+            treadmills use them, because the board can set belt speed just by changing the DC voltage it
+            sends. It also means "what voltage is my treadmill motor running at?" has no single answer. It
+            depends on the speed on the display.
+          </p>
+          <p>
+            Landice's service manual gives the clearest rule of thumb we found. For its 110-volt machines with
+            a 90 VDC motor, "for every mile per hour you spin the drive motor you will generate approximately
+            10 VDC output. So, at 1 mph you will measure 10VDC +/- and at 9mph you will measure 90VDC +/-." Its
+            220-volt machines use a 180 VDC motor and produce about 20 VDC per mph. The table applies that
+            rule. It is Landice's figure for its own motors and drivetrain, so treat other brands as
+            approximate: pulley sizes, roller diameters and motor windings all shift the numbers.
+          </p>
+          <div class="not-prose overflow-x-auto my-6">
+          <table class="w-full min-w-[520px] text-sm">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Belt speed</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">90 VDC motor (110 V machine)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">180 VDC motor (220 V machine)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 10 V</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 20 V</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 30 V</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 60 V</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 50 V</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 100 V</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 70 V</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 140 V</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">9 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 90 V</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about 180 V</td></tr>
+            </tbody>
+          </table></div>
+          <p class="text-sm text-gray-500">Source: Landice 8700-series diagnostic and service manual (2001), drive-motor generation test. Approximate; specific to Landice drivetrains.</p>
+          <p>
+            Precor's figure fits the same pattern: about 12 Vdc at 1 mph. The Precor manual also notes that if
+            the board's output light is on and the reading is "approximately 95 VDC," with the belt not moving,
+            the motor circuit is open. In other words, the board is pushing out close to its full DC voltage
+            and nothing is drawing current, which points at the motor or its brushes rather than the board.
+          </p>
+          <p>
+            The same relationship runs in reverse, and Landice uses it as a test. A DC motor turned by hand
+            becomes a small generator, so with the treadmill unplugged and the motor disconnected from the
+            board, walking the belt by hand should make a meter across the motor leads read a few volts that
+            rise with speed. Very low or zero voltage, Landice says, means checking the brushes first, since
+            "<a href="/treadmill-motor-brushes/" class="text-[#0F62FE] font-medium" data-autolink>motor brushes</a> are the leading cause for drive motor failure," and replacing them if they are worn
+            below a quarter inch.
+          </p>
+        </div>
+
+        <div id="motor-label" class="scroll-mt-24">
+          <h2>How to Read a Treadmill Motor Label: VDC, Amps, HP, Watts and RPM</h2>
+<p>
+            The label on the side of a treadmill motor is the most reliable spec sheet you will ever see for
+            it, more reliable than the marketing horsepower on the box. These are the figures it usually
+            carries and what each one tells you.
+          </p>
+          <ul>
+            <li><strong>VDC (volts DC).</strong> The maximum DC voltage the motor is designed for, which is the
+            voltage it receives at or near top speed. This is the number that has to match the motor control
+            board: a 130-volt motor expects a board built to deliver up to 130 volts.</li>
+            <li><strong>A (amps).</strong> The current the motor draws at its rated load. Higher amps at the
+            same voltage means more power. The Bowflex T6 motor is listed at 90 volts and 21 amps, and 90
+            multiplied by 21 is exactly the 1,890 watts the same service manual gives it.</li>
+            <li><strong>W (watts).</strong> Electrical power. One horsepower is about 746 watts, so watts are
+            the easiest way to check a horsepower claim. The M-405560 listing's 2,238 watts works out to 3.0 HP,
+            and the FreeMotion motor's 130 volts times 24.4 amps (about 3,170 watts) works out to its listed
+            4.25 HP.</li>
+            <li><strong>HP, CHP or "treadmill duty" HP.</strong> Continuous horsepower (CHP) is what the motor
+            can deliver without overheating; "treadmill duty" or peak ratings are higher and less useful. One
+            camicinta listing shows how much the label depends on conditions: 2.8 HP treadmill duty at 130 volts,
+            but 2.6 HP continuous at 110 volts. Our <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium">treadmill horsepower guide</a> explains which rating to trust when you buy.</li>
+            <li><strong>RPM.</strong> The motor's speed at its rated voltage, such as 4,000 RPM for the <a href="/sole-f85-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F85</a> motor or 5,125 RPM for the FreeMotion motor in the table. Pulleys convert that into belt speed, so
+            RPM matters when matching a replacement, not when comparing treadmills.</li>
+            <li><strong>Part number.</strong> The single most useful line. Replacement sellers list motors by
+            original part number, and one treadmill model can use several motors across production runs.</li>
+          </ul>
+          <p>
+            Not every pair of numbers lines up neatly. The Sole F85 replacement listing gives 90 volts and 30
+            amps, which multiplies to 2,700 watts, or about 3.6 HP, against the listing's own 3.0 HP; the
+            Spirit XT285 listing gives 90 volts and 24 amps (about 2.9 HP) against 3.0 HP. Amp figures on
+            labels are sometimes a maximum rather than the continuous draw, so treat simple arithmetic as a
+            sanity check, not proof. When a listing and your motor's label disagree, the label wins.
+          </p>
+        </div>
+
+        <div id="why-different-voltages" class="scroll-mt-24">
+          <h2>90 V vs 130 V vs 180 V: Why Treadmill Motors Differ and Why It Matters</h2>
+<p>
+            Every 90, 130 and 180 VDC motor in our table is a permanent-magnet DC motor doing the same job, so
+            why the different ratings? The answer is the supply and the board, not quality.
+          </p>
+          <p>
+            <strong>180 VDC goes with a 220- to 240-volt supply.</strong> Landice put it plainly: its 220-volt
+            treadmills use a 180 VDC motor, "double the input voltage." That is why the generic ZYT-series 180-volt
+            motors sold on Amazon are common in treadmills built for 220-volt markets. A 180-volt motor on a
+            120-volt machine's board would run at roughly half speed at best.
+          </p>
+          <p>
+            <strong>90 and 130 VDC both run from a 120-volt supply.</strong> A 120-volt AC supply peaks at
+            about 170 volts on each cycle, so a board can produce a DC output either below or somewhat above
+            the 120-volt figure. Landice, Sole, Spirit and Bowflex designs in our sources use 90-volt motors;
+            the iFIT family (NordicTrack, ProForm, Gold's Gym, FreeMotion) uses 130-volt motors. For the same
+            power, a higher-voltage motor draws less current, which affects the size of the board's components
+            and wiring. Neither is better for the owner; they are simply different systems.
+          </p>
+          <p>
+            <strong>Why it matters: the motor and board must match.</strong> A 90-volt motor on a board built
+            for 130 volts, or the reverse, will not run properly. The aftermarket M-405560 listing makes the
+            same point in its bullets, telling buyers that "the coordination of the motor and the control board
+            is crucial" and that an incompatible or faulty board can damage the new motor. In practice that
+            means three checks before buying a replacement:
+          </p>
+          <ol>
+            <li>Read the voltage and part number on the old motor's label, not the treadmill's spec sheet.</li>
+            <li>Confirm the replacement lists the same voltage and either the same part number or a stated
+            cross-reference to it.</li>
+            <li>Rule out the board before replacing the motor, because a failed board can look like a failed
+            motor, and a shorted motor can take out a board.</li>
+          </ol>
+          <p>
+            "Universal" treadmill controller boards sold online often advertise a wide input range, such as
+            90 to 260 volts. That figure describes the wall supply the board accepts, not the motor voltage it
+            produces, which is another place the numbers get mixed up.
+          </p>
+        </div>
+
+        <div id="wall-supply" class="scroll-mt-24">
+          <h2>What the Wall Outlet Has to Supply, and What Low Voltage Does</h2>
+<p>
+            The motor can only receive what the board can make, and the board can only make what the outlet
+            gives it. That is why maker manuals are strict about the wall supply even though the motor itself
+            runs on DC.
+          </p>
+          <ul>
+            <li><strong>Sole (2026 F80 owner's manual):</strong> a 120-volt, 15-amp grounded outlet with only
+            the treadmill on the circuit. "If voltage varies by ten percent (10%) or more, the performance of
+            your treadmill may be affected," and such conditions are not covered by the warranty.</li>
+            <li><strong>Landice (8700 manual):</strong> its home PWM boards "need the voltage coming out of the
+            outlet to be + or – 8 % of the PWM rating. For example a 115v PWM should have outlet voltage of at
+            least 106v with a maximum of 124v." Its SCR boards allow plus or minus 10%.</li>
+            <li><strong>Bowflex (T6 service manual, 2025):</strong> a dedicated 15-amp circuit, not a
+            GFCI-equipped outlet, and not a power strip, surge protector or extension cord.</li>
+          </ul>
+          <p>
+            Low wall voltage shows up as a speed problem. Sole's troubleshooting table lists a treadmill that
+            "will only achieve approximately 7 mph but shows higher speed on display," and gives the cause as
+            low AC voltage to the treadmill, with the advice not to use an extension cord and to call an
+            electrician if household voltage is low. The logic follows from the previous sections: top speed
+            needs top motor voltage, and if the supply sags, the board cannot reach it. The 2026 <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F80</a> console
+            also has dedicated error codes for it, E05 for undervoltage and E06 for overvoltage, both of which
+            start with checking the input power.
+          </p>
+          <p>
+            Ground-fault outlets are a separate issue. Several makers tell owners to avoid GFCI outlets or
+            breakers because the drive electronics can trip them; Sole blames "the high inrush currents of the
+            treadmill drive electronics and motor." Where code requires them, our guide to the <a href="/treadmill-gfci-outlet/" class="text-[#0F62FE] font-medium">treadmill GFCI outlet</a> problem lists what each maker says and what an electrician can do. None of this changes the motor's
+            voltage; it changes whether the board receives a clean, full supply to make it from.
+          </p>
+        </div>
+
+        <div id="incline-motor" class="scroll-mt-24">
+          <h2>Incline Motors Run on Different Power From the Drive Motor</h2>
+<p>
+            The second motor in most treadmills, the incline or lift motor, is easy to overlook when asking
+            about motor voltage, and it is not a low-voltage part either on the machines we could check.
+          </p>
+          <ul>
+            <li>The <strong>Bowflex T6</strong> service manual lists its lift motor as "AC; 110V."</li>
+            <li><strong>Landice</strong> sends "high voltage (110vac or 220vac) to the elevation motor" through
+            relays, and its test procedure expects 120 or 220 VAC at the elevation harness when the up or down
+            key is pressed.</li>
+            <li><strong>Precor's</strong> TRM 10 documentation says power to the lift motor "is provided
+            directly from the treadmill AC input power," so the lift motor has different part numbers for 120
+            and 240 volt units. It uses a capacitor to provide its starting torque.</li>
+          </ul>
+          <p>
+            What is low voltage in the incline system is the control side: Landice's relays are switched by a
+            low-voltage DC signal from the display board, and Precor's incline position sensor runs on +3.3
+            Vdc. So a 12-volt or 3.3-volt reading on an incline harness may be a signal wire, while the motor
+            wires next to it carry line voltage when the incline moves.
+          </p>
+          <p>
+            We could not find a voltage stated for the iFIT-family incline motors in the documents we read; the
+            replacement incline motor listings we checked on Amazon did not give one. If you are replacing an
+            incline motor, match the part number and read the label rather than assuming it shares the drive
+            motor's voltage or the console's.
+          </p>
+        </div>
+
+        <div id="safety" class="scroll-mt-24">
+          <h2>Safety: Unplug, Wait for the Board to Discharge, and Do Not Test Live</h2>
+<p>
+            Knowing the voltages is useful for buying the right part. It is not an invitation to measure them.
+            Every maker document we read treats the motor compartment as a shock hazard, and the motor wires
+            carry tens of volts at walking speed and around 90 to 180 volts at top speed, on top of the mains
+            wiring that feeds the board.
+          </p>
+          <ul>
+            <li><strong>Unplug first, every time.</strong> Sole's manual: "NEVER remove any cover without first
+            disconnecting AC power." Landice: "Always unplug the treadmill before cleaning or removing the motor
+            cover." The power switch alone is not enough.</li>
+            <li><strong>Wait for stored energy to drain.</strong> Motor control boards store energy in
+            capacitors; Landice describes the capacitor on its SCR boards as storing "energy to smooth out
+            voltage to drive motor." Bowflex tells technicians to unplug, wait 60 seconds, remove the hood, and
+            then "wait until all red LED lights have gone off on the motor control board before proceeding."</li>
+            <li><strong>Leave live tests to technicians.</strong> The Precor procedure that measures 12 Vdc at
+            1 mph is run with the hood off and the machine powered, and the manual warns that the service
+            provider "will be exposed to both electrical shock hazards and mechanical hazards." Precor wrote
+            that for trained service staff. If a diagnosis needs a live reading, book a technician.</li>
+            <li><strong>Stick to unplugged checks at home.</strong> Looking for loose connectors, inspecting
+            brushes, reading the motor label and the generator-style test with the motor disconnected and the
+            treadmill unplugged are the kind of checks maker guides describe for owners or general service.
+            Anything with the plug in belongs to a professional.</li>
+            <li><strong>Keep the ground intact.</strong> Use a grounded outlet, no adapters and no cheater plugs.
+            Landice warns that improper connection of the grounding conductor can cause a risk of electric
+            shock.</li>
+          </ul>
+          <p>
+            Warranty is the other reason to be careful. Opening the motor hood is a normal part of maintenance
+            on many machines, but replacing electrical parts yourself, or running a machine on a supply the
+            manual rules out, can affect coverage. Check the warranty section of your manual, or call the maker,
+            before you pick up a meter.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Mistakes to Avoid With Treadmill Motor Voltage</h2>
+          <p>Most expensive mistakes come from reading the wrong voltage, or from treating a rating as a reading.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Buying a motor by horsepower alone</h3>
+              <p>Two motors with the same horsepower can be 90 and 130 volts, and the wrong one will not run properly on your board. Copy the part number and the VDC figure from the label on your old motor and match both before ordering.</p>
+            </li>
+            <li>
+              <h3>Reading a slow-speed voltage as the motor rating</h3>
+              <p>A DC motor sees about 10 to 12 volts at 1 mph and its full rating only near top speed. A low reading at walking speed is normal, not a sign of a 12-volt motor or a failing board. Compare readings at known speeds, or leave live tests to a technician.</p>
+            </li>
+            <li>
+              <h3>Blaming the motor when the outlet is the problem</h3>
+              <p>Low household voltage, a long extension cord or a shared circuit can cap top speed, as Sole notes for a machine that stalls around 7 mph. Move the treadmill to a dedicated, grounded outlet with no extension cord before buying parts.</p>
+            </li>
+            <li>
+              <h3>Opening the hood with the plug still in</h3>
+              <p>The power switch does not make the board safe, and capacitors hold energy after unplugging. Unplug, wait at least a minute and until any board lights go out, as Bowflex instructs, before touching anything under the motor hood.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The bottom line</h2>
+          <p>
+            <strong class="text-white">Treadmill drive motors are not 12-volt motors.</strong> Home machines use
+            permanent-magnet DC motors rated at about 90 or 130 volts on a 120-volt supply, or 180 volts on a 220-
+            to 240-volt supply, and the motor control board varies that voltage to set belt speed. Twelve volts
+            is what such a motor sees at around 1 mph, roughly what some consoles run on, and what repair guides
+            use to bench-test a disconnected motor.
+          </p>
+          <p>
+            If you are replacing a motor, the label on the old one is the document that matters: match its VDC
+            figure and part number, and rule out the board first. If you are troubleshooting, start with the
+            outlet and the unplugged checks, and leave anything with the hood off and the plug in to a
+            technician.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/ac-vs-dc-treadmill-motor/">AC vs DC Treadmill Motor</a></li>
+            <li><a href="/treadmill-motor-control-board/">Treadmill Motor Control Board</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Are treadmill motors 12V?</h3></summary>
+            <p class="faq-a">
+              No. The drive motors in home treadmills are DC motors rated at about 90, 130 or 180 volts, and some commercial and older machines use 115- to 120-volt AC motors. A DC treadmill motor does see roughly 10 to 12 volts at about 1 mph, and some consoles run on a 12-volt supply, which is where the 12-volt idea comes from.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What voltage is a treadmill motor?</h3></summary>
+            <p class="faq-a">
+              Most home treadmill drive motors are 90 VDC or 130 VDC on machines that plug into a 120-volt outlet, and 180 VDC on machines built for 220 to 240 volts. NordicTrack and ProForm replacement motors listed on 23 Dec 2026 were 130 VDC; Sole, Spirit and Bowflex motors in our sources were 90 VDC. Check the label on your motor for the exact figure.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the difference between a 90V and a 130V treadmill motor?</h3></summary>
+            <p class="faq-a">
+              Both run from a 120-volt supply; they are designed for boards that deliver different maximum DC voltages. For the same power, the 130-volt motor draws less current. They are not interchangeable: a 90-volt motor on a 130-volt board, or the reverse, will not run properly, so match the voltage and part number on the old motor.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can I run a treadmill motor on 12 volts?</h3></summary>
+            <p class="faq-a">
+              It will turn, but slowly and with little power, because a DC motor's speed and power scale with the voltage it receives. By Landice's rule of about 10 volts per mph for a 90-volt motor, 12 volts is roughly walking-start speed. Repair guides use 9- to 18-volt batteries only to check that a disconnected motor can spin.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does a treadmill motor run on AC or DC?</h3></summary>
+            <p class="faq-a">
+              Almost all home treadmills use a DC drive motor; the motor control board converts the 120-volt AC wall supply to a variable DC voltage. Many commercial treadmills use AC induction motors driven by more complex electronics. The incline motor on the machines we checked runs on AC line voltage in both cases.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What voltage does a treadmill console use?</h3></summary>
+            <p class="faq-a">
+              A low DC voltage supplied by the lower board. Landice's service manual describes a 12 VDC supply for its display board, with 9 to 18 volts acceptable when tested, while a Precor model sends +8.5 volts DC to the console and regulates it to +5 volts. Check your model's service manual for its exact figure.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is it safe to test a treadmill motor with a multimeter?</h3></summary>
+            <p class="faq-a">
+              Only with the treadmill unplugged and the motor disconnected from the board, for example to read the label, check brushes or measure the small voltage the motor generates when the belt is pushed by hand. Live voltage tests with the hood off expose you to shock and moving parts, and maker manuals reserve them for trained service staff.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Buying Guides">
+          <h2 class="section-title">More in Buying Guides</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/guides/" class="btn-ghost">See all Buying Guides</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Treadmill Motor Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/ac-vs-dc-treadmill-motor/" class="card">
+            <div class="c-kicker">Motor Types</div>
+            <div class="c-title">AC vs DC Treadmill Motor</div>
+            <p class="c-blurb">Why home treadmills use DC and gyms use AC, and what to check instead of motor type.</p>
+          </a>
+          <a href="/treadmill-motor-control-board/" class="card">
+            <div class="c-kicker">Electronics</div>
+            <div class="c-title">Treadmill Motor Control Board</div>
+            <p class="c-blurb">What the lower board does, how it fails and how to tell it from a bad motor.</p>
+          </a>
+          <a href="/how-to-tell-if-treadmill-motor-is-bad/" class="card">
+            <div class="c-kicker">Diagnosis</div>
+            <div class="c-title">How to Tell If a Treadmill Motor Is Bad</div>
+            <p class="c-blurb">Symptoms, the battery test and the checks to do before you buy a motor.</p>
+          </a>
+          <a href="/treadmill-motor-replacement-cost/" class="card">
+            <div class="c-kicker">Cost</div>
+            <div class="c-title">Treadmill Motor Replacement Cost</div>
+            <p class="c-blurb">Motor prices by brand, labour and when a new treadmill makes more sense.</p>
+          </a>
+          <a href="/treadmill-horsepower-guide/" class="card">
+            <div class="c-kicker">Power</div>
+            <div class="c-title">Treadmill Horsepower Guide</div>
+            <p class="c-blurb">Continuous versus peak horsepower and how much motor you actually need.</p>
+          </a>
+          <a href="/treadmill-gfci-outlet/" class="card">
+            <div class="c-kicker">Electrical</div>
+            <div class="c-title">Treadmill GFCI Outlet</div>
+            <p class="c-blurb">Why treadmills trip GFCI outlets and what each maker tells owners to do.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

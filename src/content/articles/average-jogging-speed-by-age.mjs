@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-22',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   socialProof: '1.1k',
   h1: ['Average Jogging Speed by Age', 'on a Treadmill'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             men) and published the average pace of each age group, for the first half, the second
             half and the whole race. The table below takes their whole-race averages and converts
             them into the units a treadmill console shows.
-          </p>
+           If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading <a href="/treadmill-heart-rate-not-working/" class="text-[#0F62FE] font-medium" data-autolink>grip sensor</a>, and when to stop.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

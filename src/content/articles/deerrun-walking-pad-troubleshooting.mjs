@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   socialProof: '1.0k',
   h1: ['DeerRun Walking Pad Troubleshooting:', 'Won’t Start, Stops, Belt, Remote and Error Codes'],
   standfirst:
@@ -98,7 +98,7 @@ export default {
             2-in-1 with a folding handle behaves differently from a pad worked only by remote. Find the model on the
             label on the machine and on the manual cover before you follow any model-specific step. These are the
             DeerRun pads and their sale prices as we found them on 7 December 2026.
-          </p>
+           For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

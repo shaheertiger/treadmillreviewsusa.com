@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   h1: ['Treadmill on a GFCI Outlet:', 'Why It Trips and What to Do'],
   standfirst:
     'Many treadmill manuals say the machine is not compatible with GFCI outlets, because a GFCI cuts the power when only a few thousandths of an amp go missing, and a treadmill can get near that in normal running. But a GFCI trip can also be a real fault, and the outlet is often required by code. Here is how to tell which you have, and what to do without removing the protection.',
@@ -84,7 +84,7 @@ export default {
             the hot wire and the current coming back on the neutral. In a healthy circuit those two
             are the same. If some current is missing, it has found another route home — through the
             ground wire, through water, or through a person — and the GFCI cuts the power.
-          </p>
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>
           <p>
             The threshold is tiny. The US Office of Congressional Workplace Rights, summarising the
             National Electrical Code's definition, describes GFCIs as devices that stop current flow

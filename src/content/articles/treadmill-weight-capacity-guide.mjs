@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Treadmill Weight Capacity Guide',
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-06',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   socialProof: '2.4k',
   h1: ['Treadmill Weight Capacity:', 'What Limit Do You Need?'],
   standfirst:
@@ -50,7 +50,7 @@ export default {
             what it was designed for on every stride. It will usually cope, but it will cope the
             way a car copes with being driven fully loaded all the time: everything wears faster,
             and the components with the least margin wear fastest of all.
-          </p>
+           If you are starting at a higher body weight, our guide to <a href="/treadmill-walking-when-overweight/" class="text-[#0F62FE] font-medium">treadmill walking when overweight</a> sets out an 8-week plan that starts with 5-minute walks and uses incline instead of speed.</p>
           <p>
             That is why the question "what is the weight limit?" is less useful than "how much
             margin will I have?" The rest of this guide is about the second question.

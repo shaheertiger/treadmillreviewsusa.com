@@ -1,3 +1,6 @@
+const th = 'text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4';
+const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
+
 export default {
   slug: 'how-to-move-a-treadmill',
   title: 'How to Move a Treadmill: Upstairs, Downstairs and Across Town',
@@ -7,9 +10,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Ownership',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-06',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   socialProof: '2.1k',
   h1: ['How to Move', 'a Treadmill'],
   standfirst:
@@ -54,6 +57,52 @@ export default {
             you no longer have the manual, the model number is usually on a sticker near the front
             of the frame or under the motor hood, and most manufacturers keep manuals online.
            For the size of every model, folded and taken apart, see our guide to <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a>.</p>`,
+    },
+    {
+      id: 'real-weights',
+      heading: 'What Popular Folding Treadmills Actually Weigh',
+      html: `          <p>
+            Ranges are useful for a first guess, but a crew and a dolly are planned around a real
+            number. These are the weights and folded sizes that Horizon and Sole publish on their
+            own product pages, read on 23 December 2026. "Unit weight" is the machine itself;
+            "shipping weight" is the boxed machine, which is the figure that matters if you are
+            moving it in its original carton.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Model</th>
+                <th class="${th}">Unit weight</th>
+                <th class="${th}">Shipping weight</th>
+                <th class="${th}">Folded size (L x W x H)</th>
+                <th class="${th}">Assembled size (L x W x H)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">Horizon T101</td><td class="${td}">180 lb</td><td class="${td}">220 (estimated)</td><td class="${td}">46 x 34 x 61 in.</td><td class="${td}">70.5 x 33.5 x 59 in.</td></tr>
+              <tr><td class="${td}">Horizon T202</td><td class="${td}">187 lb</td><td class="${td}">231 lb</td><td class="${td}">48 x 34 x 62 in.</td><td class="${td}">76 x 34 x 57 in.</td></tr>
+              <tr><td class="${td}">Sole F80</td><td class="${td}">223 lb</td><td class="${td}">244 lb</td><td class="${td}">48 x 36 x 66 in.</td><td class="${td}">77 x 36 x 59 in.</td></tr>
+              <tr><td class="${td}">Sole F85</td><td class="${td}">250 lb</td><td class="${td}">273 lb</td><td class="${td}">48 x 38 x 66 in.</td><td class="${td}">78 x 38 x 60 in.</td></tr>
+              <tr><td class="${td}">Horizon 7.0 AT</td><td class="${td}">277 lb</td><td class="${td}">332 lb (estimated)</td><td class="${td}">44 x 35 x 68 in.</td><td class="${td}">76 x 35 x 67 in.</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Sources: horizonfitness.com and soletreadmills.com product specification tables, 23
+            December 2026. Horizon gives the T101's estimated shipping weight without a unit. Sole's
+            F65 page lists a folded size of 48 x 36 x 66 in. but no weight, so it is left out.
+            NordicTrack and ProForm weights are not included because we could not read their spec
+            pages today; check the label on your machine or the manual for those.
+          </p>
+          <p>
+            Three things stand out for anyone planning a move. First, every one of these is a
+            folding machine, and every one still weighs between 180 and 277 lb — "folding" means
+            it stores upright, not that it is light. Second, folding barely changes the width: the
+            folded machines are 34 to 38 inches wide, which is already wider than the clear opening
+            of a standard 30 to 32 inch interior door. A folded treadmill often has to be angled
+            through a doorway, which is exactly why the deck has to be strapped.
+            Third, a folded treadmill is tall — 61 to 68 inches — so check the ceiling height at
+            the head of a staircase and under any bulkhead before you stand one upright on a dolly.
+          </p>`,
     },
     {
       id: 'measure-the-route',
@@ -146,6 +195,61 @@ export default {
           </p>`,
     },
     {
+      id: 'what-manuals-say',
+      heading: "What the Owner's Manuals Say About Moving",
+      html: `          <p>
+            Manufacturers do write this down, usually on a single page near the back headed "How to
+            Fold and Move the Treadmill". We read four owner's manuals on ManualsLib on 23 December
+            2026 — the NordicTrack T 6.5 S, the NordicTrack Commercial 1750, the ProForm PRO 2000
+            and the Sole F63 — and the instructions are short, consistent and worth following to
+            the letter.
+          </p>
+          <p>
+            <strong>Incline to zero, then key out and unplug.</strong> The NordicTrack T 6.5 S
+            manual (page 25) says to adjust the incline to zero before folding "to avoid damaging
+            the treadmill", then remove the key and unplug the power cord. The Commercial 1750 and
+            ProForm PRO 2000 manuals give the same order. The T 6.5 S precautions (page 4) go
+            further for day-to-day use: "Always remove the key, press the power switch into the off
+            position" and unplug the power cord when the treadmill is not in use.
+          </p>
+          <p>
+            <strong>Lock the latch, and check it.</strong> On the T 6.5 S, you raise the frame
+            "until the storage latch locks", and the manual repeats the point as a caution before
+            moving: "Make sure that the storage latch is in the locked position." The Commercial
+            1750 and PRO 2000 use a latch knob instead and say the same thing about it. The T 6.5 S
+            also warns you to lift by the metal frame and not by the plastic foot rails.
+          </p>
+          <p>
+            <strong>How you are meant to roll it.</strong> The NordicTrack and ProForm method is
+            identical: hold the frame and one handrail, place one foot against a wheel, pull back on
+            the handrail until the treadmill rolls on its wheels, and move it carefully. The
+            caution that follows is the one most people ignore: "Do not move the treadmill without
+            tipping it back, do not pull on the frame," and do not move it over an uneven surface.
+            The PRO 2000 manual adds that "Moving the treadmill may require two people." Sole's F63
+            manual (page 14) says its transport wheels "are engaged when the treadmill is folded",
+            after which you "simply roll the treadmill away".
+          </p>
+          <p>
+            <strong>Know the lift.</strong> Both the T 6.5 S and the PRO 2000 state: "You must be
+            able to safely lift 45 lbs. (20 kg) to raise, lower, or move the treadmill." Read that as a
+            minimum for handling the deck on a flat floor, not as the weight of the machine: the
+            T 6.5 S still has a motor, rollers and console attached, and on a staircase the person
+            below will be holding far more than 45 lb.
+          </p>
+          <p>
+            <strong>The safety key.</strong> None of the manuals we read gives a specific instruction
+            for storing the key during a move, so the advice earlier in this guide — bag it and tape
+            it to the console — is ours, not the manufacturer's. What they do say is that the key
+            comes out before folding and whenever the machine is not in use, which is reason enough
+            to keep it with the treadmill rather than in a box of kitchen things.
+          </p>
+          <p>
+            None of the fold-and-move pages we read mention stairs, vans or dollies. Everything
+            they describe assumes a flat floor. Beyond rolling a folded machine across a room, you are on your own, which
+            is why the rest of this guide exists.
+          </p>`,
+    },
+    {
       id: 'dismantling',
       heading: 'When to Remove the Console and Uprights',
       html: `          <p>
@@ -173,6 +277,43 @@ export default {
             Do not open the motor hood or disconnect anything inside it unless the manual tells you
             to. Nothing under there needs removing to move the machine, and it is where the
             controller board and mains wiring live.
+          </p>`,
+    },
+    {
+      id: 'nordictrack-proform',
+      heading: 'Do You Need to Take a NordicTrack or ProForm Apart Before Moving?',
+      html: `          <p>
+            This is one of the most searched versions of the question, and the manuals give a
+            clearer answer than most people expect: for a move within a home, no. The NordicTrack
+            T 6.5 S, NordicTrack Commercial 1750 and ProForm PRO 2000 manuals we read each describe
+            one pre-move step, which is to fold the treadmill and lock it. None of them describes
+            removing the console, uprights or motor hood before a move.
+          </p>
+          <p>
+            Two lines in the T 6.5 S precautions (page 4) are worth knowing before you reach for an
+            Allen key. The first: "Do not attempt to move the treadmill until it is properly
+            assembled." The second: "Never remove the motor hood unless instructed to do so by an
+            authorized service representative." In other words, the manufacturer expects the
+            machine to travel whole and folded, and it treats the motor compartment as service
+            territory.
+          </p>
+          <p>
+            That does not mean you can never take one apart. If the folded machine will not fit
+            your route — the table above shows that folded models are commonly 34 inches wide or
+            more, and over five feet tall — removing the uprights may be the only way through. In
+            that case, work from your model's own assembly pages in reverse, because the bolt
+            sizes and the console cable routing differ between models. Our
+            <a href="/how-to-take-apart-a-nordictrack-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack take-apart guide</a>
+            and the general
+            <a href="/how-to-disassemble-a-treadmill/" class="text-[#0F62FE] font-medium">treadmill disassembly guide</a>
+            cover the sequence, so we will not repeat it here.
+          </p>
+          <p>
+            Before you do, two practical checks. Find the model number on the frame sticker and
+            download the manual for that exact number, not just the model name: one name can cover
+            several versions (ManualsLib lists five separate manuals under "Sole F80" alone). And if the machine is under warranty, read the warranty terms in
+            the manual for anything about who may service it, given the instruction above about
+            the motor hood.
           </p>`,
     },
     {
@@ -239,6 +380,59 @@ export default {
             <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>Walking pads</a> are the exception: at 50 to 75 lb, one person can carry one, but the
             length still makes a stair turn awkward and a second person on the bottom end is a
             sensible precaution.
+          </p>`,
+    },
+    {
+      id: 'stairs-kit',
+      heading: 'Moving a Heavy Treadmill Up the Stairs: Kit, Crew and Weight per Person',
+      html: `          <p>
+            Going up is harder than coming down. You are lifting the full weight against gravity
+            on every step rather than controlling a descent, and the people doing the work tire as
+            the flight goes on. Plan it as a short job with the right equipment, not a long one
+            with willpower.
+          </p>
+          <p>
+            <strong>The dolly.</strong> A standard two-wheel hand truck is the wrong tool for a
+            full-size treadmill. What you want is an appliance dolly: taller, with a ratchet strap
+            and rails or skids on the back that ride over each stair nosing. As one example of what
+            a rental counter offers, U-Haul's rental page on 23 December 2026 listed its appliance
+            dolly as "Heavy-duty, 700 lb. capacity", with a "Nylon strap to secure items" and rub
+            rails, at $10 for an in-town rental. Its standard utility hand truck was listed at
+            "500 lb. capacity" for $7. Every machine in our weights table is well within the
+            appliance dolly's rating. Powered stair-climbing dollies also exist; if you hire one,
+            follow its instructions on load limits and stair angle.
+          </p>
+          <p>
+            <strong>Straps.</strong> Bring at least two ratchet straps or heavy cam straps beyond
+            the one on the dolly: one around the folded deck and upright frame so the deck cannot
+            open, and one fixing the treadmill to the dolly at a second height so it cannot pivot
+            sideways around a single strap. Pad the straps where they cross plastic covers or the
+            console.
+          </p>
+          <p>
+            <strong>Do the arithmetic for each person.</strong> Divide the unit weight by the
+            number of people lifting — not counting the spotter — and then assume the person on
+            the heavy end takes more than that, because the motor sits at the front. A Sole F85 at
+            its listed 250 lb is 125 lb each for two people even if the load were perfectly
+            balanced, which it is not. A Horizon 7.0 AT at 277 lb is over 90 lb each for three
+            lifters before you account for the motor end. On a dolly, the dolly carries the weight
+            and the people control it, which is precisely why the dolly is worth $10.
+          </p>
+          <p>
+            <strong>Crew.</strong> For a machine in the 180 to 280 lb range, a workable crew is
+            three: one on the dolly handle above, one below steadying the load from the side, and
+            one spotter calling steps and watching the walls, the ceiling and the bannister. Add a
+            fourth if the staircase turns, so that someone can stand on the landing and guide the
+            pivot.
+          </p>
+          <p>
+            <strong>The sequence.</strong> Fold, lock and strap the deck. Stand the treadmill on the
+            dolly's toe plate with the heavy motor end down, strap it at two points, and tip it back
+            until the dolly carries the weight. At the bottom step, the handle operator goes up
+            first and pulls the dolly up one step at a time, letting the rails ride over each
+            nosing; the helper below keeps it straight and never stands directly beneath it. Pause
+            on every landing. At the top, roll it clear of the stairs before anyone lets go, then
+            switch back to the treadmill's own transport wheels on the flat.
           </p>`,
     },
     {
@@ -331,6 +525,27 @@ export default {
             explains how tight it should be and how to set it without over-tightening.
           </p>
           <p>
+            The Sole F63 manual (page 28) is a good example of what a maker expects here. Tension
+            is adjusted at the rear roller with the supplied Allen wrench, a quarter turn at a
+            time on each side, turning both bolts evenly so the belt does not pull to one side,
+            and only "enough to prevent slippage at the front roller". It warns in capitals not
+            to over-tighten, which can damage the belt and cause premature bearing failure, and
+            notes that damage to the running belt from improper tracking or tension adjustment is
+            not covered. Make small adjustments and check between each one.
+          </p>
+          <p>
+            <strong>Recalibrate the incline if your machine offers it.</strong> A treadmill with
+            power incline that was knocked, tipped or had its incline linkage disturbed may no
+            longer read zero where the deck is actually flat. The NordicTrack Commercial 1750
+            manual (page 26) has a Calibrate Incline routine in its maintenance mode: the treadmill
+            "will automatically rise to the maximum incline level, lower to the minimum incline
+            level" and then return to its starting position. The same manual says to calibrate
+            speed only if an authorised service representative tells you to. Your machine's menu
+            may differ; our
+            <a href="/treadmill-calibration/" class="text-[#0F62FE] font-medium">treadmill calibration guide</a>
+            explains what calibration does and how to check whether the speed reading is right.
+          </p>
+          <p>
             <strong>Start slowly.</strong> Reinsert the safety key, check the stop works, and walk
             at low speed for a few minutes before running. Listen for anything new. A treadmill
             that sounds different after a move is telling you something was knocked or left loose.
@@ -389,7 +604,7 @@ export default {
   faqs: [
     {
       q: 'How much does a treadmill weigh?',
-      a: `It varies widely by type. As typical ranges, walking pads weigh roughly 50 to 75 lb, folding home treadmills roughly 150 to 250 lb, and non-folding or light-commercial machines roughly 250 to 400 lb or more. Most of the weight sits at the front where the motor is. Check your manual or the manufacturer's site for your exact model.`,
+      a: `It varies widely by type. As typical ranges, walking pads weigh roughly 50 to 75 lb, folding home treadmills roughly 150 to 250 lb, and non-folding or light-commercial machines roughly 250 to 400 lb or more. Most of the weight sits at the front where the motor is. As real examples, Horizon lists its T101 at 180 lb and its 7.0 AT at 277 lb, and Sole lists the F80 at 223 lb and the F85 at 250 lb (makers' spec pages, 23 December 2026). Check your manual or the manufacturer's site for your exact model.`,
     },
     {
       q: 'How many people does it take to move a treadmill?',
@@ -400,12 +615,16 @@ export default {
       a: `Not a full-size one, and you should not try. A treadmill's weight is concentrated at the motor end, which makes it unstable on a stair, and the person below the load takes most of the force with the least control. A walking pad is the realistic exception for a solo move.`,
     },
     {
+      q: 'How do you move a heavy treadmill up the stairs?',
+      a: `Fold, lock and strap the deck, then use an appliance dolly rather than carrying it. Strap the treadmill to the dolly at two points with the motor end on the toe plate, have the handle operator pull it up one step at a time from above while a helper below steadies it from the side, and use a spotter. U-Haul listed its rental appliance dolly at a 700 lb capacity and $10 in town on 23 December 2026, well above the 180 to 277 lb of common folding treadmills.`,
+    },
+    {
       q: 'Should a treadmill be moved lying down or standing up?',
       a: `Follow your manual if it gives guidance. As a general rule, a non-folding treadmill travels best flat on its feet, ideally with the console and uprights removed. A folding machine can usually travel upright if the deck is locked, strapped and the machine is lashed so it cannot tip. Avoid laying any treadmill on its side or upside down.`,
     },
     {
       q: 'Do I need to take a treadmill apart to move it?',
-      a: `Not usually for a folding machine moving within a house. Removing the console and uprights is worth doing for a non-folding treadmill, or whenever the measured route is too narrow for the assembled machine. Label every bolt and part, and unplug the console cable at its connector rather than pulling the wire.`,
+      a: `Not usually for a folding machine moving within a house. The NordicTrack and ProForm manuals we read describe one step before moving, which is folding the treadmill and locking the storage latch, and the NordicTrack T 6.5 S manual says never to remove the motor hood unless an authorized service representative tells you to. Removing the console and uprights is worth doing for a non-folding treadmill, or whenever the measured route is too narrow for the assembled machine. Label every bolt and part, and unplug the console cable at its connector rather than pulling the wire.`,
     },
     {
       q: 'What should I check after moving a treadmill?',

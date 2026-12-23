@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   socialProof: '1.0k',
   h1: ['Treadmill Weight Limit', 'by Brand'],
   standfirst:
@@ -63,7 +63,7 @@ export default {
             figures come from each maker's own product or comparison pages where they were
             reachable, and otherwise from the brand's Amazon listing. The full model-by-model lists
             follow in the next sections.
-          </p>
+           If you are starting at a higher body weight, our guide to <a href="/treadmill-walking-when-overweight/" class="text-[#0F62FE] font-medium">treadmill walking when overweight</a> sets out an 8-week plan that starts with 5-minute walks and uses incline instead of speed.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

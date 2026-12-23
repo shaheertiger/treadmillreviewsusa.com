@@ -141,7 +141,7 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 - [x] `proform-carbon-pro-9000-vs-carbon-tls` — ProForm Carbon Pro 9000 vs Carbon TLS (2026): Run or Walk? — /compare/ — siblings /proform-carbon-pro-9000-treadmill/, /proform-carbon-tls-treadmill/ (neither compares the two) (Bing "compare proform carbon pro 9000 and tls treadmills" 2/1, "does proform carbon pro 9000 treadmill have decline" 1/2, "proform pro 9000 weight limit" 1/1)
 - [x] `how-much-does-a-umay-treadmill-cost` — How Much Does a UMAY Treadmill Cost? (2026): Pads to 20% Incline — /price/ — pillar /umay-treadmills/ (5 search visitors, no price H2 or FAQ; Amazon today: UMAY pads $127-$190, 20% auto-incline treadmills $286-$400, rehab treadmill $330-$500)
 - [x] `bosch-treadmill-motor` — Bosch Treadmill Motors: Which Walking Pads Use One, How Long They Last — /guides/ — link /cybergoing-walking-pad/ (has a "Powered by Bosch" H2), /how-long-do-treadmill-motors-last/ (no Bosch mention), /wellfit-tm037-treadmill/ (Bing "how long do bosch treadmill motors last?" 2/1, "tm037 treadmill with bosch reddit" 1/1; Amazon lists Cybergoing T10/T16 "Powered by Bosch"; maker statements only, no lifespan figure without a source)
-- [ ] `how-much-does-a-famistar-treadmill-cost` — How Much Does a Famistar Treadmill Cost? (2026): Every Model — /price/ — pillar /famistar-treadmill/ (Bing "famistar f70 treadmill reviews" 1/1, "famistar treadmill" 3 in earlier files; the page had 3 search visitors and has no price H2 or FAQ; skip if fewer than 4 current models can be priced)
+- [x] 2026-12-23 · `how-much-does-a-famistar-treadmill-cost` — How Much Does a Famistar Treadmill Cost? (2026): Every Model — /price/ — pillar /famistar-treadmill/ (Bing "famistar f70 treadmill reviews" 1/1, "famistar treadmill" 3 in earlier files; the page had 3 search visitors and has no price H2 or FAQ; skip if fewer than 4 current models can be priced)
 - [x] `how-much-electricity-does-a-walking-pad-use` — How Much Electricity Does a Walking Pad Use? Watts and Cost per Month — /price/ — pillar /treadmill-electricity-usage/ (one walking pad row only) (Bing "how much power does a treadmill use" 2 at pos 1 today, ~20 electricity variants in earlier files incl. "how much energy do treadmill displays use when idle" with clicks; /treadmill-electricity-usage/ 3 search visitors)
 
 - [ ] `lifesmart-60ts-proflex-treadmill` — LifeSmart 60TS ProFlex Treadmill: Specs, Price, Who It Suits — /reviews/ — parent /lifesmart-treadmills/ (FROZEN, link up only) (Bing "lifesmart 60ts proflex treadmill" 9 imp + "reviews" 5, "proflex" 5; skipped 8 Dec: no Amazon listing, LifeSmart site unreachable, Costco 429; write only once a maker page, manual or retailer listing with specs can be fetched)
@@ -170,7 +170,7 @@ Health, walking pad how-to, running plans, weight loss and home ownership questi
 - [x] `numb-feet-on-treadmill` — Why Do My Feet Go Numb on the Treadmill?
 - [x] `calf-pain-after-incline-walking` — Calf Pain After Incline Walking: Why and What to Change
 - [x] `nausea-after-treadmill` — Why Do I Feel Sick After Running on a Treadmill?
-- [ ] `heart-rate-too-high-on-treadmill` — Why Is My Heart Rate So High on the Treadmill?
+- [x] 2026-12-23 · `heart-rate-too-high-on-treadmill` — Why Is My Heart Rate So High on the Treadmill?
 - [ ] `out-of-breath-walking-on-treadmill` — Out of Breath Walking on a Treadmill? Why, and Fixes
 - [ ] `hip-pain-after-treadmill` — Hip Pain After Walking on a Treadmill: Causes and Fixes
 - [ ] `how-to-breathe-while-running-on-a-treadmill` — How to Breathe While Running on a Treadmill
@@ -178,7 +178,7 @@ Health, walking pad how-to, running plans, weight loss and home ownership questi
 - [ ] `walking-pad-workouts` — Walking Pad Workouts: 6 Sessions You Can Do at a Desk
 - [x] `what-speed-to-walk-on-a-walking-pad` — What Speed Should You Walk on a Walking Pad?
 - [x] `how-long-to-walk-on-a-walking-pad` — How Long Should You Walk on a Walking Pad Each Day?
-- [ ] `how-to-adjust-a-walking-pad-belt` — How to Adjust a Walking Pad Belt: Center and Tighten
+- [x] 2026-12-23 · `how-to-adjust-a-walking-pad-belt` — How to Adjust a Walking Pad Belt: Center and Tighten
 - [x] `walking-pad-on-hardwood-floor` — Can You Use a Walking Pad on Hardwood Floors?
 - [x] `walking-pad-vs-walking-outside` — Walking Pad vs Walking Outside: Steps, Calories, Effort
 - [x] `should-you-run-at-1-percent-incline` — Should You Run at 1% Incline on a Treadmill?
@@ -191,11 +191,11 @@ Health, walking pad how-to, running plans, weight loss and home ownership questi
 - [ ] `treadmill-pyramid-workout` — Treadmill Pyramid Workout: Speed and Incline Versions
 - [x] `japanese-interval-walking-on-a-treadmill` — Japanese Interval Walking on a Treadmill: 3-Minute Method
 - [ ] `is-30-minutes-on-a-treadmill-enough` — Is 30 Minutes on a Treadmill Enough? By Goal
-- [ ] `how-many-miles-should-i-walk-on-a-treadmill-a-day` — How Many Miles Should I Walk on a Treadmill a Day?
+- [x] 2026-12-23 · `how-many-miles-should-i-walk-on-a-treadmill-a-day` — How Many Miles Should I Walk on a Treadmill a Day?
 - [ ] `fasted-cardio-on-a-treadmill` — Fasted Cardio on a Treadmill: Does It Burn More Fat?
 - [ ] `treadmill-morning-or-evening` — Is It Better to Use a Treadmill in the Morning or Evening?
 - [ ] `walking-on-a-treadmill-with-a-weighted-vest` — Walking on a Treadmill With a Weighted Vest: How Heavy?
-- [ ] `treadmill-walking-when-overweight` — Treadmill Walking When You're Overweight: Where to Start
+- [x] 2026-12-23 · `treadmill-walking-when-overweight` — Treadmill Walking When You're Overweight: Where to Start
 - [ ] `hot-girl-walk-on-a-treadmill` — Hot Girl Walk on a Treadmill: The 4-Mile Version
 - [x] `can-you-put-a-treadmill-upstairs` — Can You Put a Treadmill Upstairs? Floor Load and Noise
 - [x] `how-to-make-a-treadmill-quieter` — How to Make a Treadmill Quieter: 8 Fixes for Neighbors

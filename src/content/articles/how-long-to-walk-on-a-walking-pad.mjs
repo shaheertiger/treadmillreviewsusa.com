@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-07',
-  modified: '2026-12-13',
+  modified: '2026-12-23',
   socialProof: '1.1k',
   h1: ['How Long to Walk', 'on a Walking Pad'],
   standfirst:
@@ -86,7 +86,7 @@ export default {
             named in the sections below; the desk-walking figures are a sensible starting point
             rather than a rule from any guideline, because no health body publishes a daily limit
             for walking at a desk.
-          </p>
+           If you'd rather set a distance target, our guide to <a href="/how-many-miles-should-i-walk-on-a-treadmill-a-day/" class="text-[#0F62FE] font-medium">how many miles you should walk on a treadmill a day</a> converts the 150-minute guideline and daily step goals into miles at 2.5, 3 and 3.5 mph.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

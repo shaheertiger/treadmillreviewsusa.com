@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-11-25',
-  modified: '2026-12-14',
+  modified: '2026-12-23',
   socialProof: '1.2k',
   h1: ['Treadmill Motor Replacement Cost:', 'Parts, Labor and Whether It Pays'],
   standfirst: `For most home treadmills the drive motor itself costs roughly $130 to $550, and a technician's visit adds about $185 to $270 on the published rates we found, so a fitted motor usually lands somewhere around $320 to $820. Before you pay anything, check the warranty: many brands cover the motor for life.`,
@@ -72,7 +72,7 @@ export default {
             that day, before tax and shipping. Motors are sold by part number, not by brand, so the right
             motor for your machine depends on the model and serial number on its frame decal. Treat the rows
             as a guide to what each brand's motors cost, not as a fit list.
-          </p>
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

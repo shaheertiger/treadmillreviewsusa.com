@@ -7,9 +7,9 @@ export default {
   kicker: 'Explainer',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-23',
   socialProof: '1.9k',
   h1: ['What Does a Treadmill', 'Stress Test Show?'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
             tolerance test, treadmill test or simply "stress test". In everyday use they usually
             mean the same basic procedure, though "stress test" is also used for the imaging
             versions covered further down. The basic exercise ECG version was listed at $331 to $774 as a prepaid cash price on MDsave, and our breakdown of <a href="/how-much-does-a-treadmill-stress-test-cost/" class="text-[#0F62FE] font-medium">what a treadmill stress test costs</a> covers insurance, Medicare and the imaging versions.
-          </p>
+           If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop.</p>
           <div class="not-prose my-6 bg-amber-50 border border-amber-200 rounded-2xl p-5 text-sm text-gray-700 leading-relaxed">
             <strong class="text-gray-900">Not medical advice.</strong> This page explains how the
             test generally works so the appointment is less of an unknown. It cannot tell you what

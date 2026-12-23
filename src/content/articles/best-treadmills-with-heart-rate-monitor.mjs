@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills With Heart Rate Monitors',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-11-22',
-  modified: '2026-11-30',
+  modified: '2026-12-23',
   socialProof: '1.2k',
   h1: ['Best Treadmills With', 'Heart Rate Monitors'],
   standfirst:
@@ -75,7 +75,7 @@ export default {
             Each card links to the Amazon listing we matched by ASIN. We ranked on three questions: does the treadmill
             read a chest strap, does it come with one, and does it have programs that use your heart rate rather than
             just showing it. Hand-grip sensors alone did not qualify a machine, for the reasons below.
-          </p>
+           If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop.</p>
           <p>
             If you already own a strap, the receiver matters more than the bundle. Our
             <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium">best heart rate monitors for treadmill</a>

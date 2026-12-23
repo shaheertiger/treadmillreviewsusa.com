@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Treadmill Settings for Fat Loss',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-23',
   socialProof: '1.8k',
   h1: ['Best Treadmill Settings', 'for Fat Loss'],
   standfirst:
@@ -55,7 +55,7 @@ export default {
             <a href="/treadmill-workout-for-weight-loss/" class="text-[#0F62FE] font-medium">treadmill workouts for weight loss</a>
             covers the sessions and the wider plan; this page is about what to type into the
             console.
-          </p>`,
+           If you are starting at a higher body weight, our guide to <a href="/treadmill-walking-when-overweight/" class="text-[#0F62FE] font-medium">treadmill walking when overweight</a> sets out an 8-week plan that starts with 5-minute walks and uses incline instead of speed.</p>`,
     },
     {
       id: 'settings-by-level',

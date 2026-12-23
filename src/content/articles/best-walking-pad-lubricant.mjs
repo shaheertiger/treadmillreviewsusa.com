@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-22',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   socialProof: '1.1k',
   h1: ['Best Walking Pad', 'Lubricant'],
   standfirst:
@@ -87,7 +87,7 @@ export default {
             it. We chose them for walking pads specifically: small volumes, long or precise applicators,
             and, where possible, listings that name walking pads or <a href="/under-desk-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>under-desk treadmills</a>. Prices are the
             ones Amazon showed that day and change often, so check the live price before you buy.
-          </p>
+           For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>.</p>
           <p>
             The ranking follows usefulness on a low deck, not price alone. A stated viscosity, a stated
             100% silicone content and a long applicator push a bottle up; vague contents push it down.

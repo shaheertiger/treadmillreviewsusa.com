@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-11-24',
-  modified: '2026-12-03',
+  modified: '2026-12-23',
   socialProof: '1.1k',
   h1: ['Best Treadmills With an AC Motor', 'Commercial-Grade Picks'],
   standfirst:
@@ -82,7 +82,7 @@ export default {
             the day we checked, so we have not filled it in. We do not print Amazon <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium" data-autolink>star ratings</a> or review
             counts: commercial treadmill listings collect few reviews, and several of these listings
             have been live for years across more than one version of the machine.
-          </p>`,
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>`,
     },
     {
       id: 'picks',

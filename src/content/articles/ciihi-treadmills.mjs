@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-22',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   h1: ['CIIHI Treadmill Reviews:', 'Incline, 450 lb and Senior Models'],
   standfirst:
     'CIIHI sells five treadmills for people on Amazon US, from $199.99 to $499.99 on 22 December 2026, plus two dog treadmills. The $299.99 CIIHI 15% Auto Incline Treadmill is the one most buyers should look at: a powered 15% incline, a 400 lb rating and a handrail that adjusts from 26.5 to 39.5 inches. The $429.99 model is the CIIHI for heavier or taller users (450 lb, 47.2-inch belt), the $199.99 model reaches 18% on a short belt, and the $309.99 Walking Treadmill for Seniors has front and side rails and a 0.3 mph start.',
@@ -260,7 +260,7 @@ export default {
             treadmill” and “CIIHI treadmill for seniors” on 22 December 2026 returned five treadmills for people and two
             <a href="/best-dog-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>dog treadmills</a> with that brand field, plus accessories from other sellers, such as a replacement remote and a
             cover sold as compatible with CIIHI machines.
-          </p>
+           Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price.</p>
           <p>
             We tried to open ciihi.com on 22 December 2026 and the address did not resolve from our connection, so we
             could not read a catalogue, a manual, a company address or a warranty policy there. Everything on this page

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-09',
-  modified: '2026-12-02',
+  modified: '2026-12-23',
   socialProof: '2.2k',
   h1: ['Does a Fitness Tracker Count Steps', 'on a Treadmill?'],
   standfirst:
@@ -54,7 +54,7 @@ export default {
             and the console's distance to differ by a few percent, and sometimes more. For steps,
             trust a tracker on a freely swinging arm; for distance, trust a console you have checked;
             for calories, trust neither too much.
-          </p>
+           If you'd rather set a distance target, our guide to <a href="/how-many-miles-should-i-walk-on-a-treadmill-a-day/" class="text-[#0F62FE] font-medium">how many miles you should walk on a treadmill a day</a> converts the 150-minute guideline and daily step goals into miles at 2.5, 3 and 3.5 mph.</p>
           <p>
             The rest of this page covers each of those points, including how Strava and similar apps
             record a treadmill session.

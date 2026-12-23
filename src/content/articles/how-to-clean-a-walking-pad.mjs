@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-12-07',
-  modified: '2026-12-22',
+  modified: '2026-12-23',
   socialProof: '1.1k',
   h1: ['How to Clean', 'a Walking Pad'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             underneath. The belt is dark, the deck is hidden and the motor sits under a low cover at
             the front. Four things about how walking pads are built and used make dirt a bigger issue
             than on a treadmill in a spare room.
-           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing.</p>
+           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing. For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>.</p>
           <ul>
             <li><strong>They sit almost on the floor.</strong> A full treadmill holds its deck well
             above floor level. A walking pad's belt runs only a few inches above the carpet or

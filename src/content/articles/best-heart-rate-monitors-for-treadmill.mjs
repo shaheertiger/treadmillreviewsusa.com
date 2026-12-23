@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Heart Rate Monitors for Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 23, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-23',
   socialProof: '2.4k',
   h1: ['Best Heart Rate Monitors', 'for Treadmill Training'],
   standfirst:
@@ -69,7 +69,7 @@ export default {
             strap. Each entry says who it suits and what it gives up. The specification line on
             each card carries only figures that the manufacturer and at least one other source
             agree on.
-          </p>`,
+           If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop.</p>`,
     },
     {
       id: 'how-we-chose',
