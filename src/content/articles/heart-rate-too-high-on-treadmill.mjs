@@ -174,7 +174,7 @@ export default {
           <p>
             Exercise physiologists call the result <strong>cardiovascular drift</strong> (often
             shortened to cardiac drift). In a 2001 review in <em>Exercise and Sport Sciences
-            Reviews</em>, Edward Coyle and José González-Alonso of the University of Texas
+            Reviews</em>, E. F. Coyle and J. González-Alonso of the University of Texas
             described it as a progressive fall in the amount of blood the heart pumps with each
             beat (stroke volume) after 10 to 20 minutes of exercise, alongside a rising heart rate,
             and argued that the rise in heart rate is the main driver. In practice, it means
@@ -183,7 +183,7 @@ export default {
           </p>
           <p>
             Airflow makes a real difference. A 2007 study in <em>Medicine and Science in Sports
-            and Exercise</em> by Ricardo Mora-Rodriguez and colleagues had ten trained,
+            and Exercise</em> by R. Mora-Rodriguez and colleagues had ten trained,
             heat-acclimated men cycle for 60 minutes at 60% of their maximal oxygen uptake in a
             hot, dry room (about 36°C, 29% humidity). In the trials with a fan blowing on them,
             skin temperature was about 0.6°C lower and heart rate drift was prevented. Drinking
@@ -202,7 +202,7 @@ export default {
             upper body. Exercise at the cooler end of the day in summer. Wear light clothing.
             On a long, steady session, expect heart rate to drift up a little, and judge the
             effort by breathing rather than by holding a fixed number. If you train by heart rate,
-            our <a href="/zone-2-training-on-a-treadmill/">zone 2 treadmill guide</a> shows how to
+            our zone 2 treadmill guide shows how to
             track drift as a measure of fitness rather than treat it as an error.
           </p>`,
     },
@@ -216,7 +216,7 @@ export default {
             blood.
           </p>
           <p>
-            The clearest demonstration is an older study by Scott Montain and Edward Coyle,
+            The clearest demonstration is an older study by S. J. Montain and E. F. Coyle,
             published in the <em>Journal of Applied Physiology</em> in 1992. Eight endurance-trained
             cyclists rode for two hours in a warm room (33°C, 50% humidity) on four occasions,
             drinking either nothing or enough fluid to replace about 20%, 48% or 81% of their
@@ -248,8 +248,8 @@ export default {
             you are doing more of the work, not because anything is wrong.
           </p>
           <p>
-            A 2006 study in the <em>Journal of Cardiopulmonary Rehabilitation</em> by Jessica
-            Berling and colleagues at the University of Wisconsin–La Crosse measured this
+            A 2006 study in the <em>Journal of Cardiopulmonary Rehabilitation</em> by J. Berling
+            and colleagues at the University of Wisconsin–La Crosse measured this
             directly. Ten healthy adults aged 38 to 60 walked at three steady settings, each set
             relative to their own fitness, once swinging their arms freely, once resting their
             hands on the rails and once gripping them. At the three settings, average heart rates
@@ -259,7 +259,7 @@ export default {
             lesser degree resting the hands on the rails, blunts the response to exercise.
           </p>
           <p>
-            A smaller 2000 study in <em>Research in Nursing and Health</em> by Sharon Christman and
+            A smaller 2000 study in <em>Research in Nursing and Health</em> by S. K. Christman and
             colleagues found the same pattern in 15 women on a step treadmill: even continuous
             light or very light handrail support reduced oxygen uptake, and heart rate fell with
             light support.
@@ -268,9 +268,8 @@ export default {
             So if your heart rate seemed fine for months and then jumped when you let go of the
             rails, the earlier numbers were the low ones. The fix is usually to reduce the speed or
             incline until a hands-free walk feels as hard as the old supported one did. A light
-            touch for balance is still sensible if you are unsteady; our guide on
-            <a href="/should-you-hold-the-handrails-on-a-treadmill/">whether to hold the handrails</a>
-            covers when holding on helps. And if you are reading heart rate from the handrail
+            touch for balance is still sensible if you are unsteady; our handrail guide, listed under
+            related guides below, covers when holding on helps. And if you are reading heart rate from the handrail
             grips, the next cause matters too.
           </p>`,
     },
@@ -313,8 +312,7 @@ export default {
             <strong>Quick checks you can do now:</strong> slow the belt, hold still on the side
             rails and count your pulse at the wrist or neck for 15 seconds, then multiply by four.
             If your count is far below the display, the sensor is the problem. If your watch shows
-            a number close to your step rate (often 110 to 140 steps a minute when walking briskly),
-            suspect cadence lock. Tighten the watch band a notch, move it a finger's width above the
+            a number close to your step rate, suspect cadence lock. Tighten the watch band a notch, move it a finger's width above the
             wrist bone, or pair a chest strap.
           </p>`,
     },
@@ -328,7 +326,7 @@ export default {
             numbers.
           </p>
           <p>
-            Edward Coyle's group studied this in a 1986 paper in the <em>Journal of Applied
+            E. F. Coyle's group studied this in a 1986 paper in the <em>Journal of Applied
             Physiology</em>. Eight endurance-trained men stopped training for two to four weeks.
             Their blood volume fell by 9%, stroke volume fell by 12%, maximal oxygen uptake
             dropped 6%, and their heart rate during the same moderate cycling effort rose by 11%.
@@ -382,7 +380,7 @@ export default {
             rate being higher. In a 1981 study in <em>Medicine and Science in Sports and
             Exercise</em>, B. J. Martin and G. M. Gaddis kept subjects awake for 30 hours and found
             that heart rate, oxygen use and blood pressure at set workloads were unchanged, but the
-            effort felt harder. A 2020 study by Wajdi Souissi and colleagues in <em>Physiology and
+            effort felt harder. A 2020 study by W. Souissi and colleagues in <em>Physiology and
             Behavior</em> found that after a night of only four hours' sleep, twenty young runners
             ran a shorter distance in 12 minutes and rated the run as harder, while heart rate was
             actually lower. So if you slept badly, the session may feel tougher, but a sharply
@@ -409,7 +407,7 @@ export default {
             medications can slow your heart rate, and its target heart rate guidance says some
             medicines mean you may have a lower maximum heart rate and target zone. Research on
             exercise testing reflects this: a 2020 study in the <em>American Journal of
-            Cardiology</em> by Shuo Wang and colleagues, covering 2,769 veterans referred for
+            Cardiology</em> by S. Wang and colleagues, covering 2,769 veterans referred for
             exercise testing, found that heart rate measures used to predict risk only worked in
             patients who were not taking beta blockers. If you take a medicine that lowers heart
             rate, age-based charts do not apply to you, and you need targets from your doctor.
@@ -440,8 +438,8 @@ export default {
             would be about 170 beats per minute.
           </p>
           <p>
-            That formula is widely used but has known limits. In 2001, Hirofumi Tanaka, Kevin
-            Monahan and Douglas Seals of the University of Colorado published "Age-predicted maximal
+            That formula is widely used but has known limits. In 2001, H. Tanaka, K. D.
+            Monahan and D. R. Seals of the University of Colorado published "Age-predicted maximal
             heart rate revisited" in the <em>Journal of the American College of Cardiology</em>.
             They pooled group averages from 351 studies covering 18,712 people, then checked the
             result in a laboratory study that measured maximum heart rate in 514 healthy adults.
@@ -462,7 +460,7 @@ export default {
             test and how you feel are better day-to-day guides. Only a supervised maximal exercise
             test measures your actual maximum, and nobody needs to try to reach it on a home
             treadmill. Our page on
-            <a href="/treadmill-heart-rate-zones/">heart rate zones</a> explains in more detail why
+            treadmill heart rate zones, linked above, explains in more detail why
             zones built from either formula are a starting point rather than a prescription.
           </p>`,
     },
@@ -563,7 +561,7 @@ export default {
           <p>
             <strong>Stopping safely on a treadmill.</strong> If you feel unwell, do not jump off a
             moving belt. Hold the side rails, press stop or pull the safety key, and let the belt
-            slow before stepping off to the side rails. Sit down if you feel lightheaded. Clip the
+            stop before stepping off. Sit down if you feel lightheaded. Clip the
             safety key to your clothing every session so the belt stops if you stumble.
           </p>
           <p>
@@ -626,7 +624,7 @@ export default {
     },
     {
       q: 'Why does my heart rate keep rising even though my speed stays the same?',
-      a: `That is cardiovascular drift. After 10 to 20 minutes, rising body temperature and fluid loss mean the heart pumps a little less blood per beat, so heart rate climbs to compensate. It is normal on long, steady sessions, especially in a warm room; a fan and fluids reduce it.`,
+      a: `That is cardiovascular drift: after 10 to 20 minutes heart rate climbs while the amount of blood pumped per beat falls, and rising body temperature and fluid loss make it bigger. It is normal on long, steady sessions, especially in a warm room; a fan and fluids reduce it.`,
     },
     {
       q: 'Can caffeine make my heart rate high on the treadmill?',
@@ -689,6 +687,12 @@ export default {
       title: 'Chest Strap vs Wrist Heart Rate',
       blurb: 'Which heart rate monitor to trust on a treadmill, and why.',
       url: '/chest-strap-vs-wrist-heart-rate/',
+    },
+    {
+      kicker: 'Safety',
+      title: 'Should You Hold the Handrails on a Treadmill?',
+      blurb: 'When a light touch helps, and what gripping does to effort and heart rate.',
+      url: '/should-you-hold-the-handrails-on-a-treadmill/',
     },
   ],
   bottomLine: [

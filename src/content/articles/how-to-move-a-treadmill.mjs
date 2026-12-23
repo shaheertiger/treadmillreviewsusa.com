@@ -433,12 +433,6 @@ export default {
             nosing; the helper below keeps it straight and never stands directly beneath it. Pause
             on every landing. At the top, roll it clear of the stairs before anyone lets go, then
             switch back to the treadmill's own transport wheels on the flat.
-          </p>
-          <p>
-            <strong>Coming down</strong> reverses the roles: the handle operator stays above and
-            lets the dolly down one step at a time, and the helper below guides rather than holds.
-            The same rule applies in both directions — if anyone loses grip, the dolly should stop
-            on the stairs, and nobody should be in the path to catch it.
           </p>`,
     },
     {
@@ -531,6 +525,27 @@ export default {
             explains how tight it should be and how to set it without over-tightening.
           </p>
           <p>
+            The Sole F63 manual (page 28) is a good example of what a maker expects here. Tension
+            is adjusted at the rear roller with the supplied Allen wrench, a quarter turn at a
+            time on each side, turning both bolts evenly so the belt does not pull to one side,
+            and only "enough to prevent slippage at the front roller". It warns in capitals not
+            to over-tighten, which can damage the belt and cause premature bearing failure, and
+            notes that damage to the running belt from improper tracking or tension adjustment is
+            not covered. Make small adjustments and check between each one.
+          </p>
+          <p>
+            <strong>Recalibrate the incline if your machine offers it.</strong> A treadmill with
+            power incline that was knocked, tipped or had its incline linkage disturbed may no
+            longer read zero where the deck is actually flat. The NordicTrack Commercial 1750
+            manual (page 26) has a Calibrate Incline routine in its maintenance mode: the treadmill
+            "will automatically rise to the maximum incline level, lower to the minimum incline
+            level" and then return to its starting position. The same manual says to calibrate
+            speed only if an authorised service representative tells you to. Your machine's menu
+            may differ; our
+            <a href="/treadmill-calibration/" class="text-[#0F62FE] font-medium">treadmill calibration guide</a>
+            explains what calibration does and how to check whether the speed reading is right.
+          </p>
+          <p>
             <strong>Start slowly.</strong> Reinsert the safety key, check the stop works, and walk
             at low speed for a few minutes before running. Listen for anything new. A treadmill
             that sounds different after a move is telling you something was knocked or left loose.
@@ -589,7 +604,7 @@ export default {
   faqs: [
     {
       q: 'How much does a treadmill weigh?',
-      a: `It varies widely by type. As typical ranges, walking pads weigh roughly 50 to 75 lb, folding home treadmills roughly 150 to 250 lb, and non-folding or light-commercial machines roughly 250 to 400 lb or more. Most of the weight sits at the front where the motor is. Check your manual or the manufacturer's site for your exact model.`,
+      a: `It varies widely by type. As typical ranges, walking pads weigh roughly 50 to 75 lb, folding home treadmills roughly 150 to 250 lb, and non-folding or light-commercial machines roughly 250 to 400 lb or more. Most of the weight sits at the front where the motor is. As real examples, Horizon lists its T101 at 180 lb and its 7.0 AT at 277 lb, and Sole lists the F80 at 223 lb and the F85 at 250 lb (makers' spec pages, 23 December 2026). Check your manual or the manufacturer's site for your exact model.`,
     },
     {
       q: 'How many people does it take to move a treadmill?',
@@ -600,12 +615,16 @@ export default {
       a: `Not a full-size one, and you should not try. A treadmill's weight is concentrated at the motor end, which makes it unstable on a stair, and the person below the load takes most of the force with the least control. A walking pad is the realistic exception for a solo move.`,
     },
     {
+      q: 'How do you move a heavy treadmill up the stairs?',
+      a: `Fold, lock and strap the deck, then use an appliance dolly rather than carrying it. Strap the treadmill to the dolly at two points with the motor end on the toe plate, have the handle operator pull it up one step at a time from above while a helper below steadies it from the side, and use a spotter. U-Haul listed its rental appliance dolly at a 700 lb capacity and $10 in town on 23 December 2026, well above the 180 to 277 lb of common folding treadmills.`,
+    },
+    {
       q: 'Should a treadmill be moved lying down or standing up?',
       a: `Follow your manual if it gives guidance. As a general rule, a non-folding treadmill travels best flat on its feet, ideally with the console and uprights removed. A folding machine can usually travel upright if the deck is locked, strapped and the machine is lashed so it cannot tip. Avoid laying any treadmill on its side or upside down.`,
     },
     {
       q: 'Do I need to take a treadmill apart to move it?',
-      a: `Not usually for a folding machine moving within a house. Removing the console and uprights is worth doing for a non-folding treadmill, or whenever the measured route is too narrow for the assembled machine. Label every bolt and part, and unplug the console cable at its connector rather than pulling the wire.`,
+      a: `Not usually for a folding machine moving within a house. The NordicTrack and ProForm manuals we read describe one step before moving, which is folding the treadmill and locking the storage latch, and the NordicTrack T 6.5 S manual says never to remove the motor hood unless an authorized service representative tells you to. Removing the console and uprights is worth doing for a non-folding treadmill, or whenever the measured route is too narrow for the assembled machine. Label every bolt and part, and unplug the console cable at its connector rather than pulling the wire.`,
     },
     {
       q: 'What should I check after moving a treadmill?',
