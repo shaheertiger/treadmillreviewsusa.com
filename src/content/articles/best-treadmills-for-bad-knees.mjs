@@ -5,10 +5,10 @@ export default {
     'The softest deck is not the kindest to your knees. We compared six machines on deck construction, incline range and speed control, and ranked on cushioning quality, not softness.',
   crumbLabel: 'Best Treadmills for Bad Knees',
   kicker: "Buyer's Guide",
-  updated: 'November 2026',
-  updatedLong: 'November 22, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-09-08',
-  modified: '2026-11-22',
+  modified: '2026-12-24',
   socialProof: '3.7k',
   h1: ['Best Treadmills for', 'Bad Knees'],
   standfirst:

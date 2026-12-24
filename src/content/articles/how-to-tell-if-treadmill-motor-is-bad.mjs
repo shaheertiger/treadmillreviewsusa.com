@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-12-07',
-  modified: '2026-12-23',
+  modified: '2026-12-24',
   socialProof: '1.1k',
   h1: ['How to Tell If a Treadmill Motor Is Bad:', '6 Signs and 4 Tests Before You Buy a Motor'],
   standfirst:

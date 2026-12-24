@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-15',
-  modified: '2026-12-10',
+  modified: '2026-12-24',
   socialProof: '1.7k',
   h1: ['Best Foot Pods', 'for Treadmill Running'],
   standfirst:

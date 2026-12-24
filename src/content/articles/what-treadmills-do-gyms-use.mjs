@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-18',
-  modified: '2026-12-08',
+  modified: '2026-12-24',
   socialProof: '1.3k',
   h1: ['What Treadmills', 'Do Gyms Use?'],
   standfirst:

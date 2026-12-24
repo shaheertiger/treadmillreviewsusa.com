@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer\'s Guide',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-20',
-  modified: '2026-12-21',
+  modified: '2026-12-24',
   socialProof: '1.1k',
   h1: ['Woodway Treadmills:', 'Slat Belts, Prices and Who Should Buy One'],
   standfirst:

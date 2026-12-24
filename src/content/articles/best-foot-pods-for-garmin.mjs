@@ -45,7 +45,7 @@ export default {
             Stryd) if you want a shoe pod, running power or one sensor that also works with Zwift and other
             watch brands.</strong> This page is the Garmin-only follow-up to our wider guide to the
             <a href="/best-foot-pods-for-treadmill/" class="text-[#0F62FE] font-medium">best foot pods for treadmill</a>
-            running, which covers COROS, Polar, Suunto and Zwift set-ups as well.
+            running, which covers COROS, Polar, Suunto and <a href="/zwift-treadmill-guide/" class="text-[#0F62FE] font-medium" data-autolink>Zwift</a> set-ups as well.
           </p>
           <ul>
             <li><strong>Best for most Garmin runners:</strong> Garmin HRM 600, a chest strap that, per its Amazon
@@ -102,7 +102,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Two rows deserve a second look. The HRM 600 and HRM-Fit are listed as heart rate monitors, so they
+            Two rows deserve a second look. The HRM 600 and HRM-Fit are listed as <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>heart rate monitors</a>, so they
             rarely appear when someone searches for a foot pod, yet Garmin&rsquo;s Forerunner 970 and Forerunner
             165 manuals both say that the HRM 600, HRM-Fit and HRM-Pro series &ldquo;calculate your running pace
             and distance&rdquo; from your user profile and the motion measured on every stride, which is exactly
@@ -158,8 +158,8 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Running dynamics</h3>
           <p>
-            Garmin&rsquo;s Forerunner 970 manual says the watch&rsquo;s own accelerometer calculates five running
-            form metrics on its own: cadence, stride length, vertical oscillation, vertical ratio and ground contact
+            Garmin&rsquo;s Forerunner 970 manual says the watch&rsquo;s own accelerometer calculates five <a href="/treadmill-running-form/" class="text-[#0F62FE] font-medium" data-autolink>running
+            form</a> metrics on its own: cadence, stride length, vertical oscillation, vertical ratio and ground contact
             time. To add ground contact time balance you need an HRM-Fit or HRM-Pro series accessory, and for step
             speed loss you need the HRM 600. Garmin&rsquo;s HRM 600 press release of 15 May 2025 says step speed
             loss, which it describes as how much a runner slows when the foot hits the ground, works with the
@@ -180,7 +180,7 @@ export default {
           <p>
             Only the two Garmin straps read heart rate; a shoe pod cannot. That is the hidden value of the HRM 600
             and HRM-Fit for treadmill runners: one device replaces both the foot pod and the strap. If you want to
-            compare the two approaches, our guide to chest straps versus wrist heart rate covers it.
+            compare the two approaches, our guide to chest straps versus <a href="/chest-strap-vs-wrist-heart-rate/" class="text-[#0F62FE] font-medium" data-autolink>wrist heart rate</a> covers it.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
@@ -469,7 +469,7 @@ export default {
             And if you only walk on the treadmill, you probably do not need any of these. Walking pace is easy to
             read off the console, and the gain from a sensor is in running, where wrist estimates are weakest. For
             heart rate alone, a cheaper strap such as Garmin&rsquo;s HRM 200 does the job. And if the watch on your
-            wrist is an Apple Watch rather than a Garmin, none of the Garmin straps will give it pace; our guide to
+            wrist is an <a href="/best-treadmills-for-apple-watch/" class="text-[#0F62FE] font-medium" data-autolink>Apple Watch</a> rather than a Garmin, none of the Garmin straps will give it pace; our guide to
             <a href="/how-to-connect-apple-watch-to-treadmill/" class="text-[#0F62FE] font-medium">connecting an Apple Watch to a treadmill</a>
             covers the options there.
           </p>`,

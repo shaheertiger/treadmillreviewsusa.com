@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'How-To',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-24',
   socialProof: '1.2k',
   h1: ['How to Turn On a', 'NordicTrack Treadmill'],
   standfirst:

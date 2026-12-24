@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-24',
   socialProof: '2.2k',
   h1: ['What Happens If You Exceed', 'a Treadmill Weight Limit?'],
   standfirst:

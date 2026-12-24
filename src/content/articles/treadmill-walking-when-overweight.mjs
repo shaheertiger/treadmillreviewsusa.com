@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-12-23',
-  modified: '2026-12-23',
+  modified: '2026-12-24',
   h1: ['Treadmill Walking', 'When You&rsquo;re Overweight'],
   standfirst:
     'Start with walks of about 5 minutes at an easy pace, build to 10 minutes three times a day, and then work toward the 150 minutes a week that the CDC recommends for every adult. Keep the belt slow and use a little incline when you want more effort: that is gentler on your knees than walking faster.',

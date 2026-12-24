@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-06',
-  modified: '2026-12-19',
+  modified: '2026-12-24',
   socialProof: '2.4k',
   h1: ['What Incline Should I Walk', 'On a Treadmill?'],
   standfirst:

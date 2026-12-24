@@ -5,7 +5,7 @@ export default {
   crumbLabel: 'NordicTrack Commercial 1750',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-14',
   socialProof: '1.9k',
   h1: ['NordicTrack Commercial 1750', 'Treadmill Review'],
@@ -733,5 +733,5 @@ export default {
             does the same work on the belt for less. Whichever you choose, buy by model number, not by
             name — the figures that circulate for the 1750 describe more than one machine.`,
   ],
-  modified: '2026-12-21',
+  modified: '2026-12-24',
 };

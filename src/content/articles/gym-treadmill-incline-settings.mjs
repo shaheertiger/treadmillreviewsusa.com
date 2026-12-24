@@ -42,13 +42,13 @@ export default {
             incline in percent, and the console shows the same figure while you walk.
           </p>
           <ul>
-            <li><strong>The common ceiling is 15%</strong> (about 8.5 degrees): Life Fitness
-            Integrity+ and Symbio, Precor TRM 500, Matrix Endurance and Lifestyle, Technogym Run
+            <li><strong>The common ceiling is 15%</strong> (about 8.5 degrees): <a href="/life-fitness-integrity-series-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Life Fitness
+            Integrity</a>+ and Symbio, Precor TRM 500, Matrix Endurance and Lifestyle, Technogym Run
             Personal and Excite+ Run (Connect 300 and Live 10 700 versions).</li>
             <li><strong>Some club machines go higher:</strong> 18% on the Matrix Performance and the
-            Technogym Excite+ Run Live 22 7000, 20% on the Matrix Performance Plus and the Star Trac
+            <a href="/technogym-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Technogym</a> Excite+ Run Live 22 7000, 20% on the Matrix Performance Plus and the Star Trac
             8TRx and FreeRunner 10TRx, 25% on the Technogym Skillrun.</li>
-            <li><strong>A few go below zero:</strong> the Precor TRM 800 line runs from -3% to 15%
+            <li><strong>A few go below zero:</strong> the <a href="/precor-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Precor TRM</a> 800 line runs from -3% to 15%
             and the Skillrun from -3% to +25%. A minus number is a downhill slope.</li>
             <li><strong>Workout "levels" are not incline percent.</strong> On a Life Fitness
             Integrity console, level 1 to 20 picks a range of hills; level 8, for example, varies
@@ -173,7 +173,7 @@ export default {
             <strong>What the table shows.</strong> Fifteen percent is the default ceiling for gym
             treadmills, just as it is for most home machines. The models that go further are the
             flagship or performance lines: Matrix's Performance (18%) and Performance Plus (20%),
-            Star Trac's 8TRx and FreeRunner (20%), Technogym's top Excite+ Run console version (18%)
+            <a href="/star-trac-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Star Trac</a>'s 8TRx and FreeRunner (20%), Technogym's top Excite+ Run console version (18%)
             and its Skillrun (25%). Woodway's Ridgerunner, at up to 35%, is closer to an incline
             trainer than a standard club treadmill.
           </p>
@@ -187,7 +187,7 @@ export default {
             incline at all. Woodway's own product pages for the 4Front and Mercury showed no spec
             figures when we fetched them, so those rows rely on retailer figures summarised on our
             Woodway treadmill guide.
-            Cybex's own site did not load for us on 24 December. Star Trac's 4TR page lists no
+            <a href="/cybex-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Cybex</a>'s own site did not load for us on 24 December. Star Trac's 4TR page lists no
             incline. If your gym has one of these, the console itself is the quickest check: raise
             the incline to the top and read the number.
           </p>
@@ -397,7 +397,7 @@ export default {
             number is the treadmill's maximum percent grade.
           </p>
           <p>
-            Gold's Gym is a special case. The Gold's Gym treadmills sold at mass retailers were
+            Gold's Gym is a special case. The <a href="/golds-gym-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Gold's Gym treadmills</a> sold at mass retailers were
             home machines built under licence by ICON (now iFIT), not the machines in Gold's Gym
             clubs, and the home models
             we covered on our Gold's Gym treadmill page

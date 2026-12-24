@@ -194,7 +194,7 @@ Health, walking pad how-to, running plans, weight loss and home ownership questi
 - [x] 2026-12-23 · `how-many-miles-should-i-walk-on-a-treadmill-a-day` — How Many Miles Should I Walk on a Treadmill a Day?
 - [ ] `fasted-cardio-on-a-treadmill` — Fasted Cardio on a Treadmill: Does It Burn More Fat?
 - [ ] `treadmill-morning-or-evening` — Is It Better to Use a Treadmill in the Morning or Evening?
-- [ ] `walking-on-a-treadmill-with-a-weighted-vest` — Walking on a Treadmill With a Weighted Vest: How Heavy?
+- [x] `walking-on-a-treadmill-with-a-weighted-vest` — Walking on a Treadmill With a Weighted Vest: How Heavy?
 - [x] 2026-12-23 · `treadmill-walking-when-overweight` — Treadmill Walking When You're Overweight: Where to Start
 - [ ] `hot-girl-walk-on-a-treadmill` — Hot Girl Walk on a Treadmill: The 4-Mile Version
 - [x] `can-you-put-a-treadmill-upstairs` — Can You Put a Treadmill Upstairs? Floor Load and Noise

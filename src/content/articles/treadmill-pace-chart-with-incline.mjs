@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Reference',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-24',
   h1: ['Treadmill Pace Chart With Incline:', 'Your Equivalent Flat Pace'],
   standfirst:
     'Incline does not change the pace on the console; it changes the effort. By the ACSM running equation, every 1% of grade is worth about 4.5% more flat speed, so 6 mph at 5% costs the same as an 8:10 mile on the flat and 6 mph at 10% the same as a 6:54 mile. The charts below give that equivalent flat pace for every speed from 3 to 10 mph at every grade from 0 to 15%.',
@@ -80,7 +80,7 @@ export default {
             2020 validation study by Jang and colleagues in the <em>Journal of Clinical
             Medicine</em>, which calls them the most widely used regression equations of their
             kind. Speed is in metres per minute (1 mph = 26.8 m/min) and grade is a decimal.
-           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting.</p>
+           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each <a href="/technogym-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Technogym</a>, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting.</p>
           <ul>
             <li><strong>Running:</strong> VO<sub>2</sub> = 0.2 &times; speed + 0.9 &times; speed
             &times; grade + 3.5</li>

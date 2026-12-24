@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Horizon 7.0 AT Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-14',
-  modified: '2026-12-02',
+  modified: '2026-12-24',
   socialProof: '1.8k',
   h1: ['Horizon 7.0 AT', 'Treadmill Review'],
   standfirst:

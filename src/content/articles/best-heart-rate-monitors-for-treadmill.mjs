@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-13',
-  modified: '2026-12-23',
+  modified: '2026-12-24',
   socialProof: '2.4k',
   h1: ['Best Heart Rate Monitors', 'for Treadmill Training'],
   standfirst:

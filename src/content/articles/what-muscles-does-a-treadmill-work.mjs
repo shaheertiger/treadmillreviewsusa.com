@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-09',
-  modified: '2026-12-07',
+  modified: '2026-12-24',
   socialProof: '1.4k',
   h1: ['What Muscles Does a', 'Treadmill Work?'],
   standfirst:

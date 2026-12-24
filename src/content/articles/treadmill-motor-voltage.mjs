@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-12-23',
-  modified: '2026-12-23',
+  modified: '2026-12-24',
   socialProof: '1.0k',
   method:
     'Based on manufacturer service and owner’s manuals, and replacement-motor listings checked on 23 Dec 2026. Not tested hands-on.',

@@ -181,7 +181,7 @@ export default {
             states it:
           </p>
           <ol>
-            <li><strong>Power on.</strong> Plug in the cord and press the power switch on the frame,
+            <li><strong>Power on.</strong> Plug in the cord and press the <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> on the frame,
             near the cord, to the reset position. If the treadmill has been in the cold, let it
             reach room temperature first; the manual warns that powering up cold can damage the
             console displays or other electrical parts. Our guide to
@@ -282,7 +282,7 @@ export default {
             practical answer to "can I still use my basic screen if I cancel iFIT" is yes: the main
             menu, Manual Start, the buttons and the live display are the same screens. What goes is
             the class library and anything that follows a trainer. If the console gets stuck on a
-            sign-in screen after a change of account, our iFIT treadmill troubleshooting guide covers the usual fixes.
+            sign-in screen after a change of account, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium" data-autolink>iFIT treadmill troubleshooting</a> guide covers the usual fixes.
           </p>`,
     },
     {
@@ -292,7 +292,7 @@ export default {
             <strong>If your 2950 is one of the older consoles, it has a bank of workouts stored on
             the machine that change speed and incline for you, and their steps in the manual
             involve no account and no network.</strong> This is the biggest difference between a
-            2950 and most current NordicTrack treadmills, and it is the best answer to "what can
+            2950 and most current <a href="/nordictrack/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack treadmills</a>, and it is the best answer to "what can
             you use on a NordicTrack 2950 without iFIT".
           </p>
           <p>
@@ -310,7 +310,7 @@ export default {
             <li>Press the Calorie, Intensity, Speed or Incline button, or touch the runner button on
             the screen to open the workout menu, then pick a workout. The screen shows its name,
             duration, distance, approximate calories and an incline profile.</li>
-            <li>Touch Start Workout. The belt starts moving shortly after, so hold the handrails.</li>
+            <li>Touch Start Workout. The belt starts moving shortly after, so <a href="/should-you-hold-the-handrails-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>hold the handrails</a>.</li>
           </ol>
           <p>
             Each workout is divided into segments, each with one speed and one incline setting; the
@@ -509,7 +509,7 @@ export default {
             machine in a simpler form, and dropping Pro loses less than it would on a current
             model. If you own the newer console and like following a trainer, Pro is the only way
             the machine sets speed and incline for you. If you only ever press Manual Start, you are
-            paying for a library you do not open. Our model-by-model guide to NordicTrack treadmills without iFIT shows how other models compare.
+            paying for a library you do not open. Our model-by-model guide to <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack treadmills without iFIT</a> shows how other models compare.
           </p>`,
     },
   ],

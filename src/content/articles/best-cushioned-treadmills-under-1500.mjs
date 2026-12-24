@@ -54,7 +54,7 @@ export default {
           <p>
             This page narrows our main guide to the
             <a href="/best-cushioned-treadmills/" class="text-[#0F62FE] font-medium">best cushioned treadmills</a>
-            to one budget line. Its top pick, the Horizon 7.4 AT, was $1,695.20 on Amazon and $1,799 on
+            to one budget line. Its top pick, the <a href="/horizon-7-4-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.4 AT</a>, was $1,695.20 on Amazon and $1,799 on
             Horizon&rsquo;s own store on 24 December 2026, so it no longer fits under $1,500. These six do:
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
@@ -77,7 +77,7 @@ export default {
           <ul>
             <li><strong>Softest you can choose:</strong> an adjustable deck (NordicTrack SelectFlex), because you set it.</li>
             <li><strong>Softest at landing by design:</strong> a zoned deck (Horizon, and the Bowflex T9 bought direct at $1,399).</li>
-            <li><strong>Widest cushioned deck at the line:</strong> the Commercial 1250, 22 inches wide, at $1,499.99.</li>
+            <li><strong>Widest cushioned deck at the line:</strong> the <a href="/nordictrack-commercial-1250-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 1250</a>, 22 inches wide, at $1,499.99.</li>
             <li><strong>No subscription needed for any core feature:</strong> Sole and Horizon.</li>
           </ul>
           <p>
@@ -121,8 +121,8 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Three kinds of cushioning under $1,500</h3>
           <ul>
-            <li><strong>Adjustable.</strong> You change the firmness. NordicTrack&rsquo;s SelectFlex, on the T Series
-            16 and T Series 10, &ldquo;adjusts cushioning from soft to firm&rdquo; in the Amazon listing&rsquo;s
+            <li><strong>Adjustable.</strong> You change the firmness. NordicTrack&rsquo;s SelectFlex, on the <a href="/nordictrack-t-series-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>T Series
+            16</a> and T Series 10, &ldquo;adjusts cushioning from soft to firm&rdquo; in the Amazon listing&rsquo;s
             words. This is the only kind where &ldquo;softest&rdquo; is something you choose rather than hope for.</li>
             <li><strong>Zoned.</strong> The mounts differ along the deck. Horizon says its 3-Zone Variable
             Response Cushioning gives &ldquo;softer cushioning in the impact zone and firmer cushioning in the
@@ -146,7 +146,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Deck thickness is not the same as softness</h3>
           <p>
             Sole is one of the few makers that states deck thickness on its product page: 18 mm (0.7 inch) on
-            the F63, F65 and F80, checked 24 December 2026. A thicker deck board resists warping and wear and
+            the F63, <a href="/sole-f65-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F65</a> and F80, checked 24 December 2026. A thicker deck board resists warping and wear and
             can be flipped on some machines, but it is the mounts, not the board, that set how much the deck
             gives. A thick deck on firm isolators can feel firmer than a thinner deck on soft ones. Treat
             thickness as a durability figure, not a comfort figure.
@@ -225,7 +225,7 @@ export default {
             What stands out: the Commercial 1250 is the only pick with a 22-inch belt and a 400 lb rating,
             which matters for heavier users because a soft deck on a narrow, lightly rated frame wears faster.
             The Horizon 7.0 AT carries the longest parts term (three years). Sole is the only maker here that
-            puts a separate term on the deck itself (two years on the F63 and F65, three on the F80), but its
+            puts a separate term on the deck itself (two years on the F63 and F65, three on the <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F80</a>), but its
             labour cover is the shortest at 90 days. Sole&rsquo;s F65 incline is shown in &ldquo;levels&rdquo; on
             Sole&rsquo;s spec table and as a percentage in the Amazon listing; both say 0 to 15.
           </p>`,
@@ -260,7 +260,7 @@ export default {
             2026, after which the regular price of $1,799 puts it over this page&rsquo;s line.
           </p>
           <p>
-            The Sole F63 is the F65&rsquo;s cheaper sibling with the same CushionFlex 2.0 deck, a 3.0 HP motor and
+            The <a href="/sole-f63-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Sole F63</a> is the F65&rsquo;s cheaper sibling with the same CushionFlex 2.0 deck, a 3.0 HP motor and
             a 325 lb rating instead of 350. The F80 shares the deck and capacity of the F65 and adds a longer
             deck and electronics term; Sole&rsquo;s own page lists its wear-items and parts cover as one year in
             one place and three years in its comparison table, so confirm which applies before you rely on it.
