@@ -186,7 +186,7 @@ export default {
             15% as the incline figure without a minimum; its Hammer Strength HD Tread page lists no
             incline at all. Woodway's own product pages for the 4Front and Mercury showed no spec
             figures when we fetched them, so those rows rely on retailer figures summarised on our
-            <a href="/woodway-treadmills/" class="text-[#0F62FE] font-medium">Woodway treadmill guide</a>.
+            Woodway treadmill guide.
             Cybex's own site did not load for us on 24 December. Star Trac's 4TR page lists no
             incline. If your gym has one of these, the console itself is the quickest check: raise
             the incline to the top and read the number.
@@ -233,7 +233,7 @@ export default {
           </p>
           <p>
             For Technogym's home range, prices and warranty, see our
-            <a href="/technogym-treadmills/" class="text-[#0F62FE] font-medium">Technogym treadmill guide</a>.
+            Technogym treadmill guide.
           </p>`,
     },
     {
@@ -400,7 +400,7 @@ export default {
             Gold's Gym is a special case. The Gold's Gym treadmills sold at mass retailers were
             home machines built under licence by ICON (now iFIT), not the machines in Gold's Gym
             clubs, and the home models
-            we covered on our <a href="/golds-gym-treadmill/" class="text-[#0F62FE] font-medium">Gold's Gym treadmill page</a>
+            we covered on our Gold's Gym treadmill page
             have lower ceilings (two independent reviews agree on 10% for the model we covered).
             A Gold's Gym club treadmill is whatever commercial brand that club bought.
           </p>`,
