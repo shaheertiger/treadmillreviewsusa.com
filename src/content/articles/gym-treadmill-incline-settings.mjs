@@ -359,9 +359,10 @@ export default {
             setting is flat. A deck that reads 0.0 on those treadmills is level.
           </p>
           <p>
-            Two practical notes. Downhill walking shifts work toward the muscles that brake each
-            step, and many people feel it in the front of the thighs and the knees, so if you have a
-            knee problem, ask your doctor or physical therapist before you use decline regularly.
+            Two practical notes. Downhill walking feels different from walking on the flat, and
+            some people notice it in the thighs or knees, so start with short spells, and if you
+            have a knee problem, ask your doctor or physical therapist before you use decline
+            regularly.
             And if your gym treadmill seems to start at a negative number when you press start,
             check the incline window before you set off; a previous user may have left it there.
           </p>`,
@@ -396,8 +397,9 @@ export default {
             number is the treadmill's maximum percent grade.
           </p>
           <p>
-            Gold's Gym is a special case. The Gold's Gym name on a treadmill sold in a store
-            belongs to a home range, not to the machines in Gold's Gym clubs, and the home models
+            Gold's Gym is a special case. The Gold's Gym treadmills sold at mass retailers were
+            home machines built under licence by ICON (now iFIT), not the machines in Gold's Gym
+            clubs, and the home models
             we covered on our <a href="/golds-gym-treadmill/" class="text-[#0F62FE] font-medium">Gold's Gym treadmill page</a>
             have lower ceilings (two independent reviews agree on 10% for the model we covered).
             A Gold's Gym club treadmill is whatever commercial brand that club bought.
@@ -453,9 +455,9 @@ export default {
           </ul>
           <p>
             Raise incline in small steps and go back down if you find yourself gripping the rails,
-            which takes weight off your legs and undoes much of the point of the climb. Steep
-            walking is hard on the calves and Achilles tendons, so build up over weeks rather than
-            jumping to the top. If you have a heart condition, high blood pressure, or a knee, hip
+            which takes weight off your legs and undoes much of the point of the climb. Build up
+            over weeks rather than jumping to the top; calf soreness is a common sign of doing too
+            much too soon. If you have a heart condition, high blood pressure, or a knee, hip
             or back problem, ask your doctor or a physical therapist what grade suits you before
             using the steeper settings. For starting points by goal and fitness, see our guide to
             <a href="/what-incline-should-i-walk-on-a-treadmill/" class="text-[#0F62FE] font-medium">what incline to walk on a treadmill</a>.
