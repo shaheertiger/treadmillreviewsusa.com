@@ -62,7 +62,7 @@ export default {
            If your machine needs to climb as well as fit the room, our guide to the <a href="/best-incline-treadmills-for-home/" class="text-[#0F62FE] font-medium">best incline treadmills for home</a> works out the ceiling height and floor space for six picks.
            If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-          </p>
+           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting. If you want to add load to your walks, our guide to <a href="/walking-on-a-treadmill-with-a-weighted-vest/" class="text-[#0F62FE] font-medium">walking on a treadmill with a weighted vest</a> explains how heavy to start (about 3 to 5% of body weight) and how to progress without overloading your joints or your treadmill.</p>
           <p>
             The logic is sound for running. Outdoors, a runner has to push through the air, and
             that costs energy that rises steeply with speed. On a treadmill you are stationary

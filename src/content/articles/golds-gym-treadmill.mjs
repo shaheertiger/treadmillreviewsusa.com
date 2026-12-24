@@ -56,7 +56,7 @@ export default {
             <a href="/nordictrack-t-6-5-s-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack T 6.5 S review</a>
             are good places to start. If you want to avoid a subscription platform altogether, see our
             <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">treadmills without subscriptions</a>.
-          </p>`,
+           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting.</p>`,
     },
     {
       id: 'who-made-them',

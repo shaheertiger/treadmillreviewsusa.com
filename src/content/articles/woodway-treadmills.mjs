@@ -102,7 +102,7 @@ export default {
             Woodway says is built to the same commercial standard whether it goes into a gym or a
             house. What it does not buy is a long warranty: the 4Front's is five years on the drive,
             motor and belt, three years on other components and one year on labour.
-           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>. On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting.</p>
           <p>
             A Woodway also asks more of your house than most treadmills: a dedicated 20-amp circuit,
             a floor that can take a 445 lb machine plus a runner, a temperature-controlled room, and

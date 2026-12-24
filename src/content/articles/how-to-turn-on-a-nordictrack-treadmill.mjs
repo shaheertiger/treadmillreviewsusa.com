@@ -72,7 +72,7 @@ export default {
             the cord enters the frame. Stand at the front of the machine, facing the console, and
             look low on the base on the side where the cord comes out. If the machine is against a
             wall, you may have to pull it forward a little, or crouch with a torch, to see it.
-          </p>
+           Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts.</p>
           <p>
             The switch is a small rocker. NordicTrack's manuals label its on position
             <strong>reset</strong> and mark it with an I, and tell you to "press the power switch

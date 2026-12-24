@@ -82,7 +82,7 @@ export default {
             We do not print Amazon star ratings or review counts. They change daily, and on running
             machines they mix the experience of light walkers with heavy runners, which tells you little
             about how a treadmill copes with the second group.
-           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>. If you are choosing on build quality alone, our guide to <a href="/which-treadmill-has-the-best-deck-and-motor/" class="text-[#0F62FE] font-medium">which treadmill has the best deck and motor</a> compares continuous motor ratings, roller sizes, deck thickness and motor warranties across nine home treadmills.</p>`,
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>. If you are choosing on build quality alone, our guide to <a href="/which-treadmill-has-the-best-deck-and-motor/" class="text-[#0F62FE] font-medium">which treadmill has the best deck and motor</a> compares continuous motor ratings, roller sizes, deck thickness and motor warranties across nine home treadmills. If your budget stops at $1,500, our guide to the <a href="/best-cushioned-treadmills-under-1500/" class="text-[#0F62FE] font-medium">softest deck treadmill under $1500</a> compares six cushioned machines by whether you can adjust, zone or only accept the deck's feel.</p>`,
     },
     {
       id: 'picks',

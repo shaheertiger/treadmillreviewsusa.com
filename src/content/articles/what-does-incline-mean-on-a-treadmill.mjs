@@ -70,7 +70,7 @@ export default {
             forward and you are on a 5% grade. Climb 12 feet over the same distance and it is 12%.
             That is all the number means on a percent-display treadmill.
            For a closer look at the gentle end of the console, including how 1% to 5% compare, see <a href="/what-is-3-incline-on-a-treadmill/">what 3% incline is on a treadmill</a>.
-          </p>
+           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting.</p>
           <p>
             The belt never actually climbs anywhere, of course. What the machine does is tilt the
             running surface so that every step lands on a slope, and because the belt keeps carrying

@@ -49,7 +49,7 @@ export default {
             way the designers intended or whether the whole machine flexes. When a manufacturer
             gives its cushioning system a trademarked name, it is describing some combination of
             these three things.
-          </p>`,
+           If your budget stops at $1,500, our guide to the <a href="/best-cushioned-treadmills-under-1500/" class="text-[#0F62FE] font-medium">softest deck treadmill under $1500</a> compares six cushioned machines by whether you can adjust, zone or only accept the deck's feel.</p>`,
     },
     {
       id: 'how-it-works',

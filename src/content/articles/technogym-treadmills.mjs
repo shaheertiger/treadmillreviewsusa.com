@@ -58,7 +58,7 @@ export default {
             three things this guide covers in detail: the warranty (two years, with an extended plan
             on some models), the electrical supply, and the delivery lead time, which was eight to
             eighteen weeks depending on the model.
-          </p>`,
+           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting.</p>`,
     },
     {
       id: 'who-makes-technogym',

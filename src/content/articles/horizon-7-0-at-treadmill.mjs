@@ -88,7 +88,7 @@ export default {
             the <a href="#black-friday" class="text-[#0F62FE] font-medium">Black Friday section</a>
             below sets out what a good price looks like. We have not tested the 7.0 AT; what follows is
             what Horizon’s figures and independent coverage show.
-          </p>`,
+           If your budget stops at $1,500, our guide to the <a href="/best-cushioned-treadmills-under-1500/" class="text-[#0F62FE] font-medium">softest deck treadmill under $1500</a> compares six cushioned machines by whether you can adjust, zone or only accept the deck's feel.</p>`,
     },
     {
       id: 'specifications',

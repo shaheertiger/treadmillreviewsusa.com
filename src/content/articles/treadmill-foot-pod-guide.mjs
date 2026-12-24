@@ -55,7 +55,7 @@ export default {
             <a href="/best-treadmills-for-zwift/" class="text-[#0F62FE] font-medium">best treadmills for Zwift</a>
             compares both routes, and recommends the pod for anyone who already owns a treadmill
             they like.
-          </p>`,
+           If you wear a Garmin, our guide to the <a href="/best-foot-pods-for-garmin/" class="text-[#0F62FE] font-medium">best foot pods for Garmin watches</a> explains which sensors give a Forerunner or fenix treadmill pace now that Garmin's own foot pod is discontinued.</p>`,
     },
     {
       id: 'how-it-measures',

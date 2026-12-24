@@ -46,7 +46,7 @@ export default {
             hundreds of repetitions with tired stabilising muscles and a stride that has quietly
             fallen apart. A deck that keeps you fresher for longer is doing more for your knees
             than one that feels plusher in the first minute.
-          </p>
+           If your budget stops at $1,500, our guide to the <a href="/best-cushioned-treadmills-under-1500/" class="text-[#0F62FE] font-medium">softest deck treadmill under $1500</a> compares six cushioned machines by whether you can adjust, zone or only accept the deck's feel.</p>
           <p>
             So the specification to look for is give with quick return — measurable deflection
             under load, and a fast recovery to shape between footfalls. Neither is published as a

@@ -55,7 +55,7 @@ export default {
             plan; Treadmill Review Guru's Commercial 1750 review says Netflix, Prime Video and
             Spotify are available with an iFIT subscription and that you cannot open them without
             signing in to iFIT first.
-           On the 24-inch Commercial 2450 specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro.</p>
+           On the 24-inch Commercial 2450 specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro. Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts.</p>
           <p>
             So the screen can show Netflix. What it cannot do is behave like a tablet: there is no
             app store of your choosing, no web browser, and no way to cast your phone to it. If

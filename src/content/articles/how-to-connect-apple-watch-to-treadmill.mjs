@@ -46,7 +46,7 @@ export default {
             The rest of this page covers both routes in more detail, why the watch and the treadmill
             so often disagree about distance, and how to get treadmill sessions onto Strava cleanly.
            For how the tap actually works, exactly which numbers move between the machine and your wrist, and why a session sometimes fails to save, see our explainer on <a href="/what-is-apple-gymkit/">what Apple GymKit is</a>.
-          </p>`,
+           If you wear a Garmin, our guide to the <a href="/best-foot-pods-for-garmin/" class="text-[#0F62FE] font-medium">best foot pods for Garmin watches</a> explains which sensors give a Forerunner or fenix treadmill pace now that Garmin's own foot pod is discontinued.</p>`,
     },
     {
       id: 'gymkit',

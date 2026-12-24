@@ -72,7 +72,7 @@ export default {
             watch a running speed that does not depend on GPS, which is useless indoors, or on wrist
             movement, which is a poor guide to leg speed. Each card says what the sensor pairs with,
             because that, more than accuracy, is what decides which one you should buy.
-          </p>
+           If you wear a Garmin, our guide to the <a href="/best-foot-pods-for-garmin/" class="text-[#0F62FE] font-medium">best foot pods for Garmin watches</a> explains which sensors give a Forerunner or fenix treadmill pace now that Garmin's own foot pod is discontinued.</p>
           <p>
             If your goal is Zwift specifically, our
             <a href="/zwift-treadmill-guide/" class="text-[#0F62FE] font-medium">Zwift treadmill guide</a>

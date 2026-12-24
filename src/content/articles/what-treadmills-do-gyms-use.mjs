@@ -58,7 +58,7 @@ export default {
             company, which sources it from third-party manufacturers it does not name there. The
             sections below cover each maker, what makes their machines different, and how to check
             yours.
-          </p>`,
+           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting.</p>`,
     },
     {
       id: 'the-makers',

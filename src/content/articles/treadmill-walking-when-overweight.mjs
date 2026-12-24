@@ -81,7 +81,7 @@ export default {
             moderate-intensity activity and recommend 150 minutes of it a week, with muscle-strengthening
             work on at least two days. The same page says you can spread the time across the week and break
             it into smaller chunks, and that some activity is better than none.
-          </p>
+           If you want to add load to your walks, our guide to <a href="/walking-on-a-treadmill-with-a-weighted-vest/" class="text-[#0F62FE] font-medium">walking on a treadmill with a weighted vest</a> explains how heavy to start (about 3 to 5% of body weight) and how to progress without overloading your joints or your treadmill.</p>
           <p>
             That last point matters more than it sounds. The 2018 <em>Physical Activity Guidelines for
             Americans</em>, second edition, dropped the old rule that only bouts of 10 minutes or more
