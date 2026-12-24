@@ -1,14 +1,14 @@
 export default {
   slug: 'treadmill-warm-up-and-cool-down',
-  title: 'Treadmill Warm Up and Cool Down: How Long and What to Do',
-  description: "Warm up for 5 to 10 minutes, from an easy walk up to session pace in small steps. Cool down for 5 to 10 minutes: incline to flat first, then slow to a walk.",
+  title: "Treadmill Warm Up and Cool Down: A 5–10 Minute Routine to Follow",
+  description: "Warm up for 5 to 10 minutes, building from an easy walk to session pace in small steps; cool down for 5 to 10 minutes, incline to flat first, then slow down.",
   crumbLabel: 'Treadmill Warm Up and Cool Down',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
   updatedLong: 'December 7, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-24',
   socialProof: '1.6k',
   h1: ['Treadmill Warm Up', 'and Cool Down'],
   standfirst:

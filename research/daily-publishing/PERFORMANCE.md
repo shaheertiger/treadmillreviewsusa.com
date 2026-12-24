@@ -14,15 +14,22 @@ Built 2026-12-24 by `node scripts/perf-report.mjs` from 217 export(s) in `resear
 
 The daily run writes these six. Each engine's picks come from the page types that engine rewards (its own visitors per page; for Bing also its click-through rate). If a pick turns out to be covered by an existing page, mark it skipped and take the next item in that engine's ranking.
 
-**Bing (also Yahoo, MSN, Copilot)** (213 visitors, 2026-12-17 to 2026-12-24; top types: health/fitness question 3.28x, roundup: treadmills & pads 2.09x, guide/question 1.79x, fix 1.46x)
+**Bing (also Yahoo, MSN, Copilot)** (Vercel 17–23 Dec: Bing 301, Yahoo 116)
 
-- **PICK** `best-walking-pads-with-decline`: roundup: treadmills & pads (roundup-queue.md)
-- **PICK** `tempo-treadmill-troubleshooting`: fix (queue.md)
-- **PICK** `lifesmart-60ts-proflex-treadmill`: model review (queue.md)
+- **PICK** `can-you-use-nordictrack-2950-without-ifit` → parent /can-you-use-nordictrack-without-ifit/ (top page, 18 Bing) — "what can you use on nordic track 2950 without i fit" (1 click)
+- **PICK** `is-1-hp-enough-for-a-treadmill` → parent /treadmill-horsepower-guide/ (frozen) — "is a 1.0hp motor enough for a treadmill" (1 click)
+- **PICK** `best-cushioned-treadmills-under-1500` → parent /best-cushioned-treadmills/ — "the softest deck treadmill under $1500" (1 click)
 
-**DuckDuckGo** (450 visitors, 2026-12-17 to 2026-12-24; top types: fix 1.81x, roundup: treadmills & pads 1.61x, guide/question 1.54x, maintenance/how-to 1.31x)
+**DuckDuckGo** (606 visitors, 17–23 Dec)
 
-- **PICK** `best-2-5-hp-treadmills`: roundup: treadmills & pads (roundup-queue.md)
+- **PICK** `gym-treadmill-incline-settings` → parent /treadmill-incline-percent-vs-degrees/ (frozen; 9 DDG) — "technogym treadmill what are the incline numbers in %" (1 click), "how do you know what an incline 6% on gym treadmill" (1 click)
+- **PICK** `best-foot-pods-for-garmin` → parent /best-foot-pods-for-treadmill/ (8 DDG) — "which pod sensors work best with garmin" (1 click)
+- **PICK** `walking-on-a-treadmill-with-a-weighted-vest` → parent /does-incline-walking-build-glutes/ (5 DDG) — queue fallback
+
+**Skipped (already answered):** treadmill incline levels (/treadmill-incline-chart/), fast walking builds muscle / core (/what-muscles-does-a-treadmill-work/), Gold's Gym treadmill, UMAY, Blitz manual treadmill, NordicTrack T-series discontinued, NordicTrack reset pin, Bruce protocol by age, 48 in. walking pad; ProForm 520 vs 830 and ProForm vs Everlast (no sources); home underwater dog treadmill (no products).
+
+**CTR fix:** /treadmill-warm-up-and-cool-down/ (109 impressions, position 2.2, 0 clicks).
+**Expand:** /best-time-of-year-to-buy-a-treadmill/ (rising 5 → 8; New Year timing).
 
 ### Queue order (for reference)
 
