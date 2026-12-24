@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'How Long Do Treadmill Motors Last?',
   kicker: 'Ownership',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-09-08',
-  modified: '2026-12-23',
+  modified: '2026-12-24',
   socialProof: '3.0k',
   h1: ['How Long Do', 'Treadmill Motors Last?'],
   standfirst:
@@ -42,7 +42,7 @@ export default {
             hours a day in a gym. A home user running an hour a day is using a fraction of the
             designed duty cycle, which is precisely why these machines last so long and why they
             are over-specified for most homes.
-           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from. If you are looking at a small walking pad, our guide to <a href="/is-1-hp-enough-for-a-treadmill/" class="text-[#0F62FE] font-medium">whether a 1.0 HP motor is enough for a treadmill</a> compares real 1.0 to 1.5 HP listings by top speed, weight limit and use.</p>
           <p>
             Expressed in hours rather than years: budget motors around 500 to 1,500; mid-range
             1,500 to 4,000; commercial AC well beyond 10,000. Most consoles track cumulative hours

@@ -6,9 +6,9 @@ export default {
   kicker: 'How-To',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-06',
-  modified: '2026-12-17',
+  modified: '2026-12-24',
   socialProof: '2.3k',
   h1: ['How to Connect Apple Watch', 'to a Treadmill'],
   standfirst:
@@ -46,7 +46,7 @@ export default {
             The rest of this page covers both routes in more detail, why the watch and the treadmill
             so often disagree about distance, and how to get treadmill sessions onto Strava cleanly.
            For how the tap actually works, exactly which numbers move between the machine and your wrist, and why a session sometimes fails to save, see our explainer on <a href="/what-is-apple-gymkit/">what Apple GymKit is</a>.
-          </p>`,
+           If you wear a Garmin, our guide to the <a href="/best-foot-pods-for-garmin/" class="text-[#0F62FE] font-medium">best foot pods for Garmin watches</a> explains which sensors give a Forerunner or fenix treadmill pace now that Garmin's own foot pod is discontinued.</p>`,
     },
     {
       id: 'gymkit',

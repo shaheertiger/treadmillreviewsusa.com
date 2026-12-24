@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-13',
-  modified: '2026-12-23',
+  modified: '2026-12-24',
   socialProof: '2.3k',
   h1: ['Best Walking Pads', 'for Heavy People'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             why one card has no capacity at all: on that product, the sources disagreed.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-           If you are still choosing between makers, our <a href="/walking-pad-brands-compared/" class="text-[#0F62FE] font-medium">walking pad brands compared</a> guide lines up 11 brands, from UREVO and WalkingPad to Trisomy and MERACH, on Amazon price, incline, weight limit and warranty. If you are starting at a higher body weight, our guide to <a href="/treadmill-walking-when-overweight/" class="text-[#0F62FE] font-medium">treadmill walking when overweight</a> sets out an 8-week plan that starts with 5-minute walks and uses incline instead of speed.</p>`,
+           If you are still choosing between makers, our <a href="/walking-pad-brands-compared/" class="text-[#0F62FE] font-medium">walking pad brands compared</a> guide lines up 11 brands, from UREVO and WalkingPad to Trisomy and MERACH, on Amazon price, incline, weight limit and warranty. If you are starting at a higher body weight, our guide to <a href="/treadmill-walking-when-overweight/" class="text-[#0F62FE] font-medium">treadmill walking when overweight</a> sets out an 8-week plan that starts with 5-minute walks and uses incline instead of speed. If you are looking at a small walking pad, our guide to <a href="/is-1-hp-enough-for-a-treadmill/" class="text-[#0F62FE] font-medium">whether a 1.0 HP motor is enough for a treadmill</a> compares real 1.0 to 1.5 HP listings by top speed, weight limit and use.</p>`,
     },
     {
       id: 'how-we-chose',

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-11-30',
-  modified: '2026-12-07',
+  modified: '2026-12-24',
   socialProof: '1.1k',
   h1: ['Best 3 HP', 'Treadmills'],
   standfirst:
@@ -66,7 +66,7 @@ export default {
             mid-range folder, one budget incline runner and three compact walking and jogging machines. The
             column that matters most is the fourth: whether the source says the 3 HP is continuous, peak or
             leaves it open. We copied the wording rather than guessing.
-          </p>
+           If you are looking at a small walking pad, our guide to <a href="/is-1-hp-enough-for-a-treadmill/" class="text-[#0F62FE] font-medium">whether a 1.0 HP motor is enough for a treadmill</a> compares real 1.0 to 1.5 HP listings by top speed, weight limit and use.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
             <thead>
               <tr>

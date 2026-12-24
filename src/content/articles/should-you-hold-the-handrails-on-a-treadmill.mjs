@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-09',
-  modified: '2026-12-23',
+  modified: '2026-12-24',
   socialProof: '1.6k',
   h1: ['Should You Hold the Handrails', 'on a Treadmill?'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
             usual fix is not to grit your teeth and let go at the same settings, but to lower the
             speed or the incline to a level you can manage without holding on, and build back up
             from there.
-           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed. If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop.</p>
+           If the rails matter most, our <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">senior treadmills with rails</a> guide checks seven long-handrail machines on rail height, step-up and start speed. If the number on the console looks alarming at an easy pace, our guide to <a href="/heart-rate-too-high-on-treadmill/" class="text-[#0F62FE] font-medium">why your heart rate is so high on the treadmill</a> covers the nine common causes, from a warm room with no fan to a misreading grip sensor, and when to stop. If you want to add load to your walks, our guide to <a href="/walking-on-a-treadmill-with-a-weighted-vest/" class="text-[#0F62FE] font-medium">walking on a treadmill with a weighted vest</a> explains how heavy to start (about 3 to 5% of body weight) and how to progress without overloading your joints or your treadmill.</p>
           <p>
             One genuine exception: the metal pads on many consoles and handlebars are heart-rate grip
             sensors, and they only work while you hold them. Holding them briefly to take a reading is

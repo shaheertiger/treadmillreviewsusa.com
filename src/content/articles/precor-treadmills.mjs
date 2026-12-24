@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer\'s Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-20',
-  modified: '2026-12-07',
+  modified: '2026-12-24',
   socialProof: '1.3k',
   h1: ['Precor Treadmill:', 'A Buyer’s Guide for Home Use'],
   standfirst:
@@ -68,7 +68,7 @@ export default {
             and gym-liquidation sales run much lower and come with no warranty at all. If you want a
             published price, a residential warranty and a 15-amp plug, a heavy home treadmill from
             another brand is the simpler buy; the rest of this page explains how to decide.
-          </p>`,
+           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting.</p>`,
     },
     {
       id: 'who-owns-precor',

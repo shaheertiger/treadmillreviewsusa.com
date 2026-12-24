@@ -1,3 +1,7 @@
+const th = 'text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4';
+const td = 'border-b border-gray-100 py-2 pr-4 text-gray-700';
+const a = 'text-[#0F62FE] font-medium';
+
 export default {
   slug: 'best-time-of-year-to-buy-a-treadmill',
   title: 'Best Time of Year to Buy a Treadmill (2026): The Price Cycle',
@@ -6,9 +10,9 @@ export default {
   crumbLabel: 'Best Time of Year to Buy a Treadmill',
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-09-08',
-  modified: '2026-12-17',
+  modified: '2026-12-24',
   socialProof: '3.3k',
   h1: ['Best Time of Year to', 'Buy a Treadmill'],
   standfirst:
@@ -17,7 +21,16 @@ export default {
     { label: 'The Month-by-Month Cycle', href: '#the-cycle' },
     { label: 'Worst Time to Buy', href: '#worst-time' },
   ],
-  tags: ['when to buy a treadmill', 'treadmill sales', 'black friday treadmill', 'treadmill deals', 'treadmill prices'],
+  tags: [
+    'when to buy a treadmill',
+    'best time to buy a treadmill',
+    'cheapest month to buy a treadmill',
+    'treadmill prices after new year',
+    'treadmill sales',
+    'black friday treadmill',
+    'treadmill deals',
+    'treadmill prices',
+  ],
   stickyCta: { text: 'See the Buying Calendar', link: '#the-cycle' },
   lead: `Treadmill pricing is more seasonal than almost any other large household purchase, and
           the swing is not small: the same machine routinely moves 20 to 35% across a year. The
@@ -56,6 +69,41 @@ export default {
           </p>`,
     },
     {
+      id: 'late-december',
+      heading: 'If You Are Buying in Late December 2026',
+      navLabel: 'Buying in Late December',
+      html: `          <p>
+            <strong>Short answer for this week:</strong> on 24 December 2026, four of the five machines we could price on
+            Amazon cost more than they did on Cyber Monday, 30 November. One cost less. So the general advice in this guide,
+            that December is a weak month, matched what we saw on most machines but not on every one.
+          </p>
+          <p>
+            We read these prices from Amazon’s product API on 24 December, on the same listings that our
+            <a href="/new-year-treadmill-deals/" class="${a}">New Year treadmill deals</a> and
+            <a href="/new-year-walking-pad-deals/" class="${a}">New Year walking pad deals</a> pages link to. The comparison
+            figures are the prices those pages dated in late November.
+          </p>
+          <ul>
+            <li><strong>WalkingPad Z1:</strong> $284.05, up $19.01 from $265.04 on 27, 28 and 30 November. It is still below the $299 we recorded on 20 October.</li>
+            <li><strong>WalkingPad C2:</strong> $399.00, up $36.43 from $362.57 on 27 and 30 November, and below the $429 WalkingPad’s own store showed on 15 and 28 October.</li>
+            <li><strong>NordicTrack T Series 5:</strong> $599.00, up $153.25 from $445.75 on 28 and 30 November, and about $9 above the roughly $590 we saw on 13 October.</li>
+            <li><strong>Horizon 7.0 AT:</strong> $1,099.00, up $164.02 from the $934.98 we recorded on Amazon on 23 and 28 November. $1,099 is also the price Horizon’s own store showed on 30 November without its discount code.</li>
+            <li><strong>NordicTrack Commercial 1750:</strong> $1,799.00, down $161.69 from $1,960.69 on 28 and 30 November, and $200 below the $1,999 we saw on Amazon on 28 October. It is the lowest price we have dated for this machine.</li>
+          </ul>
+          <p>
+            Amazon’s API returned no price on 24 December for the UREVO Strol 2E Pro, XTERRA TRX1000, Sole F63 or Sole F80
+            listings we track. That usually means no featured offer at the moment we asked; it tells us nothing about the
+            price, so we do not guess one.
+          </p>
+          <p>
+            What this means if you are about to buy: compare the price in front of you with the late-November figure, not with
+            the crossed-out list price. Where today’s price is well above it, as on the T Series 5 and the Horizon 7.0 AT,
+            waiting is a reasonable choice if you can. Where today’s price is at or below everything we have dated, as on the
+            Commercial 1750 this week, the calendar is not a reason to hold off. Five machines on one day are a spot check,
+            not a market survey.
+          </p>`,
+    },
+    {
       id: 'the-cycle',
       heading: 'The Cycle, Month by Month',
       html: `          <p>
@@ -90,7 +138,57 @@ export default {
           </p>
           <p>
             <strong>December — poor and worsening.</strong> Prices climb through the month as
-            demand builds toward the new year.
+            demand builds toward the new year. Our 24 December check agreed on four of five
+            machines, as set out above.
+          </p>`,
+    },
+    {
+      id: 'dated-records',
+      heading: 'Our Own Dated Prices, Month by Month',
+      navLabel: 'Dated Price Table',
+      html: `          <p>
+            The calendar above is a general pattern. The table below is the evidence this site has actually collected for
+            nine machines, from October to today. Every figure was published with its date on one of our deal pages:
+            <a href="/treadmill-black-friday-deals/" class="${a}">Black Friday treadmill deals</a>,
+            <a href="/black-friday-treadmill-deals-under-500/" class="${a}">Black Friday deals under $500</a>,
+            <a href="/cyber-monday-treadmill-deals/" class="${a}">Cyber Monday treadmill deals</a>,
+            <a href="/christmas-treadmill-deals/" class="${a}">Christmas treadmill deals</a> and the two New Year pages. The
+            24 December column is our own Amazon spot check. A dash means we have no dated price for that month.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[820px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Machine</th>
+                <th class="${th}">October 2026</th>
+                <th class="${th}">23–28 Nov (Black Friday week)</th>
+                <th class="${th}">30 Nov (Cyber Monday)</th>
+                <th class="${th}">24 Dec (Amazon)</th>
+                <th class="${th}">January</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">UREVO Strol 2E Pro</td><td class="${td}">$189.99 at UREVO checkout</td><td class="${td}">$177.64 on Amazon, another UREVO listing (28 Nov)</td><td class="${td}">$161.49 Amazon; $171.99 at UREVO</td><td class="${td}">No price returned</td><td class="${td}">—</td></tr>
+              <tr><td class="${td}">WalkingPad Z1</td><td class="${td}">$299 Amazon (20 Oct)</td><td class="${td}">$265.04 Amazon (27, 28 Nov)</td><td class="${td}">$265.04 Amazon</td><td class="${td}">$284.05</td><td class="${td}">—</td></tr>
+              <tr><td class="${td}">WalkingPad C2</td><td class="${td}">$429 at WalkingPad (15, 28 Oct)</td><td class="${td}">$362.57 Amazon (27 Nov)</td><td class="${td}">$362.57 Amazon</td><td class="${td}">$399.00</td><td class="${td}">—</td></tr>
+              <tr><td class="${td}">XTERRA TRX1000</td><td class="${td}">—</td><td class="${td}">$370.17 Amazon (26, 28 Nov); $449.99 at XTERRA (28 Nov)</td><td class="${td}">$370.17 Amazon</td><td class="${td}">No price returned</td><td class="${td}">—</td></tr>
+              <tr><td class="${td}">NordicTrack T Series 5</td><td class="${td}">About $590 Amazon (13 Oct)</td><td class="${td}">$445.75 Amazon (28 Nov)</td><td class="${td}">$445.75 Amazon</td><td class="${td}">$599.00</td><td class="${td}">$479 Amazon deal posted 6 Jan 2026</td></tr>
+              <tr><td class="${td}">Horizon 7.0 AT</td><td class="${td}">$934.99 Amazon (13 Oct); $934 with code at Horizon (14 Oct)</td><td class="${td}">$934.98 Amazon (23, 28 Nov)</td><td class="${td}">$934 at Horizon with code to 5 Dec; $1,099 without</td><td class="${td}">$1,099.00</td><td class="${td}">—</td></tr>
+              <tr><td class="${td}">Sole F63</td><td class="${td}">$1,099.99 at Sole (28 Oct)</td><td class="${td}">$1,099.99 at Sole and Amazon (23, 28 Nov)</td><td class="${td}">$1,099.99 at Sole (regular $1,199.99)</td><td class="${td}">No price returned</td><td class="${td}">—</td></tr>
+              <tr><td class="${td}">Sole F80</td><td class="${td}">—</td><td class="${td}">$1,499.99 at Sole, Amazon matching (23 Nov)</td><td class="${td}">$1,499.99 Amazon and Sole</td><td class="${td}">No price returned</td><td class="${td}">—</td></tr>
+              <tr><td class="${td}">NordicTrack Commercial 1750</td><td class="${td}">$1,999.99 at NordicTrack (14 Oct); $1,999 Amazon (28 Oct)</td><td class="${td}">$1,960.69 Amazon (28 Nov)</td><td class="${td}">$1,960.69 Amazon</td><td class="${td}">$1,799.00</td><td class="${td}">—</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Three things the table shows.</strong> First, the cheap machines fell from October into Black Friday week
+            and the running treadmills mostly did not: the Horizon 7.0 AT sat at $934 to $935 from 13 October to 28 November,
+            and the Sole F63 at $1,099.99 from 28 October to 30 November. Second, Cyber Monday changed almost nothing from
+            Black Friday on these listings. Third, by 24 December the pads and the T Series 5 had moved back up, while the
+            Commercial 1750 had moved down, so a single rule for every machine would have been wrong this month.
+          </p>
+          <p>
+            Two caveats. We have not confirmed that every late-November Amazon price came from exactly the listing we checked
+            on 24 December, and Amazon prices vary by seller, colour and delivery option, so treat each cell as what we saw on
+            that date.
           </p>`,
     },
     {
@@ -146,6 +244,28 @@ export default {
           </p>`,
     },
     {
+      id: 'changeovers',
+      heading: 'Model-Year Changeovers We Have Recorded',
+      navLabel: 'Changeovers in Practice',
+      html: `          <p>
+            Model-year timing is less tidy than a calendar suggests. These are the changeovers this site has documented,
+            with the dates we read them, and what each means for when and how to buy.
+          </p>
+          <ul>
+            <li><strong>Sole’s 2026 range.</strong> When we checked Sole’s US store on 14 October 2026, the F80 product page was marked new for 2026, and our <a href="/sole-f89-treadmill/" class="${a}">Sole F89 page</a> (updated 7 December) records that most of the current F-series carries the same label and that the F83 is an all-new model. The F89 had left Sole’s own store without a named successor; we read that as a likely range change, not a confirmed one. On 24 December an Amazon search for the F80 returned listings for the Sole F65 at $1,299.99 and the F83 at $1,699.99 alongside other Sole models. We have not compared those machines here, so treat them only as a sign that the line-up is in flux.</li>
+            <li><strong>NordicTrack Commercial 1750.</strong> The name has covered more than one machine. Our <a href="/nordictrack-commercial-1750-treadmill/" class="${a}">Commercial 1750 page</a> records that the current model, NTL17125, had a 16-inch touchscreen, a 22 by 60-inch belt and a 400 lb limit on NordicTrack’s page on 14 October 2026, while reviews published before 2025 describe a 14-inch screen, and one of them a 20 by 60-inch belt. Its Amazon price has fallen from $1,999 on 28 October to $1,799 on 24 December, so check that the listing names NTL17125 before you treat a price as a deal on the current machine.</li>
+            <li><strong>Horizon 7.0 AT.</strong> Our <a href="/black-friday-treadmill-deals-under-1000/" class="${a}">Black Friday deals under $1,000</a> page notes that the $899 Black Friday deal on this machine in 2024 was for a listing titled “2024 Model”, and that Horizon’s current US page identifies the machine as SKU HTM1457-01. A listing with a model year in its title may be older stock under the same name.</li>
+          </ul>
+          <p>
+            <strong>How this changes the timing.</strong> We have no dated record of a maker announcing a changeover date, so
+            we cannot tell you which month the next one lands in. What we can say is that the signs are visible on the
+            listing: a “new for” label, a model number that differs from the maker’s current one, a screen size that does
+            not match, or a year in the title. When you see two versions on sale at once, that is the moment the older one is
+            most likely to be discounted, whatever the month.
+          </p>
+`,
+    },
+    {
       id: 'worst-time',
       heading: 'The Three Weeks to Avoid',
       html: `          <p>
@@ -164,7 +284,51 @@ export default {
             moment to buy equipment coincide by design. If you have decided in that window, the
             useful response is to wait three weeks rather than three months. By the third week of
             January the same machine is usually meaningfully cheaper, and the delay does not
-            require you to abandon the intention — it just costs less to act on it.
+            require you to abandon the intention — it just costs less to act on it. That is the
+            general pattern; as the next section explains, our own records do not yet include a
+            January 2027 price.
+          </p>`,
+    },
+    {
+      id: 'after-new-year',
+      heading: 'What Happens to Prices After New Year',
+      navLabel: 'Prices After New Year',
+      html: `          <p>
+            This is the question most people reading this week want answered, so here is exactly what our records do and do
+            not show. We have not seen a single January 2027 price or New Year sale yet, and nothing in this section
+            describes one.
+          </p>
+          <p>
+            <strong>We have one dated January price, and it is from last year.</strong> Our Black Friday page records a $479
+            Amazon deal on the NordicTrack T Series 5 posted on 6 January 2026. Set against our other records for the same
+            machine, that January deal was about $111 below the roughly $590 we saw on 13 October, $33.25 above the $445.75
+            of Black Friday week, and $120 below the $599.00 we saw on 24 December. One price on one machine is not a pattern,
+            but it is consistent with the idea that early January can beat late December without beating late November.
+          </p>
+          <p>
+            <strong>Several offers have already ended, and the “regular” prices are known.</strong> On 30 November, Sole
+            listed the F63 at a regular $1,199.99 against its $1,099.99 offer, Horizon listed the 7.0 AT at a regular $2,100
+            against $934 with a code ending 5 December, and Yesoul listed the T3S Plus at $1,199.99. Those regular prices are
+            what a January banner is likely to be measured against. The Horizon 7.0 AT has never sold at $2,100 in any of our
+            records, so a large January “saving” from that figure tells you nothing.
+          </p>
+          <p>
+            <strong>One price-drop refund runs into January.</strong> Yesoul’s published policy, read on 30 November, refunds
+            the difference on direct orders placed from 5 November 2026 to 3 January 2027 if the identical product is offered
+            for less on its US site within that period. Horizon refunds a difference for one week after a direct purchase.
+            We could not confirm a policy for Amazon or NordicTrack.
+          </p>
+          <p>
+            <strong>Delivery stretches over the holidays.</strong> New Year’s Day 2027 is a Friday. Sole quotes about 10 to
+            14 business days for curbside freight, and Horizon’s shipping policy warns that winter and holiday shipments may
+            take longer. A freight treadmill ordered on or after 24 December is realistically a mid-January start.
+          </p>
+          <p>
+            <strong>What to do with that.</strong> Write down the late-November price for each machine on your shortlist
+            from the table above. In January, buy if the price is at or below it. If it is above, the gap is what buying in
+            January costs compared with Black Friday week, and you can decide whether waiting longer is worth it. Our New Year
+            pages will add each January price with its date once we have read it; we planned to start re-checking from
+            26 December.
           </p>`,
     },
     {
@@ -215,6 +379,25 @@ export default {
             covers the inspection, and
             <a href="/new-vs-used-treadmill/" class="text-[#0F62FE] font-medium">new versus used</a>
             works through which route suits which buyer.
+          </p>
+          <p>
+            <strong>If you are thinking about used this week,</strong> the timing works against you twice. New-year demand
+            reaches the secondhand market, and the new machines a used one competes with have only just come off their
+            Black Friday prices. Our <a href="/how-much-does-a-used-treadmill-cost/" class="${a}">used treadmill cost guide</a>
+            found that, in the dated pairs it could check on 25 November 2026, maker scratch-and-dent units sold at about 87%
+            of new, remanufactured commercial treadmills at about 43% to 59% of the new commercial price, and used Peloton
+            treadmills at roughly half the list price of their replacements. A private seller’s price only beats new if it
+            sits well under the new machine’s recent sale price after you count moving, any worn parts and the missing
+            warranty. Use the late-November column in the table above as the new price to beat, not the list price.
+          </p>
+          <p>
+            <strong>A practical used calendar.</strong> Save searches now so you learn what local listings normally ask.
+            Expect more supply from late winter into spring, as our guide to
+            <a href="/where-to-buy-a-used-treadmill/" class="${a}">where to buy a used treadmill</a> notes, and again around
+            moving season. Whatever the month, run through the
+            <a href="/used-treadmill-buying-checklist/" class="${a}">used treadmill buying checklist</a> before you pay,
+            and read the model number and serial label: the same name can cover an older machine, as the Commercial 1750
+            example above shows.
           </p>`,
     },
     {
@@ -316,6 +499,13 @@ export default {
             as the answer.
           </p>
           <p>
+            <strong>This week:</strong> on 24 December four of the five machines we priced on Amazon
+            were above their Cyber Monday price, by $19.01 to $164.02, and the NordicTrack Commercial
+            1750 was $161.69 below it. Compare any price with the late-November figure in our dated
+            table, and use the <a href="/new-year-treadmill-deals/" class="text-[#0F62FE] font-medium">New Year treadmill deals</a>
+            page to judge a January offer.
+          </p>
+          <p>
             And if you are ready now and the wait would be long, buy now. A machine you are using
             is worth more than a discount you are waiting for.
           </p>`,
@@ -323,12 +513,16 @@ export default {
   ],
   faqs: [
     {
+      q: 'Do treadmill prices go down after New Year?',
+      a: `We have no January 2027 prices yet. Our only dated January figure is a $479 Amazon deal on the NordicTrack T Series 5 posted on 6 January 2026: below the $599.00 we saw on 24 December 2026, but above the $445.75 of Black Friday week. Judge any January price against the late-November figure, not the list price.`,
+    },
+    {
       q: 'When is the best time of year to buy a treadmill?',
       a: `Late November through Cyber Monday is reliably the deepest discounting of the year, because retailers would rather move stock than hold it through to the January surge. Weeks three and four of January and late spring into early summer are the two other strong windows.`,
     },
     {
       q: 'Should I buy a treadmill in January?',
-      a: `Not in the first two weeks — that is peak demand and the thinnest discounting of the year. By the third and fourth weeks the rush has passed and retailers who overstocked start competing, so the same machine is frequently a hundred dollars or more cheaper for waiting three weeks.`,
+      a: `As a general pattern, not in the first two weeks, when demand peaks and discounting is thinnest; the third and fourth weeks are usually better. On any given machine, buy if the January price is at or below the late-November price we dated for it, and treat anything above that as the cost of waiting.`,
     },
     {
       q: 'How much do treadmill prices vary across a year?',

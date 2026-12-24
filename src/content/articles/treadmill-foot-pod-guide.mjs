@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill Foot Pod Guide',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-13',
-  modified: '2026-11-28',
+  modified: '2026-12-24',
   socialProof: '1.3k',
   h1: ['Treadmill Foot Pod Guide:', 'How They Work'],
   standfirst:
@@ -55,7 +55,7 @@ export default {
             <a href="/best-treadmills-for-zwift/" class="text-[#0F62FE] font-medium">best treadmills for Zwift</a>
             compares both routes, and recommends the pod for anyone who already owns a treadmill
             they like.
-          </p>`,
+           If you wear a Garmin, our guide to the <a href="/best-foot-pods-for-garmin/" class="text-[#0F62FE] font-medium">best foot pods for Garmin watches</a> explains which sensors give a Forerunner or fenix treadmill pace now that Garmin's own foot pod is discontinued.</p>`,
     },
     {
       id: 'how-it-measures',

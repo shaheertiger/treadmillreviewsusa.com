@@ -68,6 +68,13 @@ export const SECTIONS: Section[] = [
         name: 'Home & everyday running',
         pages: [
           {
+            title: 'Best Foot Pods for Garmin Watches (2026): 3 Sensors That Work',
+            description:
+              'Three sensors give a Garmin watch treadmill pace today: the HRM 600 ($153 on Amazon), HRM-Fit ($106) and Stryd 5.0 ($299). Garmin\'s own foot pod is gone.',
+            badge: 'Roundup',
+            url: '/best-foot-pods-for-garmin/',
+          },
+          {
             title: 'Which Treadmill Has the Best Deck and Motor? (2026): 6 Picks',
             description:
               'The Landice L8 has the best deck and motor we found: a 4 HP continuous-duty motor, a 1-inch reversible 22 x 63 in. deck and lifetime parts. Six picks compared.',
@@ -566,6 +573,13 @@ export const SECTIONS: Section[] = [
               'Machines with named deck-cushioning systems for low-impact walking and running, and what cushioning does.',
             badge: 'Cushioned',
             url: '/best-cushioned-treadmills/',
+          },
+          {
+            title: 'Softest Deck Treadmill Under $1500 (2026): 6 Cushioned Picks',
+            description:
+              'No lab ranks deck softness, but the $1,299 NordicTrack T Series 16 is the one you can set soft. Six cushioned treadmills under $1,500, priced 24 Dec 2026.',
+            badge: 'Roundup',
+            url: '/best-cushioned-treadmills-under-1500/',
           },
           {
             title: 'Best Walking Pads for Tall People',
@@ -3424,6 +3438,13 @@ export const SECTIONS: Section[] = [
         name: 'Start here',
         pages: [
           {
+            title: 'Can You Use NordicTrack 2950 Without iFIT? What Still Works',
+            description:
+              'Yes. The Commercial 2950 runs in manual mode with no iFIT plan, and older 2950 consoles keep 32+ onboard workouts. Streaming and trainer classes need Pro.',
+            badge: 'Guide',
+            url: '/can-you-use-nordictrack-2950-without-ifit/',
+          },
+          {
             title: 'LIVESTRONG Treadmill Dimensions: LS10.0T 72 x 35 in., All Models',
             description:
               'LIVESTRONG treadmill dimensions: the LS10.0T is about 72 x 35 x 63 in. in use and 43 in. deep folded. Johnson manuals for the other models print no size.',
@@ -3586,6 +3607,13 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-horsepower-guide/',
           },
           {
+            title: 'Is a 1.0 HP Motor Enough for a Treadmill? Walking vs Running',
+            description:
+              'A 1.0 HP motor is enough for walking at up to about 4 mph inside its weight limit (220 to 265 lb on the listings we read), not for jogging or running.',
+            badge: 'Guide',
+            url: '/is-1-hp-enough-for-a-treadmill/',
+          },
+          {
             title: 'Treadmill Motor Size for Heavy People: CHP for 250 to 400 lb',
             description:
               'At 300 lb, buy 2.5 to 3.0 CHP to walk and 3.25 to 3.5 CHP to jog: add 0.25 CHP per 50 lb over 200 lb, and halve any peak HP figure first.',
@@ -3645,6 +3673,13 @@ export const SECTIONS: Section[] = [
             description: '15 per cent is only 8.5 degrees. The conversion chart and what each grade demands.',
             badge: 'Spec',
             url: '/treadmill-incline-percent-vs-degrees/',
+          },
+          {
+            title: 'Gym Treadmill Incline Settings: What 6% Means, Brand by Brand',
+            description:
+              'On a gym treadmill, 6 incline means a 6% grade: 6 feet of rise per 100 feet, about 3.4 degrees. Ranges for Technogym, Life Fitness, Precor, Matrix and more.',
+            badge: 'Guide',
+            url: '/gym-treadmill-incline-settings/',
           },
           {
             title: 'What Is 3% Incline on a Treadmill? 1.72 Degrees, Look and Effort',
@@ -5766,6 +5801,13 @@ export const SECTIONS: Section[] = [
               'What incline changes for the glutes, where it stops helping, and why strength work still matters.',
             badge: 'Glutes',
             url: '/does-incline-walking-build-glutes/',
+          },
+          {
+            title: 'Walking on a Treadmill With a Weighted Vest: How Heavy to Start',
+            description:
+              'Start a weighted vest at about 3–5% of body weight (1–3% if new or frail), add 1–2% at a time and stop near 10%. Speed, incline and treadmill limit rules.',
+            badge: 'Guide',
+            url: '/walking-on-a-treadmill-with-a-weighted-vest/',
           },
           {
             title: 'Is Running on a Treadmill Bad for You?',

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-15',
-  modified: '2026-12-03',
+  modified: '2026-12-24',
   socialProof: '2.2k',
   h1: ['Best Weighted Vests', 'for Walking'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             more than one place, the price range we saw on 15 October 2026, and who the vest suits.
             Pay most attention to two lines: how the weight adjusts, and how much it can hold. A vest
             you cannot make lighter is a vest you cannot ease into.
-          </p>
+           If you want to add load to your walks, our guide to <a href="/walking-on-a-treadmill-with-a-weighted-vest/" class="text-[#0F62FE] font-medium">walking on a treadmill with a weighted vest</a> explains how heavy to start (about 3 to 5% of body weight) and how to progress without overloading your joints or your treadmill.</p>
           <p>
             Several of these are sold mainly through the maker's own store. The Amazon buttons search
             for the exact name, but the maker's site is where we confirmed the price and options.

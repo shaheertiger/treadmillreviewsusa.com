@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-12-23',
-  modified: '2026-12-23',
+  modified: '2026-12-24',
   socialProof: '1.0k',
   method:
     'Based on manufacturer service and owner’s manuals, and replacement-motor listings checked on 23 Dec 2026. Not tested hands-on.',
@@ -72,7 +72,7 @@ export default {
             a maker service or owner's manual, or a replacement-motor listing on Amazon checked on 23 December
             2026. Horsepower is the listing's or manual's own figure; where a source gives watts instead, that
             is shown. Prices are the listing price on that date and change often.
-          </p>
+           If you are looking at a small walking pad, our guide to <a href="/is-1-hp-enough-for-a-treadmill/" class="text-[#0F62FE] font-medium">whether a 1.0 HP motor is enough for a treadmill</a> compares real 1.0 to 1.5 HP listings by top speed, weight limit and use.</p>
           <div class="not-prose overflow-x-auto my-6">
           <table class="w-full min-w-[520px] text-sm">
             <thead>

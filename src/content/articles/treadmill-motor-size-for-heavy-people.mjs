@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-12-07',
-  modified: '2026-12-23',
+  modified: '2026-12-24',
   socialProof: '1.1k',
   h1: ['Treadmill Motor Size', 'for Heavy People'],
   standfirst:
@@ -78,7 +78,7 @@ export default {
             <a href="/treadmill-weight-capacity-guide/" class="text-[#0F62FE] font-medium">treadmill weight capacity guide</a>:
             50 lb over your weight for walking and 75 to 100 lb over for running. Read across the
             row for your heaviest regular user, not the average of the household.
-           If you are starting at a higher body weight, our guide to <a href="/treadmill-walking-when-overweight/" class="text-[#0F62FE] font-medium">treadmill walking when overweight</a> sets out an 8-week plan that starts with 5-minute walks and uses incline instead of speed.</p>
+           If you are starting at a higher body weight, our guide to <a href="/treadmill-walking-when-overweight/" class="text-[#0F62FE] font-medium">treadmill walking when overweight</a> sets out an 8-week plan that starts with 5-minute walks and uses incline instead of speed. If you are looking at a small walking pad, our guide to <a href="/is-1-hp-enough-for-a-treadmill/" class="text-[#0F62FE] font-medium">whether a 1.0 HP motor is enough for a treadmill</a> compares real 1.0 to 1.5 HP listings by top speed, weight limit and use.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

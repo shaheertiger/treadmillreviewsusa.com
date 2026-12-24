@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-12-23',
-  modified: '2026-12-23',
+  modified: '2026-12-24',
   h1: ['Treadmill Walking', 'When You&rsquo;re Overweight'],
   standfirst:
     'Start with walks of about 5 minutes at an easy pace, build to 10 minutes three times a day, and then work toward the 150 minutes a week that the CDC recommends for every adult. Keep the belt slow and use a little incline when you want more effort: that is gentler on your knees than walking faster.',
@@ -81,7 +81,7 @@ export default {
             moderate-intensity activity and recommend 150 minutes of it a week, with muscle-strengthening
             work on at least two days. The same page says you can spread the time across the week and break
             it into smaller chunks, and that some activity is better than none.
-          </p>
+           If you want to add load to your walks, our guide to <a href="/walking-on-a-treadmill-with-a-weighted-vest/" class="text-[#0F62FE] font-medium">walking on a treadmill with a weighted vest</a> explains how heavy to start (about 3 to 5% of body weight) and how to progress without overloading your joints or your treadmill.</p>
           <p>
             That last point matters more than it sounds. The 2018 <em>Physical Activity Guidelines for
             Americans</em>, second edition, dropped the old rule that only bouts of 10 minutes or more

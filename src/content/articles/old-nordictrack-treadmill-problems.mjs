@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-24',
   socialProof: '1.2k',
   h1: ['Old NordicTrack Treadmill Problems:', 'The Reset Button and 7 Fixes From the Manuals'],
   standfirst:
@@ -80,7 +80,7 @@ export default {
             across very different generations, so a "<a href="/nordictrack-commercial-2950-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 2950</a>" from one year can have a
             different console from a "Commercial 2950" from another. The model number on the serial
             decal is what settles it.
-          </p>
+           Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts.</p>
           <p>
             <strong>Find the model number.</strong> Every one of the older manuals we used asks you
             to find the serial number decal on the frame and to note the model number before calling

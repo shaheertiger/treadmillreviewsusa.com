@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-08',
-  modified: '2026-12-11',
+  modified: '2026-12-24',
   socialProof: '1.9k',
   h1: ['Treadmill Calibration:', 'The Machine, the Watch and Which to Trust'],
   standfirst:
@@ -49,7 +49,7 @@ export default {
             then correct the recorded figure at the end to match the treadmill; some watches and
             foot pods learn from outdoor GPS runs instead. The catch is that both methods treat the
             treadmill as the reference, so verify the treadmill first.
-          </p>
+           If you wear a Garmin, our guide to the <a href="/best-foot-pods-for-garmin/" class="text-[#0F62FE] font-medium">best foot pods for Garmin watches</a> explains which sensors give a Forerunner or fenix treadmill pace now that Garmin's own foot pod is discontinued.</p>
           <p>
             What to expect: a well-maintained treadmill typically holds speed within a small margin
             of what it displays at walking pace, with the error growing at higher speeds and under

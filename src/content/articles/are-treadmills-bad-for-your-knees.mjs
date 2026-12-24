@@ -7,9 +7,9 @@ export default {
   kicker: 'Training',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-24',
   socialProof: '1.4k',
   h1: ['Are Treadmills Bad', 'for Your Knees?'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
             point should come from a clinician, not from a general article. The sections below
             explain the evidence, the specific habits worth avoiding, and the signs that mean you
             should get a knee looked at.
-          </p>`,
+           If your budget stops at $1,500, our guide to the <a href="/best-cushioned-treadmills-under-1500/" class="text-[#0F62FE] font-medium">softest deck treadmill under $1500</a> compares six cushioned machines by whether you can adjust, zone or only accept the deck's feel.</p>`,
     },
     {
       id: 'running-and-knees',

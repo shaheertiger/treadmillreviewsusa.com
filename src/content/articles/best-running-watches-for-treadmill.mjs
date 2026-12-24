@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-10-15',
-  modified: '2026-12-17',
+  modified: '2026-12-24',
   socialProof: '2.2k',
   h1: ['Best Running Watches', 'for the Treadmill'],
   standfirst:
@@ -69,7 +69,7 @@ export default {
             and a direct connection to a treadmill through GymKit or Bluetooth FTMS. Where we could
             not confirm a feature from the maker's own documentation, the card says so rather than
             guessing.
-          </p>`,
+           If you wear a Garmin, our guide to the <a href="/best-foot-pods-for-garmin/" class="text-[#0F62FE] font-medium">best foot pods for Garmin watches</a> explains which sensors give a Forerunner or fenix treadmill pace now that Garmin's own foot pod is discontinued.</p>`,
     },
     {
       id: 'how-we-chose',

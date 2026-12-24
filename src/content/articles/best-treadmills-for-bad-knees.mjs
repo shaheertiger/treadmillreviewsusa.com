@@ -5,10 +5,10 @@ export default {
     'The softest deck is not the kindest to your knees. We compared six machines on deck construction, incline range and speed control, and ranked on cushioning quality, not softness.',
   crumbLabel: 'Best Treadmills for Bad Knees',
   kicker: "Buyer's Guide",
-  updated: 'November 2026',
-  updatedLong: 'November 22, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-09-08',
-  modified: '2026-11-22',
+  modified: '2026-12-24',
   socialProof: '3.7k',
   h1: ['Best Treadmills for', 'Bad Knees'],
   standfirst:
@@ -46,7 +46,7 @@ export default {
             hundreds of repetitions with tired stabilising muscles and a stride that has quietly
             fallen apart. A deck that keeps you fresher for longer is doing more for your knees
             than one that feels plusher in the first minute.
-          </p>
+           If your budget stops at $1,500, our guide to the <a href="/best-cushioned-treadmills-under-1500/" class="text-[#0F62FE] font-medium">softest deck treadmill under $1500</a> compares six cushioned machines by whether you can adjust, zone or only accept the deck's feel.</p>
           <p>
             So the specification to look for is give with quick return — measurable deflection
             under load, and a fast recovery to shape between footfalls. Neither is published as a

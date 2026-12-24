@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-24',
   socialProof: '1.1k',
   h1: ['What Incline Should I Run', 'on a Treadmill?'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             correct setting for that day. The table sets out a sensible default for every common
             run type. The ranges are general training guidance, not rules, and they assume a
             powered treadmill that displays percent grade.
-          </p>
+           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

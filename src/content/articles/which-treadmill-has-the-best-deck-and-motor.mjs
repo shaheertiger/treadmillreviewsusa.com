@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 24, 2026',
   published: '2026-12-22',
-  modified: '2026-12-23',
+  modified: '2026-12-24',
   socialProof: '1.1k',
   method:
     'How we chose: each maker’s own specification and warranty pages and the Amazon listings, all read on 22 December 2026. Not tested hands-on.',
@@ -72,7 +72,7 @@ export default {
             deck&rsquo;s size, thickness, rollers and warranty. Three are sold on Amazon (Spirit XT385, Sole F89,
             Sole F80); three are sold by their makers and dealers (Landice L8, TRUE Performance 1000, Horizon
             7.8 AT), so their prices are from the maker&rsquo;s own store on 22 December 2026.
-           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from. If your budget stops at $1,500, our guide to the <a href="/best-cushioned-treadmills-under-1500/" class="text-[#0F62FE] font-medium">softest deck treadmill under $1500</a> compares six cushioned machines by whether you can adjust, zone or only accept the deck's feel.</p>
           <p>
             We deliberately left out the machines that already top our other heavy-duty lists. The Spirit XT485 and
             XT285 and the Horizon 7.4 AT lead our
