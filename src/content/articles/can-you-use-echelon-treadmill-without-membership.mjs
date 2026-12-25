@@ -412,7 +412,7 @@ export default {
             Echelon changes its prices and offers often. Even so, the scale is clear: over five years the
             membership costs about as much as the treadmill again. Set against the Stride-6 at $1,699.99,
             a non-member’s five-year cost is the sticker and any delivery charge; a member’s is roughly
-            $3,500 to $4,000.
+            $3,450 to $4,060, depending on the plan.
           </p>
           <h3 class="${h3}">Cancelling</h3>
           <p>
@@ -428,7 +428,7 @@ export default {
       id: 'worth-it',
       heading: 'Is the Echelon Stride-6 Worth It If You Never Sign Up?',
       html: `          <p>
-            This is the exact question one reader asked Bing, and it has a direct answer: <strong>the
+            Buyers ask this in so many words, and it has a direct answer: <strong>the
             Stride-6 is worth it without a membership only if you need a full 60-inch deck that folds
             itself flat and slides under a bed.</strong> For almost anything else a non-subscriber wants,
             the money goes further on a treadmill built without a platform.
