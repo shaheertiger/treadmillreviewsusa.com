@@ -482,6 +482,42 @@ export default {
             total climbs.
           </p>
           <p>
+            <strong>Monthly payments at the rates sellers actually quote.</strong> The table below
+            runs three treadmill prices through the APRs that appear on the seller pages in our table
+            above: 0%, Peloton's 4.99%, Costco's 10% floor, the 21.99% used in the Bread Pay examples
+            on Horizon, Bowflex and Echelon, and 34.99%, the top of that same Bread Pay range. It is
+            arithmetic, not a quote: a standard fixed-payment loan with no fees and no down payment,
+            rounded to the cent.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Plan (arithmetic only)</th>
+                <th class="${th}">$1,000 treadmill</th>
+                <th class="${th}">$1,500 treadmill</th>
+                <th class="${th}">$2,500 treadmill</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">0% for 12 months</td><td class="${td}">$83.33 a month; $1,000 total</td><td class="${td}">$125.00; $1,500</td><td class="${td}">$208.33; $2,500</td></tr>
+              <tr><td class="${td}">0% for 36 months</td><td class="${td}">$27.78; $1,000</td><td class="${td}">$41.67; $1,500</td><td class="${td}">$69.44; $2,500</td></tr>
+              <tr><td class="${td}">4.99% for 36 months</td><td class="${td}">$29.97; $1,078.79</td><td class="${td}">$44.95; $1,618.19</td><td class="${td}">$74.92; $2,696.98</td></tr>
+              <tr><td class="${td}">10% for 36 months</td><td class="${td}">$32.27; $1,161.62</td><td class="${td}">$48.40; $1,742.43</td><td class="${td}">$80.67; $2,904.05</td></tr>
+              <tr><td class="${td}">21.99% for 36 months</td><td class="${td}">$38.19; $1,374.67</td><td class="${td}">$57.28; $2,062.01</td><td class="${td}">$95.46; $3,436.68</td></tr>
+              <tr><td class="${td}">34.99% for 36 months</td><td class="${td}">$45.23; $1,628.29</td><td class="${td}">$67.85; $2,442.44</td><td class="${td}">$113.08; $4,070.73</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The $38.19 figure for $1,000 at 21.99% over 36 months is the same as the example in the
+            Bread Pay disclosures on Horizon's and Bowflex's financing pages, which is a useful check
+            that the arithmetic matches the lender's own. Read across any row and the pattern is the
+            same: at 21.99%, a 36-month loan adds a little over a third to the price; at 34.99%, it
+            adds more than 60%. On a $1,500 treadmill that is the difference between paying $1,500
+            and paying about $2,442 for the same machine, and the monthly figure of $67.85 still
+            looks modest. The interest on that loan, about $942, would buy a second, cheaper
+            treadmill outright.
+          </p>
+          <p>
             <strong>Price versus financing.</strong> If one seller offers the machine at $1,500 on
             0% and another sells it for $1,350 cash during a sale, the 0% plan costs $150 more. Our
             <a href="/best-time-of-year-to-buy-a-treadmill/" class="text-[#0F62FE] font-medium">price calendar</a>
@@ -549,6 +585,52 @@ export default {
             <li><strong>Financing to cover a stretch.</strong> If the treadmill is only affordable on
             credit at a high APR, a cheaper machine or a short wait is usually the better plan.</li>
           </ul>`,
+    },
+    {
+      id: 'financing-vs-used',
+      heading: 'Financing a New Treadmill vs Buying Used',
+      html: `          <p>
+            The usual reason to finance is that the machine you want costs more than you have now.
+            A used treadmill answers the same problem from the other side: it lowers the price
+            instead of spreading it. Neither is automatically the better choice, and the numbers in
+            our dated used-market guides help frame the decision.
+          </p>
+          <p>
+            Our guide to
+            <a href="/how-much-does-a-used-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a used treadmill costs</a>
+            (updated 19 December 2026) found maker scratch-and-dent units selling at about 87% of the
+            new price, remanufactured gym treadmills at $3,799 to $10,599 at one specialist dealer
+            (25 November 2026), and a typical used Peloton Tread sale of about $1,800 on one resale
+            marketplace (August 2026). It also points out that new Black Friday prices set the
+            ceiling a used home machine has to beat. Our guide to
+            <a href="/where-to-buy-a-used-treadmill/" class="text-[#0F62FE] font-medium">where to buy a used treadmill</a>
+            (updated 17 December 2026) puts transport at roughly $80 to $200, plus any immediate
+            parts such as a belt or lubricant.
+          </p>
+          <p>
+            <strong>A worked comparison, as arithmetic.</strong> Take a Peloton Tread Vision at the
+            Black Friday price of $2,795 on a 36-month plan. At 0% you pay $2,795 in total; at 4.99%,
+            Peloton's other rate, the same arithmetic as our payment table gives about $83.77 a month
+            and about $3,016 in total. A used original Tread at the typical $1,800 sale, plus $200 for
+            transport at the top of our range, is about $2,000 paid up front. The used route saves
+            about $795 against the 0% loan and about $1,016 against the 4.99% loan, before counting
+            that the used machine is an older model and usually carries no warranty. Both treadmills
+            need the same $49.99 All-Access Membership for the classes.
+          </p>
+          <p>
+            <strong>When financing new is the better call.</strong> If the plan is genuinely 0%, the
+            new machine comes with a manufacturer warranty, delivery and a return window, and you
+            would otherwise be paying cash for a used one with none of those, a true 0% plan can be
+            the sensible choice. You are paying the same as cash, just spread out.
+          </p>
+          <p>
+            <strong>When buying used is the better call.</strong> If the only financing you qualify
+            for sits in the high-teens or above, the interest alone on a mid-priced treadmill can
+            match the gap between new and used. In that case, a well-checked used machine bought for
+            cash removes both the interest and the risk of a missed payment. Our
+            <a href="/new-vs-used-treadmill/" class="text-[#0F62FE] font-medium">new vs used guide</a>
+            covers what to inspect before you hand over any money.
+          </p>`,
     },
     {
       id: 'alternatives',
