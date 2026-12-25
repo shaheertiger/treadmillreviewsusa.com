@@ -57,7 +57,15 @@ const schema = {
           name: "Do treadmill payment plans affect your credit?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "They can. Many financing applications and store cards involve a hard credit inquiry and open a new account, and some buy-now-pay-later plans report to credit bureaus while others may not. Missed payments can be reported. The plan's disclosure and the provider's terms explain how that particular plan works.",
+            text: "They can. The CFPB says hard credit inquiries can affect your score while soft inquiries do not, that most buy-now-pay-later lenders don't run hard inquiries or report payment history, and that a BNPL loan sent to collections could be reported and hurt your scores. Longer installment loans and store cards are more likely to involve a hard inquiry. Several treadmill sellers, including Horizon, Bowflex, Echelon, Peloton and Costco, say checking your rate does not affect your score.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Which treadmill sellers offer 0% financing?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On 25 December 2026, Peloton's page offered 0% or 4.99% APR through Affirm on 12, 24 or 36 months, with the 0% offer ending 12 January 2027. Horizon, Bowflex and Echelon advertised rates from 0.00% to 34.99% APR depending on credit, and Costco's Affirm page listed 10% to 36% APR. Best Buy offered promotional financing on its Citibank-issued card. The rate you get depends on your credit, so check it before you buy.",
           },
         },
         {
@@ -76,7 +84,7 @@ const schema = {
       description: description,
       author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
       datePublished: "2026-10-06",
-      dateModified: "2026-11-28",
+      dateModified: "2026-12-25",
       publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
     },
   ],
@@ -99,7 +107,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
   ogType="article"
   article={{
     publishedTime: "2026-10-06",
-    modifiedTime: "2026-11-28",
+    modifiedTime: "2026-12-25",
     author: "Shaheer Ali Khan",
     section: "Fitness Equipment",
     tags: [
@@ -130,7 +138,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
         <div class="ed-byline-text">
           By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
-          Updated November 28, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          Updated December 25, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
           <span class="ed-method">Based on retailer and maker listings, with prices checked on the dates shown.</span>
         </div>
         <a href="#deferred-interest" class="btn-ghost">Deferred Interest Explained</a>
@@ -152,14 +160,18 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <ol>
             <li><a href="#short-answer">Treadmill Financing: The Short Answer</a></li>
             <li><a href="#types">The Main Ways to Finance a Treadmill</a></li>
+            <li><a href="#by-seller">Treadmill Financing by Seller (Checked 25 December 2026)</a></li>
             <li><a href="#true-zero">True 0% APR: How It Should Work</a></li>
             <li><a href="#deferred-interest">Deferred Interest: The Trap, Explained Clearly</a></li>
             <li><a href="#bnpl">Buy Now, Pay Later Installments</a></li>
+            <li><a href="#credit-score">Does Treadmill Financing Affect Your Credit Score?</a></li>
             <li><a href="#store-cards">Store Credit Cards and Retail Financing</a></li>
             <li><a href="#subscription-bundles">Bundled Subscription Financing</a></li>
+            <li><a href="#membership-on-top">The iFIT or Peloton Membership on Top of the Payment</a></li>
             <li><a href="#true-cost">The True Cost Arithmetic</a></li>
             <li><a href="#when-reasonable">When Financing a Treadmill Is Reasonable</a></li>
             <li><a href="#red-flags">Red Flags in a Treadmill Financing Offer</a></li>
+            <li><a href="#financing-vs-used">Financing a New Treadmill vs Buying Used</a></li>
             <li><a href="#alternatives">Alternatives to Financing</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ol>
@@ -213,6 +225,68 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <p>
             Rent-to-own sits outside all of these and is usually the most expensive way to end up
             owning a treadmill. Our <a href="/rent-a-treadmill/" class="text-[#0F62FE] font-medium">treadmill rental guide</a> sets out the arithmetic.
+          </p>
+        </div>
+
+        <div id="by-seller" class="scroll-mt-24">
+          <h2>Treadmill Financing by Seller (Checked 25 December 2026)</h2>
+<p>
+            The table below sets out what each major treadmill seller says about its own financing,
+            taken from that seller's financing or FAQ page on 25 December 2026. Where a seller's page
+            did not state a figure, the cell says so rather than filling the gap with a guess. Where
+            we could not read the seller's page today, we say that too, and for NordicTrack we use the
+            figures from our own dated cost guide instead.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Seller</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Provider named</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">APR range stated</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Terms stated</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Minimum purchase</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shop Pay Installments</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed; shown at checkout</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed; shown at checkout</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bread Pay (loans made by Comenity Capital Bank)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.00% to 34.99%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No range given; example is 36 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$200</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bowflex</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bread Pay (loans made by Comenity Capital Bank)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.00% to 34.99%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No range given; example is 36 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$200</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NordicTrack</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">TD Bank account</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0% promotional on select products; 29.99% standard purchase APR on new accounts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 or 39 months at 0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated in our guide</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ProForm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not checked: page returned an error</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&mdash;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&mdash;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&mdash;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Peloton</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Affirm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0% or 4.99%, based on eligibility</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12, 24 or 36 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Echelon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"Lending partners", with Bread Pay named in the disclosure; also Shop Pay Installments and Katapult lease-to-own</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.00% to 34.99%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0% for up to 36 months (banner); example is 48 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$50</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not checked: page did not load</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&mdash;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&mdash;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&mdash;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costco</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Affirm</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% to 36%, with 2% off the APR on qualifying orders</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3, 6, 12, 18, 24 or 36 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$400 of eligible products</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dick's Sporting Goods</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not checked: page refused the request</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&mdash;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&mdash;</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&mdash;</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Best Buy</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">My Best Buy Credit Card, issued by Citibank; Zip for buy now, pay later; Progressive Leasing for lease-to-own</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Card purchase APR variable 27.99% to 30.99%, or non-variable 6.00% to 24.34%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6, 12, 18 or 24 months of promotional financing on the card</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$149 (6 months), $299 (12), $499 (18), $699 (24)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Sources: each seller's own financing or FAQ page, read on 25 December 2026, except
+            NordicTrack, whose figures come from our <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">NordicTrack cost guide</a> (store checked November 2026). These terms change often and depend on the buyer's credit,
+            so treat the table as a map of who lends and how, not as a quote.
+          </p>
+          <p>
+            <strong>What the table shows.</strong> Three patterns stand out. First, several brands
+            that look unrelated share a lender: Horizon, Bowflex and Echelon all carry the same Bread
+            Pay disclosure, with the same 0.00% to 34.99% APR range, and Horizon and Bowflex both use
+            the same worked example of 36 monthly payments of $38.19 at 21.99% APR per $1,000
+            borrowed. The headline "from 0% APR" on those sites is the bottom of a range, and the
+            rate you are offered depends, in the lender's words, on "credit qualifications, loan
+            amount, and term".
+          </p>
+          <p>
+            Second, Peloton's offer is the narrowest range in the table: its page says the rate will
+            be 0% or 4.99% based on eligibility, on 12, 24 or 36 months, and that the limited-time 0%
+            offer for all term lengths ends 12 January 2027. Costco's Affirm page, by contrast,
+            states a range of 10% to 36% APR, so a Costco treadmill financed through Affirm is not a
+            0% purchase on the figures Costco publishes.
+          </p>
+          <p>
+            Third, timing matters. Best Buy's page lists 24-, 18- and 6-month promotional financing on
+            its card as limited-time offers whose windows end on 25 December 2026, the day we checked,
+            while the 12-month offer ($299 and up) carried no end date. If you are reading this later,
+            the longer Best Buy terms may have changed.
           </p>
         </div>
 
@@ -284,6 +358,41 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             early. Note the end date somewhere you will see it. If you cannot be confident of doing
             that, a deferred-interest plan is the wrong product.
           </p>
+          <p>
+            <strong>What the CFPB says.</strong> The Consumer Financial Protection Bureau's answer
+            to the question <a href="https://www.consumerfinance.gov/ask-cfpb/i-got-a-credit-card-promising-no-interest-for-a-purchase-if-i-pay-in-full-within-12-months-how-does-this-work-en-40/" rel="nofollow noopener" target="_blank" class="text-[#0F62FE] font-medium">"I got a credit card promising no interest for a purchase if I pay in full within 12 months. How does this work?"</a> (last reviewed 22 January 2024, read 25 December 2026) confirms that this wording means
+            the card has a deferred interest plan. Its key points, as applied to a treadmill bought
+            on a store card:
+          </p>
+          <ul>
+            <li><strong>Pay it all, or owe the interest.</strong> If the balance is not paid off by
+            the end of the period, interest is charged from the original purchase date.</li>
+            <li><strong>Lateness can end the deal early.</strong> The CFPB says being more than 60
+            days late on a minimum payment before the period ends can also trigger the interest, and
+            a single late payment can bring a late fee.</li>
+            <li><strong>The minimum is not enough.</strong> In the CFPB's words, "Your minimum payment
+            alone usually won't pay off your deferred interest purchase before the deferred interest
+            period ends."</li>
+            <li><strong>Other balances come first.</strong> Money paid above the minimum normally goes
+            to balances with a higher APR first. Only in the last two billing cycles before the
+            promotion ends must the issuer apply it to the deferred interest purchase.</li>
+            <li><strong>Other purchases can lose their grace period</strong> while a deferred interest
+            balance is carried on the same card.</li>
+          </ul>
+          <p>
+            The CFPB's tips line up with the method above: find the end date on the front of your
+            bill (it may not match your monthly due date), work out before you buy how much you need
+            to pay each month, pay more than the minimum, ask the issuer to put extra payments
+            towards the deferred balance (it may decline), and aim to finish well before the
+            deadline.
+          </p>
+          <p>
+            None of the seller pages we read on 25 December 2026 used the words "deferred interest",
+            which is not the same as saying none of their plans work that way. Card-based offers such
+            as Best Buy's refer buyers to separate financing details that were not on the page we
+            read, so check the full terms of any card promotion for "if paid in full" language before
+            you sign.
+          </p>
         </div>
 
         <div id="bnpl" class="scroll-mt-24">
@@ -318,6 +427,38 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><strong>Protections differ from credit cards.</strong> Dispute processes for BNPL
             purchases are not always the same as for card purchases.</li>
           </ul>
+        </div>
+
+        <div id="credit-score" class="scroll-mt-24">
+          <h2>Does Treadmill Financing Affect Your Credit Score?</h2>
+<p>
+            It depends on the type of product and on which step of the process you are at. Here is
+            what the CFPB's own pages say, read on 25 December 2026, alongside what the seller pages
+            in our table say about their checks.
+          </p>
+          <ul>
+            <li><strong>Hard inquiries can lower a score; soft ones do not.</strong> The CFPB's page <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-inquiry-en-1317/" rel="nofollow noopener" target="_blank" class="text-[#0F62FE] font-medium">"What is a credit inquiry?"</a> (last reviewed 20 November 2026) says hard inquiries "will impact your credit score",
+            because most scoring models look at how recently and how often you apply for credit, and
+            that soft inquiries "will not affect your credit scores".</li>
+            <li><strong>Most BNPL loans skip the hard inquiry.</strong> The CFPB's page <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-buy-now-pay-later-bnpl-loan-en-2119/" rel="nofollow noopener" target="_blank" class="text-[#0F62FE] font-medium">"What is a Buy Now, Pay Later (BNPL) loan?"</a> (last reviewed 21 May 2024) says most BNPL loans do not require a hard credit inquiry,
+            that your payment history may not be reported to the credit reporting companies, and
+            that while many BNPL loans charge no interest, most do charge late fees.</li>
+            <li><strong>Pay-in-four plans usually do not move your score, unless they go to
+            collections.</strong> According to the CFPB's page <a href="https://www.consumerfinance.gov/ask-cfpb/will-a-buy-now-pay-later-bnpl-loan-impact-my-credit-scores-en-2117/" rel="nofollow noopener" target="_blank" class="text-[#0F62FE] font-medium">"Will a Buy Now, Pay Later (BNPL) loan impact my credit scores?"</a> (last reviewed 30 August 2024), most BNPL lenders do not report payment history to the
+            major credit reporting companies, but if a BNPL loan goes to collections, "it could be
+            reported to a credit reporting company and hurt your credit scores."</li>
+            <li><strong>Longer installment loans are different.</strong> The same CFPB page notes
+            that some longer-term installment loans do perform hard inquiries and do report payment
+            history. The 12- to 48-month plans that treadmill sellers advertise look more like these
+            than like a pay-in-four plan, so read the loan details before applying and again before accepting, as the
+            CFPB advises.</li>
+          </ul>
+          <p>
+            On the seller side, Horizon, Bowflex, Echelon, Costco and Peloton all say checking your
+            eligibility or rate does not affect your credit score; Peloton adds that completing the
+            purchase may. Looking is generally free; accepting the loan is the step that can show up
+            on your file.
+          </p>
         </div>
 
         <div id="store-cards" class="scroll-mt-24">
@@ -379,6 +520,52 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
         </div>
 
+        <div id="membership-on-top" class="scroll-mt-24">
+          <h2>The iFIT or Peloton Membership on Top of the Payment</h2>
+<p>
+            On a connected treadmill the loan is only half the monthly bill. The class membership is
+            billed separately, it is not part of the financed amount, and it keeps going after the
+            last loan payment. Using the figures from our own dated price guides:
+          </p>
+          <ul>
+            <li><strong>Peloton.</strong> Our <a href="/how-much-does-a-peloton-tread-cost/" class="text-[#0F62FE] font-medium">Peloton Tread cost guide</a> (updated 7 December 2026) records the All-Access Membership at $49.99 a month, and
+            Peloton's own 36-month financing example for the Tread Vision at its Black Friday price
+            of $2,795 at $77.64 a month. Those monthly figures do not include the membership.</li>
+            <li><strong>NordicTrack and ProForm (iFIT).</strong> Our <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">NordicTrack cost guide</a> (store checked November 2026) records iFIT Pro at $39 a month or $396 a year. Our guide
+            to <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">whether iFIT is worth it</a> (updated 24 December 2026) works through what that adds up to over five and ten years.</li>
+          </ul>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Example (arithmetic only)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Loan payment</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Membership</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Total a month</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Total over the loan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Peloton Tread Vision, $2,795 over 36 months at 0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$77.64</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$49.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$127.63</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$4,594.64 ($2,795 + $1,799.64)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,999 iFIT treadmill over 12 months at 0%, iFIT Pro monthly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$166.58</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$39.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$205.58</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,467 ($1,999 + $468)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,999 iFIT treadmill over 39 months at 0%, iFIT Pro monthly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$51.26</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$39.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$90.26</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3,520 ($1,999 + $1,521)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            These rows are plain arithmetic: the price divided by the number of months, plus the
+            membership at the dated monthly rate, multiplied out over the term. The $1,999 figure is
+            the bottom of the NordicTrack list-price range in our guide, used as a round example
+            rather than a quote for a particular model; the 12- and 39-month terms are the 0% terms
+            that guide records for NordicTrack's store. Membership prices can rise, and annual
+            billing is cheaper where it is offered.
+          </p>
+          <p>
+            Notice what the long term does. Stretching the iFIT example from 12 to 39 months cuts the
+            monthly figure from about $206 to about $90, but the 39-month total is about $1,050
+            higher, and all of that difference is membership, not interest. A long 0% term helps with
+            the machine and does nothing to the subscription.
+          </p>
+        </div>
+
         <div id="true-cost" class="scroll-mt-24">
           <h2>The True Cost Arithmetic</h2>
 <p>
@@ -402,6 +589,41 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             looks almost identical to the 0% payment above, and about $2,292 in total — nearly $800
             of interest. That is the trap with long terms: the monthly figure barely moves while the
             total climbs.
+          </p>
+          <p>
+            <strong>Monthly payments at the rates sellers actually quote.</strong> The table below
+            runs three treadmill prices through the APRs that appear on the seller pages in our table
+            above: 0%, Peloton's 4.99%, Costco's 10% floor, the 21.99% used in the Bread Pay examples
+            on Horizon, Bowflex and Echelon, and 34.99%, the top of that same Bread Pay range. It is
+            arithmetic, not a quote: a standard fixed-payment loan with no fees and no down payment,
+            rounded to the cent.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Plan (arithmetic only)</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">$1,000 treadmill</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">$1,500 treadmill</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">$2,500 treadmill</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0% for 12 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$83.33 a month; $1,000 total</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$125.00; $1,500</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$208.33; $2,500</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0% for 36 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$27.78; $1,000</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$41.67; $1,500</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$69.44; $2,500</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.99% for 36 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$29.97; $1,078.79</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$44.95; $1,618.19</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$74.92; $2,696.98</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% for 36 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$32.27; $1,161.62</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$48.40; $1,742.43</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$80.67; $2,904.05</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">21.99% for 36 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$38.19; $1,374.67</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$57.28; $2,062.01</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$95.46; $3,436.68</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">34.99% for 36 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$45.23; $1,628.29</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$67.85; $2,442.44</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$113.08; $4,070.73</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The $38.19 figure for $1,000 at 21.99% over 36 months is the same as the example in the
+            Bread Pay disclosures on Horizon's and Bowflex's financing pages, which is a useful check
+            that the arithmetic matches the lender's own. Read across any row and the pattern is the
+            same: at 21.99%, a 36-month loan adds a little over a third to the price; at 34.99%, it
+            adds more than 60%. On a $1,500 treadmill that is the difference between paying $1,500
+            and paying about $2,442 for the same machine, and the monthly figure of $67.85 still
+            looks modest.
           </p>
           <p>
             <strong>Price versus financing.</strong> If one seller offers the machine at $1,500 on
@@ -463,6 +685,41 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <li><strong>Financing to cover a stretch.</strong> If the treadmill is only affordable on
             credit at a high APR, a cheaper machine or a short wait is usually the better plan.</li>
           </ul>
+        </div>
+
+        <div id="financing-vs-used" class="scroll-mt-24">
+          <h2>Financing a New Treadmill vs Buying Used</h2>
+<p>
+            The usual reason to finance is that the machine you want costs more than you have now.
+            A used treadmill answers the same problem from the other side: it lowers the price
+            instead of spreading it. Neither is automatically the better choice, and the numbers in
+            our dated used-market guides help frame the decision.
+          </p>
+          <p>
+            Our guide to <a href="/how-much-does-a-used-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a used treadmill costs</a> (updated 19 December 2026) found maker scratch-and-dent units selling at about 87% of the
+            new price, remanufactured gym treadmills at $3,799 to $10,599 at one specialist dealer
+            (25 November 2026), and a typical used Peloton Tread sale of about $1,800 on one resale
+            marketplace (August 2026). It also points out that new Black Friday prices set the
+            ceiling a used home machine has to beat. Our guide to <a href="/where-to-buy-a-used-treadmill/" class="text-[#0F62FE] font-medium">where to buy a used treadmill</a> (updated 17 December 2026) puts transport at roughly $80 to $200, plus any immediate
+            parts such as a belt or lubricant.
+          </p>
+          <p>
+            <strong>A worked comparison, as arithmetic.</strong> Take a Peloton Tread Vision at the
+            Black Friday price of $2,795 on a 36-month plan. At 0% you pay $2,795 in total; at 4.99%,
+            Peloton's other rate, the same arithmetic as our payment table gives about $83.76 a month
+            and about $3,015 in total. A used original Tread at the typical $1,800 sale, plus $200 for
+            transport at the top of our range, is about $2,000 paid up front. The used route saves
+            about $795 against the 0% loan and about $1,015 against the 4.99% loan, before counting
+            that the used machine is an older model and usually carries no warranty. Both treadmills
+            need the same $49.99 All-Access Membership for the classes.
+          </p>
+          <p>
+            <strong>Which to choose.</strong> A true 0% plan on a new machine costs the same as cash
+            and brings a warranty, delivery and a return window, which a private used sale usually
+            does not. If the only rate you qualify for is in the high teens or above, the interest
+            alone can match the gap between new and used, and a well-checked used machine bought for
+            cash is usually the better call. Our <a href="/new-vs-used-treadmill/" class="text-[#0F62FE] font-medium">new vs used guide</a> covers what to inspect first.
+          </p>
         </div>
 
         <div id="alternatives" class="scroll-mt-24">
@@ -572,7 +829,13 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <details>
             <summary><h3>Do treadmill payment plans affect your credit?</h3></summary>
             <p class="faq-a">
-              They can. Many financing applications and store cards involve a hard credit inquiry and open a new account, and some buy-now-pay-later plans report to credit bureaus while others may not. Missed payments can be reported. The plan's disclosure and the provider's terms explain how that particular plan works.
+              They can. The CFPB says hard credit inquiries can affect your score while soft inquiries do not, that most buy-now-pay-later lenders don't run hard inquiries or report payment history, and that a BNPL loan sent to collections could be reported and hurt your scores. Longer installment loans and store cards are more likely to involve a hard inquiry. Several treadmill sellers, including Horizon, Bowflex, Echelon, Peloton and Costco, say checking your rate does not affect your score.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Which treadmill sellers offer 0% financing?</h3></summary>
+            <p class="faq-a">
+              On 25 December 2026, Peloton's page offered 0% or 4.99% APR through Affirm on 12, 24 or 36 months, with the 0% offer ending 12 January 2027. Horizon, Bowflex and Echelon advertised rates from 0.00% to 34.99% APR depending on credit, and Costco's Affirm page listed 10% to 36% APR. Best Buy offered promotional financing on its Citibank-issued card. The rate you get depends on your credit, so check it before you buy.
             </p>
           </details>
           <details>

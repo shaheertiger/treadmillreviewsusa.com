@@ -147,14 +147,6 @@ export default {
             its card as limited-time offers whose windows end on 25 December 2026, the day we checked,
             while the 12-month offer ($299 and up) carried no end date. If you are reading this later,
             the longer Best Buy terms may have changed.
-          </p>
-          <p>
-            <strong>Soft checks before you commit.</strong> Horizon, Bowflex and Echelon each say you
-            can check your eligibility without affecting your credit score, and Costco's page says its
-            Affirm questions at checkout have "no impact on your credit". Peloton says the soft-credit
-            pre-qualification does not affect your score but that completing a purchase may. That
-            makes it cheap to see the actual rate before deciding; the advertised low end of a range
-            tells you very little until you do.
           </p>`,
     },
     {
@@ -254,8 +246,7 @@ export default {
             bill (it may not match your monthly due date), work out before you buy how much you need
             to pay each month, pay more than the minimum, ask the issuer to put extra payments
             towards the deferred balance (it may decline), and aim to finish well before the
-            deadline. The practical rule for a treadmill is to keep it as the only balance on that
-            card until it is cleared.
+            deadline.
           </p>
           <p>
             None of the seller pages we read on 25 December 2026 used the words "deferred interest",
@@ -333,12 +324,10 @@ export default {
             CFPB advises.</li>
           </ul>
           <p>
-            On the seller side, Horizon, Bowflex and Echelon say checking eligibility does not affect
-            your credit score, Costco says the same of its Affirm questions, and Peloton says its
-            pre-qualification is a soft check but that completing the purchase may affect your score.
-            In other words, looking at your rate is generally free; accepting the loan is the step
-            that can show up on your file. A store card such as Best Buy's is a new credit account,
-            which is a bigger commitment than a single fixed loan for one machine.
+            On the seller side, Horizon, Bowflex, Echelon, Costco and Peloton all say checking your
+            eligibility or rate does not affect your credit score; Peloton adds that completing the
+            purchase may. Looking is generally free; accepting the loan is the step that can show up
+            on your file.
           </p>`,
     },
     {
@@ -450,10 +439,8 @@ export default {
           <p>
             Notice what the long term does. Stretching the iFIT example from 12 to 39 months cuts the
             monthly figure from about $206 to about $90, but the 39-month total is about $1,050
-            higher, and all of that difference is membership, not interest. A long 0% term is a good
-            deal on the machine and does nothing to the subscription. If you would cancel the
-            membership after the first year, the longer loan is still cheap; if you would keep it,
-            the real comparison is the total you will pay for both.
+            higher, and all of that difference is membership, not interest. A long 0% term helps with
+            the machine and does nothing to the subscription.
           </p>`,
     },
     {
@@ -514,8 +501,7 @@ export default {
             same: at 21.99%, a 36-month loan adds a little over a third to the price; at 34.99%, it
             adds more than 60%. On a $1,500 treadmill that is the difference between paying $1,500
             and paying about $2,442 for the same machine, and the monthly figure of $67.85 still
-            looks modest. The interest on that loan, about $942, would buy a second, cheaper
-            treadmill outright.
+            looks modest.
           </p>
           <p>
             <strong>Price versus financing.</strong> If one seller offers the machine at $1,500 on
@@ -610,26 +596,21 @@ export default {
           <p>
             <strong>A worked comparison, as arithmetic.</strong> Take a Peloton Tread Vision at the
             Black Friday price of $2,795 on a 36-month plan. At 0% you pay $2,795 in total; at 4.99%,
-            Peloton's other rate, the same arithmetic as our payment table gives about $83.77 a month
-            and about $3,016 in total. A used original Tread at the typical $1,800 sale, plus $200 for
+            Peloton's other rate, the same arithmetic as our payment table gives about $83.76 a month
+            and about $3,015 in total. A used original Tread at the typical $1,800 sale, plus $200 for
             transport at the top of our range, is about $2,000 paid up front. The used route saves
-            about $795 against the 0% loan and about $1,016 against the 4.99% loan, before counting
+            about $795 against the 0% loan and about $1,015 against the 4.99% loan, before counting
             that the used machine is an older model and usually carries no warranty. Both treadmills
             need the same $49.99 All-Access Membership for the classes.
           </p>
           <p>
-            <strong>When financing new is the better call.</strong> If the plan is genuinely 0%, the
-            new machine comes with a manufacturer warranty, delivery and a return window, and you
-            would otherwise be paying cash for a used one with none of those, a true 0% plan can be
-            the sensible choice. You are paying the same as cash, just spread out.
-          </p>
-          <p>
-            <strong>When buying used is the better call.</strong> If the only financing you qualify
-            for sits in the high-teens or above, the interest alone on a mid-priced treadmill can
-            match the gap between new and used. In that case, a well-checked used machine bought for
-            cash removes both the interest and the risk of a missed payment. Our
+            <strong>Which to choose.</strong> A true 0% plan on a new machine costs the same as cash
+            and brings a warranty, delivery and a return window, which a private used sale usually
+            does not. If the only rate you qualify for is in the high teens or above, the interest
+            alone can match the gap between new and used, and a well-checked used machine bought for
+            cash is usually the better call. Our
             <a href="/new-vs-used-treadmill/" class="text-[#0F62FE] font-medium">new vs used guide</a>
-            covers what to inspect before you hand over any money.
+            covers what to inspect first.
           </p>`,
     },
     {
@@ -687,7 +668,11 @@ export default {
     },
     {
       q: 'Do treadmill payment plans affect your credit?',
-      a: `They can. Many financing applications and store cards involve a hard credit inquiry and open a new account, and some buy-now-pay-later plans report to credit bureaus while others may not. Missed payments can be reported. The plan's disclosure and the provider's terms explain how that particular plan works.`,
+      a: `They can. The CFPB says hard credit inquiries can affect your score while soft inquiries do not, that most buy-now-pay-later lenders don't run hard inquiries or report payment history, and that a BNPL loan sent to collections could be reported and hurt your scores. Longer installment loans and store cards are more likely to involve a hard inquiry. Several treadmill sellers, including Horizon, Bowflex, Echelon, Peloton and Costco, say checking your rate does not affect your score.`,
+    },
+    {
+      q: 'Which treadmill sellers offer 0% financing?',
+      a: `On 25 December 2026, Peloton's page offered 0% or 4.99% APR through Affirm on 12, 24 or 36 months, with the 0% offer ending 12 January 2027. Horizon, Bowflex and Echelon advertised rates from 0.00% to 34.99% APR depending on credit, and Costco's Affirm page listed 10% to 36% APR. Best Buy offered promotional financing on its Citibank-issued card. The rate you get depends on your credit, so check it before you buy.`,
     },
     {
       q: 'Should I finance a treadmill with a subscription bundle?',
