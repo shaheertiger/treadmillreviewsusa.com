@@ -89,11 +89,10 @@ export default {
       id: 'by-seller',
       heading: 'Treadmill Financing by Seller (Checked 25 December 2026)',
       html: `          <p>
-            The table below sets out what each major treadmill seller says about its own financing,
-            taken from that seller's financing or FAQ page on 25 December 2026. Where a seller's page
-            did not state a figure, the cell says so rather than filling the gap with a guess. Where
-            we could not read the seller's page today, we say that too, and for NordicTrack we use the
-            figures from our own dated cost guide instead.
+            The table sets out what each major treadmill seller says about its own financing, from
+            that seller's financing or FAQ page on 25 December 2026. Where a page did not state a
+            figure, or we could not read it, the cell says so; NordicTrack's figures come from our
+            own dated cost guide.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
@@ -250,10 +249,8 @@ export default {
           </p>
           <p>
             None of the seller pages we read on 25 December 2026 used the words "deferred interest",
-            which is not the same as saying none of their plans work that way. Card-based offers such
-            as Best Buy's refer buyers to separate financing details that were not on the page we
-            read, so check the full terms of any card promotion for "if paid in full" language before
-            you sign.
+            but card offers such as Best Buy's point to separate financing details, so check those
+            for "if paid in full" language before you sign.
           </p>`,
     },
     {
@@ -296,9 +293,8 @@ export default {
       id: 'credit-score',
       heading: 'Does Treadmill Financing Affect Your Credit Score?',
       html: `          <p>
-            It depends on the type of product and on which step of the process you are at. Here is
-            what the CFPB's own pages say, read on 25 December 2026, alongside what the seller pages
-            in our table say about their checks.
+            It depends on the product and the step you are at. Here is what the CFPB's pages say,
+            read on 25 December 2026.
           </p>
           <ul>
             <li><strong>Hard inquiries can lower a score; soft ones do not.</strong> The CFPB's page
@@ -429,12 +425,10 @@ export default {
             </tbody>
           </table></div>
           <p>
-            These rows are plain arithmetic: the price divided by the number of months, plus the
-            membership at the dated monthly rate, multiplied out over the term. The $1,999 figure is
-            the bottom of the NordicTrack list-price range in our guide, used as a round example
-            rather than a quote for a particular model; the 12- and 39-month terms are the 0% terms
-            that guide records for NordicTrack's store. Membership prices can rise, and annual
-            billing is cheaper where it is offered.
+            These rows are plain arithmetic: price divided by months, plus the dated membership
+            rate, multiplied out over the term. The $1,999 is the bottom of the NordicTrack
+            list-price range in our guide, used as a round example, and the 12- and 39-month terms
+            are the 0% terms that guide records. Membership prices can rise.
           </p>
           <p>
             Notice what the long term does. Stretching the iFIT example from 12 to 39 months cuts the
@@ -576,10 +570,8 @@ export default {
       id: 'financing-vs-used',
       heading: 'Financing a New Treadmill vs Buying Used',
       html: `          <p>
-            The usual reason to finance is that the machine you want costs more than you have now.
-            A used treadmill answers the same problem from the other side: it lowers the price
-            instead of spreading it. Neither is automatically the better choice, and the numbers in
-            our dated used-market guides help frame the decision.
+            Financing spreads the price; buying used lowers it. Our dated used-market guides help
+            frame the choice.
           </p>
           <p>
             Our guide to
