@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-12-07',
-  modified: '2026-12-20',
+  modified: '2026-12-25',
   h1: ['Walking Pad Incline Not Working?', 'Remote, Calibration, Lift Motor and Manual Feet'],
   standfirst:
     'When a walking pad will not incline, the lift motor is rarely the first thing at fault. Check which kind of incline your pad has, whether the remote and mode can send an incline command, and whether the pad has lost track of its deck angle, before you suspect the motor. This guide takes you through those checks in order, using the makers’ own manuals.',
@@ -92,7 +92,7 @@ export default {
             &ldquo;not working&rdquo; can mean. Owners of manual-incline pads search for this fault surprisingly often, because
             nothing on the remote lifts the deck. Our <a href="/vitalwalk-walking-pad/" class="text-[#0F62FE] font-medium">Vitalwalk walking pad guide</a> covers one brand whose pads all use a motorised lift. If you are shopping for a replacement that climbs steeper, see our picks for the <a href="/best-15-percent-incline-walking-pads/" class="text-[#0F62FE] font-medium">best 15% incline walking pads</a>.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down.</p>
+           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down. On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals.</p>
           <ul>
             <li><strong>Powered (auto) incline.</strong> A lift motor under the front of the deck raises it while you walk. You
             change it with incline buttons on the console, the remote or an app. This is the only kind with a motor,

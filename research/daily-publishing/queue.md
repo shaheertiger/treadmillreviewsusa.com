@@ -175,7 +175,7 @@ Health, walking pad how-to, running plans, weight loss and home ownership questi
 - [ ] `hip-pain-after-treadmill` — Hip Pain After Walking on a Treadmill: Causes and Fixes
 - [ ] `how-to-breathe-while-running-on-a-treadmill` — How to Breathe While Running on a Treadmill
 - [x] `how-to-use-a-walking-pad` — How to Use a Walking Pad: Setup, Speed and First Week
-- [ ] `walking-pad-workouts` — Walking Pad Workouts: 6 Sessions You Can Do at a Desk
+- [x] `walking-pad-workouts` — Walking Pad Workouts: 6 Sessions You Can Do at a Desk
 - [x] `what-speed-to-walk-on-a-walking-pad` — What Speed Should You Walk on a Walking Pad?
 - [x] `how-long-to-walk-on-a-walking-pad` — How Long Should You Walk on a Walking Pad Each Day?
 - [x] 2026-12-23 · `how-to-adjust-a-walking-pad-belt` — How to Adjust a Walking Pad Belt: Center and Tighten

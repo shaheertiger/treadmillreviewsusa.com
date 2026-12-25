@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-12-21',
-  modified: '2026-12-24',
+  modified: '2026-12-25',
   socialProof: '1.2k',
   h1: ['Can You Use the NordicTrack 2450', 'Without iFIT?'],
   standfirst:
@@ -85,7 +85,7 @@ export default {
             views, then a workout summary.</strong> That is the part people worry about most,
             because a dark or locked screen on a $2,299 treadmill would be a serious problem. The
             manual describes nothing of the kind for manual mode.
-           Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts.</p>
+           Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts. Echelon says every current Stride runs in Manual Mode from the console with no membership; our guide on <a href="/can-you-use-echelon-treadmill-without-membership/" class="text-[#0F62FE] font-medium">whether you can use an Echelon treadmill without a membership</a> sets out, model by model, what still works and what you give up.</p>
           <p>
             Here is what the NTL17219.2 manual says the screen does during a manual workout, in
             order.

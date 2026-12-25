@@ -409,6 +409,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-seniors/',
           },
           {
+            title: 'Best Treadmills for Arthritis (2026): 7 Low-Step, Long-Rail Picks',
+            description:
+              'The Exerpeutic TF2000 suits arthritic joints best: a 5 in. deck, 49 in. padded rails, a 0.2 mph start and 10 deck cushions. Seven picks from $319.99.',
+            badge: 'Roundup',
+            url: '/best-treadmills-for-arthritis/',
+          },
+          {
             title: 'Best Small Treadmills for Seniors (2026): 6 Compact Picks',
             description:
               'The Redliro Treadmill for Seniors is the smallest pick: 46.8 x 22.6 in. with full-length rails, $269.99 on 20 Dec 2026. Six compact treadmills compared.',
@@ -695,6 +702,13 @@ export const SECTIONS: Section[] = [
               'Machines with confirmed powered decline for downhill race and hiking prep, and how much decline is useful.',
             badge: 'Decline',
             url: '/best-treadmills-with-decline/',
+          },
+          {
+            title: 'Best Walking Pads With Decline (2026): 3 Pads + 4 Treadmills',
+            description:
+              'Only 3 Amazon walking pads list decline, all to -4%: Mokirui ($169.99), HILLO and Rockare. Plus 4 folding treadmills from -1% to -5%. Prices 25 Dec 2026.',
+            badge: 'Roundup',
+            url: '/best-walking-pads-with-decline/',
           },
           {
             title: 'Best Treadmills for Hiking',
@@ -3438,6 +3452,13 @@ export const SECTIONS: Section[] = [
         name: 'Start here',
         pages: [
           {
+            title: 'Can You Use an Echelon Treadmill Without a Membership?',
+            description:
+              'Yes. Every current Echelon Stride runs in Manual Mode with no membership. Premier costs $39.99 a month or $399.99 a year and adds classes and 5-year cover.',
+            badge: 'Guide',
+            url: '/can-you-use-echelon-treadmill-without-membership/',
+          },
+          {
             title: 'Can You Use NordicTrack 2950 Without iFIT? What Still Works',
             description:
               'Yes. The Commercial 2950 runs in manual mode with no iFIT plan, and older 2950 consoles keep 32+ onboard workouts. Streaming and trainer classes need Pro.',
@@ -4253,6 +4274,13 @@ export const SECTIONS: Section[] = [
             url: '/treadmill-incline-not-working/',
           },
           {
+            title: 'NordicTrack Incline Not Working: 4 Calibration Methods by Model',
+            description:
+              'Every NordicTrack manual we read with an incline fault entry gives 1 fix: calibrate it. The 4 ways to do that by console, T Series to X22i, and what comes next.',
+            badge: 'Fix',
+            url: '/nordictrack-incline-not-working/',
+          },
+          {
             title: 'Treadmill Overheating',
             description:
               'Normal warmth vs. a motor running hot: dry deck, tight belt, blocked vents, brushes, and the thermal cut-out.',
@@ -4524,6 +4552,13 @@ export const SECTIONS: Section[] = [
               'Safety key and dashes, the dedicated-circuit rule, belt tension and centring, LUBE BELT resets and Horizon support.',
             badge: 'Horizon',
             url: '/horizon-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Horizon Treadmill Belt Not Moving: Causes and Fixes by Model',
+            description:
+              'Horizon treadmill belt not moving? Check the key, LUBE message and a dedicated 15-amp circuit; E-1 means no speed-sensor signal, per Horizon’s manuals.',
+            badge: 'Fix',
+            url: '/horizon-treadmill-belt-not-moving/',
           },
           {
             title: 'Sole Treadmill Troubleshooting',
@@ -5125,6 +5160,13 @@ export const SECTIONS: Section[] = [
       {
         name: 'Start here',
         pages: [
+          {
+            title: 'Walking Pad Workouts: 6 Sessions You Can Do at a Desk',
+            description:
+              'Six walking pad workouts for the usual 0.6 to 4 mph range: a desk walk, intervals, a step builder, incline hills, a 10-minute post-meal walk and a long walk.',
+            badge: 'Guide',
+            url: '/walking-pad-workouts/',
+          },
           {
             title: 'How Many Miles Should I Walk on a Treadmill a Day? By Goal',
             description:

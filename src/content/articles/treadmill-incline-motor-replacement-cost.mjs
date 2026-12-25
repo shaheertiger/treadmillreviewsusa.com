@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-12-03',
-  modified: '2026-12-07',
+  modified: '2026-12-25',
   socialProof: '1.2k',
   h1: ['Treadmill Incline Motor Replacement Cost:', 'Lift Motors, Boards, Calibration and Labor'],
   standfirst: `A replacement incline (lift) motor for a home treadmill cost $100 to $250 in almost nine of every ten listings we checked on 3 December 2026, with a median of about $135 across 415 complete-motor listings. Maker parts stores asked $116.39 to $222.99. A technician adds roughly $185 to $270 per visit, so a fitted incline motor usually lands between about $300 and $500, and a free calibration run fixes some &ldquo;dead&rdquo; inclines before you spend anything.`,
@@ -74,7 +74,7 @@ export default {
             listed on 3 December 2026, before tax and shipping. Match the part to the model number on your frame
             decal, not just the brand: the same treadmill name can carry different incline motors in different
             years.
-          </p>
+           On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

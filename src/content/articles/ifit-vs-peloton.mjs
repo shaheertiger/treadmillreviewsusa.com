@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-08',
-  modified: '2026-12-07',
+  modified: '2026-12-25',
   socialProof: '2.1k',
   h1: ['iFIT vs Peloton:', 'Two Ecosystems, Two Kinds of Treadmill Buyer'],
   standfirst:
@@ -55,7 +55,7 @@ export default {
             works through that decision on its own, and our list of
             <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">treadmills without subscriptions</a>
             covers the machines.
-          </p>`,
+           Echelon says every current Stride runs in Manual Mode from the console with no membership; our guide on <a href="/can-you-use-echelon-treadmill-without-membership/" class="text-[#0F62FE] font-medium">whether you can use an Echelon treadmill without a membership</a> sets out, model by model, what still works and what you give up.</p>`,
     },
     {
       id: 'what-ifit-is',

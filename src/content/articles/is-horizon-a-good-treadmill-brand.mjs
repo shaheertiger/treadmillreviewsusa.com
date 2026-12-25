@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-13',
-  modified: '2026-12-04',
+  modified: '2026-12-25',
   socialProof: '1.6k',
   h1: ['Is Horizon a Good', 'Treadmill Brand?'],
   standfirst:
@@ -54,7 +54,7 @@ export default {
             have already decided Horizon suits you, our ranking of the
             <a href="/best-horizon-treadmills/" class="text-[#0F62FE] font-medium">best Horizon treadmills</a>
             goes model by model through the current range.
-          </p>`,
+           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>`,
     },
     {
       id: 'who-makes-horizon',

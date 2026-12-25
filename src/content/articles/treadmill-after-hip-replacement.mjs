@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Recovery',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-11-17',
-  modified: '2026-12-07',
+  modified: '2026-12-25',
   socialProof: '1.3k',
   h1: ['Treadmill After', 'Hip Replacement'],
   standfirst:
@@ -97,7 +97,7 @@ export default {
             their weight-bearing limited for several weeks after surgery. If you have been told to put
             only partial weight on the leg, a treadmill is not appropriate until that limit is lifted,
             because a moving belt does not let you control how much load each step takes.
-          </p>`,
+           If arthritis in your knees, hips or hands is the main concern, our guide to the <a href="/best-treadmills-for-arthritis/" class="text-[#0F62FE] font-medium">best treadmills for arthritis</a> compares seven machines by step-up height, rail length, start speed and cushioning.</p>`,
     },
     {
       id: 'precautions',

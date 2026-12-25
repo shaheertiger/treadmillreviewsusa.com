@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Horizon 7.8 AT Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-11-05',
-  modified: '2026-12-07',
+  modified: '2026-12-25',
   socialProof: '1.4k',
   h1: ['Horizon Fitness 7.8 AT', 'Treadmill Review'],
   standfirst:
@@ -133,7 +133,7 @@ export default {
             <a href="#price" class="text-[#0F62FE] font-medium">price section</a> below sets out what a
             sensible price looks like. We have not tested the 7.8 AT; what follows is what Horizon’s
             figures and independent coverage show.
-          </p>`,
+           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>`,
     },
     {
       id: 'specifications',

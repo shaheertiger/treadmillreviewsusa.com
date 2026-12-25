@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-14',
-  modified: '2026-12-04',
+  modified: '2026-12-25',
   socialProof: '2.1k',
   h1: ['Best Low Profile Treadmills', 'Slimline, Fold-Flat and Lightweight'],
   standfirst:
@@ -172,7 +172,7 @@ export default {
       html: `          <p>
             Five machines, each low by a different measure. The table gives each in one line; the
             cards below carry the confirmed figures and the ones that conflicted.
-          </p>
+           If arthritis in your knees, hips or hands is the main concern, our guide to the <a href="/best-treadmills-for-arthritis/" class="text-[#0F62FE] font-medium">best treadmills for arthritis</a> compares seven machines by step-up height, rail length, start speed and cushioning.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
             <thead><tr>
               <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pick</th>

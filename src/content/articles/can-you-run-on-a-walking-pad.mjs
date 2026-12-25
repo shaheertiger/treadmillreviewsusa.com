@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-09',
-  modified: '2026-12-24',
+  modified: '2026-12-25',
   socialProof: '1.4k',
   h1: ['Can You Run on', 'a Walking Pad?'],
   standfirst:
@@ -54,7 +54,7 @@ export default {
             real pace. For that, a folding running treadmill is the right machine, and the
             section on what to buy instead, further down, sets out what to look for. One cheap middle ground is <a href="/ypoo-treadmills/" class="text-[#0F62FE] font-medium">YPOO’s folding treadmill</a>, which reaches 8 mph for $199.99 on Amazon.
            If you want a pad that both tilts and reaches running speed, our guide to the <a href="/fastest-walking-pads-with-incline/">fastest walking pads with incline</a> compares seven 2-in-1 pads that reach 6 to 8 mph.
-           If you'd rather set a distance target, our guide to <a href="/how-many-miles-should-i-walk-on-a-treadmill-a-day/" class="text-[#0F62FE] font-medium">how many miles you should walk on a treadmill a day</a> converts the 150-minute guideline and daily step goals into miles at 2.5, 3 and 3.5 mph. If you are looking at a small walking pad, our guide to <a href="/is-1-hp-enough-for-a-treadmill/" class="text-[#0F62FE] font-medium">whether a 1.0 HP motor is enough for a treadmill</a> compares real 1.0 to 1.5 HP listings by top speed, weight limit and use.</p>
+           If you'd rather set a distance target, our guide to <a href="/how-many-miles-should-i-walk-on-a-treadmill-a-day/" class="text-[#0F62FE] font-medium">how many miles you should walk on a treadmill a day</a> converts the 150-minute guideline and daily step goals into miles at 2.5, 3 and 3.5 mph. If you are looking at a small walking pad, our guide to <a href="/is-1-hp-enough-for-a-treadmill/" class="text-[#0F62FE] font-medium">whether a 1.0 HP motor is enough for a treadmill</a> compares real 1.0 to 1.5 HP listings by top speed, weight limit and use. If you want a plan rather than a single speed, our <a href="/walking-pad-workouts/" class="text-[#0F62FE] font-medium">walking pad workouts</a> guide sets out six sessions that fit a 0.6 to 4 mph pad, from a steady desk walk to a 10-minute post-meal walk.</p>
           <p>
             If you are still deciding between the two kinds of machine, our
             <a href="/walking-pad-vs-treadmill/" class="text-[#0F62FE] font-medium">walking pad vs treadmill comparison</a>

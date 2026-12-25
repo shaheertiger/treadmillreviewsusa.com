@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-11-21',
-  modified: '2026-12-07',
+  modified: '2026-12-25',
   socialProof: '1.2k',
   h1: ['Horizon Treadmill Troubleshooting:', 'Won’t Start, Belt and Console Problems'],
   standfirst: `Most Horizon faults come down to the safety key, a power supply Horizon does not allow (a GFCI outlet, a power strip or a shared circuit), a running belt that needs a quarter-turn of tension or centring, or a LUBE message that stops the belt until it is cleared. Here is the order to check them in, using Horizon’s own help-centre procedures, and what to have ready when you call Horizon support.`,
@@ -98,7 +98,7 @@ export default {
             Horizon’s help centre splits a machine that will not start into two problems, and the fix
             depends on which one you have: a console that does not light at all, and a console that
             lights but a treadmill that will not run. Work out which before you do anything else.
-          </p>
+           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The console does not light up</h3>
           <p>
             Horizon’s article “Treadmill Console Does Not Light Up” (checked November 2026) starts with a

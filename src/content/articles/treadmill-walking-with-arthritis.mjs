@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-11-17',
-  modified: '2026-12-07',
+  modified: '2026-12-25',
   socialProof: '1.8k',
   h1: ['Treadmill Walking', 'With Arthritis'],
   standfirst:
@@ -65,7 +65,7 @@ export default {
       html: `          <p>
             The case for walking with arthritis rests on clinical guidelines rather than on one
             study, which is reassuring: the guideline panels weigh all of the trials together.
-          </p>
+           If arthritis in your knees, hips or hands is the main concern, our guide to the <a href="/best-treadmills-for-arthritis/" class="text-[#0F62FE] font-medium">best treadmills for arthritis</a> compares seven machines by step-up height, rail length, start speed and cushioning.</p>
           <p>
             <strong>The ACR and Arthritis Foundation.</strong> The 2019 American College of
             Rheumatology/Arthritis Foundation guideline for osteoarthritis of the hand, hip and

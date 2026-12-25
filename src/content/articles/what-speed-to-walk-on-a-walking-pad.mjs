@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-12-07',
-  modified: '2026-12-16',
+  modified: '2026-12-25',
   socialProof: '1.1k',
   h1: ['What Speed to Walk', 'on a Walking Pad?'],
   standfirst:
@@ -72,7 +72,7 @@ export default {
             typical pad offers, from its slowest setting to its walking-mode maximum. The conversions
             are arithmetic, not measurements of any one machine.
            If you want a pad that both tilts and reaches running speed, our guide to the <a href="/fastest-walking-pads-with-incline/">fastest walking pads with incline</a> compares seven 2-in-1 pads that reach 6 to 8 mph.
-          </p>
+           If you want a plan rather than a single speed, our <a href="/walking-pad-workouts/" class="text-[#0F62FE] font-medium">walking pad workouts</a> guide sets out six sessions that fit a 0.6 to 4 mph pad, from a steady desk walk to a 10-minute post-meal walk.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

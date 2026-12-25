@@ -19,9 +19,9 @@ export default {
   crumbLabel: 'Horizon T202 Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-11-05',
-  modified: '2026-12-04',
+  modified: '2026-12-25',
   socialProof: '1.4k',
   h1: ['Horizon T202', 'Treadmill Review'],
   standfirst:
@@ -143,7 +143,7 @@ export default {
             allows. Buy the T101 Connect if you will only walk and want to save money, and the 7.0 AT if you
             will run several times a week. We have not tested the T202; what follows is what Horizon’s figures
             and independent coverage show. For tall walkers, our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> picks the T202 first, for its 20 by 60-inch belt, 7 1/4-inch step-on height and 325 lb rating.
-          </p>`,
+           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>`,
     },
     {
       id: 'specifications',

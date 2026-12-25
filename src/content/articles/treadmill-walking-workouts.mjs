@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-25',
   socialProof: '1.9k',
   h1: ['Treadmill Walking', 'Workouts'],
   standfirst:
@@ -54,7 +54,7 @@ export default {
             Do three to five sessions a week, keep most of them steady or easy, and make no more
             than one or two of them genuinely hard. That is the shape almost every sensible
             walking plan comes back to. If you have diabetes, our guide to <a href="/treadmill-walking-for-diabetes/" class="text-[#0F62FE] font-medium">treadmill walking for diabetes</a> suggests timing some of those walks for 10 to 15 minutes after meals. Our page on <a href="/walking-on-treadmill-after-eating/" class="text-[#0F62FE] font-medium">walking on a treadmill after a meal</a> goes into how soon and how long.
-          </p>`,
+           If you want a plan rather than a single speed, our <a href="/walking-pad-workouts/" class="text-[#0F62FE] font-medium">walking pad workouts</a> guide sets out six sessions that fit a 0.6 to 4 mph pad, from a steady desk walk to a 10-minute post-meal walk.</p>`,
     },
     {
       id: 'set-your-numbers',

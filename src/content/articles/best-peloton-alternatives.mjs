@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Peloton Alternatives',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-25',
   socialProof: '1.9k',
   h1: ['Best Peloton Alternative', 'Bikes, Apps and Three-Year Costs'],
   standfirst:
@@ -68,7 +68,7 @@ export default {
             October, and the subscription each bike needs or works with. A bike's price and its
             membership are equally important here, because the membership is the main thing you are
             trying to spend less on. The same logic runs through our <a href="/black-friday-exercise-bike-deals/" class="text-[#0F62FE] font-medium">Black Friday exercise bike deals</a> page, which treats a membership counted as money off as one of the commonest ways a bike sale is inflated.
-          </p>`,
+           Echelon says every current Stride runs in Manual Mode from the console with no membership; our guide on <a href="/can-you-use-echelon-treadmill-without-membership/" class="text-[#0F62FE] font-medium">whether you can use an Echelon treadmill without a membership</a> sets out, model by model, what still works and what you give up.</p>`,
     },
     {
       id: 'how-we-chose',
