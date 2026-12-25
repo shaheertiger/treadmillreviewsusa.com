@@ -49,7 +49,7 @@ export default {
             If the console boots normally but the belt will not move, a reset is rarely the fix.
             That is a separate fault with its own checks, covered in our guide to a
             <a href="/treadmill-turns-on-but-belt-wont-move/" class="text-[#0F62FE] font-medium">treadmill that turns on but the belt won't move</a>.
-           On the 24-inch Commercial 2450 specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro. Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts.</p>`,
+           On the 24-inch Commercial 2450 specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro. Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts. On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals.</p>`,
     },
     {
       id: 'turn-it-on',

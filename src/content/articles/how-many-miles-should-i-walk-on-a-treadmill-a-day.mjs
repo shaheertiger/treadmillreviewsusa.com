@@ -82,7 +82,7 @@ export default {
             moderate-intensity aerobic activity a week, lists "move more and sit less" as the first
             key guideline for adults, and says any amount of physical activity has some health
             benefit.
-          </p>
+           If you want a plan rather than a single speed, our <a href="/walking-pad-workouts/" class="text-[#0F62FE] font-medium">walking pad workouts</a> guide sets out six sessions that fit a 0.6 to 4 mph pad, from a steady desk walk to a 10-minute post-meal walk.</p>
           <p>
             None of that mentions miles. To get miles, multiply the minutes by your walking speed.
             The CDC does not put a number on "brisk", so the table below uses three common treadmill

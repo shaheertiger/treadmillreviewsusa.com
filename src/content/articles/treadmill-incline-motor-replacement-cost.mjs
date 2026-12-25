@@ -74,7 +74,7 @@ export default {
             listed on 3 December 2026, before tax and shipping. Match the part to the model number on your frame
             decal, not just the brand: the same treadmill name can carry different incline motors in different
             years.
-          </p>
+           On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

@@ -78,7 +78,7 @@ export default {
             &ldquo;My walking pad overheated&rdquo; covers several quite different events. Some are the pad behaving exactly as
             the maker intended; some are early warnings; a few are reasons to stop using it. Before you change anything, notice
             <em>when</em> it stopped, what the display showed, and what happened when you tried to restart.
-          </p>
+           If you want a plan rather than a single speed, our <a href="/walking-pad-workouts/" class="text-[#0F62FE] font-medium">walking pad workouts</a> guide sets out six sessions that fit a 0.6 to 4 mph pad, from a steady desk walk to a 10-minute post-meal walk.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">What happened</th><th class="${th}">What it usually is</th><th class="${th}">What to do</th></tr></thead>
             <tbody>

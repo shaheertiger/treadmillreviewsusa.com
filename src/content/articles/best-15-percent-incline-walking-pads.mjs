@@ -63,7 +63,7 @@ export default {
             price, the steepest grade. Every price is the one Amazon showed on Sunday 13 December 2026.
            If your budget stops at $200, our guide to the <a href="/best-cheap-walking-pads-with-incline/">best cheap walking pads with incline</a> compares seven pads from $99.98 to $195.99, including 12% and 15% auto incline models.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down.</p>
+           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down. Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

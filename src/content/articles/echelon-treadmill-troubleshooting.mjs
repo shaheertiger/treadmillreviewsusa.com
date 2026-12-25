@@ -90,7 +90,7 @@ export default {
       html: `          <p>
             A Stride that shows nothing at all is almost always a power or safety-key problem rather than a
             failed part. Work through these in order; none of them costs anything.
-          </p>
+           Echelon says every current Stride runs in Manual Mode from the console with no membership; our guide on <a href="/can-you-use-echelon-treadmill-without-membership/" class="text-[#0F62FE] font-medium">whether you can use an Echelon treadmill without a membership</a> sets out, model by model, what still works and what you give up.</p>
           <h3 class="${h3}">1. The safety key</h3>
           <p>
             The Stride-6 and Stride-6s manuals say all functions can only be operated when the safety key is

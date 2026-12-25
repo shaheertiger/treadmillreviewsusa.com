@@ -197,7 +197,7 @@ export default {
             We have not tested these treadmills. The ranking is built from Horizon's published
             specifications and warranty terms, a listing from Horizon's parent company's own retail
             chain, and independent review coverage, all checked on 13 October 2026. For prices, our <a href="/how-much-does-a-horizon-treadmill-cost/" class="text-[#0F62FE] font-medium">Horizon cost breakdown</a> lists every model, from $699 for the T101 to $1,999 for the 7.8 AT on Horizon’s store on 23 November 2026.
-          </p>
+           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>
           <p>
             We started by confirming what Horizon actually sells. Its US treadmill page listed five
             models, and each product page carried a full specification table we could read

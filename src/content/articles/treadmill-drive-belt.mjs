@@ -48,7 +48,7 @@ export default {
             and pulleys, and either correcting the tension in the way the manual describes or
             fitting a new belt with the correct part number. It is an owner job on some machines and
             a technician job on others.
-          </p>`,
+           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>`,
     },
     {
       id: 'running-vs-drive',

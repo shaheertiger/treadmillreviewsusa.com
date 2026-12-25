@@ -52,7 +52,7 @@ export default {
             point should come from a clinician, not from a general article. The sections below
             explain the evidence, the specific habits worth avoiding, and the signs that mean you
             should get a knee looked at.
-           If your budget stops at $1,500, our guide to the <a href="/best-cushioned-treadmills-under-1500/" class="text-[#0F62FE] font-medium">softest deck treadmill under $1500</a> compares six cushioned machines by whether you can adjust, zone or only accept the deck's feel.</p>`,
+           If your budget stops at $1,500, our guide to the <a href="/best-cushioned-treadmills-under-1500/" class="text-[#0F62FE] font-medium">softest deck treadmill under $1500</a> compares six cushioned machines by whether you can adjust, zone or only accept the deck's feel. If arthritis in your knees, hips or hands is the main concern, our guide to the <a href="/best-treadmills-for-arthritis/" class="text-[#0F62FE] font-medium">best treadmills for arthritis</a> compares seven machines by step-up height, rail length, start speed and cushioning.</p>`,
     },
     {
       id: 'running-and-knees',

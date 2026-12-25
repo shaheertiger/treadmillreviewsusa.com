@@ -79,7 +79,7 @@ export default {
             sale price and the compare-at price Echelon showed, and the Amazon price for the matching
             listing where we found one. Echelon badged the Stride-6, Stride-6s and Stride-8s as Black
             Friday deals; the site banner read “Biggest Sale of the Year. Price guaranteed through Dec 2.”
-          </p>
+           Echelon says every current Stride runs in Manual Mode from the console with no membership; our guide on <a href="/can-you-use-echelon-treadmill-without-membership/" class="text-[#0F62FE] font-medium">whether you can use an Echelon treadmill without a membership</a> sets out, model by model, what still works and what you give up.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
               <tr>

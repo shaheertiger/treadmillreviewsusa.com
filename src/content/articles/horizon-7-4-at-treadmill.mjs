@@ -82,7 +82,7 @@ export default {
     {
       id: 'specifications',
       heading: 'Horizon 7.4 AT Specifications',
-      html: `          <p>From Horizon&rsquo;s product page and comparison table, checked 21 November 2026, unless marked.</p>
+      html: `          <p>From Horizon&rsquo;s product page and comparison table, checked 21 November 2026, unless marked. If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">Horizon 7.4 AT</th></tr></thead>
             <tbody>

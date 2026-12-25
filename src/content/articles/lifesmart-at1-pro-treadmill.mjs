@@ -97,7 +97,7 @@ export default {
             The listing&rsquo;s title spells the model &ldquo;AT1Pro&rdquo;; an older listing spells it &ldquo;AT1 Pro&rdquo;
             with the same bullets.
            Our <a href="/lifesmart-tm5000-vs-tm6500/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 vs TM6500</a> comparison sets the two side by side, row by row.
-          </p>
+           Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LifeSmart AT1 Pro</th></tr></thead>
             <tbody>

@@ -92,7 +92,7 @@ export default {
             ${A('/horizon-7-4-at-treadmill/', '7.4 AT')} and ${A('/horizon-7-8-at-treadmill/', '7.8 AT')}.
             Horizon does not publish a continuous motor rating for every model.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
-          </p>`,
+           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>`,
     },
     {
       id: 'price-history',

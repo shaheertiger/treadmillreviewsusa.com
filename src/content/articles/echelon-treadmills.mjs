@@ -125,7 +125,7 @@ export default {
             want the classes, and a poor one if you do not. Our
             <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">guide to treadmills without subscriptions</a>
             covers the alternative.
-          </p>`,
+           Echelon says every current Stride runs in Manual Mode from the console with no membership; our guide on <a href="/can-you-use-echelon-treadmill-without-membership/" class="text-[#0F62FE] font-medium">whether you can use an Echelon treadmill without a membership</a> sets out, model by model, what still works and what you give up.</p>`,
     },
     {
       id: 'who-is-echelon',

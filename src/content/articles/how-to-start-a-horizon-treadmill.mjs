@@ -66,7 +66,7 @@ export default {
             <a href="#wont-start" class="text-[#0F62FE] font-medium">further down this page</a>.
             The general version of this sequence for every brand is in our guide to
             <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium">how to turn on a treadmill</a>. If the key is lost, our <a href="/best-treadmill-safety-keys/" class="text-[#0F62FE] font-medium">safety key guide</a> notes that TreadLife replacements fit Horizon machines.
-          </p>`,
+           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>`,
     },
     {
       id: 'before-first-start',

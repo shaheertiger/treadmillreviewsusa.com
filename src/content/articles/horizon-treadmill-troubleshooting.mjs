@@ -98,7 +98,7 @@ export default {
             Horizon’s help centre splits a machine that will not start into two problems, and the fix
             depends on which one you have: a console that does not light at all, and a console that
             lights but a treadmill that will not run. Work out which before you do anything else.
-          </p>
+           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The console does not light up</h3>
           <p>
             Horizon’s article “Treadmill Console Does Not Light Up” (checked November 2026) starts with a

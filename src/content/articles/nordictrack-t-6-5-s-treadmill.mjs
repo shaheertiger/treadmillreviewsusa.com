@@ -92,7 +92,7 @@ export default {
             third-party retailers, and our
             <a href="/nordictrack-t-series-treadmill/" class="text-[#0F62FE] font-medium">T Series guide</a>
             explains the naming: the current T Series 5 is a different, newer machine, not a renamed T 6.5 S.
-          </p>
+           On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals.</p>
           <p>
             NordicTrack's identity is built on the Commercial series — heavy machines with 60-inch
             decks aimed at runners. The T 6.5 S sits several tiers below that and shares almost
