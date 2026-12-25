@@ -121,9 +121,8 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Method 1: iFIT touchscreen (Maintenance menu)</h3>
           <ol>
-            <li>End any workout and go to the home screen. On the T 8.5 S, the manual starts by opening the settings main menu
-            and scrolling to the Maintenance section; on the Commercial 1250 and X22i, settings are reached from the menu
-            on the home screen.</li>
+            <li>End any workout and open the settings main menu. On the T 8.5 S, the manual then has you scroll to the
+            Maintenance section.</li>
             <li>Touch <strong>Maintenance</strong>, then <strong>Calibrate Incline</strong>, then <strong>Begin</strong>.</li>
             <li>Step off and keep clear. The Commercial 2950 manual says the treadmill rises to maximum incline, lowers to
             minimum and returns to its starting position.</li>
@@ -256,7 +255,7 @@ export default {
             or has something in the way. These checks come from the same manuals, and they take a few minutes.
           </p>
           <ol>
-            <li><strong>The key is fully in.</strong> Every NordicTrack manual we read lists the key under &ldquo;The power
+            <li><strong>The key is fully in.</strong> The NordicTrack troubleshooting tables we read list the key under &ldquo;The power
             does not turn on&rdquo;: after plugging in the cord, make sure the key is inserted. For the power turning off
             during use, the fix includes removing the key and reinserting it. Our guide to a
             <a href="/treadmill-safety-key-not-working/" class="text-[#0F62FE] font-medium">safety key not working</a>
@@ -267,8 +266,9 @@ export default {
             stops halfway because the treadmill lost power will usually need calibrating afterwards.</li>
             <li><strong>The outlet and surge suppressor suit the treadmill.</strong> The Commercial 1750, 2450 and 2950 and
             X9i manuals say to use a surge suppressor that meets the manual&rsquo;s specifications, plugged into a properly
-            grounded outlet, and that the treadmill is not compatible with GFCI-equipped outlets and may not be compatible
-            with AFCI-equipped ones. The Commercial X22i manual says that if it is on an AFCI outlet and the breaker trips
+            grounded outlet. The 1750, 2950 and X9i manuals add that the machine is not compatible with GFCI-equipped
+            outlets and may not be compatible with AFCI-equipped ones, and the 2450 manual also warns about GFCI and AFCI
+            outlets. The Commercial X22i manual says that if it is on an AFCI outlet and the breaker trips
             repeatedly, an arc filter is available. Our
             <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium">treadmill surge protector guide</a>
             explains the ratings.</li>
@@ -383,10 +383,10 @@ export default {
             function correctly&rdquo; with one fix: make sure the treadmill has the most current firmware, using the Firmware
             Update option in Maintenance Mode. The Commercial 2450 manual has the same entry for &ldquo;The iFit mode does not
             function correctly&rdquo;.</li>
-            <li><strong>Firmware updates.</strong> Every touchscreen manual we read warns not to turn off the power or remove
-            the key during an update, because it can damage the treadmill. When an update finishes, the console should turn off
+            <li><strong>Firmware updates.</strong> The touchscreen manuals we read warn not to switch off, unplug or (on the
+            older tablets) remove the key during an update, because it can damage the treadmill. When an update finishes, the console should turn off
             and on again by itself; if it does not, the manuals say to set the power switch to off, wait several seconds, then
-            set it to reset, and allow a few minutes for the console to be ready. The newer manuals also note that updates may
+            set it to reset, and allow a few minutes for the console to be ready. The Commercial 1250 and 2950 manuals also note that updates may
             slightly change how the console works.</li>
             <li><strong>Older iFIT-compatible consoles.</strong> The EXP1000 manual files &ldquo;does not change when iFIT.com
             CDs and videos are played&rdquo; with the incline fault, and the fix is the key-pull recalibration in Method 4.</li>
