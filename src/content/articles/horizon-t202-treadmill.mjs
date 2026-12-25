@@ -19,9 +19,9 @@ export default {
   crumbLabel: 'Horizon T202 Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-11-05',
-  modified: '2026-12-04',
+  modified: '2026-12-25',
   socialProof: '1.4k',
   h1: ['Horizon T202', 'Treadmill Review'],
   standfirst:

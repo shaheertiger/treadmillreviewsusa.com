@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-13',
-  modified: '2026-12-04',
+  modified: '2026-12-25',
   socialProof: '1.6k',
   h1: ['Is Horizon a Good', 'Treadmill Brand?'],
   standfirst:

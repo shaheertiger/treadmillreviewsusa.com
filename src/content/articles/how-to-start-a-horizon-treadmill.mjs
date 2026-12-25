@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How to Start a Horizon Treadmill',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-18',
-  modified: '2026-11-28',
+  modified: '2026-12-25',
   socialProof: '1.1k',
   h1: ['How to Start a', 'Horizon Treadmill'],
   standfirst:

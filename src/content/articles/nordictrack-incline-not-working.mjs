@@ -54,7 +54,7 @@ export default {
             <li><strong>Clear the deck and the floor around it.</strong> Every manual we read that describes calibration
             says to keep pets, feet and other objects away while it runs, and to pull the key to stop it in an
             emergency.</li>
-            <li><strong>Deck moving on its own at power-up?</strong> The Commercial 1250, Commercial X22i and T 5 Series
+            <li><strong>Deck moving on its own at power-up?</strong> The Commercial 1250, Commercial <a href="/nordictrack-x22i-incline-trainer-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>X22i</a> and T 5 Series
             manuals say the incline &ldquo;may calibrate automatically&rdquo; when you switch on. Wait for the frame to
             stop before you step on.</li>
             <li><strong>Treadmill dead or cutting out?</strong> That is a power problem first: check the key, then the
@@ -124,10 +124,10 @@ export default {
             <li>End any workout and open the settings main menu. On the T 8.5 S, the manual then has you scroll to the
             Maintenance section.</li>
             <li>Touch <strong>Maintenance</strong>, then <strong>Calibrate Incline</strong>, then <strong>Begin</strong>.</li>
-            <li>Step off and keep clear. The Commercial 2950 manual says the treadmill rises to maximum incline, lowers to
+            <li>Step off and keep clear. The <a href="/nordictrack-commercial-2950-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 2950</a> manual says the treadmill rises to maximum incline, lowers to
             minimum and returns to its starting position.</li>
             <li>When it stops, touch <strong>Finish</strong>. <strong>Cancel</strong> takes you back to the maintenance menu
-            without finishing (Commercial 1750, 2950, X9i, T 8.5 S).</li>
+            without finishing (Commercial 1750, 2950, <a href="/nordictrack-x9i-incline-trainer-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>X9i</a>, T 8.5 S).</li>
             <li>Touch the back arrow to leave the menu.</li>
           </ol>
           <p>
@@ -275,7 +275,7 @@ export default {
             <li><strong>No long extension cord.</strong> The Commercial 1250 and T 6.5 S manuals allow only a 3-conductor,
             14-gauge extension cord no longer than 5 ft (1.5 m). A long, thin cord can starve the motors under load.</li>
             <li><strong>The deck is fully down and unfolded.</strong> On folding models, the manuals say to set the incline
-            to 0% (Commercial 1250, 2450, 2950; T 6.5 S; C 990) or its lowest position (T 8.0, EXP1000) before folding, to
+            to 0% (Commercial 1250, 2450, 2950; T 6.5 S; <a href="/nordictrack-c-990-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>C 990</a>) or its lowest position (T 8.0, EXP1000) before folding, to
             avoid damage; the EXP1000 manual warns that skipping it may permanently damage the treadmill. If someone folded
             yours at an incline, unfold it, latch it down and calibrate before you assume a part has failed. Our guide on
             <a href="/how-to-fold-a-treadmill/" class="text-[#0F62FE] font-medium">how to fold a treadmill</a> covers the latch.</li>

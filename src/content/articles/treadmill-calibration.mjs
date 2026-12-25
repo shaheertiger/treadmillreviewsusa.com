@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-08',
-  modified: '2026-12-24',
+  modified: '2026-12-25',
   socialProof: '1.9k',
   h1: ['Treadmill Calibration:', 'The Machine, the Watch and Which to Trust'],
   standfirst:

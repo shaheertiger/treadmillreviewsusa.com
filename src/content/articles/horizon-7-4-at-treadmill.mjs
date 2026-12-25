@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Horizon 7.4 AT Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-11-21',
-  modified: '2026-11-28',
+  modified: '2026-12-25',
   socialProof: '1.5k',
   h1: ['Horizon 7.4 AT', 'Treadmill Review'],
   standfirst:

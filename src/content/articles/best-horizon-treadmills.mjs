@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-13',
-  modified: '2026-12-12',
+  modified: '2026-12-25',
   socialProof: '1.8k',
   h1: ['Best Horizon Treadmills', 'Which Model to Buy in 2026'],
   standfirst:

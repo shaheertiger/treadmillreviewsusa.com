@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-06',
-  modified: '2026-12-23',
+  modified: '2026-12-25',
   socialProof: '1.9k',
   h1: ['Treadmill Belt Jerking,', 'Stuttering or Surging?'],
   standfirst:
@@ -51,7 +51,7 @@ export default {
             The rest of this page works through each pattern in turn, starting with the test that
             sorts them, and links out to the neighbouring guides where a cause already has its own
             page rather than repeating it here.
-           For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>.</p>`,
+           For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>. If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>`,
     },
     {
       id: 'sort-by-rhythm',

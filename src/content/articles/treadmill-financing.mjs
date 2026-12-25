@@ -400,7 +400,7 @@ export default {
             <li><strong>Peloton.</strong> Our
             <a href="/how-much-does-a-peloton-tread-cost/" class="text-[#0F62FE] font-medium">Peloton Tread cost guide</a>
             (updated 7 December 2026) records the All-Access Membership at $49.99 a month, and
-            Peloton's own 36-month financing example for the Tread Vision at its Black Friday price
+            Peloton's own 36-month financing example for the <a href="/peloton-tread/" class="text-[#0F62FE] font-medium" data-autolink>Tread Vision</a> at its Black Friday price
             of $2,795 at $77.64 a month. Those monthly figures do not include the membership.</li>
             <li><strong>NordicTrack and ProForm (iFIT).</strong> Our
             <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">NordicTrack cost guide</a>

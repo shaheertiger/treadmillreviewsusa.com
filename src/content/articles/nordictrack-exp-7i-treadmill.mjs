@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'NordicTrack EXP 7i',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-25',
   socialProof: '1.1k',
   h1: ['NordicTrack EXP 7i', 'Treadmill Review'],
   standfirst:
@@ -130,7 +130,7 @@ export default {
             <a href="/nordictrack-t-series-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack T Series review</a>
             and <a href="/best-nordictrack-treadmills/" class="text-[#0F62FE] font-medium">best NordicTrack treadmills</a>
             roundup are the better starting points.
-          </p>`,
+           On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals.</p>`,
     },
     {
       id: 'status',

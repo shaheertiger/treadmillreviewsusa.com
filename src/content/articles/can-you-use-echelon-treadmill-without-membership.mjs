@@ -128,7 +128,7 @@ export default {
           <h3 class="${h3}">The 2026 Stride-6 is not the Stride-6 in older reviews</h3>
           <p>
             Echelon calls the Stride-6 on sale now its “latest-generation 2026 model”, with an
-            open-front waterfall deck, a DC 3.0 brushless motor, up to 12.5 mph, 12 power incline
+            open-front waterfall deck, a DC 3.0 <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a>, up to 12.5 mph, 12 power incline
             levels to 12.5% and a 330 lb maximum user on its product page and in its current manual.
             Many reviews and second-hand listings describe an earlier Stride-6 with a lower motor and
             weight rating. The membership answer on this page comes from the current pages and manual;
@@ -140,7 +140,7 @@ export default {
       heading: 'What Works Without a Membership',
       html: `          <p>
             The current Stride-6 and Stride-6s manuals describe the console in enough detail to say
-            exactly what a non-member gets. It is a full manual treadmill, with a few conveniences.
+            exactly what a non-member gets. It is a full <a href="/best-manual-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>manual treadmill</a>, with a few conveniences.
           </p>
           <ul>
             <li><strong>Manual Mode.</strong> Both manuals say: insert the safety key firmly and press
@@ -156,8 +156,8 @@ export default {
             time, calories and distance; the distance window alternates with pulse once a heart-rate
             signal is detected. The Stride-6 manual gives display ranges of 0.5 to 12.5 mph, 0 to 99.9
             miles and up to 99:59 of time.</li>
-            <li><strong>Heart rate.</strong> The Stride-6 manual says to wear an exercise heart rate
-            monitor for the pulse window, and that the value “is not for medical purpose”.</li>
+            <li><strong>Heart rate.</strong> The Stride-6 manual says to wear an exercise <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>heart rate
+            monitor</a> for the pulse window, and that the value “is not for medical purpose”.</li>
             <li><strong>Hardware extras.</strong> The fan, the USB-A charging port (5V, 2A), Bluetooth
             audio for your music and the auto-fold are hardware and do not depend on a membership.</li>
           </ul>
@@ -329,7 +329,7 @@ export default {
           <p>
             Echelon’s support centre, in an article updated on 30 November 2026, says the Echelon Fit app
             integrates with Strava, Fitbit and Apple Health, and says plainly: “We do not currently
-            support integration with Zwift.” It does not say whether those integrations work on a free
+            support integration with <a href="/zwift-treadmill-guide/" class="text-[#0F62FE] font-medium" data-autolink>Zwift</a>.” It does not say whether those integrations work on a free
             account. Echelon’s heart-rate article says standard Bluetooth chest straps should connect,
             but dual-signal Bluetooth and ANT+ monitors are not supported. If open-app running matters
             to you, Echelon is the wrong platform whatever you pay.
@@ -442,7 +442,7 @@ export default {
             <li><strong>The console is genuinely usable.</strong> Quick keys for speed and incline and
             handlebar wheels in 0.1 mph steps make Manual Mode pleasant, not a fallback.</li>
             <li><strong>The current hardware.</strong> On Echelon’s page the 2026 Stride-6 has a 20.5 by
-            60-inch deck, a DC 3.0 brushless motor, 12.5 mph, 12.5% incline and a 330 lb rating, with a
+            <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch deck</a>, a DC 3.0 brushless motor, 12.5 mph, 12.5% incline and a 330 lb rating, with a
             lifetime motor and 10-year frame warranty for the original buyer whether or not you subscribe.</li>
           </ul>
           <h3 class="${h3}">The case against</h3>

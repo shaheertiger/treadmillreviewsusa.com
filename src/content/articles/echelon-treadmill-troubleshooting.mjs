@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-11-28',
-  modified: '2026-12-07',
+  modified: '2026-12-25',
   socialProof: '1.1k',
   h1: ['Echelon Treadmill Troubleshooting:', 'Power, Error Codes, Belt, Heart Rate and App'],
   standfirst:

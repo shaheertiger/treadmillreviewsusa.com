@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmills for Bad Knees',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-09-08',
-  modified: '2026-12-24',
+  modified: '2026-12-25',
   socialProof: '3.7k',
   h1: ['Best Treadmills for', 'Bad Knees'],
   standfirst:

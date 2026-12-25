@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-12-07',
-  modified: '2026-12-24',
+  modified: '2026-12-25',
   method:
     'Based on iFIT and NordicTrack help articles and iFIT (ICON) user’s manuals for NordicTrack, ProForm and Freemotion treadmills. Not tested hands-on.',
   h1: ['iFIT Treadmill Troubleshooting:', 'Wi-Fi, Updates, Frozen Screens and Auto-Adjust'],

@@ -48,7 +48,7 @@ export default {
             <li><strong>Rails:</strong> full-length rails on both sides, ideally padded, beat short console arms.
             Every pick here describes full-length or extended rails.</li>
             <li><strong>Start speed:</strong> 0.5 mph or slower, rising in 0.1 mph steps. Four picks start at
-            0.5 mph; the Exerpeutics and the Redliro start lower.</li>
+            0.5 mph; the Exerpeutics and the <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a> start lower.</li>
             <li><strong>Hands:</strong> keys on the rail or large buttons, so you do not grip and reach. Both
             Jogticas and the Redliro put keys on the rail, and Sunny and Ternewby describe larger buttons.</li>
             <li><strong>Cushioning:</strong> a described system (counted cushions, springs, layered belt) rather
@@ -73,7 +73,7 @@ export default {
       html: `          <p>
             Each card links to the Amazon listing we read on 25 December 2026. The order follows how many of the
             arthritis-relevant features a listing states with a figure: step-up height, rail length and padding,
-            start speed, a described cushioning system, controls you can work without a tight grip, and capacity.
+            start speed, a described <a href="/treadmill-cushioning-explained/" class="text-[#0F62FE] font-medium" data-autolink>cushioning system</a>, controls you can work without a tight grip, and capacity.
             A machine that states fewer of those figures is not necessarily worse; it simply asks you to check more
             before you buy. Every spec on a card is quoted from the listing&rsquo;s title or bullets; nothing is
             measured by us.
@@ -83,7 +83,7 @@ export default {
             fold-up bar were excluded because the bar sits at the front only, so there is nothing to hold at the
             side when you step on or off; our guide to
             <a href="/best-treadmills-with-handrails/" class="text-[#0F62FE] font-medium">treadmills with handrails</a>
-            explains the difference between a front bar and a side rail. Manual and curved non-motorised treadmills
+            explains the difference between a front bar and a side rail. Manual and curved <a href="/manual-vs-motorized-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>non-motorised</a> treadmills
             were also left out: none of the sources we read recommends one for arthritis, and none of the listings we
             checked claimed one suited arthritic joints, so we have not included one.
           </p>`,
@@ -183,7 +183,7 @@ export default {
             2019 American College of Rheumatology/Arthritis Foundation osteoarthritis guideline (Kolasinski and
             colleagues, Arthritis Care &amp; Research, 2020) covers the hand alongside the hip and knee. On a treadmill, that makes the controls part of the joint
             question: keys on the rail mean you never let go and reach; large buttons mean less pinching; and a
-            screen-off key on the console, as on the Redliro, means you do not have to bend to a power switch at
+            screen-off key on the console, as on the Redliro, means you do not have to bend to a <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> at
             floor level.
           </p>`,
     },
@@ -214,7 +214,7 @@ export default {
             on delivery while you can still return it.
           </p>
           <p>
-            If knee pain is the main problem rather than general arthritis, our guide to the
+            If <a href="/are-treadmills-bad-for-your-knees/" class="text-[#0F62FE] font-medium" data-autolink>knee pain</a> is the main problem rather than general arthritis, our guide to the
             <a href="/best-treadmills-for-bad-knees/" class="text-[#0F62FE] font-medium">best treadmills for bad knees</a>
             compares larger home treadmills with firmer decks and powered incline.
           </p>`,
@@ -291,7 +291,7 @@ export default {
             say 300 lb; we would plan on the lower figure.
           </p>
           <p>
-            Belt length decides whether a normal walking stride fits. The TF2000&rsquo;s 50 by 16-inch belt is the
+            <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium" data-autolink>Belt length</a> decides whether a normal walking stride fits. The TF2000&rsquo;s 50 by 16-inch belt is the
             longest stated here; the Exerpeutic Senior Fitness (43.5 by 16 in.) and the Jogtica 400 lb (41.4 by 16.5
             in.) follow. Belts of about 16 inches wide are narrower than the 20 to 22 inches of larger home
             treadmills, which leaves less margin for an off-centre step, which is another reason to keep a hand on a

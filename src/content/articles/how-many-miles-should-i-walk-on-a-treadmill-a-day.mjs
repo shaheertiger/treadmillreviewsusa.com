@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 25, 2026',
   published: '2026-12-23',
-  modified: '2026-12-23',
+  modified: '2026-12-25',
   socialProof: '1.0k',
   h1: ['How Many Miles Should I Walk', 'on a Treadmill a Day?'],
   standfirst:
