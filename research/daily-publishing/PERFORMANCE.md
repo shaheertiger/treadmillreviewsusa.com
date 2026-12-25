@@ -1,10 +1,10 @@
 # Performance Report (auto-generated)
 
-Built 2026-12-24 by `node scripts/perf-report.mjs` from 217 export(s) in `research/daily-publishing/data/`. Do not edit by hand; drop new exports in and re-run.
+Built 2026-12-25 by `node scripts/perf-report.mjs` from 223 export(s) in `research/daily-publishing/data/`. Do not edit by hand; drop new exports in and re-run.
 
 ## Instructions for today's run
 
-1. **Write more of:** guide/question, fix, roundup: treadmills & pads, maintenance/how-to, compare.
+1. **Write more of:** guide/question, roundup: treadmills & pads, fix, maintenance/how-to, compare.
 2. **Do not write new:** workouts/training, roundup: home gym & accessories. A queue item of one of these types is deferred: mark it `- [~] deferred: <type> is DOESN'T in PERFORMANCE.md (date)` and take the next eligible item.
 3. **Expand before adding siblings:** any page in "Rising" below that climbed again this export gets 2-4 new sections and FAQs (PLAYBOOK §1d).
 4. **CTR fixes:** if the "Page-one keywords with no clicks" list names a page that has not had a title/description change in the last 7 days, rewrite one title and one description per run so they lead with that query and give the answer with a number.
@@ -14,22 +14,22 @@ Built 2026-12-24 by `node scripts/perf-report.mjs` from 217 export(s) in `resear
 
 The daily run writes these six. Each engine's picks come from the page types that engine rewards (its own visitors per page; for Bing also its click-through rate). If a pick turns out to be covered by an existing page, mark it skipped and take the next item in that engine's ranking.
 
-**Bing (also Yahoo, MSN, Copilot)** (Vercel 17–23 Dec: Bing 301, Yahoo 116)
+**Bing (also Yahoo, MSN, Copilot)** (Vercel 18–24 Dec: Bing 286, Yahoo 120)
 
-- **PICK** `can-you-use-nordictrack-2950-without-ifit` → parent /can-you-use-nordictrack-without-ifit/ (top page, 18 Bing) — "what can you use on nordic track 2950 without i fit" (1 click)
-- **PICK** `is-1-hp-enough-for-a-treadmill` → parent /treadmill-horsepower-guide/ (frozen) — "is a 1.0hp motor enough for a treadmill" (1 click)
-- **PICK** `best-cushioned-treadmills-under-1500` → parent /best-cushioned-treadmills/ — "the softest deck treadmill under $1500" (1 click)
+- **PICK** `horizon-treadmill-belt-not-moving` → parent /horizon-treadmill-troubleshooting/ — "horizon treadmill ct7.1. belt will not start/run" (2 clicks), "horizon 3.3t ... relay chatter" (1 click)
+- **PICK** `can-you-use-echelon-treadmill-without-membership` → parent /echelon-treadmills/ — "is it worth getting the echelon stride 6 treadmill if you have no intention of signing up" (1 click)
+- **PICK** `best-treadmills-for-arthritis` → parent /best-treadmills-for-seniors/ (11 search, 3 Bing) — roundup-queue fallback
 
-**DuckDuckGo** (606 visitors, 17–23 Dec)
+**DuckDuckGo** (597 visitors, 18–24 Dec)
 
-- **PICK** `gym-treadmill-incline-settings` → parent /treadmill-incline-percent-vs-degrees/ (frozen; 9 DDG) — "technogym treadmill what are the incline numbers in %" (1 click), "how do you know what an incline 6% on gym treadmill" (1 click)
-- **PICK** `best-foot-pods-for-garmin` → parent /best-foot-pods-for-treadmill/ (8 DDG) — "which pod sensors work best with garmin" (1 click)
-- **PICK** `walking-on-a-treadmill-with-a-weighted-vest` → parent /does-incline-walking-build-glutes/ (5 DDG) — queue fallback
+- **PICK** `nordictrack-incline-not-working` → parent /treadmill-incline-not-working/ (6 DDG) — NordicTrack sibling missing (ProForm and walking-pad versions exist)
+- **PICK** `walking-pad-workouts` → parent /best-walking-pads/ (14 DDG) — queue fallback
+- **PICK** `best-walking-pads-with-decline` → parent /best-treadmills-with-decline/ (4 DDG) — roundup-queue fallback
 
-**Skipped (already answered):** treadmill incline levels (/treadmill-incline-chart/), fast walking builds muscle / core (/what-muscles-does-a-treadmill-work/), Gold's Gym treadmill, UMAY, Blitz manual treadmill, NordicTrack T-series discontinued, NordicTrack reset pin, Bruce protocol by age, 48 in. walking pad; ProForm 520 vs 830 and ProForm vs Everlast (no sources); home underwater dog treadmill (no products).
+**Skipped (already answered):** $500 vs $2,500 treadmill (/cheap-vs-premium-treadmill/), TM6500 vs Yesoul T5 Plus, Dick's walking treadmills, GoPlus 2-in-1, who invented the treadmill, Reebok, Peloton-app treadmills, GymKit (/what-is-apple-gymkit/), ProForm display / XP 542, LifeSmart TM4000, best time to buy fitness equipment; Black Friday/Cyber Monday queries (season over).
 
-**CTR fix:** /treadmill-warm-up-and-cool-down/ (109 impressions, position 2.2, 0 clicks).
-**Expand:** /best-time-of-year-to-buy-a-treadmill/ (rising 5 → 8; New Year timing).
+**CTR fix:** /livestrong-elliptical/ ("livestrong elliptical" 103 impressions, position 4.0, 0 clicks).
+**Expand:** /treadmill-financing/ (rising 0 → 5; 4 from Bing).
 
 ### Queue order (for reference)
 
@@ -49,79 +49,79 @@ The daily run writes these six. Each engine's picks come from the page types tha
 - `tempo-treadmill-troubleshooting`: fix, WORKS, **PICK**
 - `lifesmart-60ts-proflex-treadmill`: model review, WATCH, ok
 
-## What works and what doesn't, by page type (2026-12-17 to 2026-12-24, sources: search-all, 761 visitors)
+## What works and what doesn't, by page type (2026-12-18 to 2026-12-25, sources: search-all, 694 visitors)
 
 Only pages 14+ days old count, so new pages do not drag a type down before Bing has indexed them.
 
-Site average: 0.98 visitors per page. "Visits" and "AI" are each type's visitors and Copilot citations per page against the site average. WORKS = visits 1.25x or more, or AI 1.5x+ with visits at least 0.6x. DOESN'T = visits 0.6x or less and AI 0.6x or less (or no AI data).
+Site average: 0.89 visitors per page. "Visits" and "AI" are each type's visitors and Copilot citations per page against the site average. WORKS = visits 1.25x or more, or AI 1.5x+ with visits at least 0.6x. DOESN'T = visits 0.6x or less and AI 0.6x or less (or no AI data).
 
 | Type | Live pages (14d+) | Pages with visitors | Hit rate | Visitors | Per page | Visits | AI | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| guide/question | 71 | 11 | 15.5% | 126 | 1.77 | 1.81x | 1.76x | WORKS |
-| fix | 83 | 16 | 19.3% | 130 | 1.57 | 1.59x | 1.12x | WORKS |
-| roundup: treadmills & pads | 154 | 28 | 18.2% | 236 | 1.53 | 1.56x | 0.36x | WORKS |
-| maintenance/how-to | 37 | 7 | 18.9% | 43 | 1.16 | 1.18x | 3.09x | WORKS |
-| brand | 73 | 11 | 15.1% | 82 | 1.12 | 1.14x | 0.09x | WATCH |
-| health/fitness question | 18 | 4 | 22.2% | 20 | 1.11 | 1.13x | 0.57x | WATCH |
-| model review | 76 | 11 | 14.5% | 66 | 0.87 | 0.88x | 1.14x | WATCH |
-| compare | 32 | 4 | 12.5% | 23 | 0.72 | 0.73x | 2.08x | WORKS |
-| cost/price | 48 | 1 | 2.1% | 8 | 0.17 | 0.17x | 2.62x | WATCH |
-| workouts/training | 54 | 1 | 1.9% | 8 | 0.15 | 0.15x | 0.38x | DOESN'T |
-| deals | 21 | 1 | 4.8% | 3 | 0.14 | 0.15x | 0.84x | WATCH |
-| roundup: home gym & accessories | 68 | 2 | 2.9% | 9 | 0.13 | 0.13x | 0.00x | DOESN'T |
-| speed/incline explainer | 32 | 0 | 0.0% | 0 | 0.00 | 0.00x | 1.66x | WATCH |
+| guide/question | 71 | 8 | 11.3% | 119 | 1.68 | 1.88x | 1.72x | WORKS |
+| roundup: treadmills & pads | 155 | 23 | 14.8% | 232 | 1.50 | 1.68x | 0.36x | WORKS |
+| fix | 85 | 14 | 16.5% | 121 | 1.42 | 1.59x | 1.13x | WORKS |
+| brand | 75 | 10 | 13.3% | 71 | 0.95 | 1.06x | 0.09x | WATCH |
+| health/fitness question | 18 | 3 | 16.7% | 17 | 0.94 | 1.06x | 0.58x | WATCH |
+| maintenance/how-to | 37 | 4 | 10.8% | 32 | 0.86 | 0.97x | 3.11x | WORKS |
+| compare | 32 | 3 | 9.4% | 22 | 0.69 | 0.77x | 2.10x | WORKS |
+| model review | 76 | 7 | 9.2% | 51 | 0.67 | 0.75x | 1.15x | WATCH |
+| cost/price | 48 | 2 | 4.2% | 12 | 0.25 | 0.28x | 2.64x | WATCH |
+| workouts/training | 54 | 1 | 1.9% | 8 | 0.15 | 0.17x | 0.37x | DOESN'T |
+| roundup: home gym & accessories | 69 | 1 | 1.4% | 5 | 0.07 | 0.08x | 0.00x | DOESN'T |
+| speed/incline explainer | 32 | 0 | 0.0% | 0 | 0.00 | 0.00x | 1.62x | WATCH |
+| deals | 21 | 0 | 0.0% | 0 | 0.00 | 0.00x | 0.85x | WATCH |
 
 ### Top pages this window
 
-- /can-you-use-nordictrack-without-ifit/ 55 visitors (guide/question)
-- /best-walking-pads-with-incline/ 37 visitors (roundup: treadmills & pads)
-- /best-treadmills-without-subscriptions/ 24 visitors (roundup: treadmills & pads)
-- /gymproluxe-review/ 24 visitors (model review)
-- /yesoul-treadmills/ 24 visitors (brand)
-- /walking-pad-buying-guide/ 23 visitors (guide/question)
-- /best-walking-pads/ 22 visitors (roundup: treadmills & pads)
-- /best-walking-treadmills/ 22 visitors (roundup: treadmills & pads)
-- /proform-treadmill-troubleshooting/ 21 visitors (fix)
-- /treadmill-static-shock/ 19 visitors (fix)
-- /how-to-lubricate-a-walking-pad/ 18 visitors (maintenance/how-to)
-- /deerrun-walking-pad-troubleshooting/ 14 visitors (fix)
-- /best-foot-pods-for-treadmill/ 13 visitors (roundup: treadmills & pads)
-- /best-incline-treadmills/ 13 visitors (roundup: treadmills & pads)
-- /treadmill-incline-percent-vs-degrees/ 12 visitors (compare)
+- /can-you-use-nordictrack-without-ifit/ 58 visitors (guide/question)
+- /best-walking-pads-with-incline/ 39 visitors (roundup: treadmills & pads)
+- /best-treadmills-without-subscriptions/ 27 visitors (roundup: treadmills & pads)
+- /gymproluxe-review/ 22 visitors (model review)
+- /treadmill-static-shock/ 21 visitors (fix)
+- /walking-pad-buying-guide/ 21 visitors (guide/question)
+- /best-walking-pads/ 20 visitors (roundup: treadmills & pads)
+- /yesoul-treadmills/ 20 visitors (brand)
+- /best-walking-treadmills/ 19 visitors (roundup: treadmills & pads)
+- /proform-treadmill-troubleshooting/ 18 visitors (fix)
+- /how-to-lubricate-a-walking-pad/ 17 visitors (maintenance/how-to)
+- /deerrun-walking-pad-troubleshooting/ 16 visitors (fix)
+- /best-incline-treadmills/ 14 visitors (roundup: treadmills & pads)
+- /treadmill-incline-percent-vs-degrees/ 13 visitors (compare)
+- /best-treadmills-for-apple-watch/ 12 visitors (roundup: treadmills & pads)
 
-## Rising and falling pages (2026-12-16→2026-12-23 vs 2026-12-17→2026-12-24)
+## Rising and falling pages (2026-12-17→2026-12-24 vs 2026-12-18→2026-12-25)
 
 Rates are per 7 days. Each pull lists the top 100 pages, so a 0 can mean "below the top 100" rather than none.
 
 **Rising** (expand these first):
 
-- /yesoul-treadmills/ 18 → 24
-- /gymproluxe-review/ 19 → 24
-- /lifepro-waver-vibration-plate-review/ 0 → 5
-- /kids-treadmill/ 0 → 4
-- /treadmill-belt-slows-down-when-i-step-on-it/ 0 → 4
-- /tru-grit-treadmills/ 0 → 4
-- /best-time-of-year-to-buy-a-treadmill/ 5 → 8
-- /best-treadmill-cup-holders/ 0 → 3
-- /best-treadmills-under-200/ 0 → 3
-- /best-walking-pads-on-amazon/ 0 → 3
-- /best-wide-walking-pads/ 0 → 3
-- /black-friday-walking-pad-deals/ 0 → 3
+- /treadmill-financing/ 0 → 5
+- /best-treadmills-for-low-ceilings/ 0 → 4
+- /buying-a-treadmill-at-costco/ 0 → 4
+- /nordictrack-treadmill-troubleshooting/ 0 → 4
+- /sperax-walking-pad-recall/ 0 → 4
+- /treadmill-drive-belt/ 0 → 4
+- /can-you-use-nordictrack-without-ifit/ 55 → 58
+- /best-treadmills-without-subscriptions/ 24 → 27
+- /best-time-of-year-to-buy-a-treadmill/ 8 → 11
+- /best-walking-pads-with-incline/ 37 → 39
+- /treadmill-static-shock/ 19 → 21
+- /deerrun-walking-pad-troubleshooting/ 14 → 16
 
 **Falling** (check title, freshness and whether a newer page now competes for the same search):
 
-- /best-walking-pads/ 33 → 22
-- /best-treadmills-for-seniors/ 16 → 10
-- /wellfit-tm037-treadmill/ 12 → 7
-- /what-speed-should-i-walk-on-a-treadmill/ 5 → 0
-- /proform-treadmill-troubleshooting/ 25 → 21
-- /best-incline-treadmills/ 17 → 13
-- /best-treadmills-for-low-ceilings/ 4 → 0
-- /best-treadmills-under-800/ 4 → 0
-- /matrix-treadmill-troubleshooting/ 4 → 0
-- /nordictrack-treadmill-troubleshooting/ 4 → 0
-- /treadmill-financing/ 4 → 0
-- /urevo-walking-pad-troubleshooting/ 4 → 0
+- /yesoul-treadmills/ 24 → 20
+- /best-treadmills-with-60-inch-deck/ 4 → 0
+- /horizon-t101-treadmill/ 4 → 0
+- /how-to-move-a-treadmill/ 4 → 0
+- /nordictrack-t-6-5-s-treadmill/ 4 → 0
+- /treadmill-safety-key-not-working/ 4 → 0
+- /tru-grit-treadmills/ 4 → 0
+- /underwater-treadmill-for-dogs/ 4 → 0
+- /used-peloton-tread/ 4 → 0
+- /best-walking-treadmills/ 22 → 19
+- /proform-treadmill-troubleshooting/ 21 → 18
+- /best-foot-pods-for-treadmill/ 13 → 10
 
 ## Last day (2026-11-29 to 2026-11-30, sources: unknown)
 
@@ -133,91 +133,91 @@ Visitors summed across every export in the data folder. A page under 7 days old 
 
 | Type | New pages | Pages with any visitors | Visitors |
 |---|---:|---:|---:|
-| fix | 33 | 9 | 453 |
-| model review | 13 | 3 | 160 |
-| roundup: home gym & accessories | 11 | 3 | 81 |
-| speed/incline explainer | 20 | 2 | 78 |
-| roundup: treadmills & pads | 40 | 3 | 58 |
+| fix | 31 | 9 | 490 |
+| model review | 13 | 3 | 169 |
+| roundup: home gym & accessories | 12 | 3 | 90 |
+| speed/incline explainer | 21 | 2 | 78 |
+| roundup: treadmills & pads | 39 | 3 | 63 |
 | compare | 12 | 1 | 18 |
-| workouts/training | 14 | 1 | 14 |
-| guide/question | 19 | 2 | 13 |
-| cost/price | 15 | 1 | 3 |
+| workouts/training | 15 | 1 | 14 |
+| guide/question | 21 | 2 | 13 |
+| cost/price | 13 | 1 | 3 |
 | maintenance/how-to | 6 | 1 | 2 |
 | brand | 18 | 0 | 0 |
 | health/fitness question | 2 | 0 | 0 |
 
-**Silent for 14+ days:** /best-walking-pads-with-speakers/, /borgusi-treadmills/, /fyc-treadmills/, /spring-vs-bungee-rebounders/, /what-does-speed-10-mean-on-a-treadmill/, /what-is-a-walking-machine/, /best-30-percent-incline-treadmills/, /best-anti-static-treadmill-mats/, /best-treadmills-under-100/, /gymax-treadmills/, /nordictrack-commercial-le-vs-1250/, /best-commercial-treadmills-without-subscription/, /is-yesoul-a-good-brand/, /nordictrack-treadmills-without-ifit/, /proform-treadmill-wont-speed-up/, /treadmill-belt-length-for-height/, /what-is-40-incline-on-a-treadmill/, /alterg-anti-gravity-treadmill/, /average-treadmill-belt-size/, /average-walking-speed-on-a-treadmill/, /best-20-inch-wide-treadmills/, /best-4-hp-treadmills/, /best-basic-treadmills-for-walking/, /best-folding-rebounders/, /best-folding-treadmills-with-touchscreen/, /best-low-maintenance-treadmills/, /best-treadmills-for-12-3-30/, /best-treadmills-with-adjustable-handlebars/, /best-treadmills-with-manual-incline/, /best-walking-pads-with-desk/, /best-walking-pads-with-long-warranty/, /calf-pain-after-incline-walking/, /can-you-have-a-treadmill-in-an-apartment/, /can-you-put-a-treadmill-upstairs/, /dizzy-after-treadmill/, /do-walking-pads-have-decline/, /does-sole-treadmill-require-a-subscription/, /good-mile-time-on-a-treadmill/, /how-long-to-walk-on-a-walking-pad/, /how-much-does-a-deerrun-walking-pad-cost/, /how-much-does-a-smart-treadmill-cost/, /how-much-does-a-umay-treadmill-cost/, /how-much-does-a-wellfit-treadmill-cost/, /how-much-electricity-does-a-walking-pad-use/, /how-to-clean-a-walking-pad/, /how-to-ground-a-treadmill/, /how-to-make-a-treadmill-quieter/, /how-to-tell-if-treadmill-motor-is-bad/, /how-to-use-a-walking-pad/, /japanese-interval-walking-on-a-treadmill/, /lifesmart-at1-pro-treadmill/, /lifesmart-tm3000-treadmill/, /lifesmart-tm4000-treadmill/, /livestrong-ls10-0t-treadmill/, /livestrong-treadmill-troubleshooting/, /lost-treadmill-safety-key/, /nausea-after-treadmill/, /nordictrack-t-series-10-treadmill/, /nordictrack-t10-vs-t16/, /numb-feet-on-treadmill/, /old-nordictrack-treadmill-problems/, /old-proform-treadmill-problems/, /positive-treadmill-stress-test/, /proform-carbon-pro-9000-vs-carbon-tls/, /proform-treadmill-stops-after-a-few-minutes/, /scenic-treadmill-routes-without-subscription/, /should-you-run-at-1-percent-incline/, /treadmill-belt-fraying/, /treadmill-drive-belt-replacement-cost/, /treadmill-electric-shock-vs-static/, /treadmill-motor-control-board/, /treadmill-motor-size-for-heavy-people/, /treadmill-pace-chart-with-incline/, /treadmill-speed-chart-km-h/, /treadmill-walking-for-back-pain/, /treadmill-walking-for-high-blood-pressure/, /treadmill-weight-limit-by-brand/, /treadmill-with-plantar-fasciitis/, /walking-on-treadmill-after-eating/, /walking-pad-belt-replacement-cost/, /walking-pad-incline-not-working/, /walking-pad-on-hardwood-floor/, /walking-pad-vs-walking-outside/, /what-does-incline-mean-on-a-treadmill/, /what-is-10-incline-on-a-treadmill/, /what-is-15-incline-on-a-treadmill/, /what-speed-should-i-run-on-a-treadmill/, /what-speed-to-walk-on-a-walking-pad/, /xterra-tr95h-treadmill/, /yesoul-t3s-plus-treadmill/, /yesoul-t5-plus-treadmill/, /best-treadmills-for-tall-walkers/, /how-much-does-a-goplus-treadmill-cost/, /star-trac-treadmill-troubleshooting/, /treadmill-roller-replacement-cost/, /best-treadmills-for-rucking/, /best-treadmills-with-usb-charging/, /freemotion-treadmill-troubleshooting/, /how-much-does-a-heavy-duty-treadmill-cost/, /treadmill-incline-motor-replacement-cost/, /wellfit-walking-pad-troubleshooting/
+**Silent for 14+ days:** /best-budget-treadmills-without-subscription/, /best-resistance-band-bars/, /do-shoes-cause-treadmill-static-shock/, /kassadin-walking-pad/, /treadmill-speeds-up-on-its-own/, /vitalwalk-walking-pad/, /best-walking-pads-with-speakers/, /borgusi-treadmills/, /fyc-treadmills/, /spring-vs-bungee-rebounders/, /what-does-speed-10-mean-on-a-treadmill/, /what-is-a-walking-machine/, /best-30-percent-incline-treadmills/, /best-anti-static-treadmill-mats/, /best-treadmills-under-100/, /gymax-treadmills/, /nordictrack-commercial-le-vs-1250/, /best-commercial-treadmills-without-subscription/, /is-yesoul-a-good-brand/, /nordictrack-treadmills-without-ifit/, /proform-treadmill-wont-speed-up/, /treadmill-belt-length-for-height/, /what-is-40-incline-on-a-treadmill/, /alterg-anti-gravity-treadmill/, /average-treadmill-belt-size/, /average-walking-speed-on-a-treadmill/, /best-20-inch-wide-treadmills/, /best-4-hp-treadmills/, /best-basic-treadmills-for-walking/, /best-folding-rebounders/, /best-folding-treadmills-with-touchscreen/, /best-low-maintenance-treadmills/, /best-treadmills-for-12-3-30/, /best-treadmills-with-adjustable-handlebars/, /best-treadmills-with-manual-incline/, /best-walking-pads-with-desk/, /best-walking-pads-with-long-warranty/, /calf-pain-after-incline-walking/, /can-you-have-a-treadmill-in-an-apartment/, /can-you-put-a-treadmill-upstairs/, /dizzy-after-treadmill/, /do-walking-pads-have-decline/, /does-sole-treadmill-require-a-subscription/, /good-mile-time-on-a-treadmill/, /how-long-to-walk-on-a-walking-pad/, /how-much-does-a-deerrun-walking-pad-cost/, /how-much-does-a-smart-treadmill-cost/, /how-much-does-a-umay-treadmill-cost/, /how-much-does-a-wellfit-treadmill-cost/, /how-much-electricity-does-a-walking-pad-use/, /how-to-clean-a-walking-pad/, /how-to-ground-a-treadmill/, /how-to-make-a-treadmill-quieter/, /how-to-tell-if-treadmill-motor-is-bad/, /how-to-use-a-walking-pad/, /japanese-interval-walking-on-a-treadmill/, /lifesmart-at1-pro-treadmill/, /lifesmart-tm3000-treadmill/, /lifesmart-tm4000-treadmill/, /livestrong-ls10-0t-treadmill/, /livestrong-treadmill-troubleshooting/, /lost-treadmill-safety-key/, /nausea-after-treadmill/, /nordictrack-t-series-10-treadmill/, /nordictrack-t10-vs-t16/, /numb-feet-on-treadmill/, /old-nordictrack-treadmill-problems/, /old-proform-treadmill-problems/, /positive-treadmill-stress-test/, /proform-carbon-pro-9000-vs-carbon-tls/, /proform-treadmill-stops-after-a-few-minutes/, /scenic-treadmill-routes-without-subscription/, /should-you-run-at-1-percent-incline/, /treadmill-belt-fraying/, /treadmill-drive-belt-replacement-cost/, /treadmill-electric-shock-vs-static/, /treadmill-motor-control-board/, /treadmill-motor-size-for-heavy-people/, /treadmill-pace-chart-with-incline/, /treadmill-speed-chart-km-h/, /treadmill-walking-for-back-pain/, /treadmill-walking-for-high-blood-pressure/, /treadmill-weight-limit-by-brand/, /treadmill-with-plantar-fasciitis/, /walking-on-treadmill-after-eating/, /walking-pad-belt-replacement-cost/, /walking-pad-incline-not-working/, /walking-pad-on-hardwood-floor/, /walking-pad-vs-walking-outside/, /what-does-incline-mean-on-a-treadmill/, /what-is-10-incline-on-a-treadmill/, /what-is-15-incline-on-a-treadmill/, /what-speed-should-i-run-on-a-treadmill/, /what-speed-to-walk-on-a-walking-pad/, /xterra-tr95h-treadmill/, /yesoul-t3s-plus-treadmill/, /yesoul-t5-plus-treadmill/, /best-treadmills-for-tall-walkers/, /how-much-does-a-goplus-treadmill-cost/, /star-trac-treadmill-troubleshooting/, /treadmill-roller-replacement-cost/
 
-**New pages already drawing visitors:** /lifesmart-tm6500-treadmill/ (142), /deerrun-walking-pad-troubleshooting/ (135), /ifit-treadmill-troubleshooting/ (106), /treadmill-gfci-outlet/ (94), /best-rebounders-for-seniors/ (51), /what-incline-should-i-run-on-a-treadmill/ (41), /treadmill-incline-chart/ (37), /proform-incline-not-working/ (35), /bosch-treadmill-motor/ (33), /matrix-treadmill-troubleshooting/ (29), /treadmill-error-codes/ (25), /how-to-reset-a-treadmill/ (23), /best-spring-rebounders/ (20), /sole-f63-vs-f65/ (18), /best-walking-pads-for-jogging/ (16)
+**New pages already drawing visitors:** /deerrun-walking-pad-troubleshooting/ (151), /lifesmart-tm6500-treadmill/ (147), /ifit-treadmill-troubleshooting/ (115), /treadmill-gfci-outlet/ (102), /best-rebounders-for-seniors/ (56), /what-incline-should-i-run-on-a-treadmill/ (41), /bosch-treadmill-motor/ (38), /treadmill-incline-chart/ (37), /proform-incline-not-working/ (35), /matrix-treadmill-troubleshooting/ (29), /how-to-reset-a-treadmill/ (27), /treadmill-error-codes/ (25), /best-spring-rebounders/ (24), /sole-f63-vs-f65/ (18), /best-walking-pads-for-jogging/ (16)
 
-## Bing keywords by theme (2026-12-24)
+## Bing keywords by theme (2026-12-25)
 
 | Theme | Keywords | Impressions | Clicks | CTR |
 |---|---:|---:|---:|---:|
-| other | 136 | 9885 | 110 | 1.1% |
-| brand/model | 80 | 408 | 80 | 19.6% |
-| incline/decline | 39 | 171 | 49 | 28.7% |
-| fix/troubleshoot | 29 | 69 | 28 | 40.6% |
-| walking pad | 20 | 75 | 24 | 32.0% |
-| deals | 19 | 5391 | 18 | 0.3% |
-| cost/price | 10 | 88 | 12 | 13.6% |
-| best roundup | 15 | 37 | 12 | 32.4% |
-| seniors/health | 8 | 22 | 6 | 27.3% |
+| other | 107 | 8926 | 84 | 0.9% |
+| brand/model | 60 | 339 | 61 | 18.0% |
+| incline/decline | 33 | 159 | 43 | 27.0% |
+| walking pad | 16 | 58 | 21 | 36.2% |
+| fix/troubleshoot | 19 | 53 | 21 | 39.6% |
+| best roundup | 11 | 25 | 10 | 40.0% |
+| deals | 12 | 3817 | 8 | 0.2% |
+| cost/price | 9 | 61 | 8 | 13.1% |
+| seniors/health | 5 | 17 | 5 | 29.4% |
 | speed/pace | 2 | 2 | 2 | 100.0% |
 
 ### Page-one keywords with no clicks (CTR fix candidates)
 
-- "black friday premium treadmill with incline deals": 4914 impressions, position 3.9
-- "livestrong treadmill ls10.0t": 4179 impressions, position 3.0
-- "home workout equipment reviews": 2049 impressions, position 4.0
+- "livestrong treadmill ls10.0t": 3593 impressions, position 3.0
+- "black friday premium treadmill with incline deals": 3482 impressions, position 5.1
+- "home workout equipment reviews": 1919 impressions, position 4.0
 - "nordictrack black friday 2026": 246 impressions, position 4.0
 - "livestrong elliptical": 103 impressions, position 4.0
 - "read more about walking machine": 96 impressions, position 3.0
 - "gymproluxe": 79 impressions, position 7.0
-- "best treadmill sale black friday 2026": 31 impressions, position 4.0
-- "horizon t101": 20 impressions, position 6.0
-- "ifit black friday 2026": 16 impressions, position 6.0
-- "can you run on a walking pad": 15 impressions, position 3.0
 - "when was the treadmill invented": 14 impressions, position 2.0
 - "black friday treadmill deals": 13 impressions, position 4.0
 - "best treadmill for seniors at home": 12 impressions, position 5.0
 - "shocking exercise equipment reviews": 12 impressions, position 2.0
+- "nordictrack t 6.5 s treadmill": 10 impressions, position 7.0
+- "horizon t101": 7 impressions, position 6.0
+- "costco treadmill": 7 impressions, position 5.0
+- "can you run on a walking pad": 6 impressions, position 3.0
 
-## Bing clicks by page type (Bing Webmaster API, 2026-11-26 to 2026-12-24)
+## Bing clicks by page type (Bing Webmaster API, 2026-11-27 to 2026-12-25)
 
 | Type | Pages with impressions | Impressions | Clicks | CTR |
 |---|---:|---:|---:|---:|
-| roundup: treadmills & pads | 30 | 3238 | 161 | 5.0% |
-| brand | 25 | 8755 | 101 | 1.2% |
-| model review | 32 | 3773 | 88 | 2.3% |
-| guide/question | 25 | 2519 | 81 | 3.2% |
-| fix | 22 | 2187 | 51 | 2.3% |
-| deals | 7 | 6353 | 34 | 0.5% |
-| compare | 8 | 752 | 25 | 3.3% |
-| maintenance/how-to | 14 | 1274 | 21 | 1.6% |
-| health/fitness question | 9 | 173 | 18 | 10.4% |
-| cost/price | 2 | 593 | 12 | 2.0% |
-| speed/incline explainer | 9 | 1230 | 11 | 0.9% |
-| workouts/training | 16 | 2722 | 6 | 0.2% |
+| roundup: treadmills & pads | 31 | 2642 | 138 | 5.2% |
+| brand | 24 | 7546 | 76 | 1.0% |
+| model review | 29 | 3059 | 71 | 2.3% |
+| guide/question | 15 | 1081 | 69 | 6.4% |
+| fix | 16 | 875 | 37 | 4.2% |
+| deals | 7 | 4315 | 21 | 0.5% |
+| compare | 8 | 396 | 20 | 5.1% |
+| health/fitness question | 7 | 144 | 15 | 10.4% |
+| maintenance/how-to | 8 | 455 | 13 | 2.9% |
+| speed/incline explainer | 8 | 726 | 9 | 1.2% |
+| cost/price | 1 | 357 | 8 | 2.2% |
+| workouts/training | 15 | 2324 | 5 | 0.2% |
 | roundup: home gym & accessories | 4 | 67 | 1 | 1.5% |
 
 **Pages on page one with impressions but no clicks** (fix the title and description first):
 
-- /home-workout-equipment-reviews/: 2209 impressions, position 4.1
+- /home-workout-equipment-reviews/: 2043 impressions, position 4.0
 - /livestrong-ls10-0t-treadmill/: 884 impressions, position 2.0
 - /black-friday-treadmill-deals-under-500/: 630 impressions, position 6.0
-- /treadmill-dimensions-space-requirements/: 326 impressions, position 4.2
-- /treadmill-belt-slipping/: 250 impressions, position 4.0
-- /anti-gravity-treadmill/: 221 impressions, position 5.9
-- /treadmill-weight-capacity-guide/: 202 impressions, position 3.0
-- /bowflex/: 149 impressions, position 6.0
-- /treadmill-warranty-guide/: 114 impressions, position 3.0
-- /treadmill-warm-up-and-cool-down/: 109 impressions, position 2.2
+- /anti-gravity-treadmill/: 136 impressions, position 6.5
+- /bowflex/: 118 impressions, position 6.0
 - /livestrong-elliptical/: 103 impressions, position 4.0
-- /treadmill-calibration/: 102 impressions, position 5.0
-- /can-you-run-on-a-walking-pad/: 99 impressions, position 2.6
-- /peloton-tread/: 99 impressions, position 5.8
-- /treadmill-electricity-usage/: 90 impressions, position 5.1
+- /duke-treadmill-score/: 89 impressions, position 6.6
+- /peloton-tread/: 83 impressions, position 6.0
+- /sole-f85-treadmill/: 70 impressions, position 5.0
+- /best-nordictrack-treadmills/: 62 impressions, position 5.0
+- /best-rebounders/: 58 impressions, position 6.6
+- /landice-treadmills/: 54 impressions, position 5.2
+- /can-you-run-on-a-walking-pad/: 43 impressions, position 2.0
+- /treadmill-dimensions-space-requirements/: 37 impressions, position 5.7
+- /best-horizon-treadmills/: 36 impressions, position 5.4
 
 ## AI search citations by page type (Copilot, 2026-11-21)
 
@@ -228,16 +228,16 @@ Citations are how often Copilot and partner AI answers cite the page. They predi
 | maintenance/how-to | 39 | 23 | 2700 | 69.2 |
 | cost/price | 52 | 5 | 3049 | 58.6 |
 | compare | 38 | 16 | 1772 | 46.6 |
-| guide/question | 79 | 41 | 3104 | 39.3 |
-| speed/incline explainer | 36 | 10 | 1335 | 37.1 |
+| guide/question | 81 | 41 | 3104 | 38.3 |
+| speed/incline explainer | 37 | 10 | 1335 | 36.1 |
 | model review | 77 | 30 | 1963 | 25.5 |
 | fix | 92 | 24 | 2309 | 25.1 |
 | deals | 21 | 4 | 396 | 18.9 |
 | health/fitness question | 19 | 8 | 243 | 12.8 |
-| workouts/training | 56 | 20 | 475 | 8.5 |
-| roundup: treadmills & pads | 173 | 26 | 1383 | 8.0 |
+| workouts/training | 57 | 20 | 475 | 8.3 |
+| roundup: treadmills & pads | 174 | 26 | 1383 | 7.9 |
 | brand | 87 | 14 | 180 | 2.1 |
-| roundup: home gym & accessories | 76 | 2 | 7 | 0.1 |
+| roundup: home gym & accessories | 77 | 2 | 7 | 0.1 |
 
 **Most-cited pages:** /how-much-does-a-treadmill-cost/ (2471), /treadmill-belt-lubrication/ (971), /treadmill-incline-percent-vs-degrees/ (749), /treadmill-pace-and-speed-chart/ (634), /proform-treadmill-troubleshooting/ (587), /treadmill-financing/ (567), /treadmill-belt-size-guide/ (427), /treadmill-dimensions-space-requirements/ (397), /treadmill-electricity-usage/ (378), /best-treadmill-brands/ (352), /treadmill-black-friday-deals/ (330), /how-long-do-treadmills-last/ (325), /smart-treadmill-vs-regular/ (311), /history-of-the-treadmill/ (274), /treadmill-horsepower-guide/ (274)
 
@@ -495,3 +495,9 @@ Top queries Copilot answered with this site:
 - vercel-top-pages/2026-12-24_7d_bing_cb2afe.csv (vercel-top-pages, 2026-12-17→2026-12-24, source: bing)
 - vercel-top-pages/2026-12-24_7d_duckduckgo_19f883.csv (vercel-top-pages, 2026-12-17→2026-12-24, source: duckduckgo)
 - vercel-top-pages/2026-12-24_7d_search-all_c1ed35.csv (vercel-top-pages, 2026-12-17→2026-12-24, source: search-all)
+- bing-keywords/2026-12-25_bing-api_87d4cd.csv (bing-keywords, 2026-11-27→2026-12-25, source: bing)
+- bing-overview/2026-12-25_bing-api_c5b7e2.csv (bing-overview, 2026-12-25, source: bing)
+- bing-pages/2026-12-25_bing-api_eea448.csv (bing-pages, 2026-11-27→2026-12-25, source: bing)
+- vercel-top-pages/2026-12-25_7d_bing_71a38f.csv (vercel-top-pages, 2026-12-18→2026-12-25, source: bing)
+- vercel-top-pages/2026-12-25_7d_duckduckgo_06738e.csv (vercel-top-pages, 2026-12-18→2026-12-25, source: duckduckgo)
+- vercel-top-pages/2026-12-25_7d_search-all_bc2592.csv (vercel-top-pages, 2026-12-18→2026-12-25, source: search-all)
