@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-14',
-  modified: '2026-12-20',
+  modified: '2026-12-26',
   socialProof: '1.1k',
   h1: ['Best Auto Incline', 'Walking Pads'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             footprint. Every price below is the one Amazon showed on Monday 14 December 2026.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down.</p>
+           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down. If you are shopping by height, stride and room rather than by label, our guide to the <a href="/best-incline-treadmills-for-women/" class="text-[#0F62FE] font-medium">best incline treadmills for women</a> sorts five 12–18% incline machines from $399.99 by belt length, step-up height and folded size. If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

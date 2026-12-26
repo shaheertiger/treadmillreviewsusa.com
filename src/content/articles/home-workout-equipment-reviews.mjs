@@ -1,15 +1,15 @@
 export default {
   slug: 'home-workout-equipment-reviews',
-  title: 'Home Workout Equipment Reviews 2026: 7 Category Winners From $349',
+  title: 'Home Workout Equipment Reviews (2026): Best Pick in 7 Categories',
   description:
-    'Home workout equipment reviews with one winner per category: Sole F63 treadmill ($1,099), Schwinn IC4 bike ($799), a $349 REP bench and 4 more, plus each catch.',
+    'Home workout equipment reviews, 7 categories, 1 pick each: the Sole F63 treadmill ($1,099), Schwinn IC4 bike ($799), a $349 REP bench and 4 more, with catches.',
   crumbLabel: 'Home Workout Equipment Reviews',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
   updatedLong: 'December 17, 2026',
   published: '2026-10-16',
-  modified: '2026-12-17',
+  modified: '2026-12-26',
   socialProof: '2.4k',
   h1: ['Home Workout Equipment Reviews:', 'The Best in Each Category'],
   standfirst:

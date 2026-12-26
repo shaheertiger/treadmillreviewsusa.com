@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-11-27',
-  modified: '2026-12-23',
+  modified: '2026-12-26',
   socialProof: '1.0k',
   h1: ['WalkingPad', 'Troubleshooting'],
   standfirst:
@@ -68,7 +68,7 @@ export default {
       html: `          <p>
             WalkingPad’s troubleshooting article starts with power, and gives a short table for a black screen. Work
             through it in order:
-           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing. For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>.</p>
+           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing. For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>. If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">What you see</th><th class="${th}">Likely cause (WalkingPad)</th><th class="${th}">What to do</th></tr></thead>
             <tbody>

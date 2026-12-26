@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-09',
-  modified: '2026-12-14',
+  modified: '2026-12-26',
   socialProof: '2.1k',
   h1: ['Are Walking Pads', 'Worth It?'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
             expectation that it is a walking machine rather than a fitness machine. Three things
             push it the other way: wanting to run, wanting incline, and needing the purchase itself
             to provide the motivation.
-          </p>
+           If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices.</p>
           <p>
             If you are not yet sure what a walking pad is or how it differs from a conventional
             treadmill, our explainer on

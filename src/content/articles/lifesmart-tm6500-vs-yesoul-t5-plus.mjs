@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-20',
-  modified: '2026-12-21',
+  modified: '2026-12-26',
   h1: ['LifeSmart TM6500', 'vs Yesoul T5 Plus'],
   standfirst:
     'Two big-screen folding treadmills on a 20 by 60-inch deck, built for different jobs. The LifeSmart TM6500 is the runner’s machine: 14 mph, -3% to 15% incline, a 22-inch pivoting touchscreen and a deck that folds itself, sold only through Costco with a one-year warranty. The Yesoul T5 Plus is the walker’s machine: 30% incline, 350 lb, a 21.5-inch swivel screen fed by your phone, and five years on the frame, for $1,399.99 at Yesoul on 20 December 2026.',
@@ -171,7 +171,7 @@ export default {
             our TM6500 review recorded them. T5 Plus figures are from Yesoul&rsquo;s product page on 20 December 2026 unless
             marked &ldquo;7 Dec&rdquo;, which means Yesoul&rsquo;s spec sheet, policy pages or manual as our T5 Plus review
             recorded them on 7 December 2026.
-           If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus.</p>
+           If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus. If you also want downhill work, our <a href="/yesoul-t5-ultra-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Ultra treadmill</a> review covers the only T5 with a −3% decline and a built-in fan, $200 more than the T5 Max.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LifeSmart TM6500</th><th class="${th}">Yesoul T5 Plus</th><th class="${th}">Edge</th></tr></thead>
             <tbody>

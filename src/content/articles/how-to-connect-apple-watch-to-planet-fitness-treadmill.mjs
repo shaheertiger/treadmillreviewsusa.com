@@ -10,9 +10,9 @@ export default {
   kicker: 'How-To',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-11-21',
-  modified: '2026-12-17',
+  modified: '2026-12-26',
   socialProof: '1.1k',
   h1: ['How to Connect Apple Watch', 'to a Planet Fitness Treadmill'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
       html: `          <p>
             There is no single answer, and that is the root of most confusion about Apple Watch at
             Planet Fitness.
-          </p>
+           If you want trainer-led classes rather than tap pairing, our guide to <a href="/apple-fitness-plus-on-a-treadmill/" class="text-[#0F62FE] font-medium">using Apple Fitness+ on a treadmill</a> shows which screen to use, what the watch adds and what it costs.</p>
           <p>
             Planet Fitness describes the equipment in its clubs as "Planet Fitness-branded" cardio
             and strength equipment. Its annual reports say franchisees are required to buy their

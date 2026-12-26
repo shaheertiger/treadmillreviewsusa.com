@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-13',
-  modified: '2026-12-25',
+  modified: '2026-12-26',
   socialProof: '1.6k',
   h1: ['How Long Do', 'Walking Pads Last?'],
   standfirst:
@@ -56,7 +56,7 @@ export default {
             <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">walking pads with incline we would shortlist</a>
             were picked partly on warranty terms and on how consistently their makers describe
             them, which is a reasonable proxy for a seller you can rely on later.
-           If you want a plan rather than a single speed, our <a href="/walking-pad-workouts/" class="text-[#0F62FE] font-medium">walking pad workouts</a> guide sets out six sessions that fit a 0.6 to 4 mph pad, from a steady desk walk to a 10-minute post-meal walk.</p>`,
+           If you want a plan rather than a single speed, our <a href="/walking-pad-workouts/" class="text-[#0F62FE] font-medium">walking pad workouts</a> guide sets out six sessions that fit a 0.6 to 4 mph pad, from a steady desk walk to a 10-minute post-meal walk. If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices.</p>`,
     },
     {
       id: 'lifespan-by-use',

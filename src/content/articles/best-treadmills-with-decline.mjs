@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-13',
-  modified: '2026-12-25',
+  modified: '2026-12-26',
   socialProof: '1.6k',
   h1: ['Best Treadmills With Decline', 'Machines That Really Go Downhill'],
   standfirst:
@@ -198,7 +198,7 @@ export default {
             We have not tested these treadmills. The list is built from manufacturers' published
             specifications and warranty terms, retailer listings and independent review coverage,
             all checked on 13 October 2026.
-           Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%.</p>
+           Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%. If you also want downhill work, our <a href="/yesoul-t5-ultra-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Ultra treadmill</a> review covers the only T5 with a −3% decline and a built-in fan, $200 more than the T5 Max.</p>
           <p>
             The first filter was strict: a machine qualified only if its manufacturer's own product
             or specification page lists a negative grade. Reviews and retailer pages sometimes

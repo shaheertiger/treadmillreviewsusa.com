@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Rowing Machines',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-26',
   socialProof: '1.8k',
   h1: ['Best Rowing Machines', 'for Home: Air, Water and Magnetic'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             Each card gives the figures we could confirm from two sources, the price range we saw, and
             who the rower suits. Read the resistance type and the storage line first; they decide more
             about living with a rower than any monitor feature.
-          </p>
+           NordicTrack rowers work the same way: our guide to <a href="/can-you-use-nordictrack-rower-without-ifit/" class="text-[#0F62FE] font-medium">whether a NordicTrack rowing machine can be used without a subscription</a> walks through manual mode on the RW200, RW500, RW600, RW700 and RW900.</p>
           <p>
             The cards run from the best all-rounder to the smallest and cheapest. Where a maker and an
             independent source disagreed on a number, the card leaves it out and the description says

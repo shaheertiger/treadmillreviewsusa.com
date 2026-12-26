@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-21',
-  modified: '2026-12-21',
+  modified: '2026-12-26',
   h1: ['Yesoul T5 Max', 'Treadmill Review'],
   standfirst:
     'The T5 Max is the middle of Yesoul’s three full-size T5 treadmills: the same 20 by 60-inch deck, 30% incline and 12.4 mph as the T5 Plus, with a 21.5-inch touchscreen that runs streaming apps itself and a camera with a privacy shutter. Here is what Yesoul’s own pages say on 21 December 2026, what it costs, which reviews and “tests” of it actually exist, and how it compares with the Plus and the Ultra.',
@@ -121,7 +121,7 @@ export default {
             From Yesoul&rsquo;s T5 Max specification page and product page, both read on 21 December 2026. The specification
             page gives the peak motor rating only; the continuous figure comes from the FAQ on the product page, which says the
             T5 is rated for 2.0 HP continuous and 4.5 HP peak.
-          </p>
+           If you also want downhill work, our <a href="/yesoul-t5-ultra-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Ultra treadmill</a> review covers the only T5 with a −3% decline and a built-in fan, $200 more than the T5 Max.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification (Yesoul, 21 Dec 2026)</th><th class="${th}">Yesoul T5 Max</th></tr></thead>
             <tbody>

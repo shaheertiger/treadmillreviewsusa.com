@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-14',
-  modified: '2026-12-19',
+  modified: '2026-12-26',
   socialProof: '1.7k',
   h1: ['Best Walking Pad for Tall People', 'Six Long-Belt Picks'],
   standfirst:
@@ -79,7 +79,7 @@ export default {
             this page stay within what those sources support.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-          </p>
+           If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices.</p>
           <p>
             We started from one hard filter: a belt or walking area of at least 47 inches, stated by
             the brand and confirmed elsewhere. Several pads sold as suitable for tall people did not

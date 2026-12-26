@@ -143,6 +143,24 @@ Format: `slug` — Title — hub → group — Amazon search to start from
 - [x] 2026-12-15 · `best-dog-treadmills-for-medium-dogs` — Best Dog Treadmills for Medium Dogs (2026): 30 to 60 lb Picks — /best/ → pets group — "dog treadmill for medium dogs" (sibling of /best-dog-treadmills-for-large-dogs/ and /best-dog-treadmills-for-small-dogs/; dog cluster earns: /underwater-treadmill-for-dogs/ 6 search visitors (7 days), Bing "long dog treadmill us" 5/2; Amazon: HotFeed slat mill for medium dogs $500, CIIHI small/medium $220, Lifepro PawRunner small/medium $320, GYMAX small/medium $190, 4-in-1 small/medium $220, PawArmor curved $650; pick on belt length vs dog length; lower priority)
 - [x] `best-treadmills-for-arthritis` — Best Treadmills for Arthritis (2026): Low Step-Up, Long Rails, Gentle Incline — /best/ → use-case group — "treadmill for arthritis low step up" (Bing "inclune or flat rreadmill for arthritic hip" 1 in best-incline-treadmills; link /treadmill-walking-with-arthritis/; Amazon: Sunny extended safety handrails low deck $800, CIIHI senior long rails $320, Lastforever extra-long handrails $300-$380, Senior Fitness treadmill low step-up 0.3-4 MPH $399, Redliro long handrails $285; lower priority: /best-treadmills-for-bad-knees/ and /best-treadmills-for-seniors/ (Full Rails, Slow Starts) sit next to it, so skip if the picks come out the same as either)
 
+### Added 2026-12-26 (refill at 9 open: treadmill/pad roundups still win on DuckDuckGo (1.89x) and Bing (2x); slugs carry "treadmill" or "walking-pad" so perf-report types them; each checked unused today against src/content/articles and src/pages (near-duplicates of existing pages dropped: handle+incline pads, tall runners, screens, long warranty, incline under $1,000, manual incline, fans); writer must find 5+ real Amazon/maker listings or stop)
+
+- [ ] `best-walking-pads-under-150` — Best Walking Pads Under $150 (2026): Cheapest Pads Worth Buying — /best/ → walking pad group — parent /best-cheap-walking-pads/
+- [ ] `best-incline-walking-pads-under-300` — Best Incline Walking Pads Under $300 (2026) — /best/ → walking pad group — parent /best-walking-pads-with-incline/ (FROZEN, link only)
+- [ ] `best-folding-treadmills-under-500` — Best Folding Treadmills Under $500 (2026) — /best/ → folding group — parent /best-treadmills-under-500/
+- [ ] `best-commercial-walking-pads` — Best Commercial-Grade Walking Pads (2026): Office and Heavy Use — /best/ → walking pad group — parent /best-walking-pads/
+- [ ] `best-low-step-up-walking-pads` — Best Low Step-Up Walking Pads (2026): Lowest Decks Measured by Makers — /best/ → walking pad group — parent /best-walking-pads/; link /best-treadmills-for-arthritis/
+- [ ] `best-walking-pads-with-cooling-fan` — Best Walking Pads With a Fan (2026) — /best/ → walking pad group — parent /best-walking-pads/ (check /best-treadmills-with-fan/ is treadmills only)
+- [ ] `best-treadmills-with-15-percent-incline` — Best Treadmills With 15% Incline (2026) — /best/ → features group — parent /best-incline-treadmills/ (FROZEN, link only)
+- [ ] `best-treadmills-with-22-inch-belt` — Best Treadmills With a 22-Inch Belt (2026): Wide Decks Priced — /best/ → features group — parent /treadmill-belt-size-guide/ (FROZEN, link only)
+- [ ] `best-treadmills-with-decline-under-1000` — Best Treadmills With Decline Under $1,000 (2026) — /best/ → features group — parent /best-treadmills-with-decline/
+- [ ] `best-treadmills-with-heart-rate-control` — Best Treadmills With Heart Rate Control Programs (2026) — /best/ → features group — parent /best-treadmills-with-heart-rate-monitor/
+- [ ] `best-treadmills-with-touchscreen-under-1000` — Best Treadmills With a Touchscreen Under $1,000 (2026) — /best/ → features group — parent /best-treadmills-with-screens/
+- [ ] `best-treadmills-with-wifi` — Best Treadmills With Wi-Fi (2026): Built-In Apps and Updates — /best/ → features group — parent /best-treadmill-workout-apps/
+- [ ] `best-treadmills-for-350-lbs` — Best Treadmills for 350 lb Users (2026) — /best/ → use-case group — parent /best-treadmills-for-heavy-people/
+- [ ] `best-treadmills-for-physical-therapy` — Best Treadmills for Physical Therapy and Rehab at Home (2026) — /best/ → use-case group — parent /best-treadmills-for-seniors/; health lines only from fetched sources
+- [ ] `best-treadmills-for-hotels` — Best Treadmills for Hotels and Condo Gyms (2026) — /best/ → commercial group — parent /commercial-treadmills/
+
 ## Parked: accessories (no click evidence in the Nov 13-20 keyword report; do not write unless a future export shows accessory pages winning)
 
 - [ ] `best-insoles-for-plantar-fasciitis-walking` — Best Insoles for Plantar Fasciitis Walking (2026): 6 Picks — /home-gym/ accessories group — "plantar fasciitis insoles"
@@ -150,5 +168,5 @@ Format: `slug` — Title — hub → group — Amazon search to start from
 - [ ] `best-ankle-weights-for-walking` — Best Ankle Weights for Walking (2026): 6 Picks, 1 to 5 lb — /home-gym/ accessories group — "ankle weights"
 - [ ] `best-compression-socks-for-walking` — Best Compression Socks for Walking (2026): 6 Picks — /home-gym/ accessories group — "compression socks walking"
 - [ ] `best-pedometers-for-walking` — Best Pedometers for Walking (2026): Clip-On and Wrist Picks — /home-gym/ accessories group — "pedometer"
-- [ ] `best-treadmills-for-women` — Best Treadmills for Women (2026): 6 Picks by Height and Space — /best/ → use-case group — "treadmill for home"
+- [x] `best-treadmills-for-women` — Best Treadmills for Women (2026): 6 Picks by Height and Space — /best/ → use-case group — "treadmill for home"
 - [ ] `best-mini-steppers` — Best Mini Steppers (2026): 6 Under-Desk and Twist Steppers — /home-gym/ cardio group — "mini stepper" (check /stepper-buying-guide/ does not already target "best stepper")

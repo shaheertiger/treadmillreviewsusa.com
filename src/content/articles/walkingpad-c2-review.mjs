@@ -11,9 +11,9 @@ export default {
   crumbLabel: 'WalkingPad C2',
   kicker: 'Product Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-01',
-  modified: '2026-12-07',
+  modified: '2026-12-26',
   socialProof: '1.9k',
   h1: ['WalkingPad C2', 'Review: The Narrowest Fold, the Lowest Limit'],
   standfirst:
@@ -103,7 +103,7 @@ export default {
             cheaper sibling with a longer belt, and our
             <a href="/walkingpad-a1-pro-review/" class="text-[#0F62FE] font-medium">WalkingPad A1 Pro review</a>
             covers the 300 lb version of the same idea.
-          </p>`,
+           If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices.</p>`,
     },
     {
       id: 'specifications',

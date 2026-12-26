@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-25',
-  modified: '2026-12-25',
+  modified: '2026-12-26',
   socialProof: '1.1k',
   h1: ['Can You Use an Echelon Treadmill', 'Without a Membership?'],
   standfirst:
@@ -86,7 +86,7 @@ export default {
             The answer differs by model, mainly because some have a standalone LED console and some put
             all of their numbers on a touchscreen that runs Echelon’s app. The table gives what Echelon’s
             own pages and manuals say, and where Echelon is silent, the table says so.
-          </p>
+           NordicTrack rowers work the same way: our guide to <a href="/can-you-use-nordictrack-rower-without-ifit/" class="text-[#0F62FE] font-medium">whether a NordicTrack rowing machine can be used without a subscription</a> walks through manual mode on the RW200, RW500, RW600, RW700 and RW900.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

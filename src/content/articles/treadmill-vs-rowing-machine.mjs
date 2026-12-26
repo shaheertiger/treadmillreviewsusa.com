@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill vs Rowing Machine',
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-06',
-  modified: '2026-11-30',
+  modified: '2026-12-26',
   socialProof: '1.5k',
   h1: ['Treadmill vs', 'Rowing Machine'],
   standfirst:
@@ -45,7 +45,7 @@ export default {
             use every day, offers incline as a way to work hard without speed, and suits a wider range of
             ages and abilities. Its costs are impact when running, more floor space including a safety
             zone, footfall noise for neighbours below, and more maintenance.
-          </p>`,
+           NordicTrack rowers work the same way: our guide to <a href="/can-you-use-nordictrack-rower-without-ifit/" class="text-[#0F62FE] font-medium">whether a NordicTrack rowing machine can be used without a subscription</a> walks through manual mode on the RW200, RW500, RW600, RW700 and RW900.</p>`,
     },
     {
       id: 'full-body',

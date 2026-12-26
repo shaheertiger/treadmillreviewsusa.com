@@ -9,9 +9,9 @@ export default {
   crumbLabel: 'WalkingPad Z1',
   kicker: 'Product Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-20',
-  modified: '2026-12-07',
+  modified: '2026-12-26',
   socialProof: '1.9k',
   h1: ['WalkingPad Z1', 'Review: Folds in Half, Walks Only'],
   standfirst:
@@ -94,7 +94,7 @@ export default {
             a walking area you can make harder, look at the
             <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium">other walking pads we cover</a>
             instead.
-          </p>`,
+           If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices.</p>`,
     },
     {
       id: 'specifications',

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2026-12-26',
   socialProof: '1.1k',
   h1: ['Best Treadmills for Short People', 'Low Step-Up, Easy Reach'],
   standfirst:
@@ -81,7 +81,7 @@ export default {
           <p>
             We do not print Amazon <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium" data-autolink>star ratings</a> or review counts. They change daily, and they say nothing
             about how a treadmill fits a shorter user, which is the question this page answers.
-          </p>`,
+           If you are shopping by height, stride and room rather than by label, our guide to the <a href="/best-incline-treadmills-for-women/" class="text-[#0F62FE] font-medium">best incline treadmills for women</a> sorts five 12–18% incline machines from $399.99 by belt length, step-up height and folded size.</p>`,
     },
     {
       id: 'picks',

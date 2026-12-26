@@ -18,9 +18,9 @@ export default {
   crumbLabel: 'WalkingPad A1 Pro Review',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-11-05',
-  modified: '2026-12-01',
+  modified: '2026-12-26',
   socialProof: '1.2k',
   h1: ['WalkingPad A1 Pro', 'Under-Desk Treadmill Review'],
   standfirst:
@@ -137,7 +137,7 @@ export default {
             2026 offered only the 300 lb one. Second, WalkingPad’s own range has filled in underneath it:
             the Z1 folds the same way for $299, and the C2 for $399. The A1 Pro’s case against them is its
             higher weight limit and its slightly wider deck.
-          </p>
+           If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices.</p>
           <p>
             We have not tested the A1 Pro. What follows is what WalkingPad’s figures, an independent
             long-term review, a spec tracker and retailer listings show, with the places they disagree

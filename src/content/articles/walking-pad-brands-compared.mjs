@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-22',
-  modified: '2026-12-22',
+  modified: '2026-12-26',
   h1: ['Walking Pad Brands Compared:', 'UREVO, WalkingPad, DeerRun and 8 More'],
   standfirst:
     'Pick the brand by the job. UREVO for a cheap flat desk pad with a real support line, WalkingPad if you want a pad that folds in half, Trisomy, Toputure or Rhythm Fun for incline on a budget, and WELLFIT, Cardirun or MERACH if you weigh more than 300 lb. Here is how 11 brands compare on Amazon prices, speed, incline, weight limit and warranty as of 22 December 2026.',
@@ -81,7 +81,7 @@ export default {
             Speed, incline and capacity are the highest figures stated across those listings. A brand's
             cheapest pad is almost never the one with its top speed or its biggest weight limit, so read the
             brand sections further down before you assume a $110 pad does everything in its row.
-          </p>
+           If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

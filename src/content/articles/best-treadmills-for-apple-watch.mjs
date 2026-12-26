@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-15',
-  modified: '2026-12-17',
+  modified: '2026-12-26',
   socialProof: '1.9k',
   h1: ['Best Treadmills', 'for Apple Watch'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             close relatives, so the 7.0 AT is the nearest Amazon equivalent of the T6. If none of these suits your space or budget, you are not locked out of using an
             Apple Watch on a treadmill; you are choosing a slightly less automatic way to do it.
            For how the tap actually works, exactly which numbers move between the machine and your wrist, and why a session sometimes fails to save, see our explainer on <a href="/what-is-apple-gymkit/">what Apple GymKit is</a>.
-          </p>
+           If you want trainer-led classes rather than tap pairing, our guide to <a href="/apple-fitness-plus-on-a-treadmill/" class="text-[#0F62FE] font-medium">using Apple Fitness+ on a treadmill</a> shows which screen to use, what the watch adds and what it costs.</p>
           <p>
             Each card's specification line carries only the figures the manufacturer and an
             independent source agreed on. Where they did not, the description says so.

@@ -622,6 +622,13 @@ export const SECTIONS: Section[] = [
             url: '/best-incline-treadmills/',
           },
           {
+            title: 'Best Incline Treadmills for Women (2026): 5 Picks With Prices',
+            description:
+              'The Horizon T202 ($799.99, 12% incline, 7 1/4 in. step-on) leads five incline treadmills from $399.99, sorted by height, space and budget on 26 Dec 2026.',
+            badge: 'Roundup',
+            url: '/best-incline-treadmills-for-women/',
+          },
+          {
             title: 'Best Incline Treadmills for Seniors (2026): 6 Picks From 0.3 mph',
             description:
               'The Horizon T202 is the best incline treadmill for seniors: 0.5 mph start, 7 1/4 in. step-on, 12% incline, 325 lb, $799.99 on 19 Dec 2026. Six picks.',
@@ -2440,6 +2447,13 @@ export const SECTIONS: Section[] = [
             url: '/merach-treadmills/',
           },
           {
+            title: 'Merach vs KingSmith Walking Pad Treadmill (2026): 5 Pads Compared',
+            description:
+              'Merach vs KingSmith: Merach pads add 12% or 12-level incline and 400 lb max from $269.99; WalkingPads fold in half and lift 220 to 300 lb from $299.',
+            badge: 'Review',
+            url: '/merach-vs-kingsmith-walking-pad/',
+          },
+          {
             title: 'LONTEK Walking Pads',
             description:
               'Which LONTEK is 15% and which is 32%, set by hand, plus the 1-year warranty and the seller.',
@@ -2555,6 +2569,13 @@ export const SECTIONS: Section[] = [
       {
         name: 'NordicTrack',
         pages: [
+          {
+            title: 'Yesoul T5 Ultra Treadmill Review (2026): $1,799.99, -3% Decline',
+            description:
+              'The Yesoul T5 Ultra is $1,799.99 at Yesoul (26 Dec 2026): the T5 Max plus a -3% decline and a built-in fan, for $200 more. Not sold on Amazon.',
+            badge: 'Review',
+            url: '/yesoul-t5-ultra-treadmill/',
+          },
           {
             title: 'Yesoul T5 Max Treadmill Review (2026): $1,599.99, 30% Incline',
             description:
@@ -3451,6 +3472,27 @@ export const SECTIONS: Section[] = [
       {
         name: 'Start here',
         pages: [
+          {
+            title: 'Apple Fitness+ on a Treadmill: How to Use It on Any Machine',
+            description:
+              'Apple Fitness+ works on any treadmill: play a Treadmill Run on iPhone, iPad, Apple TV or an AirPlay TV for $9.99 a month. An Apple Watch is optional.',
+            badge: 'Guide',
+            url: '/apple-fitness-plus-on-a-treadmill/',
+          },
+          {
+            title: 'Can You Use NordicTrack T Series Without iFIT? Model by Model',
+            description:
+              'Yes. All 6 T Series models on Amazon run in manual mode with no iFIT plan, and the T Series 5 boots straight into it. Touchscreen setup asks for a free account.',
+            badge: 'Guide',
+            url: '/can-you-use-nordictrack-t-series-without-ifit/',
+          },
+          {
+            title: 'Can a NordicTrack Rowing Machine Be Used Without a Subscription?',
+            description:
+              'Yes. All 5 NordicTrack rower manuals we read have a manual mode needing no membership: you row and set the resistance. iFIT Pro ($39/mo) adds classes.',
+            badge: 'Guide',
+            url: '/can-you-use-nordictrack-rower-without-ifit/',
+          },
           {
             title: 'Can You Use an Echelon Treadmill Without a Membership?',
             description:

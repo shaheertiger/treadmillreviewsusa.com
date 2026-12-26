@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-13',
-  modified: '2026-12-25',
+  modified: '2026-12-26',
   socialProof: '1.8k',
   h1: ['What Is Treadmill Decline', 'Actually Good For?'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
             setting most likely to aggravate knees that are already sore. Third, most people do not
             need it. If you walk or run on the flat for general fitness, incline is the more useful
             direction.
-           Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%.</p>`,
+           Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%. If you also want downhill work, our <a href="/yesoul-t5-ultra-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Ultra treadmill</a> review covers the only T5 with a −3% decline and a built-in fan, $200 more than the T5 Max.</p>`,
     },
     {
       id: 'what-it-changes',

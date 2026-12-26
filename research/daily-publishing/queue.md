@@ -146,6 +146,24 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 
 - [ ] `lifesmart-60ts-proflex-treadmill` — LifeSmart 60TS ProFlex Treadmill: Specs, Price, Who It Suits — /reviews/ — parent /lifesmart-treadmills/ (FROZEN, link up only) (Bing "lifesmart 60ts proflex treadmill" 9 imp + "reviews" 5, "proflex" 5; skipped 8 Dec: no Amazon listing, LifeSmart site unreachable, Costco 429; write only once a maker page, manual or retailer listing with specs can be fetched)
 
+### Added 2026-12-26 (refill at 2 open: troubleshooting and NordicTrack/iFIT question pages win on Bing (top page /can-you-use-nordictrack-without-ifit/ 59/7d); cost pages still earn Bing clicks ("how much does a treadmill cost" 10 clicks/28d); each slug checked unused today against src/content/articles, src/pages and this file; writer must confirm sources (manuals on manualslib, maker or Amazon prices) or stop)
+
+- [ ] `nordictrack-treadmill-error-codes` — NordicTrack Treadmill Error Codes: What Each Means, From the Manuals — /problems/ — parent /nordictrack-treadmill-troubleshooting/; only codes printed in fetched manuals
+- [ ] `proform-treadmill-error-codes` — ProForm Treadmill Error Codes: Meanings and Fixes by Model — /problems/ — parent /proform-treadmill-troubleshooting/ (FROZEN, link only)
+- [ ] `sole-treadmill-error-codes` — Sole Treadmill Error Codes: LS, E1, E5 and More, From Sole's Manuals — /problems/ — parent /sole-treadmill-troubleshooting/
+- [ ] `horizon-treadmill-error-codes` — Horizon Treadmill Error Codes: E-1, E-2, E-b and Others by Model — /problems/ — parent /horizon-treadmill-troubleshooting/; link /horizon-treadmill-belt-not-moving/
+- [ ] `lifesmart-treadmill-error-codes` — LifeSmart Treadmill Error Codes: What the Display Is Telling You — /problems/ — parent /lifesmart-treadmills/ (FROZEN, link only)
+- [ ] `spirit-treadmill-troubleshooting` — Spirit Treadmill Troubleshooting: Won't Start, Belt, Incline, Console — /problems/ — parent /spirit-treadmills/
+- [ ] `landice-treadmill-troubleshooting` — Landice Treadmill Troubleshooting: Belt, Motor and Console Fixes — /problems/ — parent /landice-treadmills/
+- [ ] `technogym-treadmill-troubleshooting` — Technogym Treadmill Troubleshooting: Errors, Belt and Display — /problems/ — parent /technogym-treadmills/
+- [ ] `woodway-treadmill-troubleshooting` — Woodway Treadmill Troubleshooting: Curve and Slat-Belt Models — /problems/ — parent /woodway-treadmills/
+- [ ] `true-treadmill-troubleshooting` — True Treadmill Troubleshooting: Errors, Belt and Incline — /problems/ — parent /true-fitness-treadmills/
+- [ ] `how-much-does-a-yesoul-treadmill-cost` — How Much Does a Yesoul Treadmill Cost? T3S to T5 Ultra Prices — /cost/ — parent /yesoul-treadmills/ (FROZEN, link only); prices from yesoulfitness.com and Amazon, dated
+- [ ] `how-much-does-a-star-trac-treadmill-cost` — How Much Does a Star Trac Treadmill Cost? New and Used Prices — /cost/ — parent /star-trac-treadmills/
+- [ ] `how-much-does-a-weslo-treadmill-cost` — How Much Does a Weslo Treadmill Cost? Cadence Prices Checked — /cost/ — parent /weslo-treadmill-troubleshooting/
+- [ ] `how-much-does-a-sperax-walking-pad-cost` — How Much Does a Sperax Walking Pad Cost? Every Model Priced — /cost/ — parent /sperax-walking-pad-recall/; Amazon prices dated
+- [ ] `how-much-does-a-walkingpad-cost` — How Much Does a WalkingPad Cost? Z1, C2, A1 Pro and R2 Prices — /cost/ — parent /kingsmith-walkingpad/
+
 ## Parked: do not write unless a future export shows this type winning
 
 Health, walking pad how-to, running plans, weight loss and home ownership questions drew almost no clicks
