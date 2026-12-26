@@ -24,7 +24,7 @@ The daily run writes these six. Each engine's picks come from the page types tha
 
 - **PICK** `apple-fitness-plus-on-a-treadmill` → parent /best-treadmills-for-apple-watch/ (7 DDG) — "treadmill for apple fitness and nike run" (1 click), "how do i put apple fitness on my nordictrack ... without paying for a membership" (1 click)
 - **PICK** `yesoul-t5-ultra-treadmill` → parent /yesoul-treadmills/ (frozen; 9 DDG) — "yesoul t5 ultra treadmill" (1 click)
-- **PICK** `doaho-treadmills` → parent /best-incline-treadmills/ (frozen; 9 DDG) — "doaho tredmaills inclines for women prices" (9 impressions)
+- **PICK** `best-incline-treadmills-for-women` → parent /best-incline-treadmills/ (frozen; 9 DDG) — "doaho tredmaills inclines for women prices" (9 impressions; Doaho makes no treadmills, so the page answers the real need) + roundup-queue `best-treadmills-for-women`
 
 **Skipped (already answered):** Bowflex T6 motor (/bowflex-t6-treadmill/), RhythmFun vs CardiRun, Precor price, juddering (/treadmill-belt-jerking/), after-Christmas sales (/christmas-treadmill-deals/, /best-time-of-year-to-buy-a-treadmill/), Stryd calibration (/best-foot-pods-for-garmin/), garage use (/treadmill-in-garage/), Bruce protocol, history of the treadmill; non-treadmill queries (Max Trainer, Smith machine).
 
