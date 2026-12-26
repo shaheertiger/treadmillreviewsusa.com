@@ -13,7 +13,7 @@ const PRODUCTS = [
     brand: "Yesoul",
     category: "The Reviewed Model: Incline, Decline and a Fan (Yesoul Store Only)",
     badge: "Reviewed Here",
-    amazonUrl: "https://www.amazon.com/s?k=Yesoul%20T5%20Ultra+Treadmill&tag=sktiger-20",
+    amazonUrl: null,
     amazonLabel: "Check Price on Amazon",
     image: null,
     reviewUrl: null,
@@ -264,7 +264,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
     ],
   }}
   jsonLd={schema}
-  stickyCta={{ text: "Reviewed Here: Yesoul T5 Ultra", link: PRODUCTS[0].amazonUrl }}
+  stickyCta={{ text: "Reviewed Here: Yesoul T5 Ultra", link: "#yesoul-t5-ultra" }}
 >
   <article class="ed-article" data-template="editorial">
     <div class="ed-col">
@@ -320,7 +320,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <ul>
             <li>
               <span class="tp-label"><span class="tp-award">Reviewed Here:</span> <a href="#yesoul-t5-ultra">Yesoul T5 Ultra</a></span>
-              <a href={PRODUCTS[0].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+              
             </li>
             <li>
               <span class="tp-label"><span class="tp-award">Amazon Alternative:</span> <a href="#nordictrack-commercial-1750">NordicTrack Commercial 1750</a></span>
