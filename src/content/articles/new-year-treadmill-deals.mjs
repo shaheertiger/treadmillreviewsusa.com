@@ -4,22 +4,22 @@ const a = 'text-[#0F62FE] font-medium';
 
 export default {
   slug: 'new-year-treadmill-deals',
-  title: 'New Year Treadmill Deals (2027): Prices to Beat in January',
+  title: 'New Year Treadmill Deals (2027): 26 Dec Prices vs Black Friday',
   description:
-    'A New Year treadmill deal must beat these: on 30 Nov the WalkingPad Z1 was $265.04 and the Sole F63 $1,099.99. January targets for 8 models, dated.',
+    'On 26 Dec, 4 of 8 New Year treadmill deals were at or below their Black Friday lows: Horizon 7.0 AT $934, Sole F63 $1,099.99 and NordicTrack 1750 $1,799.',
   crumbLabel: 'New Year Treadmill Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'New Year 2027',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-11-30',
-  modified: '2026-11-30',
+  modified: '2026-12-26',
   socialProof: '1.1k',
   h1: ['New Year', 'Treadmill Deals 2027'],
   standfirst:
-    'There are no January treadmill prices yet, so this page does not pretend to have any. It records what eight treadmills and walking pads cost on Cyber Monday, 30 November 2026, next to the dated Black Friday prices already on this site, and sets a January target for each: the lowest dated price we have seen. A New Year sale only counts if it beats that. We will re-check every price from 26 December.',
+    'We re-checked all eight treadmills and walking pads on Saturday 26 December 2026, on the same Amazon listings and makers’ stores we priced on Cyber Monday, 30 November. Four are at or below the lowest Black Friday or Cyber Monday price this site recorded: the Horizon 7.0 AT, Sole F63, Sole F80 and NordicTrack Commercial 1750. The other four cost 12.8% to 36.2% more than their low, or had no Amazon price at all. Every figure below carries its date.',
   ctas: [
-    { label: 'January Targets', href: '#price-table' },
+    { label: 'Then vs Now', href: '#price-table' },
     { label: 'Price-Drop Refunds', href: '#price-protection' },
   ],
   tags: [
@@ -30,168 +30,223 @@ export default {
     'new years treadmill sale 2027',
     'treadmill for new year resolution',
   ],
-  lead: `Most New Year treadmill pages appear in the first week of January and list that week’s prices with nothing to
-          compare them against. This page was written earlier, on Cyber Monday, 30 November 2026, at the owner’s request,
-          so that it can do the comparison for you. For eight machines, from a walking pad to a connected premium treadmill,
-          it records today’s Amazon and makers’ prices, the earlier prices this site has dated on its Black Friday and
-          Christmas pages, and the lowest of them, with the seller and date. That lowest figure is the January target. We
-          have not seen a single New Year price or sale, and nothing on this page describes one.`,
+  lead: `Most New Year treadmill pages list one week’s prices with nothing to compare them against. This page started on
+          Cyber Monday, 30 November 2026, when we recorded what eight machines cost and set the lowest dated price for each as
+          the bar a New Year deal must clear. On 26 December we went back to the same Amazon listings and the same makers’
+          stores, read the prices and the exact sale wording they showed, and set each one against the lowest Black Friday or
+          Cyber Monday price published on our own deal pages. The 30 November figures stay on the page as the “then” column,
+          so you can see what moved. Each machine gets one plain verdict: at or below its low, within a stated percentage, or
+          above it.`,
   sections: [
     {
       id: 'short-answer',
       heading: 'The Short Answer',
       html: `          <p>
-            <strong>A New Year treadmill price is only a deal if it matches or beats the lowest price we have dated for that
-            machine: $161.49 for the UREVO Strol 2E Pro, $265.04 for the WalkingPad Z1, $370.17 for the XTERRA TRX1000,
-            $445.75 for the NordicTrack T Series 5, $934 for the Horizon 7.0 AT, $1,099.99 for the Sole F63, $1,499.99 for the
-            Sole F80 and $1,960.69 for the NordicTrack Commercial 1750.</strong> Every one of those was recorded on or before
-            30 November 2026. No January prices exist yet; we will start re-checking on 26 December.
+            <strong>On 26 December 2026, four of our eight picks were at or below their Black Friday or Cyber Monday low,
+            and four were above it.</strong> At or below: the Horizon 7.0 AT at $934 with Horizon’s code (low $934),
+            the Sole F63 at $1,099.99 (low $1,099.99), the Sole F80 at $1,499.99 (low $1,499.99) and the NordicTrack
+            Commercial 1750 at $1,799 on Amazon, $161.69 or 8.2% under its $1,960.69 low. Above: the WalkingPad Z1 at $299
+            (12.8% over $265.04), the NordicTrack T Series 5 at $599 (34.4% over $445.75), the XTERRA TRX1000 at $499.99 at
+            XTERRA (35.1% over $370.17) and the UREVO Strol 2E Pro at $219.99 at UREVO (36.2% over $161.49).
           </p>
           <ul>
-            <li><strong>Walking pads:</strong> UREVO Strol 2E Pro $161.49 on Amazon (30 Nov), $171.99 at UREVO; <a href="/walkingpad-z1-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad Z1</a> $265.04 on Amazon, the same as on 27 and 28 November.</li>
-            <li><strong>Budget folding treadmills:</strong> <a href="/xterra-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>XTERRA</a> TRX1000 $370.17 and NordicTrack T Series 5 $445.75 on Amazon, both unchanged since 28 November.</li>
-            <li><strong>Running treadmills:</strong> Horizon 7.0 AT $934 at Horizon with code CYBERMON165 (ends 5 December); Sole F63 $1,099.99 and <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F80</a> $1,499.99 at Sole, with the product pages saying the price ends 30 November.</li>
-            <li><strong>Premium:</strong> NordicTrack Commercial 1750 $1,960.69 on Amazon, unchanged since 28 November and about $38 below the $1,999 we saw on 28 October.</li>
-            <li><strong>Two sellers will refund a later drop:</strong> Yesoul for direct orders until 3 January 2027, and Horizon for one week after a direct purchase, per their own policies read today.</li>
+            <li><strong>Buy now if it suits you:</strong> Horizon 7.0 AT ($934 with code STRONGEST165, “Ends 1/9”); Sole F63 and <a href="/sole-f80-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F80</a> (“Holiday Sale price”, “Ends Dec 27”); NordicTrack Commercial 1750 ($1,799 on Amazon, the lowest price we have dated for it).</li>
+            <li><strong>Wait if you can:</strong> <a href="/walkingpad-z1-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad Z1</a>, T Series 5, <a href="/xterra-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>XTERRA</a> TRX1000 and UREVO Strol 2E Pro, each more than 5% above its low.</li>
+            <li><strong>No Amazon price on four listings:</strong> Amazon’s product API showed the Strol 2E Pro, TRX1000, Sole F63 and Sole F80 listings as “Currently unavailable.” with no price, so their verdicts use the makers’ stores.</li>
+            <li><strong>No deal labels:</strong> none of the eight Amazon listings returned a deal label on 26 December. Three showed a “List Price:” reference, which is not the same thing.</li>
+            <li><strong>Two Sole prices end on Sunday 27 December</strong>, per Sole’s product pages. Horizon’s code ends 9 January.</li>
           </ul>
           <p>
-            If you need the gift version of this page, with delivery cut-offs for 25 December, see our
-            <a href="/christmas-treadmill-deals/" class="${a}">Christmas treadmill deals</a>. For everything on offer today,
-            see our <a href="/cyber-monday-treadmill-deals/" class="${a}">Cyber Monday treadmill deals</a>.
+            For the full year’s calendar, see our <a href="/best-time-of-year-to-buy-a-treadmill/" class="${a}">best time of
+            year to buy a treadmill</a> guide; for the gift-season prices behind the 28 November lows, our
+            <a href="/christmas-treadmill-deals/" class="${a}">Christmas treadmill deals</a>.
           </p>`,
     },
     {
       id: 'price-table',
-      heading: 'January Targets: The Lowest Price We Have Dated for Each Model',
-      navLabel: 'January Targets',
+      heading: 'Then vs Now: 30 November, 24 December and 26 December',
+      navLabel: 'Then vs Now',
       html: `          <p>
-            Amazon prices come from Amazon’s product API on Monday 30 November 2026. Makers’ prices come from their own US
-            stores, read the same day. “Earlier records” are prices this site published with a date on its
-            <a href="/treadmill-black-friday-deals/" class="${a}">Black Friday treadmill deals</a>, Cyber Monday, Christmas
-            and brand pages. The January target is the lowest of all of them, with the seller and the date it was seen.
+            “Then” is what this page recorded on Cyber Monday, 30 November 2026. “24 Dec” is the Amazon spot check on our
+            <a href="/best-time-of-year-to-buy-a-treadmill/" class="${a}">timing guide</a>. “26 Dec” is what Amazon’s product
+            API and each maker’s US store showed on Saturday 26 December 2026. Sale wording is quoted as the store showed it.
           </p>
-          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[900px] w-full text-sm border-collapse">
             <thead>
               <tr>
                 <th class="${th}">Machine</th>
-                <th class="${th}">Amazon, 30 Nov</th>
-                <th class="${th}">Maker’s store, 30 Nov</th>
-                <th class="${th}">Earlier dated records</th>
-                <th class="${th}">January target (seller, date)</th>
+                <th class="${th}">Then: 30 Nov</th>
+                <th class="${th}">Amazon, 24 Dec</th>
+                <th class="${th}">Amazon, 26 Dec</th>
+                <th class="${th}">Maker’s store, 26 Dec (wording shown)</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td class="${td}">UREVO Strol 2E Pro</td><td class="${td}">$161.49</td><td class="${td}">$171.99 (“compare at” $259.99)</td><td class="${td}">$189.99 at UREVO checkout (Oct); $198–$220 on Amazon (early Nov); $177.64 on Amazon, another listing (28 Nov)</td><td class="${td}">$161.49 (Amazon, 30 Nov)</td></tr>
-              <tr><td class="${td}">WalkingPad Z1</td><td class="${td}">$265.04</td><td class="${td}">$299 grey, $279 white</td><td class="${td}">$299 on Amazon (20 Oct); $265.04 on Amazon (27 and 28 Nov)</td><td class="${td}">$265.04 (Amazon, 27, 28 and 30 Nov)</td></tr>
-              <tr><td class="${td}">XTERRA TRX1000</td><td class="${td}">$370.17</td><td class="${td}">Not readable today; $449.99 on 28 Nov</td><td class="${td}">$370.17 on Amazon (26 and 28 Nov)</td><td class="${td}">$370.17 (Amazon, 26, 28 and 30 Nov)</td></tr>
-              <tr><td class="${td}">NordicTrack T Series 5</td><td class="${td}">$445.75</td><td class="${td}">Not read</td><td class="${td}">From about $590 on Amazon (13 Oct); $445.75 on Amazon (28 Nov)</td><td class="${td}">$445.75 (Amazon, 28 and 30 Nov)</td></tr>
-              <tr><td class="${td}">Horizon 7.0 AT</td><td class="${td}">No price returned</td><td class="${td}">$1,099, or $934 with code CYBERMON165 to 5 Dec</td><td class="${td}">$934.99 on Amazon (13 Oct); $934 with a code at Horizon (14 Oct and 23 Nov); $934.98 on Amazon (23 and 28 Nov)</td><td class="${td}">$934 (Horizon with code, 14 Oct, 23 Nov and 30 Nov)</td></tr>
-              <tr><td class="${td}">Sole F63</td><td class="${td}">No price returned</td><td class="${td}">$1,099.99 (regular $1,199.99), free shipping</td><td class="${td}">$1,099.99 at Sole (28 Oct); $1,099.99 at Sole and Amazon (23 and 28 Nov)</td><td class="${td}">$1,099.99 (Sole, 28 Oct to 30 Nov)</td></tr>
-              <tr><td class="${td}">Sole F80</td><td class="${td}">$1,499.99</td><td class="${td}">$1,499.99 (regular $1,599.99), free shipping and mat</td><td class="${td}">$1,499.99 at Sole, Amazon matching (23 Nov)</td><td class="${td}">$1,499.99 (Sole and Amazon, 23 and 30 Nov)</td></tr>
-              <tr><td class="${td}">NordicTrack Commercial 1750</td><td class="${td}">$1,960.69</td><td class="${td}">Not read</td><td class="${td}">$1,999.99 at NordicTrack (14 Oct); $1,999 on Amazon (28 Oct); $1,960.69 on Amazon (28 Nov)</td><td class="${td}">$1,960.69 (Amazon, 28 and 30 Nov)</td></tr>
+              <tr><td class="${td}">UREVO Strol 2E Pro</td><td class="${td}">$161.49 Amazon; $171.99 at UREVO (“compare at” $259.99)</td><td class="${td}">No price returned</td><td class="${td}">No price: “Currently unavailable.”</td><td class="${td}">$219.99 / $259.99, “Save $40”; “30-Day Price Guarantee”; “Pre Order. Estimated shipping date: Jan 6, 2027”</td></tr>
+              <tr><td class="${td}">WalkingPad Z1</td><td class="${td}">$265.04 Amazon; $299 grey, $279 white at WalkingPad</td><td class="${td}">$284.05</td><td class="${td}">$299.00; “List Price:” $329.00 (save $30, 9%); sold by KINGSMITH WALKINGPAD</td><td class="${td}">$299 grey and white against $329, “SAVE $30”, “HOLIDAY SALE”; site banner “Christmas Sale”</td></tr>
+              <tr><td class="${td}">XTERRA TRX1000</td><td class="${td}">$370.17 Amazon; XTERRA not readable ($449.99 on 28 Nov)</td><td class="${td}">No price returned</td><td class="${td}">No price: “Currently unavailable.”</td><td class="${td}">“Sale price $499.99 Regular price $599.99 (Save $100)”</td></tr>
+              <tr><td class="${td}">NordicTrack T Series 5</td><td class="${td}">$445.75 Amazon</td><td class="${td}">$599.00</td><td class="${td}">$599.00, sold by Amazon.com; no list price or deal label</td><td class="${td}">Not read (nordictrack.com refused our requests)</td></tr>
+              <tr><td class="${td}">Horizon 7.0 AT</td><td class="${td}">Amazon: no price; Horizon $1,099, or $934 with code CYBERMON165 to 5 Dec</td><td class="${td}">$1,099.00</td><td class="${td}">$934.99, sold by Amazon.com; “List Price:” $1,099.00 (save $164.01, 15%)</td><td class="${td}">Sale price $1,099.00, regular $2,100.00; “Only $934 with code STRONGEST165. Ends 1/9”</td></tr>
+              <tr><td class="${td}">Sole F63</td><td class="${td}">Amazon: no price; Sole $1,099.99 (regular $1,199.99)</td><td class="${td}">No price returned</td><td class="${td}">No price: “Currently unavailable.”</td><td class="${td}">“Holiday Sale price”, “Ends Dec 27”, $1,099.99 against $1,199.99, “Save $100”; free shipping ($49.99 to $0) “Through Sunday 12/27”</td></tr>
+              <tr><td class="${td}">Sole F80</td><td class="${td}">$1,499.99 Amazon and Sole (regular $1,599.99), free mat</td><td class="${td}">No price returned</td><td class="${td}">No price: “Currently unavailable.”</td><td class="${td}">“Holiday Sale price”, “Ends Dec 27”, $1,499.99 against $1,599.99, “Save $100”; free shipping “Through Sunday 12/27”; no free mat shown</td></tr>
+              <tr><td class="${td}">NordicTrack Commercial 1750</td><td class="${td}">$1,960.69 Amazon</td><td class="${td}">$1,799.00</td><td class="${td}">$1,799.00, sold by Amazon.com; “List Price:” $2,299.00 (save $500, 22%)</td><td class="${td}">Not read (nordictrack.com refused our requests)</td></tr>
             </tbody>
           </table></div>
           <p>
-            <strong>Two caveats on the table.</strong> First, the Strol 2E Pro target comes from a different Amazon listing
-            from the one we priced on 28 November; both are UREVO’s own Strol 2E Pro listings, but the 30 November one
-            describes a 0.6 to 6.2 mph running mode where the other says 0.4 to 6.2 mph, so check the bullets on the listing
-            you buy from. Second, Amazon’s product API returned no price for the Horizon 7.0 AT or the Sole F63 listings we
-            track on 30 November. That can mean the listing was out of stock or had no featured offer at the moment we
-            asked; it does not tell us the price, so the cells say so.
+            <strong>What moved since Cyber Monday.</strong> The two walking pads and the two budget treadmills went up: the Z1
+            by $33.96, the T Series 5 by $153.25, and the TRX1000 and Strol 2E Pro lost their Amazon price altogether, while
+            their makers’ stores were $50 and $48 above their own late-November prices. The running treadmills held: Sole kept
+            the F63 and F80 at their Cyber Monday prices under a new “Holiday Sale” name, and Horizon kept $934 under a new code.
+            The Commercial 1750 went the other way, from $1,960.69 to $1,799.
           </p>
           <p>
-            Prices on Amazon change without notice and can differ by seller, colour and delivery option. Every figure here
-            is what the API or the store showed on the stated day. Check the price in your basket before you pay.
+            <strong>Two caveats.</strong> The Horizon 7.0 AT was $1,099.00 on Amazon on 24 December and $934.99 two days
+            later, so Amazon prices on these listings can swing by more than $160 in 48 hours. And “Currently unavailable.”
+            means the listing had no featured offer when we asked; it says nothing about what the price will be when stock
+            returns, so we do not guess one. Check the price in your basket before you pay.
+          </p>`,
+    },
+    {
+      id: 'verdicts',
+      heading: 'Verdicts: Each Pick Against Its Black Friday or Cyber Monday Low',
+      navLabel: 'Verdicts',
+      html: `          <p>
+            The low for each machine is the lowest price published, with its date, on our
+            <a href="/treadmill-black-friday-deals/" class="${a}">Black Friday treadmill deals</a>,
+            <a href="/cyber-monday-treadmill-deals/" class="${a}">Cyber Monday treadmill deals</a>,
+            <a href="/christmas-treadmill-deals/" class="${a}">Christmas treadmill deals</a> (prices read on 28 November,
+            the day after Black Friday) and
+            <a href="/black-friday-treadmill-deals-under-500/" class="${a}">Black Friday deals under $500</a> pages, or on
+            this page on Cyber Monday, 30 November. The 26 December price used is the lowest any seller showed that day.
+            The rule: at or below the low means buy; up to 5% above is “within X%”; more than 5% above means wait if you can.
+            The percentage is the difference divided by the low.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[860px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="${th}">Machine</th>
+                <th class="${th}">BF/CM low (seller, date, page)</th>
+                <th class="${th}">Best price, 26 Dec</th>
+                <th class="${th}">Arithmetic</th>
+                <th class="${th}">Verdict</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="${td}">UREVO Strol 2E Pro</td><td class="${td}">$161.49, Amazon, 30 Nov (this page). Christmas page: $171.99 at UREVO, $177.64 on Amazon (28 Nov)</td><td class="${td}">$219.99 at UREVO (pre-order)</td><td class="${td}">$219.99 − $161.49 = $58.50; $58.50 ÷ $161.49 = 36.2%</td><td class="${td}">Above (wait)</td></tr>
+              <tr><td class="${td}">WalkingPad Z1</td><td class="${td}">$265.04, Amazon, 28 Nov (Christmas page); same on 27 and 30 Nov</td><td class="${td}">$299 on Amazon and at WalkingPad</td><td class="${td}">$299 − $265.04 = $33.96; $33.96 ÷ $265.04 = 12.8%</td><td class="${td}">Above (wait)</td></tr>
+              <tr><td class="${td}">XTERRA TRX1000</td><td class="${td}">$370.17, Amazon, 26 and 28 Nov (Christmas page); same on 30 Nov</td><td class="${td}">$499.99 at XTERRA</td><td class="${td}">$499.99 − $370.17 = $129.82; $129.82 ÷ $370.17 = 35.1%</td><td class="${td}">Above (wait)</td></tr>
+              <tr><td class="${td}">NordicTrack T Series 5</td><td class="${td}">$445.75, Amazon, 28 Nov (Christmas page); same on 30 Nov</td><td class="${td}">$599.00 on Amazon</td><td class="${td}">$599 − $445.75 = $153.25; $153.25 ÷ $445.75 = 34.4%</td><td class="${td}">Above (wait)</td></tr>
+              <tr><td class="${td}">Horizon 7.0 AT</td><td class="${td}">$934 with code at Horizon, 28 Nov (Christmas page) and 30 Nov; $934.98 on Amazon, 28 Nov</td><td class="${td}">$934 at Horizon with code STRONGEST165</td><td class="${td}">$934 − $934 = $0 (Amazon’s $934.99 is $0.99, or 0.1%, over)</td><td class="${td}">At the low (buy)</td></tr>
+              <tr><td class="${td}">Sole F63</td><td class="${td}">$1,099.99, Sole and Amazon, 28 Nov (Christmas page); Sole, 30 Nov</td><td class="${td}">$1,099.99 at Sole, to 27 Dec</td><td class="${td}">$1,099.99 − $1,099.99 = $0</td><td class="${td}">At the low (buy)</td></tr>
+              <tr><td class="${td}">Sole F80</td><td class="${td}">$1,499.99, Sole and Amazon, 30 Nov (this page); Sole, Amazon matching, 23 Nov (our Sole Black Friday page)</td><td class="${td}">$1,499.99 at Sole, to 27 Dec</td><td class="${td}">$1,499.99 − $1,499.99 = $0</td><td class="${td}">At the low (buy); the free mat is gone</td></tr>
+              <tr><td class="${td}">NordicTrack Commercial 1750</td><td class="${td}">$1,960.69, Amazon, 28 Nov (Christmas page); same on 30 Nov</td><td class="${td}">$1,799.00 on Amazon</td><td class="${td}">$1,799 − $1,960.69 = −$161.69; $161.69 ÷ $1,960.69 = 8.2% below</td><td class="${td}">Below the low (buy)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Where the four BF/CM pages are silent.</strong> The Black Friday, Cyber Monday and under-$500 pages
+            recorded October prices and targets for these machines rather than late-November prices, so most lows above come
+            from the Christmas page’s 28 November check and this page’s 30 November check. The Sole F80 is not on any of the
+            four pages; its low comes from this page and our Sole Black Friday page. The $161.99 “Strol 2E” price on the Black
+            Friday pages (UREVO, 27 November) is a different, flat pad without incline, so it is not used here.
+          </p>
+          <p>
+            <strong>Against the 24 December check.</strong> Our timing guide read Amazon two days earlier. Since then the
+            Horizon 7.0 AT fell from $1,099.00 to $934.99, $164.01 or 14.9% lower; the Z1 rose from $284.05 to $299.00, $14.95
+            or 5.3% higher; the T Series 5 and Commercial 1750 were unchanged at $599.00 and $1,799.00; and the four listings
+            that returned no price on 24 December still returned none.
           </p>`,
     },
     {
       id: 'picks',
-      heading: 'Eight Treadmills With a January Target',
+      heading: 'The Eight Picks, Re-Checked on 26 December',
       navLabel: 'The Eight Picks',
       products: true,
       html: `          <p>
-            One or two machines in each price band, chosen because each is sold by a named maker, publishes its
-            specifications, and has at least two dated prices on this site so a January offer can be judged. We did not
-            test these machines; the picks are based on listings, makers’ specifications and the prices above. If you are
-            still choosing a type, our <a href="/best-treadmills-under-500/" class="${a}">best treadmills under $500</a> and
+            The same eight machines as on 30 November, one or two in each price band, chosen because each is sold by a named
+            maker, publishes its specifications and has dated prices on this site. We did not test these machines; the picks
+            are based on listings, makers’ specifications and the prices above. Each card now shows the 26 December price, the
+            Black Friday or Cyber Monday low and the verdict. If you are still choosing a type, our
+            <a href="/best-treadmills-under-500/" class="${a}">best treadmills under $500</a> and
             <a href="/best-walking-pads/" class="${a}">best walking pads</a> pages cover more models.
           </p>`,
     },
     {
       id: 'what-history-shows',
-      heading: 'What Our Dated Prices Show About Black Friday, Cyber Monday and January',
+      heading: 'What Our Dated Prices Now Show About Black Friday and New Year',
       navLabel: 'What History Shows',
       html: `          <p>
-            We cannot forecast January prices, and we will not quote a trend we have not measured. What we can do is set out
-            what this site has actually recorded, model by model, between October and today.
+            We now have dated prices for these machines from October, Black Friday week, Cyber Monday, 24 December and
+            26 December. That is still a small sample, so we describe what it shows and nothing more.
           </p>
           <p>
-            <strong>Cyber Monday changed almost nothing from Black Friday.</strong> Of the eight machines, the WalkingPad Z1,
-            XTERRA TRX1000, NordicTrack T Series 5 and NordicTrack Commercial 1750 were the same price on Amazon on
-            30 November as on 28 November. The Sole F63 and F80 were the same at Sole as on 23 November. The Horizon 7.0 AT
-            stayed at $934 with a code; only the code’s name changed, from BLACKFRI165 to CYBERMON165. The one Cyber Monday
-            move we saw was on the UREVO Strol 2E Pro, where a different Amazon listing was about $16 below the $177.64 we
-            recorded two days earlier.
+            <strong>The cheap machines gave back their Black Friday cuts.</strong> The Z1 fell from $299 on Amazon on
+            20 October to $265.04 in Black Friday week and is back at $299. The T Series 5 fell from about $590 on 13 October
+            to $445.75 and is now $599, about $9 above where it started. The Strol 2E Pro and TRX1000 dropped out of stock on
+            Amazon, and their makers’ stores now ask more than in late November: UREVO $219.99 against $171.99, XTERRA $499.99
+            against $449.99.
           </p>
           <p>
-            <strong>Black Friday cut the cheap machines, not the running treadmills.</strong> From October to late November,
-            the Z1 fell from $299 to $265.04 on Amazon, the T Series 5 from about $590 to $445.75, and the Strol 2E Pro from
-            $189.99 to $161.49 to $171.99 depending on seller. The running treadmills hardly moved: the Horizon 7.0 AT was
-            $934.99 on Amazon on 13 October and $934.98 on 28 November, and the Sole F63 was $1,099.99 at Sole on 28 October
-            and again today. The Commercial 1750 moved about $38.
+            <strong>The running treadmills held.</strong> The Horizon 7.0 AT was $934 with a Horizon code on 14 October, on 23,
+            28 and 30 November and on 26 December; only the code’s name changes (BLACKFRI165, CYBERMON165, now STRONGEST165).
+            Sole’s F63 was $1,099.99 at Sole on 28 October, on 23, 28 and 30 November and on 26 December, and the F80
+            $1,499.99 on 23 and 30 November and 26 December. On these
+            machines Black Friday was not a special low; it was the price they sell at.
           </p>
           <p>
-            <strong>We have one dated January price, and it is from last year.</strong> Our Black Friday page records a $479
-            Amazon deal on the NordicTrack T Series 5 posted on 6 January 2026. That is above today’s $445.75. One data point
-            on one machine is not a pattern, and we present it only as the single January figure in our records.
+            <strong>The premium machine fell after Black Friday.</strong> The Commercial 1750 was $1,999 on Amazon on
+            28 October, $1,960.69 in Black Friday week and $1,799 on 24 and 26 December. Our Black Friday page had set $1,700
+            as the price worth waiting for; $1,799 is closer but has not reached it.
           </p>
           <p>
-            <strong>The site’s general timing guidance</strong>, in our
-            <a href="/best-time-of-year-to-buy-a-treadmill/" class="${a}">best time of year to buy a treadmill</a> guide, is
-            that late November is usually the strongest window, late December through the first two weeks of January is
-            usually the weakest because demand for treadmills peaks with New Year resolutions, and the third and fourth weeks
-            of January are usually better again. That guide describes a general pattern, not measured prices for these
-            machines, so treat it as a reason to compare, not as a prediction. The prices in the table are the evidence; a
-            January price either beats them or it does not.
+            <strong>The one older January price.</strong> Our Black Friday page records a $479 Amazon deal on the T Series 5
+            posted on 6 January 2026. That is $120 below the 26 December $599 and $33.25 above its Black Friday low. One price on one
+            machine is not a pattern.
+          </p>
+          <p>
+            Our <a href="/best-time-of-year-to-buy-a-treadmill/" class="${a}">best time of year to buy a treadmill</a> guide
+            describes late December and early January as usually the weakest window and the third and fourth weeks of January
+            as usually better. On 26 December that matched the four cheaper picks and did not match the four dearer ones.
           </p>`,
     },
     {
       id: 'offers-ending',
-      heading: 'Which of Today’s Offers Have an End Date',
+      heading: 'Which Offers Shown on 26 December Have an End Date',
       navLabel: 'Offers Ending',
       html: `          <p>
-            Several of today’s maker prices carry a stated end date. When an offer ends, the store’s listed regular price is
-            what you would see unless a new promotion replaces it, and we do not know whether one will. This is what each
-            store showed on 30 November 2026.
+            When an offer ends, the store’s listed regular price is what you would see unless a new promotion replaces it,
+            and we do not know whether one will. This is what each store showed on Saturday 26 December 2026, next to what it
+            showed on 30 November.
           </p>
-          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
             <thead>
               <tr>
                 <th class="${th}">Store and machine</th>
-                <th class="${th}">Offer shown on 30 Nov</th>
+                <th class="${th}">Offer shown on 26 Dec</th>
                 <th class="${th}">Stated end</th>
                 <th class="${th}">Listed regular price</th>
+                <th class="${th}">Then: 30 Nov</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td class="${td}">Sole, F63</td><td class="${td}">“Cyber Monday price” $1,099.99; shipping $49.99 cut to $0</td><td class="${td}">Product page: Monday 30 November. Site banner: “Cyber Monday Ends Dec 6”</td><td class="${td}">$1,199.99</td></tr>
-              <tr><td class="${td}">Sole, F80</td><td class="${td}">$1,499.99, free shipping and a free SOLE Equipment Mat (sold at $99.99)</td><td class="${td}">Product page: Monday 30 November</td><td class="${td}">$1,599.99</td></tr>
-              <tr><td class="${td}">Horizon, 7.0 AT</td><td class="${td}">$934 with code CYBERMON165; banner “up to $300 off treadmills”</td><td class="${td}">5 December (“Ends 12/5”)</td><td class="${td}">$2,100 (a price we have never seen it sell at)</td></tr>
-              <tr><td class="${td}">Yesoul, T3S Plus</td><td class="${td}">$799.99 plus a $100-off BFCM code</td><td class="${td}">30 November</td><td class="${td}">$1,199.99</td></tr>
-              <tr><td class="${td}">UREVO, Strol 2E Pro</td><td class="${td}">$171.99</td><td class="${td}">None shown in the store data we read</td><td class="${td}">$259.99 “compare at”</td></tr>
-              <tr><td class="${td}">WalkingPad, Z1</td><td class="${td}">$299 grey, $279 white</td><td class="${td}">None shown in the store data we read</td><td class="${td}">$329 “compare at”</td></tr>
+              <tr><td class="${td}">Sole, F63</td><td class="${td}">“Holiday Sale price” $1,099.99, “Save $100”; shipping $49.99 cut to $0</td><td class="${td}">“Ends Dec 27”; shipping “Through Sunday 12/27”</td><td class="${td}">$1,199.99</td><td class="${td}">“Cyber Monday price” $1,099.99, free shipping</td></tr>
+              <tr><td class="${td}">Sole, F80</td><td class="${td}">“Holiday Sale price” $1,499.99, “Save $100”, free shipping</td><td class="${td}">“Ends Dec 27”</td><td class="${td}">$1,599.99</td><td class="${td}">$1,499.99, free shipping and a free mat (sold at $99.99)</td></tr>
+              <tr><td class="${td}">Horizon, 7.0 AT</td><td class="${td}">“Only $934 with code STRONGEST165”; banner “Up to $300 off Treadmills”; “Free Mat with code FREEMAT”</td><td class="${td}">“Ends 1/9” (9 January); a free-shipping line still read “Ends 12/25”</td><td class="${td}">$2,100 (a price we have never seen it sell at)</td><td class="${td}">$934 with code CYBERMON165, to 5 Dec</td></tr>
+              <tr><td class="${td}">Yesoul, T3S Plus</td><td class="${td}">$799.99; free massage gun and yoga mat (“Worth $119.98”) with code HOLIDAYRECOVERY</td><td class="${td}">Banner: “Holiday Sale Ends Soon!”, no date</td><td class="${td}">$1,199.99</td><td class="${td}">$799.99 plus a $100-off code, to 30 Nov</td></tr>
+              <tr><td class="${td}">UREVO, Strol 2E Pro</td><td class="${td}">$219.99, “Save $40”; pre-order, shipping Jan 6, 2027</td><td class="${td}">None shown</td><td class="${td}">$259.99</td><td class="${td}">$171.99</td></tr>
+              <tr><td class="${td}">WalkingPad, Z1</td><td class="${td}">$299 grey and white, “SAVE $30”, “HOLIDAY SALE”</td><td class="${td}">None shown</td><td class="${td}">$329</td><td class="${td}">$299 grey, $279 white</td></tr>
+              <tr><td class="${td}">XTERRA, TRX1000</td><td class="${td}">$499.99, “(Save $100)”</td><td class="${td}">None shown</td><td class="${td}">$599.99</td><td class="${td}">Not readable ($449.99 on 28 Nov)</td></tr>
             </tbody>
           </table></div>
           <p>
-            Sole’s two dates conflict: the F63 and F80 pages say the price ends Monday 30 November, while the banner across
-            the same site says Cyber Monday ends 6 December. We report both rather than guess which one Sole will honour. If
-            the F63 is $1,099.99 when you check in December, the price has simply held; if it is $1,199.99, the offer has
-            ended and $1,099.99 remains the January target.
+            <strong>The Sole date is the one to watch.</strong> In November, Sole’s product pages said the price ended on
+            30 November while its banner said 6 December, and the price then held all month. On 26 December the product pages,
+            the banner and the shipping line all say 27 December. If the F63 shows $1,199.99 after that, the offer has ended;
+            if it still shows $1,099.99, the price has held again. Either way, $1,099.99 remains the low.
           </p>
           <p>
-            The regular prices are a poor guide to value. The Horizon 7.0 AT has been $934 to $935 at every check since
-            13 October against a $2,100 “regular” price, so a January banner advertising a large saving from $2,100 would tell
-            you nothing. Compare a January offer with the target column above, not with the crossed-out figure.
+            The regular prices are a poor guide to value. The Horizon 7.0 AT has sold at $934 to $935 at every check since
+            13 October against a $2,100 “regular” price, and the WalkingPad white Z1 was $20 cheaper on 30 November than it is
+            now, even though both now show the same “SAVE $30”. Compare an offer with the low, not with the crossed-out figure.
           </p>`,
     },
     {
@@ -199,23 +254,23 @@ export default {
       heading: 'Price-Drop Refunds and Return Windows Over New Year',
       navLabel: 'Price-Drop Refunds',
       html: `          <p>
-            If you buy now and a January price turns out lower, whether you get anything back depends entirely on the
-            seller’s own policy. Two makers publish one that matters for this page; we read both on 30 November 2026.
+            If you buy now and a January price turns out lower, whether you get anything back depends on the seller’s own
+            policy. Three makers publish one; we read each on 26 December 2026, and one has changed since 30 November.
           </p>
           <ul>
-            <li><strong>Yesoul, to 3 January 2027.</strong> Yesoul’s Black Friday 60-Day Price Protection Policy covers new products bought directly on yesoulfitness.com between 5 November 2026 and 3 January 2027, ending at 11:59 p.m. Pacific on 3 January. If the identical product is offered for less on Yesoul’s US site after your purchase and within that period, Yesoul refunds the difference on request. Purchases from other retailers or marketplaces, and shipping, delivery and assembly fees, are not covered. Our <a href="/yesoul-treadmills/" class="${a}">Yesoul treadmill review</a> covers the machines.</li>
-            <li><strong>Horizon, one week.</strong> Horizon’s store policies say it will refund the price difference on products sold on horizonfitness.com for up to one week from the purchase date, and that retailer price matching is excluded. A one-week window does not reach January from a purchase made today.</li>
+            <li><strong>Yesoul, 30 days from your order.</strong> The page that on 30 November held Yesoul’s Black Friday 60-day policy, running to 3 January 2027, now carries a 30-Day Price Protection Policy. It covers new products bought directly from yesoulfitness.com: if the identical product drops in price on Yesoul’s US site within 30 days of the order date, you can request the difference during those 30 days. Third-party retailers and marketplaces, shipping, delivery and assembly are excluded, and a change in a free gift alone does not qualify. Our <a href="/yesoul-treadmills/" class="${a}">Yesoul treadmill review</a> covers the machines.</li>
+            <li><strong>WalkingPad, 30 days.</strong> The Z1 product page offers 30-Day Price Protection: WalkingPad refunds the difference if the item bought from its official website is available for less within 30 days, for the same version in the same country.</li>
+            <li><strong>Horizon, one week.</strong> Horizon’s store policies still say it will refund the price difference on products sold on horizonfitness.com for up to one week from the purchase date, and that retailer price matching is excluded.</li>
           </ul>
           <p>
-            We did not find a comparable published price-drop refund on the Sole, WalkingPad or XTERRA pages we read, and we
-            could not read Amazon’s or NordicTrack’s policy pages, so we make no claim about them. UREVO’s product pages have
-            advertised a 30-day price match guarantee without spelling out its terms on the page, as our Christmas page noted
-            on 28 November.
+            UREVO’s product page shows a “30-Day Price Guarantee” badge without spelling out its terms on the page, so we make
+            no claim about how it works. We did not find a published price-drop refund on the Sole or XTERRA pages we read, and
+            we could not read Amazon’s or NordicTrack’s policy pages.
           </p>
           <p>
-            Return windows matter too, because they decide how long you have to change your mind if a better January price
-            appears. These are the terms each maker published for direct orders, as read for our Christmas page on
-            28 November 2026 (Yesoul’s on 29 November).
+            Return windows decide how long you have to change your mind if a better January price appears. These are the terms
+            each maker published for direct orders, as read for our Christmas page on 28 November 2026 (Yesoul’s on 29 November;
+            Yesoul’s T3S Plus page showed the same 14-day trial and $100 restocking fee on 26 December).
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
@@ -244,23 +299,22 @@ export default {
     },
     {
       id: 'buy-now-or-wait',
-      heading: 'Buy Now or Wait for a New Year Sale? A Simple Rule',
+      heading: 'Buy Now or Wait for a January Sale? The Rule Applied',
       navLabel: 'Buy Now or Wait?',
       html: `          <p>
-            The question is not whether January will have a sale. Stores may well advertise one. The question is whether the
-            price will be lower than the one you can pay now, and our records give you a way to answer that on the day.
+            The question is not whether January will have a sale; stores may well advertise one. It is whether the price will
+            be lower than the one you can pay now. On 26 December our records answer that differently for each half of the list.
           </p>
           <ol>
-            <li><strong>If a machine is at or below its January target today, waiting buys you nothing you can count on.</strong> On 30 November that is true of all eight picks, because the targets are today’s prices or prices that held through the autumn.</li>
-            <li><strong>If you buy from a seller with a price-drop refund, waiting costs nothing either way.</strong> A Yesoul order placed directly before 3 January is covered if Yesoul’s US price falls in that window.</li>
-            <li><strong>If you do not want the machine until January, compare the cost of storing a box with the chance of a lower price.</strong> A return window that starts on delivery in mid-December may close in mid-January, before you have really used the treadmill.</li>
-            <li><strong>When you check in January, compare with the target column, not the banner.</strong> At or below the target, buy. Above it, the gap is what January costs you compared with Black Friday week.</li>
+            <li><strong>At or below the low: buy if the machine suits you.</strong> That is the Horizon 7.0 AT at $934 with code, the Sole F63 and F80 at their Black Friday prices until 27 December, and the Commercial 1750 at $1,799, which is $161.69 under its Black Friday week price.</li>
+            <li><strong>More than 5% above the low: wait if you can.</strong> The Z1 (12.8%), T Series 5 (34.4%), TRX1000 (35.1%) and Strol 2E Pro (36.2%) all cost more than in late November. Nothing on 26 December says when, or whether, they will come back down.</li>
+            <li><strong>If you buy from a seller with a price-drop refund, waiting matters less.</strong> A Z1 bought from WalkingPad or a Yesoul bought direct is covered for 30 days if that store’s own price falls; Horizon covers one week.</li>
+            <li><strong>When you check again in January, compare with the low, not the banner.</strong> At or below the low, buy. Above it, the gap is what January costs you compared with Black Friday week.</li>
           </ol>
           <p>
-            For walking pads and the T Series 5, our records show a real fall from October, so a January price above today’s
-            would mean late November was the better time. For the Horizon 7.0 AT and Sole F63, the price has barely moved
-            since October, so a January price at the same level would be no worse than Black Friday. That is all our data
-            supports; we will add January’s actual prices when we see them.
+            For the walking pads and budget treadmills, our records now show a fall into late November and a rise back by late
+            December, so late November was the better time to buy them. For the Horizon and the two Soles, the price has barely
+            moved since October, so buying now costs nothing against Black Friday. That is all our data supports.
           </p>`,
     },
     {
@@ -286,90 +340,90 @@ export default {
     },
     {
       id: 'delivery',
-      heading: 'If You Want It Set Up by 1 January',
-      navLabel: 'Delivery by New Year',
+      heading: 'Delivery If You Order Now: A Mid-January Start',
+      navLabel: 'Delivery Timing',
       html: `          <p>
-            New Year’s Day 2027 is a Friday. None of the stores we read on 30 November published a New Year delivery cut-off,
-            so the timings below are what each seller states for normal orders. Treat them as the best case: Horizon’s
-            shipping policy says that in winter months and key holiday seasons a shipment “may take slightly longer due to
-            volume, inventory, weather and/or holiday office closures.”
+            New Year’s Day 2027 is a Friday, six days after our check. None of the stores we read on 26 December published a
+            New Year delivery cut-off, so the timings below are what each seller states for normal orders. On those figures, a
+            treadmill ordered on 26 December will not be set up by 1 January; plan for mid-January.
           </p>
           <ul>
-            <li><strong>Sole:</strong> the F63 and F80 pages say LTL freight to your curb in about 10 to 14 business days, depending on location. Counting from an order on Monday 30 November, that is 14 to 18 December. From Monday 7 December it is 21 to 28 December, and from Monday 14 December it runs to 29 December to 5 January, skipping 25 December and 1 January.</li>
-            <li><strong>Horizon:</strong> on 28 November its policy said orders leave the warehouse in 1 to 3 days (another section said within 5), then may take up to 10 to 15 more days in transit, with weekday deliveries only.</li>
-            <li><strong>Walking pads:</strong> UREVO gave 1 to 3 days processing and 5 to 7 days shipping, and WalkingPad up to 5 to 10 business days, as read on 28 November. Both ship as parcels.</li>
-            <li><strong>Amazon:</strong> use the delivery date shown for your address on the listing and at checkout. It can differ between sellers of the same machine.</li>
+            <li><strong>Sole:</strong> the F63 and F80 pages on 26 December still say standard curbside delivery in 10 to 14 business days. Counting from Monday 28 December and skipping 1 January, that is Monday 11 to Friday 15 January. Room of Choice is listed at +$200 and Room of Choice with assembly at +$350.</li>
+            <li><strong>Horizon:</strong> on 28 November its policy said orders leave the warehouse in 1 to 3 days (another section said within 5), then may take up to 10 to 15 more days in transit, with weekday deliveries only, and that winter and holiday shipments “may take slightly longer due to volume, inventory, weather and/or holiday office closures.”</li>
+            <li><strong>UREVO:</strong> the Strol 2E Pro was on pre-order on 26 December, with an estimated shipping date of 6 January 2027, before transit.</li>
+            <li><strong>WalkingPad:</strong> the Z1 page on 26 December gave processing in 48 business hours and shipping in 5 to 10 business days, free in the US.</li>
+            <li><strong>Amazon:</strong> four of the eight listings had no offer on 26 December. For the rest, use the delivery date shown for your address on the listing and at checkout.</li>
           </ul>
           <p>
-            On those published figures, a freight treadmill ordered in the first week of December should arrive before the
-            new year, and one ordered in mid-December may not. If you would rather wait for January prices, a late-January start is the
-            realistic plan for a freight treadmill. Assembly is a two-person job for full-size machines; Sole lists in-room
-            delivery and assembly upgrades at checkout. Our <a href="/treadmill-delivery-guide/" class="${a}">treadmill
-            delivery guide</a> explains curbside, room-of-choice and white-glove delivery.
+            A late start is no reason to overpay. If a machine is above its low, a January price check costs you a week or two
+            of a resolution, not the whole year. Assembly is a two-person job for full-size machines. Our
+            <a href="/treadmill-delivery-guide/" class="${a}">treadmill delivery guide</a> explains curbside, room-of-choice and
+            white-glove delivery.
           </p>`,
     },
     {
       id: 'recheck',
-      heading: 'How We Will Re-Check This Page From 26 December',
-      navLabel: 'Re-Check Plan',
+      heading: 'How We Checked on 26 December, and What Comes Next',
+      navLabel: 'How We Checked',
       html: `          <p>
-            From Saturday 26 December we will re-check every machine on this page against the same Amazon listings and the
-            same makers’ stores, and add each new price with the date we read it, alongside the 30 November figure. If a
-            January price beats a target, we will say so and move the target. If a store advertises a New Year sale, we will
-            describe it only once we have read it.
+            On Saturday 26 December 2026 we read the same eight Amazon listings through Amazon’s product API, including the
+            offer fields where Amazon reports a deal label, a list price and the seller. None of the eight returned a deal
+            label; three returned a “List Price:” reference. We read the makers’ US stores for Sole, Horizon, UREVO, WalkingPad,
+            XTERRA and Yesoul directly. NordicTrack’s store refused our requests, so the T Series 5 and Commercial 1750 have
+            Amazon prices only.
           </p>
           <p>
-            Until then, every price on this page is a 30 November 2026 price or an earlier dated record, and nothing on it
-            describes a New Year sale, discount or price, because we have not seen one. If you are reading this in January,
-            the useful question is not whether a machine is “on sale”; it is whether today’s price is at or below the target
-            in the table.
+            Each verdict compares the lowest price any seller showed on 26 December with the lowest Black Friday or Cyber
+            Monday price published on our own pages, with its original date. We describe a sale only when we have read it, and
+            we quote its wording as shown. In January we will re-check the same listings and stores and add the new prices
+            with their dates; until then, every figure here is a 26 December price or an earlier dated record.
           </p>`,
     },
   ],
   faqs: [
     {
       q: 'Are there New Year treadmill deals in 2027?',
-      a: `We have not seen any yet. This page was written on 30 November 2026 and records Cyber Monday prices and earlier dated Black Friday prices as the targets a New Year deal has to beat. We will re-check every price from 26 December and date each change.`,
+      a: `Some. On 26 December 2026, Sole had a “Holiday Sale” ending 27 December with the F63 at $1,099.99 and the F80 at $1,499.99, Horizon had the 7.0 AT at $934 with code STRONGEST165 to 9 January, and Amazon had the NordicTrack Commercial 1750 at $1,799. All four are at or below their Black Friday lows.`,
     },
     {
-      q: 'Is it cheaper to buy a treadmill in January or on Black Friday?',
-      a: `Our records do not include January 2027 prices yet. For walking pads and the NordicTrack T Series 5, prices fell between October and late November. For the Horizon 7.0 AT and Sole F63 they barely moved, so a January price at the same level would be no worse. Our only dated January figure is a $479 T Series 5 deal from 6 January 2026, above today’s $445.75.`,
+      q: 'Is it cheaper to buy a treadmill now or on Black Friday?',
+      a: `It depends on the machine. On 26 December the Commercial 1750 was 8.2% below its Black Friday week price, and the Horizon 7.0 AT and both Soles were level. The WalkingPad Z1 was 12.8% higher, and the T Series 5, TRX1000 and Strol 2E Pro were 34% to 36% higher.`,
     },
     {
       q: 'Should I wait until January to buy a treadmill?',
-      a: `Only if the machine is above its January target today, or you buy from a seller with a price-drop refund. On 30 November all eight picks were at their lowest dated price. Our timing guide says the first two weeks of January are usually the weakest window and the second half better.`,
+      a: `Only for a machine that is above its Black Friday low. On 26 December that was the WalkingPad Z1, NordicTrack T Series 5, XTERRA TRX1000 and UREVO Strol 2E Pro. For the four at or below their lows, waiting buys nothing we can show, and the Sole price is due to end on 27 December.`,
     },
     {
       q: 'Do treadmill companies refund the difference if the price drops?',
-      a: `Some do, on direct orders. Yesoul’s policy covers purchases on yesoulfitness.com from 5 November 2026 to 3 January 2027. Horizon refunds the difference for one week after purchase on horizonfitness.com, excluding retailer price matching. We could not confirm a policy for Amazon or NordicTrack.`,
+      a: `Some do, on direct orders. As read on 26 December, Yesoul and WalkingPad refund a drop on their own US sites within 30 days of purchase, and Horizon within one week. Yesoul’s earlier Black Friday policy, running to 3 January, has been replaced by the 30-day one. We could not confirm a policy for Amazon or NordicTrack.`,
     },
     {
       q: 'What is a good price for a treadmill in January?',
-      a: `At or below the lowest dated price we have recorded: about $161 for the UREVO Strol 2E Pro, $265 for the WalkingPad Z1, $370 for the XTERRA TRX1000, $446 for the NordicTrack T Series 5, $934 for the Horizon 7.0 AT, $1,099.99 for the Sole F63 and $1,499.99 for the F80.`,
+      a: `At or below the Black Friday or Cyber Monday low we recorded: $161.49 for the UREVO Strol 2E Pro, $265.04 for the WalkingPad Z1, $370.17 for the XTERRA TRX1000, $445.75 for the T Series 5, $934 for the Horizon 7.0 AT, $1,099.99 for the Sole F63, $1,499.99 for the F80 and $1,960.69 for the Commercial 1750.`,
     },
     {
-      q: 'Will a treadmill ordered in December arrive by New Year?',
-      a: `On the times sellers publish, usually if it is ordered in the first week of December. Sole quotes about 10 to 14 business days for curbside freight, which from 14 December runs to 29 December to 5 January. Walking pads ship as parcels in about one to two weeks.`,
+      q: 'Will a treadmill ordered now arrive by New Year?',
+      a: `Not on the times sellers publish. Sole quotes 10 to 14 business days for curbside freight, which from an order on 26 December runs to 11 to 15 January. UREVO’s Strol 2E Pro was on pre-order, shipping about 6 January. WalkingPad quotes 48 business hours of processing plus 5 to 10 business days.`,
     },
   ],
   mistakesHeading: 'Common Mistakes With New Year Treadmill Deals',
-  mistakesIntro: `January is when the most people are shopping for a treadmill, which makes it easy to judge a price by the banner instead of the record.`,
+  mistakesIntro: `Late December is when the most people start shopping for a treadmill, which makes it easy to judge a price by the banner instead of the record.`,
   mistakes: [
     {
-      title: 'Judging a January sale by the crossed-out price',
-      body: `The Horizon 7.0 AT lists a $2,100 regular price but has sold at $934 to $935 since October. Compare any January offer with the target column on this page, not with the store’s regular price.`,
+      title: 'Judging a holiday sale by the crossed-out price',
+      body: `The Horizon 7.0 AT lists a $2,100 regular price but has sold at $934 to $935 since October. The WalkingPad Z1 shows “SAVE $30” at $299, yet it was $265.04 on Amazon in Black Friday week. Compare with the low, not the regular price.`,
     },
     {
-      title: 'Waiting for January when today’s price is already the low',
-      body: `On 30 November all eight picks were at their lowest dated price. Waiting only makes sense if a machine is above its target or the seller will refund a later drop.`,
+      title: 'Assuming every machine is dearer after Black Friday',
+      body: `Four of our eight picks were at or below their Black Friday low on 26 December, and the Commercial 1750 was $161.69 cheaper. Check the machine you want rather than the season.`,
     },
     {
-      title: 'Buying in December for January without checking the return clock',
-      body: `Return windows start at delivery or receipt. A pad from UREVO delivered on 15 December is outside its 14-day window on 1 January. Unbox and check it as soon as it arrives.`,
+      title: 'Treating an Amazon price as fixed for the day',
+      body: `The Horizon 7.0 AT was $1,099.00 on Amazon on 24 December and $934.99 on 26 December. Four of our listings had no price at all. Check the basket price on the day you buy.`,
     },
     {
-      title: 'Leaving freight delivery too late for a 1 January start',
-      body: `Sole quotes 10 to 14 business days and Horizon up to about three weeks, before holiday slowdowns. Order a full-size treadmill in early December, or plan to start in mid-January.`,
+      title: 'Expecting a freight treadmill by 1 January',
+      body: `Sole quotes 10 to 14 business days, which from 26 December means mid-January, and UREVO’s pad was on pre-order. Plan a mid-January start rather than paying more to rush.`,
     },
   ],
   relatedHeading: 'Related Deal and Timing Guides',
@@ -377,13 +431,13 @@ export default {
     {
       kicker: 'Deals',
       title: 'Christmas Treadmill Deals',
-      blurb: 'The 28 November prices to beat, with gift delivery and returns.',
+      blurb: 'The 28 November prices behind most of the lows here.',
       url: '/christmas-treadmill-deals/',
     },
     {
       kicker: 'Deals',
       title: 'Cyber Monday Treadmill Deals',
-      blurb: 'This week’s offers on full-size treadmills and walking pads.',
+      blurb: 'The Cyber Week offers on treadmills and walking pads.',
       url: '/cyber-monday-treadmill-deals/',
     },
     {
@@ -395,7 +449,7 @@ export default {
     {
       kicker: 'Timing',
       title: 'Best Time of Year to Buy a Treadmill',
-      blurb: 'Why the second half of January usually beats the first.',
+      blurb: 'The calendar, plus our 24 December Amazon check.',
       url: '/best-time-of-year-to-buy-a-treadmill/',
     },
     {
@@ -418,51 +472,52 @@ export default {
     },
   ],
   bottomLine: [
-    `<strong class="text-white">These are the prices a New Year deal has to beat.</strong> On or before 30 November 2026
-            we recorded $161.49 for the UREVO Strol 2E Pro, $265.04 for the WalkingPad Z1, $370.17 for the XTERRA TRX1000,
-            $445.75 for the NordicTrack T Series 5, $934 for the Horizon 7.0 AT, $1,099.99 for the Sole F63, $1,499.99 for the
-            Sole F80 and $1,960.69 for the NordicTrack Commercial 1750. We have seen no January prices, and a January offer
-            at or below these is the only one worth calling a New Year deal.`,
-    `<strong class="text-white">If you are ready now, today’s prices are already the lows on record.</strong> If you would
-            rather wait, buy direct from a seller with a price-drop refund, such as Yesoul to 3 January 2027, or check back
-            from 26 December, when we start re-checking every price. For the calendar behind it, see the
+    `<strong class="text-white">On 26 December 2026, half our picks were at or below their Black Friday low.</strong>
+            The Horizon 7.0 AT was $934 with code STRONGEST165 to 9 January, the Sole F63 $1,099.99 and F80 $1,499.99 until
+            27 December, and the NordicTrack Commercial 1750 $1,799 on Amazon, 8.2% under its $1,960.69 low. If one of those
+            suits you, waiting for January buys nothing our records can show.`,
+    `<strong class="text-white">The cheaper four are dearer than in Black Friday week.</strong> The WalkingPad Z1 was $299
+            (12.8% over $265.04), the T Series 5 $599 (34.4% over), the TRX1000 $499.99 at XTERRA (35.1% over) and the Strol
+            2E Pro $219.99 at UREVO (36.2% over). Wait on those if you can, or buy direct from a seller with a 30-day price-drop
+            refund. For the calendar behind it, see the
             <a href="/best-time-of-year-to-buy-a-treadmill/" class="text-[#5AA9FF] font-bold no-underline">best time of year to buy a treadmill</a>.`,
   ],
   products: [
     {
       id: 'urevo-strol-2e-pro',
       name: 'UREVO Strol 2E Pro Smart Walking Pad',
-      category: 'Walking Pad Under $200 · January Target $161.49',
+      category: 'Walking Pad · BF/CM Low $161.49 · 26 Dec: Above (Wait)',
       badge: 'Best Under $200',
       amazonUrl: 'https://www.amazon.com/s?k=UREVO+Strol+2E+Pro&tag=sktiger-20',
-      priceRange: 'About $161 (Amazon, 30 Nov 2026)',
+      priceRange: '$219.99 at UREVO, pre-order (26 Dec 2026); no Amazon price',
       specs: '12% incline (listing title) · 0.6–4 mph walking, up to 6.2 mph running mode · folds · remote and app (listing)',
       pros: [
-        'A 12% incline and a safety handle for about $161 on Amazon',
-        'The lowest price we have dated for it, below UREVO’s own $171.99',
-        'Ships as a parcel; folds for storage, per the listing',
+        'A 12% incline and a safety handle on a pad that ships as a parcel',
+        'UREVO shows a “30-Day Price Guarantee” badge on the product page',
+        'Folds for storage, per the listing',
         'Remote control with a one-key mute, per the listing',
       ],
       cons: [
-        'UREVO’s direct return window is 14 days from receipt, unused',
-        'Two UREVO listings describe the running mode slightly differently; check the bullets',
+        '$219.99 on 26 December is 36.2% above the $161.49 Cyber Monday low',
+        'Amazon listing “Currently unavailable.” with no price on 24 and 26 December',
+        'Pre-order at UREVO, shipping estimated 6 January 2027',
         'The incline is set by hand, not from the remote',
       ],
       bottomLine:
-        'The cheapest machine here with incline and a jogging mode. A January price at or below $161.49 beats our record.',
-      description: `The Strol 2E Pro is the budget pick. The Amazon listing on this card showed $161.49 on 30 November 2026; its title gives a 12% incline, a safety handle and an app, and its bullets describe a 0.6 to 4 mph walking mode with the handle folded and an open running mode up to 6.2 mph, an LED display and a remote with one-key mute. UREVO’s own US store had it at $171.99 the same day against a $259.99 “compare at” price. Our earlier records show $189.99 at UREVO’s checkout in October, $198 to $220 on Amazon in early November and $177.64 on another UREVO Amazon listing on 28 November, so $161.49 is the lowest we have dated. That other listing adds a 44 lb weight and tool-free folding. Bought direct, UREVO accepts returns within 14 days of receipt, unused, with the buyer paying return shipping. Do not confuse it with the flat Strol 2E, which has no incline.`,
+        'Above its low by $58.50 on 26 December. Wait for a price at or below $161.49 if you can.',
+      description: `The Strol 2E Pro is the budget pick. The Amazon listing on this card showed $161.49 on Cyber Monday, 30 November 2026, the lowest price we have dated for it. On 24 and 26 December Amazon’s API returned no price, and on 26 December it showed the listing as “Currently unavailable.” Its bullets still describe a 0.6 to 4 mph walking mode with the handle folded, an open running mode up to 6.2 mph, an LED display and a remote with one-key mute. UREVO’s own US store showed $219.99 against $259.99, “Save $40”, with “Pre Order. Estimated shipping date: Jan 6, 2027”, up from $171.99 on 28 and 30 November. That is $58.50, or 36.2%, above the low. Earlier records: $189.99 at UREVO’s checkout in October, $198 to $220 on Amazon in early November and $177.64 on another UREVO Amazon listing on 28 November. Bought direct, UREVO accepts returns within 14 days of receipt, unused, with the buyer paying return shipping. Do not confuse it with the flat Strol 2E, which has no incline.`,
     },
     {
       id: 'walkingpad-z1',
       name: 'WalkingPad Z1',
       reviewUrl: '/walkingpad-z1-review/',
-      category: 'Fold-in-Half Walking Pad · January Target $265.04',
+      category: 'Fold-in-Half Walking Pad · BF/CM Low $265.04 · 26 Dec: Above (Wait)',
       badge: 'Best Walking Pad',
       amazonUrl: 'https://www.amazon.com/s?k=WalkingPad+Z1+Foldable+Walking+Treadmill&tag=sktiger-20',
-      priceRange: 'About $265 (Amazon, 30 Nov 2026)',
+      priceRange: '$299 (Amazon and WalkingPad, 26 Dec 2026)',
       specs: '47.6 in. belt length · 1–4 mph · 242 lb capacity · about 50 lb · 4.1 in. high · folds in half (listing)',
       pros: [
-        'About $34 below the $299 we recorded on Amazon on 20 October',
+        'WalkingPad’s own store offers 30-day price protection on direct orders',
         'A 47.6-inch belt on a pad that folds in half for storage',
         'Brushless motor and a slim 4.1-inch profile, per the listing',
         'WalkingPad allows 30 days from delivery on direct returns',
@@ -470,153 +525,153 @@ export default {
       cons: [
         'Walking only: 4 mph top speed, no incline, no handlebar',
         'A 242 lb limit leaves little margin for heavier walkers',
-        'WalkingPad’s own store was higher, at $279 to $299',
+        '$299 on 26 December is 12.8% above the $265.04 Black Friday week low',
       ],
       bottomLine:
-        'The desk-walking pick. The price has held at $265.04 since 27 November; a January price at or below that matches it.',
-      description: `The Z1 suits a resolution to walk more during the working day. The Amazon listing gives a 47.6-inch walking belt, 1 to 4 mph, a 242 lb limit, about 50 lb, a 4.1-inch height, a fold-in-half design and a brushless motor. Amazon showed $265.04 on 30 November 2026, the same as on 27 and 28 November and about $34 below the $299 we recorded on 20 October. WalkingPad’s own store listed the grey Z1 at $299 and the white at $279, both against $329, on the same day. Bought direct, WalkingPad allows returns within 30 days of delivery, deducting applicable return shipping. It is a walking pad, not a jogging pad: 4 mph is a brisk walk. Our full Z1 review covers noise, folding and the warranty.`,
+        'The desk-walking pick, but $33.96 above its low on 26 December. Wait, or buy direct with price protection.',
+      description: `The Z1 suits a resolution to walk more during the working day. The Amazon listing gives a 47.6-inch walking belt, 1 to 4 mph, a 242 lb limit, about 50 lb, a 4.1-inch height, a fold-in-half design and a brushless motor. Amazon showed $265.04 on 27, 28 and 30 November 2026, $284.05 on 24 December and $299.00 on 26 December, sold by KINGSMITH WALKINGPAD against a “List Price:” of $329.00 and with no deal label. That is $33.96, or 12.8%, above the low, and back to the $299 we recorded on 20 October. WalkingPad’s own store showed the grey and white Z1 at $299 against $329 under a “HOLIDAY SALE” label on 26 December; on 30 November the white had been $279. Bought direct, WalkingPad offers 30-day price protection and allows returns within 30 days of delivery, deducting applicable return shipping. It is a walking pad, not a jogging pad: 4 mph is a brisk walk. Our full Z1 review covers noise, folding and the warranty.`,
     },
     {
       id: 'xterra-trx1000',
       name: 'Xterra Fitness TRX1000 Compact Series Treadmill',
-      category: 'Budget Folding Treadmill · January Target $370.17',
+      category: 'Budget Folding Treadmill · BF/CM Low $370.17 · 26 Dec: Above (Wait)',
       badge: 'Best Budget Folder',
       amazonUrl: 'https://www.amazon.com/s?k=Xterra+Fitness+TRX1000+Compact+Treadmill&tag=sktiger-20',
-      priceRange: 'About $370 (Amazon, 30 Nov 2026)',
+      priceRange: '$499.99 at XTERRA (26 Dec 2026); no Amazon price',
       specs: '2.25 HP motor · 16 x 50 in. surface · 5 in. LCD · folding deck (listing) · 0.5–10 mph, 250 lb (XTERRA)',
       pros: [
-        'A real folding treadmill with a 16 by 50-inch surface for about $370',
-        'Price unchanged on Amazon since 26 November',
+        'A real folding treadmill with a 16 by 50-inch surface',
+        'XTERRA’s own store had it in stock on 26 December',
         'XTERRA allows 60 days for unused, boxed direct returns',
         'Far lighter than the full-size treadmills here, per XTERRA',
       ],
       cons: [
         'Incline is three manual positions, not powered (XTERRA)',
         'A 250 lb limit and a 16-inch-wide surface',
-        'We could not read XTERRA’s store on 30 November',
+        '$499.99 at XTERRA is 35.1% above the $370.17 Amazon low; no Amazon price on 26 December',
       ],
       bottomLine:
-        'A first treadmill for a small home that wants to jog. $370.17 or less in January matches our record.',
-      description: `The TRX1000 is the budget folder. The Amazon listing gives a 2.25 HP motor, a 16 by 50-inch walking and running surface, a 5-inch LCD, a steel frame and a folding deck, and XTERRA’s product page, read for our Christmas page on 28 November 2026, added 0.5 to 10 mph, three levels of manual incline, a 250 lb limit and a 103.6 lb machine weight. Amazon showed $370.17 on 30 November, as on 26 and 28 November, while XTERRA’s own store listed $449.99 on 28 November; XTERRA’s store did not return a readable price to us today. Check the seller line on the Amazon listing, because the gap is large. XTERRA’s warranty, as recorded on 28 November, is lifetime on the frame, one year on the motor and 90 days on parts and labour.`,
+        'A first treadmill for a small home. $129.82 above its low on 26 December, so wait if you can.',
+      description: `The TRX1000 is the budget folder. The Amazon listing gives a 2.25 HP motor, a 16 by 50-inch walking and running surface, a 5-inch LCD, a steel frame and a folding deck, and XTERRA’s product page, read for our Christmas page on 28 November 2026, added 0.5 to 10 mph, three levels of manual incline, a 250 lb limit and a 103.6 lb machine weight. Amazon showed $370.17 on 26, 28 and 30 November. On 24 December Amazon’s API returned no price, and on 26 December it showed the listing as “Currently unavailable.” XTERRA’s own store showed “Sale price $499.99 Regular price $599.99 (Save $100)” on 26 December, up from $449.99 on 28 November. That is $129.82, or 35.1%, above the Amazon low, and $50 above XTERRA’s own late-November price. XTERRA’s warranty, as recorded on 28 November, is lifetime on the frame, one year on the motor and 90 days on parts and labour.`,
     },
     {
       id: 'nordictrack-t-series-5',
       name: 'NordicTrack T Series 5',
-      category: 'Folding Treadmill With Powered Incline · January Target $445.75',
+      category: 'Folding Treadmill With Powered Incline · BF/CM Low $445.75 · 26 Dec: Above (Wait)',
       badge: 'Best Budget Incline',
       amazonUrl: 'https://www.amazon.com/s?k=NordicTrack+T+Series+5+Treadmill&tag=sktiger-20',
-      priceRange: 'About $446 (Amazon, 30 Nov 2026)',
+      priceRange: '$599 (Amazon, 24 and 26 Dec 2026)',
       specs: '0–10 mph · 0–10% incline · KeyFlex cushioning · LCD display (listing) · 55 in. belt, 300 lb (NordicTrack)',
       pros: [
-        'A powered 10% incline and 10 mph for under $450',
-        'About $144 below the roughly $590 we saw on Amazon on 13 October',
-        'Below the $479 Amazon deal posted on 6 January 2026',
+        'A powered 10% incline and 10 mph',
+        'Sold by Amazon.com on 26 December',
+        'Its Black Friday week price, $445.75, was below last January’s $479 deal',
         'Works without a membership; iFIT runs from your own phone or tablet if wanted',
       ],
       cons: [
         'Retailers list the belt as 18 inches wide, narrow for running',
         'iFIT features on the listing need a paid iFIT Train membership',
-        'A price tracker recorded a lower $418.99 earlier in 2026, undated',
+        '$599 on 26 December is 34.4% above the $445.75 low, with no deal label',
       ],
       bottomLine:
-        'The cheapest powered-incline treadmill here. $445.75 is below last January’s dated deal; a January price must beat it.',
-      description: `The T Series 5 is NordicTrack’s entry treadmill and the one machine here with a dated January price in our records. The Amazon listing showed $445.75 on 30 November 2026, as on 28 November, inside Amazon’s Cyber Monday deal per our NordicTrack Cyber Monday page, and describes 0 to 10 mph, a 0 to 10% incline, KeyFlex cushioning and an LCD display, with iFIT workouts run from your own device if you pay for the iFIT Train membership. NordicTrack’s product data, as recorded in October, gives a 55-inch belt length and a 300 lb maximum user weight. Price history: about $590 on Amazon on 13 October, a $479 Amazon deal posted on 6 January 2026, and a tracker low of $418.99 at an undated point earlier in 2026. So last January’s dated deal was higher than today’s price. Treat it as a walking and light-jogging machine.`,
+        '$153.25 above its Black Friday low on 26 December. Wait; last January’s $479 deal would still be $120 less.',
+      description: `The T Series 5 is NordicTrack’s entry treadmill and the one machine here with a dated January price in our records. The Amazon listing showed $445.75 on 28 and 30 November 2026, inside Amazon’s Cyber Monday deal per our NordicTrack Cyber Monday page, and $599.00 on 24 and 26 December, sold by Amazon.com with no list price or deal label: $153.25, or 34.4%, above the low. The listing describes 0 to 10 mph, a 0 to 10% incline, KeyFlex cushioning and an LCD display, with iFIT workouts run from your own device if you pay for the iFIT Train membership. NordicTrack’s product data, as recorded in October, gives a 55-inch belt length and a 300 lb maximum user weight. Price history: about $590 on Amazon on 13 October, a $479 Amazon deal posted on 6 January 2026, and a tracker low of $418.99 at an undated point earlier in 2026. So the 26 December price is above every one of them. Treat it as a walking and light-jogging machine.`,
     },
     {
       id: 'horizon-7-0-at',
       name: 'Horizon 7.0 AT',
       reviewUrl: '/horizon-7-0-at-treadmill/',
-      category: 'Running Treadmill · January Target $934',
+      category: 'Running Treadmill · BF/CM Low $934 · 26 Dec: At the Low (Buy)',
       badge: 'Best Value Running',
       amazonUrl: 'https://www.amazon.com/s?k=Horizon+Fitness+7.0+AT+Treadmill&tag=sktiger-20',
-      priceRange: '$934 with code (Horizon, 30 Nov 2026)',
+      priceRange: '$934 with code STRONGEST165 (Horizon, 26 Dec 2026)',
       specs: '20 x 60 in. deck · 0.5–12 mph (listing) · 0–15% incline · 325 lb capacity · folds (Horizon)',
       pros: [
-        'A 60-inch deck and 12 mph for $934 with Horizon’s code',
-        'The same $934 to $935 at every check since 13 October',
+        'A 60-inch deck and 12 mph for $934 with Horizon’s code, ending 9 January',
+        'At its Black Friday low; Amazon was $934.99 the same day',
         'Horizon refunds the price difference for one week after a direct purchase',
         'Connects to Peloton, Strava and Zwift apps, per the listing',
       ],
       cons: [
-        'Amazon returned no price for this listing on 30 November',
+        'Amazon was $1,099.00 on 24 December, so its price swings',
         'The $2,100 “regular” price is one we have never seen it sell at',
         'Freight delivery can take up to about three weeks on Horizon’s estimate',
       ],
       bottomLine:
-        'The value running treadmill. $934 has held all autumn, so a January price at that level loses nothing.',
-      description: `For a resolution to run, the 7.0 AT is the value pick. The Amazon listing gives a 20 by 60-inch deck with three-zone cushioning, 0.5 to 12 mph, quick-dial speed and incline controls and app compatibility with Peloton, Strava and Zwift; Horizon’s page, as recorded on our Christmas page, adds a 0 to 15% incline, a 325 lb limit, a 277 lb machine weight and lifetime frame and motor cover. On 30 November 2026 Horizon’s store showed $1,099 against a $2,100 regular price, or $934 with code CYBERMON165, ending 5 December. Amazon’s API returned no price for the listing that day. Our records show $934.99 on Amazon on 13 October, $934 with a code at Horizon on 14 October and 23 November, and $934.98 on Amazon on 23 and 28 November. Horizon will refund a price difference for one week after a direct purchase.`,
+        'The value running treadmill, at its Black Friday low on 26 December. Buy if it suits you.',
+      description: `For a resolution to run, the 7.0 AT is the value pick. The Amazon listing gives a 20 by 60-inch deck with three-zone cushioning, 0.5 to 12 mph, quick-dial speed and incline controls and app compatibility with Peloton, Strava and Zwift; Horizon’s page, as recorded on our Christmas page, adds a 0 to 15% incline, a 325 lb limit, a 277 lb machine weight and lifetime frame and motor cover. On 26 December 2026 Horizon’s store showed a sale price of $1,099.00 against a $2,100.00 regular price, “Only $934 with code STRONGEST165. Ends 1/9”, plus “Free Mat with code FREEMAT”. Amazon showed $934.99, sold by Amazon.com against a “List Price:” of $1,099.00, after $1,099.00 on 24 December. On 30 November Horizon had the same $934 with code CYBERMON165. Our records also show $934.99 on Amazon on 13 October, $934 with a code at Horizon on 14 October and 23 November, and $934.98 on Amazon on 23 and 28 November. Horizon will refund a price difference for one week after a direct purchase.`,
     },
     {
       id: 'sole-f63',
       name: 'Sole F63',
       reviewUrl: '/sole-f63-treadmill/',
-      category: 'Running Treadmill · January Target $1,099.99',
+      category: 'Running Treadmill · BF/CM Low $1,099.99 · 26 Dec: At the Low (Buy)',
       badge: 'Best Sole Value',
       amazonUrl: 'https://www.amazon.com/s?k=SOLE+F63+Folding+Treadmill&tag=sktiger-20',
-      priceRange: '$1,099.99 (Sole, 30 Nov 2026)',
+      priceRange: '$1,099.99 (Sole, 26 Dec 2026, “Ends Dec 27”)',
       specs: '20 x 60 in. deck · up to 12 mph · 15 incline levels · 325 lb capacity · brushless motor · folds (listing)',
       pros: [
-        '$1,099.99 at Sole with free shipping, the same price since 28 October',
+        '$1,099.99 at Sole with free shipping, its Black Friday low, on 26 December',
         'Lifetime frame and motor warranty, per Sole’s page',
         'Sole publishes a clear delivery estimate: about 10–14 business days',
         'Free SOLE+ app with no monthly subscription, per Sole',
       ],
       cons: [
-        'Sole’s pages give conflicting end dates for the offer: 30 November and 6 December',
+        'Sole’s “Holiday Sale price” says it ends 27 December',
         'A change-of-mind direct return costs $300 plus 10% restocking',
-        'Amazon returned no price for this listing on 30 November',
+        'Amazon listing “Currently unavailable.” with no price on 26 December',
       ],
       bottomLine:
-        'The clearest delivery and warranty terms here. Any January price at or below $1,099.99 matches the autumn.',
-      description: `The F63 is Sole’s best-known treadmill. The Amazon listing gives a brushless motor, up to 12 mph, 15 incline levels, a 20 by 60-inch deck with 18 mm cushioning, a kick-release hydraulic fold and a 325 lb limit, and notes freight with curbside service only. Sole’s product page on 30 November 2026 showed a “Cyber Monday price” of $1,099.99 against $1,199.99, with shipping cut from $49.99 to $0, “Ends Monday, November 30”, while the site banner said Cyber Monday ends 6 December. We recorded $1,099.99 at Sole on 28 October and at Sole and Amazon on 23 and 28 November, so this is a steady price rather than a new low. Sole says it ships LTL freight to your curb in about 10 to 14 business days. Its 30-day return applies only to direct orders and deducts $300 return shipping plus 10% restocking on treadmills.`,
+        'At its Black Friday low on 26 December, with the clearest delivery and warranty terms here. Buy by 27 December if it suits you.',
+      description: `The F63 is Sole’s best-known treadmill. The Amazon listing gives a brushless motor, up to 12 mph, 15 incline levels, a 20 by 60-inch deck with 18 mm cushioning, a kick-release hydraulic fold and a 325 lb limit, and notes freight with curbside service only. Sole’s product page on 26 December 2026 showed a “Holiday Sale price” of $1,099.99 against $1,199.99, “Save $100”, “Ends Dec 27”, with shipping cut from $49.99 to $0 “Through Sunday 12/27”. Amazon’s API showed the listing as “Currently unavailable.” with no price. On 30 November Sole showed the same $1,099.99 as a “Cyber Monday price”. We recorded $1,099.99 at Sole on 28 October and at Sole and Amazon on 23 and 28 November, so this is a steady price at the low rather than a new one. Sole says it ships LTL freight to your curb in about 10 to 14 business days. Its 30-day return applies only to direct orders and deducts $300 return shipping plus 10% restocking on treadmills.`,
     },
     {
       id: 'sole-f80',
       name: 'Sole F80',
       reviewUrl: '/sole-f80-treadmill/',
-      category: 'Touchscreen Running Treadmill · January Target $1,499.99',
+      category: 'Touchscreen Running Treadmill · BF/CM Low $1,499.99 · 26 Dec: At the Low (Buy)',
       badge: 'Best for Heavier Runners',
       amazonUrl: 'https://www.amazon.com/s?k=SOLE+F80+Folding+Treadmill&tag=sktiger-20',
-      priceRange: 'About $1,500 (Amazon and Sole, 30 Nov 2026)',
+      priceRange: '$1,499.99 (Sole, 26 Dec 2026, “Ends Dec 27”)',
       specs: '10.1 in. touchscreen · 0.5–12 mph · 15 incline levels · 20 x 60 in. deck · 350 lb capacity · 3.25 HP (Sole)',
       pros: [
         'A 350 lb limit, the highest of the picks here',
-        'Same $1,499.99 on Amazon and at Sole on 30 November',
-        'Sole added free shipping and a free SOLE Equipment Mat (sold at $99.99) to 30 November',
+        '$1,499.99 at Sole on 26 December, the same as its Black Friday price',
+        'Free curbside shipping through Sunday 27 December, per Sole',
         'Lifetime frame and motor warranty, per Sole’s page',
       ],
       cons: [
-        'Not a new low: $1,499.99 on 23 November too',
-        'Ships LTL freight, curbside only, per the listing',
+        'The free SOLE Equipment Mat offered on 30 November was not shown on 26 December',
+        'Amazon listing “Currently unavailable.” with no price on 26 December',
         'At $1,599.99 regular, the offer saves $100',
       ],
       bottomLine:
-        'The pick for heavier runners who want a screen without a subscription. $1,499.99 is the January bar.',
-      description: `The F80 is the step up from the F63 for heavier users. Sole’s product page on 30 November 2026 gives a 3.25 HP brushless motor, 0.5 to 12 mph, 15 incline levels, a 20 by 60-inch cushioned deck, a 350 lb limit, a 10.1-inch WiFi touchscreen for video workouts and screen mirroring, and folded dimensions of 48 by 36 by 66 inches; the Amazon listing agrees on 12 mph, 15 incline levels, the deck and 350 lb. Sole showed $1,499.99 against $1,599.99, with free shipping and a free SOLE Equipment Mat, “Ends Monday, November 30”; Amazon was also $1,499.99. Our Sole Black Friday page recorded $1,499.99 on 23 November, with Amazon matching. Sole quotes curbside delivery in 10 to 14 business days, with in-room delivery and assembly as upgrades, and describes SOLE+ as free with no monthly subscription.`,
+        'At its Black Friday price on 26 December, minus the free mat. Buy by 27 December if it suits you.',
+      description: `The F80 is the step up from the F63 for heavier users. Sole’s product page on 30 November 2026 gives a 3.25 HP brushless motor, 0.5 to 12 mph, 15 incline levels, a 20 by 60-inch cushioned deck, a 350 lb limit, a 10.1-inch WiFi touchscreen for video workouts and screen mirroring, and folded dimensions of 48 by 36 by 66 inches; the Amazon listing agrees on 12 mph, 15 incline levels, the deck and 350 lb. On 26 December Sole showed a “Holiday Sale price” of $1,499.99 against $1,599.99, “Save $100”, “Ends Dec 27”, with free shipping “Through Sunday 12/27” and no free mat; Amazon’s API showed the listing as “Currently unavailable.” with no price. On 30 November Sole and Amazon were both $1,499.99, and Sole added a free SOLE Equipment Mat sold at $99.99. Our Sole Black Friday page recorded $1,499.99 on 23 November, with Amazon matching. Sole quotes curbside delivery in 10 to 14 business days, with in-room delivery and assembly as upgrades, and describes SOLE+ as free with no monthly subscription.`,
     },
     {
       id: 'nordictrack-commercial-1750',
       name: 'NordicTrack Commercial 1750',
       reviewUrl: '/nordictrack-commercial-1750-treadmill/',
-      category: 'Premium Connected Treadmill · January Target $1,960.69',
+      category: 'Premium Connected Treadmill · BF/CM Low $1,960.69 · 26 Dec: Below the Low (Buy)',
       badge: 'Premium Pick',
       amazonUrl: 'https://www.amazon.com/s?k=NordicTrack+Commercial+1750+Treadmill&tag=sktiger-20',
-      priceRange: 'About $1,961 (Amazon, 30 Nov 2026)',
+      priceRange: '$1,799 (Amazon, 24 and 26 Dec 2026)',
       specs: '16 in. pivoting touchscreen · 0–12 mph · -3% to 12% incline · RunFlex cushioning · folds (listing)',
       pros: [
         'Decline to -3% as well as 12% incline, which no other pick has',
         'A 16-inch touchscreen that pivots for off-treadmill classes',
-        'About $38 below the $1,999 we recorded on Amazon on 28 October',
+        '$161.69 (8.2%) below its Black Friday week low on 26 December',
         'Works out of the box; the membership is optional, per the listing',
       ],
       cons: [
         'Guided workouts and auto-adjust need iFIT Pro at $39 a month, per the listing',
-        'No Cyber Monday deal label on Amazon on 30 November',
+        'No deal label on Amazon on 26 December, only a $2,299 “List Price:”',
         'We could not read NordicTrack’s own store',
       ],
       bottomLine:
-        'The premium pick for someone who will use classes. Only a small autumn cut, so $1,960.69 is the January bar.',
-      description: `The Commercial 1750 suits a resolution built around guided classes. The Amazon listing gives a 16-inch pivoting touchscreen, 0 to 12 mph, incline from -3% to 12%, RunFlex cushioning and a folding frame with assisted lowering, and says an iFIT Pro membership at $39 a month unlocks the guided workouts, auto-adjusting speed and incline and streaming. On 30 November 2026 Amazon showed $1,960.69, the same as on 28 November and with no Cyber Monday deal label, per our NordicTrack Cyber Monday page. We recorded $1,999.99 at NordicTrack on 14 October and $1,999 on Amazon on 28 October, so the autumn move was about $38. Our Black Friday page had set $1,700 as the price worth waiting for; nothing we have seen has reached it. Count a year of iFIT Pro in the real cost if you will use it.`,
+        'The premium pick for someone who will use classes, and below its Black Friday price on 26 December.',
+      description: `The Commercial 1750 suits a resolution built around guided classes. The Amazon listing gives a 16-inch pivoting touchscreen, 0 to 12 mph, incline from -3% to 12%, RunFlex cushioning and a folding frame with assisted lowering, and says an iFIT Pro membership at $39 a month unlocks the guided workouts, auto-adjusting speed and incline and streaming. On 26 December 2026 Amazon showed $1,799.00, sold by Amazon.com against a “List Price:” of $2,299.00, with no deal label, the same as on 24 December. That is $161.69, or 8.2%, below the $1,960.69 of 28 and 30 November, and the lowest price we have dated for it. We recorded $1,999.99 at NordicTrack on 14 October and $1,999 on Amazon on 28 October. Our Black Friday page had set $1,700 as the price worth waiting for; $1,799 has not reached it. Our timing guide notes the name has covered more than one machine, so check that the listing names model NTL17125. Count a year of iFIT Pro in the real cost if you will use it.`,
     },
   ],
 };
