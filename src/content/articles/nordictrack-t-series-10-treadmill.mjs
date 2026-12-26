@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-07',
-  modified: '2026-12-25',
+  modified: '2026-12-26',
   socialProof: '1.1k',
   h1: ['NordicTrack T Series 10', 'Treadmill Review'],
   standfirst:

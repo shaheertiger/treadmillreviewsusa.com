@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-17',
-  modified: '2026-12-17',
+  modified: '2026-12-26',
   socialProof: '1.1k',
   h1: ['What Is', 'Apple GymKit?'],
   standfirst:

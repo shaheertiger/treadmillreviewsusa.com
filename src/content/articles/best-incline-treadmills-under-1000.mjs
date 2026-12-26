@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-01',
-  modified: '2026-12-22',
+  modified: '2026-12-26',
   socialProof: '1.2k',
   h1: ['Best Incline Treadmills', 'Under $1000'],
   standfirst:

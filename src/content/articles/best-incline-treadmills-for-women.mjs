@@ -72,7 +72,7 @@ export default {
             We deliberately mixed sizes. Two picks are full folding treadmills with 50 to 60-inch decks, one is a
             fully assembled machine that folds flat, and two are compact machines with 42.5 and 48-inch belts for
             walkers short on space. If you are over about 5 foot 10 and plan to jog, skip the compact pair and look
-            at the Horizon T202 or the wider list in our guide to the
+            at the <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon T202</a> or the wider list in our guide to the
             <a href="/best-incline-treadmills-under-1000/" class="text-[#0F62FE] font-medium">best incline treadmills under $1,000</a>.
           </p>`,
     },
@@ -192,7 +192,7 @@ export default {
           </p>
           <p>
             The practical result: if you are about 5 foot 3 or shorter and only walk, the 48-inch Vitalwalk is enough
-            belt and saves floor space. The 42.5-inch MERACH T12 is shorter than our belt guide&rsquo;s minimum even for the
+            belt and saves floor space. The 42.5-inch <a href="/merach-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>MERACH T12</a> is shorter than our belt guide&rsquo;s minimum even for the
             shortest walkers, so treat it as a budget compromise for slow incline walking, not a jogging machine. Anyone
             who wants to jog should buy the Horizon T202.
           </p>`,
@@ -310,7 +310,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            Two kinds of fold are on this list. The Horizon and the WELLFIT fold upwards with a hydraulic cylinder that
+            Two kinds of fold are on this list. The Horizon and the <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> fold upwards with a hydraulic cylinder that
             helps lift and lower the deck, which saves floor area but leaves a tall machine standing against a wall. The
             Sunny and the Vitalwalk fold flat instead, to 11.4 and about 9.5 inches high, so they can slide under a bed
             or a sofa if the gap is high enough and the room is long enough. The MERACH folds into a compact block.
@@ -318,7 +318,7 @@ export default {
           <p>
             Weight matters if you will move it alone. Horizon gives 187 lb for the T202, which is light for a 60-inch
             treadmill but still a two-person delivery. None of the other four listings gives a machine weight, so check
-            the shipping weight on the listing&rsquo;s product information table before you plan to carry it upstairs.
+            the <a href="/how-much-does-a-treadmill-weigh/" class="text-[#0F62FE] font-medium" data-autolink>shipping weight</a> on the listing&rsquo;s product information table before you plan to carry it upstairs.
             Decibel claims are made by the sellers under their own conditions and are not a measured comparison; treat
             &ldquo;under 40 dB&rdquo; and &ldquo;under 45 dB&rdquo; as a sign the maker cared about noise, not as a promise
             about your floor.
@@ -356,7 +356,7 @@ export default {
             with one year of parts and labour on Horizon&rsquo;s page.
           </p>
           <p>
-            Budget for extras too. A treadmill mat protects the floor and dampens vibration, and a full-size folding
+            Budget for extras too. A <a href="/do-you-need-a-treadmill-mat/" class="text-[#0F62FE] font-medium" data-autolink>treadmill mat</a> protects the floor and dampens vibration, and a full-size folding
             machine like the T202 may need a second person for delivery and assembly. Horizon&rsquo;s page also sells
             optional three- and five-year parts-and-labour extensions for $119.99 and $149.99.
           </p>`,
@@ -370,7 +370,7 @@ export default {
             will ever jog, and where the machine will live.
           </p>
           <ul>
-            <li><strong>Under about 5 foot 3, walking only, small room:</strong> the Vitalwalk Apollo 11 Pro. Its 48-inch belt matches our belt guide&rsquo;s minimum for your height, it reaches 15%, and it folds to about 9.5 inches high.</li>
+            <li><strong>Under about 5 foot 3, walking only, small room:</strong> the <a href="/vitalwalk-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>Vitalwalk Apollo 11</a> Pro. Its 48-inch belt matches our belt guide&rsquo;s minimum for your height, it reaches 15%, and it folds to about 9.5 inches high.</li>
             <li><strong>Any height, walking, no tools or assembly:</strong> the Sunny Fully Assembled. It reaches 15%, has a 20-inch-wide, 53-inch surface and arrives built.</li>
             <li><strong>You might jog or run, or you are taller than about 5 foot 10:</strong> the Horizon T202. It is the only pick with a 60-inch deck and 12 mph, and the only one with a published step-on height.</li>
             <li><strong>You want the highest weight rating or a sturdier-feeling frame:</strong> the WELLFIT, rated to 500 lb with a 50 by 20-inch belt.</li>

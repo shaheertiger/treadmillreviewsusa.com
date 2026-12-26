@@ -11,9 +11,9 @@ export default {
   crumbLabel: 'WalkingPad C2',
   kicker: 'Product Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-01',
-  modified: '2026-12-07',
+  modified: '2026-12-26',
   socialProof: '1.9k',
   h1: ['WalkingPad C2', 'Review: The Narrowest Fold, the Lowest Limit'],
   standfirst:

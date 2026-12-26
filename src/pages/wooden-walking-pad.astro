@@ -15,7 +15,7 @@ const PRODUCTS = [
     badge: "Wood-grain finish, not solid wood",
     amazonUrl: "https://www.amazon.com/dp/B0HBQ14MKL?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/21rN0hh3XKL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "$97.50 (Amazon, 26 Dec 2026)",
     priceBounds: {"low":97.5,"high":97.5},
@@ -41,7 +41,7 @@ const PRODUCTS = [
     badge: "Woodgrain trim, 265 lb limit",
     amazonUrl: "https://www.amazon.com/dp/B0DHRYHTJK?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41f-+UOD7EL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "$79.99 (Amazon, 26 Dec 2026)",
     priceBounds: {"low":79.99,"high":79.99},
@@ -230,6 +230,14 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
       <p class="ed-disclosure">
         Some links on this page are affiliate links: we may earn a commission at no cost to you. <a href="/editorial-standards/">How we review.</a>
       </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#flexispot-wood-grain-pad"><img src="https://m.media-amazon.com/images/I/21rN0hh3XKL._SL500_.jpg" alt="FLEXISPOT Wood Grain Walking Pad" width="500" height="500" decoding="async" /></a>
+          <a href="#homjoones-woodgrain-pad"><img src="https://m.media-amazon.com/images/I/41f-+UOD7EL._SL500_.jpg" alt="HomJoones Black and Woodgrain Walking Pad" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>FLEXISPOT Wood Grain Walking Pad · HomJoones Black and Woodgrain Walking Pad</figcaption>
+      </figure>
 
       <div class="ed-body prose prose-lg">
         <p class="ed-lead">

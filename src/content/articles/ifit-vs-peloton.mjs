@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-08',
-  modified: '2026-12-25',
+  modified: '2026-12-26',
   socialProof: '2.1k',
   h1: ['iFIT vs Peloton:', 'Two Ecosystems, Two Kinds of Treadmill Buyer'],
   standfirst:

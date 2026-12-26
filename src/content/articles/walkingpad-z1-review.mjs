@@ -9,9 +9,9 @@ export default {
   crumbLabel: 'WalkingPad Z1',
   kicker: 'Product Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-20',
-  modified: '2026-12-07',
+  modified: '2026-12-26',
   socialProof: '1.9k',
   h1: ['WalkingPad Z1', 'Review: Folds in Half, Walks Only'],
   standfirst:

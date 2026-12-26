@@ -46,7 +46,7 @@ export default {
           <ul>
             <li><strong>Works with no membership:</strong> rowing, the resistance buttons, sliders or
             handle, the live numbers on the console (time, strokes, stroke rate and more) and a
-            Bluetooth heart rate monitor, per the manuals.</li>
+            Bluetooth <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>heart rate monitor</a>, per the manuals.</li>
             <li><strong>Needs a paid iFIT plan:</strong> the workout library, streaming on the screen,
             SmartAdjust, AI Coach and syncing with Strava, Garmin Connect and Apple Health, per the
             RW700 and RW900 Amazon listings (26 December 2026).</li>
@@ -166,7 +166,7 @@ export default {
           </p>
           <p>
             The RW700 manual also describes wireless headphone pairing from the screen. You put the
-            headphones in pairing mode near the console, touch an open area of the screen, choose the
+            <a href="/best-headphones-for-treadmill-running/" class="text-[#0F62FE] font-medium" data-autolink>headphones</a> in pairing mode near the console, touch an open area of the screen, choose the
             option to connect headphones and pick them from the list. The manual places this step
             inside the iFIT workout instructions, and it does not say whether pairing works in manual
             mode as well. Treat it as unconfirmed for a subscription-free row.

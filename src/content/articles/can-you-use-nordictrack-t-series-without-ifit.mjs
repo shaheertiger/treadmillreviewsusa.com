@@ -204,8 +204,8 @@ export default {
       heading: 'NordicTrack T Series Without iFIT: Model-by-Model Table',
       html: `          <p>
             <strong>Find your model in the left column, then read across: the screen type decides
-            almost everything else.</strong> The current models are the six T Series treadmills on
-            Amazon on 26 December 2026. The older ones are the T Series names whose owner's manuals
+            almost everything else.</strong> The current models are the six T Series <a href="/best-treadmills-on-amazon/" class="text-[#0F62FE] font-medium" data-autolink>treadmills on
+            Amazon</a> on 26 December 2026. The older ones are the T Series names whose owner's manuals
             we could read on ManualsLib the same day. Model numbers are from the manual cover, or
             from our T Series review where no manual was available.
           </p>
@@ -268,7 +268,7 @@ export default {
           </p>
           <ol>
             <li><strong>Insert the key into the console.</strong> First plug in the cord and press the
-            power switch on the frame into the reset position, then clip the key to your waistband.
+            <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> on the frame into the reset position, then clip the key to your waistband.
             If the treadmill has been in the cold, the manual says to let it warm to room temperature
             first.</li>
             <li><strong>Select the manual mode.</strong> The manual says: "Manual mode is selected
@@ -436,7 +436,7 @@ export default {
           <p>
             <strong>Buying used?</strong> Ask the seller to sign out of their iFIT account before you
             collect it, so you can sign in with your own. If the console is stuck at a sign-in or
-            update screen, our iFIT treadmill troubleshooting guide covers
+            update screen, our <a href="/ifit-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium" data-autolink>iFIT treadmill troubleshooting</a> guide covers
             the usual fixes.
           </p>`,
     },
@@ -525,7 +525,7 @@ export default {
           <p>
             If one of these older consoles will not respond, the problem is more likely the key, the
             power switch or a worn part than anything to do with iFIT. The turn-on guide linked above
-            covers the switch and key, and our old NordicTrack problems guide covers the rest.
+            covers the switch and key, and our old <a href="/nordictrack-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack problems</a> guide covers the rest.
           </p>`,
     },
     {
@@ -560,7 +560,7 @@ export default {
           </table></div>
           <p>
             Two notes. The listings give the Pro price ($39 a month) but not the Train price; our
-            model-by-model guide to NordicTrack treadmills without iFIT quotes iFIT's page at $15 a
+            model-by-model guide to <a href="/nordictrack-treadmills-without-ifit/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack treadmills without iFIT</a> quotes iFIT's page at $15 a
             month for Train when it checked on 8 December 2026. iFIT marks its prices as subject to
             change. And the second T Series 5 listing (B0GZHXHLK7) includes one month of Train in the
             box: when the month ends, the treadmill carries on in manual mode.
@@ -589,7 +589,7 @@ export default {
           </p>
           <p>
             <strong>Heart-rate straps.</strong> The T Series 5 manual says the console "is compatible
-            with all Bluetooth heart rate monitors"; the T 6.5 S edition says "all Bluetooth Smart
+            with all Bluetooth <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>heart rate monitors</a>"; the T 6.5 S edition says "all Bluetooth Smart
             heart rate monitors". You pair by pressing iFIT Sync, and if several monitors are in range
             the console picks the strongest signal. Holding iFIT Sync until the LED turns solid green
             disconnects every Bluetooth link, the heart-rate monitor included.

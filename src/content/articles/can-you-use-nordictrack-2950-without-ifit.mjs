@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-24',
-  modified: '2026-12-24',
+  modified: '2026-12-26',
   socialProof: '1.2k',
   h1: ['Can You Use the NordicTrack 2950', 'Without iFIT?'],
   standfirst:

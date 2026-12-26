@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Fitness Trackers',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-26',
   socialProof: '1.9k',
   h1: ['Best Fitness Trackers', 'and What They Really Cost'],
   standfirst:

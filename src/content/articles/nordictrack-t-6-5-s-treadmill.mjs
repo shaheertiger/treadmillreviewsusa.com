@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'NordicTrack T 6.5 S',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-09-15',
-  modified: '2026-12-25',
+  modified: '2026-12-26',
   socialProof: '2.1k',
   h1: ['NordicTrack T 6.5 S', 'Treadmill Review'],
   standfirst:

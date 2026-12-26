@@ -165,11 +165,11 @@ export default {
             walking pad for running: every pad on this page tops out at 4 mph or below.
           </p>
           <ul>
-            <li><strong>Around $270 to $300:</strong> MERACH W50, $269.99 on Amazon, with 12% incline and 400 lb, against
+            <li><strong>Around $270 to $300:</strong> MERACH W50, $269.99 on Amazon, with <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% incline</a> and 400 lb, against
             the WalkingPad Z1, $299.00, flat, 242 lb, folds in half (26 Dec 2026).</li>
             <li><strong>Around $315 to $400:</strong> MERACH UltraWalk W60, $314.99, with 12-level incline and 330 lb
-            sustained, against the WalkingPad C2, $399.00, 220 lb, with FootSense.</li>
-            <li><strong>Heavier walkers:</strong> the W60’s 330 lb sustained rating beats the WalkingPad A1 Pro’s 300 lb,
+            sustained, against the <a href="/walkingpad-c2-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad C2</a>, $399.00, 220 lb, with FootSense.</li>
+            <li><strong>Heavier walkers:</strong> the W60’s 330 lb sustained rating beats the <a href="/walkingpad-a1-pro-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad A1 Pro</a>’s 300 lb,
             and costs $184 less.</li>
             <li><strong>Warranty:</strong> WalkingPad gives one year; Merach gives one year plus a second for registered
             members on its own store, and some of its Amazon listings say three years.</li>
@@ -399,7 +399,7 @@ export default {
             disagree.
           </p>
           <ul>
-            <li><strong>MERACH W60:</strong> “1.25 CHP / 3.5 HP peak brushless motor with Hall sensor control, a 105mm
+            <li><strong>MERACH W60:</strong> “1.25 CHP / 3.5 HP peak <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a> with Hall sensor control, a 105mm
             motor, and dual-vent cooling”, on both the Amazon listing and Merach’s store. This is the clearest rating on
             the page: the continuous figure is what the motor can sustain.</li>
             <li><strong>MERACH W50:</strong> “3.5 HP brushless” in one Amazon listing and “max 3.5 HP” in another, for the

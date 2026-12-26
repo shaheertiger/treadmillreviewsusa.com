@@ -153,7 +153,7 @@ export default {
           <ul>
             <li><strong>Price:</strong> $1,799.99 at Yesoul (stated price $2,299.99), 26 December 2026, with a $50 gift card through code GIFT50. Not on Amazon.</li>
             <li><strong>Key figures:</strong> 20 x 60 in. deck, 0.5&ndash;12.4 mph, &minus;3% to 30% grade, 4.5 HP peak and 2.0 HP continuous, 350 lb, 222.7 lb.</li>
-            <li><strong>What the Ultra adds over the Max:</strong> a &minus;3% decline and a built-in fan. Nothing else on Yesoul&rsquo;s pages differs, apart from 1.1 lb of weight and a slightly deeper shipping box.</li>
+            <li><strong>What the Ultra adds over the Max:</strong> a &minus;3% decline and a <a href="/best-treadmills-with-fan/" class="text-[#0F62FE] font-medium" data-autolink>built-in fan</a>. Nothing else on Yesoul&rsquo;s pages differs, apart from 1.1 lb of weight and a slightly deeper shipping box.</li>
             <li><strong>Warranty and trial:</strong> 5 years frame, 3 years motor, 12 months parts and labour; 30-day change-of-mind return for a $300 fee.</li>
             <li><strong>Not for:</strong> buyers who only ever walk uphill (the Max is the same machine for $200 less), anyone who needs a steep decline, or anyone buying on Amazon.</li>
           </ul>
@@ -249,7 +249,7 @@ export default {
             or Max. But &minus;3% is a gentle grade, and the next section explains what it can and cannot do. The
             <strong>fan</strong> is less clear-cut: Yesoul calls it high-speed and adjustable but gives no speed settings, air
             volume or noise figure, so you cannot compare it with a standalone fan before you buy. If you would only use the
-            fan, a floor fan pointed at the treadmill costs a fraction of $200. If you would use the decline every week, the
+            fan, a <a href="/best-treadmill-fans/" class="text-[#0F62FE] font-medium" data-autolink>floor fan</a> pointed at the treadmill costs a fraction of $200. If you would use the decline every week, the
             Ultra is the only T5 that offers it, and the fan comes along with it.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">T5 Ultra vs T5 Plus: is $400 more worth it?</h3>
@@ -291,7 +291,7 @@ export default {
           </table></div>
           <p>
             What sets the Ultra apart is the combination: &minus;3% at the bottom and 30% at the top. The NordicTrack 1750 has
-            the same decline for the same money but stops at 12% incline; the X24 goes both steeper and deeper, at the price
+            the same decline for the same money but stops at 12% incline; <a href="/nordictrack-x24-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>the X24</a> goes both steeper and deeper, at the price
             Yesoul quotes for it, but Yesoul lists it as non-folding. Our list of the
             <a href="/best-treadmills-with-decline/" class="text-[#0F62FE] font-medium">best treadmills with decline</a>
             covers the wider field.
@@ -310,7 +310,7 @@ export default {
             In practice, &minus;3% is most useful for making walks feel closer to rolling outdoor routes, for practising
             downhill form before a hike or a hilly race, and for gentle variety in an incline session. The key point is to
             start short and slow, because, as the 2017 study found at a far steeper grade, unaccustomed braking work is what
-            brings next-day soreness. If you have knee pain, a knee replacement or a balance problem, ask your doctor
+            brings next-day soreness. If you have knee pain, a <a href="/treadmill-after-knee-replacement/" class="text-[#0F62FE] font-medium" data-autolink>knee replacement</a> or a balance problem, ask your doctor
             or physical therapist before using decline; this site reviews equipment and does not give medical advice.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Decline and ZoneSync</h3>
@@ -405,7 +405,7 @@ export default {
           </table></div>
           <p>
             <strong>Budget for a heart-rate source.</strong> The &ldquo;Included in the Box&rdquo; list on the Ultra page shows
-            the treadmill, the screen and the power adapter. ZoneSync needs live heart rate, from a compatible Apple Watch,
+            the treadmill, the screen and the power adapter. ZoneSync needs live heart rate, from a compatible <a href="/best-treadmills-for-apple-watch/" class="text-[#0F62FE] font-medium" data-autolink>Apple Watch</a>,
             Garmin, Polar, Wahoo, COROS or WHOOP device or Yesoul&rsquo;s strap, so if you own none of these, add $99.99.
           </p>
           <p>
@@ -422,7 +422,7 @@ export default {
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Is the Yesoul T5 Ultra on Amazon?</h3>
           <p>
-            Not on 26 December 2026. An Amazon search for &ldquo;Yesoul T5 Ultra&rdquo; returned a third-party treadmill cover
+            Not on 26 December 2026. An Amazon search for &ldquo;Yesoul T5 Ultra&rdquo; returned a third-party <a href="/best-treadmill-covers/" class="text-[#0F62FE] font-medium" data-autolink>treadmill cover</a>
             listed as made for it, at $45.99, but not the treadmill. Yesoul&rsquo;s T5 policy says products bought through
             third-party marketplaces, unauthorised resellers or second-hand sellers are not covered by its warranty, so treat a
             T5 Ultra offered elsewhere as carrying no Yesoul warranty unless Yesoul confirms it in writing. The other cards on

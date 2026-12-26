@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-12',
-  modified: '2026-12-24',
+  modified: '2026-12-26',
   socialProof: '1.0k',
   h1: ['Can You Use a NordicTrack Bike', 'Without iFIT?'],
   standfirst:

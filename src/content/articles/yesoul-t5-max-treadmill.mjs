@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-21',
-  modified: '2026-12-21',
+  modified: '2026-12-26',
   h1: ['Yesoul T5 Max', 'Treadmill Review'],
   standfirst:
     'The T5 Max is the middle of Yesoul’s three full-size T5 treadmills: the same 20 by 60-inch deck, 30% incline and 12.4 mph as the T5 Plus, with a 21.5-inch touchscreen that runs streaming apps itself and a camera with a privacy shutter. Here is what Yesoul’s own pages say on 21 December 2026, what it costs, which reviews and “tests” of it actually exist, and how it compares with the Plus and the Ultra.',

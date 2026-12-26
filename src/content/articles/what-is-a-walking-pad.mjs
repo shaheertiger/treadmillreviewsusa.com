@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-09',
-  modified: '2026-12-10',
+  modified: '2026-12-26',
   socialProof: '1.6k',
   h1: ['What Is a', 'Walking Pad?'],
   standfirst:
@@ -54,7 +54,7 @@ export default {
             for a vacuum cleaner. You will also see these machines listed as under-desk treadmills,
             <a href="/best-walking-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>walking treadmills</a>, flat treadmills or slim treadmills. The labels overlap heavily, and
             they mostly describe the same kind of machine. Some are sold as wooden walking pads, which can mean anything from a wood-grain finish to a solid-wood manual machine, as our <a href="/wooden-walking-pad/" class="text-[#0F62FE] font-medium">wooden walking pad</a> guide explains.
-          </p>
+           If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices.</p>
           <p>
             What a walking pad is for, in one sentence: adding low-intensity walking to time you
             would otherwise spend sitting or standing still, in a space that could not take a full

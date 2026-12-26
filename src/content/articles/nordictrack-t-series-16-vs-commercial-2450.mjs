@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-21',
-  modified: '2026-12-24',
+  modified: '2026-12-26',
   socialProof: '1.0k',
   h1: ['NordicTrack Commercial 2450', 'vs T Series 16'],
   standfirst:

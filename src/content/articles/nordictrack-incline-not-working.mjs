@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-25',
-  modified: '2026-12-25',
+  modified: '2026-12-26',
   h1: ['NordicTrack Incline Not Working:', 'Calibration by Series, Stuck Levels and Decline'],
   standfirst:
     'In all eight NordicTrack manuals we read that have an incline entry in their troubleshooting table, the remedy is the same: calibrate the incline system. What differs is how you start it. Touchscreen T Series, Commercial and X-series machines use a Maintenance menu; LCD T Series consoles use a settings button; older consoles use a key sequence. If calibration will not start or finish, the manuals send you to support.',

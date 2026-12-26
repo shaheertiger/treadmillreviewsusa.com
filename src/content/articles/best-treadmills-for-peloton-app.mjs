@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills for the Peloton App',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 21, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-11-21',
-  modified: '2026-11-21',
+  modified: '2026-12-26',
   socialProof: '1.4k',
   h1: ['Best Treadmills for', 'the Peloton App'],
   standfirst:

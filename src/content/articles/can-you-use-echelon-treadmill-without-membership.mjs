@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-25',
-  modified: '2026-12-25',
+  modified: '2026-12-26',
   socialProof: '1.1k',
   h1: ['Can You Use an Echelon Treadmill', 'Without a Membership?'],
   standfirst:

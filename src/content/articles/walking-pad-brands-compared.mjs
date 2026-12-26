@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-22',
-  modified: '2026-12-22',
+  modified: '2026-12-26',
   h1: ['Walking Pad Brands Compared:', 'UREVO, WalkingPad, DeerRun and 8 More'],
   standfirst:
     'Pick the brand by the job. UREVO for a cheap flat desk pad with a real support line, WalkingPad if you want a pad that folds in half, Trisomy, Toputure or Rhythm Fun for incline on a budget, and WELLFIT, Cardirun or MERACH if you weigh more than 300 lb. Here is how 11 brands compare on Amazon prices, speed, incline, weight limit and warranty as of 22 December 2026.',

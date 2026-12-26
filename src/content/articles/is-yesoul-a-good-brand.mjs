@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-12-08',
-  modified: '2026-12-21',
+  modified: '2026-12-26',
   socialProof: '1.1k',
   h1: ['Is Yesoul', 'a Good Brand?'],
   standfirst:

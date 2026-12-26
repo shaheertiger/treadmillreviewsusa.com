@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-10-13',
-  modified: '2026-12-21',
+  modified: '2026-12-26',
   socialProof: '1.6k',
   h1: ['NordicTrack T Series', 'vs Commercial'],
   standfirst:

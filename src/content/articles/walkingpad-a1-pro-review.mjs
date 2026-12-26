@@ -18,9 +18,9 @@ export default {
   crumbLabel: 'WalkingPad A1 Pro Review',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 26, 2026',
   published: '2026-11-05',
-  modified: '2026-12-01',
+  modified: '2026-12-26',
   socialProof: '1.2k',
   h1: ['WalkingPad A1 Pro', 'Under-Desk Treadmill Review'],
   standfirst:
