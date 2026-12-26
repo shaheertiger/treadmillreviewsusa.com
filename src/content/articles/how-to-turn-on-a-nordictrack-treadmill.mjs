@@ -12,7 +12,7 @@ export default {
   updated: 'December 2026',
   updatedLong: 'December 25, 2026',
   published: '2026-11-21',
-  modified: '2026-12-25',
+  modified: '2026-12-26',
   socialProof: '1.2k',
   h1: ['How to Turn On a', 'NordicTrack Treadmill'],
   standfirst:
@@ -50,8 +50,8 @@ export default {
             <li><strong>The wait:</strong> an LED console lights "after a moment". A touchscreen
             console "may take up to a few minutes" to be ready, per the <a href="/nordictrack-x22i-incline-trainer-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>X22i</a> manual.</li>
             <li><strong>First time only:</strong> a touchscreen asks you to join Wi-Fi, set units and
-            time zone, sign in to iFIT, check for updates and calibrate the incline. You can skip
-            iFIT and use manual mode.</li>
+            time zone, sign in to iFIT, check for updates and calibrate the incline. NordicTrack's FAQ
+            says a free iFIT account is required at setup; after that, manual mode needs no paid membership.</li>
             <li><strong>Turning off:</strong> remove the key, press the switch to off, and unplug the
             cord. NordicTrack says skipping this can make electrical parts wear prematurely.</li>
           </ul>
@@ -72,7 +72,7 @@ export default {
             the cord enters the frame. Stand at the front of the machine, facing the console, and
             look low on the base on the side where the cord comes out. If the machine is against a
             wall, you may have to pull it forward a little, or crouch with a torch, to see it.
-           Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts. On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals.</p>
+           Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts. On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals. Owners of the smaller models can check <a href="/can-you-use-nordictrack-t-series-without-ifit/" class="text-[#0F62FE] font-medium">whether you can use a NordicTrack T Series without iFIT</a>, model by model from the T Series 5 to the T Series 16, including which ones need a free account at first start.</p>
           <p>
             The switch is a small rocker. NordicTrack's manuals label its on position
             <strong>reset</strong> and mark it with an I, and tell you to "press the power switch

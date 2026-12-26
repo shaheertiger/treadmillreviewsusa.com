@@ -45,7 +45,7 @@ export default {
             use every day, offers incline as a way to work hard without speed, and suits a wider range of
             ages and abilities. Its costs are impact when running, more floor space including a safety
             zone, footfall noise for neighbours below, and more maintenance.
-          </p>`,
+           NordicTrack rowers work the same way: our guide to <a href="/can-you-use-nordictrack-rower-without-ifit/" class="text-[#0F62FE] font-medium">whether a NordicTrack rowing machine can be used without a subscription</a> walks through manual mode on the RW200, RW500, RW600, RW700 and RW900.</p>`,
     },
     {
       id: 'full-body',

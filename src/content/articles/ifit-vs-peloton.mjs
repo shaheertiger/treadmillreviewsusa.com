@@ -55,7 +55,7 @@ export default {
             works through that decision on its own, and our list of
             <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">treadmills without subscriptions</a>
             covers the machines.
-           Echelon says every current Stride runs in Manual Mode from the console with no membership; our guide on <a href="/can-you-use-echelon-treadmill-without-membership/" class="text-[#0F62FE] font-medium">whether you can use an Echelon treadmill without a membership</a> sets out, model by model, what still works and what you give up.</p>`,
+           Echelon says every current Stride runs in Manual Mode from the console with no membership; our guide on <a href="/can-you-use-echelon-treadmill-without-membership/" class="text-[#0F62FE] font-medium">whether you can use an Echelon treadmill without a membership</a> sets out, model by model, what still works and what you give up. NordicTrack rowers work the same way: our guide to <a href="/can-you-use-nordictrack-rower-without-ifit/" class="text-[#0F62FE] font-medium">whether a NordicTrack rowing machine can be used without a subscription</a> walks through manual mode on the RW200, RW500, RW600, RW700 and RW900.</p>`,
     },
     {
       id: 'what-ifit-is',

@@ -128,7 +128,7 @@ export default {
             21 December 2026. &ldquo;NordicTrack&rdquo; means NordicTrack&rsquo;s own product page as our guides recorded it: 14 October
             2026 for the T Series 16, and 13 to 28 October 2026 for the 2450. Where a figure is missing or disputed, the cell says
             so instead of filling it in. Rows in bold are the ones that differ.
-           Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts.</p>
+           Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts. Owners of the smaller models can check <a href="/can-you-use-nordictrack-t-series-without-ifit/" class="text-[#0F62FE] font-medium">whether you can use a NordicTrack T Series without iFIT</a>, model by model from the T Series 5 to the T Series 16, including which ones need a free account at first start.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">Commercial 2450</th><th class="${th}">T Series 16</th><th class="${th}">Source</th></tr></thead>
             <tbody>

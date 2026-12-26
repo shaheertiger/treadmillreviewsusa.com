@@ -121,7 +121,7 @@ export default {
             From Yesoul&rsquo;s T5 Max specification page and product page, both read on 21 December 2026. The specification
             page gives the peak motor rating only; the continuous figure comes from the FAQ on the product page, which says the
             T5 is rated for 2.0 HP continuous and 4.5 HP peak.
-          </p>
+           If you also want downhill work, our <a href="/yesoul-t5-ultra-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Ultra treadmill</a> review covers the only T5 with a −3% decline and a built-in fan, $200 more than the T5 Max.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification (Yesoul, 21 Dec 2026)</th><th class="${th}">Yesoul T5 Max</th></tr></thead>
             <tbody>

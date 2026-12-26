@@ -249,7 +249,7 @@ export default {
             We have not tested these treadmills. The ranking is built from NordicTrack's published
             specifications and warranty terms, a major US retailer's listings, and independent
             review coverage, all checked on 13 October 2026. For what each model costs, our <a href="/how-much-does-a-nordictrack-treadmill-cost/" class="text-[#0F62FE] font-medium">NordicTrack treadmill cost guide</a> gives list and Black Friday prices, from $1,599 to $2,999 on sale.
-           On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals.</p>
+           On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals. Owners of the smaller models can check <a href="/can-you-use-nordictrack-t-series-without-ifit/" class="text-[#0F62FE] font-medium">whether you can use a NordicTrack T Series without iFIT</a>, model by model from the T Series 5 to the T Series 16, including which ones need a free account at first start.</p>
           <p>
             We started by confirming what NordicTrack actually sells. Its treadmill category listed
             seven models, and each product page carried a specification block we could read

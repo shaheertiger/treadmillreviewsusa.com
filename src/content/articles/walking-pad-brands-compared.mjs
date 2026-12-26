@@ -81,7 +81,7 @@ export default {
             Speed, incline and capacity are the highest figures stated across those listings. A brand's
             cheapest pad is almost never the one with its top speed or its biggest weight limit, so read the
             brand sections further down before you assume a $110 pad does everything in its row.
-          </p>
+           If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

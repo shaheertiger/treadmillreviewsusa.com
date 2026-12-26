@@ -84,7 +84,7 @@ export default {
             Commercial 2950. ManualsLib groups four manuals under its Commercial 2950 product page
             (NTL29012.0, NETL29716.0, NTL19117.2 and NETL28719.0) and lists a fifth, NTL22113.0,
             separately. We read three of them closely and checked the contents of a fourth.
-          </p>
+           NordicTrack rowers work the same way: our guide to <a href="/can-you-use-nordictrack-rower-without-ifit/" class="text-[#0F62FE] font-medium">whether a NordicTrack rowing machine can be used without a subscription</a> walks through manual mode on the RW200, RW500, RW600, RW700 and RW900. Owners of the smaller models can check <a href="/can-you-use-nordictrack-t-series-without-ifit/" class="text-[#0F62FE] font-medium">whether you can use a NordicTrack T Series without iFIT</a>, model by model from the T Series 5 to the T Series 16, including which ones need a free account at first start.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

@@ -171,7 +171,7 @@ export default {
             our TM6500 review recorded them. T5 Plus figures are from Yesoul&rsquo;s product page on 20 December 2026 unless
             marked &ldquo;7 Dec&rdquo;, which means Yesoul&rsquo;s spec sheet, policy pages or manual as our T5 Plus review
             recorded them on 7 December 2026.
-           If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus.</p>
+           If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus. If you also want downhill work, our <a href="/yesoul-t5-ultra-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Ultra treadmill</a> review covers the only T5 with a −3% decline and a built-in fan, $200 more than the T5 Max.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LifeSmart TM6500</th><th class="${th}">Yesoul T5 Plus</th><th class="${th}">Edge</th></tr></thead>
             <tbody>

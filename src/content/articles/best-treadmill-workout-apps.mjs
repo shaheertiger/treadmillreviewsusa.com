@@ -67,7 +67,7 @@ export default {
             We have not tested these apps. They were chosen because they are the apps treadmill
             owners most often weigh up, and because together they cover the four things a treadmill
             app can be: a system that controls the machine, a virtual world, a coach and a log.
-          </p>
+           If you want trainer-led classes rather than tap pairing, our guide to <a href="/apple-fitness-plus-on-a-treadmill/" class="text-[#0F62FE] font-medium">using Apple Fitness+ on a treadmill</a> shows which screen to use, what the watch adds and what it costs.</p>
           <p>
             For each app we checked four things on 15 October 2026: what it does on a treadmill;
             whether it can change the treadmill's speed or incline, and on which equipment; which

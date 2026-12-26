@@ -75,7 +75,7 @@ export default {
             equipment. It is not an app you download, a subscription or a gadget you buy. It lives
             inside watchOS (and now iOS) on one side and inside the console of a compatible machine on
             the other, and it only works when both sides have it.
-          </p>
+           If you want trainer-led classes rather than tap pairing, our guide to <a href="/apple-fitness-plus-on-a-treadmill/" class="text-[#0F62FE] font-medium">using Apple Fitness+ on a treadmill</a> shows which screen to use, what the watch adds and what it costs.</p>
           <p>
             Apple introduced it on 5 June 2017, in its announcement of watchOS 4. The press release
             described GymKit as "a groundbreaking technology platform that will offer customers

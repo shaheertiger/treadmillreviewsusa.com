@@ -96,7 +96,7 @@ export default {
             has been moved, the number on the screen and the real angle of the deck stop matching, and the incline can stop
             short, refuse to move or move in the wrong steps. How you start the calibration depends on the console. The
             thirteen manuals we read fall into four groups.
-          </p>
+           Owners of the smaller models can check <a href="/can-you-use-nordictrack-t-series-without-ifit/" class="text-[#0F62FE] font-medium">whether you can use a NordicTrack T Series without iFIT</a>, model by model from the T Series 5 to the T Series 16, including which ones need a free account at first start.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>
