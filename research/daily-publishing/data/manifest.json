@@ -2452,6 +2452,72 @@
       "sha1": "bc2592b3ee160600f598f4a8caf9aeddcc15252c",
       "original": "vercel-mcp aggregate_pageviews",
       "ingested": "2026-12-25"
+    },
+    {
+      "file": "bing-keywords/2026-12-26_bing-api_84ebc9.csv",
+      "kind": "bing-keywords",
+      "start": "2026-11-28",
+      "end": "2026-12-26",
+      "days": 28,
+      "source": "bing",
+      "sha1": "84ebc9d5b3e3631811b9c5e2750f9869d5d507e4",
+      "original": "Bing Webmaster API",
+      "ingested": "2026-12-26"
+    },
+    {
+      "file": "bing-overview/2026-12-26_bing-api_972ffd.csv",
+      "kind": "bing-overview",
+      "start": null,
+      "end": "2026-12-26",
+      "days": null,
+      "source": "bing",
+      "sha1": "972ffd6899678252a40b3f9db1062404e6563f54",
+      "original": "Bing Webmaster API",
+      "ingested": "2026-12-26"
+    },
+    {
+      "file": "bing-pages/2026-12-26_bing-api_5be881.csv",
+      "kind": "bing-pages",
+      "start": "2026-11-28",
+      "end": "2026-12-26",
+      "days": 28,
+      "source": "bing",
+      "sha1": "5be881dc03d6754f05b8c881d4680c6246495a5f",
+      "original": "Bing Webmaster API",
+      "ingested": "2026-12-26"
+    },
+    {
+      "file": "vercel-top-pages/2026-12-26_7d_bing_e46e5c.csv",
+      "kind": "vercel-top-pages",
+      "start": "2026-12-19",
+      "end": "2026-12-26",
+      "days": 7,
+      "source": "bing",
+      "sha1": "e46e5cd188f6c1c30e6f058e4ee3b7dcfef99fc5",
+      "original": "vercel-mcp aggregate_pageviews",
+      "ingested": "2026-12-26"
+    },
+    {
+      "file": "vercel-top-pages/2026-12-26_7d_duckduckgo_fa3df3.csv",
+      "kind": "vercel-top-pages",
+      "start": "2026-12-19",
+      "end": "2026-12-26",
+      "days": 7,
+      "source": "duckduckgo",
+      "sha1": "fa3df3751c2b9ba555ce9433930b695cc7832f56",
+      "original": "vercel-mcp aggregate_pageviews",
+      "ingested": "2026-12-26"
+    },
+    {
+      "file": "vercel-top-pages/2026-12-26_7d_search-all_e91440.csv",
+      "kind": "vercel-top-pages",
+      "start": "2026-12-19",
+      "end": "2026-12-26",
+      "days": 7,
+      "source": "search-all",
+      "sha1": "e91440ad34cce7002732e38f82d14657ee6301b2",
+      "original": "vercel-mcp aggregate_pageviews",
+      "ingested": "2026-12-26"
     }
   ],
   "note": "Vercel exports carry no referrer: source comes from --source or a hand edit. \"other\" = a filtered export whose referrer was not identified."
