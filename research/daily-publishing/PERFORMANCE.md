@@ -17,7 +17,7 @@ The daily run writes these six. Each engine's picks come from the page types tha
 **Bing (also Yahoo, MSN, Copilot)**: 253 Bing + 128 Yahoo visitors, 20-26 Dec 2026. Chosen per §0-SUPPORT from SUPPORT.md parents; the auto picks above were queue fallbacks.
 
 - **PICK** `livestrong-ls15-0t-treadmill` → parent /livestrong-treadmill/ (5,547 imp/28d): "livestrong ls15.0t treadmill", "livestrong 15.0t treadmill", "ls15.0t motor cuts out randomly"
-- **PICK** `is-gymproluxe-legit` → parent /gymproluxe-review/ (rising 26 → 33): "is gymproluxe legit", "where is gymproluxe made", "is gymproluxe any good", "gymproluxe warranty"
+- **PICK** `how-much-does-a-yesoul-treadmill-cost` → parent /yesoul-treadmills/ (frozen; 718 imp, 6 Bing visitors): "yesoul t5", "yesoul t5 treadmill", yesoul price (queue.md item). Replaced `is-gymproluxe-legit`: every GymProLuxe query is already answered on /gymproluxe-review/ and /gymproluxe-exercises/.
 - **PICK** `nordictrack-treadmill-error-codes` → parent /nordictrack-treadmill-troubleshooting/ (rising 0 → 5; queue.md item)
 
 **DuckDuckGo**: 651 visitors, 20-26 Dec 2026.
