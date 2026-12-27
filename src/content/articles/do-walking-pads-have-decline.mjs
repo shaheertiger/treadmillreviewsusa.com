@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-07',
-  modified: '2026-12-25',
+  modified: '2026-12-27',
   socialProof: '1.1k',
   h1: ['Do Walking Pads', 'Have Decline?'],
   standfirst:
@@ -77,7 +77,7 @@ export default {
             (one bullet each), so we have left them out: the $199.99 Rockare below lists the same
             9% to -4% range with full details. Everything in this table comes from the Amazon
             listings themselves.
-           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down. Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%.</p>
+           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down. Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%. If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
               <tr>

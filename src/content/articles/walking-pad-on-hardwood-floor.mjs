@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Setup',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-27',
   socialProof: '1.2k',
   h1: ['Walking Pad on', 'Hardwood Floor'],
   standfirst:
@@ -77,7 +77,7 @@ export default {
             fix. It helps to know which is which, because people often buy a thick mat for noise
             when their real problem is grit, or a rubber mat for grip when their floor's maker
             specifically warns against rubber.
-          </p>
+           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">1. Dents under the feet</h3>
           <p>
             A walking pad rests on a handful of small feet or rails, plus wheels at one end. When

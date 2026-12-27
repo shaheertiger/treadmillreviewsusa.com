@@ -51,7 +51,7 @@ export default {
             <a href="/best-treadmill-desks/" class="text-[#0F62FE] font-medium">treadmill desk roundup</a>
             screened its picks on exactly this, and only lists desks that reach about 50 inches
             or more. If you walk on a treadmill with level handrails instead, a strap-on board is the cheaper route, and our <a href="/best-treadmill-laptop-holders/" class="text-[#0F62FE] font-medium">treadmill laptop holder</a> roundup starts with a VIVO 31 in. tray at $67.19.
-           If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states.</p>
+           If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states. If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
           <p>
             The rest of this page is the working: where each number comes from, a chart for
             heights from 5 feet to 6 feet 6 inches, what the same arithmetic says about your

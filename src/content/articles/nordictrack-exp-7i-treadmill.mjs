@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'NordicTrack EXP 7i',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-10-14',
-  modified: '2026-12-25',
+  modified: '2026-12-27',
   socialProof: '1.1k',
   h1: ['NordicTrack EXP 7i', 'Treadmill Review'],
   standfirst:
@@ -130,7 +130,7 @@ export default {
             <a href="/nordictrack-t-series-treadmill/" class="text-[#0F62FE] font-medium">NordicTrack T Series review</a>
             and <a href="/best-nordictrack-treadmills/" class="text-[#0F62FE] font-medium">best NordicTrack treadmills</a>
             roundup are the better starting points.
-           On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals.</p>`,
+           On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals. On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals.</p>`,
     },
     {
       id: 'status',

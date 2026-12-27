@@ -7,9 +7,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-10-08',
-  modified: '2026-12-21',
+  modified: '2026-12-27',
   socialProof: '2.2k',
   h1: ['NordicTrack Commercial 1250', 'vs Commercial 1750'],
   standfirst:
@@ -103,7 +103,7 @@ export default {
             a heavier user — get it in writing for the exact model year before you order. The
             section on <a href="#confirm-specs" class="text-[#0F62FE] font-medium">confirming the specs</a>
             sets out how.
-           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline.</p>`,
+           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline. On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals.</p>`,
     },
     {
       id: 'side-by-side',

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-11',
-  modified: '2026-12-20',
+  modified: '2026-12-27',
   socialProof: '1.1k',
   h1: ['KASSADIN Walking Pads:', 'Every Model and What the Listings Really Say'],
   standfirst:
@@ -153,7 +153,7 @@ export default {
             kassadin.com on 11 December 2026 it redirected to a HugeDomains page offering the domain for sale.
             So, as with many marketplace <a href="/best-treadmill-brands/" class="text-[#0F62FE] font-medium">treadmill brands</a>,
             the Amazon listing is the only official description of each machine, and Amazon is the only shop.
-           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model.</p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model. If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
           <p>
             A few clues come from other sellers. Third-party replacement remotes on Amazon are sold as fitting
             the “Kassadin V300 Walking Pad Treadmill”, one of them as “Kassadin Electric Treadmills V300

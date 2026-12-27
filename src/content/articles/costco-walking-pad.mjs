@@ -21,9 +21,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-01',
-  modified: '2026-12-01',
+  modified: '2026-12-27',
   h1: ['Costco Walking Pad:', 'What It Sells and What It Costs'],
   standfirst:
     'The walking pads Costco sells in the US are KingSmith WalkingPads, led by the Walk & Work under-desk model (item 1872115), last confirmed at $399.99 on 7 November 2026. On 1 December 2026 Amazon had the closest KingSmith equivalent, the WalkingPad Z3, at $379.00. Costco’s case is its return policy, not its price.',
@@ -88,7 +88,7 @@ export default {
             category and the product pages that search engines return for “Costco walking pad”. Three KingSmith product
             pages exist on costco.com. None of them would load for us, so the table separates what we could confirm from
             what we could not. Where a price appears, the source and its date are in the same cell.
-          </p>
+           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
           ${table(720, ['Costco listing', 'What we could confirm', 'Latest price we could verify', 'Status on 1 Dec 2026'], [
             ['KingSmith Walk & Work WalkingPad Under-desk Treadmill (item 1872115)', '16 x 48 in. belt, 0–4 mph, 250 lb capacity, brushless motor, 4-layer EVA cushioning, LED display, folds, fully assembled (Costco97, 7 Nov 2026)', '$399.99 (Costco97 “New Product” post, 7 Nov 2026)', 'costco.com product page returned HTTP 429; live price not readable'],
             ['Same item, earlier promotion', 'Sold on costco.com with free shipping; “$120 OFF” 12–30 Aug 2026, limit 5 per member (Slickdeals, 16 Aug 2026)', '$304.99 online during that promotion', 'Promotion ended 30 Aug 2026'],

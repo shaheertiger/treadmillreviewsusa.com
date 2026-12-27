@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-27',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'DeerRun Walking Pad Cost?'],
   standfirst:
@@ -74,7 +74,7 @@ export default {
             These are the <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pads</a> in DeerRun’s US store on 7 December 2026, the price you would pay before tax, the
             crossed-out “was” price where the store showed one, and the headline figures DeerRun gives on the product
             page. Every figure is DeerRun’s claim; we have not tested these pads.
-          </p>
+           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
               <tr>
