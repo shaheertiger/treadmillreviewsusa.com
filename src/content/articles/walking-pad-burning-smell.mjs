@@ -58,7 +58,7 @@ export default {
             <li><strong>Faint chemical smell on a brand-new pad:</strong> usually off-gassing that should fade within the
             first few sessions; a strong or growing smell is a return-window matter.</li>
             <li><strong>Smell after long desk sessions:</strong> respect your manual’s rest rule (Sunny says 10 minutes off
-            every hour, WELLFIT every 2 hours, WalkingPad half an hour after 1 hour on walking models).</li>
+            every hour, <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> every 2 hours, WalkingPad half an hour after 1 hour on walking models).</li>
           </ul>
           <p>
             This page covers what is specific to walking pads. For the full explanation of what each smell means on any
@@ -73,7 +73,7 @@ export default {
             small number of places: the belt and deck, the short drive belt and motor under the front cover, the
             controller board under the same cover, the cord and plug, and whatever is underneath the pad. Naming the
             smell narrows it down before you pick up a hex key.
-          </p>
+           For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">What you smell</th><th class="${th}">Most likely source</th><th class="${th}">What to do</th></tr></thead>
             <tbody>
@@ -108,8 +108,8 @@ export default {
             step, and there is no cushioning layer or long belt to spread the wear. When the silicone film thins out,
             friction rises quickly, and the belt’s underside and the deck heat up together.</li>
             <li><strong>A small motor doing steady work.</strong> Walking pads use compact motors sized for walking
-            speeds. A dry deck makes that motor pull harder for the same speed; UREVO’s October 2026 article on motor
-            overheating puts it simply: a motor usually overheats &ldquo;because the drive system is working harder
+            speeds. A dry deck makes that motor pull harder for the same speed; UREVO’s October 2026 article on <a href="/treadmill-overheating/" class="text-[#0F62FE] font-medium" data-autolink>motor
+            overheating</a> puts it simply: a motor usually overheats &ldquo;because the drive system is working harder
             than it should.&rdquo;</li>
             <li><strong>A low cover instead of a roomy hood.</strong> The motor, drive belt and board share a shallow
             compartment at the front, a couple of inches above the floor. Dust, carpet fibre and pet hair from floor
@@ -182,7 +182,7 @@ export default {
           <p>Signs that dryness is behind the smell:</p>
           <ul>
             <li>The smell builds during a session and is worse with a heavier user or a brisker pace.</li>
-            <li>The belt hesitates or seems to catch as each foot lands.</li>
+            <li>The <a href="/treadmill-belt-slows-down-when-i-step-on-it/" class="text-[#0F62FE] font-medium" data-autolink>belt hesitates</a> or seems to catch as each foot lands.</li>
             <li>The pad is noisier than it used to be, often a rub or squeak in time with your steps.</li>
             <li>The pad has stopped early with an overload error. VitalWalk’s manual lists a belt that is
             &ldquo;overtightened or lack lubricants&rdquo; among the causes of its E03 and E05 errors.</li>
@@ -224,13 +224,13 @@ export default {
             Three things stand out. First, the WELLFIT manual contradicts itself on both amount and interval, so if you
             own that model, use the lower amount and check the belt with the hand test before adding more. Second,
             UREVO’s weekly suggestion in its 2024 blog is far more frequent than any manual above, including UREVO’s
-            own model manuals as summarised on our UREVO walking pad troubleshooting page (about
+            own model manuals as summarised on our <a href="/urevo-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium" data-autolink>UREVO walking pad troubleshooting</a> page (about
             every 100 miles); follow the manual for your model rather than the blog. Third, two manuals say to
             lubricate <em>before first use</em>, while VitalWalk says its deck ships already lubricated. A new pad
             that smells of rubber in its first week may simply not have had the first application its manual asks for.
           </p>
           <p>
-            Lubricant choice matters as well: silicone made for treadmills, not WD-40, household oil or grease. Too much
+            Lubricant choice matters as well: silicone made for treadmills, not <a href="/can-you-use-wd40-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WD-40</a>, household oil or grease. Too much
             is its own problem; VitalWalk warns that lubricant reaching the motor shaft can make the belt slip, which
             brings its own friction and heat. If you need a bottle, buy one labelled 100% silicone and made for treadmills.
           </p>`,
@@ -263,7 +263,7 @@ export default {
           <p>
             <strong>Slipping drive belt.</strong> Under the front cover, a short belt connects the motor to the front
             roller. If it slips, it heats and smells of rubber at the front of the pad. UREVO’s FAQ for a belt that is
-            not working says first to check whether &ldquo;the motor belt has slipped or fallen off.&rdquo; Whether you
+            not working says first to check whether &ldquo;the <a href="/treadmill-drive-belt/" class="text-[#0F62FE] font-medium" data-autolink>motor belt</a> has slipped or fallen off.&rdquo; Whether you
             may open the cover depends on the manual; VitalWalk’s says not to disassemble the machine without the
             maker’s guidance.
           </p>

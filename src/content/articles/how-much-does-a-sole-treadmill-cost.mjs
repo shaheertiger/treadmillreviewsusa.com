@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-11-22',
-  modified: '2026-12-15',
+  modified: '2026-12-27',
   socialProof: '1.1k',
   h1: ['How Much Does a', 'Sole Treadmill Cost?'],
   standfirst:
@@ -80,7 +80,7 @@ export default {
             pages and the Amazon listings where Sole&rsquo;s page did not state them. The F50&rsquo;s figures are from its
             Amazon listing. Sole&rsquo;s regular prices are the ones shown struck through; the discount ranged from $100 to
             $300.
-          </p>`,
+           Yesoul's own store lists every model from $449.99 to $1,799.99, and our guide to <a href="/how-much-does-a-yesoul-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Yesoul treadmill costs</a> prices each one with the chest strap, delivery and return fees.</p>`,
     },
     {
       id: 'step-up',

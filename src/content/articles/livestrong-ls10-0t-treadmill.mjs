@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-07',
-  modified: '2026-12-22',
+  modified: '2026-12-27',
   socialProof: '1.6k',
   h1: ['LiveStrong LS10.0T', 'Treadmill: Specs, Size and Warranty'],
   standfirst:
@@ -72,7 +72,7 @@ export default {
             The table combines Johnson&rsquo;s documents with the two outside sources that give figures Johnson&rsquo;s
             manuals leave out. The &ldquo;Source&rdquo; column tells you how much weight each line can bear.
            Johnson built LIVESTRONG ellipticals as well, from the recalled LS9.9E to the LS13.0E; our <a href="/livestrong-elliptical/">LIVESTRONG elliptical</a> guide covers every model, its parts and its status.
-           For the size of every model, folded and taken apart, see our guide to <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a>.</p>
+           For the size of every model, folded and taken apart, see our guide to <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a>. For the top model of the 2012 range, with its touchscreen engineering mode and the motor-board blink codes behind sudden stops, see our <a href="/livestrong-ls15-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS15.0T treadmill</a> guide.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LS10.0T</th><th class="${th}">Source</th></tr></thead>
             <tbody>

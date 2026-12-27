@@ -7,9 +7,9 @@ export default {
   kicker: 'Training',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-27',
   socialProof: '1.9k',
   h1: ['How to Use a', 'Treadmill Desk'],
   standfirst:
@@ -57,7 +57,7 @@ export default {
       html: `          <p>
             Desk height is the setting most people get wrong, and the one that causes shoulder,
             neck and wrist complaints that get blamed on the treadmill.
-          </p>
+           If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states.</p>
           <p>
             <strong>Measure on the belt, not beside it.</strong> Stand on the treadmill in the
             shoes you will walk in, let your upper arms hang naturally by your sides, and bend your

@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'InMovement Treadmill Desk',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-11-05',
-  modified: '2026-11-28',
+  modified: '2026-12-27',
   socialProof: '1.2k',
   h1: ['InMovement Treadmill Desk:', 'A Buyer’s Guide to the Unsit'],
   standfirst:
@@ -149,7 +149,7 @@ export default {
             the right choice only when the extra ten inches of width matters to you. We have not tested
             any of these machines; everything here comes from the sellers’ own pages and independent
             coverage, checked on 5 November 2026.
-          </p>`,
+           If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states.</p>`,
     },
     {
       id: 'who-is-inmovement',

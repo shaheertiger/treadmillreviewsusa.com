@@ -470,6 +470,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads/',
           },
           {
+            title: 'Commercial Walking Pad (2026): 6 Heavy-Duty Picks for the Office',
+            description:
+              'A commercial walking pad is rated for long daily use: LifeSpan’s TR5000B allows 9 hours a day and the $2,595 iMovR Unsit is sold as commercial-grade. 6 picks.',
+            badge: 'Roundup',
+            url: '/best-commercial-walking-pads/',
+          },
+          {
             title: 'Best Walking Pads With Bluetooth Speakers (2026): 7 From $160',
             description:
               'The MERACH W60 (about $350) is the best walking pad with a Bluetooth speaker; CHAOKE’s is cheapest at $160 and Rayspace’s $171 pad holds 450 lb.',
@@ -1108,6 +1115,13 @@ export const SECTIONS: Section[] = [
       {
         name: 'Budget tiers',
         pages: [
+          {
+            title: 'How Much Does a Yesoul Treadmill Cost? (2026): Every Model',
+            description:
+              'Yesoul treadmills cost $449.99 (T3S) to $1,799.99 (T5 Ultra) on Yesoul’s store on 27 Dec 2026; the T5 Plus is $1,399.99 and the T3S Plus $799.99.',
+            badge: 'Cost',
+            url: '/how-much-does-a-yesoul-treadmill-cost/',
+          },
           {
             title: 'How Much Does a Famistar Treadmill Cost? (2026): Every Model',
             description:
@@ -2569,6 +2583,13 @@ export const SECTIONS: Section[] = [
       {
         name: 'NordicTrack',
         pages: [
+          {
+            title: 'LiveStrong LS15.0T Treadmill (2026): 350 lb, Manual & Cut-Outs',
+            description:
+              'The LiveStrong LS15.0T is a discontinued 2012 Johnson touchscreen treadmill rated for 350 lb. Specs, warranty and the 8 blink codes behind motor cut-outs.',
+            badge: 'Review',
+            url: '/livestrong-ls15-0t-treadmill/',
+          },
           {
             title: 'Yesoul T5 Ultra Treadmill Review (2026): $1,799.99, -3% Decline',
             description:
@@ -4589,6 +4610,13 @@ export const SECTIONS: Section[] = [
             url: '/nordictrack-treadmill-troubleshooting/',
           },
           {
+            title: 'NordicTrack Treadmill Error Codes: E1, E6, E20-E24 by Model',
+            description:
+              'On a NordicTrack, E1 can mean incline or speed: 3 PowerTread models print E1, E6 and E20-E24. Newer T Series and Commercial manuals list symptoms, not codes.',
+            badge: 'Fix',
+            url: '/nordictrack-treadmill-error-codes/',
+          },
+          {
             title: 'Horizon Treadmill Troubleshooting',
             description:
               'Safety key and dashes, the dedicated-circuit rule, belt tension and centring, LUBE BELT resets and Horizon support.',
@@ -4721,6 +4749,13 @@ export const SECTIONS: Section[] = [
               'Burning rubber, hot plastic or dust? Which smells mean unplug now, and what to check after.',
             badge: 'Stop symptom',
             url: '/treadmill-burning-smell/',
+          },
+          {
+            title: 'Walking Pad Burning Smell? Causes, Fixes and When to Stop',
+            description:
+              'A walking pad burning smell is usually a dry belt: lubricate 5-10 ml under it first. Hot plastic, smoke or a smell that keeps coming back means unplug and stop.',
+            badge: 'Fix',
+            url: '/walking-pad-burning-smell/',
           },
           {
             title: 'Treadmill Shaking or Wobbling',
@@ -4887,6 +4922,13 @@ export const SECTIONS: Section[] = [
               'Lubricating a deck with no rails to lift: loosen, lift the edge, apply silicone, re-tension and re-centre.',
             badge: 'Walking pad',
             url: '/how-to-lubricate-a-walking-pad/',
+          },
+          {
+            title: 'How Often to Lubricate a Walking Pad: What 6 Makers Say',
+            description:
+              'Walking pad makers say to lubricate every 100 to 125 miles or about every 3 months; a daily desk walker can hit that in 5 weeks. Maker-by-maker table.',
+            badge: 'Guide',
+            url: '/how-often-to-lubricate-a-walking-pad/',
           },
           {
             title: 'How to Adjust a Walking Pad Belt: Center It and Tighten It',

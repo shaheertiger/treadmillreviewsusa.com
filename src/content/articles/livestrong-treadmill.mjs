@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-10-14',
-  modified: '2026-12-17',
+  modified: '2026-12-27',
   socialProof: '1.6k',
   h1: ['LIVESTRONG Treadmill:', 'The LS10.0T, Parts and Used Value'],
   standfirst:
@@ -55,7 +55,7 @@ export default {
             And if you are looking for a new machine in the same spirit, the closest thing is
             Johnson's own Horizon range, which we cover at the end. Our <a href="/how-much-does-a-used-treadmill-cost/" class="text-[#0F62FE] font-medium">used treadmill cost guide</a> shows what used machines sold for in November 2026, when maker scratch-and-dent units went for about 87% of the new price.
            Johnson built LIVESTRONG ellipticals as well, from the recalled LS9.9E to the LS13.0E; our <a href="/livestrong-elliptical/">LIVESTRONG elliptical</a> guide covers every model, its parts and its status.
-          </p>`,
+           For the top model of the 2012 range, with its touchscreen engineering mode and the motor-board blink codes behind sudden stops, see our <a href="/livestrong-ls15-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS15.0T treadmill</a> guide.</p>`,
     },
     {
       id: 'who-made-it',

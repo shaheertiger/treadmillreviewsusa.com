@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-11-05',
-  modified: '2026-12-07',
+  modified: '2026-12-27',
   socialProof: '1.4k',
   h1: ['LifeSpan TX6-GlowUp', 'Under Desk Treadmill Review'],
   standfirst:
@@ -160,7 +160,7 @@ export default {
             comparison table further down rather than on cards. We have not
             tested the TX6; everything here comes from LifeSpan and independent sources, checked on
             5 November 2026.
-          </p>`,
+           If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states.</p>`,
     },
     {
       id: 'tx6-vs-glowup',

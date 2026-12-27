@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-27',
   socialProof: '1.4k',
   h1: ['Standing Desk Height', 'for a Walking Pad'],
   standfirst:
@@ -51,7 +51,7 @@ export default {
             <a href="/best-treadmill-desks/" class="text-[#0F62FE] font-medium">treadmill desk roundup</a>
             screened its picks on exactly this, and only lists desks that reach about 50 inches
             or more. If you walk on a treadmill with level handrails instead, a strap-on board is the cheaper route, and our <a href="/best-treadmill-laptop-holders/" class="text-[#0F62FE] font-medium">treadmill laptop holder</a> roundup starts with a VIVO 31 in. tray at $67.19.
-          </p>
+           If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states.</p>
           <p>
             The rest of this page is the working: where each number comes from, a chart for
             heights from 5 feet to 6 feet 6 inches, what the same arithmetic says about your

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-10-06',
-  modified: '2026-12-14',
+  modified: '2026-12-27',
   socialProof: '2.2k',
   h1: ['Treadmill', 'Burning Smell?'],
   standfirst:
@@ -53,7 +53,7 @@ export default {
             and they are on that list because none of them is a maintenance problem. Everything
             else on this page assumes you have stopped, unplugged and let the machine cool, and
             that none of these applies.
-          </p>`,
+           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads.</p>`,
     },
     {
       id: 'name-the-smell',

@@ -200,7 +200,7 @@ export default {
             This is the most affordable Yesoul with a large screen and powered incline: 0 to 10% in 1% steps, 0.62 to
             8.7 mph, a 45.3 by 17.7-inch running surface and a 300 lb limit. Yesoul&rsquo;s holiday sale page listed two
             codes for it, and you choose one: HOLIDAY100 takes $100 off, which would bring it to $699.99, or
-            HOLIDAYRECOVERY adds a massage gun and yoga mat that the product page values at $119.98. We did not place an
+            HOLIDAYRECOVERY adds a massage gun and <a href="/best-yoga-mats/" class="text-[#0F62FE] font-medium" data-autolink>yoga mat</a> that the product page values at $119.98. We did not place an
             order, so check that the code is applied in the order summary before you pay, as Yesoul&rsquo;s terms ask.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">T3S Pro: $599.99, on pre-order</h3>
@@ -249,7 +249,7 @@ export default {
             <strong>No. On 27 December 2026 the T3S Plus was $799.99 on Amazon and $799.99 on Yesoul&rsquo;s store, and the
             T5 models were not on Amazon at all.</strong> Our searches for &ldquo;Yesoul treadmill&rdquo;, &ldquo;Yesoul T5
             Plus treadmill&rdquo;, &ldquo;Yesoul T5 Max&rdquo;, &ldquo;Yesoul T5 Ultra treadmill&rdquo; and &ldquo;Yesoul
-            T3S&rdquo; returned the T3S Plus, Yesoul exercise bikes, and third-party covers made to fit the T5 Max and the
+            T3S&rdquo; returned the T3S Plus, Yesoul <a href="/best-exercise-bikes/" class="text-[#0F62FE] font-medium" data-autolink>exercise bikes</a>, and third-party covers made to fit the T5 Max and the
             T3S range, but no T5, T3S Pro, T3S or W2 treadmill listing.
           </p>
           <p>
@@ -354,7 +354,7 @@ export default {
             <li><strong>GIFT50:</strong> a free $50 gift card with any single T5 Series treadmill; one per order.</li>
             <li><strong>HOLIDAY100:</strong> $100 off each eligible standalone machine or bundle, including the T3S Plus.
             T5 treadmills and bundles containing a T5 are excluded.</li>
-            <li><strong>HOLIDAYRECOVERY:</strong> a free massage gun and yoga mat with an eligible single machine, including
+            <li><strong>HOLIDAYRECOVERY:</strong> a free <a href="/best-massage-guns/" class="text-[#0F62FE] font-medium" data-autolink>massage gun</a> and yoga mat with an eligible single machine, including
             the T3S Plus, instead of the $100 discount.</li>
             <li><strong>HOLIDAYGIFTS:</strong> a $50 gift card, yoga mat and massage gun (listed as worth $169.98) with
             eligible bundles, including T5 bundles; one gift set per order.</li>
@@ -462,7 +462,7 @@ export default {
           </p>
           <p>
             The returns page does not mention the W2 walking pad by name, so ask before ordering one if the trial terms
-            matter. And keep the box: a T5&rsquo;s return is only approved with its original packaging, and that box is large.
+            matter. And keep the box: a T5&rsquo;s return is only approved with its <a href="/how-to-pack-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>original packaging</a>, and that box is large.
           </p>`,
     },
     {

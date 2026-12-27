@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 26, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-26',
-  modified: '2026-12-26',
+  modified: '2026-12-27',
   h1: ['Yesoul T5 Ultra', 'Treadmill Review'],
   standfirst:
     'The T5 Ultra is the top of Yesoul’s three full-size T5 treadmills: the T5 Max’s touchscreen, camera, 20 by 60-inch deck and 30% incline, plus a deck that tilts down to −3% and a built-in fan. Here is what Yesoul’s own pages say on 26 December 2026, what it costs, what the decline and fan really add, which reviews exist, and when the Plus or Max is the smarter buy.',
@@ -171,7 +171,7 @@ export default {
             page gives the motor&rsquo;s peak rating only; the continuous figure, the deck height, the folded size and the
             shipping box come from the product page and its FAQ. Where the two pages describe something differently, the table
             says so.
-          </p>
+           Yesoul's own store lists every model from $449.99 to $1,799.99, and our guide to <a href="/how-much-does-a-yesoul-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Yesoul treadmill costs</a> prices each one with the chest strap, delivery and return fees.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification (Yesoul, 26 Dec 2026)</th><th class="${th}">Yesoul T5 Ultra</th></tr></thead>
             <tbody>
