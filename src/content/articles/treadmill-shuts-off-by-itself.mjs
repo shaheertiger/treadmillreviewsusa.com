@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-10-06',
-  modified: '2026-12-11',
+  modified: '2026-12-27',
   socialProof: '2.4k',
   h1: ['Treadmill Shuts Off', 'by Itself?'],
   standfirst:
@@ -44,7 +44,7 @@ export default {
           </p>
           <p>
             <strong>When it happens.</strong> Then match the timing:
-          </p>
+           For the top model of the 2012 range, with its touchscreen engineering mode and the motor-board blink codes behind sudden stops, see our <a href="/livestrong-ls15-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS15.0T treadmill</a> guide.</p>
           <ul>
             <li><strong>Within seconds of starting</strong> — safety key, supply sag at start-up,
             an extension cord, a speed-sensor fault, or a deck so dry the motor cannot get the

@@ -21,9 +21,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-01',
-  modified: '2026-12-07',
+  modified: '2026-12-27',
   h1: ['FlexiSpot Walking Pad:', 'Four Models, Prices and Desk Fit'],
   standfirst:
     'FlexiSpot, the standing-desk maker, sold four walking pads on its US store on 1 December 2026, from $179.99 (MotionX) to $319.99 (MotionX Ultra, 12% auto incline). Only one, the fold-in-half FoldX, is on Amazon, where it was $247.99 against $269.99 on FlexiSpot’s own store. The FoldX is the one to consider if storage matters; its 39.4-inch walking area and 3.7 mph top speed make it a pad for shorter strides and slow desk walking.',
@@ -231,7 +231,7 @@ export default {
             pads sit in a “Walking Pad” category with a “2-in-1 Walking Pad” sub-category, and each product page carries a
             “Perfect Fit with Walking Pad” panel showing a FlexiSpot chair whose casters sit 31.89 inches apart, so it can
             roll over a pad when you sit back down.
-          </p>
+           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
           <p>
             The category page itself loads its product grid with JavaScript and showed us nothing to read, so we found the
             range through FlexiSpot’s product URLs and confirmed each page loaded on 1 December 2026. Four pads were live

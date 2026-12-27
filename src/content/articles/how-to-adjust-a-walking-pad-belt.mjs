@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'How-To',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-23',
-  modified: '2026-12-23',
+  modified: '2026-12-27',
   socialProof: '1.1k',
   h1: ['How to Adjust a Walking Pad Belt:', 'Center It and Tighten It'],
   standfirst:
@@ -77,7 +77,7 @@ export default {
             roller backward or forward, which changes how tight the belt is. That is tensioning. If you turn both bolts
             to fix a drift, you make the belt tighter without steering it. If you turn only one bolt to fix a slip, you
             push the belt off center and the slip stays.
-          </p>
+           For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>. If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

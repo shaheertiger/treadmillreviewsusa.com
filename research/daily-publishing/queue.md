@@ -148,7 +148,7 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 
 ### Added 2026-12-26 (refill at 2 open: troubleshooting and NordicTrack/iFIT question pages win on Bing (top page /can-you-use-nordictrack-without-ifit/ 59/7d); cost pages still earn Bing clicks ("how much does a treadmill cost" 10 clicks/28d); each slug checked unused today against src/content/articles, src/pages and this file; writer must confirm sources (manuals on manualslib, maker or Amazon prices) or stop)
 
-- [ ] `nordictrack-treadmill-error-codes` — NordicTrack Treadmill Error Codes: What Each Means, From the Manuals — /problems/ — parent /nordictrack-treadmill-troubleshooting/; only codes printed in fetched manuals
+- [x] `nordictrack-treadmill-error-codes` — NordicTrack Treadmill Error Codes: What Each Means, From the Manuals — /problems/ — parent /nordictrack-treadmill-troubleshooting/; only codes printed in fetched manuals
 - [ ] `proform-treadmill-error-codes` — ProForm Treadmill Error Codes: Meanings and Fixes by Model — /problems/ — parent /proform-treadmill-troubleshooting/ (FROZEN, link only)
 - [ ] `sole-treadmill-error-codes` — Sole Treadmill Error Codes: LS, E1, E5 and More, From Sole's Manuals — /problems/ — parent /sole-treadmill-troubleshooting/
 - [ ] `horizon-treadmill-error-codes` — Horizon Treadmill Error Codes: E-1, E-2, E-b and Others by Model — /problems/ — parent /horizon-treadmill-troubleshooting/; link /horizon-treadmill-belt-not-moving/
@@ -158,11 +158,30 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 - [ ] `technogym-treadmill-troubleshooting` — Technogym Treadmill Troubleshooting: Errors, Belt and Display — /problems/ — parent /technogym-treadmills/
 - [ ] `woodway-treadmill-troubleshooting` — Woodway Treadmill Troubleshooting: Curve and Slat-Belt Models — /problems/ — parent /woodway-treadmills/
 - [ ] `true-treadmill-troubleshooting` — True Treadmill Troubleshooting: Errors, Belt and Incline — /problems/ — parent /true-fitness-treadmills/
-- [ ] `how-much-does-a-yesoul-treadmill-cost` — How Much Does a Yesoul Treadmill Cost? T3S to T5 Ultra Prices — /cost/ — parent /yesoul-treadmills/ (FROZEN, link only); prices from yesoulfitness.com and Amazon, dated
+- [x] `how-much-does-a-yesoul-treadmill-cost` — How Much Does a Yesoul Treadmill Cost? T3S to T5 Ultra Prices — /cost/ — parent /yesoul-treadmills/ (FROZEN, link only); prices from yesoulfitness.com and Amazon, dated
 - [ ] `how-much-does-a-star-trac-treadmill-cost` — How Much Does a Star Trac Treadmill Cost? New and Used Prices — /cost/ — parent /star-trac-treadmills/
 - [ ] `how-much-does-a-weslo-treadmill-cost` — How Much Does a Weslo Treadmill Cost? Cadence Prices Checked — /cost/ — parent /weslo-treadmill-troubleshooting/
 - [ ] `how-much-does-a-sperax-walking-pad-cost` — How Much Does a Sperax Walking Pad Cost? Every Model Priced — /cost/ — parent /sperax-walking-pad-recall/; Amazon prices dated
 - [ ] `how-much-does-a-walkingpad-cost` — How Much Does a WalkingPad Cost? Z1, C2, A1 Pro and R2 Prices — /cost/ — parent /kingsmith-walkingpad/
+
+### Added 2026-12-27 (refill at 15 open: fix pages and cost pages win on Bing (NordicTrack troubleshooting rising 0 → 5, /how-much-does-a-treadmill-cost/ 7 Bing visitors/7d); every slug checked unused today against src/content/articles, src/pages and this file (goplus-walking-pad-troubleshooting dropped: /goplus-treadmill-troubleshooting/ exists); error-code pages ONLY with codes printed in fetched manuals, else stop)
+
+- [ ] `urevo-walking-pad-error-codes` — UREVO Walking Pad Error Codes: E01 to E07 From the Manuals — /problems/ — parent /urevo-walking-pad-troubleshooting/; UREVO manuals at urevo.com/pages/product-manual (image PDFs, read page by page)
+- [ ] `deerrun-walking-pad-error-codes` — DeerRun Walking Pad Error Codes: What Each Means — /problems/ — parent /deerrun-walking-pad-troubleshooting/
+- [ ] `walkingpad-error-codes` — WalkingPad Error Codes: E01, E02, E03 and More by Model — /problems/ — parent /walkingpad-troubleshooting/
+- [ ] `xterra-treadmill-error-codes` — XTERRA Treadmill Error Codes: Meanings by Model — /problems/ — parent /xterra-treadmill-troubleshooting/
+- [ ] `bowflex-treadmill-error-codes` — Bowflex Treadmill Error Codes: T Series and BXT Manuals — /problems/ — parent /bowflex-treadmill-troubleshooting/
+- [ ] `livestrong-treadmill-error-codes` — LiveStrong Treadmill Error Codes: LS8.0T to LS15.0T — /problems/ — parent /livestrong-treadmill-troubleshooting/; link /livestrong-ls15-0t-treadmill/ (blink codes)
+- [ ] `sperax-walking-pad-troubleshooting` — Sperax Walking Pad Troubleshooting: Won't Start, Remote, Belt — /problems/ — parent /sperax-walking-pad-recall/
+- [ ] `cybergoing-walking-pad-troubleshooting` — Cybergoing Walking Pad Troubleshooting: T10, T12, T16 — /problems/ — parent /cybergoing-walking-pad/ (rising 0 → 6)
+- [ ] `merach-walking-pad-troubleshooting` — MERACH Walking Pad Troubleshooting: Error Codes, App, Belt — /problems/ — parent /merach-treadmills/
+- [ ] `sunny-walking-pad-troubleshooting` — Sunny Walking Pad Troubleshooting: TreadPad and Smart Pads — /problems/ — parent /sunny-health-fitness-treadmills/
+- [ ] `how-much-does-a-cybergoing-walking-pad-cost` — How Much Does a Cybergoing Walking Pad Cost? T10 to T16 — /cost/ — parent /cybergoing-walking-pad/; Amazon prices dated
+- [ ] `how-much-does-an-assault-treadmill-cost` — How Much Does an Assault Treadmill Cost? AssaultRunner Prices — /cost/ — parent /assaultrunner-pro-treadmill/; assaultfitness.com prices dated
+- [ ] `how-much-does-a-cybex-treadmill-cost` — How Much Does a Cybex Treadmill Cost? New and Used Prices — /cost/ — parent /cybex-treadmills/ (cybexintl returned 503 before; stop if no dated price source)
+- [ ] `how-much-does-a-nautilus-treadmill-cost` — How Much Does a Nautilus Treadmill Cost? T616 and T618 — /cost/ — parent /nautilus-treadmills/
+- [ ] `how-much-does-a-redliro-walking-pad-cost` — How Much Does a Redliro Walking Pad Cost? Every Model Priced — /cost/ — parent /redliro-under-desk-treadmill/; Amazon prices dated
+- [ ] `how-much-does-a-rhythm-fun-treadmill-cost` — How Much Does a RHYTHM FUN Treadmill Cost? Every Model Priced — /cost/ — parent /rhythm-fun-treadmill/; Amazon prices dated
 
 ## Parked: do not write unless a future export shows this type winning
 

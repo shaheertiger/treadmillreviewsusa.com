@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-07',
-  modified: '2026-12-12',
+  modified: '2026-12-27',
   socialProof: '1.2k',
   h1: ['Treadmill Error Codes:', 'What E1, E2, E5 and E7 Mean on Each Brand'],
   standfirst:
@@ -91,7 +91,7 @@ export default {
             the supply voltage out of range, no reply from the other board. Every maker, and often every controller
             supplier, numbers those checks in its own order. Nothing in the industry says that check number one has to be
             the speed sensor.
-          </p>
+           On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals.</p>
           <p>
             You can see this even inside a single brand. Sole&rsquo;s 2026 F80 and F63 manuals use two-digit codes from E01
             to E06 for motor and power faults, then E3 for the incline, E22 for console communication and E31 for

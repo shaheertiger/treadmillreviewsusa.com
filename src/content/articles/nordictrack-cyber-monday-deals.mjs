@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Cyber Monday 2026',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-11-28',
-  modified: '2026-12-07',
+  modified: '2026-12-27',
   h1: ['NordicTrack', 'Cyber Monday Deals 2026'],
   standfirst:
     'We checked every NordicTrack treadmill Amazon sells on Saturday 28 November and again on Cyber Monday, 30 November. Monday brought one cut: the Commercial LE fell $299.01 to $999.99. The T Series 10 ($941.50), T Series 16 ($1,039.20), T Series 5 ($445.75) and Commercial 1250 ($1,439.10) held Saturday’s prices. Here is what each is worth against what we recorded before.',
@@ -88,7 +88,7 @@ export default {
             with no deal label.</strong> The other eight were exactly where they were on Saturday, to the
             cent, and the six deal labels were unchanged. Every listing was sold by Amazon.com and in stock
             on both days.
-          </p>
+           On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
             <thead>
               <tr>

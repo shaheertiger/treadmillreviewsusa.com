@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-07',
-  modified: '2026-12-22',
+  modified: '2026-12-27',
   socialProof: '1.6k',
   h1: ['LIVESTRONG Treadmill Troubleshooting:', 'LUBE, E1, Belt and Incline Faults'],
   standfirst: `Most LIVESTRONG treadmill faults are a LUBE message that stops the belt until it is cleared, a slipping or drifting belt that needs a quarter turn on the rear bolts, or an E1 code that means the control board has lost the speed signal. Here is how to work through each one using Johnson Health Tech’s own LIVESTRONG service manuals, and which parts have run out.`,
@@ -91,7 +91,7 @@ export default {
       html: `          <p>
             Three things save time on any LIVESTRONG repair: knowing the exact version, having the right
             manual open, and working safely on a machine that is now well over a decade old.
-           For the size of every model, folded and taken apart, see our guide to <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a>.</p>
+           For the size of every model, folded and taken apart, see our guide to <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a>. For the top model of the 2012 range, with its touchscreen engineering mode and the motor-board blink codes behind sudden stops, see our <a href="/livestrong-ls15-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS15.0T treadmill</a> guide.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Find the TM number</h3>
           <p>
             LIVESTRONG model names hide several hardware versions. The LS10.0T alone exists as TM406, TM406B,

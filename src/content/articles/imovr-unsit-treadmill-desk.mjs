@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'iMovR Unsit Treadmill Desk',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-10-14',
-  modified: '2026-12-01',
+  modified: '2026-12-27',
   socialProof: '1.4k',
   h1: ['Unsit Treadmill Desk', 'Bundle Review'],
   standfirst:
@@ -80,7 +80,7 @@ export default {
             day, if you want to jog, or if the budget matters. We have not tested the Unsit or the
             Lander; this review is built from iMovR's listings and independent coverage, all checked on
             14 October 2026.
-          </p>
+           If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states.</p>
           <p>
             iMovR sells the Unsit and the Lander only through its own store, not on Amazon, so the card
             below is the nearest Amazon alternative rather than the Unsit itself: LifeSpan's TR5000B Pro+

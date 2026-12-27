@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-25',
-  modified: '2026-12-25',
+  modified: '2026-12-27',
   socialProof: '1.0k',
   h1: ['Walking Pad Workouts:', '6 Sessions You Can Do at a Desk'],
   standfirst:
@@ -84,7 +84,7 @@ export default {
             depend on two things: what your pad can physically do, and what "easy" and "brisk"
             feel like for your body. Sort both out once and the tables below become simple to
             follow.
-          </p>
+           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
           <p>
             <strong>Know your speed range.</strong> Walking pads sold on Amazon cluster around a
             top speed of 4 mph, but the spread is real. These are the ranges six current listings

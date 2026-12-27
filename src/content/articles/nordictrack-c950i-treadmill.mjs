@@ -19,9 +19,9 @@ export default {
   crumbLabel: 'NordicTrack C950i Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-11-05',
-  modified: '2026-12-25',
+  modified: '2026-12-27',
   socialProof: '1.1k',
   h1: ['NordicTrack C950i', 'Treadmill: Buying One Now'],
   standfirst:
@@ -143,7 +143,7 @@ export default {
             equivalent and the Commercial 1250 the sturdier step up. Because a C950i can only be bought used,
             and mostly not on Amazon, the cards below start with the cheapest new NordicTrack on Amazon, the
             <a href="/nordictrack-t-6-5-s-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>T 6.5 S</a>, as the price point to weigh a used C950i against. We have not tested any of them.
-           On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals.</p>`,
+           On a NordicTrack, our guide to a <a href="/nordictrack-incline-not-working/" class="text-[#0F62FE] font-medium">NordicTrack incline not working</a> gives the calibration steps for each console, from the T Series to the Commercial 2950 and X22i, taken from NordicTrack's own manuals. On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals.</p>`,
     },
     {
       id: 'what-it-was',

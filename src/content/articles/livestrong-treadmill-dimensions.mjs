@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Size Guide',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-22',
-  modified: '2026-12-22',
+  modified: '2026-12-27',
   socialProof: '1.2k',
   h1: ['LIVESTRONG Treadmill Dimensions:', 'Every Model, Folded and Apart'],
   standfirst:
@@ -79,7 +79,7 @@ export default {
             listing next to the figures those documents actually print. Two columns matter most for a move: the
             weight limit, which hints at how heavy the frame is, and the &ldquo;printed size&rdquo;, which is almost
             always empty.
-          </p>
+           For the top model of the 2012 range, with its touchscreen engineering mode and the motor-board blink codes behind sudden stops, see our <a href="/livestrong-ls15-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS15.0T treadmill</a> guide.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Model</th><th class="${th}">TM code, year (Johnson)</th><th class="${th}">Type</th><th class="${th}">Max user weight</th><th class="${th}">Printed size</th></tr></thead>
             <tbody>

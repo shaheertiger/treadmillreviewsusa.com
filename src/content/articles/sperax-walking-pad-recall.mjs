@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Sperax Walking Pad Recall',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Safety Warning',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-11-25',
-  modified: '2026-11-28',
+  modified: '2026-12-27',
   socialProof: '1.1k',
   h1: ['Sperax Walking Pad Recall?', 'The CPSC Warning, Explained'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             The CPSC&rsquo;s warning is short, and it is worth knowing exactly what it contains, because a lot of what you
             may read elsewhere goes further than the agency did. These are the points the warning makes, in the CPSC&rsquo;s
             own terms:
-          </p>
+           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads.</p>
           <ul>
             <li><strong>The instruction.</strong> The CPSC is &ldquo;warning consumers to stop using Sperax Walking Pads and
             Treadmills immediately because they pose fall, burn and fire hazards to consumers.&rdquo;</li>

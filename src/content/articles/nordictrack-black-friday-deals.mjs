@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'NordicTrack Black Friday Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-10-28',
-  modified: '2026-11-28',
+  modified: '2026-12-27',
   socialProof: '2.1k',
   h1: ['NordicTrack', 'Black Friday Deals 2026'],
   standfirst:
@@ -82,7 +82,7 @@ export default {
             and our
             <a href="/treadmill-black-friday-deals/" class="text-[#0F62FE] font-medium">Black Friday 2026 treadmill deals</a>
             page covers other brands. This page is the NordicTrack-specific version.
-          </p>`,
+           On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals.</p>`,
     },
     {
       id: 'picks',

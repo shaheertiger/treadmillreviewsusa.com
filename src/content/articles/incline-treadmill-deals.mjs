@@ -4,16 +4,16 @@ const A = (href, text) => `<a href="${href}" class="text-[#0F62FE] font-medium">
 
 export default {
   slug: 'incline-treadmill-deals',
-  title: 'Incline Treadmill Deals (2026): Cyber Monday Prices, 12% to 45%',
+  title: 'Incline Treadmill Deals: Black Friday to Cyber Monday 2026 Prices',
   description:
-    'On 2 Dec 2026 the 12% NordicTrack Commercial LE was still $999.99 and the 45% Sunny Versatile fell to $1,840.70; the THERUN and MERACH deals went back up.',
+    'Premium incline treadmill deals from Black Friday to Cyber Monday 2026: the 12% NordicTrack Commercial LE hit $999.99 and the 45% Sunny fell to $1,840.70.',
   crumbLabel: 'Incline Treadmill Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Re-checked 2 Dec 2026',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-11-30',
-  modified: '2026-12-20',
+  modified: '2026-12-27',
   h1: ['Incline Treadmill Deals', 'Cyber Monday 2026'],
   standfirst:
     'We read the price of every incline treadmill on this page on Cyber Monday, 30 November 2026, and again on Wednesday 2 December, after Amazon’s Cyber Monday deal labels had ended, from Amazon and from Sole’s and Horizon’s own stores. Two deals are still clearly better than anything we recorded before Cyber Monday: the NordicTrack Commercial LE (12% incline, -3% decline), still $999.99, and the 45% Sunny Health & Fitness Versatile, now $1,840.70. The budget THERUN and MERACH folders went back up by $70 to $180, while Sole’s and Horizon’s sale prices are unchanged and run to 5 and 6 December.',

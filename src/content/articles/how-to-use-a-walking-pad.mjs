@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Beginner Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-27',
   socialProof: '1.1k',
   h1: ['How to Use', 'a Walking Pad'],
   standfirst:
@@ -82,7 +82,7 @@ export default {
             Every pad differs in the details, but the order of operations is close to identical
             across brands. Here it is end to end, with the reason behind each step. If your
             manual gives a different sequence, follow the manual.
-          </p>
+           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
           <ol>
             <li><strong>Unbox it and lay it flat on a hard, level floor.</strong> UREVO's Foldi 3S
             manual opens its "How to use" section with exactly this: take the machine out with

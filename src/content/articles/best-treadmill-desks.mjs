@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Best Treadmill Desks',
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-27',
   socialProof: '1.9k',
   h1: ['Best Treadmill Desks', 'Sets and Desks for a Pad'],
   standfirst:
@@ -81,7 +81,7 @@ export default {
             We have not tested these desks. They were chosen from published specifications,
             manufacturer listings, warranty terms and independent coverage, and the claims on this
             page stay within what those sources support.
-          </p>
+           If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states.</p>
           <p>
             For the integrated sets, the first check was simply whether the product is sold today.
             Several names that still dominate older treadmill-desk articles are not: <a href="/imovr-unsit-treadmill-desk/" class="text-[#0F62FE] font-medium" data-autolink>iMovR</a>

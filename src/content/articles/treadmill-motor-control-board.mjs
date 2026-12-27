@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 27, 2026',
   published: '2026-12-07',
-  modified: '2026-12-23',
+  modified: '2026-12-27',
   socialProof: '1.1k',
   h1: ['Treadmill Motor Control Board:', '8 Signs It Has Failed'],
   standfirst:
@@ -81,7 +81,7 @@ export default {
             next to the drive motor. Service documents and parts sellers call it many things: motor
             controller, MCB, lower board, lower PCA, drive board, controller, or motherboard. They all mean
             the same part. Before blaming either board, our guide on <a href="/how-to-tell-if-treadmill-motor-is-bad/" class="text-[#0F62FE] font-medium">how to tell if a treadmill motor is bad</a> helps separate motor faults from board faults.
-           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from.</p>
+           Home drive motors are not 12-volt parts; our guide to <a href="/treadmill-motor-voltage/" class="text-[#0F62FE] font-medium">treadmill motor voltage</a> lists the 90, 130 and 180 VDC motors makers actually use and where the 12-volt figure comes from. For the top model of the 2012 range, with its touchscreen engineering mode and the motor-board blink codes behind sudden stops, see our <a href="/livestrong-ls15-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS15.0T treadmill</a> guide.</p>
           <p>
             Its job is power. Mains electricity comes in through the cord, the power switch and the circuit
             breaker, and reaches the board. Most home treadmills use a DC drive motor, so the board converts
