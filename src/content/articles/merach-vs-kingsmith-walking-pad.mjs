@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 26, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-26',
-  modified: '2026-12-26',
+  modified: '2026-12-28',
   h1: ['Merach vs KingSmith', 'Walking Pad'],
   standfirst:
     'Merach and KingSmith build walking pads for different jobs. Merach sells flat-storing pads with powered incline, a 4 mph top speed and capacity claims up to 400 lb, from $269.99 on Amazon on 26 December 2026. KingSmith’s WalkingPads have no incline but fold in half to about half their length, carry 220 to 300 lb and start at $299. Choose Merach to walk uphill or if you are heavier; choose WalkingPad if storage space decides it.',
@@ -192,7 +192,7 @@ export default {
             and WalkingPad.com matched on most models, except the Z1R, which was $50 cheaper on Amazon. These are the
             prices we read that day; walking-pad prices move often, especially in the post-Christmas sales, so treat them
             as a snapshot.
-          </p>
+           On 28 December 2026 the Z1 was $299 and the C2 $399 on both Amazon and WalkingPad's own store; our guide to <a href="/how-much-does-a-walkingpad-cost/" class="text-[#0F62FE] font-medium">how much a WalkingPad costs</a> lists every model's price against <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium" data-autolink>Cyber Monday</a>, plus shipping, return-label and warranty costs.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Pad</th><th class="${th}">Amazon (26 Dec 2026)</th><th class="${th}">Maker’s store (26 Dec 2026)</th><th class="${th}">Incline</th><th class="${th}">Folds in half?</th></tr></thead>
             <tbody>

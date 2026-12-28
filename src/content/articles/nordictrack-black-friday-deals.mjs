@@ -1,15 +1,15 @@
 export default {
   slug: 'nordictrack-black-friday-deals',
-  title: 'NordicTrack Black Friday Deals 2026: Which Treadmills to Watch',
+  title: 'NordicTrack Black Friday 2026: 6 Treadmills, Prices and Targets',
   description:
-    'Six NordicTrack treadmills, the prices we saw on 28 October 2026, a sensible Black Friday target for each, and the iFIT, delivery and model-number small print.',
+    'NordicTrack Black Friday 2026: 6 treadmills from the T Series 5 to the Commercial 2450, their 28 October prices, target price for each and the iFIT fine print.',
   crumbLabel: 'NordicTrack Black Friday Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-28',
-  modified: '2026-12-27',
+  modified: '2026-12-28',
   socialProof: '2.1k',
   h1: ['NordicTrack', 'Black Friday Deals 2026'],
   standfirst:

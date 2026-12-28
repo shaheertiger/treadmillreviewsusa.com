@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-10',
-  modified: '2026-12-10',
+  modified: '2026-12-28',
   socialProof: '1.2k',
   h1: ['Best Walking Pads With Bluetooth Speakers', 'and How Much the Speaker Really Matters'],
   standfirst:
@@ -78,12 +78,7 @@ export default {
               <tr><td class="${td}">TRAILVIBER 12% Auto Incline</td><td class="${td}">About $279</td><td class="${td}">0–12%, 9-level auto</td><td class="${td}">Not stated in bullets</td><td class="${td}">450 lb</td><td class="${td}">FitYo app</td></tr>
             </tbody>
           </table></div>
-          <p>
-            If you want the speaker on a full folding treadmill instead, with a console at chest height, our
-            <a href="/best-treadmills-with-bluetooth-speakers/" class="text-[#0F62FE] font-medium">best treadmills with Bluetooth speakers</a>
-            guide covers those. We do not print star ratings or review counts; they change daily and are often
-            pooled across versions of a pad.
-          </p>`,
+          `,
     },
     {
       id: 'picks',

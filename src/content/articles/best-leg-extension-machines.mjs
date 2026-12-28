@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Leg Extension Machines',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-28',
   socialProof: '1.1k',
   h1: ['Best Leg Extension Machines', 'for a Home Gym'],
   standfirst:
@@ -75,7 +75,7 @@ export default {
             saw and who each machine suits. Weight capacity on these machines is quoted in different
             ways — maximum user weight, loaded plate capacity, or both combined — so read the label
             on each number before comparing. If you want a machine that loads the whole leg rather than isolating the quads, our <a href="/best-hack-squat-machines/" class="text-[#0F62FE] font-medium">hack squat machine guide</a> compares six, from a dedicated sled to a pendulum.
-          </p>
+           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
           <p>
             Every pick except the rack attachment also does a hamstring curl. Some use a seated curl
             and some a lying, or prone, curl; the section on

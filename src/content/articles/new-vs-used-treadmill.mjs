@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'New vs. Used Treadmill',
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-09-08',
-  modified: '2026-12-07',
+  modified: '2026-12-28',
   socialProof: '3.9k',
   h1: ['New vs. Used', 'Treadmill'],
   standfirst:
@@ -42,7 +42,7 @@ export default {
           <p>
             <strong>Choose refurbished if</strong> you want most of the used-market value with an
             actual warranty attached, and you can wait for the right machine to appear.
-          </p>
+           The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals.</p>
           <p>
             The rest of this page is about how to tell a good used machine from a bad one, because
             that is where the entire risk sits.

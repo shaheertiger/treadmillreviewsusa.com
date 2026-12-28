@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Ownership',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-28',
   socialProof: '1.9k',
   h1: ['How to Fold', 'a Treadmill'],
   standfirst:
@@ -49,7 +49,7 @@ export default {
             explains how the different mechanisms work, and our comparison of
             <a href="/folding-vs-non-folding-treadmill/" class="text-[#0F62FE] font-medium">folding and non-folding treadmills</a>
             covers the trade-offs. This page is about using the one you have.
-          </p>`,
+           The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals.</p>`,
     },
     {
       id: 'know-your-mechanism',

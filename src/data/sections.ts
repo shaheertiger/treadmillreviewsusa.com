@@ -470,6 +470,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads/',
           },
           {
+            title: 'Best Walking Pad Under 150 (2026): 7 Picks From $115.99',
+            description:
+              'The best walking pad under $150 on 28 Dec 2026 is the $119.99 Goplus 2 in 1 (340 lb, fold-up handle); Cardirun adds a 10% incline for $139.98.',
+            badge: 'Roundup',
+            url: '/best-walking-pads-under-150/',
+          },
+          {
             title: 'Commercial Walking Pad (2026): 6 Heavy-Duty Picks for the Office',
             description:
               'A commercial walking pad is rated for long daily use: LifeSpan’s TR5000B allows 9 hours a day and the $2,595 iMovR Unsit is sold as commercial-grade. 6 picks.',
@@ -770,6 +777,13 @@ export const SECTIONS: Section[] = [
               'What each machine becomes when you stop paying, and the five-year cost of the ones that need a fee.',
             badge: 'No fees',
             url: '/best-treadmills-without-subscriptions/',
+          },
+          {
+            title: 'Best Treadmill for Seniors Without Subscription (2026): 6 Picks',
+            description:
+              'The Exerpeutic TF2000 ($849) starts at 0.2 mph with 49-inch rails, a 5-inch step-up and no app. Six senior treadmills from $349 that need no subscription.',
+            badge: 'Roundup',
+            url: '/best-treadmills-for-seniors-without-subscription/',
           },
           {
             title: 'Best Walking Treadmills Without a Subscription (2026): 7 Picks',
@@ -1115,6 +1129,13 @@ export const SECTIONS: Section[] = [
       {
         name: 'Budget tiers',
         pages: [
+          {
+            title: 'How Much Does a WalkingPad Cost? (2026): Z1, C2 and Every Model',
+            description:
+              'A WalkingPad costs $129 to $1,699 on WalkingPad.com on 28 Dec 2026. The Z1 is $299 and the C2 $399, the same as on Amazon; the A1 Pro is $499.',
+            badge: 'Cost',
+            url: '/how-much-does-a-walkingpad-cost/',
+          },
           {
             title: 'How Much Does a Yesoul Treadmill Cost? (2026): Every Model',
             description:
@@ -2584,6 +2605,20 @@ export const SECTIONS: Section[] = [
         name: 'NordicTrack',
         pages: [
           {
+            title: 'LS 8.0T Treadmill (2026): LiveStrong Specs, Manual & Warranty',
+            description:
+              'The LiveStrong LS8.0T is a discontinued Johnson folding treadmill rated for 325 lb on a dedicated 15-amp circuit. Manual specs, 8 programs and warranty.',
+            badge: 'Review',
+            url: '/livestrong-ls8-0t-treadmill/',
+          },
+          {
+            title: 'Yesoul T3S Treadmill Review (2026): $449.99, Specs, T3S vs Plus',
+            description:
+              'The Yesoul T3S is $449.99 at Yesoul but sold out (28 Dec 2026): 0.6–8.7 mph, no incline, 300 lb, a 45.3 x 17.7 in. belt. Conflicting specs and the alternatives.',
+            badge: 'Review',
+            url: '/yesoul-t3s-treadmill/',
+          },
+          {
             title: 'LiveStrong LS15.0T Treadmill (2026): 350 lb, Manual & Cut-Outs',
             description:
               'The LiveStrong LS15.0T is a discontinued 2012 Johnson touchscreen treadmill rated for 350 lb. Specs, warranty and the 8 blink codes behind motor cut-outs.',
@@ -3873,6 +3908,13 @@ export const SECTIONS: Section[] = [
               'Why manufacturers say no, when a heavy short cord is the lesser evil, dedicated circuits and GFCI trips.',
             badge: 'Electrical',
             url: '/treadmill-extension-cord/',
+          },
+          {
+            title: 'Walking Pad Extension Cord: Can You Use One? 5 Makers\' Rules',
+            description:
+              'Plug a walking pad straight into a grounded wall outlet. Of 5 makers checked, Sunny says plug directly into the socket and Ascend says avoid extension cords.',
+            badge: 'Guide',
+            url: '/walking-pad-extension-cord/',
           },
           {
             title: 'Where to Put a Treadmill',

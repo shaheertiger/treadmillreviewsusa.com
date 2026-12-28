@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-25',
-  modified: '2026-12-25',
+  modified: '2026-12-28',
   socialProof: '1.0k',
   h1: ['Best Walking Pads', 'With Decline'],
   standfirst:
@@ -65,7 +65,7 @@ export default {
             the widest range under $500, the deepest decline and the best self-folding runner. The first three
             are walking pads whose listings state decline. The last four are <a href="/folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>folding treadmills</a>, which are larger
             and heavier than any pad, and they are here because there are not enough decline pads to choose from.
-          </p>
+           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

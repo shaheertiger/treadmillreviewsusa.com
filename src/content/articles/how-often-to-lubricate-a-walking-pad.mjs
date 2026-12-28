@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-27',
-  modified: '2026-12-27',
+  modified: '2026-12-28',
   socialProof: '1.1k',
   h1: ['How Often to Lubricate', 'a Walking Pad'],
   standfirst:
@@ -75,14 +75,7 @@ export default {
     {
       id: 'maker-intervals',
       heading: 'How Often Do Walking Pad Makers Say to Lubricate?',
-      html: `          <p>
-            The table below lists every interval we found in a walking pad maker's own manual,
-            support page or blog. Manuals were downloaded from the maker's website where it hosts
-            them (UREVO and Toputure do); the WalkingPad manual was read on ManualsLib because
-            WalkingPad's own lubrication blog posts now return "not found". Where a maker's source
-            gives no figure, the table says so rather than filling the gap. Everything was read on
-            27 December 2026.
-          </p>
+      html: `          
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

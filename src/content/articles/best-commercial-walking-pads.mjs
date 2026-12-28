@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-27',
-  modified: '2026-12-27',
+  modified: '2026-12-28',
   socialProof: '1.0k',
   h1: ['Best Commercial', 'Walking Pads'],
   standfirst:
@@ -79,12 +79,7 @@ export default {
               <tr><td class="${td}">UREVO CyberPad for Office</td><td class="${td}">Not stated</td><td class="${td}">400 lb</td><td class="${td}">39.4 x 16.5 in.</td><td class="${td}">1 year + 180 days</td><td class="${td}">$369.99 (Amazon); $399.99 (UREVO)</td></tr>
             </tbody>
           </table></div>
-          <p>
-            Sources, all checked 27 December 2026: LifeSpan&rsquo;s TX6-GlowUp, TR5000B Pro+ GlowUp and TR1200Pro
-            Glow-Up product pages; iMovR&rsquo;s and InMovement&rsquo;s Unsit pages; UREVO&rsquo;s CyberPad for
-            Office page; the MERACH W60 and LifeSpan Amazon listings. The LifeSpan TR1200B figures come from the
-            Amazon listing title and LifeSpan&rsquo;s TR1200Pro Glow-Up page, which agree on 330 lb and six hours.
-          </p>`,
+          `,
     },
     {
       id: 'picks',

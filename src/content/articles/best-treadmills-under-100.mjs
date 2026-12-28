@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-09',
-  modified: '2026-12-11',
+  modified: '2026-12-28',
   socialProof: '1.1k',
   h1: ['Best Treadmills', 'Under $100'],
   standfirst:
@@ -64,7 +64,7 @@ export default {
             Seven walking pads under $100, each chosen because its listing answers a different question better than
             the others: the most stated features, the steepest incline, the highest stated weight limit, the lowest
             price. Every price below is the one Amazon showed on Wednesday 9 December 2026.
-          </p>
+           If your budget stops at $150, our guide to the <a href="/best-walking-pads-under-150/" class="text-[#0F62FE] font-medium">best walking pads under $150</a> compares seven pads from $115.99 to $149.99 on 28 December 2026, from a 340 lb Goplus with a fold-up handle to a 15% incline YPOO.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

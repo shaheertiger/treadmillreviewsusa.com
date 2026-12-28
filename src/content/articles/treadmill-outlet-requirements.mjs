@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-28',
   socialProof: '1.2k',
   h1: ['Treadmill Outlet Requirements:', '15 vs 20 Amp Circuits'],
   standfirst:
@@ -72,7 +72,7 @@ export default {
             printed by the makers we could check on 7 December 2026, quoted from their manuals and
             product pages. If your model is not listed, the "Electrical" or "Grounding
             Instructions" page near the front of your owner's manual says the same kind of thing.
-          </p>
+           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

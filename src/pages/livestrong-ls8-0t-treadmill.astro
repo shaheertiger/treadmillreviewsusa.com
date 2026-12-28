@@ -1,0 +1,998 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "LS 8.0T Treadmill (2026): LiveStrong Specs, Manual & Warranty";
+const description =
+  "The LiveStrong LS8.0T is a discontinued Johnson folding treadmill rated for 325 lb on a dedicated 15-amp circuit. Manual specs, 8 programs and warranty.";
+
+const PRODUCTS = [
+  {
+    id: "horizon-t101-connect",
+    name: "Horizon Fitness T101 Connect",
+    brand: "Horizon Fitness",
+    category: "Closest Johnson-Built Entry Model",
+    badge: "Same Maker, Entry Price",
+    amazonUrl: "https://www.amazon.com/dp/B0F9LQY1P4?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/31pAWKay09L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $740 (Amazon, 28 Dec 2026)",
+    priceBounds: {"low":740,"high":740},
+    specs: "Listed: 20 x 55 in. running area · 0.5-10 mph · up to 10% incline · lifetime frame and motor warranty · folding",
+    pros: [
+      "Made by Johnson Health Tech’s Horizon brand, the same company that built the LS8.0T",
+      "Lifetime frame and motor warranty, per the Amazon listing",
+      "EasyDial speed and incline controls plus one-touch keys",
+      "Bluetooth speakers, heart rate grips and a Bluetooth heart rate receiver, fan and USB charging",
+    ],
+    cons: [
+      "Tops out at 10 mph and 10% incline, per the listing",
+      "The listing bullets do not state a maximum user weight, so check Horizon’s own page against the LS8.0T’s 325 lb",
+      "App classes need separate subscriptions",
+    ],
+    bottomLine: "The like-for-like replacement for an LS8.0T owner who mostly walks and jogs: same maker, similar deck, a warranty that applies to you.",
+    description: "The Horizon Fitness T101 Connect is Horizon’s entry folding treadmill. Its Amazon listing gives a 20 by 55-inch running area with 3-Zone Variable Response Cushioning, speeds from 0.5 to 10 mph, up to 10% power incline, EasyDial controls with one-touch keys, a Johnson Drive System motor, a FeatherLight folding frame, Bluetooth speakers, contact grips and a Bluetooth heart rate receiver, a fan, a USB charging port and a lifetime frame and motor warranty. It connects to apps including JRNY, Peloton and Zwift, which need separate subscriptions. Amazon showed it at $739.99 on 28 December 2026.",
+  },
+  {
+    id: "horizon-t202",
+    name: "Horizon Fitness T202",
+    brand: "Horizon Fitness",
+    category: "Same 325 lb Rating",
+    badge: "325 lb, 12 mph",
+    amazonUrl: "https://www.amazon.com/dp/B0BHZVT9T6?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/310lm1txGhL._SL500_.jpg","width":500,"height":342},
+    reviewUrl: null,
+    priceRange: "About $800 (Amazon, 28 Dec 2026)",
+    priceBounds: {"low":800,"high":800},
+    specs: "Listed: 20 x 60 in. running area · to 12 mph · 12% incline · 325 lb capacity · 76 x 34 x 57 in.",
+    pros: [
+      "325 lb / 147 kg weight capacity, the same figure the LS8.0T manual prints",
+      "A 60-inch deck, 12 mph top speed and 12% incline, per the listing",
+      "Hydraulic FeatherLight folding and EasyDial controls",
+      "Bluetooth speakers and a tablet holder",
+    ],
+    cons: [
+      "About $60 more than the T101 Connect",
+      "The listing bullets do not give a motor rating or warranty terms",
+      "Assembled footprint of 76 x 34 inches needs a longer room than a 55-inch-deck model",
+    ],
+    bottomLine: "The pick if you want the LS8.0T’s 325 lb rating in writing plus a longer deck for running.",
+    description: "The Horizon Fitness T202 is a Go Series folding treadmill from Johnson Health Tech. The Amazon listing gives a 60 by 20-inch running area, assembled dimensions of 76 x 34 x 57 inches, a 12 mph top speed, 12% incline, a 325 lb (147 kg) weight capacity, a hydraulic FeatherLight folding frame, EasyDial controls, Bluetooth speakers, a tablet holder and 3-zone variable response cushioning. Amazon showed it at $799.99 on 28 December 2026.",
+  },
+  {
+    id: "schwinn-sft4-3",
+    name: "Schwinn SFT4.3",
+    brand: "Schwinn",
+    category: "Programs and a Bigger Screen",
+    badge: "6 Programs, 7-Inch LCD",
+    amazonUrl: "https://www.amazon.com/dp/B0FC15KY8Q?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/31B3H544RJL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $800 (Amazon, 28 Dec 2026)",
+    priceBounds: {"low":800,"high":800},
+    specs: "Listed: 20 x 60 in. running area · up to 12 mph · 0-12% incline · 6 programs · 7 in. LCD",
+    pros: [
+      "Six built-in workout programs on a 7-inch LCD, per the listing, closest to the LS8.0T’s preset-workout approach",
+      "20 x 60-inch running area with 3-zone cushioning",
+      "Speeds up to 12 mph and 0-12% motorized incline",
+      "SoftDrop folding, built-in fan, tablet holder and heart rate hand grips",
+    ],
+    cons: [
+      "The Amazon bullets do not state a weight limit, motor rating or warranty",
+      "App training needs separate subscriptions",
+    ],
+    bottomLine: "For an LS8.0T owner who actually used the preset programs and wants a console that still runs them without an app.",
+    description: "The Schwinn Fitness SFT4.3 is a folding home treadmill. Its Amazon listing gives EasyDial controls, speeds up to 12 mph, 0 to 12% motorized incline, a 20 by 60-inch running area with 3-zone cushioning, six built-in workout programs on a 7-inch LCD window, a SoftDrop folding system, a tablet holder, a built-in fan and heart rate hand grips, and says it works with apps including JRNY, Peloton and Zwift (separate subscriptions required). The listing does not give a weight limit or motor rating. Amazon showed it at $799.99 on 28 December 2026.",
+  },
+  {
+    id: "sole-f65",
+    name: "Sole Fitness F65",
+    brand: "Sole Fitness",
+    category: "Step Up in Motor and Incline",
+    badge: "3.25 HP, 15% Incline",
+    amazonUrl: "https://www.amazon.com/dp/B0HFSZR19W?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/31qNRVPVU1L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $1,300 (Amazon, 28 Dec 2026)",
+    priceBounds: {"low":1300,"high":1300},
+    specs: "Listed: 3.25 HP motor · 0.5-12 mph · 0-15% incline · 20 x 60 in. deck · kick-release hydraulic fold",
+    pros: [
+      "A stated 3.25 HP motor, where the LS8.0T manuals give no motor rating at all",
+      "0.5-12 mph and 0-15% power incline, per the listing",
+      "20 x 60-inch cushioned deck and a kick-release hydraulic fold",
+      "Hill, Interval and Strength programs, Bluetooth speakers, fan and USB-C charging",
+    ],
+    cons: [
+      "At about $1,300 it costs far more than the entry LS8.0T did in its class",
+      "Ships by freight with curbside drop-off only, per the listing",
+      "The listing bullets do not state the weight limit",
+    ],
+    bottomLine: "For an owner who outgrew the LS8.0T and now runs, and wants more motor and incline than an entry model offers.",
+    description: "The Sole Fitness F65 is a folding home treadmill. The Amazon listing gives a 3.25 HP motor, speeds from 0.5 to 12 mph, a 0 to 15 percent power incline, Hill, Interval and Strength programs, a 20 by 60-inch cushioned deck, a white LED display showing speed, pace and pulse, a kick-release folding frame with a hydraulic cylinder, dual Bluetooth speakers, a crossflow cooling fan, USB-C charging and SOLE+ app integration. It ships by freight with curbside drop-off. Amazon showed it at $1,299.99 on 28 December 2026.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Reviews", item: "https://www.treadmillreviewsusa.com/reviews/" },
+        { "@type": "ListItem", position: 3, name: "LiveStrong LS8.0T Treadmill", item: "https://www.treadmillreviewsusa.com/livestrong-ls8-0t-treadmill/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What are the LiveStrong LS8.0T treadmill specs?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Johnson's owner's manual gives a 325 lb (147 kg) maximum user weight, speed steps of 0.1 mph, incline steps of 0.5%, eight preset workouts, pulse grips, a fan, speakers, a USB port and a dedicated 15-amp, 110-120 V circuit. It does not print the motor rating, top speed, maximum incline, running area or dimensions.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the weight limit on a LiveStrong LS8.0T?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "325 lb, or 147 kg, according to the warranty section of the LS8.0T owner's manual. The manual says heavier users void the warranty. On a machine this old, stay comfortably under the rating.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What programs does the LS 8.0T treadmill have?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Eight: Manual, Weight Loss 1 and 2, Power Walk 1 and 2, Walk/Run 1 and 2, and Incline. Each preset includes a 4-minute warm-up and cool-down. Walk/Run 2 is the fastest, peaking at 6.5 mph in the manual's chart.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do I reset the LUBE message on a LiveStrong LS8.0T?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Lubricate the deck first, because the treadmill will not run while LUBE shows. Then hold STOP and SPEED + together for 5 seconds. The service manual sets the interval at every 6 months or 150 miles.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do I get into engineering mode on an LS8.0T?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Press and hold INCLINE UP and SPEED DOWN together for 3 to 5 seconds until the Engineering Menu appears. ENG 0 tests the display, ENG 1 the motors, ENG 2 calibrates speed, ENG 3 sets units, demo mode and accumulated data, and ENG 4 shows the software version.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What warranty did the LiveStrong LS8.0T have?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Lifetime on the frame and on the drive and elevation motors, two years on electronics, finish and parts, and one year on labour, for the original owner only and not transferable. Motor labour was excluded. A used LS8.0T has no warranty.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is the LiveStrong LS8.0T discontinued?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. It dates from around 2010 and is not sold new, and Johnson named no successor. The closest current Johnson-built entry model is the Horizon Fitness T101 Connect, at $739.99 on Amazon on 28 December 2026.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2026-12-28",
+      dateModified: "2026-12-28",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 4,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/livestrong-ls8-0t-treadmill/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/livestrong-ls8-0t-treadmill/";
+const HUB = SECTIONS.find((s) => s.slug === "reviews");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2026-12-28",
+    modifiedTime: "2026-12-28",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "ls 8.0t treadmill",
+      "livestrong ls8.0t treadmill",
+      "livestrong treadmill ls8.0t",
+      "livestrong ls8.0t manual",
+      "livestrong ls8.0t weight limit",
+      "livestrong ls8.0t warranty",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Same Maker, Entry Price: Horizon Fitness T101 Connect", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/reviews/">Reviews</a>
+        <span aria-hidden="true">›</span>
+        <span>Model Review</span>
+      </nav>
+      <h1 class="ed-title">LiveStrong LS8.0T Treadmill: Specs, Manual and Warranty</h1>
+      <p class="ed-dek">
+        The LS8.0T was the entry folding treadmill in the LiveStrong range that Johnson Health Tech built around 2010. Its owner’s manual rates it for 325 lb, asks for a dedicated 15-amp, 110-120 V circuit and lists eight preset workouts. It is no longer sold. Here is everything the LS8.0T’s own manuals print, what they leave out, and what to do if you own one or are thinking of buying one used.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated December 28, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on the maker’s specification sheet and manual, retailer listings and owner reports. Not tested hands-on.</span>
+        </div>
+        <a href="#top-picks" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Nobody pays to be reviewed here. If you buy through our links we may earn a commission, at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#horizon-t101-connect"><img src="https://m.media-amazon.com/images/I/31pAWKay09L._SL500_.jpg" alt="Horizon Fitness T101 Connect" width="500" height="500" decoding="async" /></a>
+          <a href="#horizon-t202"><img src="https://m.media-amazon.com/images/I/310lm1txGhL._SL500_.jpg" alt="Horizon Fitness T202" width="500" height="342" decoding="async" /></a>
+          <a href="#schwinn-sft4-3"><img src="https://m.media-amazon.com/images/I/31B3H544RJL._SL500_.jpg" alt="Schwinn SFT4.3" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>Horizon Fitness T101 Connect · Horizon Fitness T202 · Schwinn SFT4.3</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          The LiveStrong LS8.0T is a folding home treadmill made by Johnson Health Tech, the Wisconsin company
+          behind Horizon and Matrix, and sold under the LIVESTRONG licence as the cheapest model in its range. Two
+          Johnson documents for it survive on ManualsLib: an 81-page owner&rsquo;s manual (English, French and
+          Spanish; Rev. 1.2, &copy; 2010) and an 8-page service manual. We read both on 28 December 2026. This page
+          sets out every LS8.0T figure those manuals print, says &ldquo;not stated&rdquo; wherever they print
+          nothing, and explains the maintenance steps and console codes they do give. We have not tested an LS8.0T.
+          Where a figure is not in Johnson&rsquo;s paperwork, we leave it blank rather than borrow it from another
+          model or a used listing.
+        </p>
+
+        <section id="top-picks" class="ed-toppicks not-prose">
+          <h2>Our top picks:</h2>
+          <ul>
+            <li>
+              <span class="tp-label"><span class="tp-award">Same Maker, Entry Price:</span> <a href="#horizon-t101-connect">Horizon Fitness T101 Connect</a></span>
+              <a href={PRODUCTS[0].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">325 lb, 12 mph:</span> <a href="#horizon-t202">Horizon Fitness T202</a></span>
+              <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">6 Programs, 7-Inch LCD:</span> <a href="#schwinn-sft4-3">Schwinn SFT4.3</a></span>
+              <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">3.25 HP, 15% Incline:</span> <a href="#sole-f65">Sole Fitness F65</a></span>
+              <a href={PRODUCTS[3].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+          </ul>
+        </section>
+
+        <nav class="ed-toc not-prose" aria-label="In this review">
+          <h2>In this review</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#specifications">LiveStrong LS8.0T Specifications: What the Manual Prints</a></li>
+            <li><a href="#range">Where the LS8.0T Sat in the LiveStrong Range</a></li>
+            <li><a href="#console-programs">LS8.0T Console and Programs</a></li>
+            <li><a href="#livetrack-audio">LiveTrack, the USB Stick and the Audio Jacks</a></li>
+            <li><a href="#weight-power">LS8.0T Weight Limit and Electrical Requirements</a></li>
+            <li><a href="#warranty">LiveStrong LS8.0T Warranty, as Printed</a></li>
+            <li><a href="#maintenance">LS8.0T Maintenance and the Faults Its Manuals List</a></li>
+            <li><a href="#manuals-parts">LS8.0T Manuals, Parts and Support</a></li>
+            <li><a href="#used">Should You Buy a Used LiveStrong LS8.0T?</a></li>
+            <li><a href="#replacements">Modern Equivalents to the LS8.0T (Prices 28 Dec 2026)</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>The LS 8.0T treadmill is the discontinued entry model of the LiveStrong range, built by Johnson
+            Health Tech around 2010: a folding treadmill rated for 325 lb (147 kg), with 0.1 mph speed steps, 0.5%
+            incline steps, eight preset workouts and, when new, a lifetime frame and motor warranty, two years on
+            parts and one year on labour for the original owner.</strong> Its manuals do not print a motor rating, a
+            top speed, a maximum incline, a deck size or the machine&rsquo;s dimensions. For the whole LiveStrong line,
+            who made it and the repair-or-replace picture, see our main <a href="/livestrong-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong treadmill</a> guide.
+          </p>
+          <ul>
+            <li><strong>Max user weight:</strong> 325 lb (147 kg), owner&rsquo;s manual p. 26.</li>
+            <li><strong>Power:</strong> nominal 110&ndash;120 V, minimum 15-amp dedicated circuit, grounded outlet, no adapter (p. 6).</li>
+            <li><strong>Programs:</strong> Manual, Weight Loss 1 and 2, Power Walk 1 and 2, Walk/Run 1 and 2, and Incline (pp. 18&ndash;19).</li>
+            <li><strong>Warranty when new:</strong> lifetime frame, lifetime drive and elevation motors, 2 years electronics and parts, 1 year labour, original owner only (p. 26).</li>
+            <li><strong>Status:</strong> discontinued; no LiveStrong treadmill is sold new, so a used LS8.0T carries no warranty.</li>
+          </ul>
+          <p>
+            If yours is showing LUBE, slipping or drifting, the <a href="#maintenance" class="text-[#0F62FE] font-medium">maintenance
+            section</a> below gives the LS8.0T service manual&rsquo;s own steps. For the rest, see our <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill troubleshooting</a> guide.
+          </p>
+        </div>
+
+        <div id="specifications" class="scroll-mt-24">
+          <h2>LiveStrong LS8.0T Specifications: What the Manual Prints</h2>
+<p>
+            The table below lists every specification a buyer or owner usually asks about, and what the LS8.0T
+            owner&rsquo;s manual (81 pages, Rev. 1.2, &copy; 2010) or the 8-page LS8.0T service manual says about
+            it. Page numbers refer to the manual pages as ManualsLib shows them. Where neither manual gives a figure,
+            the table says so. We have deliberately not filled those gaps from used-sale listings or from the bigger
+            LS10.0T, because the figures differ between models and a wrong number is worse than none.
+           The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals.</p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Specification</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">LS8.0T</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where it is printed</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maker</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Johnson Health Tech, Cottage Grove, Wisconsin; made in China</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Owner&rsquo;s manual, back page (p. 80)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Type</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding, with a deck lock latch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Owner&rsquo;s manual assembly (p. 12); service manual (p. 4)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb (147 kg)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Owner&rsquo;s manual warranty section (p. 26)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed adjustment</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.1 mph steps on SPEED +/&ndash;, plus speed quick keys</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Owner&rsquo;s manual (p. 15)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline adjustment</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5% steps on INCLINE +/&ndash;, plus incline quick keys</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Owner&rsquo;s manual (p. 15)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Top speed / max incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated in the manual text</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console drawing (p. 14)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor rating</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Neither manual</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running area</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Neither manual</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dimensions and unit weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Neither manual</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8 named workouts (Manual plus 7 presets)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Owner&rsquo;s manual (pp. 14, 18&ndash;19)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heart rate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pulse grips on the handrails; no chest strap mentioned</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Owner&rsquo;s manual (pp. 8, 16)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Extras</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Personal fan, speakers, audio-in and headphone jacks, USB port with LIVESTRONG.COM USB stick, MP3 pocket, water bottle pockets, reading rack</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Owner&rsquo;s manual (pp. 9, 15)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Electrical (US)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nominal 110&ndash;120 V; minimum 15-amp dedicated circuit; grounded outlet; no adapter</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Owner&rsquo;s manual (p. 6)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty when new</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame and drive/elevation motors; 2 yr electronics, finish and parts; 1 yr labour</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Owner&rsquo;s manual (p. 26)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Deck lubrication</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every 6 months or 150 miles (240 km); LUBE message</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Service manual (p. 5)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two lines deserve a comment. <strong>Top speed and maximum incline</strong> are not written anywhere in
+            the LS8.0T text. The console drawing on page 14 labels a row of speed quick keys in miles per hour and a
+            row of incline quick keys in percent, but the copy we could read does not show the highest labels clearly,
+            so we do not quote a figure. If top speed matters to
+            you, press the highest quick key on the machine you are looking at and watch the display. The same caution
+            applies to the <strong>motor</strong>: neither LS8.0T manual gives a horsepower figure. Our <a href="/livestrong-ls10-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS10.0T treadmill</a> page records
+            what a separate Johnson motor reference sheet says about the LS8.0T&rsquo;s motor; the motor&rsquo;s own
+            label, under the motor hood, is the only way to be sure on a given machine.
+          </p>
+          <p>
+            <strong>Size</strong> is the other gap. Neither manual prints a length, width, height or unit weight.
+            Our <a href="/livestrong-treadmill-dimensions/" class="text-[#0F62FE] font-medium">LIVESTRONG treadmill dimensions</a> guide
+            explains how to measure one and how much clearance to leave around it.
+          </p>
+        </div>
+
+        <div id="range" class="scroll-mt-24">
+          <h2>Where the LS8.0T Sat in the LiveStrong Range</h2>
+<p>
+            The LS8.0T was the first rung of the second-generation LiveStrong treadmills, the &ldquo;.0T&rdquo; models
+            that replaced the earlier LS7.9T, LS9.9T, LS12.9T and LS16.9T. Johnson&rsquo;s numbering is simple: the
+            higher the number, the more machine. The LS10.0T sat one step up and the LS13.0T above that, with the
+            touchscreen LS15.0T added in 2012. A Canadian version, the LS8.0T-C2, followed; ManualsLib lists a
+            separate 15-page service manual for it, and our dimensions guide records it as a 2013&ndash;2014 model.
+          </p>
+          <p>
+            What sets the LS8.0T apart from its bigger siblings is mostly what it leaves out, and that is visible in
+            its own manual. It has a single program bank of eight workouts where the LS10.0T&rsquo;s 2010 console
+            had 11 programs. It mentions grip pulse sensors only, not a chest strap. Its parts-and-electronics
+            warranty is two years where the LS10.0T&rsquo;s was three, according to the figures on our LS10.0T page.
+            The user weight limit, on the other hand, is the same 325 lb.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4"></th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">LS8.0T</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">LS10.0T (2010 console)</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">11</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Heart rate</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pulse grips</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pulse grips</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Electronics and parts warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 years</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3 years</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Labour warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Circuit (US, 2010 manuals)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 A minimum, dedicated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 A minimum, dedicated</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            LS8.0T figures are from its own owner&rsquo;s manual; LS10.0T figures are as recorded on our <a href="/livestrong-ls10-0t-treadmill/" class="text-[#0F62FE] font-medium">LS10.0T review</a>. For the top of the range, with
+            its touchscreen and motor-board blink codes, see our <a href="/livestrong-ls15-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS15.0T treadmill</a> page.
+          </p>
+          <p>
+            In practice this makes the LS8.0T a walking and jogging machine. Eight presets, grip heart rate and an
+            entry-level warranty are what you would expect from the cheapest model in a range, and nothing in the
+            manual suggests it was meant for heavy running. That is not a criticism: most home treadmills spend most
+            of their life at walking pace, and the LS8.0T&rsquo;s preset workouts are built around exactly that.
+          </p>
+        </div>
+
+        <div id="console-programs" class="scroll-mt-24">
+          <h2>LS8.0T Console and Programs</h2>
+<p>
+            The LS8.0T console pairs a row of LED windows with a small LiveTrack LCD. The LED windows show time
+            (minutes and seconds, elapsed or remaining), distance in miles, incline in percent, speed in mph, total
+            calories and heart rate in beats per minute; the manual notes the heart rate appears only when you hold
+            both pulse grips (p. 16). The LCD underneath carries the LiveTrack fitness journal, with four buttons for
+            Workout Stats, Personal Best, Last 5 Workouts and Workout Totals, each with a &ldquo;hold to reset&rdquo;
+            option (pp. 14, 16).
+          </p>
+          <p>
+            The keys are the ones you would expect: START (begin, or resume after a pause), STOP (pause or end; hold
+            for 3 seconds to reset the console), a programming button to choose the program, level and time, BACK
+            and ENTER, SPEED +/&ndash; in 0.1 mph steps, INCLINE +/&ndash; in 0.5% steps, two rows of quick keys to
+            jump straight to a speed or incline, a CHANGE DISPLAY key, a fan key and a QUICK START key (pp. 14&ndash;15).
+            Quick start is exactly that: press START and time, distance and calories count up from zero (p. 17).
+            When a program ends the console shows WORKOUT COMPLETE, beeps and holds the summary for 30 seconds before
+            resetting.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The eight programs</h3>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Program</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the manual says it does</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Segments</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">P1 Manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">You set speed and incline yourself</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">P2&ndash;P3 Weight Loss 1 and 2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">&ldquo;Hills and valleys&rdquo;: combinations of incline and speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 seconds each</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">P4&ndash;P5 Power Walk 1 and 2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Different combinations of speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 seconds each</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">P6&ndash;P7 Walk/Run 1 and 2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Alternating walking and running speeds</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">90 s valleys, 30 s peaks</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">P8 Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Climbs and descends a &ldquo;mountain&rdquo; by varying incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 seconds each, repeated to the set time</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Every preset includes a 4-minute warm-up and a 4-minute cool-down inside the workout time (pp. 18&ndash;19),
+            and changing speed or incline during a program changes its intensity. The segment charts on pages 18 and
+            19 are partly garbled in the ManualsLib text, so we give only the figures that read clearly: Weight Loss 1
+            works between about 1.5 and 3.0 mph and Weight Loss 2 between about 2.3 and 4.5 mph; Power Walk 1 starts
+            from 1.0 mph and Power Walk 2 from 1.5 mph; Walk/Run 1 peaks at 5.5 mph and Walk/Run 2 at 6.5 mph, with
+            walking valleys from 1.3 and 1.5 mph. The Incline chart&rsquo;s values rise from 0.0 to 4.5 and fall back
+            to 0.0. In other words, the LS8.0T&rsquo;s presets are walking-first: even the hardest preset peaks at a
+            steady run, not a sprint.
+          </p>
+          <p>
+            The console drawing also shows a &ldquo;Program 9&rdquo; label, which the program pages do not describe.
+            It may relate to the LIVESTRONG.COM programs loaded by USB (below), but the manual does not say so, and
+            we would not assume it.
+          </p>
+        </div>
+
+        <div id="livetrack-audio" class="scroll-mt-24">
+          <h2>LiveTrack, the USB Stick and the Audio Jacks</h2>
+<p>
+            The LS8.0T shipped with a LIVESTRONG.COM USB stick and a protective cover (p. 9). The manual describes
+            LiveTrack as a way to track workouts on LIVESTRONG.COM, follow training plans and load new LIVESTRONG
+            Fitness cardio programs: insert the stick in the console&rsquo;s USB port, wait for a single beep, and the
+            console reads it (pp. 15, 20). Before first use, the manual tells you to run a software update from the
+            stick, and warns that the update deletes all previously saved information, so workouts should be saved to
+            the USB stick first. After the update, the console asks you to SELECT USER.
+          </p>
+          <p>
+            Treat this as history. The manual points to livestrong.com/equipment for the online side, and the
+            LiveStrong equipment has not been sold for years, so the online programs and workout uploads should not be
+            expected to work today. What still works without any website is everything on the console itself: the
+            eight built-in programs and the on-board LiveTrack journal. If a used LS8.0T comes without its USB stick,
+            you lose nothing you can still use.
+          </p>
+          <p>
+            The audio side is simpler and still useful. An included audio adaptor cable runs from your player&rsquo;s
+            headphone socket to the console&rsquo;s Audio In jack, and music plays through the console speakers; plug <a href="/best-headphones-for-treadmill-running/" class="text-[#0F62FE] font-medium" data-autolink>headphones</a> into the console&rsquo;s headphone jack and the speakers go silent (pp. 15, 24). Any phone with a
+            3.5 mm headphone output, or a USB-C or Lightning adapter, works the same way. The fan has its own on/off key.
+          </p>
+        </div>
+
+        <div id="weight-power" class="scroll-mt-24">
+          <h2>LS8.0T Weight Limit and Electrical Requirements</h2>
+<p>
+            <strong>The LS8.0T&rsquo;s weight capacity is 325 lb, or 147 kilograms</strong>, printed in the warranty
+            section on page 26. The precautions on page 4 tie the two together: the treadmill should not be used by
+            anyone heavier than the warranty section specifies, and doing so voids the warranty. The same page says
+            only one person may be on the treadmill while it runs, and that the safety tether clip must be attached to
+            your clothing before use.
+          </p>
+          <p>
+            On an LS8.0T that is now well over a decade old, we would treat 325 lb as an absolute ceiling rather than
+            a target. Shocks, rollers and the deck itself wear, and a used machine&rsquo;s history is usually unknown.
+            If you are near the limit, a new machine with a written rating at or above your weight, and a warranty that
+            covers you, is the safer route.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Power: what page 6 asks for</h3>
+          <ul>
+            <li>A nominal <strong>110&ndash;120 volt</strong> circuit.</li>
+            <li>A <strong>minimum 15-amp</strong> circuit.</li>
+            <li>A <strong>dedicated</strong> circuit: the manual suggests switching off the breaker and checking
+            whether anything else loses power; if it does, move those devices to another circuit.</li>
+            <li>A properly grounded outlet matching the three-pin grounding plug. No adapter, and never modify the plug.</li>
+            <li>Never run it with a damaged cord or plug, even if it still works.</li>
+          </ul>
+          <p>
+            The LS8.0T owner&rsquo;s manual page on grounding does not mention extension cords or surge protectors,
+            but Johnson&rsquo;s general Treadmill Guide, which the LS8.0T manual refers to for basic operation, is
+            quoted on our dimensions page as saying not to plug the machine into a power strip, surge protector or
+            extension cord. A shared circuit is one of the most common reasons an older treadmill resets mid-workout
+            or trips a breaker, so test the circuit with the breaker method above before blaming the treadmill.
+          </p>
+          <p>
+            One practical difference from later LiveStrong models: the 2012 LS10.0T, LS13.0T and LS15.0T manual and
+            the LS8.0T-C2 manual ask for a 20-amp circuit, according to our dimensions guide. The original LS8.0T asks
+            for 15 amps. If you are not sure which version you have, a 20-amp dedicated circuit satisfies both.
+          </p>
+        </div>
+
+        <div id="warranty" class="scroll-mt-24">
+          <h2>LiveStrong LS8.0T Warranty, as Printed</h2>
+<p>
+            The LS8.0T&rsquo;s Limited Home-Use Warranty runs from page 25 to page 27 of the owner&rsquo;s manual. Its
+            terms, in the manual&rsquo;s own structure:
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Component</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Period</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Conditions printed</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frame</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime of the buyer</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">From purchase, while the original owner keeps it</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Drive and elevation motors</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime of the buyer</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Labour or installation of the motor not covered</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Electronic components, finish and all original parts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 years</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">From original purchase, original owner</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Labour</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">From original purchase, original owner</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The warranty covers the original owner only and is not transferable. Repair or replacement of a defective
+            motor, electronic component or part is the sole remedy, and the manufacturer may use reconditioned parts or
+            supply the same or a comparable model. In-home service was available within 150 miles of an authorised
+            service provider, with mileage beyond that charged to the owner. Returns had to be pre-authorised, and
+            Johnson could ask for defective parts back using a prepaid label (p. 27). The manual also says the
+            treadmill is for in-home use only, and that commercial, rental, school or institutional use voids the
+            warranty (p. 3).
+          </p>
+          <p>
+            The exclusions on page 26 are long and worth knowing for any old machine: normal wear and tear, improper
+            assembly or maintenance, incompatible parts or accessories, accident, abuse, neglect, corrosion, fire,
+            flood, lightning, and &ldquo;power reduction, fluctuation or failure from whatever cause&rdquo;, plus
+            unauthorised modifications. Johnson also excluded incidental and consequential costs, and page 27 adds
+            that it does not pay for things such as gym fees, lost work time or diagnostic visits.
+          </p>
+          <p>
+            <strong>What that means now:</strong> the two-year parts and one-year labour terms expired years ago. The
+            lifetime frame and motor cover belonged to the first buyer and does not pass to anyone who buys an LS8.0T
+            used. Even an original owner should not count on a claim today: the range is long discontinued, and our
+            LS10.0T page found some parts for that model marked no longer available. If you are the original owner with your receipt, it costs
+            nothing to ask Johnson, but plan as if the machine has no warranty.
+          </p>
+        </div>
+
+        <div id="maintenance" class="scroll-mt-24">
+          <h2>LS8.0T Maintenance and the Faults Its Manuals List</h2>
+<p>
+            The 8-page LS8.0T service manual is short. It has three chapters: serial number location, preventative
+            maintenance (including belt tension and centering), and engineering mode. It has no troubleshooting
+            chapter and no list of error codes, unlike the longer LS10.0T and LS15.0T service manuals. So the faults
+            the LS8.0T&rsquo;s own paperwork deals with are the maintenance ones below. For no-power, no-belt and
+            speed faults, the order of checks in our <a href="/livestrong-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">LIVESTRONG troubleshooting guide</a> applies, using the nearest model&rsquo;s service manual.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The maintenance schedule</h3>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">When</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the service manual says to do</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">After each use</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Switch off and unplug; wipe the belt, deck, motor cover and console with a damp cloth (no solvents); check the cord is not under the treadmill or pinched; check belt tension and alignment; report damaged labels</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Weekly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold it upright with the lock latch secured, move it, and vacuum or wipe underneath</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Monthly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Check all assembly bolts are tight; remove the motor cover, wait for the displays to go off, and clean lint and dust from the motor and lower board; vacuum around the unit</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every 6 months or 150 miles (240 km)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lubricate the running deck; lubricate the air shocks with a Teflon-based spray</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">LUBE on the display: the treadmill will not run</h3>
+          <p>
+            At 150 miles the console shows LUBE or LUBE BELT, and the service manual says the treadmill will not run
+            while the message is displayed (p. 5). The fix is to lubricate, not to clear the message. The manual&rsquo;s
+            method: switch off and unplug; mark the rear roller positions and loosen both rear roller bolts; apply
+            lubricant to the entire top surface of the running deck; retighten the bolts to their marks; plug in,
+            insert the safety key and walk on the belt for two minutes to spread it. Then reset the message by holding
+            STOP and SPEED + together for 5 seconds. The treadmill shipped with a bottle of silicone lubricant for two
+            applications (owner&rsquo;s manual p. 9), and the owner&rsquo;s manual asks you to lubricate before first
+            use (p. 12). The original bottle is long gone on any used machine, so buy a treadmill silicone
+            lubricant rather than a household spray or oil.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Belt slipping</h3>
+          <p>
+            If the belt slips under your feet, turn the treadmill off and turn both rear roller bolts a quarter turn to
+            the right with the supplied Allen wrench. The manual says never to turn them more than a quarter turn at a
+            time. Turn it back on, check, and repeat until the slipping sensation is gone (p. 6).
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Belt drifting off centre</h3>
+          <p>
+            Run the treadmill at 1 mph. If the belt has moved too far right, turn the left adjustment bolt
+            counter-clockwise a quarter turn; if too far left, turn the right adjustment bolt counter-clockwise a
+            quarter turn. Let the belt make a full cycle before judging, and repeat until it stays centred (p. 6). Keep
+            hands, hair and clothing well clear of the rear roller while the belt is moving.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Engineering mode</h3>
+          <p>
+            To enter it, press and hold INCLINE UP and SPEED DOWN together for 3 to 5 seconds until the Engineering
+            Menu appears, then use the incline and speed keys to choose an item (service manual p. 7).
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Menu</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Name</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it does (p. 8)</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ENG 0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Display Test</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">START lights the LCD/LED, STOP turns it off; hold STOP 3 s to return</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ENG 1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hardware Test</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor and incline motor test</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ENG 2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Auto Calibration</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Auto-calibrates the speed only</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ENG 3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Switch Function</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Demo mode on/off; miles or kilometres; accumulated time and distance (hold START 5 s to clear)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ENG 4</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Information</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Software version</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ENG 8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Second level (from ENG 3: hold SPEED UP and INCLINE DOWN 3&ndash;5 s)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Software version; speed-up rate, normal or quick; clear all data</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two uses matter most to an owner. ENG 3 is where you fix a console stuck in kilometres, or one that will
+            not start because demo mode is on. ENG 2&rsquo;s speed calibration is worth running if the speed reading
+            looks wrong after belt or motor work. Clearing data wipes the accumulated distance, so note it first if you
+            plan to sell; a buyer will want to know the mileage.
+          </p>
+        </div>
+
+        <div id="manuals-parts" class="scroll-mt-24">
+          <h2>LS8.0T Manuals, Parts and Support</h2>
+<p>
+            <strong>Manuals.</strong> ManualsLib lists three relevant documents under LIVESTRONG treadmills: the
+            81-page LS8.0T owner&rsquo;s manual (English, French and Spanish), the 8-page LS8.0T service manual, and a
+            15-page service manual for the Canadian LS8.0T-C2. The owner&rsquo;s manual refers you to a separate
+            Treadmill Guide for location, folding, moving, levelling, belt tension, belt centring and heart rate use
+            (p. 13), so if you have only the owner&rsquo;s manual, the service manual fills most of that gap. Our
+            dimensions guide records that Johnson&rsquo;s own parts site lists LIVESTRONG owner&rsquo;s and service
+            documents, including the LS8.0T, as of 22 December 2026.
+          </p>
+          <p>
+            <strong>Before you order anything,</strong> find the serial number. The owner&rsquo;s manual says it is on
+            a white barcode sticker, and asks you to quote the serial number and the model name when calling for
+            service (p. 7). That sticker is how a <a href="/treadmill-parts/" class="text-[#0F62FE] font-medium" data-autolink>parts supplier</a> tells an LS8.0T from an LS8.0T-C2, and the two do not
+            necessarily share parts. Photograph it.
+          </p>
+          <p>
+            <strong>Parts.</strong> The route for every LiveStrong treadmill is the same: Johnson&rsquo;s parts site,
+            then specialist treadmill parts suppliers that catalogue Johnson models, then a local <a href="/treadmill-repair-near-me/" class="text-[#0F62FE] font-medium" data-autolink>independent
+            technician</a> who can source generic items such as belts and lubricant. We did not find a current LS8.0T
+            parts listing with prices we could confirm today, so we give none here. Our LS10.0T page shows what parts
+            for the next model up cost and which were marked no longer available on 7 December 2026, which is a fair
+            warning of what to expect for model-specific electronics.
+          </p>
+          <p>
+            <strong>Support.</strong> The manual names &ldquo;Customer Tech Support&rdquo; and says its contact details
+            are on the back panel (p. 9), which the ManualsLib text does not reproduce. Johnson Health Tech still
+            sells and supports its own Horizon and Matrix lines; contacting Johnson with the serial number is the
+            right first step, though for a licensed brand this old, expect to be pointed to parts rather than repair.
+            For electrical faults you are not comfortable diagnosing, an independent treadmill technician is the
+            next call.
+          </p>
+        </div>
+
+        <div id="used" class="scroll-mt-24">
+          <h2>Should You Buy a Used LiveStrong LS8.0T?</h2>
+<p>
+            A used LS8.0T can be a sensible walking treadmill if it is cheap, complete and working, and a poor buy if
+            any of those is missing. It carries no warranty, Johnson printed no motor rating or deck size for it, and
+            model-specific electronics for LiveStrong treadmills are getting harder to find. Price it as a machine
+            you may have to scrap if the console or controller fails.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Checks before you pay</h3>
+          <ul>
+            <li><strong>Serial sticker:</strong> confirm LS8.0T (or LS8.0T-C2) so you can find the right manual and parts.</li>
+            <li><strong>Every quick key:</strong> run the speed and incline quick keys from lowest to highest; the incline should rise and fall smoothly and the speed should match the key.</li>
+            <li><strong>Engineering mode:</strong> enter it (INCLINE UP + SPEED DOWN, 3&ndash;5 s) and read the accumulated distance in ENG 3 before anyone clears it.</li>
+            <li><strong>Belt and deck:</strong> walk at a steady pace; a belt that slips or drifts can be adjusted, but a dry, worn deck or a belt that hesitates on each footfall may need parts.</li>
+            <li><strong>LUBE message:</strong> if it appears, the seller has not lubricated it in 150 miles; ask when it was last done.</li>
+            <li><strong>Fold and latch:</strong> the deck should lower gently on its shocks and the lock latch should hold it upright.</li>
+            <li><strong>Your circuit:</strong> make sure you have a dedicated 15-amp (better, 20-amp) outlet where it will go.</li>
+          </ul>
+          <p>
+            Plan the move before you pay. The owner&rsquo;s unpacking instructions warn in capitals not to
+            attempt to lift the treadmill (p. 9), and the folded base, which holds the motor and deck, is the heavy
+            part, so bring help and a vehicle long enough for it.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Repair or replace if you already own one</h3>
+          <p>
+            Keep it running if the fault is maintenance: LUBE, slipping, drifting, a loose bolt, a dusty motor bay.
+            Those are free or nearly free with the service manual above. Think hard before paying for a console, a
+            motor controller or a drive motor on an entry model this old, because one of those parts can cost a large
+            share of a new entry treadmill that comes with a full warranty. The section below lists current
+            alternatives with today&rsquo;s prices.
+          </p>
+        </div>
+
+        <div id="replacements" class="scroll-mt-24">
+          <h2>Modern Equivalents to the LS8.0T (Prices 28 Dec 2026)</h2>
+<p>
+            Johnson named no successor to the LS8.0T. The closest current machines come from Johnson&rsquo;s own <a href="/best-horizon-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Horizon range</a>, made by the same company, plus a Schwinn with preset programs and a Sole for owners who
+            want more motor. Specs below are from each Amazon listing on 28 December 2026; where a listing does not
+            state a figure, the table says so rather than guessing.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead><tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4"></th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">LS8.0T</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Horizon T101 Connect</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Horizon T202</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Schwinn SFT4.3</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Sole F65</th></tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price (Amazon, 28 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Used only</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$739.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,299.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in listing bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">325 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in listing bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in listing bullets</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed / incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5&ndash;10 mph / to 10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">To 12 mph / 12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">To 12 mph / 0&ndash;12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.5&ndash;12 mph / 0&ndash;15%</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running area</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not rated in listing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not rated in listing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not rated in listing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.25 HP</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Built-in programs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hill, Interval, Strength</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            For Horizon&rsquo;s entry machine in more depth, see our <a href="/horizon-t101-treadmill/" class="text-[#0F62FE] font-medium">Horizon T101 review</a>.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Mistakes to Avoid With a LiveStrong LS8.0T</h2>
+          <p>Most LS8.0T trouble comes from skipping the simple maintenance its service manual lists, or from trusting specs the manuals never printed.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Clearing LUBE without lubricating</h3>
+              <p>The message stops the treadmill for a reason. Lubricate the whole top of the deck as the service manual describes, walk on it for two minutes, then hold STOP and SPEED + for 5 seconds.</p>
+            </li>
+            <li>
+              <h3>Overtightening the rear roller</h3>
+              <p>The manual allows a quarter turn at a time on both bolts for slipping, and a quarter turn on one side for drifting. Big turns damage the belt and bearings and make drift worse.</p>
+            </li>
+            <li>
+              <h3>Running it on a shared circuit or extension lead</h3>
+              <p>The manual asks for a dedicated 15-amp, 110-120 V circuit and a grounded outlet with no adapter. Resets and tripped breakers often stop once it has a circuit of its own.</p>
+            </li>
+            <li>
+              <h3>Believing a used listing’s motor or deck figures</h3>
+              <p>Johnson never printed the LS8.0T’s motor rating, deck size or dimensions. Read the motor label, measure the belt and check the serial sticker before you pay.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Our verdict</h2>
+          <p>
+            <strong class="text-white">The LiveStrong LS8.0T is a discontinued entry-level Johnson folding treadmill
+            rated for 325 lb, built for walking and jogging, with eight preset workouts and a dedicated 15-amp
+            circuit requirement; Johnson never printed its motor rating, speed range or size.</strong> Its lifetime
+            frame and motor, two-year parts and one-year labour warranty was for the original owner only and is, in
+            practice, gone.
+          </p>
+          <p>
+            If you own one, the service manual&rsquo;s routine is what keeps it going: lubricate every 6 months or 150
+            miles, adjust the belt a quarter turn at a time, keep the motor bay clean and give it a circuit of its
+            own. If a console or controller fails, our <a href="/livestrong-treadmill/" class="text-[#5AA9FF] font-bold no-underline">LiveStrong treadmill guide</a> covers repair or replace, and the <a href="/horizon-t101-treadmill/" class="text-[#5AA9FF] font-bold no-underline">Horizon T101</a> is
+            the nearest new entry machine from the same maker.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/livestrong-treadmill/">LiveStrong Treadmill</a></li>
+            <li><a href="/livestrong-ls10-0t-treadmill/">LiveStrong LS10.0T Treadmill</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>What are the LiveStrong LS8.0T treadmill specs?</h3></summary>
+            <p class="faq-a">
+              Johnson's owner's manual gives a 325 lb (147 kg) maximum user weight, speed steps of 0.1 mph, incline steps of 0.5%, eight preset workouts, pulse grips, a fan, speakers, a USB port and a dedicated 15-amp, 110-120 V circuit. It does not print the motor rating, top speed, maximum incline, running area or dimensions.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What is the weight limit on a LiveStrong LS8.0T?</h3></summary>
+            <p class="faq-a">
+              325 lb, or 147 kg, according to the warranty section of the LS8.0T owner's manual. The manual says heavier users void the warranty. On a machine this old, stay comfortably under the rating.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What programs does the LS 8.0T treadmill have?</h3></summary>
+            <p class="faq-a">
+              Eight: Manual, Weight Loss 1 and 2, Power Walk 1 and 2, Walk/Run 1 and 2, and Incline. Each preset includes a 4-minute warm-up and cool-down. Walk/Run 2 is the fastest, peaking at 6.5 mph in the manual's chart.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How do I reset the LUBE message on a LiveStrong LS8.0T?</h3></summary>
+            <p class="faq-a">
+              Lubricate the deck first, because the treadmill will not run while LUBE shows. Then hold STOP and SPEED + together for 5 seconds. The service manual sets the interval at every 6 months or 150 miles.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How do I get into engineering mode on an LS8.0T?</h3></summary>
+            <p class="faq-a">
+              Press and hold INCLINE UP and SPEED DOWN together for 3 to 5 seconds until the Engineering Menu appears. ENG 0 tests the display, ENG 1 the motors, ENG 2 calibrates speed, ENG 3 sets units, demo mode and accumulated data, and ENG 4 shows the software version.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What warranty did the LiveStrong LS8.0T have?</h3></summary>
+            <p class="faq-a">
+              Lifetime on the frame and on the drive and elevation motors, two years on electronics, finish and parts, and one year on labour, for the original owner only and not transferable. Motor labour was excluded. A used LS8.0T has no warranty.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is the LiveStrong LS8.0T discontinued?</h3></summary>
+            <p class="faq-a">
+              Yes. It dates from around 2010 and is not sold new, and Johnson named no successor. The closest current Johnson-built entry model is the Horizon Fitness T101 Connect, at $739.99 on Amazon on 28 December 2026.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Reviews">
+          <h2 class="section-title">More in Reviews</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/reviews/" class="btn-ghost">See all Reviews</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/livestrong-treadmill/" class="card">
+            <div class="c-kicker">Brand Guide</div>
+            <div class="c-title">LiveStrong Treadmill</div>
+            <p class="c-blurb">Who made LiveStrong treadmills, every model, and repair or replace.</p>
+          </a>
+          <a href="/livestrong-ls10-0t-treadmill/" class="card">
+            <div class="c-kicker">Model Review</div>
+            <div class="c-title">LiveStrong LS10.0T Treadmill</div>
+            <p class="c-blurb">The model above the LS8.0T: motor, four versions, parts prices and warranty.</p>
+          </a>
+          <a href="/livestrong-treadmill-troubleshooting/" class="card">
+            <div class="c-kicker">Troubleshooting</div>
+            <div class="c-title">LIVESTRONG Treadmill Troubleshooting</div>
+            <p class="c-blurb">LUBE, E1, belt, incline and power faults, step by step from the service manuals.</p>
+          </a>
+          <a href="/livestrong-ls15-0t-treadmill/" class="card">
+            <div class="c-kicker">Model Review</div>
+            <div class="c-title">LiveStrong LS15.0T Treadmill</div>
+            <p class="c-blurb">The touchscreen top of the range, with its motor-board blink codes.</p>
+          </a>
+          <a href="/livestrong-treadmill-dimensions/" class="card">
+            <div class="c-kicker">Size Guide</div>
+            <div class="c-title">LIVESTRONG Treadmill Dimensions</div>
+            <p class="c-blurb">What Johnson prints for the size of every model, and how to measure one.</p>
+          </a>
+          <a href="/horizon-t101-treadmill/" class="card">
+            <div class="c-kicker">Review</div>
+            <div class="c-title">Horizon T101 Review</div>
+            <p class="c-blurb">Johnson’s current entry folding treadmill, the nearest new equivalent.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>

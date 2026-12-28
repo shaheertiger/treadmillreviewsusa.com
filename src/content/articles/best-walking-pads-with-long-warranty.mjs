@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 22, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-07',
-  modified: '2026-12-22',
+  modified: '2026-12-28',
   socialProof: '1.1k',
   h1: ['Best Walking Pads With', 'Long Warranty'],
   standfirst:
@@ -65,7 +65,7 @@ export default {
             matters. Frame cover is the easiest promise for a maker to give, because frames rarely fail. Motor,
             parts and labor cover is what pays for the repairs a walking pad actually needs. All terms come from
             the maker's own website on 7 December 2026; prices are Amazon's on the same day.
-           If you are still choosing between makers, our <a href="/walking-pad-brands-compared/" class="text-[#0F62FE] font-medium">walking pad brands compared</a> guide lines up 11 brands, from UREVO and WalkingPad to Trisomy and MERACH, on Amazon price, incline, weight limit and warranty.</p>
+           If you are still choosing between makers, our <a href="/walking-pad-brands-compared/" class="text-[#0F62FE] font-medium">walking pad brands compared</a> guide lines up 11 brands, from UREVO and WalkingPad to Trisomy and MERACH, on Amazon price, incline, weight limit and warranty. If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
               <tr>

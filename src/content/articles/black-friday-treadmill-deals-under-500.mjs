@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Black Friday Treadmill Deals Under $500',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-28',
-  modified: '2026-11-30',
+  modified: '2026-12-28',
   socialProof: '2.1k',
   h1: ['Black Friday Treadmill Deals', 'Under $500'],
   standfirst:
@@ -88,7 +88,7 @@ export default {
             not support. For the fuller evergreen comparison, see our
             <a href="/best-treadmills-under-500/" class="text-[#0F62FE] font-medium">best treadmills under $500</a>
             guide.
-          </p>`,
+           The cheaper plain T3S ($449.99, sold out on 28 December 2026) has the same 45.3-inch belt but no incline or screen; our <a href="/yesoul-t3s-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S review</a> sets out its specs, error codes and where Yesoul's figures conflict.</p>`,
     },
     {
       id: 'what-500-buys',

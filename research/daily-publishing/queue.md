@@ -144,7 +144,7 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 - [x] 2026-12-23 · `how-much-does-a-famistar-treadmill-cost` — How Much Does a Famistar Treadmill Cost? (2026): Every Model — /price/ — pillar /famistar-treadmill/ (Bing "famistar f70 treadmill reviews" 1/1, "famistar treadmill" 3 in earlier files; the page had 3 search visitors and has no price H2 or FAQ; skip if fewer than 4 current models can be priced)
 - [x] `how-much-electricity-does-a-walking-pad-use` — How Much Electricity Does a Walking Pad Use? Watts and Cost per Month — /price/ — pillar /treadmill-electricity-usage/ (one walking pad row only) (Bing "how much power does a treadmill use" 2 at pos 1 today, ~20 electricity variants in earlier files incl. "how much energy do treadmill displays use when idle" with clicks; /treadmill-electricity-usage/ 3 search visitors)
 
-- [ ] `lifesmart-60ts-proflex-treadmill` — LifeSmart 60TS ProFlex Treadmill: Specs, Price, Who It Suits — /reviews/ — parent /lifesmart-treadmills/ (FROZEN, link up only) (Bing "lifesmart 60ts proflex treadmill" 9 imp + "reviews" 5, "proflex" 5; skipped 8 Dec: no Amazon listing, LifeSmart site unreachable, Costco 429; write only once a maker page, manual or retailer listing with specs can be fetched)
+- [ ] `lifesmart-60ts-proflex-treadmill` — LifeSmart 60TS ProFlex Treadmill: Specs, Price, Who It Suits — /reviews/ — parent /lifesmart-treadmills/ (FROZEN, link up only) (Bing "lifesmart 60ts proflex treadmill" 9 imp + "reviews" 5, "proflex" 5; skipped 8 Dec: no Amazon listing, LifeSmart site unreachable, Costco 429; write only once a maker page, manual or retailer listing with specs can be fetched) [28 Dec: skipped again: no Amazon listing, lifesmart.com 503, nothing on manualslib]
 
 ### Added 2026-12-26 (refill at 2 open: troubleshooting and NordicTrack/iFIT question pages win on Bing (top page /can-you-use-nordictrack-without-ifit/ 59/7d); cost pages still earn Bing clicks ("how much does a treadmill cost" 10 clicks/28d); each slug checked unused today against src/content/articles, src/pages and this file; writer must confirm sources (manuals on manualslib, maker or Amazon prices) or stop)
 
@@ -162,12 +162,12 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 - [ ] `how-much-does-a-star-trac-treadmill-cost` — How Much Does a Star Trac Treadmill Cost? New and Used Prices — /cost/ — parent /star-trac-treadmills/
 - [ ] `how-much-does-a-weslo-treadmill-cost` — How Much Does a Weslo Treadmill Cost? Cadence Prices Checked — /cost/ — parent /weslo-treadmill-troubleshooting/
 - [ ] `how-much-does-a-sperax-walking-pad-cost` — How Much Does a Sperax Walking Pad Cost? Every Model Priced — /cost/ — parent /sperax-walking-pad-recall/; Amazon prices dated
-- [ ] `how-much-does-a-walkingpad-cost` — How Much Does a WalkingPad Cost? Z1, C2, A1 Pro and R2 Prices — /cost/ — parent /kingsmith-walkingpad/
+- [x] `how-much-does-a-walkingpad-cost` — How Much Does a WalkingPad Cost? Z1, C2, A1 Pro and R2 Prices — /cost/ — parent /kingsmith-walkingpad/
 
 ### Added 2026-12-27 (refill at 15 open: fix pages and cost pages win on Bing (NordicTrack troubleshooting rising 0 → 5, /how-much-does-a-treadmill-cost/ 7 Bing visitors/7d); every slug checked unused today against src/content/articles, src/pages and this file (goplus-walking-pad-troubleshooting dropped: /goplus-treadmill-troubleshooting/ exists); error-code pages ONLY with codes printed in fetched manuals, else stop)
 
 - [ ] `urevo-walking-pad-error-codes` — UREVO Walking Pad Error Codes: E01 to E07 From the Manuals — /problems/ — parent /urevo-walking-pad-troubleshooting/; UREVO manuals at urevo.com/pages/product-manual (image PDFs, read page by page)
-- [ ] `deerrun-walking-pad-error-codes` — DeerRun Walking Pad Error Codes: What Each Means — /problems/ — parent /deerrun-walking-pad-troubleshooting/
+- [ ] `deerrun-walking-pad-error-codes` — DeerRun Walking Pad Error Codes: What Each Means — /problems/ — parent /deerrun-walking-pad-troubleshooting/ [28 Dec: skipped: no DeerRun code source; deerruntreadmill.com offers the e-manual only by email to support; retry with the Amazon "Product guides" PDFs for B0H2HV9KD5 / B0FL6JHS1F]
 - [ ] `walkingpad-error-codes` — WalkingPad Error Codes: E01, E02, E03 and More by Model — /problems/ — parent /walkingpad-troubleshooting/
 - [ ] `xterra-treadmill-error-codes` — XTERRA Treadmill Error Codes: Meanings by Model — /problems/ — parent /xterra-treadmill-troubleshooting/
 - [ ] `bowflex-treadmill-error-codes` — Bowflex Treadmill Error Codes: T Series and BXT Manuals — /problems/ — parent /bowflex-treadmill-troubleshooting/

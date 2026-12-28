@@ -7,9 +7,9 @@ export default {
   kicker: 'Buyer\'s Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 26, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-20',
-  modified: '2026-12-26',
+  modified: '2026-12-28',
   socialProof: '1.2k',
   h1: ['Wooden Walking Pad', 'Buyer’s Guide'],
   standfirst:
@@ -103,12 +103,7 @@ export default {
             and short ones on others, and none of them is a walking pad in the sense of something you slide
             under the sofa.
           </p>
-          <p>
-            Most people searching for a wooden walking pad want the first kind and will be happiest with a
-            well-specified ordinary pad in a finish they like. The second kind makes sense for a small number
-            of buyers: people who will walk at a desk for hours every working day, need it near-silent, and
-            can afford to pay several times the price of a motorised pad for something that should outlast it.
-          </p>`,
+          `,
     },
     {
       id: 'three-meanings',
