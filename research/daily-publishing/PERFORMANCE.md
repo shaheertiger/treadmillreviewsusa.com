@@ -17,13 +17,13 @@ The daily run writes these six. Each engine's picks come from the page types tha
 **Bing (also Yahoo, MSN, Copilot)**: 275 Bing + 124 Yahoo visitors, 21-27 Dec 2026. Chosen per §0-SUPPORT from SUPPORT.md parents.
 
 - **PICK** `livestrong-ls8-0t-treadmill` → parent /livestrong-treadmill/ (5,500+ imp/28d): "ls 8.0t treadmill"
-- **PICK** `lifesmart-60ts-proflex-treadmill` → parent /lifesmart-treadmills/ (frozen): "lifesmart proflex 60ts treadmill" 31 imp + 5 variants (queue.md item; write only if a spec source exists)
+- **PICK** `how-much-does-a-walkingpad-cost` → parent /kingsmith-walkingpad/ (queue.md item; cost pages win on Bing). Replaced `lifesmart-60ts-proflex-treadmill`: still no source for its specs (no Amazon listing, lifesmart.com 503, nothing on manualslib).
 - **PICK** `best-treadmills-for-seniors-without-subscription` → parent /best-treadmills-without-subscriptions/ (frozen; rising 33 → 39): "best treadmill for seniors without subscription"
 
 **DuckDuckGo**: 695 visitors, 21-27 Dec 2026.
 
 - **PICK** `yesoul-t3s-treadmill` → parent /yesoul-treadmills/ (frozen; rising 22 → 27): "yesoul t3s" (2 clicks), "t3s"
-- **PICK** `deerrun-walking-pad-error-codes` → parent /deerrun-walking-pad-troubleshooting/ (8 DuckDuckGo visitors; queue.md item)
+- **PICK** `best-walking-pads-under-150` → parent /best-walking-pads/ (15 DuckDuckGo visitors, rising 16 → 20; roundup-queue item). Replaced `deerrun-walking-pad-error-codes`: DeerRun publishes no code table (site, FAQ, ManualsLib and Amazon checked 28 Dec).
 - **PICK** `walking-pad-extension-cord` → parent /treadmill-extension-cord/ (7 DuckDuckGo visitors; parent barely covers walking pads)
 
 Also today: CTR fix on /nordictrack-black-friday-deals/ ("nordictrack black friday 2026", 246 imp, pos 4.0) and expansion of rising /best-foot-pods-for-treadmill/ (10 → 15).

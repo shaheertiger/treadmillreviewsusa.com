@@ -17,8 +17,8 @@ const PRODUCTS = [
     amazonLabel: "Check Price on Amazon",
     image: {"url":"https://m.media-amazon.com/images/I/31GgWB0thLL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
-    priceRange: "$89.90 on Amazon (9 Nov 2026)",
-    priceBounds: {"low":89.9,"high":89.9},
+    priceRange: "No Amazon price shown (28 Dec 2026)",
+    priceBounds: null,
     specs: "Waistband clip-on pod · six running dynamics metrics to compatible Garmin watches · replaceable coin cell, up to 1 yr at 1 hr/day · not a pace or distance sensor",
     pros: [
       "The only clip-on running sensor other than the COROS POD 2 that we found sold on Amazon US",
@@ -31,7 +31,7 @@ const PRODUCTS = [
       "Sold on Amazon by a third-party seller, not by Garmin",
     ],
     bottomLine: "Buy it only for Garmin running-form data. For treadmill pace on Amazon, choose the HRM 600, HRM-Fit or, for a COROS watch, the POD 2; for Zwift, buy a Stryd direct.",
-    description: "Stryd's 5.0, the pod we recommend for most runners and for Zwift and describe throughout this guide, is sold direct by Stryd rather than on Amazon US, and no other pod that works with most watches and Zwift is sold there now, so this card shows the closest clip-on running sensor Amazon lists. Be clear about what it is. The Garmin Running Dynamics Pod clips to the back of your waistband and, by Garmin's description and its Amazon listing, computes six running dynamics metrics, such as cadence, stride length and ground contact time, and sends them to compatible Garmin watches. It is not a foot pod: DC Rainmaker's coverage says it does not measure pace, Garmin's instructions cover form metrics only, and we found no Garmin statement that it provides treadmill pace or distance. It does not pair with Zwift as a speed source or with other brands' watches. Retailers list a replaceable CR1632 coin cell rated at up to a year at an hour a day. On Amazon it was $89.90 from a third-party seller on 9 November 2026. If treadmill pace is what you need, the COROS POD 2, Garmin HRM 600 and HRM-Fit cards on this page provide it for their own watches; if you need Zwift, buy a Stryd from Stryd.",
+    description: "Stryd's 5.0, the pod we recommend for most runners and for Zwift and describe throughout this guide, is sold direct by Stryd rather than on Amazon US, and no other pod that works with most watches and Zwift is sold there now, so this card shows the closest clip-on running sensor Amazon lists. Be clear about what it is. The Garmin Running Dynamics Pod clips to the back of your waistband and, by Garmin's description and its Amazon listing, computes six running dynamics metrics, such as cadence, stride length and ground contact time, and sends them to compatible Garmin watches. It is not a foot pod: DC Rainmaker's coverage says it does not measure pace, Garmin's instructions cover form metrics only, and we found no Garmin statement that it provides treadmill pace or distance. It does not pair with Zwift as a speed source or with other brands' watches. Retailers list a replaceable CR1632 coin cell rated at up to a year at an hour a day. On Amazon it was $89.90 from a third-party seller on 9 November 2026; on 28 December 2026 the listing was still live but showed no price. If treadmill pace is what you need, the COROS POD 2, Garmin HRM 600 and HRM-Fit cards on this page provide it for their own watches; if you need Zwift, buy a Stryd from Stryd.",
   },
   {
     id: "coros-pod-2",
@@ -43,7 +43,7 @@ const PRODUCTS = [
     amazonLabel: "Check Price on Amazon",
     image: {"url":"https://m.media-amazon.com/images/I/21QGNbA28ML._SL500_.jpg","width":500,"height":362},
     reviewUrl: null,
-    priceRange: "$99",
+    priceRange: "$99 (COROS and Amazon, 28 Dec 2026)",
     priceBounds: {"low":99,"high":99},
     specs: "5.6 g pod · Bluetooth to COROS watches · 3 ATM · rechargeable with charging dock",
     pros: [
@@ -69,8 +69,8 @@ const PRODUCTS = [
     amazonLabel: "Check Price on Amazon",
     image: {"url":"https://m.media-amazon.com/images/I/31DLbvOQoNL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
-    priceRange: "Around $170",
-    priceBounds: {"low":170,"high":170},
+    priceRange: "$152.99–$154.95 on Amazon (28 Dec 2026)",
+    priceBounds: {"low":152.99,"high":154.95},
     specs: "Chest strap · ANT+ + Bluetooth · rechargeable, up to 2 months at 1 hr/day · 5 ATM",
     pros: [
       "Garmin says it sends pace and distance from treadmill runs to compatible Garmin watches",
@@ -83,34 +83,34 @@ const PRODUCTS = [
       "Not a speed source for Zwift or other brands’ watches, and a lot to pay if you only want pace",
     ],
     bottomLine: "For Garmin runners who want better treadmill pace and a heart rate strap in one. Check your watch model first.",
-    description: "Garmin no longer sells a foot pod, and when a runner asked on Garmin’s forum where to find one, a Garmin staff member pointed to this strap. Garmin’s product page and launch announcement say the HRM 600 sends pace and distance data from indoor track and treadmill runs to compatible Garmin smartwatches, and independent retail listings repeat that it needs a compatible watch for those metrics. It is also a capable heart rate strap: it transmits over ANT+ and Bluetooth, records on its own and syncs later, is rated 5 ATM, and is rechargeable with up to two months of battery at an hour a day. Garmin listed it at $169.99 on 15 October 2026, matching the launch price. The catch is scope: this is not a general-purpose foot pod. It feeds Garmin watches, not Zwift as a speed source and not other brands. Garmin also notes that some watches do not support every advanced feature, so confirm treadmill pace for your exact model before buying.",
+    description: "Garmin no longer sells a foot pod, and when a runner asked on Garmin’s forum where to find one, a Garmin staff member pointed to this strap. Garmin’s product page and launch announcement say the HRM 600 sends pace and distance data from indoor track and treadmill runs to compatible Garmin smartwatches, and independent retail listings repeat that it needs a compatible watch for those metrics. It is also a capable heart rate strap: it transmits over ANT+ and Bluetooth, records on its own and syncs later, is rated 5 ATM, and is rechargeable with up to two months of battery at an hour a day. Garmin listed it at $169.99 on 15 October 2026, matching the launch price; on Amazon on 28 December 2026 it was $152.99 in XS-S and $154.95 in M-XL. The catch is scope: this is not a general-purpose foot pod. It feeds Garmin watches, not Zwift as a speed source and not other brands. Garmin also notes that some watches do not support every advanced feature, so confirm treadmill pace for your exact model before buying.",
   },
   {
-    id: "garmin-hrm-200",
-    name: "Garmin HRM 200",
-    brand: "Garmin",
-    category: "Closest on Amazon to the NPE Runn (heart rate, not speed)",
-    badge: "Closest on Amazon",
-    amazonUrl: "https://www.amazon.com/dp/B0DQB2F5GD?tag=sktiger-20&linkCode=ll1",
+    id: "npe-runn",
+    name: "NPE Runn",
+    brand: "North Pole Engineering",
+    category: "Best Treadmill Sensor for a Shared Home Treadmill",
+    badge: "Belt Sensor Pick",
+    amazonUrl: "https://www.amazon.com/dp/B0CFWNX4L6?tag=sktiger-20",
     amazonLabel: "Check Price on Amazon",
-    image: {"url":"https://m.media-amazon.com/images/I/415Pz-004bL._SL500_.jpg","width":500,"height":500},
+    image: null,
     reviewUrl: null,
-    priceRange: "$70–$80",
-    priceBounds: {"low":70,"high":80},
-    specs: "Chest strap · CR2032 coin cell, up to 1 yr at 1 hr/day · ANT+ + Bluetooth (3 connections) · 3 ATM · no pace or speed",
+    priceRange: "$124.99 on Amazon (28 Dec 2026)",
+    priceBounds: {"low":124.99,"high":124.99},
+    specs: "Mounts on the treadmill deck · speed, incline and cadence over Bluetooth or ANT+ · rechargeable, up to 15 hrs between charges · micro-USB",
     pros: [
-      "Up to three simultaneous Bluetooth connections plus unlimited ANT+",
-      "Garmin rates the user-replaceable CR2032 at up to a year at an hour a day",
-      "Quarter-turn battery door, so changing the cell needs no tools",
-      "Independent reviews found its readings consistent with the Polar H10",
+      "Reads the treadmill, so it works for every runner in the house with nothing on anyone’s shoe",
+      "The listing says it broadcasts incline as well as speed, which no shoe pod here can sense",
+      "Zwift lists it as its compatible treadmill sensor, and the listing names Zwift and Kinomap",
+      "Can pass Apple Watch heart rate to an app through NPE’s heartbeatz connect watch app, per the listing",
     ],
     cons: [
-      "Does not measure belt speed or pace: it is a heart-rate strap, not a replacement for a belt sensor",
-      "No 5 kHz output, so it will not work with a console that only has an analogue receiver",
-      "No onboard memory and none of the running metrics of Garmin’s pricier strap",
+      "Stays with one treadmill: no use in a gym, hotel or outdoors",
+      "Accuracy depends on installation, and a review warns that calibrating it to the console can make it worse",
+      "Up to 15 hours between charges is short next to the pods, and it charges over micro-USB",
     ],
-    bottomLine: "Not a speed sensor. Buy it for heart rate on a Bluetooth treadmill console, Zwift and a watch at once; for real belt speed on a shared treadmill, buy the Runn from North Pole Engineering.",
-    description: "North Pole Engineering's Runn, the belt sensor described in this guide, is sold by NPE rather than on Amazon US, and Amazon sells no sensor that reads a treadmill belt, so this card shows the shared treadmill accessory we could check that Amazon does sell, with a clear limit: it measures heart rate, not speed. On a home treadmill with a Bluetooth console, Zwift on a tablet and a watch, its three Bluetooth connections and unlimited ANT+ let one strap feed all three. It will not give Zwift your running speed, and it will not check whether the console reads fast; for those, the Runn or a Stryd is still the answer. The HRM 200 is Garmin’s entry-level chest strap and, for most Garmin watch owners, the sensible one. It transmits over both ANT+ and Bluetooth, with retailer specifications listing three concurrent Bluetooth connections and no limit on ANT+, which makes it easy to run a watch, a phone app and a Bluetooth treadmill console at once. The battery is a standard CR2032 behind a quarter-turn door, rated by Garmin at up to a year at an hour a day, and the strap is rated 3 ATM. Independent reviewers have found its heart rate and HRV data consistent with the Polar H10, while noting that it lacks advanced running metrics and onboard storage, and one review pointed out that cheaper rivals now offer similar basics. The meaningful gap against the H10 for treadmill use is the absence of 5 kHz analogue output, so check that your console reads Bluetooth or ANT+ before choosing it over the Polar. Figures are those checked for our heart rate monitor guide.",
+    bottomLine: "The pick for one home treadmill shared by several runners, or any non-connected treadmill you want in Zwift. Runners who also train elsewhere should buy a shoe pod.",
+    description: "North Pole Engineering's Runn is the odd one out on this page: it measures the treadmill rather than the runner. An earlier version of this guide carded a Garmin heart-rate strap in its place because we could not find the Runn on Amazon US; on 28 December 2026 Amazon's product data showed a listing under the North Pole Engineering brand at $124.99, so the Runn is back. The listing says it links virtually any treadmill to fitness apps and devices, broadcasting speed, incline and cadence over Bluetooth or ANT+, and names Zwift and Kinomap among the apps it works with; Zwift's own hardware page lists it as a compatible treadmill sensor. The box, per the listing, holds a micro-USB charging cable, VHB deck tape, a deck clip and cleaning wipes, and the battery gives up to 15 hours between charges. It can also relay an Apple Watch's heart rate, from Series 2 on, to an app through NPE's heartbeatz connect watch app. Because it reads the belt, one sensor serves everyone who uses the machine, and it can expose a console that reads fast; an independent review reports that it ships factory-calibrated and warns that calibrating it to the console can make it less accurate. The trade-off is that it never leaves that treadmill. NPE's own website refused our request on 28 December 2026, so we could not check its store price or installation guide.",
   },
   {
     id: "garmin-hrm-fit",
@@ -122,8 +122,8 @@ const PRODUCTS = [
     amazonLabel: "Check Price on Amazon",
     image: {"url":"https://m.media-amazon.com/images/I/31rHkXq4nNL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
-    priceRange: "$114–$150",
-    priceBounds: {"low":114,"high":150},
+    priceRange: "$107.95 on Amazon (28 Dec 2026)",
+    priceBounds: {"low":107.95,"high":107.95},
     specs: "Clips to a sports bra · replaceable coin cell, about a year at 1 hr/day (Garmin) · treadmill pace and distance to compatible Garmin watches",
     pros: [
       "Garmin’s manual lists it with the HRM 600 as a sensor that gives treadmill pace and distance to compatible watches",
@@ -137,7 +137,7 @@ const PRODUCTS = [
       "Reviewers note it costs more than plain heart rate straps",
     ],
     bottomLine: "For Garmin runners who train in a sports bra and want treadmill pace without a shoe pod or a chest strap. Check your watch model first.",
-    description: "Stryd's two-pod Duo is sold direct by Stryd rather than on Amazon, so this card shows a different Amazon-listed way to get treadmill pace into a watch without a single shoe pod. Garmin designed the HRM-Fit to clip directly onto a medium- or high-support sports bra rather than sit on a strap, and Garmin's Forerunner 970 manual names the HRM 600, HRM-Fit and HRM-Pro series as the accessories that calculate running pace and distance from the motion they measure on each stride, and that supply them during treadmill running when GPS is not available; reviews of the HRM-Fit by DC Rainmaker and Tom's Guide describe the same feature, which depends on a compatible Garmin watch. Garmin rates its replaceable coin cell at about a year at an hour a day. DC Rainmaker gave its launch price as $149, and Amazon showed it at $113.90 on 9 November 2026. As with the HRM 600, the limits are scope and fit: it feeds Garmin watches, not Zwift as a speed source and not other brands, and it is built for runners who wear a sports bra. After a treadmill run, Garmin's manual suggests using Calibrate & Save on the watch to improve the distance figure. It is not a substitute for the Duo's left-right running-power metrics; for treadmill pace alone, it does the job.",
+    description: "Stryd's two-pod Duo is sold direct by Stryd rather than on Amazon, so this card shows a different Amazon-listed way to get treadmill pace into a watch without a single shoe pod. Garmin designed the HRM-Fit to clip directly onto a medium- or high-support sports bra rather than sit on a strap, and Garmin's Forerunner 970 manual names the HRM 600, HRM-Fit and HRM-Pro series as the accessories that calculate running pace and distance from the motion they measure on each stride, and that supply them during treadmill running when GPS is not available; reviews of the HRM-Fit by DC Rainmaker and Tom's Guide describe the same feature, which depends on a compatible Garmin watch. Garmin rates its replaceable coin cell at about a year at an hour a day. DC Rainmaker gave its launch price as $149, Amazon showed it at $113.90 on 9 November 2026, and at $107.95 on 28 December 2026. As with the HRM 600, the limits are scope and fit: it feeds Garmin watches, not Zwift as a speed source and not other brands, and it is built for runners who wear a sports bra. After a treadmill run, Garmin's manual suggests using Calibrate & Save on the watch to improve the distance figure. It is not a substitute for the Duo's left-right running-power metrics; for treadmill pace alone, it does the job.",
   },
 ];
 
@@ -173,10 +173,10 @@ const schema = {
         },
         {
           "@type": "Question",
-          name: "Is the Zwift RunPod still sold?",
+          name: "How much does a treadmill foot pod cost?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. Zwift's own RunPod FAQ says the RunPod has been discontinued and is no longer available to purchase. It is still on Zwift's compatibility list, so a second-hand unit will pair, though at least one owner on Zwift's forum called it inaccurate. For a new purchase, a Stryd footpod or the Runn treadmill sensor are the options Zwift lists that are still sold.",
+            text: "On 28 December 2026 the COROS POD 2 was $99 from COROS and on Amazon, the Runn belt sensor $124.99 on Amazon, and the Stryd 5.0 $299 for the pod alone from Stryd, or $199 with a membership commitment of $14.99 a month for six months or $129 a year. Garmin's HRM-Fit was $107.95 and the HRM 600 $152.99 to $154.95 on Amazon.",
           },
         },
         {
@@ -189,10 +189,10 @@ const schema = {
         },
         {
           "@type": "Question",
-          name: "Do I need to calibrate a foot pod on a treadmill?",
+          name: "Can a foot pod measure treadmill incline?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It depends on the pod. Stryd says its pod is accurate out of the box and most users need no calibration factor, and COROS says the POD 2 calibrates itself. Zwift still recommends calibrating any footpod before use. Whatever you do, check the treadmill's real belt speed first, because calibrating to a console that reads fast copies its error.",
+            text: "No. Stryd says its pod cannot sense treadmill incline, because it detects hills from changes in air pressure, which do not happen on a treadmill. Incline changes Stryd's power figure, not pace, so you enter it in the Stryd phone app (0 to 50%) or Apple Watch app. COROS lets you set Grade in Indoor Run. The Runn's Amazon listing says it broadcasts incline from the treadmill.",
           },
         },
         {
@@ -219,7 +219,7 @@ const schema = {
       description: description,
       author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
       datePublished: "2026-10-15",
-      dateModified: "2026-12-24",
+      dateModified: "2026-12-28",
       publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
     },
     ...PRODUCTS.map((product) => ({
@@ -271,7 +271,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
   ogType="article"
   article={{
     publishedTime: "2026-10-15",
-    modifiedTime: "2026-12-24",
+    modifiedTime: "2026-12-28",
     author: "Shaheer Ali Khan",
     section: "Fitness Equipment",
     tags: [
@@ -303,7 +303,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
         <div class="ed-byline-text">
           By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
-          Updated December 24, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          Updated December 28, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
           <span class="ed-method">How we chose: makers’ published specifications and manuals, independent reviews and owner reports, cross-checked. Not tested hands-on.</span>
         </div>
         <a href="#top-picks" class="btn-ghost">View products</a>
@@ -348,7 +348,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
-              <span class="tp-label"><span class="tp-award">Closest on Amazon:</span> <a href="#garmin-hrm-200">Garmin HRM 200</a></span>
+              <span class="tp-label"><span class="tp-award">Belt Sensor Pick:</span> <a href="#npe-runn">NPE Runn</a></span>
               <a href={PRODUCTS[3].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
             </li>
             <li>
@@ -363,15 +363,19 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <ol>
             <li><a href="#quick-picks">Our Picks at a Glance</a></li>
             <li><a href="#picks">The 5 Best Foot Pods and Pace Sensors for Treadmills</a></li>
+            <li><a href="#prices">What Each Sensor Costs on 28 December 2026</a></li>
             <li><a href="#how-we-chose">How We Chose These Sensors</a></li>
             <li><a href="#bluetooth-vs-ant">Bluetooth vs ANT+: Which Connection You Need</a></li>
             <li><a href="#compatibility">Which Watches and Apps Each Sensor Works With</a></li>
+            <li><a href="#connection-limits">Radios, Protocols and How Many Devices Each Sensor Can Feed</a></li>
             <li><a href="#calibration">Calibration: What Each Sensor Asks of You</a></li>
             <li><a href="#calibrate-by-watch">How to Calibrate a Foot Pod on Garmin, COROS, Polar and Suunto Watches</a></li>
+            <li><a href="#treadmill-setup">Setting Up Each Sensor for a Treadmill Run</a></li>
             <li><a href="#pod-vs-treadmill">Why the Pod and the Treadmill Disagree, and Which to Believe</a></li>
             <li><a href="#battery">Batteries, Charging and Living With a Sensor</a></li>
             <li><a href="#reading-listings">How to Read a Foot Pod Listing</a></li>
             <li><a href="#pod-or-alternative">Foot Pod, Belt Sensor or a Connected Treadmill?</a></li>
+            <li><a href="#which-runner">Which Sensor Suits Which Treadmill Runner</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ol>
         </nav>
@@ -395,7 +399,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd 5.0 (sold by Stryd); card: Garmin Running Dynamics Pod</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Most runners, and Zwift</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The Stryd pairs with most watches and Zwift but is not on Amazon; the Garmin pod Amazon sells sends form metrics, not pace</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS POD 2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS watch owners</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$99, self-calibrating, but works only with COROS watches</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin HRM 600</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin owners who want nothing on the shoe</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Chest strap that Garmin says sends treadmill pace and distance to compatible watches</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NPE Runn (sold by NPE); card: Garmin HRM 200</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One home treadmill, several runners</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The Runn reads the belt and is not on Amazon; the HRM 200 strap feeds heart rate, not speed, to a console, Zwift and a watch at once</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NPE Runn</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One home treadmill, several runners</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reads the treadmill rather than the runner; now listed on Amazon at $124.99 (28 Dec 2026)</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin HRM-Fit</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin runners who train in a sports bra</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Clips to a sports bra; Garmin says it sends treadmill pace and distance to compatible watches</td></tr>
             </tbody>
           </table></div>
@@ -408,10 +412,10 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <div id="picks" class="scroll-mt-24">
           <h2>The 5 Best Foot Pods and Pace Sensors for Treadmills</h2>
 <p>
-            Stryd sells its pods, and North Pole Engineering its Runn belt sensor, direct rather than
-            on Amazon US, so their two cards show the closest sensors Amazon does sell, a Garmin
-            running-form pod and a Garmin heart-rate strap, and each says plainly that it does not
-            measure pace. The other three, the COROS POD 2 and Garmin's HRM 600 and HRM-Fit, give a
+            Stryd sells its pods direct rather than on Amazon US, so its card shows the closest sensor
+            Amazon does sell, a Garmin running-form pod, and says plainly that it does not measure
+            pace. North Pole Engineering's Runn belt sensor, which earlier versions of this page could
+            not find on Amazon, now has a listing there and its own card. The other three, the COROS POD 2 and Garmin's HRM 600 and HRM-Fit, give a
             watch a running speed that does not depend on GPS, which is useless indoors, or on wrist
             movement, which is a poor guide to leg speed. Each card says what the sensor pairs with,
             because that, more than accuracy, is what decides which one you should buy.
@@ -479,6 +483,56 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         }
       </div>
 
+        <div id="prices" class="scroll-mt-24">
+          <h2>What Each Sensor Costs on 28 December 2026</h2>
+<p>
+            <strong>On 28 December 2026 the cheapest pace sensor here was the COROS POD 2 at $99, and the
+            dearest was the Stryd 5.0 at $299 for the hardware alone.</strong> We read every price below
+            that day, either from the maker's own store or from Amazon's product data for the exact
+            listing. Prices move, especially after the holidays, so treat these as a snapshot rather
+            than a promise.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Sensor</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price, 28 Dec 2026</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What you get for treadmill pace</th>
+            </tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd 5.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299 alone; $199 with a membership commitment</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd's US store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pace and distance on most watch brands and in Zwift</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS POD 2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$99.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS US store; also $99.00 on Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pace and distance on COROS watches only</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NPE Runn</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$124.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing under the North Pole Engineering brand</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt speed and incline, broadcast to apps</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin HRM 600</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$152.99 (XS-S), $154.95 (M-XL)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pace and distance on compatible Garmin watches</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin HRM-Fit</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$107.95</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pace and distance on compatible Garmin watches</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin Running Dynamics Pod</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Listing live, no price shown</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None: running form only</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two of those prices need reading carefully. Stryd's $199 is not a discount on the pod by
+            itself: its store pairs it with a membership commitment, either $14.99 a month for six
+            months or $129 a year, and says plainly that a membership is not required to use the pod.
+            Over six months the monthly route comes to roughly $289 in all, so the saving is real only
+            if you wanted the membership anyway. Stryd's store did not show a separate price for the
+            two-pod Duo 5.0 in the page we read, so we have left it out.
+          </p>
+          <p>
+            The Runn is the other surprise. Earlier versions of this page said it was not sold on Amazon
+            US; on 28 December 2026 Amazon's product data showed a listing branded North Pole
+            Engineering at $124.99, so it now has its own card below. North Pole Engineering's own
+            website refused our request that day, so we could not compare the listing with NPE's
+            store price.
+          </p>
+          <p>
+            Price per job is the fairer comparison. A Garmin runner choosing between the HRM-Fit at
+            $107.95 and a Stryd at $299 is paying about $190 extra for running power, Zwift support and
+            compatibility with other watch brands, not for better treadmill pace on the Garmin itself.
+            A COROS runner has no such choice to make: at $99 the POD 2 is a third of the Stryd's
+            hardware price and COROS's Indoor Run article names it as the device for the most reliable
+            indoor pace and distance.
+          </p>
+        </div>
+
         <div id="how-we-chose" class="scroll-mt-24">
           <h2>How We Chose These Sensors</h2>
 <p>
@@ -523,9 +577,11 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             Pole Engineering, which Zwift lists as its compatible treadmill sensor. Stryd's two-pod Duo,
             which an earlier version of this page carded, is sold direct by Stryd rather than on Amazon,
             so the Garmin HRM-Fit, which is sold on Amazon, took its place. In November 2026 the
-            Stryd 5.0 and Runn cards were also replaced, because neither is sold on Amazon US: the
+            Stryd 5.0 and Runn cards were also replaced, because neither could then be found on Amazon US: the
             Stryd's by Garmin's Running Dynamics Pod and the Runn's by Garmin's HRM 200 strap, neither
-            of which measures pace, as their cards say. Stryd and the Runn are still discussed throughout.
+            of which measures pace. On 28 December 2026 Amazon's product data showed a Runn listing
+            under the North Pole Engineering brand, so the Runn card returned in place of the HRM 200.
+            Stryd is still discussed throughout.
           </p>
           <p>
             <strong>Safety check.</strong> We searched the US Consumer Product Safety Commission's
@@ -617,6 +673,67 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             Polar's current user manuals, and Polar no longer sells its own sensor in the US. A
             Stryd is the obvious route for a Polar runner. If you are still choosing the watch
             itself, our roundup of the <a href="/best-running-watches-for-treadmill/" class="text-[#0F62FE] font-medium">best running watches for treadmill running</a> sorts current models by what they do indoors.
+          </p>
+        </div>
+
+        <div id="connection-limits" class="scroll-mt-24">
+          <h2>Radios, Protocols and How Many Devices Each Sensor Can Feed</h2>
+<p>
+            <strong>The question that decides most treadmill set-ups is not which radio a sensor has but
+            how many things it can talk to at once.</strong> The general case for ANT+ and Bluetooth is
+            above; this table is narrower. It records only what each maker says about its own sensor on
+            the pages and listings we read on 28 December 2026. Where a maker does not name the
+            Bluetooth profile it uses (the Running Speed and Cadence profile or the Fitness Machine
+            profile, FTMS), we say so rather than guess.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead><tr>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Sensor</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Radios the maker states</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Bluetooth profile named?</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Connection limit the maker states</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Route into Zwift</th>
+            </tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd 5.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ANT+ and Bluetooth (Stryd store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not on the pages we read</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One Bluetooth connection at a time (Stryd help)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Direct, over Bluetooth on phones, tablets and Apple TV, or ANT+ with a dongle</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS POD 2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth, as a watch accessory (COROS FAQ)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not alongside a Stryd or a second POD 2 on one watch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not direct; some COROS watches relay pace through Virtual Run</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NPE Runn</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth or ANT+ (Amazon listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Direct; the listing names Zwift and Kinomap</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin HRM 600</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not named in the Amazon listing, which says it feeds Garmin devices, fitness equipment and apps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">n/a: pace goes only to compatible Garmin watches</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated in the listing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not as a speed source</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Stryd: the one-connection rule</h3>
+          <p>
+            Stryd's Zwift article is blunt: Zwift connects to the pod over Bluetooth, and because the pod
+            supports only one Bluetooth connection at a time, you must unpair your phone from it first.
+            The same limit catches Polar and Suunto owners, whose watches Stryd says connect over
+            Bluetooth too; Stryd's compatibility page, updated 24 November 2026, lists Apple Watch, Polar,
+            Suunto, Amazfit and Wear OS as Bluetooth connections. Stryd adds a trap for Apple TV users:
+            owners report that an Apple TV in sleep or standby keeps its Bluetooth link to the pod, and
+            while it does, nothing else can pair. If your watch suddenly cannot find the Stryd, quit
+            Zwift or switch off Bluetooth on the device you use for it.
+          </p>
+          <p>
+            Stryd also notes that when paired to Zwift, the app uses only distance, pace and cadence
+            from the pod, not power, and that Zwift can keep showing a speed after you stop moving, which
+            Stryd calls a known Zwift problem. To get the run into Stryd's own analysis afterwards, it
+            suggests syncing the pod from the Stryd phone app.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">COROS: the watch can stand in for the pod</h3>
+          <p>
+            The POD 2 never talks to Zwift itself, but COROS documents a workaround that uses the
+            watch. Its Virtual Run feature, which COROS lists for the PACE 2, PACE 3, PACE Pro, NOMAD,
+            APEX 2, APEX 2 Pro, VERTIX 2 and VERTIX 2S, lets the watch broadcast indoor pace, cadence and
+            heart rate to Zwift or Rouvy. You start Indoor Run, choose Virtual Run, wait for Zwift to find
+            the watch, then start the run on both. COROS says you end up with two activity records, one
+            in Zwift and one in the COROS app. COROS's article does not say whether a paired POD 2 feeds
+            the pace the watch broadcasts, so test it on an easy run before relying on it for a race.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Runn: a sensor for the machine, not the runner</h3>
+          <p>
+            The Runn listing says it broadcasts speed, incline and cadence to apps over Bluetooth or
+            ANT+, and that it can pass an Apple Watch's heart rate, from Series 2 on, to a fitness app
+            through NPE's heartbeatz connect watch app. It is the only sensor on this page that claims to
+            report incline, which matters on a treadmill where the pods cannot sense it.
           </p>
         </div>
 
@@ -770,6 +887,92 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </table></div>
         </div>
 
+        <div id="treadmill-setup" class="scroll-mt-24">
+          <h2>Setting Up Each Sensor for a Treadmill Run</h2>
+<p>
+            <strong>On a treadmill, three things matter more than pairing: recording in the watch's
+            treadmill or indoor mode, wearing the sensor where the maker says, and telling the system
+            the incline, because no shoe pod can feel it.</strong> These steps come from Stryd's and
+            COROS's help centres as published on 28 December 2026. The Garmin straps' treadmill
+            calibration is covered above, and our <a href="/best-foot-pods-for-garmin/" class="text-[#0F62FE] font-medium">Garmin foot pod guide</a> walks through pairing them.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Stryd: pick the right mode for your watch</h3>
+          <p>
+            Stryd says any compatible watch with a native treadmill mode will work, and that using
+            treadmill or indoor mode keeps GPS off for the run file. The mode differs by brand:
+          </p>
+          <ul>
+            <li><strong>Garmin:</strong> Treadmill mode, with the Stryd Zones data field added to the
+            treadmill screens, or the Stryd Workout app for Garmin set to indoor mode.</li>
+            <li><strong>Apple Watch:</strong> Treadmill mode in the Stryd watch app.</li>
+            <li><strong>COROS and Polar:</strong> Indoor mode, with Stryd Power added to the metrics.</li>
+            <li><strong>Suunto:</strong> a customised sport mode, which Stryd suggests calling
+            &ldquo;Stryd Indoors&rdquo;. On an Ambit 3 Run or Ambit 2 you must choose between Stryd power
+            and Stryd distance.</li>
+            <li><strong>Amazfit:</strong> Treadmill mode, with Stryd Power on one of the data pages.</li>
+            <li><strong>Wahoo ELEMNT RIVAL:</strong> the Treadmill workout profile, with a power field
+            added.</li>
+          </ul>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Stryd: entering the incline</h3>
+          <p>
+            Stryd states that the pod cannot sense treadmill incline. Outdoors it uses barometric
+            changes to see a hill; on a treadmill you climb in place, so the air pressure never changes.
+            Incline affects Stryd's power figure rather than pace, and Stryd says that at 0% or 1% there
+            is nothing to enter. Above that, you have to tell it, and only some recording routes can:
+          </p>
+          <ul>
+            <li><strong>Stryd phone app:</strong> start an Indoor Run, drag the run screen up and set the
+            incline, anywhere from 0 to 50%, as often as you change it on the treadmill.</li>
+            <li><strong>Stryd Apple Watch app:</strong> the incline setting sits on the last data screen
+            before the music screen, from &minus;40% to 40%.</li>
+            <li><strong>Garmin:</strong> the Stryd Workout app can set a custom incline for a free run;
+            the Stryd Zones data field cannot, though a workout built in advance with incline targets
+            will carry them.</li>
+            <li><strong>COROS, Polar, Suunto, Amazfit and Wahoo:</strong> Stryd says these watches cannot
+            set a treadmill incline for Stryd, and recommends recording incline runs in the Stryd phone
+            app instead.</li>
+          </ul>
+          <p>
+            Two details trip people up. Stryd measures incline as percent grade, rise over 100 units of
+            horizontal distance, and points out that a 10-degree angle is far steeper than a 10%
+            grade. And the incline you enter lives in the app, not the pod: if you later sync the pod's
+            memory, Stryd says the incline adjustments will not appear. For structured sessions, the
+            Stryd phone app has a Treadmill Workouts folder that tells you the speed and incline to set
+            for each segment, gives a 15-second countdown between segments, and needs a Critical Power
+            figure on your account before it will run.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">COROS POD 2: foot, not waist</h3>
+          <ol>
+            <li>Before the first use, put the pod in its charging dock and take it out again to wake it.</li>
+            <li>Pair it in the COROS app, either by scanning the QR code in the box from the Profile
+            page or under Profile, Accessories, Add. COROS says it is then added automatically to every
+            watch on your COROS account.</li>
+            <li>Clip it under the laces, centred towards the front of the shoe, until it clicks. COROS
+            says the POD 2 performs best on the foot when you run on a treadmill, even though it can
+            also be worn at the waist.</li>
+            <li>On the watch, choose Indoor Run and wait on the start page until the accessory icon turns
+            solid green before pressing Start.</li>
+            <li>If the treadmill is inclined, set Grade in Indoor Run's settings; COROS says this affects
+            total elevation gain. You can change it mid-run from the Toolbox menu.</li>
+            <li>Do not move the pod during the run. COROS says it must stay in the position it started
+            in or the data will not be accurate.</li>
+          </ol>
+          <p>
+            The pod calibrates itself on your first runs. If you suspect an error, COROS describes an
+            optional Tracking Calibration under System, Accessories, Added List, COROS POD 2: you rotate
+            the pod horizontally and vertically, as the watch shows, for 20 to 30 seconds until a green
+            check mark appears.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Runn: what is in the box</h3>
+          <p>
+            We could not read NPE's installation instructions, because its site refused our request.
+            The Amazon listing says the box holds a micro-USB charging cable, VHB deck tape, a deck clip
+            and cleaning wipes, which tells you it mounts to the treadmill deck rather than your shoe.
+            Follow NPE's own instructions for placement, and remember the point made earlier: it reads
+            the belt, so it is worth checking against a measured belt rather than the console.
+          </p>
+        </div>
+
         <div id="pod-vs-treadmill" class="scroll-mt-24">
           <h2>Why the Pod and the Treadmill Disagree, and Which to Believe</h2>
 <p>
@@ -811,8 +1014,9 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <div id="battery" class="scroll-mt-24">
           <h2>Batteries, Charging and Living With a Sensor</h2>
 <p>
-            All five sensors on this page are rechargeable, which is a change from the coin-cell
-            pods of a few years ago. That removes the annual battery swap but adds one more thing to
+            The Stryd, the COROS POD 2, the HRM 600 and the Runn are all rechargeable, which is a
+            change from the coin-cell pods of a few years ago; Garmin's HRM-Fit still uses a
+            replaceable coin cell. That removes the annual battery swap but adds one more thing to
             charge, and a pod with a flat battery fails silently: your watch falls back to wrist
             estimates and you may not notice until the run is saved.
           </p>
@@ -827,8 +1031,9 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             the number off the card. Expect a long battery either way.</li>
             <li><strong>Garmin HRM 600:</strong> Garmin rates it at up to two months at an hour a
             day, recharged on a Garmin plug charger.</li>
-            <li><strong>Runn:</strong> reviewers describe a rechargeable battery charged over USB.
-            North Pole Engineering does not give a runtime on its store page, so neither do we.</li>
+            <li><strong>Runn:</strong> reviewers describe a rechargeable battery charged over USB,
+            and the Amazon listing under NPE's brand, read on 28 December 2026, gives up to 15 hours
+            between charges, with a micro-USB cable in the box.</li>
           </ul>
           <p>
             Mounting matters as much as charge. A shoe pod should sit straight and tight on the
@@ -921,6 +1126,37 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
         </div>
 
+        <div id="which-runner" class="scroll-mt-24">
+          <h2>Which Sensor Suits Which Treadmill Runner</h2>
+<p>
+            <strong>Match the sensor to the way you actually use the treadmill, not just to the watch on
+            your wrist.</strong> Every row below rests on what the makers state, as described earlier on
+            this page.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead><tr>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">If you...</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Consider</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why, per the maker</th>
+            </tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Train on steep incline and care about running power</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd 5.0, recorded in the Stryd phone or Apple Watch app</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Those apps let you enter the incline that the pod cannot sense</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Run Zwift on an Apple TV and also wear a watch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd 5.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Broadcasts ANT+ and Bluetooth, but allows one Bluetooth link at a time; Stryd says to quit Zwift or switch off Bluetooth on the Zwift device before pairing elsewhere</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Own a recent COROS and want Zwift</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS POD 2 plus Virtual Run</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The watch broadcasts pace to Zwift on the models COROS lists</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Share one non-connected home treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NPE Runn</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reads the machine, so nobody wears anything; the listing says it reports incline too</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Train for hybrid fitness races</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd 5.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd pitches indoor 1 km run pacing between stations, with nothing to pair to a machine</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Run in hotel or gym treadmills on a Garmin</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">HRM 600 or HRM-Fit</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The listings say both compute treadmill pace and distance for a compatible watch, with nothing left on the machine; see the calibration steps above</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The incline row is the one most buyers miss. A runner who does most sessions at 8% or more
+            and wants Stryd's power numbers to mean something should plan to record in the Stryd app or
+            on an Apple Watch, or build Garmin workouts with incline targets in advance, because Stryd
+            says COROS, Polar, Suunto, Amazfit and Wahoo watches cannot pass the incline to it. If pace is
+            all you want, incline does not matter to any of these sensors.
+          </p>
+        </div>
+
         <!-- Common mistakes -->
         <div id="common-mistakes" class="scroll-mt-24">
           <h2>4 Mistakes People Make Buying a Treadmill Foot Pod</h2>
@@ -984,9 +1220,9 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             </p>
           </details>
           <details>
-            <summary><h3>Is the Zwift RunPod still sold?</h3></summary>
+            <summary><h3>How much does a treadmill foot pod cost?</h3></summary>
             <p class="faq-a">
-              No. Zwift's own RunPod FAQ says the RunPod has been discontinued and is no longer available to purchase. It is still on Zwift's compatibility list, so a second-hand unit will pair, though at least one owner on Zwift's forum called it inaccurate. For a new purchase, a Stryd footpod or the Runn treadmill sensor are the options Zwift lists that are still sold.
+              On 28 December 2026 the COROS POD 2 was $99 from COROS and on Amazon, the Runn belt sensor $124.99 on Amazon, and the Stryd 5.0 $299 for the pod alone from Stryd, or $199 with a membership commitment of $14.99 a month for six months or $129 a year. Garmin's HRM-Fit was $107.95 and the HRM 600 $152.99 to $154.95 on Amazon.
             </p>
           </details>
           <details>
@@ -996,9 +1232,9 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             </p>
           </details>
           <details>
-            <summary><h3>Do I need to calibrate a foot pod on a treadmill?</h3></summary>
+            <summary><h3>Can a foot pod measure treadmill incline?</h3></summary>
             <p class="faq-a">
-              It depends on the pod. Stryd says its pod is accurate out of the box and most users need no calibration factor, and COROS says the POD 2 calibrates itself. Zwift still recommends calibrating any footpod before use. Whatever you do, check the treadmill's real belt speed first, because calibrating to a console that reads fast copies its error.
+              No. Stryd says its pod cannot sense treadmill incline, because it detects hills from changes in air pressure, which do not happen on a treadmill. Incline changes Stryd's power figure, not pace, so you enter it in the Stryd phone app (0 to 50%) or Apple Watch app. COROS lets you set Grade in Indoor Run. The Runn's Amazon listing says it broadcasts incline from the treadmill.
             </p>
           </details>
           <details>
