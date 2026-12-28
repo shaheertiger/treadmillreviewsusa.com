@@ -202,9 +202,7 @@ export default {
           <p>
             <strong>Size</strong> is the other gap. Neither manual prints a length, width, height or unit weight.
             Our <a href="/livestrong-treadmill-dimensions/" class="${a}">LIVESTRONG treadmill dimensions</a> guide
-            explains how to measure one and how much clearance to leave, and our
-            <a href="/treadmill-weight-capacity-guide/" class="${a}">weight capacity guide</a> covers why it pays
-            to stay well under a rated limit on a treadmill this old.
+            explains how to measure one and how much clearance to leave around it.
           </p>`,
     },
     {
@@ -308,7 +306,7 @@ export default {
           </p>
           <p>
             Treat this as history. The manual points to livestrong.com/equipment for the online side, and the
-            LiveStrong equipment licence ended long ago, so the online programs and workout uploads should not be
+            LiveStrong equipment has not been sold for years, so the online programs and workout uploads should not be
             expected to work today. What still works without any website is everything on the console itself: the
             eight built-in programs and the on-board LiveTrack journal. If a used LS8.0T comes without its USB stick,
             you lose nothing you can still use.
@@ -350,8 +348,7 @@ export default {
             but Johnson&rsquo;s general Treadmill Guide, which the LS8.0T manual refers to for basic operation, is
             quoted on our dimensions page as saying not to plug the machine into a power strip, surge protector or
             extension cord. A shared circuit is one of the most common reasons an older treadmill resets mid-workout
-            or trips a breaker; our <a href="/treadmill-extension-cord/" class="${a}">extension cords and dedicated
-            circuits</a> guide explains how to check yours.
+            or trips a breaker, so test the circuit with the breaker method above before blaming the treadmill.
           </p>
           <p>
             One practical difference from later LiveStrong models: the 2012 LS10.0T, LS13.0T and LS15.0T manual and
@@ -394,8 +391,8 @@ export default {
           <p>
             <strong>What that means now:</strong> the two-year parts and one-year labour terms expired years ago. The
             lifetime frame and motor cover belonged to the first buyer and does not pass to anyone who buys an LS8.0T
-            used. Even an original owner should not count on a claim today: the brand licence has ended and parts for
-            some LiveStrong models are no longer made. If you are the original owner with your receipt, it costs
+            used. Even an original owner should not count on a claim today: the range is long discontinued, and our
+            LS10.0T page found some parts for that model marked no longer available. If you are the original owner with your receipt, it costs
             nothing to ask Johnson, but plan as if the machine has no warranty.
           </p>`,
     },
@@ -430,8 +427,8 @@ export default {
             insert the safety key and walk on the belt for two minutes to spread it. Then reset the message by holding
             STOP and SPEED + together for 5 seconds. The treadmill shipped with a bottle of silicone lubricant for two
             applications (owner&rsquo;s manual p. 9), and the owner&rsquo;s manual asks you to lubricate before first
-            use (p. 12). Our <a href="/treadmill-belt-lubrication/" class="${a}">treadmill belt lubrication</a>
-            guide covers choosing a silicone lubricant now the original bottle is long gone.
+            use (p. 12). The original bottle is long gone on any used machine, so buy a treadmill silicone
+            lubricant rather than a household spray or oil.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Belt slipping</h3>
           <p>
@@ -498,10 +495,10 @@ export default {
           <p>
             <strong>Support.</strong> The manual names &ldquo;Customer Tech Support&rdquo; and says its contact details
             are on the back panel (p. 9), which the ManualsLib text does not reproduce. Johnson Health Tech still
-            supports its own Horizon, Matrix and Schwinn lines; contacting Johnson with the serial number is the
+            sells and supports its own Horizon and Matrix lines; contacting Johnson with the serial number is the
             right first step, though for a licensed brand this old, expect to be pointed to parts rather than repair.
-            Our <a href="/treadmill-repair-guide/" class="${a}">treadmill repair guide</a> explains when an
-            independent technician is worth paying.
+            For electrical faults you are not comfortable diagnosing, an independent treadmill technician is the
+            next call.
           </p>`,
     },
     {
@@ -524,11 +521,9 @@ export default {
             <li><strong>Your circuit:</strong> make sure you have a dedicated 15-amp (better, 20-amp) outlet where it will go.</li>
           </ul>
           <p>
-            Bring a friend: the owner&rsquo;s manual warns not to try to lift the treadmill on your own during
-            assembly (p. 9), and the folded base, which holds the motor and deck, is the heavy part. Our
-            <a href="/used-treadmill-buying-checklist/" class="${a}">used treadmill buying checklist</a> covers the
-            general checks, and our guide to <a href="/how-much-does-a-used-treadmill-cost/" class="${a}">used
-            treadmill prices</a> helps you judge what is fair.
+            Plan the move before you pay. The owner&rsquo;s unpacking instructions warn in capitals not to
+            attempt to lift the treadmill (p. 9), and the folded base, which holds the motor and deck, is the heavy
+            part, so bring help and a vehicle long enough for it.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Repair or replace if you already own one</h3>
           <p>
@@ -561,9 +556,8 @@ export default {
             </tbody>
           </table></div>
           <p>
-            For the full Horizon range, see our <a href="/best-horizon-treadmills/" class="${a}">best Horizon
-            treadmills</a> and the <a href="/horizon-t101-treadmill/" class="${a}">Horizon T101 review</a>; for the
-            325 lb model, the <a href="/horizon-t202-treadmill/" class="${a}">Horizon T202 review</a>.
+            For Horizon&rsquo;s entry machine in more depth, see our
+            <a href="/horizon-t101-treadmill/" class="${a}">Horizon T101 review</a>.
           </p>`,
     },
   ],

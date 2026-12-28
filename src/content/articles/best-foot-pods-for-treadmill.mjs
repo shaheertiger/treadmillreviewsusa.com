@@ -125,8 +125,8 @@ export default {
             $107.95 and a Stryd at $299 is paying about $190 extra for running power, Zwift support and
             compatibility with other watch brands, not for better treadmill pace on the Garmin itself.
             A COROS runner has no such choice to make: at $99 the POD 2 is a third of the Stryd's
-            hardware price and COROS's Indoor Run article names it as the device for the most reliable
-            indoor pace and distance.
+            hardware price, and COROS's product page says it calibrates itself to your stride and sends
+            treadmill pace and distance to COROS watches.
           </p>`,
     },
     {
@@ -299,7 +299,7 @@ export default {
             </tr></thead>
             <tbody>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd 5.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ANT+ and Bluetooth (Stryd store)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not on the pages we read</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">One Bluetooth connection at a time (Stryd help)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Direct, over Bluetooth on phones, tablets and Apple TV, or ANT+ with a dongle</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS POD 2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth, as a watch accessory (COROS FAQ)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not alongside a Stryd or a second POD 2 on one watch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not direct; some COROS watches relay pace through Virtual Run</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS POD 2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth (COROS FAQ, as noted above)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not alongside a Stryd on one COROS watch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not on Zwift's list</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NPE Runn</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth or ANT+ (Amazon listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Direct; the listing names Zwift and Kinomap</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Garmin HRM 600</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not named in the Amazon listing, which says it feeds Garmin devices, fitness equipment and apps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">n/a: pace goes only to compatible Garmin watches</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated in the listing</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not as a speed source</td></tr>
             </tbody>
@@ -320,16 +320,6 @@ export default {
             from the pod, not power, and that Zwift can keep showing a speed after you stop moving, which
             Stryd calls a known Zwift problem. To get the run into Stryd's own analysis afterwards, it
             suggests syncing the pod from the Stryd phone app.
-          </p>
-          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">COROS: the watch can stand in for the pod</h3>
-          <p>
-            The POD 2 never talks to Zwift itself, but COROS documents a workaround that uses the
-            watch. Its Virtual Run feature, which COROS lists for the PACE 2, PACE 3, PACE Pro, NOMAD,
-            APEX 2, APEX 2 Pro, VERTIX 2 and VERTIX 2S, lets the watch broadcast indoor pace, cadence and
-            heart rate to Zwift or Rouvy. You start Indoor Run, choose Virtual Run, wait for Zwift to find
-            the watch, then start the run on both. COROS says you end up with two activity records, one
-            in Zwift and one in the COROS app. COROS's article does not say whether a paired POD 2 feeds
-            the pace the watch broadcasts, so test it on an easy run before relying on it for a race.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Runn: a sensor for the machine, not the runner</h3>
           <p>
@@ -506,8 +496,8 @@ export default {
       html: `          <p>
             <strong>On a treadmill, three things matter more than pairing: recording in the watch's
             treadmill or indoor mode, wearing the sensor where the maker says, and telling the system
-            the incline, because no shoe pod can feel it.</strong> These steps come from Stryd's and
-            COROS's help centres as published on 28 December 2026. The Garmin straps' treadmill
+            the incline, because no shoe pod can feel it.</strong> The Stryd steps come from Stryd's
+            help centre as published on 28 December 2026. The Garmin straps' treadmill
             calibration is covered above, and our
             <a href="/best-foot-pods-for-garmin/" class="text-[#0F62FE] font-medium">Garmin foot pod guide</a>
             walks through pairing them.
@@ -557,27 +547,13 @@ export default {
             for each segment, gives a 15-second countdown between segments, and needs a Critical Power
             figure on your account before it will run.
           </p>
-          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">COROS POD 2: foot, not waist</h3>
-          <ol>
-            <li>Before the first use, put the pod in its charging dock and take it out again to wake it.</li>
-            <li>Pair it in the COROS app, either by scanning the QR code in the box from the Profile
-            page or under Profile, Accessories, Add. COROS says it is then added automatically to every
-            watch on your COROS account.</li>
-            <li>Clip it under the laces, centred towards the front of the shoe, until it clicks. COROS
-            says the POD 2 performs best on the foot when you run on a treadmill, even though it can
-            also be worn at the waist.</li>
-            <li>On the watch, choose Indoor Run and wait on the start page until the accessory icon turns
-            solid green before pressing Start.</li>
-            <li>If the treadmill is inclined, set Grade in Indoor Run's settings; COROS says this affects
-            total elevation gain. You can change it mid-run from the Toolbox menu.</li>
-            <li>Do not move the pod during the run. COROS says it must stay in the position it started
-            in or the data will not be accurate.</li>
-          </ol>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">COROS POD 2</h3>
           <p>
-            The pod calibrates itself on your first runs. If you suspect an error, COROS describes an
-            optional Tracking Calibration under System, Accessories, Added List, COROS POD 2: you rotate
-            the pod horizontally and vertically, as the watch shows, for 20 to 30 seconds until a green
-            check mark appears.
+            COROS's product page sums the routine up in three steps: add the POD 2 in the COROS app,
+            which pairs it with your connected COROS watches automatically; clip it to your shoe or
+            waistband, where automatic wear detection adjusts its features; then start your run as
+            normal. COROS says it calibrates itself by measuring your stride, and that it sleeps when
+            not in motion to save battery. COROS documents setup and calibration in its help centre.
           </p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Runn: what is in the box</h3>
           <p>
@@ -766,7 +742,6 @@ export default {
             <tbody>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Train on steep incline and care about running power</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd 5.0, recorded in the Stryd phone or Apple Watch app</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Those apps let you enter the incline that the pod cannot sense</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Run Zwift on an Apple TV and also wear a watch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd 5.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Broadcasts ANT+ and Bluetooth, but allows one Bluetooth link at a time; Stryd says to quit Zwift or switch off Bluetooth on the Zwift device before pairing elsewhere</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Own a recent COROS and want Zwift</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">COROS POD 2 plus Virtual Run</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The watch broadcasts pace to Zwift on the models COROS lists</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Share one non-connected home treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NPE Runn</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Reads the machine, so nobody wears anything; the listing says it reports incline too</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Train for hybrid fitness races</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd 5.0</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stryd pitches indoor 1 km run pacing between stations, with nothing to pair to a machine</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Run in hotel or gym treadmills on a Garmin</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">HRM 600 or HRM-Fit</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The listings say both compute treadmill pace and distance for a compatible watch, with nothing left on the machine; see the calibration steps above</td></tr>
@@ -920,7 +895,7 @@ export default {
     },
     {
       q: 'Can a foot pod measure treadmill incline?',
-      a: `No. Stryd says its pod cannot sense treadmill incline, because it detects hills from changes in air pressure, which do not happen on a treadmill. Incline changes Stryd's power figure, not pace, so you enter it in the Stryd phone app (0 to 50%) or Apple Watch app. COROS lets you set Grade in Indoor Run. The Runn's Amazon listing says it broadcasts incline from the treadmill.`,
+      a: `No. Stryd says its pod cannot sense treadmill incline, because it detects hills from changes in air pressure, which do not happen on a treadmill. Incline changes Stryd's power figure, not pace, so you enter it in the Stryd phone app (0 to 50%) or Apple Watch app. The Runn's Amazon listing says it broadcasts incline from the treadmill.`,
     },
     {
       q: 'How do I calibrate a Stryd foot pod on a Garmin watch?',
