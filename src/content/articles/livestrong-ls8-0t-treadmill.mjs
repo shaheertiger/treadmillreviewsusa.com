@@ -176,7 +176,7 @@ export default {
               <tr><td class="${td}">Max user weight</td><td class="${td}">325 lb (147 kg)</td><td class="${td}">Owner&rsquo;s manual warranty section (p. 26)</td></tr>
               <tr><td class="${td}">Speed adjustment</td><td class="${td}">0.1 mph steps on SPEED +/&ndash;, plus speed quick keys</td><td class="${td}">Owner&rsquo;s manual (p. 15)</td></tr>
               <tr><td class="${td}">Incline adjustment</td><td class="${td}">0.5% steps on INCLINE +/&ndash;, plus incline quick keys</td><td class="${td}">Owner&rsquo;s manual (p. 15)</td></tr>
-              <tr><td class="${td}">Top speed / max incline</td><td class="${td}">Not stated in the text (the console drawing&rsquo;s quick keys appear to run to 12 mph and 12%)</td><td class="${td}">Console drawing (p. 14)</td></tr>
+              <tr><td class="${td}">Top speed / max incline</td><td class="${td}">Not stated in the manual text</td><td class="${td}">Console drawing (p. 14)</td></tr>
               <tr><td class="${td}">Motor rating</td><td class="${td}">Not stated</td><td class="${td}">Neither manual</td></tr>
               <tr><td class="${td}">Running area</td><td class="${td}">Not stated</td><td class="${td}">Neither manual</td></tr>
               <tr><td class="${td}">Dimensions and unit weight</td><td class="${td}">Not stated</td><td class="${td}">Neither manual</td></tr>
@@ -191,8 +191,8 @@ export default {
           <p>
             Two lines deserve a comment. <strong>Top speed and maximum incline</strong> are not written anywhere in
             the LS8.0T text. The console drawing on page 14 labels a row of speed quick keys in miles per hour and a
-            row of incline quick keys in percent, and as ManualsLib reproduces it the highest labels appear to be 12
-            mph and 12%. That is a reading of a key overlay, not a stated specification, so if top speed matters to
+            row of incline quick keys in percent, but the copy we could read does not show the highest labels clearly,
+            so we do not quote a figure. If top speed matters to
             you, press the highest quick key on the machine you are looking at and watch the display. The same caution
             applies to the <strong>motor</strong>: neither LS8.0T manual gives a horsepower figure. Our
             <a href="/livestrong-ls10-0t-treadmill/" class="${a}">LiveStrong LS10.0T treadmill</a> page records

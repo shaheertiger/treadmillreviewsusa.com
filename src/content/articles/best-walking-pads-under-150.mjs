@@ -104,11 +104,11 @@ export default {
             gives the conversion and says so.
           </p>
           <p>
-            Three of the seven come with a handle that folds down for desk walking and up for brisker walking or a
-            light jog. That is the clearest thing the $100 to $150 band adds over cheaper pads, and the reason the
-            two handle pads with stated weight limits lead the list. For a fuller look at each brand’s range, see
-            our <a href="/cardirun-walking-pad/" class="text-[#0F62FE] font-medium">Cardirun walking pad review</a>
-            and our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a>.
+            Five of the seven come with a handle, and on four of them it folds down for desk walking and up for
+            brisker walking or a light jog. That is the clearest thing the $100 to $150 band adds over cheaper pads, and the reason the
+            two handle pads with stated weight limits lead the list. For a fuller look at one brand’s range, see
+            our <a href="/cardirun-walking-pad/" class="text-[#0F62FE] font-medium">Cardirun walking pad review</a>,
+            which checks all four Cardirun pads and which listing states a warranty.
           </p>`,
     },
     {
@@ -123,7 +123,7 @@ export default {
           </p>
           <h3>What you get</h3>
           <p>
-            <strong>A handle, more often than not.</strong> Three of the seven picks have a fold-up bar: the two
+            <strong>A handle, more often than not.</strong> Five of the seven picks have one: the two
             Goplus 2-in-1 pads, the Cardirun, the YPOO (side grips) and the UREVO Strol 2E Pro, which UREVO calls a
             safety handle. The handle is what lets these pads go past 4 mph: the Goplus 340 LBS lists running to
             7.6 mph, the Cardirun and YPOO to 6.2 mph, and the SuperFit to 12 km/h (about 7.5 mph) with the handle
@@ -135,7 +135,7 @@ export default {
             the Cardirun 10% and the YPOO 15%, described as three levels. None is powered: on every pad here the
             slope is set before you step on, usually by flipping feet or a stand under the front. A powered incline
             that changes mid-walk starts at about $200 in our
-            <a href="/best-cheap-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best cheap walking pads with incline</a>
+            best cheap walking pads with incline
             list.
           </p>
           <p>
@@ -145,8 +145,8 @@ export default {
             limit every day is working its motor and belt hardest.
           </p>
           <p>
-            <strong>Brushless motors.</strong> Four listings name a brushless motor: the Goplus 340 LBS, the UREVO,
-            the FLIMDER and, among the pads that nearly made the list, the Viamotion. Brushless motors have no
+            <strong>Brushless motors.</strong> Three of the picks name a brushless motor (the Goplus 340 LBS, the UREVO
+            and the FLIMDER), and so do several of the near misses, including the Viamotion and the YPOO 16%. Brushless motors have no
             brushes to wear out, which is the reason brands mention them, but none of these listings gives a
             continuous horsepower rating, so the motor line on its own does not tell you how a pad copes with long
             sessions.
@@ -269,7 +269,7 @@ export default {
             <strong>Horsepower without a label.</strong> Listings here give 2.25 HP, 2.5 HP and 3 HP, and the
             CHAOKE near miss gives 2.75 HP. None says whether that is peak or continuous output. Peak figures are
             what a motor can reach briefly, not what it sustains, so do not rank these pads by the number. Our
-            <a href="/best-quiet-walking-pads/" class="text-[#0F62FE] font-medium">quiet walking pads</a>
+            quiet walking pads
             guide explains why the decibel claims on these listings (from "below 35 dB" to "under 45 dB") are just
             as hard to compare.
           </p>
@@ -277,7 +277,7 @@ export default {
             <strong>"350+ lbs" and other open-ended limits.</strong> The Cardirun title says "350+ lbs Capacity".
             The plus sign does not tell you how far above 350 the pad is rated; plan around 350 lb as the limit, and
             leave a margin below it. If you weigh more than about 300 lb, our
-            <a href="/best-walking-pads-for-heavy-people/" class="text-[#0F62FE] font-medium">best walking pads for heavy people</a>
+            best walking pads for heavy people
             lists pads with higher stated limits, most of them above $150.
           </p>
           <p>
@@ -292,7 +292,7 @@ export default {
       heading: 'Warranty and Support on Walking Pads Under $150',
       navLabel: 'Warranty',
       html: `          <p>
-            <strong>None of the seven picks states a warranty term in its Amazon bullet points.</strong> Of the 20-odd
+            <strong>None of the seven picks states a warranty term in its Amazon bullet points.</strong> Of the 17
             listings under $150 we read in full on 28 December, only two named one: the UREVO Smart Walking Pad
             ("every treadmill comes with a 1-year warranty") and the Viamotion handle pad ("a one-year motor
             warranty"). The rest say nothing, or say only that customer service is available.
@@ -310,14 +310,14 @@ export default {
             The other cover you have at this price is the seller itself. A pad sold by Amazon or by the brand’s own
             storefront is easier to deal with than one from an unrelated reseller on the same product page. Read the
             "sold by" line before you click buy. Our guide to
-            <a href="/buying-a-treadmill-on-amazon/" class="text-[#0F62FE] font-medium">buying a treadmill on Amazon</a>
+            buying a treadmill on Amazon
             walks through the seller, return and warranty checks in order.
           </p>
           <p>
             A cheap pad also lasts longer with basic care. The single most useful habit is keeping the belt
             lubricated and centred: most pads at this price ship with a small bottle of silicone and a hex key, and
             the manuals ask for both at set intervals. Our
-            <a href="/how-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how to lubricate a walking pad</a>
+            how to lubricate a walking pad
             guide covers how much and how often.
           </p>`,
     },
@@ -329,7 +329,7 @@ export default {
             We have not tested these pads hands-on. On 28 December 2026 we ran fifteen Amazon searches through
             Amazon’s product API, for walking pads in general, for incline and handle pads, for 300 lb pads and for
             ten named brands (UREVO, DeerRun, Goplus, Sunny Health &amp; Fitness, MERACH, Redliro, WalkingPad,
-            Cardirun, FlexiSpot and Superun). That returned about 100 listings. We kept the ones priced at $150 or
+            Cardirun, FlexiSpot and Superun). That returned about 150 results, many of them the same pad appearing in several searches. We kept the ones priced at $150 or
             less that day, read the full title and bullet points of 17 of them, and picked seven.
           </p>
           <p>
@@ -347,7 +347,7 @@ export default {
             price do not define, and none to star ratings, which change daily and are often shared across several
             versions of a pad. Well-known brands priced above $150 that day, including the WalkingPad, MERACH,
             DeerRun, FlexiSpot and Sunny pads, are left out by the price rule alone; the
-            <a href="/how-much-does-a-walking-pad-cost/" class="text-[#0F62FE] font-medium">walking pad cost guide</a>
+            walking pad cost guide
             explains what each price tier above $150 adds.
           </p>`,
     },
@@ -400,14 +400,14 @@ export default {
           <ul>
             <li><strong>You are tall or have a long stride.</strong> Most belts here are 35 to 37 inches. A longer
             belt, 40 inches or more, usually costs more than $150, with the Goplus SuperFit the exception in this
-            list. Check the <a href="/best-walking-pads-for-tall-people/" class="text-[#0F62FE] font-medium">best walking pads for tall people</a>
+            list. Check the best walking pads for tall people
             first.</li>
             <li><strong>You weigh close to the stated limit.</strong> The highest limits here are 340 and 350 lb.
             If you are within about 50 lb of a pad’s limit, a pad rated higher will be under less strain.</li>
             <li><strong>You want to run.</strong> The handle pads list 6.2 to 7.6 mph, but on 36-inch belts with
             unrated motors. A walking pad is a walking machine; for regular running, a folding treadmill with a longer
             deck is the better buy, as our
-            <a href="/walking-pad-vs-folding-treadmill/" class="text-[#0F62FE] font-medium">walking pad vs folding treadmill</a>
+            walking pad vs folding treadmill
             comparison explains.</li>
             <li><strong>You want a powered incline or a long warranty in writing.</strong> Neither appears on any
             pick under $150. Both start to show up between $200 and $300.</li>
