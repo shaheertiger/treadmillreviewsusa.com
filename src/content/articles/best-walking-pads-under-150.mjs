@@ -25,8 +25,8 @@ export default {
   tags: ['best walking pad under 150', 'walking pad under $150', 'cheap walking pad under 150', 'walking pad under 150 dollars', 'best walking pad under $150', 'under desk treadmill under 150', 'walking pad with incline under 150', 'walking pad with handle under 150'],
   stickyCta: { text: 'See the Best Walking Pads Under $150', link: '#picks' },
   lead: `The best walking pad under $150 on 28 December 2026 was the Goplus 2 in 1 Folding Treadmill 340 LBS
-          at $119.99: a 340 lb rating, a fold-up handle and a running mode to 7.6 mph, from a brand that has sold
-          walking pads on Amazon for years. If you want a slope as well, the Cardirun 10% incline pad with a handle
+          at $119.99: a 340 lb rating, a fold-up handle and a running mode to 7.6 mph, from a brand with many walking pad
+          and treadmill listings on Amazon. If you want a slope as well, the Cardirun 10% incline pad with a handle
           bar was $139.98, and the UREVO Strol 2E Pro with a 6% incline sat right on the cap at $149.99. The other
           four picks each answer a narrower question: the steepest incline (YPOO, 15%), the longest stated belt
           (Goplus SuperFit, 40 by 16 inches), the lightest pad (FLIMDER, 35.2 lb) and the cheapest sensible one
@@ -42,8 +42,8 @@ export default {
       html: `          <p>
             <strong>Buy the Goplus 2 in 1 Folding Treadmill 340 LBS ($119.99) if you want the most machine for the
             money; buy the Cardirun 10% incline pad ($139.98) if you want a slope and a handle together; buy the
-            UREVO Strol 2E Pro 6% ($149.99) if you would rather spend the whole $150 on a brand with its own
-            store and a published warranty process.</strong> All seven picks below were priced at or under $150
+            UREVO Strol 2E Pro 6% ($149.99) if you would rather spend the whole $150 on a better-known brand
+            with a brushless motor.</strong> All seven picks below were priced at or under $150
             on Amazon on 28 December 2026. They sit inside our wider list of the
             <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium">best walking pads for home</a>,
             which ranks pads at every price, and they overlap only once with our
@@ -162,8 +162,7 @@ export default {
           </p>
           <p>
             <strong>A written warranty.</strong> None of the seven picks states a warranty term in its bullet points.
-            UREVO publishes a warranty policy on its own site, and the UREVO Smart Walking Pad listing (a near miss,
-            below) says "every treadmill comes with a 1-year warranty", but the Strol 2E Pro listing we picked does
+            The UREVO Smart Walking Pad listing (a near miss, below) says "every treadmill comes with a 1-year warranty", but the Strol 2E Pro listing we picked does
             not repeat it. Under $150, assume you will have to ask.
           </p>
           <p>
@@ -298,11 +297,11 @@ export default {
             warranty"). The rest say nothing, or say only that customer service is available.
           </p>
           <p>
-            "Not stated" is not the same as "no warranty". Many sellers give a warranty card in the box or on
+            "Not stated" is not the same as "no warranty". Some sellers set out warranty terms in the box or on
             request. It does mean three practical things. First, ask the seller through Amazon’s message system,
             before you order, what the warranty covers (frame, motor, belt, electronics) and for how long, and keep
             the reply. Second, register the pad with the maker on the day it arrives if the brand offers
-            registration; UREVO, for example, ties part of its warranty to registering the pad in its app. Third,
+            registration, and keep the order confirmation with it. Third,
             use the Amazon return window properly: walk on the pad at your real pace, for your real session length,
             in the first week, while sending it back is still straightforward.
           </p>
@@ -314,9 +313,8 @@ export default {
             walks through the seller, return and warranty checks in order.
           </p>
           <p>
-            A cheap pad also lasts longer with basic care. The single most useful habit is keeping the belt
-            lubricated and centred: most pads at this price ship with a small bottle of silicone and a hex key, and
-            the manuals ask for both at set intervals. Our
+            A cheap pad also lasts longer with basic care. The most useful habit is keeping the belt
+            lubricated and centred as the manual describes. Our
             how to lubricate a walking pad
             guide covers how much and how often.
           </p>`,
@@ -372,7 +370,7 @@ export default {
               <tr><td class="${td}">UREVO Smart Walking Pad</td><td class="${td}">$149.98</td><td class="${td}">App with 50+ routes, MIIT mode, remote, double shock absorption, 1-year warranty</td><td class="${td}">The bullets give no speed, belt size or weight limit</td></tr>
               <tr><td class="${td}">Viamotion walking pad with incline and handle bar</td><td class="${td}">$119.99</td><td class="${td}">Handles, 4-degree incline, 0.6–3.8 mph, brushless motor, 45 dB, one-year motor warranty</td><td class="${td}">No weight limit or belt size; a 3.8 mph ceiling even with the handle</td></tr>
               <tr><td class="${td}">CHAOKE Walking Pad Treadmill with 10% Incline</td><td class="${td}">$149.99</td><td class="${td}">10% manual incline, 350 lb, 95 x 38 cm belt, 1–8 km/h, 12 programs</td><td class="${td}">A newer brand; same pad under three ASINs</td></tr>
-              <tr><td class="${td}">Superun Walking Pad with 6% Incline</td><td class="${td}">$111.10</td><td class="${td}">6% incline, 300 lb, 0.6–3.8 mph, side rails, 41 lb, 4 in. slim</td><td class="${td}">No belt size; already in our cheap walking pads list</td></tr>
+              <tr><td class="${td}">Superun Walking Pad with 6% Incline</td><td class="${td}">$111.10</td><td class="${td}">6% incline, 300 lb, 0.6–3.8 mph, side rails, 41 lb, 4 in. slim</td><td class="${td}">No belt size; a Superun 6% pad is already in our cheap walking pads list</td></tr>
               <tr><td class="${td}">Goplus Walking Pad, 2.5 HP</td><td class="${td}">$149.99</td><td class="${td}">Brushless 2.5 HP, 0.6–4 mph, 4.7 in. thick, 7-layer belt</td><td class="${td}">No weight limit or belt size, at the cap</td></tr>
               <tr><td class="${td}">Abonow Walking Pad with 8% Incline</td><td class="${td}">$139.99</td><td class="${td}">8% manual incline, 265 lb, 0.5–4.0 mph, 2.5 HP</td><td class="${td}">No belt size; not foldable, by the listing</td></tr>
               <tr><td class="${td}">YPOO 16% Incline Walking Pad with Handle Bar</td><td class="${td}">$143.99</td><td class="${td}">16% manual incline, 300 lb, 0.5–5.0 mph, 36.6 x 15 in. belt, brushless 2.5 HP</td><td class="${td}">$21 more than the YPOO 15% for one more percent</td></tr>
@@ -475,7 +473,7 @@ export default {
       priceRange: 'About $150 (Amazon, 28 Dec 2026)',
       specs: '6% incline · up to 5 mph · brushless motor, below 35 dB (listing) · 40 lb · safety handle · 9-layer belt, 10-point cushioning · UREVO app',
       pros: [
-        'From UREVO, a brand with its own US store and a published warranty process, at $149.99',
+        'From UREVO, one of the most visible walking pad brands on Amazon, at $149.99',
         'The lightest handle pad on this page at 40 lb, per the listing',
         'A brushless motor and a 6% incline, with speeds up to 5 mph',
         'The UREVO app adds real-world routes and syncs with other fitness apps',
@@ -488,7 +486,7 @@ export default {
       bottomLine:
         'Spend the whole $150 here if the brand behind the pad matters most to you. Confirm the weight limit with UREVO first.',
       description:
-        'The UREVO Strol 2E Pro with a 6% incline is the pick for buyers who would rather have a better-known brand than the longest spec sheet. UREVO sells pads at almost every price on Amazon and runs its own US store and warranty process, which makes after-sales support easier to find than for most brands at this price. The listing on 28 December 2026, at $149.99, describes a brushless motor it says runs below 35 dB, a 6% incline, speeds up to 5 mph, a 40 lb pad that is easy to move, a 10-point cushioning system with a 9-layer belt, a safety handle and the UREVO app with real-world routes and pace-matched music. What it does not give is a weight limit or belt size, and two of its bullets refer to the pad as "the Strol Air" while the title says Strol 2E Pro. Other Strol 2E Pro listings on Amazon describe a 12% incline and a 44 lb pad at higher prices, so this 6% version is a separate configuration. Ask UREVO for the weight limit before you order, and register the pad with UREVO when it arrives.',
+        'The UREVO Strol 2E Pro with a 6% incline is the pick for buyers who would rather have a better-known brand than the longest spec sheet. UREVO sells pads at almost every price on Amazon; our searches on 28 December returned ten UREVO listings from $149.98 to $379.98, and this was the only one under the cap with a handle. The listing on 28 December 2026, at $149.99, describes a brushless motor it says runs below 35 dB, a 6% incline, speeds up to 5 mph, a 40 lb pad that is easy to move, a 10-point cushioning system with a 9-layer belt, a safety handle and the UREVO app with real-world routes and pace-matched music. What it does not give is a weight limit or belt size, and two of its bullets refer to the pad as "the Strol Air" while the title says Strol 2E Pro. Other Strol 2E Pro listings on Amazon describe a 12% incline and a 44 lb pad at higher prices, so this 6% version is a separate configuration. Ask UREVO for the weight limit before you order, and register the pad with UREVO when it arrives.',
     },
     {
       id: 'ypoo-15-incline-handle',
