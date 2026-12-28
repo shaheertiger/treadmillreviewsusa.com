@@ -97,7 +97,8 @@ export default {
             Two patterns stand out. First, the two makers that address the point head on both push
             you to the wall socket: Sunny by telling you to plug directly into it, Ascend by telling
             you to avoid cords and reach for a heavy-duty one only when you have to. Second, every
-            one of the five asks for a grounded outlet or an outlet matching the rating label, and
+            one of the five asks for a grounded outlet, an outlet matching the rating label or a
+            supply matching the rated voltage, and
             none says a power strip, a multi-outlet adapter or a thin household cord is acceptable.
             Silence is not permission. A maker that tells you to use an outlet that "meet[s] the
             requirements on the rating label and in the user manual", as UREVO does, is telling you
@@ -283,9 +284,8 @@ export default {
           <p>
             One caution about warranties. Several makers' manuals frame these instructions as
             safety conditions, and a technician who finds a pad on a thin cord or a crowded strip
-            has a reason to decline a controller claim. Our parent guide's
-            <a href="/treadmill-extension-cord/#lesser-evil" class="text-[#0F62FE] font-medium">"if you must" checklist</a>
-            covers the same ground for full-size treadmills.
+            may have a reason to decline a controller claim. The parent guide linked in the short
+            answer has the same checklist for full-size treadmills.
           </p>`,
     },
     {
@@ -320,8 +320,8 @@ export default {
             rely on one.
           </p>
           <p>
-            <strong>The simpler protection.</strong> Every one of the five makers tells you to unplug
-            the pad when it is not in use, in one wording or another: UREVO says switch off and unplug
+            <strong>The simpler protection.</strong> Four of the five makers tell you to unplug
+            the pad when it is not in use, in one wording or another (Ascend is the fourth): UREVO says switch off and unplug
             after use, WELLFIT says unplug when not in use and during power outages, Sunny says
             "Unplug from outlet when not in use." An unplugged pad cannot be hit by a surge, and it
             cannot be started by a child or a pet. If reaching the wall socket daily is awkward, that
@@ -430,10 +430,8 @@ export default {
           </table></div>
           <p>
             A pad that stops after a long session is often protecting itself from heat rather than
-            from the supply; our guides to a
-            <a href="/walking-pad-overheating/" class="text-[#0F62FE] font-medium" data-autolink>walking pad overheating</a>
-            and a <a href="/walking-pad-not-working/" class="text-[#0F62FE] font-medium" data-autolink>walking pad not working</a>
-            walk through the other causes once the power side is ruled out.
+            from the supply, so once the power side is ruled out, look at belt friction, lubrication
+            and airflow under the deck before blaming the outlet.
           </p>`,
     },
     {
@@ -477,7 +475,7 @@ export default {
     },
     {
       q: 'Should a walking pad be on a surge protector?',
-      a: `None of the five walking pad documents we read addresses surge protectors, so your manual decides. If it allows one, use a single-outlet surge protector plugged into the wall with only the pad on it, not a multi-socket strip. Unplugging the pad after each session, which all five makers ask for in some form, protects it for free.`,
+      a: `None of the five walking pad documents we read addresses surge protectors, so your manual decides. If it allows one, use a single-outlet surge protector plugged into the wall with only the pad on it, not a multi-socket strip. Unplugging the pad after each session, which four of the five makers ask for in some form, protects it for free.`,
     },
     {
       q: 'Can I run a walking pad from a UPS or power station?',
@@ -502,7 +500,7 @@ export default {
     },
     {
       title: 'Taking silence in the manual as permission',
-      body: 'UREVO, WELLFIT and WalkingPad documents we read do not mention extension cords, but all ask for a grounded outlet or one that matches the rating label. A warranty claim is judged against those words. Plug in the way the manual describes.',
+      body: 'UREVO, WELLFIT and WalkingPad documents we read do not mention extension cords, but all ask for a grounded outlet, an outlet matching the rating label or the right voltage. A warranty claim is judged against those words. Plug in the way the manual describes.',
     },
   ],
   relatedHeading: 'Related Power and Walking Pad Guides',
@@ -542,8 +540,8 @@ export default {
     `<strong class="text-white">Plug a walking pad straight into a grounded wall socket.</strong>
             Of the five makers whose documents we read, the two that address extension cords push you
             to the wall: Sunny says plug directly into the socket, and Ascend says avoid cords and use a
-            heavy-duty one only if necessary. The other three never permit a cord, and all five ask for
-            a grounded outlet or one that matches the rating label.`,
+            heavy-duty one only if necessary. The other three never permit a cord, and all five set
+            outlet or voltage conditions of their own.`,
     `A pad draws far less than a full treadmill, around 3.65 amps for Sunny's TreadPad 100, so
             the real danger is the desk power strip, not the pad alone. If a cord is unavoidable, use
             one short, heavy-duty, three-prong cord with nothing else on it, keep it out of the walking
