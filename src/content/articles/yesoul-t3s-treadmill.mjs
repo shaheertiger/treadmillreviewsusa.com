@@ -101,7 +101,7 @@ export default {
             manual (file &ldquo;T3S_V2_250922&rdquo;, linked from the product page as &ldquo;T3S MANUAL&rdquo;). We
             checked both on 28 December 2026, and the two tables agree line for line. Where the product page&rsquo;s
             marketing copy gives a different figure, we show it separately in the next section rather than mix the two.
-          </p>
+           The cheaper plain T3S ($449.99, sold out on 28 December 2026) has the same 45.3-inch belt but no incline or screen; our <a href="/yesoul-t3s-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S review</a> sets out its specs, error codes and where Yesoul's figures conflict.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">Yesoul T3S (spec table and manual)</th></tr></thead>
             <tbody>
@@ -128,7 +128,7 @@ export default {
           </table></div>
           <p>
             Three numbers matter most. <strong>The 45.3-inch belt length</strong> is short for running: it is the same
-            length as the T3S Plus belt, and Yesoul&rsquo;s T5 series moves to a 60-inch deck for exactly that reason.
+            length as the T3S Plus belt, and Yesoul&rsquo;s T5 series moves to a <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch deck</a> for exactly that reason.
             <strong>The 8.7 mph ceiling</strong> is fine for brisk walking and jogging but low for interval sprints.
             <strong>The 74.8-inch (about 6 ft 3 in) height limit</strong> is Yesoul&rsquo;s own figure for who the
             machine is designed for; taller walkers should look at our list of
@@ -168,7 +168,7 @@ export default {
           <p>
             <strong>The same problem runs across the T3S family.</strong> Yesoul&rsquo;s T3S Pro page on 28 December 2026
             headlines a &ldquo;3.0HP&rdquo; motor, calls it a &ldquo;3.5HP motor&rdquo; in the body and a &ldquo;3.0 HP
-            brushless motor&rdquo; in its FAQ, and describes an &ldquo;18-inch wide running deck&rdquo; while an image
+            <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a>&rdquo; in its FAQ, and describes an &ldquo;18-inch wide running deck&rdquo; while an image
             on the same page labels the belt 39.5 by 15.5 inches. Our
             <a href="/how-much-does-a-yesoul-treadmill-cost/" class="text-[#0F62FE] font-medium">Yesoul treadmill cost guide</a>
             flagged the same motor and belt conflicts on 27 December. If you are offered a T3S secondhand or by a
@@ -210,7 +210,7 @@ export default {
           </table></div>
           <p>
             <strong>T3S vs T3S Pro: the $150 buys incline.</strong> The Pro&rsquo;s FAQ describes the same speed range
-            and adds a 0 to 10% automatic incline. For anyone who mainly walks, that is the most useful upgrade in the
+            and adds a 0 to 10% <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>automatic incline</a>. For anyone who mainly walks, that is the most useful upgrade in the
             family, because incline raises the effort of a walk without making you go faster. The Pro is also the only
             one of the three with a firm restock date. Note that the Pro page&rsquo;s belt figures were inconsistent on
             28 December (an image labelled 39.5 by 15.5 inches against &ldquo;18-inch wide&rdquo; copy); our T3S Plus
@@ -248,7 +248,7 @@ export default {
           <p>
             There are no built-in programs in the manual: the only mode described is manual mode, where you set the
             speed yourself. For guided workouts you pair a phone or tablet over Bluetooth. The manual says the T3S
-            connects to the YESOUL Fitness app and &ldquo;can also be connected with Kinomap and Zwift&rdquo;, that only
+            connects to the YESOUL Fitness app and &ldquo;can also be connected with <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium" data-autolink>Kinomap</a> and Zwift&rdquo;, that only
             one phone can be connected at a time, and that Bluetooth disconnects when the treadmill is switched off. A
             steady Bluetooth icon on the console means connected; a blinking one means not connected.
           </p>
@@ -262,7 +262,7 @@ export default {
           <p>
             <strong>The tablet holder</strong> takes tablets up to 10.1 inches wide, per the spec table. That rules out
             the larger 11 to 13-inch tablets; a phone or a standard 10-inch tablet will fit. Unlike the T3S Plus, there
-            are no speakers, so plan on headphones or a Bluetooth speaker.
+            are no speakers, so plan on <a href="/best-headphones-for-treadmill-running/" class="text-[#0F62FE] font-medium" data-autolink>headphones</a> or a Bluetooth speaker.
           </p>`,
     },
     {
@@ -432,7 +432,7 @@ export default {
           <p>
             What can be judged from documents is the paperwork, and that is mixed. In Yesoul&rsquo;s favour: the T3S
             has a full English manual with a spec table, a 12-step assembly guide, a lubrication schedule and a fault table
-            of 12 error codes plus a safety-key warning, more than many budget treadmills publish. Against it: the product page contradicts its own spec
+            of 12 error codes plus a safety-key warning, more than many <a href="/best-budget-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>budget treadmills</a> publish. Against it: the product page contradicts its own spec
             table on the motor and belt, there is no published continuous motor rating, the warranty is one year and
             limited to direct purchases, and the manual caps continuous use at one hour.
           </p>`,

@@ -89,7 +89,7 @@ export default {
             listing before you order, and if it has climbed past $150, the
             <a href="/best-treadmills-under-200/" class="text-[#0F62FE] font-medium">best treadmills under $200</a>
             page covers the next step up.
-          </p>`,
+           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>`,
     },
     {
       id: 'picks',
@@ -124,7 +124,7 @@ export default {
           <h3>What you get</h3>
           <p>
             <strong>A handle, more often than not.</strong> Five of the seven picks have one: the two
-            Goplus 2-in-1 pads, the Cardirun, the YPOO (side grips) and the UREVO Strol 2E Pro, which UREVO calls a
+            Goplus 2-in-1 pads, the Cardirun, the <a href="/ypoo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>YPOO</a> (side grips) and the UREVO Strol 2E Pro, which UREVO calls a
             safety handle. The handle is what lets these pads go past 4 mph: the Goplus 340 LBS lists running to
             7.6 mph, the Cardirun and YPOO to 6.2 mph, and the SuperFit to 12 km/h (about 7.5 mph) with the handle
             raised. Folded down, the same pads drop back to a desk-walking range, usually 0.6 to 3.8 mph, or as low
@@ -135,7 +135,7 @@ export default {
             the Cardirun 10% and the YPOO 15%, described as three levels. None is powered: on every pad here the
             slope is set before you step on, usually by flipping feet or a stand under the front. A powered incline
             that changes mid-walk starts at about $200 in our
-            best cheap walking pads with incline
+            <a href="/best-cheap-walking-pads-with-incline/" class="text-[#0F62FE] font-medium" data-autolink>best cheap walking pads with incline</a>
             list.
           </p>
           <p>
@@ -153,7 +153,7 @@ export default {
           </p>
           <h3>What you give up</h3>
           <p>
-            <strong>Belt length.</strong> Most belts here are 35 to 37 inches long. Only the Goplus SuperFit
+            <strong>Belt length.</strong> Most belts here are 35 to 37 inches long. Only the <a href="/goplus-2-in-1-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Goplus SuperFit</a>
             states 40 inches outright, and the THERUN’s title claims 40 by 16 inches while its bullets say 35.5 by
             15.5. A 35 to 37-inch belt is fine for slow desk walking but short for a long, brisk stride, which is
             why taller walkers should read our
@@ -326,7 +326,7 @@ export default {
       html: `          <p>
             We have not tested these pads hands-on. On 28 December 2026 we ran fifteen Amazon searches through
             Amazon’s product API, for walking pads in general, for incline and handle pads, for 300 lb pads and for
-            ten named brands (UREVO, DeerRun, Goplus, Sunny Health &amp; Fitness, MERACH, Redliro, WalkingPad,
+            ten named brands (UREVO, DeerRun, Goplus, Sunny Health &amp; Fitness, MERACH, <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a>, WalkingPad,
             Cardirun, FlexiSpot and Superun). That returned about 150 results, many of them the same pad appearing in several searches. We kept the ones priced at $150 or
             less that day, read the full title and bullet points of 17 of them, and picked seven.
           </p>

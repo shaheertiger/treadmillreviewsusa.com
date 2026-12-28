@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-27',
-  modified: '2026-12-27',
+  modified: '2026-12-28',
   h1: ['LiveStrong LS15.0T', 'Treadmill: Specs, Manual and Motor Cut-Outs'],
   standfirst:
     'The LS15.0T was the top folding treadmill of the 2012 LiveStrong range built by Johnson Health Tech: the only one with a touchscreen console, a 350 lb user limit and, when new, five years on parts and two on labour. It is no longer sold. Here is what Johnson’s own LS15.0T manuals confirm, what they leave out, and what the service manual says to check when the motor cuts out.',
@@ -163,7 +163,7 @@ export default {
             its own: it shares the 2012 manual with the LS10.0T and LS13.0T, and the LS15.0T pages there cover the
             console, the programs and the warranty, not the mechanics. The table lists every figure we could find in
             Johnson&rsquo;s own documents, with the source for each line.
-          </p>
+           The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">LS15.0T</th><th class="${th}">Source</th></tr></thead>
             <tbody>

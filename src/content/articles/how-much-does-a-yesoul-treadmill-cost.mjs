@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-27',
-  modified: '2026-12-27',
+  modified: '2026-12-28',
   h1: ['How Much Does a', 'Yesoul Treadmill Cost?'],
   standfirst:
     'A Yesoul treadmill costs from $449.99 for the T3S to $1,799.99 for the T5 Ultra on Yesoul’s US store on 27 December 2026. The T5 series runs $1,399.99 (Plus), $1,599.99 (Max) and $1,799.99 (Ultra); the T3S Plus is $799.99 there and on Amazon. No subscription is required. Here is every model’s price, what each step up buys, and what delivery, the chest strap and a return add.',
@@ -97,7 +97,7 @@ export default {
             price on its own product page, the Amazon price where Amazon sells it, and the main specifications from
             Yesoul&rsquo;s product pages. &ldquo;Not listed&rdquo; means our Amazon searches for that model returned no
             listing for the treadmill itself.
-          </p>
+           The cheaper plain T3S ($449.99, sold out on 28 December 2026) has the same 45.3-inch belt but no incline or screen; our <a href="/yesoul-t3s-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S review</a> sets out its specs, error codes and where Yesoul's figures conflict.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
             <thead>
               <tr>

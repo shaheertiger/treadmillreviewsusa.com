@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-27',
-  modified: '2026-12-27',
+  modified: '2026-12-28',
   socialProof: '1.1k',
   h1: ['Walking Pad', 'Burning Smell?'],
   standfirst:
@@ -68,12 +68,7 @@ export default {
     {
       id: 'name-the-smell',
       heading: 'Name the Smell: What Each One Usually Means on a Walking Pad',
-      html: `          <p>
-            People describe several different smells as &ldquo;burning&rdquo;. On a walking pad they come from a
-            small number of places: the belt and deck, the short drive belt and motor under the front cover, the
-            controller board under the same cover, the cord and plug, and whatever is underneath the pad. Naming the
-            smell narrows it down before you pick up a hex key.
-           For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
+      html: `          
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">What you smell</th><th class="${th}">Most likely source</th><th class="${th}">What to do</th></tr></thead>
             <tbody>

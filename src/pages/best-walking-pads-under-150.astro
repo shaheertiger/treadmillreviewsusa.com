@@ -67,9 +67,9 @@ const PRODUCTS = [
     brand: "UREVO",
     category: "Best Known Brand Under $150",
     badge: "Best Known Brand",
-    amazonUrl: "https://www.amazon.com/s?k=UREVO%20Strol%202E%20Pro%206%25%20Incline+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0HV4KBPSP?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41wi+7Wnm1L._SL500_.jpg","width":400,"height":500},
     reviewUrl: null,
     priceRange: "About $150 (Amazon, 28 Dec 2026)",
     priceBounds: {"low":150,"high":150},
@@ -148,9 +148,9 @@ const PRODUCTS = [
     brand: "FLIMDER",
     category: "Lightest Walking Pad Under $150",
     badge: "Lightest",
-    amazonUrl: "https://www.amazon.com/s?k=FLIMDER%20Walking%20Pad%20(Blue)+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H1V6JNCC?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41FdfEILuZL._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $130 (Amazon, 28 Dec 2026)",
     priceBounds: {"low":130,"high":130},
@@ -175,9 +175,9 @@ const PRODUCTS = [
     brand: "THERUN",
     category: "Cheapest Sensible Walking Pad Under $150",
     badge: "Best Value",
-    amazonUrl: "https://www.amazon.com/s?k=THERUN%206%25%20Incline%20Walking%20Pad+Treadmill&tag=sktiger-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H93V7DY5?tag=sktiger-20&linkCode=ll1",
     amazonLabel: "Check Price on Amazon",
-    image: null,
+    image: {"url":"https://m.media-amazon.com/images/I/41tJyKRnK6L._SL500_.jpg","width":500,"height":500},
     reviewUrl: null,
     priceRange: "About $116 (Amazon, 28 Dec 2026)",
     priceBounds: {"low":116,"high":116},
@@ -367,9 +367,9 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <div class="ed-hero-collage">
           <a href="#goplus-2-in-1-340-lbs"><img src="https://m.media-amazon.com/images/I/41B5iD96NbL._SL500_.jpg" alt="Goplus 2 in 1 Folding Treadmill 340 LBS" width="500" height="500" decoding="async" /></a>
           <a href="#cardirun-10-incline-handle"><img src="https://m.media-amazon.com/images/I/41jiC3XB86L._SL500_.jpg" alt="Cardirun Walking Pad With 10% Incline &amp; Handle Bar" width="500" height="500" decoding="async" /></a>
-          <a href="#ypoo-15-incline-handle"><img src="https://m.media-amazon.com/images/I/41Y1ss++ezL._SL500_.jpg" alt="YPOO 15% Incline Walking Pad with Handle Bar" width="500" height="500" decoding="async" /></a>
+          <a href="#urevo-strol-2e-pro-6"><img src="https://m.media-amazon.com/images/I/41wi+7Wnm1L._SL500_.jpg" alt="UREVO Strol 2E Pro 6% Incline" width="400" height="500" decoding="async" /></a>
         </div>
-        <figcaption>Goplus 2 in 1 Folding Treadmill 340 LBS · Cardirun Walking Pad With 10% Incline &amp; Handle Bar · YPOO 15% Incline Walking Pad with Handle Bar</figcaption>
+        <figcaption>Goplus 2 in 1 Folding Treadmill 340 LBS · Cardirun Walking Pad With 10% Incline &amp; Handle Bar · UREVO Strol 2E Pro 6% Incline</figcaption>
       </figure>
 
       <div class="ed-body prose prose-lg">
@@ -484,7 +484,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             Prices move daily on Amazon, and several of these pads were cheaper or dearer a few weeks ago: the
             Goplus 340 LBS was $96.89 on 1 December and $119.99 on 28 December. Check the live price on the
             listing before you order, and if it has climbed past $150, the <a href="/best-treadmills-under-200/" class="text-[#0F62FE] font-medium">best treadmills under $200</a> page covers the next step up.
-          </p>
+           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
         </div>
 
         <div id="picks" class="scroll-mt-24">
@@ -574,7 +574,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <h3>What you get</h3>
           <p>
             <strong>A handle, more often than not.</strong> Five of the seven picks have one: the two
-            Goplus 2-in-1 pads, the Cardirun, the YPOO (side grips) and the UREVO Strol 2E Pro, which UREVO calls a
+            Goplus 2-in-1 pads, the Cardirun, the <a href="/ypoo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>YPOO</a> (side grips) and the UREVO Strol 2E Pro, which UREVO calls a
             safety handle. The handle is what lets these pads go past 4 mph: the Goplus 340 LBS lists running to
             7.6 mph, the Cardirun and YPOO to 6.2 mph, and the SuperFit to 12 km/h (about 7.5 mph) with the handle
             raised. Folded down, the same pads drop back to a desk-walking range, usually 0.6 to 3.8 mph, or as low
@@ -584,9 +584,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <strong>A manual incline.</strong> Five of the seven list one. The FLIMDER, THERUN and UREVO give 6%,
             the Cardirun 10% and the YPOO 15%, described as three levels. None is powered: on every pad here the
             slope is set before you step on, usually by flipping feet or a stand under the front. A powered incline
-            that changes mid-walk starts at about $200 in our
-            best cheap walking pads with incline
-            list.
+            that changes mid-walk starts at about $200 in our <a href="/best-cheap-walking-pads-with-incline/" class="text-[#0F62FE] font-medium" data-autolink>best cheap walking pads with incline</a> list.
           </p>
           <p>
             <strong>A higher weight rating.</strong> The stated limits here run from 265 lb on the THERUN to 340 lb
@@ -603,8 +601,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
           <h3>What you give up</h3>
           <p>
-            <strong>Belt length.</strong> Most belts here are 35 to 37 inches long. Only the Goplus SuperFit
-            states 40 inches outright, and the THERUN’s title claims 40 by 16 inches while its bullets say 35.5 by
+            <strong>Belt length.</strong> Most belts here are 35 to 37 inches long. Only the <a href="/goplus-2-in-1-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Goplus SuperFit</a> states 40 inches outright, and the THERUN’s title claims 40 by 16 inches while its bullets say 35.5 by
             15.5. A 35 to 37-inch belt is fine for slow desk walking but short for a long, brisk stride, which is
             why taller walkers should read our <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium">treadmill belt size guide</a> before buying any pad at this price.
           </p>
@@ -769,7 +766,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
 <p>
             We have not tested these pads hands-on. On 28 December 2026 we ran fifteen Amazon searches through
             Amazon’s product API, for walking pads in general, for incline and handle pads, for 300 lb pads and for
-            ten named brands (UREVO, DeerRun, Goplus, Sunny Health &amp; Fitness, MERACH, Redliro, WalkingPad,
+            ten named brands (UREVO, DeerRun, Goplus, Sunny Health &amp; Fitness, MERACH, <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a>, WalkingPad,
             Cardirun, FlexiSpot and Superun). That returned about 150 results, many of them the same pad appearing in several searches. We kept the ones priced at $150 or
             less that day, read the full title and bullet points of 17 of them, and picked seven.
           </p>

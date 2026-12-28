@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-11-21',
-  modified: '2026-12-13',
+  modified: '2026-12-28',
   h1: ['Best Budget Treadmills', 'for Running'],
   standfirst:
     'The best low-cost treadmill for running is the Horizon T101 Connect: a 20 by 55-inch running area, 10 mph and a lifetime motor warranty for about $777 on Amazon. Under $800 there are only a handful of machines you can genuinely run on; here are six, and why most cheap treadmills are walking machines.',
@@ -93,7 +93,7 @@ export default {
             figures printed in the listing’s title and bullet points or on the maker’s own product page,
             checked on 21 November 2026. Where the two disagree, or where a figure appears only on a
             third-party site, we have left it off the card and said so in the description.
-          </p>
+           The cheaper plain T3S ($449.99, sold out on 28 December 2026) has the same 45.3-inch belt but no incline or screen; our <a href="/yesoul-t3s-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S review</a> sets out its specs, error codes and where Yesoul's figures conflict.</p>
           <p>
             Two of the six come from brands with long histories in home treadmills (Horizon and NordicTrack),
             one from Sunny Health &amp; Fitness, which sells widely in the US and runs its own store, and three

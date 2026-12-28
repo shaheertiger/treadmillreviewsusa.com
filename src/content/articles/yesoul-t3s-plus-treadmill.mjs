@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-07',
-  modified: '2026-12-27',
+  modified: '2026-12-28',
   socialProof: '1.3k',
   h1: ['Yesoul T3S Plus', 'Treadmill Review'],
   standfirst:
@@ -94,7 +94,7 @@ export default {
     {
       id: 'specifications',
       heading: 'Yesoul T3S Plus Specifications',
-      html: `          <p>From the specification table on Yesoul&rsquo;s US product page, checked 7 December 2026, unless marked. If you are weighing it against Costco's big-screen LifeSmart, our <a href="/lifesmart-tm6500-vs-yesoul-t5-plus/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs LifeSmart TM6500 comparison</a> sets 30% incline against 14 mph and -3% decline. If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus. If you also want downhill work, our <a href="/yesoul-t5-ultra-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Ultra treadmill</a> review covers the only T5 with a −3% decline and a built-in fan, $200 more than the T5 Max. Yesoul's own store lists every model from $449.99 to $1,799.99, and our guide to <a href="/how-much-does-a-yesoul-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Yesoul treadmill costs</a> prices each one with the chest strap, delivery and return fees.</p>
+      html: `          <p>From the specification table on Yesoul&rsquo;s US product page, checked 7 December 2026, unless marked. If you are weighing it against Costco's big-screen LifeSmart, our <a href="/lifesmart-tm6500-vs-yesoul-t5-plus/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs LifeSmart TM6500 comparison</a> sets 30% incline against 14 mph and -3% decline. If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus. If you also want downhill work, our <a href="/yesoul-t5-ultra-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Ultra treadmill</a> review covers the only T5 with a −3% decline and a built-in fan, $200 more than the T5 Max. Yesoul's own store lists every model from $449.99 to $1,799.99, and our guide to <a href="/how-much-does-a-yesoul-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Yesoul treadmill costs</a> prices each one with the chest strap, delivery and return fees. The cheaper plain T3S ($449.99, sold out on 28 December 2026) has the same 45.3-inch belt but no incline or screen; our <a href="/yesoul-t3s-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S review</a> sets out its specs, error codes and where Yesoul's figures conflict.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Specification</th><th class="${th}">Yesoul T3S Plus</th></tr></thead>
             <tbody>

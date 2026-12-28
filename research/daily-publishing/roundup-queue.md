@@ -145,7 +145,7 @@ Format: `slug` — Title — hub → group — Amazon search to start from
 
 ### Added 2026-12-26 (refill at 9 open: treadmill/pad roundups still win on DuckDuckGo (1.89x) and Bing (2x); slugs carry "treadmill" or "walking-pad" so perf-report types them; each checked unused today against src/content/articles and src/pages (near-duplicates of existing pages dropped: handle+incline pads, tall runners, screens, long warranty, incline under $1,000, manual incline, fans); writer must find 5+ real Amazon/maker listings or stop)
 
-- [ ] `best-walking-pads-under-150` — Best Walking Pads Under $150 (2026): Cheapest Pads Worth Buying — /best/ → walking pad group — parent /best-cheap-walking-pads/
+- [x] `best-walking-pads-under-150` — Best Walking Pads Under $150 (2026): Cheapest Pads Worth Buying — /best/ → walking pad group — parent /best-cheap-walking-pads/
 - [ ] `best-incline-walking-pads-under-300` — Best Incline Walking Pads Under $300 (2026) — /best/ → walking pad group — parent /best-walking-pads-with-incline/ (FROZEN, link only)
 - [ ] `best-folding-treadmills-under-500` — Best Folding Treadmills Under $500 (2026) — /best/ → folding group — parent /best-treadmills-under-500/
 - [x] `best-commercial-walking-pads` — Best Commercial-Grade Walking Pads (2026): Office and Heavy Use — /best/ → walking pad group — parent /best-walking-pads/

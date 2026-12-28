@@ -543,7 +543,7 @@ export default {
             horizontal distance, and points out that a 10-degree angle is far steeper than a 10%
             grade. And the incline you enter lives in the app, not the pod: if you later sync the pod's
             memory, Stryd says the incline adjustments will not appear. For structured sessions, the
-            Stryd phone app has a Treadmill Workouts folder that tells you the speed and incline to set
+            Stryd phone app has a <a href="/treadmill-workouts/" class="text-[#0F62FE] font-medium" data-autolink>Treadmill Workouts</a> folder that tells you the speed and incline to set
             for each segment, gives a 15-second countdown between segments, and needs a Critical Power
             figure on your account before it will run.
           </p>

@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Horizon Treadmill Black Friday Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-11-23',
-  modified: '2026-11-30',
+  modified: '2026-12-28',
   socialProof: '1.1k',
   h1: ['Horizon Treadmill', 'Black Friday Deals 2026'],
   standfirst:
@@ -78,7 +78,7 @@ export default {
             Friday code and the price with that code, all read from Horizon’s US store and deals page on
             23 November 2026, alongside the Amazon price on the same day where Amazon sells the model. The
             saving column is ours, worked out from Horizon’s everyday price and the code price.
-          </p>
+           The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
               <tr>

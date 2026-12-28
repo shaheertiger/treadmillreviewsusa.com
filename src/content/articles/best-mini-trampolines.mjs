@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-16',
-  modified: '2026-12-17',
+  modified: '2026-12-28',
   socialProof: '1.1k',
   h1: ['Best Mini Trampolines', 'for Adult Exercise, 36 to 48 Inches'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             all-rounder, the best without a bar, the biggest frame, the lowest price, the highest stated rating,
             the best oval and the best spring model. Every price is the one Amazon showed on Wednesday
             16 December 2026.
-          </p>
+           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

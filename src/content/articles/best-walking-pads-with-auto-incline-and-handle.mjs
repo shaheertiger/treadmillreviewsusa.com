@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-20',
-  modified: '2026-12-20',
+  modified: '2026-12-28',
   socialProof: '1.1k',
   h1: ['Best Walking Pads With', 'Auto Incline and Handle'],
   standfirst:
@@ -61,10 +61,7 @@ export default {
       id: 'quick-picks',
       heading: 'Our Picks at a Glance',
       navLabel: 'Picks at a glance',
-      html: `          <p>
-            Six pads, each the best answer to a different question. Every one states a powered incline and a handle
-            in its Amazon listing; every price is the one Amazon showed on Sunday 20 December 2026.
-          </p>
+      html: `          
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

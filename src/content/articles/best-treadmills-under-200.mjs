@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 23, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-11-06',
-  modified: '2026-12-23',
+  modified: '2026-12-28',
   socialProof: '1.9k',
   h1: ['Best Treadmills', 'Under $200'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             Three of the five are <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a> machines. That reflects what is available from an established
             brand at this price, not a preference: below $200, most other listings come from sellers
             with no track record, and their figures are harder to trust. If one of them shows an error code, our <a href="/urevo-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">UREVO walking pad troubleshooting</a> guide lists what each means and UREVO's own fix.
-           Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price.</p>`,
+           Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price. If your budget stops at $150, our guide to the <a href="/best-walking-pads-under-150/" class="text-[#0F62FE] font-medium">best walking pads under $150</a> compares seven pads from $115.99 to $149.99 on 28 December 2026, from a 340 lb Goplus with a fold-up handle to a 15% incline YPOO.</p>`,
     },
     {
       id: 'what-200-buys',

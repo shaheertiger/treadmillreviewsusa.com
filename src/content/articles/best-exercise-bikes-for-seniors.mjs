@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Exercise Bikes for Seniors',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-28',
   socialProof: '1.6k',
   h1: ['Best Exercise Bikes', 'for Seniors'],
   standfirst:
@@ -72,7 +72,7 @@ export default {
             who the bike suits. For an older rider, read three things first: how you get on, what the
             seat supports, and the weight rating. A bike that is awkward to mount will not be used,
             however good its console.
-          </p>
+           If you want the simplest console and no app at all, our guide to the <a href="/best-treadmills-for-seniors-without-subscription/" class="text-[#0F62FE] font-medium">best treadmill for seniors without subscription</a> compares six machines by start speed, step-up height, rails and warranty.</p>
           <p>
             The first two are the safest recommendations for most people. The others exist because a
             preference for sitting upright, a bigger budget, a smaller one, a small room or a wish to

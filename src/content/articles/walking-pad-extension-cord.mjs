@@ -39,8 +39,8 @@ export default {
             <strong>Plug a walking pad straight into a grounded wall outlet, not into an extension
             cord or a power strip.</strong> None of the five makers' documents we read gives
             permission to use an ordinary extension cord. Sunny Health &amp; Fitness tells TreadPad 100
-            owners to "Insert the power plug directly into the socket", and Ascend's Wooden Walking
-            Pad manual says "Avoid using extension cords" and, only "If necessary, use a heavy-duty
+            owners to "Insert the power plug directly into the socket", and Ascend's <a href="/wooden-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>Wooden Walking
+            Pad</a> manual says "Avoid using extension cords" and, only "If necessary, use a heavy-duty
             cord."
           </p>
           <ul>
@@ -69,13 +69,7 @@ export default {
     {
       id: 'what-makers-say',
       heading: 'What 5 Walking Pad Makers Say About Extension Cords',
-      html: `          <p>
-            We read the manuals and support pages we could actually open on 28 Dec 2026, from the
-            makers themselves or from manuals they publish with their listings. The table records
-            what each one says about extension cords and the related rules, word for word where
-            the wording matters. Where a maker's document is silent, we say so rather than
-            guessing what the maker would say.
-          </p>
+      html: `          
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>
@@ -101,11 +95,11 @@ export default {
             supply matching the rated voltage, and
             none says a power strip, a multi-outlet adapter or a thin household cord is acceptable.
             Silence is not permission. A maker that tells you to use an outlet that "meet[s] the
-            requirements on the rating label and in the user manual", as UREVO does, is telling you
+            requirements on the rating label and in the user manual", as <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a> does, is telling you
             to read your own model's manual, and a warranty claim will be judged against that.
           </p>
           <p>
-            <strong>Brands we could not verify.</strong> We also looked for DeerRun and Goplus
+            <strong>Brands we could not verify.</strong> We also looked for <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>DeerRun</a> and Goplus
             walking pad manuals and could not open a copy from the maker or a maker-published
             listing on 28 Dec 2026, so they are not in the table. If you own one, the power section
             of the printed manual is the rule that applies. Sperax is a different case: before
@@ -168,7 +162,7 @@ export default {
       id: 'amps',
       heading: 'How Many Amps Does a Walking Pad Draw?',
       html: `          <p>
-            Most walking pad listings quote motor horsepower, not amps or watts, and horsepower on a
+            Most walking pad listings quote <a href="/treadmill-horsepower-guide/" class="text-[#0F62FE] font-medium" data-autolink>motor horsepower</a>, not amps or watts, and horsepower on a
             listing is not a figure you can turn into a cord rating. The figure you need is the one
             on the rating label near the power inlet or switch, or in the manual's electrical
             section. Of the walking pad manuals we read, Sunny's was the only one that printed an
@@ -199,7 +193,7 @@ export default {
           </p>
           <p>
             So a walking pad really is a lighter load than a full treadmill: in Sunny's range, the
-            pad asks for about a quarter of what the incline treadmill does. That is why a walking
+            pad asks for about a quarter of what the <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>incline treadmill</a> does. That is why a walking
             pad rarely trips a breaker on its own. It is also why people assume any cord will do,
             and that is where the second half of the arithmetic comes in.
           </p>
@@ -322,7 +316,7 @@ export default {
           <p>
             <strong>The simpler protection.</strong> Four of the five makers tell you to unplug
             the pad when it is not in use, in one wording or another (Ascend is the fourth): UREVO says switch off and unplug
-            after use, WELLFIT says unplug when not in use and during power outages, Sunny says
+            after use, <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> says unplug when not in use and during power outages, Sunny says
             "Unplug from outlet when not in use." An unplugged pad cannot be hit by a surge, and it
             cannot be started by a child or a pet. If reaching the wall socket daily is awkward, that
             is an argument for a socket closer to the desk, not for leaving the pad on a strip.

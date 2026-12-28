@@ -123,7 +123,7 @@ export default {
             <li><strong>Pads with a handle or rails for jogging:</strong> Z1R $399 ($349 on Amazon), R2 $599, MX3 $599,
             Z3 Hybrid+ $699, R3 Hybrid+ $799, Z3 Hybrid $799.</li>
             <li><strong>Running treadmills (X series and others):</strong> X21 $799, Elite Pro $799, X214 and X25 $899,
-            MX10 $899, X218 and X25+ $1,299; the G5i incline treadmill is $1,699.</li>
+            MX10 $899, X218 and X25+ $1,299; the G5i <a href="/best-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>incline treadmill</a> is $1,699.</li>
             <li><strong>Against Cyber Monday:</strong> Amazon prices were $20 to $180 higher than on 30 November 2026, so
             the holiday “sale” is not the low point of the year for most models.</li>
           </ul>
@@ -143,7 +143,7 @@ export default {
             “compare at” price in brackets, before tax and before any code. Amazon prices are what Amazon’s product API
             returned the same day for the WalkingPad-branded listing. Key specifications come from the Amazon listing where
             there is one, otherwise from WalkingPad’s product page.
-          </p>
+           On 28 December 2026 the Z1 was $299 and the C2 $399 on both Amazon and WalkingPad's own store; our guide to <a href="/how-much-does-a-walkingpad-cost/" class="text-[#0F62FE] font-medium">how much a WalkingPad costs</a> lists every model's price against <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium" data-autolink>Cyber Monday</a>, plus shipping, return-label and warranty costs.</p>
           ${table(760, ['Model', 'WalkingPad.com (compare at)', 'Amazon', 'Key specs', 'Our page'], [
             ['W1 Plus Stride Station', '$129 ($199)', 'Not found', '0.6–4 mph, manual incline, 265 lb, 38 lb', '—'],
             ['Massage Step (5% incline)', '$229 ($399)', 'Not found', '0.6–4 mph, 5% manual incline, flips over to a foot massager, 265 lb', '—'],
@@ -281,7 +281,7 @@ export default {
             A pop-up on the store also offered “EXTRA 10% OFF on eligible orders of $200 or more” in exchange for an email
             address. WalkingPad’s FAQ says discounts on WalkingPad.com “cannot be used simultaneously”, so do not count on a
             code stacking with a sale price; check the order summary before you pay. The FAQ also says price matching against
-            Amazon, Costco or DICK’S “may be available” if the request meets its current policy and the other price is for the
+            Amazon, Costco or <a href="/dicks-sporting-goods-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>DICK’S</a> “may be available” if the request meets its current policy and the other price is for the
             same model, configuration and sales channel, and that matching against an expired promotion is not guaranteed.
           </p>
           <p>
@@ -360,7 +360,7 @@ export default {
           </p>
           <p>
             Running costs beyond that are small: no subscription is required, and WalkingPad’s FAQ says the KS Fit app is
-            free, though third-party apps such as Kinomap may charge their own membership. Electricity for a brushless walking
+            free, though third-party apps such as <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium" data-autolink>Kinomap</a> may charge their own membership. Electricity for a brushless walking
             pad and an occasional bottle of silicone lubricant are the other ongoing costs; the generic figures are in our
             walking pad cost guide linked above.
           </p>`,
@@ -373,7 +373,7 @@ export default {
             WalkingPad’s store offers three ways to soften the price, each with conditions worth reading.
           </p>
           <ul>
-            <li><strong>HSA or FSA funds through Truemed.</strong> WalkingPad’s HSA/FSA page says you may be able to pay with
+            <li><strong>HSA or FSA funds through Truemed.</strong> WalkingPad’s <a href="/are-treadmills-hsa-fsa-eligible/" class="text-[#0F62FE] font-medium" data-autolink>HSA/FSA</a> page says you may be able to pay with
             pre-tax money if the pad is medically necessary to treat, manage or prevent a specific condition. You complete a
             health survey at checkout, a licensed provider decides whether to issue a Letter of Medical Necessity, and having
             an HSA or FSA account “does not automatically make your purchase eligible”. The page claims buyers “qualify to save
@@ -415,7 +415,7 @@ export default {
             stated 11.5 mph, 55.1 by 20-inch running area and 300 lb rating for $500 less. It is new (listed 20 October
             2026), so there is little owner record yet. The X25 at $899 is the proven alternative with 10 mph and 300 lb.</li>
             <li><strong>Incline:</strong> the G5i at $1,699 is the only WalkingPad with powered incline that we found on sale;
-            its 18% maximum is steep. WalkingPad’s FAQ also names an H1 Plus with nine levels of automatic incline, but it was
+            its 18% maximum is steep. WalkingPad’s FAQ also names an H1 Plus with nine levels of <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>automatic incline</a>, but it was
             not in the store catalogue on 28 December.</li>
           </ul>
           <p>

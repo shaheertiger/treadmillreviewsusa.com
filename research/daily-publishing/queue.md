@@ -162,7 +162,7 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 - [ ] `how-much-does-a-star-trac-treadmill-cost` — How Much Does a Star Trac Treadmill Cost? New and Used Prices — /cost/ — parent /star-trac-treadmills/
 - [ ] `how-much-does-a-weslo-treadmill-cost` — How Much Does a Weslo Treadmill Cost? Cadence Prices Checked — /cost/ — parent /weslo-treadmill-troubleshooting/
 - [ ] `how-much-does-a-sperax-walking-pad-cost` — How Much Does a Sperax Walking Pad Cost? Every Model Priced — /cost/ — parent /sperax-walking-pad-recall/; Amazon prices dated
-- [ ] `how-much-does-a-walkingpad-cost` — How Much Does a WalkingPad Cost? Z1, C2, A1 Pro and R2 Prices — /cost/ — parent /kingsmith-walkingpad/
+- [x] `how-much-does-a-walkingpad-cost` — How Much Does a WalkingPad Cost? Z1, C2, A1 Pro and R2 Prices — /cost/ — parent /kingsmith-walkingpad/
 
 ### Added 2026-12-27 (refill at 15 open: fix pages and cost pages win on Bing (NordicTrack troubleshooting rising 0 → 5, /how-much-does-a-treadmill-cost/ 7 Bing visitors/7d); every slug checked unused today against src/content/articles, src/pages and this file (goplus-walking-pad-troubleshooting dropped: /goplus-treadmill-troubleshooting/ exists); error-code pages ONLY with codes printed in fetched manuals, else stop)
 

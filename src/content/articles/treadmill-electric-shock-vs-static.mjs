@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Safety',
   updated: 'December 2026',
-  updatedLong: 'December 11, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-07',
-  modified: '2026-12-11',
+  modified: '2026-12-28',
   socialProof: '1.1k',
   h1: ['Treadmill Electric Shock', 'or Just Static?'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             differently once you look at when they happen, how long they last and what else is going on
             around the machine. Use this table as a checklist. A single "fault" answer is enough to stop
             using the treadmill until it has been checked.
-          </p>
+           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
               <tr>

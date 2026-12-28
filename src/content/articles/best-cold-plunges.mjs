@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Cold Plunges',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-28',
   socialProof: '1.3k',
   h1: ['Best Cold Plunges', 'and How to Use One Safely'],
   standfirst:
@@ -69,7 +69,7 @@ export default {
             emphatic than most fitness equipment manuals. We read two in full — the instruction manual for
             an Ice Plunge Tub sold through Canadian Tire, and SaunaSpa's user guide for its CP-CH6732N
             chilled cold plunge — along with the guidance on Ice Barrel's and Plunge's own sites.
-          </p>
+           The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals.</p>
           <ul>
             <li><strong>Heart and blood pressure.</strong> The Ice Plunge manual says to consult your doctor
               if you have heart disease, high blood pressure, respiratory problems or diabetes, or are

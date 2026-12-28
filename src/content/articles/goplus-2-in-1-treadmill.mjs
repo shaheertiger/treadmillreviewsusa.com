@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Goplus 2-in-1 Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-14',
-  modified: '2026-12-13',
+  modified: '2026-12-28',
   socialProof: '2.1k',
   h1: ['Goplus 2-in-1 Treadmill', 'Review: The SuperFit'],
   standfirst:
@@ -85,7 +85,7 @@ export default {
             take a jog. Buy it from the seller whose written warranty is longest, keep the remote
             somewhere safe, and if you mainly want to walk briskly at a desk, choose a pad whose
             walking mode reaches 3.5 to 4 mph instead.
-          </p>`,
+           If your budget stops at $150, our guide to the <a href="/best-walking-pads-under-150/" class="text-[#0F62FE] font-medium">best walking pads under $150</a> compares seven pads from $115.99 to $149.99 on 28 December 2026, from a 340 lb Goplus with a fold-up handle to a 15% incline YPOO.</p>`,
     },
     {
       id: 'which-machine',

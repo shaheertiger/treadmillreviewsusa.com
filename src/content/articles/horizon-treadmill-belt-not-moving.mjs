@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-25',
-  modified: '2026-12-25',
+  modified: '2026-12-28',
   socialProof: '1.2k',
   h1: ['Horizon Treadmill Belt Not Moving:', 'Causes and Fixes by Model'],
   standfirst: `When a Horizon console lights up but the belt will not run, Horizon’s own manuals point to the same short list every time: the safety key, a LUBE message, the power supply, a drive belt or loose wire under the motor cover, and then the speed sensor, motor and motor control board. Here is what each manual says, model family by model family, and where the owner’s part of the job ends.`,
@@ -76,7 +76,7 @@ export default {
             Every Horizon document we read starts in the same place, and none of the first steps
             needs a tool. Work through them with the treadmill on its usual outlet, standing on the
             side rails rather than the belt.
-          </p>
+           The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals.</p>
           <h3>1. The safety key</h3>
           <p>
             The 7.0AT-05 owner’s manual (2024) and the T101-08 owner’s manual (2024) both say: “Your

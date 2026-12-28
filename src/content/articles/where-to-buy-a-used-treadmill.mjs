@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Where to Buy',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-06',
-  modified: '2026-12-17',
+  modified: '2026-12-28',
   socialProof: '2.2k',
   h1: ['Where to Buy', 'a Used Treadmill'],
   standfirst:
@@ -48,7 +48,7 @@ export default {
             sets out when the savings are worth the loss of warranty and recourse, and when new or
             <a href="/refurbished-treadmills/" class="text-[#0F62FE] font-medium">refurbished</a>
             is the better buy.
-          </p>`,
+           The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals.</p>`,
     },
     {
       id: 'sources',

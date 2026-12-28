@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-01',
-  modified: '2026-12-02',
+  modified: '2026-12-28',
   socialProof: '1.1k',
   h1: ['Best Walking Pads', 'With Vibration'],
   standfirst:
@@ -64,11 +64,7 @@ export default {
     {
       id: 'quick-picks',
       heading: 'The 6 Walking Pads With Vibration at a Glance',
-      html: `          <p>
-            Six machines, each picked for a different reason: price, capacity, clarity, incline, vibration
-            settings and speed. The columns that matter most on this page are the vibration settings and
-            whether the listing says how the vibration is meant to be used.
-          </p>
+      html: `          
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[760px] w-full text-sm border-collapse">
             <thead>
               <tr>

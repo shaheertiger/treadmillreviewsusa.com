@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'How to Vacuum a Treadmill Motor Compartment',
   kicker: 'Maintenance',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-09-08',
-  modified: '2026-12-07',
+  modified: '2026-12-28',
   socialProof: '3.1k',
   h1: ['How to Vacuum a', 'Treadmill Motor Compartment'],
   standfirst:
@@ -42,7 +42,7 @@ export default {
             A motor running ten degrees hotter than designed does not fail today; it fails
             noticeably earlier than it should have. Since this is the single most expensive component
             in most treadmills, ten minutes a year is a straightforward trade.
-          </p>
+           The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals.</p>
           <p>
             There is a second reason. A thick dust layer on a board can hold moisture and create
             tracking paths between contacts, and in homes with pets a compacted mat of hair around a

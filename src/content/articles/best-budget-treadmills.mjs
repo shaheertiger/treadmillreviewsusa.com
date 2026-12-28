@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-15',
-  modified: '2026-12-15',
+  modified: '2026-12-28',
   socialProof: '2.2k',
   h1: ['Best Affordable Treadmills:', 'Budget Picks Under $300, $500 and $1,000'],
   standfirst:
@@ -83,7 +83,7 @@ export default {
             advertised figure is a peak that independent sources put far lower, and on the full-size
             machines it is either unpublished by the maker or quoted on a basis that differs between
             sources.
-          </p>
+           The cheaper plain T3S ($449.99, sold out on 28 December 2026) has the same 45.3-inch belt but no incline or screen; our <a href="/yesoul-t3s-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T3S review</a> sets out its specs, error codes and where Yesoul's figures conflict.</p>
           <p>
             Two machines in one band is not indecision. In the $800 to $1,000 band the Horizon T202
             is the everyday price and the NordicTrack T Series 10 is the pick if you want a

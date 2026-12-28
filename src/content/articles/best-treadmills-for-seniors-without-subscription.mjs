@@ -45,7 +45,7 @@ export default {
             <li><strong>Best overall for seniors:</strong> Exerpeutic TF2000, $849.00: the slowest start of the six and rails both sides.</li>
             <li><strong>Best budget:</strong> Exerpeutic Senior Fitness Treadmill, $349.00: Start, Stop, Speed Up and Speed Down, 0.3 to 4 mph, 400 lb rating.</li>
             <li><strong>Lowest step-up with a wide belt:</strong> Sunny Health &amp; Fitness Low Deck Treadmill, $799.96: 4 inches from floor to deck and an 18.9-inch belt.</li>
-            <li><strong>For a senior who still jogs:</strong> Horizon 7.0 AT, $934.99: 0.5 to 12 mph, QuickDial controls, a 20 by 60-inch deck and lifetime frame and motor cover.</li>
+            <li><strong>For a senior who still jogs:</strong> <a href="/horizon-7-0-at-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon 7.0 AT</a>, $934.99: 0.5 to 12 mph, QuickDial controls, a 20 by 60-inch deck and lifetime frame and motor cover.</li>
             <li><strong>Cheapest with motorized incline:</strong> Schwinn Fitness SFT3.5, $499.99: 0 to 10% incline and six programs on three LED windows.</li>
           </ul>
           <p>
@@ -66,7 +66,7 @@ export default {
       html: `          <p>
             Six treadmills for six kinds of older walker. Every price is the one Amazon showed on Monday 28 December
             2026; Amazon prices move daily, so treat them as a guide to the tier rather than a quote.
-          </p>
+           If you want the simplest console and no app at all, our guide to the <a href="/best-treadmills-for-seniors-without-subscription/" class="text-[#0F62FE] font-medium">best treadmill for seniors without subscription</a> compares six machines by start speed, step-up height, rails and warranty.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>
@@ -190,7 +190,7 @@ export default {
             Read across the rows and a pattern appears. The three senior-specific machines give the figures older
             buyers ask about, start speed and step height, and leave out the warranty. The three general treadmills
             are the other way round: the Horizon publishes everything, including a step-on height of 8 5/8
-            inches that is roughly double the Sunny&rsquo;s, while the Schwinn and XTERRA listings say little
+            inches that is roughly double the Sunny&rsquo;s, while the Schwinn and <a href="/xterra-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>XTERRA</a> listings say little
             about either. If you or the person you are buying for needs a low step and a crawling start, the top
             half of the table is where to shop. If the walker is steady and wants hills and speed, the bottom half
             is, and the warranty becomes the deciding figure: read the parts and labor
@@ -228,7 +228,7 @@ export default {
           </ul>
           <p>
             What a simple console does not need: Wi-Fi, a login, voice control, a remote control that can go
-            missing, or a screen that pushes classes. Several cheap walking pads are driven only from a phone app
+            missing, or a screen that pushes classes. Several <a href="/best-cheap-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>cheap walking pads</a> are driven only from a phone app
             or a small remote. For an older walker who may not use a smartphone, or whose phone battery may be flat,
             a treadmill that cannot be started from the console is the wrong buy, however low the price.
           </p>`,
@@ -304,7 +304,7 @@ export default {
             TR260) are what a fit 65-year-old who walks briskly, hikes or still jogs will outgrow less quickly. They
             reach 10 to 12 mph, add motorized incline for hill walking, and run programs from the console. The
             trade-offs are a higher step, short rails and, on the cheaper two, a 16-inch belt. The Horizon is the
-            only one of the three with a 20 by 60-inch deck and a published warranty.
+            only one of the three with a 20 by <a href="/best-treadmills-with-60-inch-deck/" class="text-[#0F62FE] font-medium" data-autolink>60-inch deck</a> and a published warranty.
           </p>
           <p>
             A quick rule: if the walker would hold a rail for most of the session, buy from the first group. If they
@@ -382,11 +382,11 @@ export default {
             candidate&rsquo;s title and bullets, and checked Horizon&rsquo;s product page directly. A treadmill made
             the list if its console runs speed (and incline, where it has it) without a paid app, and if its
             listing or maker page states at least some of the figures a senior needs. We have not tested any of
-            them hands-on, and there are no star ratings or review quotes here.
+            them hands-on, and there are no <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium" data-autolink>star ratings</a> or review quotes here.
           </p>
           <p>
             Left out: treadmills sold with a trial of a paid service that runs key features, such as many iFIT
-            machines; the Schwinn 815, whose listing includes a two-month JRNY trial that renews automatically
+            machines; the <a href="/schwinn-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Schwinn 815</a>, whose listing includes a two-month JRNY trial that renews automatically
             unless cancelled (the treadmill runs without it, but we preferred machines with no trial to manage);
             walking pads with no handrail or console; and unbranded listings with no stated specs. The Sole F65 is
             a strong no-subscription treadmill but is covered on our main

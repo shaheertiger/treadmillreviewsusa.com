@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-21',
-  modified: '2026-12-21',
+  modified: '2026-12-28',
   socialProof: '1.0k',
   h1: ['Best Walking Treadmills', 'Without a Subscription'],
   standfirst:
@@ -66,7 +66,7 @@ export default {
             Seven walking treadmills with handrails and a console, each picked for a different walker. Every price is
             the one Amazon showed on Monday 21 December 2026; maker prices are given where the maker sells the same
             model.
-          </p>
+           If you want the simplest console and no app at all, our guide to the <a href="/best-treadmills-for-seniors-without-subscription/" class="text-[#0F62FE] font-medium">best treadmill for seniors without subscription</a> compares six machines by start speed, step-up height, rails and warranty.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

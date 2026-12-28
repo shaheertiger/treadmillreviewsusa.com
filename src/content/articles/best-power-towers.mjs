@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Power Towers',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-28',
   socialProof: '1.9k',
   h1: ['Best Power Towers', 'and What Their Weight Ratings Leave Out'],
   standfirst:
@@ -69,7 +69,7 @@ export default {
             19 October 2026, and who the tower suits. Read the rating with the next sections in
             mind: on budget towers it is a seller's figure, and two of these five are sold in versions
             with different ratings under almost the same name.
-          </p>
+           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
           <p>
             The order reflects value and how much we could verify, not a measured ranking. None of
             these towers is designed to be bolted down, so the stability advice later on applies to

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-10-15',
-  modified: '2026-12-07',
+  modified: '2026-12-28',
   socialProof: '1.9k',
   h1: ['Best Fitness Trackers', 'for a Walking Pad'],
   standfirst:
@@ -64,12 +64,7 @@ export default {
       id: 'picks',
       heading: 'The 5 Best Fitness Trackers for a Walking Pad',
       products: true,
-      html: `          <p>
-            Each card gives only the figures we could confirm in more than one place, the price
-            range we saw on 15 October 2026, and who the device suits. Read the cons as carefully
-            as the pros: two of these five only partly solve the desk-walking problem, and the
-            cards say which.
-          </p>
+      html: `          
           <p>
             They are ordered by how directly they fix an under-counting wrist, not by price. A $25
             pedometer on your waistband fixes it more completely than a $349 ring on your finger.

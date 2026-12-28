@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-28',
   socialProof: '1.0k',
   h1: ['Walking Pad vs', 'Walking Outside'],
   standfirst:
@@ -74,12 +74,7 @@ export default {
     {
       id: 'effort',
       heading: 'Is a Walking Pad Easier Than Walking Outside?',
-      html: `          <p>
-            Not at the same speed. The research on motorised treadmills, which is the same kind of
-            moving belt a <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> uses, finds that indoor and outdoor walking at matched speeds
-            are very close, and where they differ, the treadmill is slightly harder rather than
-            easier.
-          </p>
+      html: `          
           <ul>
             <li><strong>The largest review:</strong> a 2023 systematic review and meta-analysis in
             the <em>Journal of Sports Sciences</em> (Vickery-Howe and colleagues, La Trobe
@@ -96,7 +91,7 @@ export default {
             pattern on the treadmill.</li>
           </ul>
           <p>
-            Put together, the practical answer is that a walking pad does not let you off lightly.
+            Put together, the practical answer is that a <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> does not let you off lightly.
             If you walk 3 mph on a pad and 3 mph on a pavement, your body does about the same work,
             perhaps a touch more on the pad while you are still getting used to it. Neither review
             looked at walking pads specifically, and a pad's short deck and lighter motor may

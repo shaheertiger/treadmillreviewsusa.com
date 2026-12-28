@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 28, 2026',
   published: '2026-12-14',
-  modified: '2026-12-16',
+  modified: '2026-12-28',
   socialProof: '1.1k',
   h1: ['Mini Trampoline vs Rebounder', 'What Actually Differs'],
   standfirst:
@@ -219,7 +219,7 @@ export default {
             both words for the same product. Here is how the brands on this page name their own
             products, as read on their sites and Amazon listings on 14 December 2026.
            If you want a cheaper frame with a handlebar, our guide to the <a href="/best-mini-trampolines/">best mini trampolines</a> compares seven adult models from $54.99 to $199.99.
-          </p>
+           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>
