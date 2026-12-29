@@ -470,6 +470,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads/',
           },
           {
+            title: 'Best Walking Pad With Cooling Fan (2026): 4 Pads + 1 Treadmill',
+            description:
+              '4 Amazon walking pads state a motor cooling fan, from the $129.99 LIFErank to the $209.99 YPOO R3; none blows air at you. Prices checked 29 Dec 2026.',
+            badge: 'Roundup',
+            url: '/best-walking-pads-with-cooling-fan/',
+          },
+          {
             title: 'Best Walking Pad Under 150 (2026): 7 Picks From $115.99',
             description:
               'The best walking pad under $150 on 28 Dec 2026 is the $119.99 Goplus 2 in 1 (340 lb, fold-up handle); Cardirun adds a 10% incline for $139.98.',
@@ -496,6 +503,13 @@ export const SECTIONS: Section[] = [
               'Walking pads that add a powered or fixed incline, and how much grade a pad can realistically give you.',
             badge: 'Incline pad',
             url: '/best-walking-pads-with-incline/',
+          },
+          {
+            title: 'Best Incline Walking Pad Under 300 (2026): 7 Picks From $219.99',
+            description:
+              'The best incline walking pad under $300 on 29 Dec 2026 is the $248.98 PACEROCKER: 12% auto incline, 450 lb and a 3-year warranty. 7 picks from $219.99.',
+            badge: 'Roundup',
+            url: '/best-incline-walking-pads-under-300/',
           },
           {
             title: 'Best Walking Pad With Auto Incline and Handle (2026): 6 Picks',
@@ -723,6 +737,13 @@ export const SECTIONS: Section[] = [
               'Machines with confirmed powered decline for downhill race and hiking prep, and how much decline is useful.',
             badge: 'Decline',
             url: '/best-treadmills-with-decline/',
+          },
+          {
+            title: 'Best Treadmill With Decline Under $1000 (2026): 5 Picks to -5%',
+            description:
+              'The best treadmill with decline under $1000 is the NordicTrack Commercial LE: -3% to 12% for $999.99. Sunny goes to -5%; Garvee costs $447.99. Prices 29 Dec.',
+            badge: 'Roundup',
+            url: '/best-treadmills-with-decline-under-1000/',
           },
           {
             title: 'Best Walking Pads With Decline (2026): 3 Pads + 4 Treadmills',
@@ -1612,6 +1633,13 @@ export const SECTIONS: Section[] = [
               'The same machine swings 20-35% across a year. The cycle, and the three weeks to avoid.',
             badge: 'Timing',
             url: '/best-time-of-year-to-buy-a-treadmill/',
+          },
+          {
+            title: 'Best Time to Buy a Walking Pad: What 12 Pads Cost, Oct to Dec',
+            description:
+              'Buy a walking pad in Black Friday to Cyber Monday week. On 29 Dec 2026, 10 of 11 pads we re-priced cost 5.9% to 42.9% more than their late-November lows.',
+            badge: 'Cost',
+            url: '/best-time-to-buy-a-walking-pad/',
           },
           {
             title: 'Buying a Treadmill at Costco',
@@ -4400,6 +4428,13 @@ export const SECTIONS: Section[] = [
             url: '/proform-treadmill-troubleshooting/',
           },
           {
+            title: 'ProForm Treadmill Error Codes: What 15 Manuals Actually Say',
+            description:
+              'None of the 15 ProForm manuals we read prints a numbered error code. The d, E, CAL and DON letters are settings; here is what each means and what to do.',
+            badge: 'Fix',
+            url: '/proform-treadmill-error-codes/',
+          },
+          {
             title: 'ProForm Treadmill Speeds Up on Its Own: 8 Causes by Console Type',
             description:
               'A ProForm that speeds up on its own is usually running 1 of 7 features, from iFIT classes to heart rate programmes. If it surges in manual mode, pull the key.',
@@ -4678,6 +4713,13 @@ export const SECTIONS: Section[] = [
               'Safety key and front breaker, the 90-hour lube, belt tension and tracking, error codes and calling Sole.',
             badge: 'Sole',
             url: '/sole-treadmill-troubleshooting/',
+          },
+          {
+            title: 'Sole Treadmill Error Codes: E1, E01-E31 and ST90 Codes by Model',
+            description:
+              'Sole treadmill error codes depend on the manual: 2023 F80, F85, F89 and TT8 use E1-E7, 2026 models E01-E31, the ST90 E-01H to E-52H. 14 manuals compared.',
+            badge: 'Fix',
+            url: '/sole-treadmill-error-codes/',
           },
           {
             title: 'Bowflex Treadmill Troubleshooting',

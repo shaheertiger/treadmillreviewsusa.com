@@ -42,10 +42,10 @@ export default {
             with a NordicTrack Commercial model costing $500 more.
           </p>
           <ul>
-            <li><strong>Best for runners:</strong> NordicTrack Commercial LE, $999.99, -3% to 12%, 12 mph; no built-in screen, and iFIT features need a Train membership.</li>
+            <li><strong>Best for runners:</strong> NordicTrack <a href="/sams-club-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Commercial LE</a>, $999.99, -3% to 12%, 12 mph; no built-in screen, and iFIT features need a Train membership.</li>
             <li><strong>Deepest decline:</strong> Sunny Health &amp; Fitness Auto Incline/Decline Treadmill, $999.99, -5% to 12% in 22 levels, 20 x 55 in. deck, 300 lb; decline mode is capped at 5 mph.</li>
             <li><strong>Cheap decline treadmill:</strong> Garvee Collapsible Treadmill, $447.99, -3% to 15% automatic, 12 mph, 400 lb; no deck size, motor rating or warranty on the listing.</li>
-            <li><strong>Smallest powered decline:</strong> LifeSmart AT1Pro, $599, -1% to 10%, folds itself, 250 lb.</li>
+            <li><strong>Smallest powered decline:</strong> <a href="/lifesmart-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>LifeSmart</a> AT1Pro, $599, -1% to 10%, folds itself, 250 lb.</li>
             <li><strong>Cheapest decline of any kind:</strong> HILLO walking pad, $189.99, -4% to 9% in five levels, adjustable handrails, 7.5 mph run mode.</li>
           </ul>
           <p>
@@ -182,7 +182,7 @@ export default {
             "incline decline treadmill", "treadmill -3% decline", "treadmill negative incline", "downhill
             treadmill" and "folding treadmill auto incline decline" returned plenty of machines whose titles or
             search results suggested decline but whose bullets only described incline from zero upward. The
-            ProForm Carbon TLX ($999) lists 0 to 12% incline, the NordicTrack T Series 10 ($938.10) lists 0 to
+            ProForm Carbon TLX ($999) lists 0 to 12% incline, the <a href="/nordictrack-t-series-10-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack T Series 10</a> ($938.10) lists 0 to
             12%, and several walking pads advertised for "uphill and downhill" turned out to tilt only up. We
             did not count any listing that failed to name a figure below zero.
           </p>
@@ -210,7 +210,7 @@ export default {
       html: `          <p>
             Getting decline for under $1,000 means accepting compromises somewhere. The machines in our main
             decline guide start at about $1,500 for a reason. Here is what the five picks give up compared with
-            the NordicTrack Commercial 1250, 1750 and 2450 and the SOLE TT8 in the parent guide, based only on
+            the NordicTrack Commercial 1250, 1750 and 2450 and the <a href="/sole-tt8-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>SOLE TT8</a> in the parent guide, based only on
             what each listing says.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
@@ -260,7 +260,7 @@ export default {
             results. We carded one, the HILLO, because it has adjustable handrails and a run mode, and pointed
             readers who want an under-desk pad to the walking pad guide, which compares all three. We also left
             out two machines that sit just over the line: the LifeSmart TM3000 (-3% to 10%, 12.5 mph, 20 x 55
-            in., 300 lb) at $1,199.00, and the NordicTrack Commercial 1250 (-3% to 12%, 10-inch touchscreen) at
+            in., 300 lb) at $1,199.00, and the <a href="/nordictrack-commercial-1250-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack Commercial 1250</a> (-3% to 12%, 10-inch touchscreen) at
             $1,499.99. Both are good machines, and both appear in the comparison further down, but neither
             answers an under-$1,000 search.
           </p>
@@ -374,7 +374,7 @@ export default {
       navLabel: 'Using decline safely',
       html: `          <p>
             Decline is the setting to introduce most slowly, whatever the machine cost. This is general
-            information about using the equipment, not medical advice. If you have knee pain, a recent injury
+            information about using the equipment, not medical advice. If you have <a href="/are-treadmills-bad-for-your-knees/" class="text-[#0F62FE] font-medium" data-autolink>knee pain</a>, a recent injury
             or surgery, heart or balance problems, or you are new to exercise, talk to your doctor or physical
             therapist before using decline.
           </p>

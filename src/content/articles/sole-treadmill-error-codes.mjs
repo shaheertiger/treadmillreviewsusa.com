@@ -51,9 +51,9 @@ export default {
             which covers the safety key, breaker, belt and lubrication fixes.
           </p>
           <ul>
-            <li><strong>Single-digit code (E1 to E7)</strong>: the 2023 F80, F85, F89 or TT8 table. E1 is &ldquo;no motor
+            <li><strong>Single-digit code (E1 to E7)</strong>: the 2023 F80, F85, <a href="/sole-f89-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F89</a> or TT8 table. E1 is &ldquo;no motor
             output signal&rdquo;, E2 is over-current, E5 is a console-to-controller communication fault.</li>
-            <li><strong>Two-digit code with a zero (E01 to E06)</strong>, or E22, E23 or E31: the 2026 table (F50, F63, F65,
+            <li><strong>Two-digit code with a zero (E01 to E06)</strong>, or E22, E23 or E31: the 2026 table (F50, F63, <a href="/sole-f65-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>F65</a>,
             F80, F83, F85). E01 is over-current, E05 is undervoltage, E22 is console communication.</li>
             <li><strong>A code ending in H (E-01H, E-25H, E-52H and so on)</strong>: the 2023 ST90 table.</li>
             <li><strong>E1 that appears after Start</strong> on a 2023 model: if the belt moved and then stopped, the
@@ -244,7 +244,7 @@ export default {
             Two more clues help if you are not sure which year you own. The 2026 manuals&rsquo; calibration routine starts
             by holding Start and the Speed 3 key while inserting the safety key until the window shows &ldquo;F1&rdquo;; the
             2023 F63 manual uses Start and Speed&nbsp;&#9650; until the window shows &ldquo;Factory settings&rdquo;. The
-            2026 manuals also carry a warranty dated &ldquo;Effective February 1, 2026&rdquo;. Older Sole treadmills, from
+            2026 manuals also carry a warranty dated &ldquo;Effective February 1, 2026&rdquo;. Older <a href="/sole-fitness/" class="text-[#0F62FE] font-medium" data-autolink>Sole treadmills</a>, from
             before the 2023 manuals, may use yet another list: our troubleshooting guide notes that a 2020 F85 manual used E1
             for a belt that stops. If your machine predates every manual on Sole&rsquo;s page, ask Sole for the manual that
             matches your serial number before trusting any table here.
@@ -384,7 +384,7 @@ export default {
           <ul>
             <li><strong>Power cycle once.</strong> If the code was a one-off spike, it should not return.</li>
             <li><strong>Check under the belt for lubricant.</strong> The 2026 manuals ask for lubrication every 90 hours of
-            use or every 90 days, using 2 to 3 ounces of 100% silicone treadmill lubricant, and say to check between the belt
+            use or every 90 days, using 2 to 3 ounces of 100% <a href="/best-treadmill-lubricant/" class="text-[#0F62FE] font-medium" data-autolink>silicone treadmill lubricant</a>, and say to check between the belt
             and deck every other month even if the LUBE message has not appeared.</li>
             <li><strong>Look for anything jammed.</strong> The ST90&rsquo;s overcurrent entry, E-04H, names the places to
             look: motor, drive belt, roller and running belt.</li>
@@ -439,14 +439,14 @@ export default {
           </p>
           <p>
             Static can also upset a console. Sole&rsquo;s diagnosis guide lists &ldquo;computer shuts off when console is
-            touched (on a cold day)&rdquo; and says the treadmill may not be grounded, with static electricity
+            touched (on a cold day)&rdquo; and says the treadmill may not be grounded, with <a href="/treadmill-static-shock/" class="text-[#0F62FE] font-medium" data-autolink>static electricity</a>
             &ldquo;crashing&rdquo; the computer.
           </p>
           <h3 class="${h3}">Temperature: E31, E-02H, E-09H, E-29H</h3>
           <p>
             On 2026 models, E31 is over-temperature, and the F50, F63, F65 and F80 manuals say to wait until the machine has
             cooled before running again (the F83 and F85 manuals list the code without a remedy). On the ST90, E-09H and
-            E-29H both point at the cooling fan, which the manual says to clean, and E-02H, abnormal inverter temperature, goes
+            E-29H both point at the <a href="/best-treadmills-with-fan/" class="text-[#0F62FE] font-medium" data-autolink>cooling fan</a>, which the manual says to clean, and E-02H, abnormal inverter temperature, goes
             to your dealer. The ST90 manual also asks owners to vacuum the treadmill monthly because dirt, dust and hair can
             block the air inlets. If a temperature code appears in a warm room after a long session, let the treadmill cool
             fully, clear dust from around the motor area with it unplugged, and see whether the code returns on a shorter run.

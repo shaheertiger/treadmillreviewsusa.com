@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-11-23',
-  modified: '2026-12-25',
+  modified: '2026-12-29',
   socialProof: '1.1k',
   h1: ['Treadmill Humming Noise:', 'Normal Hum or a Failing Motor?'],
   standfirst:
@@ -71,7 +71,7 @@ export default {
       html: `          <p>
             Several parts of a treadmill make a continuous sound in normal use. Knowing which is which makes it much
             easier to spot the one that has changed.
-           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means.</p>
+           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means. Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean.</p>
           <ul>
             <li><strong>The drive motor.</strong> Any electric motor hums as it turns. On most home treadmills, which use a
             DC motor, the pitch rises as the belt speeds up and drops as it slows. Many owners describe a faint whine at

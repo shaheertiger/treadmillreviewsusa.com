@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-11-28',
-  modified: '2026-12-03',
+  modified: '2026-12-29',
   socialProof: '1.1k',
   h1: ['Best Treadmills With', 'a Built-In Fan'],
   standfirst:
@@ -65,7 +65,7 @@ export default {
             decks, a heavy-duty pick, one with a streaming screen and two brand-name treadmills with long
             warranties. The last column matters most on this page: where the fan is written down, because a
             photo of a vent on the console is not the same as a stated feature.
-          </p>
+           Only four Amazon walking pads say they have a cooling fan, and every one cools the motor rather than you; our guide to the <a href="/best-walking-pads-with-cooling-fan/" class="text-[#0F62FE] font-medium">best walking pad with cooling fan</a> names them and explains how to add a fan that does cool you.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
             <thead>
               <tr>

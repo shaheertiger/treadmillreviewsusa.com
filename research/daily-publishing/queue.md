@@ -149,8 +149,8 @@ for it), "how to tighten a treadmill belt" (720; /how-to-adjust-treadmill-belt/)
 ### Added 2026-12-26 (refill at 2 open: troubleshooting and NordicTrack/iFIT question pages win on Bing (top page /can-you-use-nordictrack-without-ifit/ 59/7d); cost pages still earn Bing clicks ("how much does a treadmill cost" 10 clicks/28d); each slug checked unused today against src/content/articles, src/pages and this file; writer must confirm sources (manuals on manualslib, maker or Amazon prices) or stop)
 
 - [x] `nordictrack-treadmill-error-codes` — NordicTrack Treadmill Error Codes: What Each Means, From the Manuals — /problems/ — parent /nordictrack-treadmill-troubleshooting/; only codes printed in fetched manuals
-- [ ] `proform-treadmill-error-codes` — ProForm Treadmill Error Codes: Meanings and Fixes by Model — /problems/ — parent /proform-treadmill-troubleshooting/ (FROZEN, link only)
-- [ ] `sole-treadmill-error-codes` — Sole Treadmill Error Codes: LS, E1, E5 and More, From Sole's Manuals — /problems/ — parent /sole-treadmill-troubleshooting/
+- [x] `proform-treadmill-error-codes` — ProForm Treadmill Error Codes: Meanings and Fixes by Model — /problems/ — parent /proform-treadmill-troubleshooting/ (FROZEN, link only)
+- [x] `sole-treadmill-error-codes` — Sole Treadmill Error Codes: LS, E1, E5 and More, From Sole's Manuals — /problems/ — parent /sole-treadmill-troubleshooting/
 - [ ] `horizon-treadmill-error-codes` — Horizon Treadmill Error Codes: E-1, E-2, E-b and Others by Model — /problems/ — parent /horizon-treadmill-troubleshooting/; link /horizon-treadmill-belt-not-moving/
 - [ ] `lifesmart-treadmill-error-codes` — LifeSmart Treadmill Error Codes: What the Display Is Telling You — /problems/ — parent /lifesmart-treadmills/ (FROZEN, link only)
 - [ ] `spirit-treadmill-troubleshooting` — Spirit Treadmill Troubleshooting: Won't Start, Belt, Incline, Console — /problems/ — parent /spirit-treadmills/

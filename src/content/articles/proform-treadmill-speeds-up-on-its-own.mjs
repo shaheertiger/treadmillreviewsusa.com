@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 18, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-12-18',
-  modified: '2026-12-18',
+  modified: '2026-12-29',
   h1: ['ProForm Treadmill Speeds Up on Its Own?', 'What Your Console Is Doing, and When It Is a Fault'],
   standfirst:
     'Most ProForm treadmills that change speed by themselves are running something designed to do exactly that: an iFIT class, Smart Adjust, a one-minute programme segment, an older HeartRateControl workout or an iFIT app on a phone. Which one depends on the console you own. If the belt speeds up in plain manual mode, pull the key, unplug it and treat it as a fault.',
@@ -102,7 +102,7 @@ export default {
             &ldquo;causing the walking belt to slow to a stop.&rdquo; That only works if the clip is on you. The
             PFTL79925.1 manual tells you to slide the clip onto your waistband before inserting the key, and then
             to test it by carefully taking a few steps backward; if the key does not come out, move the clip.
-          </p>
+           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean.</p>
           <ol>
             <li><strong>Grab the handrails and step onto the foot rails</strong> on either side of the belt. Do
             not try to keep pace with a belt that is accelerating.</li>

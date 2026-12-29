@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 17, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-12-17',
-  modified: '2026-12-17',
+  modified: '2026-12-29',
   socialProof: '1.1k',
   h1: ['Best Time to Buy', 'Exercise Equipment'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             Advice about sale timing is usually repeated from one article to the next with no
             prices attached. We have tried to do the opposite and only state what a price record
             or an official page actually shows. Nothing here was tested hands-on.
-          </p>
+           When to buy a pad: our <a href="/best-time-to-buy-a-walking-pad/" class="text-[#0F62FE] font-medium">best time to buy a walking pad</a> guide shows that 10 of 11 pads we re-priced on 29 Dec 2026 cost 5.9% to 42.9% more than in Black Friday week.</p>
           <ul>
             <li><strong>Our own dated price records.</strong> This site priced dozens of fitness
             products on Amazon and on makers' sites through October and November 2026 for its

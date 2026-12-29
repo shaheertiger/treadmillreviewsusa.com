@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-11-30',
-  modified: '2026-12-28',
+  modified: '2026-12-29',
   socialProof: '1.1k',
   h1: ['Best Wide', 'Walking Pads'],
   standfirst:
@@ -87,7 +87,7 @@ export default {
             LifeSpan&rsquo;s own product page on the same day. &ldquo;Not stated&rdquo; means the listing does
             not give it. Prices this week move daily, so check the live price before you buy. We do not print
             star ratings, which change constantly and are often pooled across versions of a pad.
-          </p>`,
+           When to buy a pad: our <a href="/best-time-to-buy-a-walking-pad/" class="text-[#0F62FE] font-medium">best time to buy a walking pad</a> guide shows that 10 of 11 pads we re-priced on 29 Dec 2026 cost 5.9% to 42.9% more than in Black Friday week.</p>`,
     },
     {
       id: 'picks',

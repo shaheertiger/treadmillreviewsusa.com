@@ -55,7 +55,7 @@ export default {
             <li><strong>An &ldquo;E&rdquo; or &ldquo;M&rdquo;</strong> in that same information mode is the unit
             setting: English miles or metric kilometres. An &ldquo;E&rdquo; there is not an error.</li>
             <li><strong>&ldquo;CAL&rdquo;</strong> on newer consoles such as the Trainer 8.7 (PFTL67723.2) is the
-            incline calibration screen. &ldquo;DON&rdquo; and &ldquo;DOFF&rdquo; are demo on and off.</li>
+            <a href="/treadmill-calibration/" class="text-[#0F62FE] font-medium" data-autolink>incline calibration</a> screen. &ldquo;DON&rdquo; and &ldquo;DOFF&rdquo; are demo on and off.</li>
             <li><strong>A display that lights before the key is in,</strong> or stays lit after the key is out, is
             demo mode in every manual that mentions it: hold the Stop button for a few seconds.</li>
             <li><strong>HELLO, Retry, or a number-and-letter code</strong> is not explained in any ProForm manual we
@@ -79,7 +79,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            If your treadmill trips its power switch, smells hot, or makes a grinding noise, stop there. Remove the key,
+            If your treadmill trips its power switch, smells hot, or makes a <a href="/treadmill-grinding-noise/" class="text-[#0F62FE] font-medium" data-autolink>grinding noise</a>, stop there. Remove the key,
             unplug it and contact support rather than working through a list.
           </p>`,
     },
@@ -227,7 +227,7 @@ export default {
             The Pro 2000 (PFTL13011.0, p. 24) shows whole words in its information mode. &ldquo;NO IFIT
             MODULE&rdquo; is not a fault: it only means no iFit Live or USB module is connected. &ldquo;WIFI
             MODULE&rdquo; and &ldquo;USB/SD MODULE&rdquo; mean one is. &ldquo;TRANSFERS DONE&rdquo; appears when a
-            data transfer has finished. On the Power 995i (PFTL99513.0, p. 26), a network called IFIT_SETUP may show in
+            data transfer has finished. On the <a href="/proform-power-995i-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Power 995i</a> (PFTL99513.0, p. 26), a network called IFIT_SETUP may show in
             the Wi-Fi list; the manual says not to select it, and a flashing wireless symbol means the console has not
             connected yet.
           </p>`,
@@ -241,7 +241,7 @@ export default {
             <strong>No ProForm manual we read explains a HELLO message, and the Carbon TL&rsquo;s own manual was not
             among those we could open, so we cannot tell you what the console means by it.</strong> What we can say is
             what the display tells you: the console has power and has booted. That rules out a dead outlet, a tripped
-            power switch and a broken console power feed. What is left is the console refusing, or not being able, to
+            <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> and a broken console power feed. What is left is the console refusing, or not being able, to
             start the belt.
           </p>
           <p>
@@ -428,7 +428,7 @@ export default {
             inserting the key on the Pro 2000 and Power 995i; remove and reinsert the key while the incline is moving on
             the 580x.</li>
             <li><strong>Speed sensor gap.</strong> If the speed reading is wrong, the Pro 2000 and Power 995i manuals
-            describe checking the gap between the reed switch and magnet, about 1/8 in. (3 mm), with the cord unplugged
+            describe checking the gap between the <a href="/treadmill-speed-sensor/" class="text-[#0F62FE] font-medium" data-autolink>reed switch</a> and magnet, about 1/8 in. (3 mm), with the cord unplugged
             and the motor hood off.</li>
             <li><strong>Support.</strong> If the treadmill still will not run, every manual ends the same way: contact
             customer service.</li>
@@ -460,7 +460,7 @@ export default {
             Crosswalk 400e (831.29633.0), 735 CS (831.299262) and XP 615 Trainer (831.24745.6).</li>
           </ul>
           <p>
-            We could not open the Carbon TL, Carbon TLS or Carbon TLX manuals for this page, so the HELLO section does
+            We could not open the Carbon TL, <a href="/proform-carbon-tls-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Carbon TLS</a> or Carbon TLX manuals for this page, so the HELLO section does
             not quote them. Older manuals print customer service numbers that may no longer be current; we have only
             repeated the iFIT number from the 2022 Trainer 8.7 manual, and you should confirm it against your own manual.
           </p>`,

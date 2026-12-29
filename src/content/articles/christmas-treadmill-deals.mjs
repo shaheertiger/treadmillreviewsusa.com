@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Christmas 2026',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-11-28',
-  modified: '2026-12-02',
+  modified: '2026-12-29',
   socialProof: '1.1k',
   h1: ['Christmas', 'Treadmill Deals 2026'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             Amazon prices come from Amazon’s product API on 28 November 2026. Makers’ prices come from their own US stores,
             read the same day. The “earlier record” column is the price this site recorded on an earlier date, so you can see
             whether Black Friday week moved anything. The last column is the figure a December price has to match or beat.
-          </p>
+           When to buy a pad: our <a href="/best-time-to-buy-a-walking-pad/" class="text-[#0F62FE] font-medium">best time to buy a walking pad</a> guide shows that 10 of 11 pads we re-priced on 29 Dec 2026 cost 5.9% to 42.9% more than in Black Friday week.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
             <thead>
               <tr>

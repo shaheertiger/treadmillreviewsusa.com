@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-12-01',
-  modified: '2026-12-28',
+  modified: '2026-12-29',
   socialProof: '1.1k',
   h1: ['Best Walking Pads', 'With Vibration'],
   standfirst:
@@ -92,7 +92,7 @@ export default {
             before you buy. For more on the brand behind our top pick, see our
             <a href="/lontek-walking-pad/" class="text-[#0F62FE] font-medium">LONTEK walking pad</a> guide. We do not print <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium" data-autolink>star ratings</a>: most of these listings are only weeks old, and a
             handful of early ratings tells you little about how a vibration motor holds up.
-          </p>`,
+           Only four Amazon walking pads say they have a cooling fan, and every one cools the motor rather than you; our guide to the <a href="/best-walking-pads-with-cooling-fan/" class="text-[#0F62FE] font-medium">best walking pad with cooling fan</a> names them and explains how to add a fan that does cool you.</p>`,
     },
     {
       id: 'picks',

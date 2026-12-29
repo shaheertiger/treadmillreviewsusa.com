@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-12-07',
-  modified: '2026-12-27',
+  modified: '2026-12-29',
   socialProof: '1.2k',
   h1: ['Treadmill Error Codes:', 'What E1, E2, E5 and E7 Mean on Each Brand'],
   standfirst:
@@ -91,7 +91,7 @@ export default {
             the supply voltage out of range, no reply from the other board. Every maker, and often every controller
             supplier, numbers those checks in its own order. Nothing in the industry says that check number one has to be
             the speed sensor.
-           On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals.</p>
+           On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals. Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean. Codes differ by model year: a 2023 Sole shows E1 to E7, a 2026 Sole shows E01 to E31, and the ST90 has its own list, all set out in our guide to <a href="/sole-treadmill-error-codes/" class="text-[#0F62FE] font-medium">Sole treadmill error codes</a>.</p>
           <p>
             You can see this even inside a single brand. Sole&rsquo;s 2026 F80 and F63 manuals use two-digit codes from E01
             to E06 for motor and power faults, then E3 for the incline, E22 for console communication and E31 for

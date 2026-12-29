@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2026-12-29',
   socialProof: '1.9k',
   h1: ['Treadmill Hill Workouts', 'That Use the Incline Properly'],
   standfirst:
@@ -61,7 +61,7 @@ export default {
             <a href="/treadmill-interval-workouts/" class="text-[#0F62FE] font-medium">interval guide</a>
             covers speed-based intervals. This page is about using hills as the variable, for
             runners and walkers alike.
-          </p>`,
+           If your budget stops at $1,000, our guide to the <a href="/best-treadmills-with-decline-under-1000/" class="text-[#0F62FE] font-medium">best treadmills with decline under $1000</a> names five machines from -1% to -5%, led by the NordicTrack Commercial LE at $999.99.</p>`,
     },
     {
       id: 'how-incline-feels',

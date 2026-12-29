@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   updated: 'December 2026',
-  updatedLong: 'December 12, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-10-13',
-  modified: '2026-12-12',
+  modified: '2026-12-29',
   socialProof: '2.4k',
   h1: ['Best Sole Treadmills', 'Which Model to Buy in 2026'],
   standfirst:
@@ -197,7 +197,7 @@ export default {
             We have not tested the 2026 versions of these treadmills. The ranking is built from
             Sole's published specifications and warranty terms, independent review coverage and,
             where one existed, a retailer listing, all checked on 13 October 2026.
-          </p>
+           Codes differ by model year: a 2023 Sole shows E1 to E7, a 2026 Sole shows E01 to E31, and the ST90 has its own list, all set out in our guide to <a href="/sole-treadmill-error-codes/" class="text-[#0F62FE] font-medium">Sole treadmill error codes</a>.</p>
           <p>
             We started with Sole's own treadmill category, which listed eight models, and read the
             specification table on each product page. We then compared every figure with

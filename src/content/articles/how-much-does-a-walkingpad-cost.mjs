@@ -22,9 +22,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-12-28',
-  modified: '2026-12-28',
+  modified: '2026-12-29',
   h1: ['How Much Does a', 'WalkingPad Cost?'],
   standfirst:
     'On 28 December 2026 a WalkingPad cost $129 to $1,699 on WalkingPad’s own US store, and $299 to $1,299 on Amazon. The two best-known models were the same price in both places: the WalkingPad Z1 at $299 and the WalkingPad C2 at $399. The 300 lb A1 Pro was $499, the R3 Hybrid+ $799 and the X-series running treadmills $799 to $1,299. Here is every current model, the “compare at” price beside it, what Amazon charged the same day, how that compares with Cyber Monday, and what shipping, returns, warranty and spare parts add.',
@@ -143,7 +143,7 @@ export default {
             “compare at” price in brackets, before tax and before any code. Amazon prices are what Amazon’s product API
             returned the same day for the WalkingPad-branded listing. Key specifications come from the Amazon listing where
             there is one, otherwise from WalkingPad’s product page.
-           On 28 December 2026 the Z1 was $299 and the C2 $399 on both Amazon and WalkingPad's own store; our guide to <a href="/how-much-does-a-walkingpad-cost/" class="text-[#0F62FE] font-medium">how much a WalkingPad costs</a> lists every model's price against <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium" data-autolink>Cyber Monday</a>, plus shipping, return-label and warranty costs.</p>
+           On 28 December 2026 the Z1 was $299 and the C2 $399 on both Amazon and WalkingPad's own store; our guide to <a href="/how-much-does-a-walkingpad-cost/" class="text-[#0F62FE] font-medium">how much a WalkingPad costs</a> lists every model's price against <a href="/cyber-monday-treadmill-deals/" class="text-[#0F62FE] font-medium" data-autolink>Cyber Monday</a>, plus shipping, return-label and warranty costs. When to buy a pad: our <a href="/best-time-to-buy-a-walking-pad/" class="text-[#0F62FE] font-medium">best time to buy a walking pad</a> guide shows that 10 of 11 pads we re-priced on 29 Dec 2026 cost 5.9% to 42.9% more than in Black Friday week.</p>
           ${table(760, ['Model', 'WalkingPad.com (compare at)', 'Amazon', 'Key specs', 'Our page'], [
             ['W1 Plus Stride Station', '$129 ($199)', 'Not found', '0.6–4 mph, manual incline, 265 lb, 38 lb', '—'],
             ['Massage Step (5% incline)', '$229 ($399)', 'Not found', '0.6–4 mph, 5% manual incline, flips over to a foot massager, 265 lb', '—'],

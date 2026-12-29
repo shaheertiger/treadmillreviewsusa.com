@@ -15,9 +15,9 @@ export default {
   crumbLabel: 'Sole F80 Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-29',
   socialProof: '2.9k',
   h1: ['Sole F80 Treadmill', 'Review for 2026'],
   standfirst:
@@ -91,7 +91,7 @@ export default {
             have previous-generation stock. Before you buy, confirm which F80 the seller is shipping.
             The rest of this page sets out the figures that are confirmed, the ones that are not, and
             how to tell the versions apart. The current F80 cost $1,499.99 on Sole’s own store on 22 November 2026, as our <a href="/how-much-does-a-sole-treadmill-cost/" class="text-[#0F62FE] font-medium">Sole cost breakdown</a> shows.
-          </p>`,
+           Codes differ by model year: a 2023 Sole shows E1 to E7, a 2026 Sole shows E01 to E31, and the ST90 has its own list, all set out in our guide to <a href="/sole-treadmill-error-codes/" class="text-[#0F62FE] font-medium">Sole treadmill error codes</a>.</p>`,
     },
     {
       id: 'specs',

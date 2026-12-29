@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-29',
   socialProof: '1.1k',
   h1: ['Sole F63', 'vs Sole F65'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             Every figure in this table comes from the “Full specifications” and warranty blocks on
             Sole’s own F63 and F65 product pages, read on 7 December 2026. Where Sole lists a
             figure for one model and not the other, the cell says so rather than guessing.
-          </p>
+           Codes differ by model year: a 2023 Sole shows E1 to E7, a 2026 Sole shows E01 to E31, and the ST90 has its own list, all set out in our guide to <a href="/sole-treadmill-error-codes/" class="text-[#0F62FE] font-medium">Sole treadmill error codes</a>.</p>
           <div class="${tbl}"><table class="${table}">
             <thead>
               <tr>

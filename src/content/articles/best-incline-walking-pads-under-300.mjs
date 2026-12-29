@@ -43,10 +43,10 @@ export default {
           </p>
           <ul>
             <li><strong>Best overall:</strong> PACEROCKER 450 lb Auto Incline, $248.98, the only pick that pairs a 450 lb rating with a stated belt size and a three-year warranty.</li>
-            <li><strong>Best with a handle bar:</strong> WELLFIT 12% Auto Incline &amp; Handle Bar, $299.99, a 40 by 16-inch belt, dual handrails and up to 7.6 mph.</li>
+            <li><strong>Best with a handle bar:</strong> <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> 12% Auto Incline &amp; Handle Bar, $299.99, a 40 by 16-inch belt, dual handrails and up to 7.6 mph.</li>
             <li><strong>Cheapest 15% auto incline with a handle:</strong> Rayspace 15% Auto Incline with Handle Bar, $219.99, 12 levels and a 450 lb rating.</li>
-            <li><strong>Widest belt:</strong> TOPUTURE 15% Auto Incline, $269.99, a 17.3 by 41.3-inch belt and a one-year warranty.</li>
-            <li><strong>Longest belt:</strong> MERACH W50, $299.99, a 16.5-inch-wide belt stated at 42.5 inches long in the bullets (41.3 in the title) and a 400 lb rating.</li>
+            <li><strong>Widest belt:</strong> <a href="/toputure-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>TOPUTURE</a> 15% Auto Incline, $269.99, a 17.3 by 41.3-inch belt and a one-year warranty.</li>
+            <li><strong>Longest belt:</strong> <a href="/merach-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>MERACH W50</a>, $299.99, a 16.5-inch-wide belt stated at 42.5 inches long in the bullets (41.3 in the title) and a 400 lb rating.</li>
           </ul>
           <p>
             This page is the $200-to-$300 slice of our main guide to the
@@ -209,7 +209,7 @@ export default {
           <p>
             <strong>More levels.</strong> The TOPUTURE and Vitalwalk split 15% into 15 levels, which is 1% per step.
             The Rayspace splits it into 12, the PACEROCKER and TRAILVIBER split 12% into 9. Finer steps make a
-            gradual warm-up and cool-down easier, which is the main reason to have a motorized incline in the first
+            gradual <a href="/treadmill-warm-up-and-cool-down/" class="text-[#0F62FE] font-medium" data-autolink>warm-up and cool-down</a> easier, which is the main reason to have a motorized incline in the first
             place.
           </p>
           <p>
@@ -358,11 +358,11 @@ export default {
             why they are not on the cards, so you can judge them yourself if one is on sale.
           </p>
           <ul>
-            <li><strong>TRAILVIBER 12% Auto Incline (black), $278.98:</strong> a 0 to 12% motorized incline in 9 levels, 0.7 to 4.0 mph, 450 lb, a 2.5 HP motor and a three-year warranty. It reads as a near-twin of the PACEROCKER (same FitYo app, same 9-level 12% incline, same rating and warranty) but costs $30 more and does not state a belt size. The blue version was $329.00 the same day.</li>
+            <li><strong>TRAILVIBER 12% Auto Incline (black), $278.98:</strong> a 0 to 12% motorized incline in 9 levels, 0.7 to 4.0 mph, 450 lb, a 2.5 HP motor and a three-year warranty. It reads as a near-twin of the PACEROCKER (same FitYo app, same 9-level <a href="/what-is-12-incline-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>12% incline</a>, same rating and warranty) but costs $30 more and does not state a belt size. The blue version was $329.00 the same day.</li>
             <li><strong>KALWOL 14% Auto Incline, $239.99:</strong> a 14% motorized incline, a 40 by 16-inch running surface, 0.6 to 6.2 mph and 12 programs. The title says 400 lb and a bullet says 350 lb, so we left it off until the seller settles which.</li>
             <li><strong>LONTEK 15%/32% Incline with Handle Bar, $199.99:</strong> five manual levels to 32% and elevated 51-inch handrails, but the title's "15%" matches none of the five levels the bullets list. A second listing with the same title was $119.99.</li>
             <li><strong>DeerRun Z10 12% Auto Incline, $239.00:</strong> a sound pad, but it already features in our main incline guide, and its listing states no belt size or warranty term.</li>
-            <li><strong>UREVO Auto Incline 10%, $258.29:</strong> 9 automatic levels to 10% and dual brushless motors, but the bullets give no speed range, weight rating or belt size.</li>
+            <li><strong>UREVO Auto Incline 10%, $258.29:</strong> 9 automatic levels to 10% and dual <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motors</a>, but the bullets give no speed range, weight rating or belt size.</li>
             <li><strong>FOUSAE 7.5 MPH with 10% Incline, $199.99:</strong> a 40 by 16-inch deck, 450 lb and 7.5 mph, but it sits just under the band and the listing does not say how the 10% incline is set.</li>
             <li><strong>Over budget:</strong> the Acezoe 15% auto pad was $329.99, the MERACH W60 Series $349.99 and the UREVO CyberPad with 14% auto incline $369.99. Our guide to the <a href="/best-auto-incline-walking-pads/" class="text-[#0F62FE] font-medium">best auto incline walking pads</a> covers motorized pads above $300.</li>
           </ul>

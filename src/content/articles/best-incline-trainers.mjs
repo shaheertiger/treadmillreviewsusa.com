@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-11-06',
-  modified: '2026-12-14',
+  modified: '2026-12-29',
   socialProof: '1.8k',
   h1: ['The Best', 'Incline Trainers'],
   standfirst:
@@ -71,7 +71,7 @@ export default {
             X-series. The X16 and X24 reach 40% with a -6% decline, but we could not find either sold
             on Amazon US when we checked. We cover where they fit, and what they cost direct, in
             <a href="#nordictrack-x-series" class="text-[#0F62FE] font-medium">the X-series section below</a>.
-          </p>`,
+           If your budget stops at $1,000, our guide to the <a href="/best-treadmills-with-decline-under-1000/" class="text-[#0F62FE] font-medium">best treadmills with decline under $1000</a> names five machines from -1% to -5%, led by the NordicTrack Commercial LE at $999.99.</p>`,
     },
     {
       id: 'picks',
