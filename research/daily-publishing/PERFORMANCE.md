@@ -16,7 +16,7 @@ The daily run writes these six. Each engine's picks come from the page types tha
 
 **Bing (also Yahoo, MSN, Copilot)**: 296 Bing + 145 Yahoo visitors, 22-28 Dec. Bing rewards guide/question, fix and compare pages.
 
-- **PICK** `yesoul-t5-treadmill` → parent /yesoul-treadmills/ (frozen, rising 27 → 36; "yesoul treadmill t5" / "yesoul t5 treadmill" / "yesoul t5" 16 imp open)
+- **PICK** `sole-treadmill-error-codes` → parent /sole-treadmill-troubleshooting/ (queue item). Replaced `yesoul-t5-treadmill`: Yesoul sells no plain T5 (store and Amazon checked 29 Dec), and /yesoul-t5-plus-treadmill/ already answers "is there a plain T5".
 - **PICK** `proform-treadmill-error-codes` → parent /proform-treadmill-troubleshooting/ (frozen, 23 Bing clicks/28d; queue item; "proform treadmill display", "hello on the display but will not start" open)
 - **PICK** `best-treadmills-with-decline-under-1000` → parent /best-treadmills-with-decline/ (14 search visitors, 7 from Bing; roundup-queue item)
 

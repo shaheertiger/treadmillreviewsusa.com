@@ -5,14 +5,14 @@ export default {
   slug: 'walking-pad-brands-compared',
   title: 'Compare Brands of Walking Pads (2026): 11 Brands Side by Side',
   description:
-    'Walking pad brands compared: 11 brands on Amazon from $94.99 (Yagud) to $1,299 (WalkingPad), with top speed, incline, 220 to 450 lb limits and warranty.',
+    'Walking pad brands compared: 11 brands on Amazon from $99.99 (Yagud) to $1,299 (WalkingPad), with top speed, incline, 220 to 450 lb limits and warranty.',
   crumbLabel: 'Walking Pad Brands Compared',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-12-22',
-  modified: '2026-12-28',
+  modified: '2026-12-29',
   h1: ['Walking Pad Brands Compared:', 'UREVO, WalkingPad, DeerRun and 8 More'],
   standfirst:
     'Pick the brand by the job. UREVO for a cheap flat desk pad with a real support line, WalkingPad if you want a pad that folds in half, Trisomy, Toputure or Rhythm Fun for incline on a budget, and WELLFIT, Cardirun or MERACH if you weigh more than 300 lb. Here is how 11 brands compare on Amazon prices, speed, incline, weight limit and warranty as of 22 December 2026.',
@@ -37,7 +37,8 @@ export default {
           This page lines up 11 walking pad brands that sell on Amazon in the US, using only what their own
           Amazon listings and, where we could reach them, their own websites said on 22 December 2026. We did
           not test these pads; every figure below is a listed figure, dated, and where a brand's listing and
-          its website disagree we say so.`,
+          its website disagree we say so. We rechecked every brand's Amazon prices, and read the makers' own
+          warranty, return and store pages, on 29 December 2026; those checks have their own sections below.`,
   sections: [
     {
       id: 'short-answer',
@@ -97,7 +98,7 @@ export default {
               <tr><td class="${td}">UREVO</td><td class="${td}">$132.99 to $379.98</td><td class="${td}">6.2 mph (running mode)</td><td class="${td}">Flat, 6%, 11%, 12% manual; 14% auto</td><td class="${td}">265 lb (Smart Walking Pad; others not stated in bullets)</td><td class="${td}">1 year + 180 days with app registration (maker site)</td></tr>
               <tr><td class="${td}">WalkingPad (KingSmith)</td><td class="${td}">$349 to $1,299</td><td class="${td}">10 mph (X25 folding treadmill)</td><td class="${td}">None on the pads checked</td><td class="${td}">220 to 300 lb</td><td class="${td}">1-year limited (maker site; may vary by channel)</td></tr>
               <tr><td class="${td}">DeerRun</td><td class="${td}">$169 to $239.99</td><td class="${td}">7.5 mph</td><td class="${td}">6%, 9% manual; 12% auto</td><td class="${td}">300 lb</td><td class="${td}">1 year (listing and maker site)</td></tr>
-              <tr><td class="${td}">Goplus</td><td class="${td}">$119.99 to $189.99</td><td class="${td}">7.5 mph (2-in-1, bar up)</td><td class="${td}">None</td><td class="${td}">265 lb (where stated)</td><td class="${td}">Not stated on the listings or home page</td></tr>
+              <tr><td class="${td}">Goplus</td><td class="${td}">$119.99 to $189.99</td><td class="${td}">7.5 mph (2-in-1, bar up)</td><td class="${td}">None</td><td class="${td}">265 lb (where stated)</td><td class="${td}">90-day limited (goplusus.com guarantee page, 29 Dec)</td></tr>
               <tr><td class="${td}">Cardirun</td><td class="${td}">$139.98 to $299.98</td><td class="${td}">7.6 mph</td><td class="${td}">10% manual; 12% auto</td><td class="${td}">350 to 375 lb</td><td class="${td}">2 years (Bosch model listing)</td></tr>
               <tr><td class="${td}">Trisomy</td><td class="${td}">$109.99 to $195.99</td><td class="${td}">6 mph</td><td class="${td}">12% manual; 15% auto</td><td class="${td}">350 to 450 lb</td><td class="${td}">2 years (listings)</td></tr>
               <tr><td class="${td}">Toputure</td><td class="${td}">$189.99 to $349.99</td><td class="${td}">7.6 mph</td><td class="${td}">10%, 12% manual; 14%, 15% auto</td><td class="${td}">300 lb</td><td class="${td}">1 year on listings; 2 years on maker site</td></tr>
@@ -360,7 +361,8 @@ export default {
           <p>
             <strong>Cardirun</strong> undercuts WELLFIT on near-identical hardware: $299.98 against $499.99 for a
             Bosch-motor, 12% auto incline, 375 lb pad on 22 December, with a 2-year warranty in the Cardirun
-            listing. Its $139.98 manual-incline pad is one of the cheapest 350 lb pads we found. Our Cardirun walking pad page, linked below, covers
+            listing. By 29 December that gap had closed: WELLFIT's Bosch pad was $299.99 on Amazon against
+            Cardirun's $299.98, so compare the warranty wording rather than the price. Its $139.98 manual-incline pad is one of the cheapest 350 lb pads we found. Our Cardirun walking pad page, linked below, covers
             the full range.
           </p>
           <p>
@@ -430,19 +432,19 @@ export default {
               <tr><td class="${td}">UREVO</td><td class="${td}">1 year + 180 days if registered in the app</td><td class="${td}">urevo.com warranty policy</td><td class="${td}">Phone +1 844-998-2473 (Mon to Sun, 9 to 6 PT), contact@urevo.com, live chat</td></tr>
               <tr><td class="${td}">WalkingPad</td><td class="${td}">1-year limited (WalkingPad.com purchases; may vary by channel)</td><td class="${td}">walkingpad.com FAQ</td><td class="${td}">Phone 1-(888)-292-4009, contact@walkingpad.com</td></tr>
               <tr><td class="${td}">DeerRun</td><td class="${td}">1 year from receipt</td><td class="${td}">deerruntreadmill.com warranty policy; listings</td><td class="${td}">support@deerruntreadmill.com; +1 888 589 0777 (Mon to Sat)</td></tr>
-              <tr><td class="${td}">Goplus</td><td class="${td}">Not stated</td><td class="${td}">Listings, goplusus.com home page</td><td class="${td}">support@goplusus.com (weekdays); 30-day returns per home page</td></tr>
+              <tr><td class="${td}">Goplus</td><td class="${td}">90-day limited warranty, 30-day returns (checked 29 Dec)</td><td class="${td}">goplusus.com "Our Guarantee" page</td><td class="${td}">support@goplusus.com (weekdays); 30-day returns per home page</td></tr>
               <tr><td class="${td}">Cardirun</td><td class="${td}">2 years + lifetime tech support (Bosch model)</td><td class="${td}">Amazon listing</td><td class="${td}">Through the Amazon seller</td></tr>
               <tr><td class="${td}">Trisomy</td><td class="${td}">2 years + lifetime tech support (one listing says 1 year)</td><td class="${td}">Amazon listings</td><td class="${td}">Through the Amazon seller; "24/7 service" stated</td></tr>
               <tr><td class="${td}">Toputure</td><td class="${td}">2-year limited direct; listings say 1 year; site not responsible for Amazon orders</td><td class="${td}">toputure.com warranty page; listings</td><td class="${td}">help@toputure.com (weekdays)</td></tr>
               <tr><td class="${td}">Rhythm Fun</td><td class="${td}">Not stated</td><td class="${td}">Amazon listings</td><td class="${td}">Through the Amazon seller</td></tr>
               <tr><td class="${td}">WELLFIT</td><td class="${td}">3 yr frame, 1 yr motor/parts, lifetime tech support (basic pad)</td><td class="${td}">Amazon listing</td><td class="${td}">Through the Amazon seller</td></tr>
-              <tr><td class="${td}">MERACH</td><td class="${td}">3 years (W60)</td><td class="${td}">Amazon listing</td><td class="${td}">Through the Amazon seller and MERACH app</td></tr>
+              <tr><td class="${td}">MERACH</td><td class="${td}">3 years on the W60 listing; maker site says 1 year, 2 with registration (29 Dec)</td><td class="${td}">Amazon listing; merachfit.com warranty page</td><td class="${td}">Phone +1 (833) 529-6620 (Mon to Fri, 8 to 8 ET), info.us@merachfit.com</td></tr>
               <tr><td class="${td}">Yagud</td><td class="${td}">Not stated</td><td class="${td}">Amazon listing</td><td class="${td}">"Customer support team" via the seller</td></tr>
             </tbody>
           </table></div>
           <p>
             Two lessons from the table. First, we could confirm a direct way to reach the brand on its own
-            website for only five of them (UREVO, WalkingPad, DeerRun, Toputure and Goplus, the last by email only);
+            website for six of them (UREVO, WalkingPad, DeerRun, MERACH, Toputure and Goplus, the last two by email only);
             for the rest, the route we could confirm is the Amazon seller page. That is fine while Amazon's return window is
             open and less fine in month thirteen. Second, a longer number on a listing does not always mean more
             cover: WELLFIT's 3 years applies to the frame, which is the part least likely to fail, while the motor
@@ -551,7 +553,7 @@ export default {
     },
     {
       q: 'Which walking pad brand has the best warranty?',
-      a: `Among the listings we read on 22 December 2026, MERACH's W60 stated 3 years and WELLFIT's basic pad 3 years on the frame with 1 year on the motor and parts. Cardirun's Bosch model, Trisomy and Toputure (when bought direct) stated 2 years. UREVO gives 1 year plus 180 days if you register the pad in its app.`,
+      a: `Among the listings we read on 22 December 2026, MERACH's W60 stated 3 years and WELLFIT's basic pad 3 years on the frame with 1 year on the motor and parts, though MERACH's own warranty page, checked on 29 December, gives 1 year rising to 2 with registration. Cardirun's Bosch model, Trisomy and Toputure (when bought direct) stated 2 years. UREVO gives 1 year plus 180 days if you register the pad in its app, and Goplus's site states a 90-day limited warranty.`,
     },
     {
       q: 'Which walking pad brand holds the most weight?',
