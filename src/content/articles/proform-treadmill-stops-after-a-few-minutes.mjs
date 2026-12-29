@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 18, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-12-07',
-  modified: '2026-12-18',
+  modified: '2026-12-29',
   h1: ['ProForm Treadmill Stops After a Few Minutes:', 'Why It Runs, Then Quits, and What the Manual Says to Do'],
   standfirst:
     'When a ProForm runs for a few minutes and then stops, ProForm&rsquo;s own manuals point to a short list: the power switch beside the cord has tripped, the key has been pulled or is not seated, the circuit or surge suppressor is wrong for the treadmill, the workout simply ended, or the belt is so tight it is loading the motor. Here is each one, with the exact fix the manual gives and the point at which iFIT Member Care takes over.',
@@ -99,7 +99,7 @@ export default {
            If your XP 542 is stuck on incline or rushes to maximum when you switch it on, our <a href="/proform-xp-542-treadmill-troubleshooting/">ProForm XP 542 troubleshooting</a> guide walks through the manual's key-pull recalibration step by step.
            If yours is the folding PFTL96008 model, our <a href="/proform-680-lt-treadmill-troubleshooting/">ProForm 680 LT troubleshooting</a> guide has the manual's exact belt, breaker and incline steps.
            If your belt gets faster without you touching anything, our guide to a <a href="/proform-treadmill-speeds-up-on-its-own/">ProForm treadmill that speeds up on its own</a> sorts the cause by console type.
-          </p>
+           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean.</p>
           <ol>
             <li><strong>Check the power switch.</strong> It sits on the treadmill frame near the power cord. If the
             switch has tripped, wait for five minutes and then press the switch back in.</li>

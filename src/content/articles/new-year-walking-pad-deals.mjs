@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'New Year 2027',
   updated: 'December 2026',
-  updatedLong: 'December 26, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-11-30',
-  modified: '2026-12-26',
+  modified: '2026-12-29',
   socialProof: '1.1k',
   h1: ['New Year', 'Walking Pad Deals 2027'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             Cyber Monday: our <a href="/cyber-monday-walking-pad-deals/" class="${a}">Cyber Monday walking pad page</a> read
             Amazon on Black Friday, 27 November, and this page read it again on 30 November. The gap is plain arithmetic:
             the 26 December Amazon price minus the low, divided by the low.
-          </p>
+           When to buy a pad: our <a href="/best-time-to-buy-a-walking-pad/" class="text-[#0F62FE] font-medium">best time to buy a walking pad</a> guide shows that 10 of 11 pads we re-priced on 29 Dec 2026 cost 5.9% to 42.9% more than in Black Friday week.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[860px] w-full text-sm border-collapse">
             <thead>
               <tr>

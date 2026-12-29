@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-10-28',
-  modified: '2026-12-01',
+  modified: '2026-12-29',
   socialProof: '2.1k',
   h1: ['Black Friday Treadmill Deals', 'Under $1,000'],
   standfirst:
@@ -87,7 +87,7 @@ export default {
             against the manufacturer and an independent source. Motor horsepower is missing from
             four of the six, because the brands either do not publish it or publish figures that
             other sources contradict.
-          </p>`,
+           If your budget stops at $1,000, our guide to the <a href="/best-treadmills-with-decline-under-1000/" class="text-[#0F62FE] font-medium">best treadmills with decline under $1000</a> names five machines from -1% to -5%, led by the NordicTrack Commercial LE at $999.99.</p>`,
     },
     {
       id: 'discounts',

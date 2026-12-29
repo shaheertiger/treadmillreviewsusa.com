@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-10-08',
-  modified: '2026-12-27',
+  modified: '2026-12-29',
   socialProof: '1.9k',
   h1: ['Treadmill Overheating:', 'Why the Motor Runs Hot and What to Do'],
   standfirst:
@@ -57,7 +57,7 @@ export default {
             smell of burning, stop using the machine now and go to the burning smell rule further
             down this page before anything else; identifying the smell is the quickest route to
             the cause. If the heat seems to come from the motor itself, see <a href="/how-to-tell-if-treadmill-motor-is-bad/" class="text-[#0F62FE] font-medium">how to tell if a treadmill motor is bad</a>.
-           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means. If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads.</p>`,
+           If the console lights but the belt still won’t run, our guide to a <a href="/horizon-treadmill-belt-not-moving/" class="text-[#0F62FE] font-medium">Horizon treadmill belt not moving</a> walks through Horizon’s own manuals model by model, from the CT7.1 and 3.3T to the T101 and 7.0 AT, including what E-1 means. If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. Only four Amazon walking pads say they have a cooling fan, and every one cools the motor rather than you; our guide to the <a href="/best-walking-pads-with-cooling-fan/" class="text-[#0F62FE] font-medium">best walking pad with cooling fan</a> names them and explains how to add a fan that does cool you. Codes differ by model year: a 2023 Sole shows E1 to E7, a 2026 Sole shows E01 to E31, and the ST90 has its own list, all set out in our guide to <a href="/sole-treadmill-error-codes/" class="text-[#0F62FE] font-medium">Sole treadmill error codes</a>.</p>`,
     },
     {
       id: 'normal-warmth',

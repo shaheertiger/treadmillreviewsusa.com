@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-10-15',
-  modified: '2026-12-28',
+  modified: '2026-12-29',
   socialProof: '2.2k',
   h1: ['Best Quiet Walking Pads', 'for Apartments'],
   standfirst:
@@ -72,7 +72,7 @@ export default {
             range we saw and who each machine suits. You will not find a decibel figure in any
             specification line: no two listings measure noise the same way, and the figures that do
             appear are discussed in the descriptions as claims.
-           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model. If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices. If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states. If your budget stops at $150, our guide to the <a href="/best-walking-pads-under-150/" class="text-[#0F62FE] font-medium">best walking pads under $150</a> compares seven pads from $115.99 to $149.99 on 28 December 2026, from a 340 lb Goplus with a fold-up handle to a 15% incline YPOO. If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
+           Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model. If you are choosing between the two brands, our <a href="/merach-vs-kingsmith-walking-pad/" class="text-[#0F62FE] font-medium">Merach vs KingSmith walking pad</a> comparison puts the W50 and W60 against the WalkingPad Z1, C2 and A1 Pro at 26 December 2026 prices. If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states. If your budget stops at $150, our guide to the <a href="/best-walking-pads-under-150/" class="text-[#0F62FE] font-medium">best walking pads under $150</a> compares seven pads from $115.99 to $149.99 on 28 December 2026, from a 340 lb Goplus with a fold-up handle to a 15% incline YPOO. If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets. Only four Amazon walking pads say they have a cooling fan, and every one cools the motor rather than you; our guide to the <a href="/best-walking-pads-with-cooling-fan/" class="text-[#0F62FE] font-medium">best walking pad with cooling fan</a> names them and explains how to add a fan that does cool you. When to buy a pad: our <a href="/best-time-to-buy-a-walking-pad/" class="text-[#0F62FE] font-medium">best time to buy a walking pad</a> guide shows that 10 of 11 pads we re-priced on 29 Dec 2026 cost 5.9% to 42.9% more than in Black Friday week.</p>
           <p>
             Three of the five are WalkingPad models. That is not a preference for the brand: its
             product pages, a long-running independent reviewer and a second retailer agreed with each

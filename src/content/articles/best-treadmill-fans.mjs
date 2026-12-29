@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmill Fans',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-10-15',
-  modified: '2026-11-30',
+  modified: '2026-12-29',
   socialProof: '1.6k',
   h1: ['Best Fans', 'for Treadmill Running'],
   standfirst:
@@ -66,7 +66,7 @@ export default {
             and an independent source state, and the price range we saw. The first three suit an
             indoor room; the two Lasko fans are built for garages and workshops and are louder and
             more utilitarian.
-          </p>
+           Only four Amazon walking pads say they have a cooling fan, and every one cools the motor rather than you; our guide to the <a href="/best-walking-pads-with-cooling-fan/" class="text-[#0F62FE] font-medium">best walking pad with cooling fan</a> names them and explains how to add a fan that does cool you.</p>
           <p>
             Whichever you choose, the placement section below matters as much as the model. A good
             fan on the floor blowing at your shins does less than a modest fan raised and aimed at

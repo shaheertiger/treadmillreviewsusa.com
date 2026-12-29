@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-12-27',
-  modified: '2026-12-27',
+  modified: '2026-12-29',
   h1: ['NordicTrack Treadmill Error Codes:', 'What E1, E6 and E20 to E24 Mean, From the Manuals'],
   standfirst:
     'Only a few NordicTrack treadmills print error codes in their manuals, and they do not agree with each other. On the PowerTread 1750 and 2000, E1 is an incline error and E20 to E24 are speed errors; on the PowerTread 1500, E6 is the incline error and E1 is the speed error. Newer T Series, C Series and Commercial manuals we read have no code list at all. Here is every code we found, word for word from the manual, and what to do about each.',
@@ -89,7 +89,7 @@ export default {
             the codes sit under a troubleshooting heading that reads &ldquo;An error code appears on the console&rdquo;,
             listed after the two power symptoms. The meaning column is the manual&rsquo;s own wording; the action column
             is its instruction, with nothing added.
-           On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals.</p>
+           On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals. Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean. Codes differ by model year: a 2023 Sole shows E1 to E7, a 2026 Sole shows E01 to E31, and the ST90 has its own list, all set out in our guide to <a href="/sole-treadmill-error-codes/" class="text-[#0F62FE] font-medium">Sole treadmill error codes</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

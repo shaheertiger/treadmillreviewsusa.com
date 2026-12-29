@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'ProForm Pro 5000',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-09-15',
-  modified: '2026-12-07',
+  modified: '2026-12-29',
   socialProof: '2.4k',
   h1: ['ProForm Pro 5000', 'Treadmill Review'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             gives you margin when fatigue makes foot placement wander, which is precisely when you
             do not want to think about the rails. On runs past the hour mark that stops feeling
             like a luxury.
-          </p>
+           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean.</p>
           <p>
             The 3.75 CHP motor is genuinely more than a home runner needs. Anything at or above
             3.0 CHP will hold pace for an ordinary runner, and the returns above that are small —

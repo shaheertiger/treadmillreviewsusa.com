@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-29',
   socialProof: '2.3k',
   h1: ['Sole vs', 'NordicTrack'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
             towards NordicTrack, the
             <a href="/best-nordictrack-treadmills/" class="text-[#0F62FE] font-medium">NordicTrack range guide</a>
             does the same for its seven current models.
-          </p>`,
+           Codes differ by model year: a 2023 Sole shows E1 to E7, a 2026 Sole shows E01 to E31, and the ST90 has its own list, all set out in our guide to <a href="/sole-treadmill-error-codes/" class="text-[#0F62FE] font-medium">Sole treadmill error codes</a>.</p>`,
     },
     {
       id: 'philosophy',

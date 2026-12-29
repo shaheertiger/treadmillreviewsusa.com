@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-11-21',
-  modified: '2026-12-14',
+  modified: '2026-12-29',
   socialProof: '1.6k',
   h1: ['Best Treadmills for Hiking', 'Incline and Decline for Trail Prep'],
   standfirst:
@@ -206,7 +206,7 @@ export default {
             If you are not sure the descent is worth paying for, read
             <a href="/what-is-treadmill-decline-good-for/" class="text-[#0F62FE] font-medium">what treadmill decline is good for</a>
             before you choose.
-          </p>
+           If your budget stops at $1,000, our guide to the <a href="/best-treadmills-with-decline-under-1000/" class="text-[#0F62FE] font-medium">best treadmills with decline under $1000</a> names five machines from -1% to -5%, led by the NordicTrack Commercial LE at $999.99.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr>
               <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pick</th>

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 18, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-12-18',
-  modified: '2026-12-18',
+  modified: '2026-12-29',
   socialProof: '1.0k',
   h1: ['ProForm XP 542 Treadmill Troubleshooting:', 'Stuck Incline, Power, Belt and Display Fixes From the Manual'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             the console&rsquo;s idea of the incline no longer matches the deck, and it can refuse to move, stop
             short or sit at the wrong level. Recalibration drives the deck to both ends of its travel so the
             console can learn them again.
-          </p>
+           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean.</p>
           <ol>
             <li><strong>Clear the treadmill.</strong> Nobody on the deck, nothing under it, and the frame
             fully lowered and unfolded.</li>

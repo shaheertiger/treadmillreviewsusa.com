@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-11-30',
-  modified: '2026-12-07',
+  modified: '2026-12-29',
   socialProof: '1.1k',
   h1: ['Treadmill Fan', 'Not Working?'],
   standfirst:
@@ -90,7 +90,7 @@ export default {
             controlled.</strong> That sounds obvious, but listings blur the line between a fan built into the console and a
             clip-on USB fan packed in the box, and consoles switch fans in very different ways. Here is what the manuals and
             support pages we read on 30 November 2026 say.
-          </p>
+           Only four Amazon walking pads say they have a cooling fan, and every one cools the motor rather than you; our guide to the <a href="/best-walking-pads-with-cooling-fan/" class="text-[#0F62FE] font-medium">best walking pad with cooling fan</a> names them and explains how to add a fan that does cool you.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Treadmill</th><th class="${th}">Where the fan is named</th><th class="${th}">How the manual says it is controlled</th></tr></thead>
             <tbody>

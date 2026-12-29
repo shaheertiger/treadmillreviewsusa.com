@@ -10,9 +10,9 @@ export default {
   crumbLabel: 'Best Time of Year to Buy a Treadmill',
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-09-08',
-  modified: '2026-12-24',
+  modified: '2026-12-29',
   socialProof: '3.3k',
   h1: ['Best Time of Year to', 'Buy a Treadmill'],
   standfirst:
@@ -56,7 +56,7 @@ export default {
             strong incentive to clear stock before a model-year changeover rather than carry it,
             which is where the deepest reductions come from.
            If you are also kitting out the rest of a home gym, our guide to the <a href="/best-time-to-buy-exercise-equipment/">best time to buy exercise equipment</a> covers bikes, rowers, weights and <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pads</a>.
-          </p>
+           When to buy a pad: our <a href="/best-time-to-buy-a-walking-pad/" class="text-[#0F62FE] font-medium">best time to buy a walking pad</a> guide shows that 10 of 11 pads we re-priced on 29 Dec 2026 cost 5.9% to 42.9% more than in Black Friday week.</p>
           <p>
             <strong>Model years turn over on a predictable schedule.</strong> Most manufacturers
             refresh consoles annually while changing very little mechanically. An outgoing model

@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Sole F89 Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-29',
   socialProof: '1.7k',
   h1: ['Sole F89', 'Treadmill Review'],
   standfirst:
@@ -88,7 +88,7 @@ export default {
             <a href="/sole-f63-treadmill/" class="text-[#0F62FE] font-medium">Sole F63</a>
             does the core job for far less. We have not tested the F89; everything below is what
             Sole and independent reviewers have published.
-          </p>`,
+           Codes differ by model year: a 2023 Sole shows E1 to E7, a 2026 Sole shows E01 to E31, and the ST90 has its own list, all set out in our guide to <a href="/sole-treadmill-error-codes/" class="text-[#0F62FE] font-medium">Sole treadmill error codes</a>.</p>`,
     },
     {
       id: 'what-it-was',

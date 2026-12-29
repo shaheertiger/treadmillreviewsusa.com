@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'ProForm Carbon Pro 9000',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-29',
   socialProof: '1.2k',
   h1: ['ProForm Carbon Pro 9000', 'Treadmill Review'],
   standfirst:
@@ -85,7 +85,7 @@ export default {
             For the whole current ProForm range ranked, see our
             <a href="/best-proform-treadmills/" class="text-[#0F62FE] font-medium">best ProForm treadmills</a>
             roundup.
-          </p>`,
+           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean.</p>`,
     },
     {
       id: 'which-9000',

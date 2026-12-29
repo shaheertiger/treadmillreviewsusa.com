@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-12-28',
-  modified: '2026-12-28',
+  modified: '2026-12-29',
   method:
     'How we chose: Amazon listings (titles and bullet points) read through Amazon’s product API on 28 Dec 2026, every pick priced at or under $150 that day. Not tested hands-on.',
   h1: ['Best Walking Pads', 'Under $150'],
@@ -89,7 +89,7 @@ export default {
             listing before you order, and if it has climbed past $150, the
             <a href="/best-treadmills-under-200/" class="text-[#0F62FE] font-medium">best treadmills under $200</a>
             page covers the next step up.
-           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>`,
+           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets. When to buy a pad: our <a href="/best-time-to-buy-a-walking-pad/" class="text-[#0F62FE] font-medium">best time to buy a walking pad</a> guide shows that 10 of 11 pads we re-priced on 29 Dec 2026 cost 5.9% to 42.9% more than in Black Friday week. If your budget runs to $300, our guide to the <a href="/best-incline-walking-pads-under-300/" class="text-[#0F62FE] font-medium">best incline walking pads under $300</a> compares seven pads from $219.99 to $299.99 on 29 December 2026, from a 450 lb PACEROCKER with a three-year warranty to a WELLFIT with handrails and 7.6 mph.</p>`,
     },
     {
       id: 'picks',

@@ -146,14 +146,14 @@ Format: `slug` — Title — hub → group — Amazon search to start from
 ### Added 2026-12-26 (refill at 9 open: treadmill/pad roundups still win on DuckDuckGo (1.89x) and Bing (2x); slugs carry "treadmill" or "walking-pad" so perf-report types them; each checked unused today against src/content/articles and src/pages (near-duplicates of existing pages dropped: handle+incline pads, tall runners, screens, long warranty, incline under $1,000, manual incline, fans); writer must find 5+ real Amazon/maker listings or stop)
 
 - [x] `best-walking-pads-under-150` — Best Walking Pads Under $150 (2026): Cheapest Pads Worth Buying — /best/ → walking pad group — parent /best-cheap-walking-pads/
-- [ ] `best-incline-walking-pads-under-300` — Best Incline Walking Pads Under $300 (2026) — /best/ → walking pad group — parent /best-walking-pads-with-incline/ (FROZEN, link only)
+- [x] `best-incline-walking-pads-under-300` — Best Incline Walking Pads Under $300 (2026) — /best/ → walking pad group — parent /best-walking-pads-with-incline/ (FROZEN, link only)
 - [ ] `best-folding-treadmills-under-500` — Best Folding Treadmills Under $500 (2026) — /best/ → folding group — parent /best-treadmills-under-500/
 - [x] `best-commercial-walking-pads` — Best Commercial-Grade Walking Pads (2026): Office and Heavy Use — /best/ → walking pad group — parent /best-walking-pads/
 - [ ] `best-low-step-up-walking-pads` — Best Low Step-Up Walking Pads (2026): Lowest Decks Measured by Makers — /best/ → walking pad group — parent /best-walking-pads/; link /best-treadmills-for-arthritis/
-- [ ] `best-walking-pads-with-cooling-fan` — Best Walking Pads With a Fan (2026) — /best/ → walking pad group — parent /best-walking-pads/ (check /best-treadmills-with-fan/ is treadmills only)
+- [x] `best-walking-pads-with-cooling-fan` — Best Walking Pads With a Fan (2026) — /best/ → walking pad group — parent /best-walking-pads/ (check /best-treadmills-with-fan/ is treadmills only)
 - [ ] `best-treadmills-with-15-percent-incline` — Best Treadmills With 15% Incline (2026) — /best/ → features group — parent /best-incline-treadmills/ (FROZEN, link only)
 - [ ] `best-treadmills-with-22-inch-belt` — Best Treadmills With a 22-Inch Belt (2026): Wide Decks Priced — /best/ → features group — parent /treadmill-belt-size-guide/ (FROZEN, link only)
-- [ ] `best-treadmills-with-decline-under-1000` — Best Treadmills With Decline Under $1,000 (2026) — /best/ → features group — parent /best-treadmills-with-decline/
+- [x] `best-treadmills-with-decline-under-1000` — Best Treadmills With Decline Under $1,000 (2026) — /best/ → features group — parent /best-treadmills-with-decline/
 - [ ] `best-treadmills-with-heart-rate-control` — Best Treadmills With Heart Rate Control Programs (2026) — /best/ → features group — parent /best-treadmills-with-heart-rate-monitor/
 - [ ] `best-treadmills-with-touchscreen-under-1000` — Best Treadmills With a Touchscreen Under $1,000 (2026) — /best/ → features group — parent /best-treadmills-with-screens/
 - [ ] `best-treadmills-with-wifi` — Best Treadmills With Wi-Fi (2026): Built-In Apps and Updates — /best/ → features group — parent /best-treadmill-workout-apps/

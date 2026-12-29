@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Sole TT8 Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-11-05',
-  modified: '2026-12-21',
+  modified: '2026-12-29',
   socialProof: '1.6k',
   h1: ['Sole TT8', 'Treadmill Review'],
   standfirst:
@@ -131,7 +131,7 @@ export default {
             <a href="#versions" class="text-[#0F62FE] font-medium">versions section</a> below sets out
             the differences. We have not tested the TT8; what follows is what Sole’s figures and
             independent coverage show.
-           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>`,
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>. Codes differ by model year: a 2023 Sole shows E1 to E7, a 2026 Sole shows E01 to E31, and the ST90 has its own list, all set out in our guide to <a href="/sole-treadmill-error-codes/" class="text-[#0F62FE] font-medium">Sole treadmill error codes</a>.</p>`,
     },
     {
       id: 'specifications',

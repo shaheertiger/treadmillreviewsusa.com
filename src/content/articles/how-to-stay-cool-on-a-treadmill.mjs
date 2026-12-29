@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 29, 2026',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2026-12-29',
   socialProof: '1.7k',
   h1: ['How to Stay Cool', 'on a Treadmill'],
   standfirst:
@@ -57,7 +57,7 @@ export default {
             owning. If you have come here because your treadmill itself is getting hot, smelling
             or cutting out, that is a different problem: see our guide to
             <a href="/treadmill-overheating/" class="text-[#0F62FE] font-medium">a treadmill that overheats</a>.
-          </p>`,
+           Only four Amazon walking pads say they have a cooling fan, and every one cools the motor rather than you; our guide to the <a href="/best-walking-pads-with-cooling-fan/" class="text-[#0F62FE] font-medium">best walking pad with cooling fan</a> names them and explains how to add a fan that does cool you.</p>`,
     },
     {
       id: 'why-hotter',
