@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 29, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-07',
-  modified: '2026-12-29',
+  modified: '2026-12-30',
   socialProof: '1.1k',
   h1: ['ProForm Carbon Pro 9000', 'vs Carbon TLS'],
   standfirst:
@@ -125,7 +125,7 @@ export default {
             ProForm’s own product pages as recorded in our two reviews on 13 and 14 October 2026. ProForm’s site
             refused our requests on 7 December, so where a figure comes only from ProForm’s October pages, the
             source column says so. Rows in bold are the ones that decide most purchases.
-           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean.</p>
+           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean. Own the Sears-era 735 CS? Our <a href="/proform-735-cs-treadmill/" class="text-[#0F62FE] font-medium">ProForm 735CS troubleshooting</a> guide gives that manual's 3 to 4 inch belt lift, two-bolt tracking turns and key-pull incline recalibration.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Folding Exercise Bikes',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-30',
   socialProof: '1.8k',
   h1: ['Best Folding Exercise Bikes', 'for Small Spaces'],
   standfirst:
@@ -75,7 +75,7 @@ export default {
             the price range we saw, and who the bike suits. Three of the five are plain upright X-bikes; two
             have a reclining backrest and can be ridden more like a recumbent. All five use magnetic or
             manual tension resistance and fold on a hinge at the center of the X.
-          </p>
+           If your budget stops at $500, our guide to the <a href="/best-folding-treadmills-under-500/" class="text-[#0F62FE] font-medium">best folding treadmill under $500</a> compares seven folding machines from $269.99, with 42.5 to 51-inch belts and up to 18% incline.</p>
           <p>
             Expect conflicts. In this category the same bike is often sold in several colors and versions
             with slightly different specifications, and independent reviews sometimes test an earlier

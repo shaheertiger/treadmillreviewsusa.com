@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'ProForm Carbon Pro 9000',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 29, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-10-14',
-  modified: '2026-12-29',
+  modified: '2026-12-30',
   socialProof: '1.2k',
   h1: ['ProForm Carbon Pro 9000', 'Treadmill Review'],
   standfirst:
@@ -85,7 +85,7 @@ export default {
             For the whole current ProForm range ranked, see our
             <a href="/best-proform-treadmills/" class="text-[#0F62FE] font-medium">best ProForm treadmills</a>
             roundup.
-           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean.</p>`,
+           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean. Own the Sears-era 735 CS? Our <a href="/proform-735-cs-treadmill/" class="text-[#0F62FE] font-medium">ProForm 735CS troubleshooting</a> guide gives that manual's 3 to 4 inch belt lift, two-bolt tracking turns and key-pull incline recalibration.</p>`,
     },
     {
       id: 'which-9000',

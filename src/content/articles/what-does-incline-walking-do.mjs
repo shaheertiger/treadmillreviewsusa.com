@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-10-09',
-  modified: '2026-12-16',
+  modified: '2026-12-30',
   socialProof: '2.4k',
   h1: ['What Does Incline', 'Walking Do?'],
   standfirst:
@@ -53,7 +53,7 @@ export default {
             on steep settings, quietly removes a large part of the benefit. The sections below
             take each of these in turn.
            For a closer look at the gentle end of the console, including how 1% to 5% compare, see <a href="/what-is-3-incline-on-a-treadmill/">what 3% incline is on a treadmill</a>.
-          </p>`,
+           For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile.</p>`,
     },
     {
       id: 'heart-rate',

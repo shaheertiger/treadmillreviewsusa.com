@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Streamdale Folding Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 1, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-10-14',
-  modified: '2026-12-01',
+  modified: '2026-12-30',
   socialProof: '1.2k',
   h1: ['Streamdale Folding Treadmill:', 'Who Sells It and What to Check'],
   standfirst:
@@ -56,7 +56,7 @@ export default {
             still drawn to a Streamdale listing, the checks in the
             <a href="#what-to-check" class="text-[#0F62FE] font-medium">what to check</a>
             section will tell you whether that particular one is worth the risk. <a href="/oma-treadmills/" class="text-[#0F62FE] font-medium">OMA’s folding treadmills</a> raise a similar question, with warranty terms that vary from listing to listing.
-          </p>`,
+           If the treadmill has to be put away after each walk, our guide to the <a href="/best-folding-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best folding treadmills for seniors</a> compares six machines by how much lifting the fold takes, folded size, step-up height and start speed. If your budget stops at $500, our guide to the <a href="/best-folding-treadmills-under-500/" class="text-[#0F62FE] font-medium">best folding treadmill under $500</a> compares seven folding machines from $269.99, with 42.5 to 51-inch belts and up to 18% incline.</p>`,
     },
     {
       id: 'who-is-streamdale',

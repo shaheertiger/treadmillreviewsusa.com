@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Guide',
   updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-24',
-  modified: '2026-12-24',
+  modified: '2026-12-30',
   socialProof: '1.1k',
   h1: ['Gym Treadmill Incline Settings:', 'What the Numbers Mean'],
   standfirst:
@@ -72,7 +72,7 @@ export default {
             100 feet of horizontal distance, you would finish 6 feet higher than you started. Over a
             horizontal mile (5,280 feet) the same 6% slope gains about 317 feet. That is the number
             the console means when it shows 6.0, whether the maker prints a % sign or not.
-          </p>
+           For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile.</p>
           <p>
             Degrees measure something different: the angle between the deck and the floor. The two
             are linked by trigonometry, angle = atan(grade / 100), and at treadmill grades the

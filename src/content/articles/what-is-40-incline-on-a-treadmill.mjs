@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-08',
-  modified: '2026-12-14',
+  modified: '2026-12-30',
   socialProof: '1.1k',
   h1: ['What Is 40% Incline', 'on a Treadmill?'],
   standfirst:
@@ -75,7 +75,7 @@ export default {
             rises 40 units for every 100 units across, so it is also 2 in 5, or 1 in 2.5. Every
             figure below follows from that ratio by arithmetic. None of it was measured on a
             machine.
-          </p>
+           For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile.</p>
           <ul>
             <li><strong>Angle:</strong> arctan(0.40) = 21.80 degrees. The divide-by-1.75 shortcut
             that works well at 10 or 15% breaks down here: it gives 22.9 degrees, more than a

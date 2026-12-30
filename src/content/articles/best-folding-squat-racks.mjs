@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Folding Squat Racks',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-10-19',
-  modified: '2026-11-28',
+  modified: '2026-12-30',
   socialProof: '1.9k',
   h1: ['Best Folding Squat Rack', 'for a Garage or Spare Room'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             Each card gives the upright size, height, depth and rating we could confirm from two
             sources, the price range we saw, and who the rack suits. Read the mounting line and the
             height first: they decide whether the rack can go on your wall and under your ceiling.
-          </p>
+           If the treadmill has to be put away after each walk, our guide to the <a href="/best-folding-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best folding treadmills for seniors</a> compares six machines by how much lifting the fold takes, folded size, step-up height and start speed. If your budget stops at $500, our guide to the <a href="/best-folding-treadmills-under-500/" class="text-[#0F62FE] font-medium">best folding treadmill under $500</a> compares seven folding machines from $269.99, with 42.5 to 51-inch belts and up to 18% incline.</p>
           <p>
             The cards are in no strict order after the first two. Where a maker and an independent
             source disagreed on a figure, the card says so rather than choosing one.

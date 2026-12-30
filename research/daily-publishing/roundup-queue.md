@@ -147,11 +147,11 @@ Format: `slug` — Title — hub → group — Amazon search to start from
 
 - [x] `best-walking-pads-under-150` — Best Walking Pads Under $150 (2026): Cheapest Pads Worth Buying — /best/ → walking pad group — parent /best-cheap-walking-pads/
 - [x] `best-incline-walking-pads-under-300` — Best Incline Walking Pads Under $300 (2026) — /best/ → walking pad group — parent /best-walking-pads-with-incline/ (FROZEN, link only)
-- [ ] `best-folding-treadmills-under-500` — Best Folding Treadmills Under $500 (2026) — /best/ → folding group — parent /best-treadmills-under-500/
+- [x] `best-folding-treadmills-under-500` — Best Folding Treadmills Under $500 (2026) — /best/ → folding group — parent /best-treadmills-under-500/
 - [x] `best-commercial-walking-pads` — Best Commercial-Grade Walking Pads (2026): Office and Heavy Use — /best/ → walking pad group — parent /best-walking-pads/
-- [ ] `best-low-step-up-walking-pads` — Best Low Step-Up Walking Pads (2026): Lowest Decks Measured by Makers — /best/ → walking pad group — parent /best-walking-pads/; link /best-treadmills-for-arthritis/
+- [x] `best-low-step-up-walking-pads` — Best Low Step-Up Walking Pads (2026): Lowest Decks Measured by Makers — /best/ → walking pad group — parent /best-walking-pads/; link /best-treadmills-for-arthritis/
 - [x] `best-walking-pads-with-cooling-fan` — Best Walking Pads With a Fan (2026) — /best/ → walking pad group — parent /best-walking-pads/ (check /best-treadmills-with-fan/ is treadmills only)
-- [ ] `best-treadmills-with-15-percent-incline` — Best Treadmills With 15% Incline (2026) — /best/ → features group — parent /best-incline-treadmills/ (FROZEN, link only)
+- [x] `best-treadmills-with-15-percent-incline` — Best Treadmills With 15% Incline (2026) — /best/ → features group — parent /best-incline-treadmills/ (FROZEN, link only)
 - [ ] `best-treadmills-with-22-inch-belt` — Best Treadmills With a 22-Inch Belt (2026): Wide Decks Priced — /best/ → features group — parent /treadmill-belt-size-guide/ (FROZEN, link only)
 - [x] `best-treadmills-with-decline-under-1000` — Best Treadmills With Decline Under $1,000 (2026) — /best/ → features group — parent /best-treadmills-with-decline/
 - [ ] `best-treadmills-with-heart-rate-control` — Best Treadmills With Heart Rate Control Programs (2026) — /best/ → features group — parent /best-treadmills-with-heart-rate-monitor/

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 26, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-26',
-  modified: '2026-12-26',
+  modified: '2026-12-30',
   socialProof: '1.1k',
   h1: ['Can You Use a NordicTrack T Series', 'Without iFIT?'],
   standfirst:
@@ -208,7 +208,7 @@ export default {
             Amazon</a> on 26 December 2026. The older ones are the T Series names whose owner's manuals
             we could read on ManualsLib the same day. Model numbers are from the manual cover, or
             from our T Series review where no manual was available.
-          </p>
+           If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

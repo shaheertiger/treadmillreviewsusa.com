@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-11-21',
-  modified: '2026-12-16',
+  modified: '2026-12-30',
   socialProof: '1.1k',
   h1: ['What Is 12 Incline', 'on a Treadmill?'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             The percentage is a ratio of rise to run. A 12% grade rises 12 units for every 100
             units of horizontal distance, so it is also 3 in 25, or roughly 1 in 8.3. Every other
             figure on this page follows from that single ratio with school trigonometry.
-          </p>
+           For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile.</p>
           <ul>
             <li><strong>Angle:</strong> the inverse tangent of 0.12 is 6.84 degrees. Most people
             guess something nearer 12 degrees, which would actually be a grade of about 21%.</li>

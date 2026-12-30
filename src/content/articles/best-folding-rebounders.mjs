@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-07',
-  modified: '2026-12-16',
+  modified: '2026-12-30',
   socialProof: '1.1k',
   h1: ['Best Folding Rebounders', 'Compared by Fold, Folded Size and Setup Time'],
   standfirst:
@@ -64,7 +64,7 @@ export default {
             Seven folding rebounders, each chosen because it is the best answer to a different storage
             question: the quickest fold, the smallest package, the flattest package, the sturdiest hinge-free
             design or the lowest price. Every price is the one Amazon showed on Monday 7 December 2026.
-          </p>
+           If your budget stops at $500, our guide to the <a href="/best-folding-treadmills-under-500/" class="text-[#0F62FE] font-medium">best folding treadmill under $500</a> compares seven folding machines from $269.99, with 42.5 to 51-inch belts and up to 18% incline.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

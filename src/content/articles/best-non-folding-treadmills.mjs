@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-10-15',
-  modified: '2026-12-21',
+  modified: '2026-12-30',
   socialProof: '1.7k',
   h1: ['Best Non-Folding Treadmills', 'for a Permanent Spot at Home'],
   standfirst:
@@ -72,7 +72,7 @@ export default {
             each carries only figures that the maker and at least one independent source agree on,
             and "non-folding" appears on a card only where the maker itself says so — in a
             specification table, a product description or its own buying advice.
-           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>.</p>
+           For every difference side by side, from deck and weight rating to console warranty and the $900 to $1,000 price gap, see our <a href="/landice-l7-vs-l8/" class="text-[#0F62FE] font-medium">Landice L7 vs L8 comparison</a>. If the treadmill has to be put away after each walk, our guide to the <a href="/best-folding-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best folding treadmills for seniors</a> compares six machines by how much lifting the fold takes, folded size, step-up height and start speed. If your budget stops at $500, our guide to the <a href="/best-folding-treadmills-under-500/" class="text-[#0F62FE] font-medium">best folding treadmill under $500</a> compares seven folding machines from $269.99, with 42.5 to 51-inch belts and up to 18% incline.</p>
           <p>
             That last rule sounds pedantic, but it removed one well-known machine from the list,
             and it is a useful habit when you shop: listings and reviews sometimes describe a machine

@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-11-06',
-  modified: '2026-12-07',
+  modified: '2026-12-30',
   socialProof: '2.1k',
   h1: ['The Best Treadmills', 'With iFIT'],
   standfirst:
@@ -68,7 +68,7 @@ export default {
             <a href="/best-nordictrack-treadmills/" class="text-[#0F62FE] font-medium">best NordicTrack treadmills</a>
             roundup covers it. This page is about choosing among iFIT machines you can order from
             Amazon today.
-          </p>`,
+           If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost.</p>`,
     },
     {
       id: 'picks',
