@@ -48,11 +48,11 @@ export default {
             what you pay, for which model, and when.
           </p>
           <ul>
-            <li><strong>Screenless models</strong> (T Series 5, 6.5 S, 7 and Commercial LE, $598.99
+            <li><strong>Screenless models</strong> (T Series 5, 6.5 S, 7 and <a href="/sams-club-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Commercial LE</a>, $598.99
             to $999.99 on Amazon on 30 December 2026): built around <em>iFIT Train</em>, which
             runs on your own phone or tablet. iFIT’s own Amazon listing sells a year of Train for
             $144.</li>
-            <li><strong>Touchscreen models</strong> (T Series 10 and 16, Commercial 1250, 1750
+            <li><strong>Touchscreen models</strong> (T Series 10 and 16, <a href="/nordictrack-commercial-1250-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 1250</a>, 1750
             and 2450, $938.10 to $2,299): built around <em>iFIT Pro</em>. The listings say $39 a
             month; a year of Pro is $396 on Amazon.</li>
             <li><strong>Trial:</strong> the Amazon-exclusive Commercial 1250, 1750 and 2450
@@ -307,7 +307,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Screenless models</h3>
           <p>
             On the LCD models nothing on the console changes when a Train trial ends, because the
-            console never depended on it. The T 6.5 S manual on ManualsLib (model NTL17915-INT.3,
+            console never depended on it. The <a href="/nordictrack-t-6-5-s-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>T 6.5 S</a> manual on ManualsLib (model NTL17915-INT.3,
             an international edition, read 30 December 2026) describes starting the belt by
             inserting the key and pressing Start, a Speed button or a numbered Speed button, and
             says “If you press Start, the belt will begin moving at a low speed.” It also points
@@ -332,7 +332,7 @@ export default {
       html: `          <p>
             <strong>Set up the console, create or log into a free iFIT account when asked, skip or
             decline any paid plan, then press Start or touch Manual Start.</strong> Our parent page
-            walks through the screens step by step from the Commercial 2450 and X22i manuals, so
+            walks through the screens step by step from the Commercial 2450 and <a href="/nordictrack-x22i-incline-trainer-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>X22i</a> manuals, so
             here is only the part that touches money.
           </p>
           <ol>
@@ -371,8 +371,8 @@ export default {
             and manuals say the app does on each family.
           </p>
           <ul>
-            <li><strong>On the screenless models, the app is the screen.</strong> The T Series and
-            Commercial LE listings describe following iFIT trainers “all from your phone or
+            <li><strong>On the screenless models, the app is the screen.</strong> The <a href="/nordictrack-t-series-vs-commercial/" class="text-[#0F62FE] font-medium" data-autolink>T Series and
+            Commercial</a> LE listings describe following iFIT trainers “all from your phone or
             tablet”, and the T 6.5 S manual describes connecting a tablet to the console over
             Bluetooth “via the iFIT app”. The T 5 Series manual says the console “offers access to
             a large and varied library” of iFIT workouts “when you download the iFIT app”.</li>
@@ -418,7 +418,7 @@ export default {
           </p>
           <p>
             The iFIT Pro listing describes Pro as “the companion membership for iFIT-enabled
-            equipment with built-in touch screens from NordicTrack, ProForm, and FreeMotion”, and
+            equipment with built-in touch screens from NordicTrack, ProForm, and <a href="/freemotion-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>FreeMotion</a>”, and
             lists Workout Creator and streaming music, movies and shows among its features. The
             touchscreen NordicTrack listings add that Pro covers streaming “for your whole
             household”. Our parent page records iFIT’s membership page (1 December 2026) as listing

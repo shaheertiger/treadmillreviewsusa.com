@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 9, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-11-23',
-  modified: '2026-12-09',
+  modified: '2026-12-30',
   socialProof: '1.1k',
   h1: ['How Much Does an', 'Incline Trainer Cost?'],
   standfirst:
@@ -68,7 +68,7 @@ export default {
             could not be read on 23 November 2026 (it refused automated requests), so its prices are the ones its checkout
             pages showed on 5 November 2026, when we checked them for our X24 review. Expect them to move around Black
             Friday on 27 November.
-          </p>
+           For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
               <tr>

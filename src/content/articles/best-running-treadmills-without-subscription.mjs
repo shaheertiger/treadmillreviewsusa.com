@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-13',
-  modified: '2026-12-28',
+  modified: '2026-12-30',
   socialProof: '1.1k',
   h1: ['Best Running Treadmills', 'Without a Subscription'],
   standfirst:
@@ -62,7 +62,7 @@ export default {
             the cheapest 60-inch deck, the most console programs, the widest deck, the only decline, the lowest
             price and the steepest climb. Every one reaches 12 mph. Every price is the one Amazon showed on Sunday
             13 December 2026.
-           For walkers who want a handrail treadmill that runs entirely from its console, see our <a href="/best-walking-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best walking treadmills without a subscription</a>, from $349 to about $692 on Amazon. If you want the simplest console and no app at all, our guide to the <a href="/best-treadmills-for-seniors-without-subscription/" class="text-[#0F62FE] font-medium">best treadmill for seniors without subscription</a> compares six machines by start speed, step-up height, rails and warranty.</p>
+           For walkers who want a handrail treadmill that runs entirely from its console, see our <a href="/best-walking-treadmills-without-subscription/" class="text-[#0F62FE] font-medium">best walking treadmills without a subscription</a>, from $349 to about $692 on Amazon. If you want the simplest console and no app at all, our guide to the <a href="/best-treadmills-for-seniors-without-subscription/" class="text-[#0F62FE] font-medium">best treadmill for seniors without subscription</a> compares six machines by start speed, step-up height, rails and warranty. If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

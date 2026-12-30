@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-30',
   h1: ['Calf Pain After', 'Incline Walking'],
   standfirst:
     'Most calf pain after incline walking is a normal muscle working much harder than it does on the flat, and asked to do it too soon or for too long. Lower the grade, build up one change at a time, and know the few patterns, such as one swollen, throbbing calf or pain that stops every time you stand still, that need a doctor rather than a stretch.',
@@ -75,7 +75,7 @@ export default {
             the foot or go up on the toes". On a flat belt they already do a lot of that push-off.
             Tilt the belt and every step also has to lift your body weight a little higher, and
             the calves are among the muscles that pay for it.
-          </p>
+           For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile.</p>
           <p>
             The clearest data on this comes from a treadmill study by Jason Franz and Rodger Kram
             at the University of Colorado, published in <em>Gait &amp; Posture</em> in 2012. Ten young

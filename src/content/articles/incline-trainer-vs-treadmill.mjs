@@ -7,9 +7,9 @@ export default {
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   updated: 'December 2026',
-  updatedLong: 'December 14, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-10-06',
-  modified: '2026-12-14',
+  modified: '2026-12-30',
   socialProof: '1.4k',
   h1: ['Incline Trainer vs', 'Treadmill'],
   standfirst:
@@ -47,7 +47,7 @@ export default {
             Many incline trainers will also let you run, so it is not either-or for a runner who
             hikes. But if you rarely go beyond 15%, the extra money is better spent on a stronger
             motor, a longer deck or a sturdier frame on a standard treadmill.
-          </p>`,
+           For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile.</p>`,
     },
     {
       id: 'what-it-is',

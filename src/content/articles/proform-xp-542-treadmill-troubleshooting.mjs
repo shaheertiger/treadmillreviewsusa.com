@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 29, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-18',
-  modified: '2026-12-29',
+  modified: '2026-12-30',
   socialProof: '1.0k',
   h1: ['ProForm XP 542 Treadmill Troubleshooting:', 'Stuck Incline, Power, Belt and Display Fixes From the Manual'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             the console&rsquo;s idea of the incline no longer matches the deck, and it can refuse to move, stop
             short or sit at the wrong level. Recalibration drives the deck to both ends of its travel so the
             console can learn them again.
-           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean.</p>
+           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean. Own the Sears-era 735 CS? Our <a href="/proform-735-cs-treadmill/" class="text-[#0F62FE] font-medium">ProForm 735CS troubleshooting</a> guide gives that manual's 3 to 4 inch belt lift, two-bolt tracking turns and key-pull incline recalibration.</p>
           <ol>
             <li><strong>Clear the treadmill.</strong> Nobody on the deck, nothing under it, and the frame
             fully lowered and unfolded.</li>

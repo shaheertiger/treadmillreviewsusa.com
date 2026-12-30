@@ -10,9 +10,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-11-21',
-  modified: '2026-12-20',
+  modified: '2026-12-30',
   socialProof: '1.2k',
   h1: ['Best Folding Treadmills With Incline', 'Real Treadmills That Climb, Then Fold Away'],
   standfirst:
@@ -203,7 +203,7 @@ export default {
            If your budget stops at $200, our guide to the <a href="/best-cheap-walking-pads-with-incline/">best cheap walking pads with incline</a> compares seven pads from $99.98 to $195.99, including 12% and 15% auto incline models.
            If your machine needs to climb as well as fit the room, our guide to the <a href="/best-incline-treadmills-for-home/" class="text-[#0F62FE] font-medium">best incline treadmills for home</a> works out the ceiling height and floor space for six picks.
            If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
-           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out. For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile. If the treadmill has to be put away after each walk, our guide to the <a href="/best-folding-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best folding treadmills for seniors</a> compares six machines by how much lifting the fold takes, folded size, step-up height and start speed. If your budget stops at $500, our guide to the <a href="/best-folding-treadmills-under-500/" class="text-[#0F62FE] font-medium">best folding treadmill under $500</a> compares seven folding machines from $269.99, with 42.5 to 51-inch belts and up to 18% incline.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead><tr>
               <th class="${th}">Pick</th>

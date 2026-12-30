@@ -48,7 +48,7 @@ export default {
             20 by 60-inch decks of the machines in our main
             <a href="/best-folding-treadmills/" class="text-[#0F62FE] font-medium">best folding treadmills</a> guide.</li>
             <li>Top speeds run from 7.5 to 10.8 mph; incline from 6% to 18%.</li>
-            <li>Only two listings state a warranty term at all: WELLFIT (3 years frame, 1 year motor and parts)
+            <li>Only two listings state a warranty term at all: <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> (3 years frame, 1 year motor and parts)
             and MERACH&rsquo;s T12 (1 year).</li>
             <li>Prices are Amazon prices seen on 30 December 2026 and move daily; two of these sit exactly on the
             $500 line.</li>
@@ -135,7 +135,7 @@ export default {
           <p>
             Read across the rows and the pattern is clear. Incline is cheap at this price: five of seven have a
             powered incline of 15% or more. Belt length and warranty are what the price saves on. The longest belt
-            here, the Goplus at 51 inches, is still nine inches shorter than the 60-inch deck on the Horizon T202
+            here, the Goplus at 51 inches, is still nine inches shorter than the 60-inch deck on the <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon T202</a>
             that tops our main folding list, and five of seven listings give no warranty term at all.
           </p>`,
     },
@@ -173,7 +173,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            The XTERRA TRX1000 is a useful marker. Earlier this autumn it sold for under $500 and sat on our
+            The <a href="/xterra-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>XTERRA</a> TRX1000 is a useful marker. Earlier this autumn it sold for under $500 and sat on our
             folding and under-$400 lists. On 30 December 2026 XTERRA&rsquo;s own page listed it at $599.99, and
             Amazon showed no price for it. XTERRA&rsquo;s page gives what the step up buys and what it does not: a
             16 by 50-inch surface, 2.25 HP, 0.5 to 10 mph, three manual incline levels, a 250 lb maximum user
@@ -215,7 +215,7 @@ export default {
           </p>
           <p>
             <strong>Flat or low fold.</strong> The JAGJOG listing gives a folded size of 54 by 28.3 by 8.5 inches,
-            low enough to slide under many beds, and the MERACH T12 folds to 49.2 by 25.6 by 27.6 inches, which
+            low enough to slide under many beds, and the <a href="/merach-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>MERACH T12</a> folds to 49.2 by 25.6 by 27.6 inches, which
             suggests the handrail upright folds down over the deck rather than the deck standing up. A flat fold
             takes more floor area than an upright fold, but it can disappear under furniture, which an upright
             treadmill never does.
@@ -296,7 +296,7 @@ export default {
             <strong>Weight limits.</strong> The WELLFIT and THERUN 16% both list 400 lb, the MERACH 18% 350 lb, and
             the JAGJOG and MERACH T12 300 lb. The Goplus and Schwinn listings give no limit. Two listings we looked
             at and left out show why the figure needs care: a cheaper THERUN 12% model (ASIN B0H66K3NBY, $299.98)
-            says 400 lb in its title and 300 lb in its bullets, and the Redliro walking treadmill that our main
+            says 400 lb in its title and 300 lb in its bullets, and the <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a> walking treadmill that our main
             folding guide lists at 400 lb now reads 350 lb on its Amazon listing. When a listing disagrees with
             itself, plan around the lower number. Our
             <a href="/treadmill-weight-limit-by-brand/" class="text-[#0F62FE] font-medium">treadmill weight limits by brand</a>

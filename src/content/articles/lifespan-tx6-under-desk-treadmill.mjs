@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-11-05',
-  modified: '2026-12-27',
+  modified: '2026-12-30',
   socialProof: '1.4k',
   h1: ['LifeSpan TX6-GlowUp', 'Under Desk Treadmill Review'],
   standfirst:
@@ -160,7 +160,7 @@ export default {
             comparison table further down rather than on cards. We have not
             tested the TX6; everything here comes from LifeSpan and independent sources, checked on
             5 November 2026.
-           If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states.</p>`,
+           If the pad will run for most of a working day or be shared, our guide to the <a href="/best-commercial-walking-pads/" class="text-[#0F62FE] font-medium">best commercial walking pads</a> ranks six heavy-duty models by the daily hours, weight limit and warranty each maker states. If the height of the step matters most, our guide to the <a href="/best-low-step-up-walking-pads/" class="text-[#0F62FE] font-medium">best low step up walking pads</a> compares six pads listed at 3.9 to 6 inches tall on 30 December 2026, and explains why no listing gives a true step-up height.</p>`,
     },
     {
       id: 'tx6-vs-glowup',

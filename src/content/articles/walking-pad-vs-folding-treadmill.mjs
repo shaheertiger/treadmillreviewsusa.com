@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 25, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-10-13',
-  modified: '2026-12-25',
+  modified: '2026-12-30',
   socialProof: '2.1k',
   h1: ['Walking Pad vs', 'Folding Treadmill'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
             treadmill. If that middle ground sounds like you, our pick of the
             <a href="/best-walking-pads-with-handrail/" class="text-[#0F62FE] font-medium">best 2-in-1 walking pads with a handrail</a>
             is the place to look. For jogging in particular, our <a href="/best-walking-pads-for-jogging/" class="text-[#0F62FE] font-medium">best walking pads for jogging</a> guide lists the eight whose Amazon listings state a running mode of 6 mph or more, a 40-inch or longer belt and a handrail.
-           Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%.</p>
+           Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%. If the treadmill has to be put away after each walk, our guide to the <a href="/best-folding-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best folding treadmills for seniors</a> compares six machines by how much lifting the fold takes, folded size, step-up height and start speed.</p>
           <p>
             If you are still at the earlier question — a pad or any full-size treadmill, folding or
             not — our broader

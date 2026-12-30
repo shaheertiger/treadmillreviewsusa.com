@@ -58,7 +58,7 @@ export default {
             <li><strong>Stops mid-workout:</strong> breaker, cord, reseat the key, on/off switch; then the helpline.</li>
             <li><strong>Belt slows, slips or drifts:</strong> both rear bolts a 1/4 turn (counterclockwise if it slows, clockwise if it slips); to centre it, turn the two bolts 1/4 turn in opposite directions.</li>
             <li><strong>Incline stuck or wrong:</strong> key in, press Incline, remove the key while it moves, reinsert after a few seconds; the deck goes to maximum and back to minimum.</li>
-            <li><strong>Speed reads wrong:</strong> reed switch (key 21) to magnet (43) gap of about 1/8 inch.</li>
+            <li><strong>Speed reads wrong:</strong> <a href="/treadmill-speed-sensor/" class="text-[#0F62FE] font-medium" data-autolink>reed switch</a> (key 21) to magnet (43) gap of about 1/8 inch.</li>
           </ul>
           <p>
             The 735 CS manual prints no numbered error codes. A &ldquo;d&rdquo; on the console means demo mode,
@@ -106,8 +106,8 @@ export default {
             it, so we could not check whether ProForm still hosts its own copy.
           </p>
           <p>
-            One practical point: the 735 CS shares its console family with other ProForm and NordicTrack
-            treadmills of the time. On 30 December 2026 two Amazon listings for an ICON console (part ECT-2669 or
+            One practical point: the 735 CS shares its console family with other ProForm and <a href="/nordictrack/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack
+            treadmills</a> of the time. On 30 December 2026 two Amazon listings for an ICON console (part ECT-2669 or
             210365) named the ProForm 730CS, 735CS and NordicTrack 4200R in their titles. Shared parts are common
             on ICON-built machines, but always check the part number on your own part, not just the name.
           </p>`,
@@ -259,7 +259,7 @@ export default {
           <p>
             A breaker that trips once after a long session is doing its job. One that trips every workout, or the
             moment the belt starts, points to the motor drawing too much current. On a treadmill this old, the
-            usual reasons are a worn belt and walking platform dragging against each other, a belt tightened well
+            usual reasons are a <a href="/how-often-should-a-treadmill-belt-be-replaced/" class="text-[#0F62FE] font-medium" data-autolink>worn belt</a> and walking platform dragging against each other, a belt tightened well
             past the manual&rsquo;s 3 to 4 inch lift, or a failing drive motor or controller. Fix tension first; if it
             still trips, it is a service job. If the console stays completely dark after all four checks, the
             parts in the electrical path, by the manual&rsquo;s part list, are the Power Cord (27), Circuit Breaker
@@ -313,7 +313,7 @@ export default {
           </ul>
           <p>
             If the belt slows even after the suppressor and tension steps, the manual says call the helpline.
-            Note that the 735 CS also has a separate Motor Belt (key 1), the short drive belt between the motor
+            Note that the 735 CS also has a separate <a href="/treadmill-drive-belt/" class="text-[#0F62FE] font-medium" data-autolink>Motor Belt</a> (key 1), the short drive belt between the motor
             pulley and the front roller, under the hood. A worn motor belt can also cause slipping that tension
             on the walking belt will not cure, but the manual gives no owner procedure for it.
           </p>
@@ -465,8 +465,8 @@ export default {
             after use, before cleaning and before any adjustment in the manual; and keep anything out of the
             openings. It also asks you to keep the console dry and use only a sealed water bottle in the holder,
             to replace any missing or illegible warning decal (the helpline sends them free), and to keep
-            children under 12 and pets away at all times. Its conditioning pages add a 5 to 10 minute warm-up and
-            cool-down, and say to consult a physician before starting, especially if you are over 35 or have a
+            children under 12 and pets away at all times. Its conditioning pages add a 5 to 10 minute <a href="/treadmill-warm-up-and-cool-down/" class="text-[#0F62FE] font-medium" data-autolink>warm-up and
+            cool-down</a>, and say to consult a physician before starting, especially if you are over 35 or have a
             health problem. That is sound advice; talk to your doctor or physical therapist before using the
             treadmill if you have any heart, joint or balance condition.
           </p>`,
@@ -539,7 +539,7 @@ export default {
             otherwise sound. A controller, motor or console on a treadmill this old is a harder call, because
             the parts are hard to match and a fitted repair can approach the cost of a newer used machine. Weigh
             the quote against
-            what a decent used treadmill sells for locally, and keep the 250-pound user limit and the 8 feet of
+            what a decent <a href="/new-vs-used-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>used treadmill</a> sells for locally, and keep the 250-pound user limit and the 8 feet of
             space behind it in mind if you are deciding whether to keep the 735 CS at all.
           </p>`,
     },

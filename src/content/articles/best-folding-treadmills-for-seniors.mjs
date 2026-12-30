@@ -42,16 +42,16 @@ export default {
             handrails carry speed buttons, and it cost $339.97 on Amazon on 30 December 2026.</strong>
           </p>
           <ul>
-            <li><strong>Best overall:</strong> Redliro Treadmill for Seniors (0.3 MPH, front and long handrails), $339.97: gas-spring assisted fold, side rails that come off for a slimmer fold, flat walking surface at the lowest incline setting, 300 lb.</li>
+            <li><strong>Best overall:</strong> <a href="/redliro-under-desk-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Redliro</a> Treadmill for Seniors (0.3 MPH, front and long handrails), $339.97: gas-spring assisted fold, side rails that come off for a slimmer fold, flat walking surface at the lowest incline setting, 300 lb.</li>
             <li><strong>Best for heavier or taller walkers:</strong> Redliro Walking Treadmill for Seniors 350 Lb, $449.99: 47.6 x 16.5 in. belt, 350 lb, 0.3 mph start in 0.1 mph steps, soft-drop fold, 12-month warranty.</li>
-            <li><strong>Best full-size folding treadmill:</strong> Horizon T101 Connect, $739.99: one-step hydraulic fold, a 7 1/8 in. step-up height on Horizon's own spec sheet, 0.5 mph start, 20 x 55 in. deck, 300 lb.</li>
+            <li><strong>Best full-size folding treadmill:</strong> <a href="/horizon-t101-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon T101</a> Connect, $739.99: one-step hydraulic fold, a 7 1/8 in. step-up height on Horizon's own spec sheet, 0.5 mph start, 20 x 55 in. deck, 300 lb.</li>
             <li><strong>Least lifting:</strong> Echelon Stride-S, $1,383.95: a patented auto-fold that the listing says folds the deck to 10 in., with side steps for stepping off, but a 12-month warranty and a membership for classes.</li>
-            <li><strong>No assembly:</strong> Sunny Health &amp; Fitness Fully Assembled Auto Incline Treadmill, $699.99: arrives built, folds flat to 63.8 x 30.9 x 11.4 in., 20 x 53 in. belt, 300 lb.</li>
+            <li><strong>No assembly:</strong> Sunny Health &amp; Fitness Fully Assembled <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Auto Incline Treadmill</a>, $699.99: arrives built, folds flat to 63.8 x 30.9 x 11.4 in., 20 x 53 in. belt, 300 lb.</li>
           </ul>
           <p>
             If folding is not a must, our guide to the
             <a href="/best-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best treadmills for seniors</a>
-            covers heavier non-folding machines with longer rails and commercial frames. If you have heart, lung, joint or
+            covers heavier <a href="/best-non-folding-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>non-folding machines</a> with longer rails and commercial frames. If you have heart, lung, joint or
             balance problems, or have not exercised for a while, talk to your doctor or physical therapist before you start,
             and ask them whether folding and moving the machine yourself is sensible.
           </p>`,
@@ -229,7 +229,7 @@ export default {
             so ask the seller or measure on delivery and keep the box until you are sure the step suits you.
           </p>
           <p>
-            Start speed separates the walking machines from the running ones. Both Redliros start at 0.3 mph, the slowest
+            Start speed separates the <a href="/what-is-a-walking-machine/" class="text-[#0F62FE] font-medium" data-autolink>walking machines</a> from the running ones. Both Redliros start at 0.3 mph, the slowest
             figure we found, and the 350 lb model changes in 0.1 mph steps. The Horizon starts at 0.5 mph, which most older
             walkers will find gentle. The Sunny, Echelon and NordicTrack listings give a top speed but no starting speed, so
             check before you buy if a very slow first step matters. Our guide to
@@ -338,7 +338,7 @@ export default {
             <strong>Is a walking pad enough?</strong> A walking pad is lighter and slides under a sofa without folding, but most
             have no rail or only a short bar. For a walker who wants something to hold, a folding treadmill with rails is the
             better choice. For a steady walker who does not hold on, a pad may be simpler. Our comparison of a
-            walking pad vs treadmill for seniors covers that choice in detail.
+            <a href="/walking-pad-vs-treadmill-for-seniors/" class="text-[#0F62FE] font-medium" data-autolink>walking pad vs treadmill for seniors</a> covers that choice in detail.
           </p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>

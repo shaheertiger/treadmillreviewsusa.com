@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Redliro Under Desk Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-10-14',
-  modified: '2026-12-07',
+  modified: '2026-12-30',
   socialProof: '1.7k',
   h1: ['Redliro Under Desk Treadmill', 'Review: Read the Listing'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             seller. Do not buy one to run on, to carry a user near its capacity for hours every day, or
             in the expectation of long manufacturer support. We have not tested a Redliro pad; the rest
             of this page explains each condition.
-          </p>
+           If the height of the step matters most, our guide to the <a href="/best-low-step-up-walking-pads/" class="text-[#0F62FE] font-medium">best low step up walking pads</a> compares six pads listed at 3.9 to 6 inches tall on 30 December 2026, and explains why no listing gives a true step-up height.</p>
           <p>
             Redliro's under-desk pads are sold through marketplace sellers other than Amazon, so the card
             below shows the closest pad sold on Amazon instead: UREVO's Smart Walking Pad, whose listing

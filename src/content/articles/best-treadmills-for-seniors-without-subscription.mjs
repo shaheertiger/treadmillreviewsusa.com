@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-28',
-  modified: '2026-12-28',
+  modified: '2026-12-30',
   socialProof: '1.0k',
   h1: ['Best Treadmill for Seniors', 'Without a Subscription'],
   standfirst:
@@ -66,7 +66,7 @@ export default {
       html: `          <p>
             Six treadmills for six kinds of older walker. Every price is the one Amazon showed on Monday 28 December
             2026; Amazon prices move daily, so treat them as a guide to the tier rather than a quote.
-           If you want the simplest console and no app at all, our guide to the <a href="/best-treadmills-for-seniors-without-subscription/" class="text-[#0F62FE] font-medium">best treadmill for seniors without subscription</a> compares six machines by start speed, step-up height, rails and warranty.</p>
+           If you want the simplest console and no app at all, our guide to the <a href="/best-treadmills-for-seniors-without-subscription/" class="text-[#0F62FE] font-medium">best treadmill for seniors without subscription</a> compares six machines by start speed, step-up height, rails and warranty. If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost. If the treadmill has to be put away after each walk, our guide to the <a href="/best-folding-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best folding treadmills for seniors</a> compares six machines by how much lifting the fold takes, folded size, step-up height and start speed.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

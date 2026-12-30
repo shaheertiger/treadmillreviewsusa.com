@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
   updated: 'December 2026',
-  updatedLong: 'December 16, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-16',
-  modified: '2026-12-16',
+  modified: '2026-12-30',
   h1: ['What Is 3% Incline', 'on a Treadmill?'],
   standfirst:
     'A 3% incline is a 3% grade: the belt rises 3 feet for every 100 feet you walk forward, an angle of just 1.72 degrees. It barely shows on the deck, but at 3 mph the ACSM walking equation puts it about 38% harder than the same speed on the flat.',
@@ -70,7 +70,7 @@ export default {
             horizontal distance, so it is 3 in 100, or 1 in 33.3. Every figure on this page comes
             from that ratio and a little trigonometry, worked out by calculator rather than
             estimated.
-          </p>
+           For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile.</p>
           <ul>
             <li><strong>Angle:</strong> degrees = arctan(grade &divide; 100). For 3%, that is
             arctan(0.03). The tangent of the angle is 0.03, and the inverse tangent of 0.03 is

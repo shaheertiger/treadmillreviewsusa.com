@@ -56,11 +56,11 @@ export default {
             this page narrows that list to the pads whose listings actually print a height.
           </p>
           <ul>
-            <li><strong>Lowest stated height, with handles:</strong> RHYTHM FUN 16% incline pad, 3.9 inches folded, 8.5-inch side handlebars, 300 lb, 0.6–6.2 mph.</li>
+            <li><strong>Lowest stated height, with handles:</strong> <a href="/rhythm-fun-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>RHYTHM FUN</a> 16% incline pad, 3.9 inches folded, 8.5-inch side handlebars, 300 lb, 0.6–6.2 mph.</li>
             <li><strong>Lowest flat pad:</strong> Superun 6% incline pad, 3.94 inches thick, 300 lb, 0.6–3.8 mph, no handle.</li>
             <li><strong>Lowest with a full handle bar and 350 lb:</strong> Trisomy 12% incline pad, 4.43 inches folded, 2-year warranty.</li>
             <li><strong>Longest stated belt among the low pads:</strong> Cardirun 10% incline pad, 36 x 16 inches, 5.0 inches folded.</li>
-            <li><strong>Longest stated warranty:</strong> Wellfit TM037, 3 years on the frame and 1 year on motor and parts, folds to 6 inches.</li>
+            <li><strong>Longest stated warranty:</strong> <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Wellfit TM037</a>, 3 years on the frame and 1 year on motor and parts, folds to 6 inches.</li>
           </ul>
           <p>
             Read every height as a ceiling, not the step itself. A pad that is 4 inches thick at the
@@ -104,7 +104,7 @@ ${table(
           <p>
             <strong>1. Overall thickness or profile.</strong> This is the height of the whole pad lying
             flat, measured to its highest point, which on most pads is the motor cover at the front.
-            Superun’s listing gives a 3.94-inch thickness. UREVO’s Smart Walking Pad listing says it has
+            Superun’s listing gives a 3.94-inch thickness. UREVO’s <a href="/best-walking-pads-with-app/" class="text-[#0F62FE] font-medium" data-autolink>Smart Walking Pad</a> listing says it has
             a “4.1 in slim profile”. These are the most useful figures for a flat pad with no handle,
             because the belt is usually only a little below the motor cover.
           </p>
@@ -126,7 +126,7 @@ ${table(
           </p>
           <p>
             <strong>4. “Deck height” that is not a step height at all.</strong> Two listings we read,
-            UMAY’s and CURSOR’s 32% incline pads, put “15" Deck Height” in their titles. Their own
+            <a href="/umay-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UMAY</a>’s and CURSOR’s 32% incline pads, put “15" Deck Height” in their titles. Their own
             feature bullets explain that this is how high the front of the deck lifts at the top
             incline setting, about 15 inches at 32%. That is the opposite of a low step: it tells you
             how tall the ramp gets, not how low the deck sits. The same listings give a folded size of
@@ -274,8 +274,8 @@ ${table(
             incline figure and does not say whether it can be set flat; HADMAX and Cardirun describe a
             manual 10% incline without listing the steps. If a completely flat deck matters to you, ask
             the seller before ordering. Desk walkers should also note Ayovoch’s listing advice, which
-            applies to every incline pad: confirm your desk leaves room for the deck at its highest
-            incline setting. Our <a href="/standing-desk-height-for-walking-pad/" class="text-[#0F62FE] font-medium">standing desk height for a walking pad</a>
+            applies to every incline pad: confirm your desk leaves room for the deck at its <a href="/treadmills-with-the-highest-incline/" class="text-[#0F62FE] font-medium" data-autolink>highest
+            incline</a> setting. Our <a href="/standing-desk-height-for-walking-pad/" class="text-[#0F62FE] font-medium">standing desk height for a walking pad</a>
             guide works through the arithmetic.
           </p>`,
     },
@@ -361,7 +361,7 @@ ${table(
           </p>
           <p>
             We have not tested these pads, and we do not print star ratings or review counts. Prices are
-            the Amazon prices we saw on 30 December 2026; walking pad prices move with coupons and
+            the Amazon prices we saw on 30 December 2026; <a href="/how-much-does-a-walking-pad-cost/" class="text-[#0F62FE] font-medium" data-autolink>walking pad prices</a> move with coupons and
             lightning deals, so check the live price on the listing. Where a listing contradicts itself
             or another source, we say so in the card or leave the figure out.
           </p>

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-30',
   socialProof: '1.1k',
   h1: ['Best Folding Treadmills', 'With a Touchscreen'],
   standfirst:
@@ -64,7 +64,7 @@ export default {
             best answer to a different question: the best all-round machine, the cheapest major brand, the biggest
             screen, the lowest price for any real screen. Prices are what Amazon or the maker showed on Monday
             7 December 2026; where Amazon showed no price, the maker's store price is given.
-          </p>
+           If the treadmill has to be put away after each walk, our guide to the <a href="/best-folding-treadmills-for-seniors/" class="text-[#0F62FE] font-medium">best folding treadmills for seniors</a> compares six machines by how much lifting the fold takes, folded size, step-up height and start speed. If your budget stops at $500, our guide to the <a href="/best-folding-treadmills-under-500/" class="text-[#0F62FE] font-medium">best folding treadmill under $500</a> compares seven folding machines from $269.99, with 42.5 to 51-inch belts and up to 18% incline.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

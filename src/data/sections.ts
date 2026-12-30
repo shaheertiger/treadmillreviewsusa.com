@@ -281,6 +281,13 @@ export const SECTIONS: Section[] = [
             url: '/best-folding-treadmills/',
           },
           {
+            title: 'Best Folding Treadmill Under $500 (2026): 7 Picks From $270',
+            description:
+              'The WELLFIT 15% Auto Incline ($399.99) is the best folding treadmill under $500 for most homes. Seven folding picks from $269.99, with 42.5 to 51-inch belts.',
+            badge: 'Roundup',
+            url: '/best-folding-treadmills-under-500/',
+          },
+          {
             title: 'Folding Treadmills Explained',
             description: 'Fold mechanisms compared — hydraulic, manual latch and motorised.',
             badge: 'Explainer',
@@ -409,6 +416,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-seniors/',
           },
           {
+            title: 'Best Folding Treadmills for Seniors (2026): 6 Easy-Fold Picks',
+            description:
+              'The Redliro Treadmill for Seniors folds on a gas spring, starts at 0.3 mph and cost $339.97 on 30 Dec 2026. Six folding treadmills compared by lift and size.',
+            badge: 'Roundup',
+            url: '/best-folding-treadmills-for-seniors/',
+          },
+          {
             title: 'Best Treadmills for Arthritis (2026): 7 Low-Step, Long-Rail Picks',
             description:
               'The Exerpeutic TF2000 suits arthritic joints best: a 5 in. deck, 49 in. padded rails, a 0.2 mph start and 10 deck cushions. Seven picks from $319.99.',
@@ -468,6 +482,13 @@ export const SECTIONS: Section[] = [
             description: 'Our pick for most people, plus budget, long-belt, heavy-duty, incline and jogging pads.',
             badge: 'Walking pads',
             url: '/best-walking-pads/',
+          },
+          {
+            title: 'Best Low Step Up Walking Pads (2026): 6 Pads 3.9 to 6 in. Tall',
+            description:
+              'RHYTHM FUN’s $139.99 pad folds to 3.9 inches and Superun’s flat pad is 3.94 inches thick (Amazon, 30 Dec 2026); no listing states a true step-up height.',
+            badge: 'Roundup',
+            url: '/best-low-step-up-walking-pads/',
           },
           {
             title: 'Best Walking Pad With Cooling Fan (2026): 4 Pads + 1 Treadmill',
@@ -648,6 +669,13 @@ export const SECTIONS: Section[] = [
               'Steep-incline trainers for hill and trail-style training, from 12% to 40% grade.',
             badge: 'Incline',
             url: '/best-incline-treadmills/',
+          },
+          {
+            title: 'Best Treadmill With 15% Incline (2026): 7 High Incline Picks',
+            description:
+              'The Sole F83 is the best treadmill with 15% incline: 0–15% power incline, a 22 x 60 in. deck and 350 lb, $1,699.99 on 30 Dec 2026. Seven picks from $299.99.',
+            badge: 'Roundup',
+            url: '/best-treadmills-with-15-percent-incline/',
           },
           {
             title: 'Best Incline Treadmills for Women (2026): 5 Picks With Prices',
@@ -3480,6 +3508,13 @@ export const SECTIONS: Section[] = [
             url: '/can-you-use-nordictrack-without-ifit/',
           },
           {
+            title: 'Does NordicTrack Require a Subscription? No: What You Pay, When',
+            description:
+              'No. Every NordicTrack runs in manual mode with no plan. iFIT Pro is $396 a year and Train $144 on Amazon (30 Dec 2026); bundles include 1 month.',
+            badge: 'Comparison',
+            url: '/does-nordictrack-require-a-subscription/',
+          },
+          {
             title: 'NordicTrack Treadmills Without iFIT: 9 Models, What Each Loses',
             description:
               'No current NordicTrack treadmill ships without iFIT, but all 9 on Amazon run with no paid plan. The 4 LCD models lose least; the 5 touchscreens lose most.',
@@ -4426,6 +4461,13 @@ export const SECTIONS: Section[] = [
               'Resetting the console, iFIT screens that freeze, belt and incline faults, and what to have ready for support.',
             badge: 'ProForm',
             url: '/proform-treadmill-troubleshooting/',
+          },
+          {
+            title: 'ProForm 735CS Troubleshooting: Manual Fixes, Specs and Parts',
+            description:
+              'ProForm 735CS troubleshooting from its manual: reset the breaker after 5 minutes, set the belt to a 3 to 4 inch lift, and recalibrate the incline with the key.',
+            badge: 'Fix',
+            url: '/proform-735-cs-treadmill/',
           },
           {
             title: 'ProForm Treadmill Error Codes: What 15 Manuals Actually Say',
