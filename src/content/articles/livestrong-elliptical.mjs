@@ -11,16 +11,16 @@ ${rows.map((r) => `              <tr>${r.map((c) => `<td class="${td}">${c}</td>
 
 export default {
   slug: 'livestrong-elliptical',
-  title: 'LIVESTRONG Elliptical: All 7 Models, Specs, Status and Parts',
+  title: 'LiveStrong Elliptical (2026): 7 Models, Specs, Manuals and Parts',
   description:
-    'A LIVESTRONG elliptical is one of 7 models (LS7.9E to LS15.0E) built by Johnson Health Tech from 2009. None is sold new; see specs, weight limits and parts.',
+    'LiveStrong ellipticals: 7 Johnson Health Tech models, LS7.9E to LS15.0E, sold from 2009 and no longer made. Specs, weight limits, manuals and parts.',
   crumbLabel: 'LIVESTRONG Elliptical',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 30, 2026',
   published: '2026-12-17',
-  modified: '2026-12-28',
+  modified: '2026-12-30',
   socialProof: '1.6k',
   h1: ['LIVESTRONG Elliptical:', 'The LS13.0E, Every Model, Parts and Status'],
   standfirst:
