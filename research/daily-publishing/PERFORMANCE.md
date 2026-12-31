@@ -16,7 +16,7 @@ The daily run writes these six. Each engine's picks come from the page types tha
 
 **Bing (also Yahoo, MSN, Copilot)** (Vercel 24-30 Dec: Bing 338, Yahoo 151 + uk 11 + ca 9 visitors; top types: guide/question 2.92x, health/fitness question 2.12x, compare 1.92x, fix 1.89x). Picked 31 Dec from SUPPORT.md parents (queue picks above replaced):
 
-- **PICK** `proform-205-cst-treadmill` → /proform-treadmill-troubleshooting/ (FROZEN, Bing 4 visitors): "proform 205 cst treadmill ... jumps speed" (model + fix)
+- **PICK** `how-much-does-a-technogym-treadmill-cost` → /how-much-does-a-treadmill-cost/ (FROZEN, Bing 9 visitors): "how much does a technogym treadmill cost" (cost). Replaced proform-205-cst-treadmill: no 205 CST owner's manual could be fetched (manualslib lists none).
 - **PICK** `treadmill-trips-afci-breaker` → /treadmill-trips-breaker/ (Bing 5, all search 12): "why do treadmills trip arc fault circuit breakers" (fix/question)
 - **PICK** `best-commercial-incline-treadmills` → /best-incline-treadmills/ (FROZEN): "amazon commercial treadmills with incline" 4 imp (roundup)
 
@@ -26,7 +26,7 @@ The daily run writes these six. Each engine's picks come from the page types tha
 - **PICK** `best-20-inch-wide-walking-pads` → /best-wide-walking-pads/ (DDG 12, rising 13 → 17): "20 inch wide walking pads bowflex" 4 imp, pos 3.0
 - **PICK** `wellfit-treadmills` → /wellfit-tm037-treadmill/ (DDG 10, rising 10 → 13): "wellfit treadmill reviews" 12 imp, "wellfit treadmill complaints" 8 imp (brand)
 
-Also today (non-frozen only): CTR fix /best-treadmills-for-seniors/ ("best treadmill for seniors at home" 18 imp, pos 4.2, 0 clicks); expand /treadmill-burning-smell/ (rising 8 → 13).
+Also today (non-frozen only): CTR fix /nordictrack-t-6-5-s-treadmill/ ("nordictrack t 6.5 s treadmill" 10 imp, pos 7.0, 0 clicks; price now $598.99); expand /treadmill-burning-smell/ (rising 8 → 13).
 
 ### Queue order (for reference)
 
