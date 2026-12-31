@@ -71,7 +71,7 @@ export default {
             <a href="/best-walking-pads-for-heavy-people/" class="${lk}">walking pads for heavy people</a> guide), and so are
             models whose listing does not state a capacity. Each model is counted once, at the lowest price we saw that day.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
-           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word. Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
               <tr>

@@ -5,9 +5,9 @@ export default {
   crumbLabel: 'Best Treadmills for Apartments',
   kicker: "Buyer's Guide",
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-09-08',
-  modified: '2026-12-07',
+  modified: '2026-12-31',
   socialProof: '3.6k',
   h1: ['Best Treadmills for', 'Apartments'],
   standfirst:
@@ -50,7 +50,7 @@ export default {
             mechanism, not the advertised "space-saving" label. A machine that technically folds
             but needs two people and four minutes to do it will simply be left up, at which point
             its unfolded dimensions are the real ones.
-          </p>
+           If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place.</p>
           <p>
             <strong>The lease.</strong> Many leases contain clauses about exercise equipment,
             floor loading or noise hours, and some buildings prohibit treadmills outright. This

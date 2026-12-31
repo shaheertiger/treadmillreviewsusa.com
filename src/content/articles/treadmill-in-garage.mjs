@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Treadmill in the Garage',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Ownership',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-31',
   socialProof: '2.3k',
   h1: ['Can You Keep a Treadmill', 'in a Garage?'],
   standfirst:
@@ -52,7 +52,7 @@ export default {
       html: `          <p>
             This is the step to do before you carry anything into the garage, because it can decide
             the question for you.
-          </p>
+           If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place.</p>
           <p>
             Look in the safety instructions and the installation or set-up section. Treadmill
             manuals commonly state that the machine is for indoor use, should be kept in a

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-06',
-  modified: '2026-12-08',
+  modified: '2026-12-31',
   socialProof: '1.2k',
   h1: ['A Gym Treadmill', 'for Your Home'],
   standfirst:
@@ -63,7 +63,7 @@ export default {
             manufacturer expects to honour across a gym floor. At home, that engineering is working
             far below its limits, which is why a well-maintained commercial machine can last a very
             long time in a house. A remanufactured ex-gym machine from the same brands usually costs about $2,500 to $4,000, against $9,000 to $14,000 new, as our <a href="/how-much-does-a-commercial-treadmill-cost/" class="text-[#0F62FE] font-medium">commercial treadmill price guide</a> sets out.
-          </p>
+           Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>
           <p>
             It suits a fairly specific buyer: a household with several regular runners, or a single
             very high-mileage runner, or a heavier user who has worn out home machines before. It also
