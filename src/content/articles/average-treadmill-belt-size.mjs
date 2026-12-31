@@ -216,9 +216,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-31',
   h1: ['Average Treadmill Belt Size', `The Median of ${N} Current Models`],
   standfirst: `Across ${N} treadmills and walking pads on sale on 7 December 2026, the median belt is ${fmt(ALL_W)} inches wide and ${fmt(ALL_L)} inches long (${cm(ALL_W)} x ${cm(ALL_L)} cm). That single number hides two different markets: walking pads cluster around ${fmt(P.mw)} x ${fmt(P.ml)} inches, while mid-range and better treadmills sit at 20 to 22 by 55 to 60 inches.`,
   ctas: [
@@ -267,7 +267,7 @@ export default {
             in that category; the median is the middle model when they are lined up from smallest to
             largest, so one unusually large or small machine cannot drag it around the way it would
             an arithmetic mean. Centimetres are the inch figures multiplied by 2.54 and rounded.
-          </p>
+           Only a few pads reach a full 20 inches, from the $699.99 Sunny to LifeSpan's $1,799 desk pad (and Bowflex makes none): see our <a href="/best-20-inch-wide-walking-pads/" class="text-[#0F62FE] font-medium">20 inch wide walking pads</a> guide.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

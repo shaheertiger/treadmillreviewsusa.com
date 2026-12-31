@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-11-05',
-  modified: '2026-12-02',
+  modified: '2026-12-31',
   socialProof: '1.3k',
   h1: ['Life Fitness Club Series+', 'Treadmill: SE4 and SL Guide'],
   standfirst:
@@ -117,7 +117,7 @@ export default {
             is the next step up, with a 20-amp circuit and a five-figure price to match. We have not
             tested the Club Series+; this guide is built on Life Fitness's published figures, two
             dealers and one independent review.
-          </p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>
           <p>
             The Club Series+ is sold through Life Fitness's own store and its dealers, not on Amazon, so
             the cards below show the nearest Life Fitness alternative Amazon lists, the T3, next to the

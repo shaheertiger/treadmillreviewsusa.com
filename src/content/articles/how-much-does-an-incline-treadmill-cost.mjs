@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-01',
-  modified: '2026-12-30',
+  modified: '2026-12-31',
   h1: ['How Much Does an', 'Incline Treadmill Cost?'],
   standfirst:
     'An incline treadmill costs about $500 to $3,000 in December 2026, and the middle of the 29 branded full-size models we priced sits at about $1,100. Manual 32% to 40% walking treadmills start at about $190, and NordicTrack&rsquo;s 40% incline trainers list at $3,699 to $4,299. Every price below is from Amazon or the maker&rsquo;s own store on 1 December 2026 unless another date is given, with what each extra dollar buys and what an incline treadmill costs to run.',
@@ -73,7 +73,7 @@ export default {
             always the better one for you. Where we found the same model on Amazon and the maker&rsquo;s store, both prices
             are shown.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
-           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out. For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile.</p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out. For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile. Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
             <thead>
               <tr>

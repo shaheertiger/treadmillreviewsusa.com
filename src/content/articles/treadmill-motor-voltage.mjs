@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-23',
-  modified: '2026-12-28',
+  modified: '2026-12-31',
   socialProof: '1.0k',
   method:
     'Based on manufacturer service and owner’s manuals, and replacement-motor listings checked on 23 Dec 2026. Not tested hands-on.',
@@ -72,7 +72,7 @@ export default {
             a maker service or owner's manual, or a replacement-motor listing on Amazon checked on 23 December
             2026. Horsepower is the listing's or manual's own figure; where a source gives watts instead, that
             is shown. Prices are the listing price on that date and change often.
-           If you are looking at a small walking pad, our guide to <a href="/is-1-hp-enough-for-a-treadmill/" class="text-[#0F62FE] font-medium">whether a 1.0 HP motor is enough for a treadmill</a> compares real 1.0 to 1.5 HP listings by top speed, weight limit and use. The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals. If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
+           If you are looking at a small walking pad, our guide to <a href="/is-1-hp-enough-for-a-treadmill/" class="text-[#0F62FE] font-medium">whether a 1.0 HP motor is enough for a treadmill</a> compares real 1.0 to 1.5 HP listings by top speed, weight limit and use. The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals. If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets. If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place.</p>
           <div class="not-prose overflow-x-auto my-6">
           <table class="w-full min-w-[520px] text-sm">
             <thead>

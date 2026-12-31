@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-11-21',
-  modified: '2026-12-02',
+  modified: '2026-12-31',
   socialProof: '1.2k',
   h1: ['Life Fitness F3', 'Folding Treadmill Review'],
   standfirst:
@@ -64,7 +64,7 @@ export default {
       html: `          <p>
             These are Life Fitness&rsquo;s published figures from the F3 product page and specification
             table, checked on 21 November 2026.
-          </p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr><th class="${th}">Specification</th><th class="${th}">Life Fitness F3</th></tr>

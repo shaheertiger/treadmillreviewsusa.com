@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-11-21',
-  modified: '2026-12-19',
+  modified: '2026-12-31',
   socialProof: '1.2k',
   h1: ['How Much Does a', 'Commercial Treadmill Cost?'],
   standfirst: `A new full-commercial gym treadmill listed at roughly $9,000 to $14,000 at US dealers in November 2026, and a remanufactured one from about $2,500 to $4,000. Here is what each brand charges, where the light-commercial and used prices fall, and what delivery, service and leasing add.`,
@@ -76,7 +76,7 @@ export default {
             table says so rather than filling the gap with a guess, because a made-up figure is worse
             than none when you are about to ask a dealer for a quote.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
-          </p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word. Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

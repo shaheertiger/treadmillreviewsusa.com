@@ -526,6 +526,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-pads-with-incline/',
           },
           {
+            title: 'Best Foldable Walking Pad With Incline (2026): 7 Folding Picks',
+            description:
+              'The HILLO 15% auto incline pad is the best foldable walking pad with incline: it folds to 4.76 in. tall, $339.99 on 31 Dec 2026. Seven picks from $149.99.',
+            badge: 'Roundup',
+            url: '/best-foldable-walking-pads-with-incline/',
+          },
+          {
             title: 'Best Incline Walking Pad Under 300 (2026): 7 Picks From $219.99',
             description:
               'The best incline walking pad under $300 on 29 Dec 2026 is the $248.98 PACEROCKER: 12% auto incline, 450 lb and a 3-year warranty. 7 picks from $219.99.',
@@ -669,6 +676,13 @@ export const SECTIONS: Section[] = [
               'Steep-incline trainers for hill and trail-style training, from 12% to 40% grade.',
             badge: 'Incline',
             url: '/best-incline-treadmills/',
+          },
+          {
+            title: 'Best Commercial Incline Treadmills (2026): 6 Picks on Amazon',
+            description:
+              'The 3G Cardio Elite Runner X is the best commercial incline treadmill on Amazon: 15% incline, 400 lb, $4,250. Five more, and which are truly commercial-rated.',
+            badge: 'Roundup',
+            url: '/best-commercial-incline-treadmills/',
           },
           {
             title: 'Best Treadmill With 15% Incline (2026): 7 High Incline Picks',
@@ -1011,6 +1025,13 @@ export const SECTIONS: Section[] = [
             url: '/best-wide-walking-pads/',
           },
           {
+            title: '20 Inch Wide Walking Pads (2026): 6 Picks From $699 to $1,799',
+            description:
+              'Few walking pads reach 20 inches: the Sunny Auto Incline (20 x 53 in.) is cheapest at $699.99, LifeSpan desk pads cost $1,099 to $1,799, and Bowflex sells none.',
+            badge: 'Roundup',
+            url: '/best-20-inch-wide-walking-pads/',
+          },
+          {
             title: 'Best Walking Pads With Vibration',
             description:
               'Six walking pad and vibration plate combos from $99.99, plus the pad-and-separate-plate option.',
@@ -1339,6 +1360,13 @@ export const SECTIONS: Section[] = [
               'Typical US prices from walking pads to gym machines, what each tier buys, and the costs after checkout.',
             badge: 'Price tiers',
             url: '/how-much-does-a-treadmill-cost/',
+          },
+          {
+            title: 'How Much Does a Technogym Treadmill Cost? (2026): All 7 Priced',
+            description:
+              'Technogym treadmills cost $5,390 (MyRun) to $25,490+ (Artis Run) on its US store on 31 Dec 2026, with delivery and installation included. The Run is $14,350.',
+            badge: 'Cost',
+            url: '/how-much-does-a-technogym-treadmill-cost/',
           },
           {
             title: 'How Much Does a Small Treadmill Cost? (2026): $190 to $1,100',
@@ -2030,6 +2058,13 @@ export const SECTIONS: Section[] = [
       {
         name: 'Consumer brands',
         pages: [
+          {
+            title: 'Wellfit Treadmill Reviews (2026): 15 Listings and Complaints',
+            description:
+              'WELLFIT had 15 treadmills and walking pads on Amazon at $142.99 to $849.99 on 31 Dec 2026. The catch: 180-day parts cover and 20% store return fees.',
+            badge: 'Review',
+            url: '/wellfit-treadmills/',
+          },
           {
             title: 'Compare Brands of Walking Pads (2026): 11 Brands Side by Side',
             description:
@@ -4419,6 +4454,13 @@ export const SECTIONS: Section[] = [
               'Breaker or GFCI tripping? Tell a crowded circuit from a real fault, and what never to do at the panel.',
             badge: 'Electrical',
             url: '/treadmill-trips-breaker/',
+          },
+          {
+            title: 'Treadmill Trips AFCI Breaker: Why It Happens and 5 Safe Fixes',
+            description:
+              'A treadmill trips an AFCI breaker when its motor looks like an arc to the breaker, or when a real arc exists. 5 safe fixes, and what 4 treadmill manuals say.',
+            badge: 'Fix',
+            url: '/treadmill-trips-afci-breaker/',
           },
           {
             title: 'Treadmill Outlet Requirements: 15 vs 20 Amp Circuits Explained',

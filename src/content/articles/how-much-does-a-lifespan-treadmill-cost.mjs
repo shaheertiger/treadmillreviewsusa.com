@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'How Much Does a LifeSpan Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-11-26',
-  modified: '2026-11-28',
+  modified: '2026-12-31',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'LifeSpan Treadmill Cost?'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
             LifeSpan shows each product with a sale price and, on most, a higher “compare at” price beside it.
             The tables below give both, as LifeSpan’s US store showed them on 26 November 2026, along with
             whether you could order the machine that day.
-          </p>
+           Only a few pads reach a full 20 inches, from the $699.99 Sunny to LifeSpan's $1,799 desk pad (and <a href="/bowflex/" class="text-[#0F62FE] font-medium" data-autolink>Bowflex</a> makes none): see our <a href="/best-20-inch-wide-walking-pads/" class="text-[#0F62FE] font-medium">20 inch wide walking pads</a> guide.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Under-desk treadmills</h3>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-11-23',
-  modified: '2026-12-15',
+  modified: '2026-12-31',
   h1: ['How Much Does a', 'Curved Treadmill Cost?'],
   standfirst:
     'A proper curved treadmill costs about $1,100 to $4,500, and most home buyers pay $1,900 to $3,500. On 23 November 2026 the Sole C80 was $2,099.99, the AssaultRunner Pro $3,499 and the TrueForm Trainer $3,495; the TrueForm Runner starts at $6,195. Below about $1,000 you are buying a curved walking pad, not a running trainer. Here is every tier, why curved costs more than motorised, and the five-year sums.',
@@ -69,7 +69,7 @@ export default {
             This is every curved treadmill we could price from a maker&rsquo;s store or an Amazon listing, cheapest first.
             Where a maker and Amazon both sell a model, both prices are shown, because they often differ by a few hundred
             dollars.
-          </p>
+           Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
               <tr>

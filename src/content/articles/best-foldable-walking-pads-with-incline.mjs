@@ -45,9 +45,9 @@ export default {
           <ul>
             <li><strong>Best overall:</strong> HILLO 15% Auto Incline, $339.99, auto incline to 15%, folds to 4.76 in. tall, 7.5 mph with the bar up.</li>
             <li><strong>Best value auto incline:</strong> Trisomy 15% Auto Incline with Handle Bar, $199.99, 0 to 15% in 12 powered levels, 450 lb, 6.42 in. tall folded, 2-year warranty.</li>
-            <li><strong>Longest belt:</strong> WELLFIT Foldable Treadmill with Auto Incline, $389.99, 0 to 10% auto, a 44 by 17-inch belt, 400 lb, 5.7 in. tall folded.</li>
+            <li><strong>Longest belt:</strong> <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> Foldable Treadmill with Auto Incline, $389.99, 0 to 10% auto, a 44 by 17-inch belt, 400 lb, 5.7 in. tall folded.</li>
             <li><strong>Steepest grade:</strong> LONTEK 15%/32% Incline with Handle Bar, $199.99, five manual levels to 32%, folds flat to 57.3 by 24.4 by 6.1 in.</li>
-            <li><strong>Cheapest:</strong> YPOO 16% Incline with Handle Bar, $149.99, a 16% manual incline in three levels and a side handlebar that folds for desk walking.</li>
+            <li><strong>Cheapest:</strong> <a href="/ypoo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>YPOO</a> 16% Incline with Handle Bar, $149.99, a 16% manual incline in three levels and a side handlebar that folds for desk walking.</li>
           </ul>
           <p>
             These are the folding pads from the wider list of
@@ -92,7 +92,7 @@ export default {
             The HILLO sits first although the Trisomy climbs as far for $140 less. It is the only pick whose listing gives
             all three storage figures, length, width and folded height, alongside the machine weight, and its belt is a
             confirmed 40 by 16 inches. The Trisomy is the better buy if the motorized 15% is what you are paying for and
-            you are not tall, because its listing gives the belt width but not the length.
+            you are not tall, because its listing gives the <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium" data-autolink>belt width</a> but not the length.
           </p>`,
     },
     {
@@ -181,7 +181,7 @@ export default {
             The fold-in-half walking pad is the type most people picture, and the one KingSmith built the WalkingPad name on.
             We read the bullets of two current fold-in-half models on 31 December 2026. The WalkingPad P1 listing says the
             pad "folds completely in half, reducing its footprint by 50% when stored flat" and gives a 1 to 3.75 mph speed
-            range; the WalkingPad C2 listing describes a 180-degree fold to 5.4 inches tall, a 1 to 4 mph range and a 220 lb
+            range; the <a href="/walkingpad-c2-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad C2</a> listing describes a 180-degree fold to 5.4 inches tall, a 1 to 4 mph range and a 220 lb
             limit. Neither listing mentions an incline. Searches for fold-in-half, half-fold and 180-degree-fold pads with
             incline returned only pads with folding handles. So if a listing promises both a fold and an incline, assume the
             handle folds and the deck does not, unless it gives a folded length clearly shorter than the unfolded one.
@@ -393,7 +393,7 @@ export default {
           <p>
             The pattern is clear: manual folding incline pads cost about $150 to $200, motorized ones about $200 to $390, and
             the extra money buys a longer belt, a higher speed and a deck that levels itself before you fold it. The LONTEK
-            listing quirk deserves a warning. Two listings share the title "LONTEK 15%/32% Incline Walking Pad with Handle
+            listing quirk deserves a warning. Two listings share the title "LONTEK 15%/<a href="/lontek-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>32% Incline Walking Pad</a> with Handle
             Bar", but the $119.99 one describes flip-out legs for 10% and red pads for 15%, a 37.4-inch belt and 6.2 mph, not
             the five-level 32% pad with 51-inch rails. Check the bullets of the listing in your basket, not the title.
           </p>`,
@@ -414,7 +414,7 @@ export default {
           </ul>
           <p>
             For most people in an apartment who want hills and a pad that disappears under the sofa, though, a fold-flat
-            handle and a 12 to 15% incline cover nearly every walking workout. Pick by belt length first, by whether you want
+            handle and a 12 to 15% incline cover nearly every <a href="/treadmill-walking-workouts/" class="text-[#0F62FE] font-medium" data-autolink>walking workout</a>. Pick by belt length first, by whether you want
             the motor second, and by the grade last.
           </p>`,
     },

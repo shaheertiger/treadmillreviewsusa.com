@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Life Fitness Run CX Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-14',
-  modified: '2026-12-02',
+  modified: '2026-12-31',
   socialProof: '1.9k',
   h1: ['Run CX Treadmill', 'Review: Life Fitness at Home'],
   standfirst:
@@ -84,7 +84,7 @@ export default {
             is tight, and a cheaper machine with a similar deck if the warranty is not what you are
             paying for. We have not tested the Run CX; this review is built from Life Fitness's listing,
             authorised dealer listings and independent coverage, all checked on 14 October 2026.
-          </p>`,
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>`,
     },
     {
       id: 'what-it-is',

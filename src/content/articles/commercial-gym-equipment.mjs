@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Commercial Gym Equipment',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Buying Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-16',
-  modified: '2026-11-30',
+  modified: '2026-12-31',
   socialProof: '1.6k',
   h1: ['Commercial Gym Equipment', 'Worth Buying'],
   standfirst:
@@ -77,7 +77,7 @@ export default {
             carries only figures that the maker and at least one independent source agree on. For the
             quote-only items, the price field says so; an Amazon link is still given for each, with
             the description saying where the item is actually sold.
-          </p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>
           <p>
             These are not the only good choices in each category — Matrix, Precor, <a href="/technogym-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Technogym</a> and
             others make excellent commercial equipment, as our guide to

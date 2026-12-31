@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Cheap vs. Premium Treadmill',
   kicker: 'Comparison',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-09-08',
-  modified: '2026-12-15',
+  modified: '2026-12-31',
   socialProof: '4.1k',
   h1: ['Cheap vs. Premium', 'Treadmill'],
   standfirst:
@@ -40,7 +40,7 @@ export default {
           <p>
             <strong>$1,500 to $2,500</strong> buys a running machine. Sixty-inch deck as standard,
             enough mass to be planted at 10 mph, cushioning that does not degrade.
-          </p>
+           Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>
           <p>
             <strong>Above $3,000</strong> buys duration. <a href="/ac-vs-dc-treadmill-motor/" class="text-[#0F62FE] font-medium" data-autolink>AC motor</a>, commercial rollers, a frame
             built for eight hours a day. A home user consumes a fraction of that capacity, which

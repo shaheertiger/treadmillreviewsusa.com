@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-02',
-  modified: '2026-12-07',
+  modified: '2026-12-31',
   socialProof: '1.0k',
   h1: ['Life Fitness Treadmill Troubleshooting:', 'Power, E-Stop, Belt, Incline and Console Fixes'],
   standfirst:
@@ -96,7 +96,7 @@ export default {
             serial number before you start: on the T3 it sits on the front of the base near the power
             switch, and the console has its own serial number on its back. Life Fitness&rsquo;s manuals ask
             for both when you call, because frames and consoles are serialised separately.
-          </p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

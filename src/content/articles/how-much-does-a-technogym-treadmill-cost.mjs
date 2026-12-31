@@ -55,7 +55,7 @@ export default {
             <li><strong>Technogym Run:</strong> $14,350, or $382.22 a month. Home flagship with a 27-inch screen.</li>
             <li><strong>Run Personal:</strong> from $18,640, or $517.78 a month. Design-led home treadmill in two
             finishes.</li>
-            <li><strong>Club and specialist models:</strong> Excite+ Run from $10,700, Skillmill $15,250 (non-motorized),
+            <li><strong>Club and specialist models:</strong> Excite+ Run from $10,700, Skillmill $15,250 (<a href="/manual-vs-motorized-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>non-motorized</a>),
             Skillrun from $23,090 and Artis Run from $25,490.</li>
             <li><strong>On top:</strong> sales tax. Technogym says delivery, installation and testing are included; Technogym
             Plus content is included with every model except the MyRun, which gets one extra month.</li>
@@ -333,7 +333,7 @@ export default {
           </table></div>
           <p>
             Two conclusions follow. First, Technogym does not appear to run the deep holiday discounts other premium brands
-            do: no treadmill on its US store showed a sale price on 31 December, after the Black Friday and Christmas season
+            do: no treadmill on its US store showed a sale price on 31 December, after the <a href="/treadmill-black-friday-deals/" class="text-[#0F62FE] font-medium" data-autolink>Black Friday</a> and Christmas season
             in which several rivals cut 10% to 20%. Waiting for a sale is a weak plan with this brand. Second, prices have
             moved up over a longer period. Our brand guide notes that reviews from 2023 and 2024 gave lower US prices for
             the MyRun and the Technogym Run than Technogym charges now, so if you are reading an older review, treat its price
@@ -383,7 +383,7 @@ export default {
           </p>
           <p>
             For a non-motorized comparison, the $15,250 Skillmill is far above most curved treadmills. Our guide to what
-            curved treadmills cost found most between $1,095 and $4,499 in November 2026, with premium TrueForm Runners
+            curved treadmills cost found most between $1,095 and $4,499 in November 2026, with premium <a href="/trueform-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>TrueForm</a> Runners
             from $6,195. The Skillmill is a flat-deck trainer with magnetic resistance rather than a curved deck, but it
             competes for the same buyer, and it costs more than twice a TrueForm.
           </p>`,
@@ -441,7 +441,7 @@ export default {
             <strong>Pay for a Technogym if</strong> you have used one in a club and want the same machine, you value the
             included delivery and content, and the price is a small part of a larger home-gym or design project.
             <strong>Look elsewhere if</strong> the deck size, top speed and warranty you get per dollar are what decide it.
-            Below $10,000 you can buy a long-deck, long-warranty treadmill from Landice, Matrix or Life Fitness, and below
+            Below $10,000 you can buy a long-deck, long-warranty treadmill from <a href="/landice-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Landice</a>, Matrix or Life Fitness, and below
             $6,000 several of those brands offer more than the MyRun on paper.
           </p>`,
     },
@@ -460,7 +460,7 @@ export default {
             Necessity, paying with pre-tax money through Truemed lowers the effective cost. If you do not, do not use it.</li>
             <li><strong>Do not wait for a big sale.</strong> No US Technogym treadmill showed a discount after the Black
             Friday and Christmas season, and six of seven prices were unchanged since October. Buy when you need it.</li>
-            <li><strong>Consider used or ex-club, carefully.</strong> We did not find dated Technogym used prices to quote,
+            <li><strong>Consider used or ex-club, carefully.</strong> We did not find dated Technogym <a href="/how-much-does-a-used-treadmill-cost/" class="text-[#0F62FE] font-medium" data-autolink>used prices</a> to quote,
             and a second-hand machine will not carry the home warranty or the included installation. Our used-treadmill
             price guide explains what to check before you buy any second-hand club machine.</li>
           </ul>

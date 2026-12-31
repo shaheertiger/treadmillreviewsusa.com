@@ -251,7 +251,7 @@ export default {
           <ul>
             <li><strong>Who it is:</strong> WELLFITNESS INC, which gives a Dover, Delaware address and says it runs seven US
             warehouses in California, New Jersey, Texas and Georgia.</li>
-            <li><strong>What it sells:</strong> 15 Amazon listings, from TM037-type walking pads ($142.99 to $259.99) through
+            <li><strong>What it sells:</strong> 15 Amazon listings, from TM037-type <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pads</a> ($142.99 to $259.99) through
             powered-incline and heavy-duty machines ($299.99 to $599.99) to 500 lb treadmills ($729.99 and $849.99).</li>
             <li><strong>The main complaint risk:</strong> WELLFIT’s written warranty gives the frame one year (three on four
             bigger models) and every other part, motor included, 180 days, while its listings and banners promise
@@ -452,7 +452,7 @@ export default {
           <h3 class="${h3}">2. Store returns carry fees</h3>
           <p>
             For orders from wellfittreadmill.com, the refund policy on 31 December 2026 set a 30-day window for unused,
-            unopened items with the original packaging; a 5% processing fee to cancel before shipping; 20% of the total as a
+            unopened items with the <a href="/how-to-pack-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>original packaging</a>; a 5% processing fee to cancel before shipping; 20% of the total as a
             shipping charge to cancel after shipping or refuse delivery; 20% deducted on non-defective returns, plus a 20%
             restocking fee where the return is the customer’s fault; and $20 to change the delivery address. Defective items
             within 30 days can be returned or exchanged free with photo or video proof, though the original shipping fee is not
@@ -557,7 +557,7 @@ export default {
       html: `          <p>
             <strong>WELLFIT is a reasonable budget brand for walking and incline walking, an average one for running, and a
             below-average one on warranty.</strong> Judged on its listings, it is better specified than many Amazon-only pad
-            brands: most listings state belt size, speed range, capacity and incline, several name a Bosch motor, and the
+            brands: most listings state <a href="/treadmill-belt-size-guide/" class="text-[#0F62FE] font-medium" data-autolink>belt size</a>, speed range, capacity and incline, several name a Bosch motor, and the
             brand publishes manuals, an error-code checklist and full warranty and refund policies. Against that, its parts
             cover is short and its documents contradict each other.
           </p>

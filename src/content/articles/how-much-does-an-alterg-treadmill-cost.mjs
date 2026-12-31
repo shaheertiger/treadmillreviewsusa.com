@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-31',
   socialProof: '1.1k',
   h1: ['How Much Does an', 'AlterG Treadmill Cost?'],
   standfirst: `Buying one costs roughly $32,000 to $45,000, judging by the prices US federal agencies actually paid, with a median of about $40,600 per machine. Using one costs far less: cash-pay sessions on the US price lists we checked run $12.50 to $75 for 30 minutes. Here is what each AlterG model sells for, what the price leaves out, and when buying beats booking.`,
@@ -74,7 +74,7 @@ export default {
             injury, surgery or a medical condition, talk to your doctor or physical therapist first.
             They decide whether reduced-body-weight walking or running suits your recovery and at
             what settings. We review equipment and costs; we do not give medical advice.
-          </p>`,
+           <a href="/technogym-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Technogym</a> is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>`,
     },
     {
       id: 'prices-paid',

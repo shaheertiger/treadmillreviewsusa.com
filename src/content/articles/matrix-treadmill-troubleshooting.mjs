@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-04',
-  modified: '2026-12-07',
+  modified: '2026-12-31',
   socialProof: '1.0k',
   h1: ['Matrix Treadmill Troubleshooting:', 'Power, Safety Key, Belt, Incline and Error Code Fixes'],
   standfirst:
@@ -100,7 +100,7 @@ export default {
             starts with TM and a three-digit model code; on home units it sits on the lower front crossbar near the
             power switch. An XR console&rsquo;s serial starts with CTM697, and it shows the console name and software
             version for a moment when it powers on.
-          </p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

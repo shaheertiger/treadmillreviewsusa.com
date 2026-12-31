@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-11-29',
-  modified: '2026-12-04',
+  modified: '2026-12-31',
   h1: ['Precor Treadmill Troubleshooting:', 'Power, Belts, Codes and Consoles'],
   standfirst:
     'Most Precor treadmill faults start at the wall. Precor&rsquo;s manuals require a dedicated, grounded 20-amp branch circuit, and its own service manual says the circuit must be put right before any other troubleshooting means anything. After that, check the reset switch the safety clip pops, the console&rsquo;s settings and error log, and the coloured status light on the hood. Here is what Precor&rsquo;s assembly guides, console guides, service manual and an older home owner&rsquo;s manual say about each fault, and the point where a job belongs to a Precor-authorised technician.',
@@ -97,7 +97,7 @@ export default {
             that label and on the frame under the left rear of the treadmill; some older treadmills have it on the
             centre crossbeam under the deck or on or under the hood. Write it down now. Precor, its dealers and any
             technician will ask for it first.
-          </p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-11-27',
-  modified: '2026-12-02',
+  modified: '2026-12-31',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Life Fitness Treadmill Cost?'],
   standfirst:
@@ -70,7 +70,7 @@ export default {
       html: `          <p>
             Life Fitness lists each home treadmill once, with the console as an option on the same page. The table gives
             the “regular” price its store showed on 27 November 2026 and the sale price beside it. Both exclude sales tax.
-          </p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word. Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
               <tr>

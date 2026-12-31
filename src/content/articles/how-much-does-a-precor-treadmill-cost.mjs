@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'How Much Does a Precor Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-11-27',
-  modified: '2026-11-30',
+  modified: '2026-12-31',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Precor Treadmill Cost?'],
   standfirst:
@@ -78,7 +78,7 @@ export default {
             redirects to Top Fitness, which describes itself there as “an authorized distributor of Precor”. Its
             store lists the whole current treadmill range with prices, so it is the best public guide to what a
             new Precor costs a home buyer.
-          </p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word. Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>
           <h3 class="${h3}">New commercial models (Top Fitness, 27 Nov 2026)</h3>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>

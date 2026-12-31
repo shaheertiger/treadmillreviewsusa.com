@@ -5,10 +5,10 @@ export default {
     "The Bowflex T6 is $899 in Bowflex's sale to Nov 27 ($1,299 regular, checked 24 Nov): 20 x 60 in. folding deck, 15% incline, lifetime frame and motor cover.",
   crumbLabel: 'Bowflex T6 Treadmill',
   kicker: 'Model Review',
-  updated: 'November 2026',
-  updatedLong: 'November 29, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-08',
-  modified: '2026-11-29',
+  modified: '2026-12-31',
   socialProof: '1.9k',
   h1: ['Bowflex T6', 'Treadmill Review'],
   standfirst:
@@ -81,7 +81,7 @@ export default {
             are close to identical, and the decision comes down to price, warranty detail, console
             preference and service. We have not tested the T6 ourselves; everything below is what
             the published figures imply.
-          </p>`,
+           Only a few pads reach a full 20 inches, from the $699.99 Sunny to LifeSpan's $1,799 desk pad (and Bowflex makes none): see our <a href="/best-20-inch-wide-walking-pads/" class="text-[#0F62FE] font-medium">20 inch wide walking pads</a> guide.</p>`,
     },
     {
       id: 'where-it-sits',

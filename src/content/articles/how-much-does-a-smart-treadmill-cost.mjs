@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-07',
-  modified: '2026-12-19',
+  modified: '2026-12-31',
   h1: ['How Much Does a', 'Smart Treadmill Cost?'],
   standfirst:
     'A smart treadmill with a built-in touchscreen from a major brand costs about $999 to $2,900, and the middle of the market sits right around $2,000 (makers&rsquo; stores and Amazon, 7 December 2026). Peloton&rsquo;s slat-belt Tread+ Vision goes to $5,395 on sale. The bigger question is the membership: $0 a month on SOLE, up to $49.99 a month on Peloton, which can add $3,000 over five years. Here are the prices, the fees and the five-year totals.',
@@ -69,7 +69,7 @@ export default {
             Amazon on 7 December 2026. Where a maker shows a sale price against a higher list price, both are given.
             Screen sizes are as the listing or the maker&rsquo;s page states them.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
-          </p>
+           Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>
           <div class="not-prose overflow-x-auto my-6">
             <table class="w-full min-w-[520px] text-sm">
               <thead><tr><th class="${th}">Treadmill</th><th class="${th}">Screen</th><th class="${th}">Price (source, 7 Dec 2026)</th><th class="${th}">Membership for full features</th></tr></thead>
