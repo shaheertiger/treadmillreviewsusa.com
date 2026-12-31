@@ -9,9 +9,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Running Costs',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-07',
-  modified: '2026-12-28',
+  modified: '2026-12-31',
   socialProof: '1.1k',
   method: 'Based on walking pad makers’ published specifications and Amazon listings checked 7 Dec 2026, and US Energy Information Administration electricity prices. Draw figures are worked estimates, not hands-on measurements.',
   h1: ['How Much Electricity', 'Does a Walking Pad Use?'],
@@ -72,7 +72,7 @@ export default {
       heading: 'How to Work Out Your Walking Pad’s Electricity Use',
       html: `          <p>
             The calculation is the same for any appliance, and it takes one line:
-           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>. If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
+           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>. If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets. If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place.</p>
           <p>
             <strong>watts &times; hours used &divide; 1,000 = kilowatt-hours (kWh); kWh &times; your rate = cost.</strong>
           </p>

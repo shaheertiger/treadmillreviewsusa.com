@@ -54,6 +54,14 @@ const schema = {
         },
         {
           "@type": "Question",
+          name: "Why does my treadmill smell like burning after I lubricated it?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Usually the wrong product, lubricant that was not walked in, or a belt put back crooked or too tight. Sole warns against petroleum products and sprays like WD-40 and says to walk on the belt for at least five minutes after applying. Check tracking and tension. If the smell persists, stop and call a technician.",
+          },
+        },
+        {
+          "@type": "Question",
           name: "Can dust cause a treadmill burning smell?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -76,7 +84,7 @@ const schema = {
       description: description,
       author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
       datePublished: "2026-10-06",
-      dateModified: "2026-12-27",
+      dateModified: "2026-12-31",
       publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
     },
   ],
@@ -99,7 +107,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
   ogType="article"
   article={{
     publishedTime: "2026-10-06",
-    modifiedTime: "2026-12-27",
+    modifiedTime: "2026-12-31",
     author: "Shaheer Ali Khan",
     section: "Fitness Equipment",
     tags: [
@@ -130,7 +138,7 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
         <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
         <div class="ed-byline-text">
           By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
-          Updated December 27, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          Updated December 31, 2026 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
           <span class="ed-method">Based on manufacturer manuals and service guidance, and the faults owners report most.</span>
         </div>
         <a href="#stop-rule" class="btn-ghost">When to Stop</a>
@@ -152,14 +160,20 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           <ol>
             <li><a href="#stop-rule">The Rule: When to Stop and Not Restart</a></li>
             <li><a href="#name-the-smell">Name the Smell</a></li>
+            <li><a href="#motor-belt-deck-electrical">Motor, Belt, Deck or Electrical? Sorting the Smell by When It Happens</a></li>
             <li><a href="#new-machine">New-Machine Smell: Normal, Within Limits</a></li>
             <li><a href="#belt-deck-friction">Burning Rubber Along the Deck: Belt Friction</a></li>
+            <li><a href="#after-lubricating">Burning Smell Right After Lubricating</a></li>
             <li><a href="#belt-rubbing-frame">Burning Rubber at the Side: A Belt Off-Center</a></li>
             <li><a href="#drive-belt">Burning Rubber From the Front: The Drive Belt</a></li>
+            <li><a href="#slipping-squeal">Smell Plus Belt Slipping or a Squeal</a></li>
             <li><a href="#electrical-smell">Hot Plastic, Fishy or Sharp: Electrical Smells Mean Stop</a></li>
+            <li><a href="#power-cord">Smell at the Power Cord, Plug or Outlet</a></li>
             <li><a href="#dust">Scorched Dust on the Motor</a></li>
             <li><a href="#carpet">Carpet Fibres and Things Caught in the Machine</a></li>
+            <li><a href="#walking-pads">Burning Smell From a Walking Pad</a></li>
             <li><a href="#check-safely">How to Check Safely Once It Has Cooled</a></li>
+            <li><a href="#what-fails">Which Parts Usually Fail, and What the Repair Involves</a></li>
             <li><a href="#repair-or-replace">What It Usually Costs to Fix</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ol>
@@ -224,6 +238,37 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
         </div>
 
+        <div id="motor-belt-deck-electrical" class="scroll-mt-24">
+          <h2>Motor, Belt, Deck or Electrical? Sorting the Smell by When It Happens</h2>
+<p>
+            When the smell appears often says more than what it is like, and you can work it out
+            without opening anything. Use this as a rough sort, not a diagnosis.
+          </p>
+          <ul>
+            <li><strong>Only while someone is on the belt, and worse with weight or speed:</strong> friction. The belt is dragging on a dry or worn deck, or the drive belt is slipping
+            under load.</li>
+            <li><strong>At start-up or when the speed goes up, together with a squeal or chirp
+            from the front:</strong> a slipping drive belt under the motor hood.</li>
+            <li><strong>Along one side only, with black dust on the floor:</strong> the running belt
+            has drifted and is rubbing the frame or side rail.</li>
+            <li><strong>With the machine switched on but the belt not moving, or straight after
+            power-on:</strong> electrical. Friction needs movement, so a smell with nothing moving
+            points to the controller board, wiring, the cord or the inlet. Treat this as a stop.</li>
+            <li><strong>From the cord, plug or wall outlet:</strong> a poor connection that is
+            heating up. See the power cord section below.</li>
+            <li><strong>For the first few minutes after a long break, then gone:</strong> most likely
+            dust warming on the motor. Clean it rather than run it.</li>
+            <li><strong>Only in the first sessions on a brand-new machine, fading each time:</strong> normal new-machine smell.</li>
+          </ul>
+          <p>
+            The motor can give either kind of smell. Working hard against a dry deck or an over-tight
+            belt, it runs hot and you smell rubber first; once windings or brushes start to fail, the
+            smell turns electrical. The Sole F80 owner's manual (on ManualsLib) warns that dried-out
+            lubricant stresses the drive motor, drive belt and motor control board, which "could
+            result in catastrophic failure" of those parts. Our guides to <a href="/treadmill-motor-brushes/" class="text-[#0F62FE] font-medium">treadmill motor brushes</a> and the <a href="/treadmill-motor-control-board/" class="text-[#0F62FE] font-medium">motor control board</a> explain how those parts fail.
+          </p>
+        </div>
+
         <div id="new-machine" class="scroll-mt-24">
           <h2>New-Machine Smell: Normal, Within Limits</h2>
 <p>
@@ -245,6 +290,15 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             delivery can rub the side of the frame or drag on the deck from the first session. Some
             machines are shipped with the belt deliberately loose, and the manual asks the owner to
             set it — a step that is easy to miss. A belt rubbing the frame also shows at its edges, which our guide to <a href="/treadmill-belt-fraying/" class="text-[#0F62FE] font-medium">treadmill belt fraying</a> explains.
+          </p>
+          <p>
+            Two manual points matter in the first weeks. Many decks come pre-lubricated. The Sole F80 owner's manual, for example, says "the belt and deck come
+            pre-lubricated" and sets the first lubrication at 180 hours of use. So a new deck should
+            not need lubricant to stop a smell. If a new machine smells of rubber under load, check
+            assembly and belt tension before adding anything. And the Matrix T3xe owner's manual (on ManualsLib) says a treadmill
+            should be used only indoors in a climate-controlled room. If it has been exposed to cold
+            or high humidity, the manual recommends letting it warm up to room temperature before
+            first use, because otherwise premature electronic failure may occur.
           </p>
         </div>
 
@@ -279,6 +333,47 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
           <p>
             A machine that runs hot without yet smelling of anything is the earlier stage of the same fault; our guide to a <a href="/treadmill-overheating/" class="text-[#0F62FE] font-medium">treadmill that is overheating</a> covers the causes in order of likelihood.
+          </p>
+        </div>
+
+        <div id="after-lubricating" class="scroll-mt-24">
+          <h2>Burning Smell Right After Lubricating</h2>
+<p>
+            A smell that starts or worsens just after you lubricate the deck usually comes down to
+            one of four things: the product, how it was spread, how the belt was put back, or a deck
+            that was already past saving.
+          </p>
+          <p>
+            <strong>The wrong product.</strong> Sole's lubrication guide on its own site tells owners
+            to avoid "generic lubricants, petroleum-based products, or sprays like WD-40." It says
+            they can degrade belt materials, and it also rules out silicone caulking and spray- or
+            foam-based formulas. It recommends only 100% silicone lubricant made for treadmills, and the
+            Sole F80 manual says it must be silicone-based, not paraffin wax. Makers differ, so your
+            own manual decides. If the wrong product has gone on, ask the manufacturer how to clean
+            it off rather than adding the right one on top.
+          </p>
+          <p>
+            <strong>Not spread in.</strong> The Sole F80 manual says to walk, not run, on the
+            treadmill straight after applying lubricant, for at least five minutes, so it spreads
+            evenly. Run hard on a freshly lubricated deck and some patches are still dry while others are
+            slippery.
+          </p>
+          <p>
+            <strong>The belt put back crooked or too tight.</strong> Many procedures have you loosen
+            both rear roller bolts by the same number of turns before lubricating, then tighten them
+            back by that same number. The Sole F80 manual also has you run the belt empty at about
+            3 mph for a minute or two afterwards to check it stays centered. If the two sides go back
+            unequally, the belt can track over and rub the frame — a new rubber smell, strongest on
+            one side. If it goes back tighter than before, the extra drag brings the friction smell
+            back.
+          </p>
+          <p>
+            <strong>Too much, or too late.</strong> Sole's guide says the clearest sign of
+            over-lubrication is a slippery feel on top of the belt where your feet land. Lubricant
+            pooling at the belt edges or dark residue along the inner edges are other signs. And if the
+            deck or belt underside has already worn rough, lubricant may help for a session or two
+            before the smell returns, a sign that a new belt or deck is the real fix. Our guides
+            to <a href="/how-often-to-lubricate-treadmill/" class="text-[#0F62FE] font-medium">how often to lubricate a treadmill</a> and the <a href="/best-treadmill-lubricant/" class="text-[#0F62FE] font-medium">best treadmill lubricant</a> cover the product and the schedule.
           </p>
         </div>
 
@@ -330,6 +425,44 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
         </div>
 
+        <div id="slipping-squeal" class="scroll-mt-24">
+          <h2>Smell Plus Belt Slipping or a Squeal</h2>
+<p>
+            A smell with slipping or a squeal means friction is building in the drive. First work
+            out which belt is slipping: tightening the wrong one makes the smell worse.
+          </p>
+          <p>
+            The Star Trac TR4500 owner's manual (on ManualsLib) sets out the distinction clearly.
+            Slipping can come from the drive belt slipping over the motor pulley and front roller, or
+            from the running belt slipping over the rollers. The first is fixed at the motor mount, the
+            second at the rear rollers. The same manual gives a simple test of running-belt tension. Set the belt to
+            3.0 mph and step firmly onto it. It should slip briefly and then catch. If it does not
+            slip at all, it is probably too tight.
+          </p>
+          <p>
+            That manual also lists the signs of a running belt that is over-tightened, and they line
+            up with a friction smell: the belt edges curl up or down so the middle bubbles, the belt
+            creaks as it goes over the rollers, and the treadmill trips its circuit breaker after
+            tensioning. It warns that over-tightening causes premature wear and failure.
+          </p>
+          <p>
+            Tension checks differ between makers. A ProForm owner's manual (on ManualsOnline) says
+            the walking belt is correctly tightened when you can lift each edge 2 to 3 inches off the
+            walking platform, adjusted with the power cord unplugged and the rear (idler) roller bolts turned a quarter turn at
+            a time. For the drive belt, the Landice
+            8700 manual (on ManualsOnline) says the belt is tensioned at the factory and should be
+            adjusted only when it slips during use. It warns in capitals: "NEVER OVERTENSION THE
+            DRIVE BELT. TIGHTEN ONLY TILL SLIPPING STOPS". It adds that overtightening can seriously
+            damage the drive motor and void its warranty. The right tension is the least that stops the slip.
+          </p>
+          <p>
+            A squeal on its own is not always the drive belt. Sole's lubrication guide calls a
+            squeaking, grinding or unusually loud treadmill "a mechanical red flag" for a deck that
+            needs lubrication, and a dry deck makes the motor work harder than it was designed to.
+            Our guides to a <a href="/treadmill-squeaking-noise/" class="text-[#0F62FE] font-medium">treadmill squeaking noise</a> and a <a href="/treadmill-belt-slows-down-when-i-step-on-it/" class="text-[#0F62FE] font-medium">belt that slows down when you step on it</a> help you tell the two apart. Our <a href="/treadmill-drive-belt/" class="text-[#0F62FE] font-medium">drive belt guide</a> covers inspection and replacement.
+          </p>
+        </div>
+
         <div id="electrical-smell" class="scroll-mt-24">
           <h2>Hot Plastic, Fishy or Sharp: Electrical Smells Mean Stop</h2>
 <p>
@@ -359,6 +492,43 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
           </p>
         </div>
 
+        <div id="power-cord" class="scroll-mt-24">
+          <h2>Smell at the Power Cord, Plug or Outlet</h2>
+<p>
+            Not every electrical smell comes from under the hood. The outlet, plug, cord and the
+            socket where a detachable cord meets the treadmill are a known weak spot: a loose or
+            corroded connection heats up under the current a motor draws.
+          </p>
+          <p>
+            In January 2026 the U.S. Consumer Product Safety
+            Commission (CPSC) announced an expanded Johnson Health Tech recall covering about 47,000
+            Matrix Retail and Vision treadmills. The hazard it describes is that "the power cord can
+            become loose from the treadmill's power socket, posing a fire hazard." The firm had
+            received 27 reports of overheating at the power cord-socket connection and no reports of
+            injuries. The remedy is a free replacement cord with a locking-style plug. Until that is
+            fitted, the CPSC notice tells owners to make sure the cord is completely inserted into
+            the treadmill's power socket before each use.
+          </p>
+          <p>
+            Owner's manuals cover the same ground. The Matrix T3xe manual says never to operate the
+            treadmill with a damaged cord or plug, and to contact customer support for examination and
+            repair. Its electrical requirements page
+            calls for a dedicated 15- or 20-amp circuit that no other device shares.
+          </p>
+          <p>
+            If you smell heat at the cord end, unplug at the wall and look at the plug pins, the outlet face and the cord inlet for
+            browning, melting or soot. Any of those means the outlet and the machine both need
+            inspecting before further use; a power strip or extension cord is not a workaround. Our guides to <a href="/treadmill-extension-cord/" class="text-[#0F62FE] font-medium">treadmill extension cords</a> and <a href="/treadmill-surge-protector/" class="text-[#0F62FE] font-medium">surge protectors</a> explain what the manuals allow.
+          </p>
+          <p>
+            Motors themselves can be the source too. In November 1998 the CPSC and motor maker
+            Pacific Scientific Co. recalled more than 71,000 treadmills sold under brands including
+            Precor, Tunturi and True Fitness, because "an electrical short can occur in the
+            treadmills' motors, presenting electrocution, shock and fire hazards". If your machine
+            smells electrical, search the CPSC recall database for your model.
+          </p>
+        </div>
+
         <div id="dust" class="scroll-mt-24">
           <h2>Scorched Dust on the Motor</h2>
 <p>
@@ -379,6 +549,12 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             Do not run the machine to "burn it off". Unplug it, wait several minutes, and vacuum the
             compartment carefully if your manual allows owners to remove the hood. Our guide to <a href="/how-to-vacuum-treadmill-motor-compartment/" class="text-[#0F62FE] font-medium">vacuuming the motor compartment</a> covers what to touch and what to avoid. If the smell persists after a clean, or changes
             character toward hot plastic, treat it as electrical.
+          </p>
+          <p>
+            Airflow matters as much as the dust itself. The Matrix T3xe owner's manual says never to
+            operate the treadmill with the air opening blocked, and to keep it clean and free of
+            lint and hair. A machine pushed against a wall, parked over deep carpet or draped with
+            towels is starved of cooling air, and every smell on this page gets more likely.
           </p>
         </div>
 
@@ -402,6 +578,35 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             A firm equipment mat under the treadmill solves most carpet problems at once: it stops
             fibres being drawn in, keeps vents clear, and makes cleaning underneath easier. Our page
             on <a href="/treadmill-on-carpet/" class="text-[#0F62FE] font-medium">using a treadmill on carpet</a> explains the trade-offs.
+          </p>
+        </div>
+
+        <div id="walking-pads" class="scroll-mt-24">
+          <h2>Burning Smell From a Walking Pad</h2>
+<p>
+            Walking pads have the same causes in a smaller package. The difference is layout: the
+            motor and electronics sit in a low housing close to the floor, often under a desk, with
+            less room for cooling air and more exposure to dust and carpet fibre.
+          </p>
+          <p>
+            Pad lubrication is a smaller job, but the dry-deck smell is the same. The Ascend Wooden
+            Walking Pad manual (on ManualsLib) calls for about 5 ml of silicone oil or spray on the
+            centre of the deck where your feet land. It then says to walk at 3 to 5 km/h for about
+            five minutes, switch off, and feel under the belt. If it feels slick the job is done; if
+            it is still dry, repeat. Our guide to <a href="/how-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">lubricating a walking pad</a> covers the steps.
+          </p>
+          <p>
+            Thermal problems in walking pads are well documented. In April 2026 the CPSC issued a
+            warning about Sperax walking pads and treadmills (models Pro, Q1, RM-01 and RM-02). It
+            said it was aware of 573 incidents of overheating, fires and other thermal incidents,
+            including four reports of minor burns, and that the importer had refused to agree to an
+            acceptable recall. The CPSC urged consumers to stop using them immediately and dispose
+            of them, and not to sell or give them away. Our page on the <a href="/sperax-walking-pad-recall/" class="text-[#0F62FE] font-medium">Sperax walking pad warning</a> has the details.
+          </p>
+          <p>
+            A pad that smells of hot plastic,
+            feels hot at the motor end or has stopped by itself should be unplugged and left alone.
+            Our guides to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> and a <a href="/walking-pad-overheating/" class="text-[#0F62FE] font-medium">walking pad overheating</a> go further into pad-specific causes.
           </p>
         </div>
 
@@ -429,6 +634,40 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             sniff around the front and rear before stepping on. If the smell returns, or you find
             nothing and it is still there, stop and call a technician. A smell with no visible
             cause is more likely to be under the hood, not less.
+          </p>
+        </div>
+
+        <div id="what-fails" class="scroll-mt-24">
+          <h2>Which Parts Usually Fail, and What the Repair Involves</h2>
+<p>
+            Once the smell is traced, the repair usually falls into one of a handful of jobs.
+            Knowing what each involves helps you judge a quote.
+          </p>
+          <ul>
+            <li><strong>Deck lubrication and belt adjustment.</strong> The owner jobs. You lubricate
+            per the manual, then set tension and tracking with the rear roller bolts in small, equal
+            turns. No parts, and usually no hood removal.</li>
+            <li><strong>Running belt.</strong> Release tension, remove the hood and often the side
+            rails, slide out the rollers, fit the belt, then reset tension and tracking. See our guide to <a href="/how-to-replace-treadmill-belt/" class="text-[#0F62FE] font-medium">replacing a treadmill belt</a>.</li>
+            <li><strong>Deck.</strong> Some decks can be flipped to the unworn side; others must
+            be replaced, usually along with the belt. Our <a href="/treadmill-deck-replacement/" class="text-[#0F62FE] font-medium">deck replacement guide</a> covers both.</li>
+            <li><strong>Drive belt.</strong> Under the hood: relieve tension at the motor mount, swap
+            the belt, re-tension. The Landice manual's rule
+            applies here: tighten only until the slipping stops.</li>
+            <li><strong>Motor brushes.</strong> On brushed DC motors, worn brushes can be replaced
+            without changing the motor.</li>
+            <li><strong>Drive motor.</strong> The motor is unbolted from its mount, the drive belt
+            and wiring are disconnected, and the new motor is fitted and aligned. It is usually done
+            by a technician.</li>
+            <li><strong>Motor control board.</strong> The board is swapped as a unit. A good
+            technician will also look for what killed it, such as a dry deck, an over-tight belt or a
+            failing motor, because a new board on the same fault can fail the same way.</li>
+            <li><strong>Power cord, inlet or switch.</strong> Simple parts, but any scorching means
+            the wiring behind them needs inspecting. Check for a recall first.</li>
+          </ul>
+          <p>
+            Before paying for any of these, check your warranty and whether you can open the hood
+            without voiding it. Our <a href="/treadmill-warranty-guide/" class="text-[#0F62FE] font-medium">treadmill warranty guide</a> and the <a href="/treadmill-repair-guide/" class="text-[#0F62FE] font-medium">treadmill repair guide</a> covers which jobs are reasonable to do yourself.
           </p>
         </div>
 
@@ -535,6 +774,12 @@ const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_
             <summary><h3>What does a burning plastic smell from a treadmill mean?</h3></summary>
             <p class="faq-a">
               It usually means an electrical component is overheating — motor winding insulation, the controller board, a loose connector or the cord. Unplug the machine and do not run it again until a technician or the manufacturer has inspected it. Do not open the hood on a machine under warranty, and do not probe the board.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Why does my treadmill smell like burning after I lubricated it?</h3></summary>
+            <p class="faq-a">
+              Usually the wrong product, lubricant that was not walked in, or a belt put back crooked or too tight. Sole warns against petroleum products and sprays like WD-40 and says to walk on the belt for at least five minutes after applying. Check tracking and tension. If the smell persists, stop and call a technician.
             </p>
           </details>
           <details>

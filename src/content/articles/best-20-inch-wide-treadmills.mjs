@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 10, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-07',
-  modified: '2026-12-10',
+  modified: '2026-12-31',
   socialProof: '1.1k',
   h1: ['Best 20-Inch Wide', 'Treadmills'],
   standfirst:
@@ -64,7 +64,7 @@ export default {
             Seven treadmills with a 20-inch belt, each the best answer to a different question: the longest deck, the
             most capacity, the steepest grade, the least assembly, the lowest price for a usable 20-inch belt. Every
             price is the one Amazon showed on Monday 7 December 2026.
-          </p>
+           Only a few pads reach a full 20 inches, from the $699.99 Sunny to LifeSpan's $1,799 desk pad (and Bowflex makes none): see our <a href="/best-20-inch-wide-walking-pads/" class="text-[#0F62FE] font-medium">20 inch wide walking pads</a> guide.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

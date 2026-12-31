@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 29, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-29',
-  modified: '2026-12-29',
+  modified: '2026-12-31',
   method:
     'How we chose: Amazon listings (titles and bullet points) read through Amazon’s product API on 29 Dec 2026, every pick priced between $200 and $300 that day. Not tested hands-on.',
   h1: ['Best Incline Walking Pads', 'Under $300'],
@@ -67,7 +67,7 @@ export default {
             Seven incline pads, each the best answer to a different question. Six use a motor to lift the deck; one,
             the UREVO, sets its 12% grade by hand and is here as the light, portable alternative. Every price is the one
             Amazon showed on Tuesday 29 December 2026, and every pick was between $200 and $300 that day.
-          </p>
+           Almost no walking pad folds in half and inclines; our guide to the <a href="/best-foldable-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best foldable walking pads with incline</a> compares seven pads whose handle folds flat over a 10% to 32% incline, from $149.99 on 31 December 2026.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

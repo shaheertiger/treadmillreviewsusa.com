@@ -12,9 +12,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-11-30',
-  modified: '2026-12-04',
+  modified: '2026-12-31',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'Matrix Treadmill Cost?'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             10-inch touchscreen), the XIR (16-inch) and, on the 50-series and T75 only, the XUR (22-inch). On Cyber
             Monday every treadmill on Matrix’s store carried a “SALE!” label, a sale price and a higher “was” price.
             These are both, for every configuration listed.
-          </p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word. Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
               <tr>

@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-15',
-  modified: '2026-12-28',
+  modified: '2026-12-31',
   socialProof: '1.7k',
   h1: ['Best Surge Protectors', 'for Treadmills'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             straight into the wall without a cord, and described consistently by the maker and by a
             seller or reviewer that does not make them. We would rather list three we can stand
             behind than pad the page with strips that should never carry a treadmill.
-           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>
+           If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets. If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place.</p>
           <p>
             Read each card's first con before anything else. Every one of these devices is only the
             right purchase if your manual permits a surge protector, and two of them have a limit

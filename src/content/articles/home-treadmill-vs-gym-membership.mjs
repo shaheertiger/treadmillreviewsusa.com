@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Home Treadmill vs Gym Membership',
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-06',
-  modified: '2026-11-28',
+  modified: '2026-12-31',
   socialProof: '2.1k',
   h1: ['Home Treadmill vs', 'Gym Membership'],
   standfirst:
@@ -49,7 +49,7 @@ export default {
             rather more time on the parts that a spreadsheet misses — how likely you are to keep
             using it, what a gym gives you beyond a belt, what the treadmill costs after the
             purchase, and what you get back if you sell it.
-          </p>`,
+           Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>`,
     },
     {
       id: 'the-ledger',

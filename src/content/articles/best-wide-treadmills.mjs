@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-15',
-  modified: '2026-12-07',
+  modified: '2026-12-31',
   socialProof: '1.9k',
   h1: ['Best Wide Treadmills:', 'Six 22-Inch Belts'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             otherwise deliberately short: on four of the six machines, at least one other figure —
             usually the motor rating or the maximum user weight — is quoted differently by different
             sources, and those figures are discussed in the description rather than printed as fact. If height rather than width is your concern, our guide to the <a href="/best-treadmills-for-tall-walkers/" class="text-[#0F62FE] font-medium">best treadmills for tall walkers</a> weighs belt length, step-on height and ceiling clearance.
-          </p>
+           Only a few pads reach a full 20 inches, from the $699.99 Sunny to LifeSpan's $1,799 desk pad (and Bowflex makes none): see our <a href="/best-20-inch-wide-walking-pads/" class="text-[#0F62FE] font-medium">20 inch wide walking pads</a> guide.</p>
           <p>
             Two machines that many readers will expect to see are missing. The reasons are in the
             next section, and they are the best illustration on this page of why width needs

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
   updated: 'December 2026',
-  updatedLong: 'December 15, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-15',
-  modified: '2026-12-15',
+  modified: '2026-12-31',
   h1: ['Treadmill Price List', '2026'],
   standfirst: `On 15 December 2026, 84 current treadmills from 17 brands cost between $132.99 and $7,829. The median walking pad was $299.99, the median full-size motorized treadmill $1,299, and the middle of the market (budget folding to mid-range) ran from about $800 to $1,465. Every price below is dated and sourced to Amazon or the maker's own store.`,
   ctas: [
@@ -67,7 +67,7 @@ export default {
             The table sums up every row on this page. "Models" counts the machines we listed in
             each group; the range and median are worked out only from models that were in stock
             somewhere on the day, using the lowest in-stock price we saw for each model.
-          </p>
+           Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

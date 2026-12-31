@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 8, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-07',
-  modified: '2026-12-08',
+  modified: '2026-12-31',
   socialProof: '1.1k',
   h1: ['Commercial Treadmill', 'Belt Size'],
   standfirst:
@@ -72,7 +72,7 @@ export default {
             we show it as published; where it does not, the centimetre figure is our own
             conversion (1 inch = 2.54 cm), rounded. Models marked discontinued are still common on
             the used and refurbished market, which is why they are included.
-          </p>
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word. Only a few pads reach a full 20 inches, from the $699.99 Sunny to LifeSpan's $1,799 desk pad (and Bowflex makes none): see our <a href="/best-20-inch-wide-walking-pads/" class="text-[#0F62FE] font-medium">20 inch wide walking pads</a> guide.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

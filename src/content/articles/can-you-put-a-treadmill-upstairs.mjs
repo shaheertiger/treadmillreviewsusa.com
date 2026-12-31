@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Setup',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-31',
   socialProof: '1.2k',
   h1: ['Can You Put a Treadmill', 'Upstairs?'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             itself. Washington's adoption of the code (WAC 51-51-0301) and Minnesota's (Rule
             1309.0301) both reproduce the table, and the figures that matter for a treadmill are
             the same in each.
-          </p>
+           If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place.</p>
           <div class="not-prose overflow-x-auto my-6">
             <table class="w-full min-w-[520px] text-sm">
               <thead>

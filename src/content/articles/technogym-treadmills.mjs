@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Buyer’s Guide',
   updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-20',
-  modified: '2026-12-24',
+  modified: '2026-12-31',
   socialProof: '1.1k',
   h1: ['Technogym Treadmills:', 'A US Buyer’s Guide'],
   standfirst:
@@ -58,7 +58,7 @@ export default {
             three things this guide covers in detail: the warranty (two years, with an extended plan
             on some models), the electrical supply, and the delivery lead time, which was eight to
             eighteen weeks depending on the model.
-           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting.</p>`,
+           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting. Technogym is the priciest club brand we track: our guide to <a href="/how-much-does-a-technogym-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Technogym treadmill costs</a> prices all seven US models, from the $5,390 MyRun to the $25,490 Artis Run.</p>`,
     },
     {
       id: 'who-makes-technogym',

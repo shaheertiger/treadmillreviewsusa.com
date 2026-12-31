@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'LifeSpan Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'November 2026',
-  updatedLong: 'November 28, 2026',
+  updated: 'December 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-14',
-  modified: '2026-11-28',
+  modified: '2026-12-31',
   socialProof: '1.5k',
   h1: ['LifeSpan Treadmills:', 'What the Brand Sells Now'],
   standfirst:
@@ -104,7 +104,7 @@ export default {
             and
             <a href="/best-walking-pads-for-tall-people/" class="text-[#0F62FE] font-medium">walking pads for tall people</a>
             set the LifeSpan pads against their competitors.
-          </p>`,
+           Only a few pads reach a full 20 inches, from the $699.99 Sunny to LifeSpan's $1,799 desk pad (and Bowflex makes none): see our <a href="/best-20-inch-wide-walking-pads/" class="text-[#0F62FE] font-medium">20 inch wide walking pads</a> guide.</p>`,
     },
     {
       id: 'who-is-lifespan',

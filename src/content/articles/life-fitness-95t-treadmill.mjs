@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Buyer’s Guide',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-11-05',
-  modified: '2026-12-04',
+  modified: '2026-12-31',
   socialProof: '1.3k',
   h1: ['Life Fitness 95T and 95Ti:', 'Buying a Remanufactured Club Treadmill'],
   standfirst:
@@ -133,7 +133,7 @@ export default {
             plenty of them, and specialist remanufacturers strip them down, replace wear parts and sell them with
             their own warranties. On the day we checked, Fitness Superstore listed remanufactured 95Ts from $4,099
             and GymStore a 95Ti at $2,599. We have not tested any of them. Star Trac club treadmills are rebuilt and resold the same way; our <a href="/star-trac-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Star Trac treadmill troubleshooting</a> guide covers their faults.
-          </p>`,
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>`,
     },
     {
       id: 'what-is-95t',

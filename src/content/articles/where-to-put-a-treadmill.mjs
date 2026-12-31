@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-08',
-  modified: '2026-12-07',
+  modified: '2026-12-31',
   socialProof: '2.1k',
   h1: ['Where to Put a Treadmill', 'in Your House'],
   standfirst:
@@ -54,7 +54,7 @@ export default {
             and then the services that any spot needs: power, air, wifi and flooring. If you have
             not bought the machine yet, the room should shape the choice: a folding model for a
             living room, a quiet one for an apartment, a sealed-electronics one for a garage.
-          </p>`,
+           If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place.</p>`,
     },
     {
       id: 'footprint-and-clearance',

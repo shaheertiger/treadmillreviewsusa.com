@@ -11,9 +11,9 @@ export default {
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
   updated: 'December 2026',
-  updatedLong: 'December 3, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-11-28',
-  modified: '2026-12-03',
+  modified: '2026-12-31',
   h1: ['LifeSpan Treadmill Troubleshooting:', 'Stops, Consoles, Codes and Belts'],
   standfirst:
     'Most LifeSpan desk treadmill faults are not faults. Intelli-Guard stops the belt when it stops counting your steps. A safety key that is only half in, a speed limit left at 2 mph or a loose console cable will also look like a broken treadmill. The rest come down to a GFI outlet or extension cord, a dry belt on models that need lubricating, or a belt that needs tension or centring. Here is the order to check them in, what LifeSpan&rsquo;s own manuals say each error code means, and how its warranty and return rules work.',
@@ -96,7 +96,7 @@ export default {
             printed manuals shipped with products are outdated and that the online versions are current, so download your
             model&rsquo;s manual before you start. The instructions differ in ways that matter: how you control the belt,
             how long Intelli-Guard waits, whether you lubricate at all, and how far you turn the tension bolts.
-          </p>
+           Only a few pads reach a full 20 inches, from the $699.99 Sunny to LifeSpan's $1,799 desk pad (and Bowflex makes none): see our <a href="/best-20-inch-wide-walking-pads/" class="text-[#0F62FE] font-medium">20 inch wide walking pads</a> guide.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

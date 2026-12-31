@@ -7,9 +7,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
   updated: 'December 2026',
-  updatedLong: 'December 13, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-09',
-  modified: '2026-12-13',
+  modified: '2026-12-31',
   socialProof: '1.3k',
   h1: ['How Do You Turn On', 'a Treadmill?'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             Directly into a grounded wall outlet, on a circuit that meets the requirements in your
             manual. This is the first step and the one most often done wrong, because the natural
             thing to do with a new appliance is plug it into the nearest power strip.
-          </p>
+           If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place.</p>
           <p>
             A motorised treadmill is one of the larger electrical loads in a home. The motor draws a
             surge of current when the belt starts and whenever load increases — a footstrike, an

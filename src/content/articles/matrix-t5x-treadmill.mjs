@@ -6,9 +6,9 @@ export default {
   crumbLabel: 'Matrix T5x Treadmill',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 4, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-14',
-  modified: '2026-12-04',
+  modified: '2026-12-31',
   socialProof: '1.1k',
   h1: ['Matrix T5x', 'Treadmill Review'],
   standfirst:
@@ -81,7 +81,7 @@ export default {
             <a href="/matrix-fitness/" class="text-[#0F62FE] font-medium">Matrix brand page</a>
             alongside the recall note below. If you want a club treadmill at a used price, the T5x is
             a reasonable candidate, and the rest of this review is about buying one well. Once one is home, our <a href="/matrix-treadmill-troubleshooting/" class="text-[#0F62FE] font-medium">Matrix treadmill troubleshooting</a> guide covers running a used T3x, T5x or T7xe club machine in a house, along with Matrix’s error codes.
-          </p>`,
+           If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>`,
     },
     {
       id: 'status',

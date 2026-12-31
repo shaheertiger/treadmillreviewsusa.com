@@ -6,9 +6,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-10-15',
-  modified: '2026-12-07',
+  modified: '2026-12-31',
   socialProof: '2.2k',
   h1: ['Best Treadmills', 'for a Garage'],
   standfirst:
@@ -72,7 +72,7 @@ export default {
             safe for a treadmill: Spirit's manuals still rule out high humidity and condensation, and
             the Spirit, Sole and Bowflex warranties we read all exclude corrosion. What they offer is terms that do not
             automatically void your cover because the machine lives in a garage.
-          </p>
+           If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place.</p>
           <p>
             Each Spirit and Life Fitness card's specification line carries only figures the maker and an
             independent retailer agree on; the Horizon card's figures are those checked for our auto

@@ -1,14 +1,14 @@
 export default {
   slug: 'nordictrack-t-6-5-s-treadmill',
-  title: 'NordicTrack T 6.5 S Treadmill: 20 x 55 Deck, 10% Incline, 2.6 CHP',
+  title: 'NordicTrack T 6.5 S Treadmill Review (2026): $598.99, 10% Incline',
   description:
-    'The NordicTrack T 6.5 S suits walkers, not runners: 20 x 55 in. deck, 10 mph, 10% incline, 2.6 CHP. Price, iFIT cost, size, warranty and better rivals.',
+    'NordicTrack T 6.5 S review: $598.99 on Amazon (31 Dec 2026), 20 x 55 in. deck, 10 mph, 10% incline, 2.6 CHP. Best for walkers; iFIT cost, size and rivals.',
   crumbLabel: 'NordicTrack T 6.5 S',
   kicker: 'Model Review',
   updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-09-15',
-  modified: '2026-12-27',
+  modified: '2026-12-31',
   socialProof: '2.1k',
   h1: ['NordicTrack T 6.5 S', 'Treadmill Review'],
   standfirst:
@@ -32,7 +32,7 @@ export default {
       name: 'NordicTrack T 6.5 S',
       category: 'Entry-Level iFit Treadmill',
       badge: 'Entry Level',
-      priceRange: '$649-$899',
+      priceRange: 'About $599 (Amazon, 31 Dec 2026)',
       specs: '55 x 20 in. deck · 2.6 CHP · 0-10% incline · 0-10 mph · 300 lb capacity',
       pros: [
         'Runs in manual mode without an active iFit membership — speed and incline set by hand',
@@ -68,7 +68,7 @@ export default {
               <tr><td class="border-b border-gray-100 py-2 pr-4 font-bold text-gray-900">Verdict</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A competent walking treadmill with a small iFit screen; good value only on discount</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 font-bold text-gray-900">Buy it if…</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">You walk or incline-walk, want the cheapest way into iFit’s trainer-led sessions, can find it well below list, and have room for a vertical fold</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 font-bold text-gray-900">Skip it if…</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">You plan to run regularly, are over about 240 lb, will never use iFit, or want a long, published warranty</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 font-bold text-gray-900">Price band</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$649-$899, and heavily discounted; list price is close to meaningless</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 font-bold text-gray-900">Price band</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$598.99 on Amazon (31 Dec 2026); earlier seen at $649-$899, and heavily discounted, so list price is close to meaningless</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 font-bold text-gray-900">Key figures</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in. deck · 2.6 CHP · 0-10% incline · 0-10 mph · 300 lb capacity · 5 in. display · vertical fold</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 font-bold text-gray-900">Closest rival</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon T101: same deck and speed, no subscription, lifetime frame and motor warranty</td></tr>
             </tbody>
@@ -353,7 +353,7 @@ export default {
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.6 CHP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not published by Horizon</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 in. display, iFit-enabled</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 LED windows, no subscription</td></tr>
               <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not confirmed; check your model number</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lifetime frame and motor; 1 yr parts and labour</td></tr>
-              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$649-$899, often discounted</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$699 at Horizon (sold out on 14 Oct 2026)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$598.99 on Amazon (31 Dec 2026), often discounted</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$699 at Horizon (sold out on 14 Oct 2026)</td></tr>
             </tbody>
           </table></div>
           <p>

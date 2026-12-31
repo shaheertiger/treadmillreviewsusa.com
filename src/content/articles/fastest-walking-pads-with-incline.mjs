@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'December 2026',
-  updatedLong: 'December 29, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-16',
-  modified: '2026-12-29',
+  modified: '2026-12-31',
   socialProof: '1.1k',
   h1: ['Fastest Walking Pads', 'With Incline'],
   standfirst:
@@ -64,7 +64,7 @@ export default {
             Every price is the one Amazon showed on Wednesday 16 December 2026.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down. If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>. If your budget runs to $300, our guide to the <a href="/best-incline-walking-pads-under-300/" class="text-[#0F62FE] font-medium">best incline walking pads under $300</a> compares seven pads from $219.99 to $299.99 on 29 December 2026, from a 450 lb PACEROCKER with a three-year warranty to a WELLFIT with handrails and 7.6 mph.</p>
+           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down. If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>. If your budget runs to $300, our guide to the <a href="/best-incline-walking-pads-under-300/" class="text-[#0F62FE] font-medium">best incline walking pads under $300</a> compares seven pads from $219.99 to $299.99 on 29 December 2026, from a 450 lb PACEROCKER with a three-year warranty to a WELLFIT with handrails and 7.6 mph. Almost no walking pad folds in half and inclines; our guide to the <a href="/best-foldable-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best foldable walking pads with incline</a> compares seven pads whose handle folds flat over a 10% to 32% incline, from $149.99 on 31 December 2026.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

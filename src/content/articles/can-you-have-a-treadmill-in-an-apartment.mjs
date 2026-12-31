@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Apartment Living',
   updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updatedLong: 'December 31, 2026',
   published: '2026-12-07',
-  modified: '2026-12-07',
+  modified: '2026-12-31',
   socialProof: '1.1k',
   h1: ['Can You Have a Treadmill', 'in an Apartment?'],
   standfirst:
@@ -83,7 +83,7 @@ export default {
             Reading for those clauses before you buy takes ten minutes. This is practical guidance,
             not legal advice; tenant law varies by state and city, and a local tenant union or
             attorney is the right call if a dispute is already under way.
-          </p>
+           If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place.</p>
           <p>
             These are the kinds of wording to look for, and what each one means for a treadmill:
           </p>
