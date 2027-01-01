@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How to Lubricate a Walking Pad',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Question Answered',
-  updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-09',
-  modified: '2026-12-27',
+  modified: '2027-01-01',
   socialProof: '1.2k',
   h1: ['How to Lubricate', 'a Walking Pad'],
   standfirst:
@@ -18,7 +18,7 @@ export default {
     { label: 'The Step-by-Step', href: '#steps' },
     { label: 'How Often to Do It', href: '#how-often' },
   ],
-  tags: ['how to lubricate a walking pad', 'how to oil a walking pad', 'walking pad lubricant', 'walking pad maintenance', 'silicone treadmill lubricant'],
+  tags: ['how to lubricate a walking pad', 'how to oil a walking pad', 'where to put walking pad lubricant', 'walking pad lubricant', 'walking pad maintenance', 'silicone treadmill lubricant'],
   stickyCta: { text: 'See the Steps', link: '#steps' },
   lead: `Lubricating a walking pad is the same idea as lubricating any treadmill: put a small
           amount of 100% silicone between the underside of the belt and the deck, then spread it by
@@ -87,6 +87,45 @@ export default {
           </p>`,
     },
     {
+      id: 'first-use',
+      heading: 'Do You Lubricate a New Walking Pad Before First Use?',
+      html: `          <p>
+            Only if your manual says so, or if the deck feels dry when you check it. Makers do not
+            agree, so this is a question for your own model's manual rather than a general rule.
+          </p>
+          <p>
+            WELLFIT's TM037 under-desk walking pad manual (version 1.1, read on ManualsLib on
+            1 January 2027) is the clearest example of a maker asking for it. Its lubrication page
+            says, in a note: <em>"You will need to lubricate your treadmill before the first
+            use."</em> The lubrication pages we read in the WalkingPad Z1F, UREVO Foldi 3S and
+            Sperax RM-01 manuals carry no equivalent first-use instruction. If yours is silent,
+            check rather than add silicone by reflex.
+          </p>
+          <p>
+            The check takes a minute and works on any pad. WELLFIT describes it like this: grab the
+            belt and put your hand to the centre of its underside. If your hand feels slightly damp
+            or picks up silicone residue, <em>"no additional lubrication is required"</em>; if the
+            belt feels dry and leaves no residue, it needs lubricating. Costway's running belt
+            lubrication guide describes the same test — a wet feel at the centre of the belt's
+            underside means no oil is needed, a dry feel means it is. The WELLFIT manual adds a
+            short warning that applies here too: <em>"Excessive lubrication is not
+            recommended."</em>
+          </p>
+          <p>
+            So if the box says pre-lubricated, do not add silicone straight away; do the touch test
+            and lubricate when it or the manual's schedule says so. For a first-session checklist,
+            see our guide on
+            <a href="/how-to-use-a-walking-pad/" class="text-[#0F62FE] font-medium">how to use a walking pad</a>.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What is the small bottle that came with my walking pad for?</h3>
+          <p>
+            Almost certainly this job. The Sperax RM-01 walking vibration pad manual lists a lubricant among
+            the accessories in the box, and the Ascend Wooden Walking Pad manual refers to a
+            lubrication kit that <em>"contains the recommended lubricant for the walking pad
+            belt."</em> Keep it with the hex key, and match its label when you buy a replacement.
+          </p>`,
+    },
+    {
       id: 'what-you-need',
       heading: 'What Do You Need to Lubricate a Walking Pad?',
       html: `          <p>
@@ -112,6 +151,34 @@ export default {
             for two things: that it says 100% silicone, and that it is intended for treadmills. A
             bottle lasts a long time at walking pad quantities, so there is no need to buy a large
             one. For UREVO pads, the maker gives 5 to 10 ml per application, as our <a href="/urevo-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">UREVO walking pad troubleshooting</a> guide notes. For WELLFIT pads, our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide sets out how often to lubricate, from the TM037 manuals.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What oil should you buy for a walking pad?</h3>
+          <p>
+            The manuals name the product in slightly different words — WalkingPad's Z1F manual says
+            silicone oil, WELLFIT's TM037 manual says <em>"methyl silicone oil"</em>, UREVO's
+            Foldi 3S manual just says lubrication oil — but they all point at the same kind of
+            bottle: silicone, made for treadmill decks. When you shop, read three things on the
+            listing rather than the headline.
+          </p>
+          <ul>
+            <li><strong>Does the label say 100% silicone?</strong> Many do in the title. Some say
+            something vaguer: on 1 January 2027 the SEKODAY 4.2 oz bottle on Amazon ($9.79) was
+            titled "Premium Silicone Treadmill Oil" and its listing called it a "silicone based
+            lubricant". If your manual asks for 100% silicone, pick a bottle whose label says so.</li>
+            <li><strong>Is there a long applicator?</strong> The tube matters more on a pad than on
+            a big treadmill because the belt is tight and low. On the same date, the Action Fitness
+            4 oz bottle ($9.99) listed an 11-inch extension tube plus a twist spout, and the IDMIDM
+            4 fl oz bottle ($7.29) listed one long applicator tube for sliding under the belt.</li>
+            <li><strong>Does your manual name a grade?</strong> The IDMIDM listing gives its oil as
+            500 cSt and tells buyers to check their maker's viscosity requirements; if your manual
+            specifies one, match it.</li>
+          </ul>
+          <p>
+            The SEKODAY listing also warns against leaving cleaning agents under the belt before
+            lubricating. Prices above are
+            Amazon listing prices as shown on 1 January 2027 and change often; our
+            <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a>
+            roundup compares more bottles side by side.
           </p>`,
     },
     {
@@ -141,6 +208,54 @@ export default {
           <p>
             The rule is simple enough to remember: if the bottle does not say 100% silicone and
             treadmill, it does not go under the belt.
+          </p>`,
+    },
+    {
+      id: 'where-to-apply',
+      heading: 'Where Exactly Do You Put the Lubricant on a Walking Pad?',
+      html: `          <p>
+            <strong>On the top surface of the deck (the board the belt slides over), underneath the
+            belt, in the middle of the area your feet land on.</strong> Not on the top of the belt,
+            not on the rollers at either end, and not near the motor. That is the lubricating spot on
+            almost every walking pad, and the manuals we read on 1 January 2027 describe it in their
+            own ways:
+          </p>
+          <ul>
+            <li><strong>WalkingPad Z1F:</strong> silicone oil applied <em>"in a 'Z' shape"</em> on
+            the inner surface of the walking board at the centre. The manual says there is no need
+            to cover the whole board, because the oil spreads during use.</li>
+            <li><strong>UREVO Foldi 3S (URTM037):</strong> along the centre of the walking
+            platform, spread evenly, again without covering the whole platform.</li>
+            <li><strong>WELLFIT TM037:</strong> lift a small section of the belt and apply the oil
+            to the inner side, towards the centre.</li>
+            <li><strong>Ascend Wooden Walking Pad:</strong> onto the centre of the running deck, at
+            the strike zone, the part your feet consistently hit.</li>
+            <li><strong>Sperax RM-01 walking vibration pad:</strong> the odd one out. The manual has
+            you tilt the pad onto its side, lift the belt edge and apply about 2 ml to the front,
+            middle and back, letting it run across, then flip the pad and repeat on the other
+            side.</li>
+          </ul>
+          <p>
+            The common thread is a line or pattern across the middle of the deck, applied from the
+            belt edges, then spread by walking. If your manual shows a diagram, it overrides all of
+            these, and the Sperax tilt-on-its-side method belongs to that manual alone.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Pads with a filling port</h3>
+          <p>
+            A few machines have a dedicated lubrication port, so you never lift the belt at all.
+            Costway's running belt lubrication guide (January 2025) describes that layout: stop the
+            belt, open the lid of the filling port, squeeze in the silicone oil and close the lid.
+            If you cannot find a port or a cap marked for oil on your pad, it does not have one,
+            and the lift-the-edge method on this page is the one to use.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What if you put lubricant on top of the belt?</h3>
+          <p>
+            Stop and wipe it off before anyone walks on it. Silicone on the walking surface makes
+            it slippery underfoot, and Merach's article says to wipe away any lubricant that reaches
+            the walking surface. Use a dry lint-free cloth and keep going until the belt no longer
+            feels slick, then check the floor around the pad: the Ascend manual warns that
+            lubricant that leaks onto the pad or the floor can stain and make surfaces slippery.
+            Then do the touch test before adding any under the belt.
           </p>`,
     },
     {
@@ -253,6 +368,58 @@ export default {
           </p>`,
     },
     {
+      id: 'brand-manuals',
+      heading: 'What Do Walking Pad Manuals Say? Brand by Brand',
+      html: `          <p>
+            The details differ by maker, so here is what the manuals we could open on
+            1 January 2027 say. All are read on ManualsLib (the Ascend manual on its French
+            site, manualslib.fr) except Costway's, which is a guide on its own blog.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model and source</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amount and product</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">How often</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Walk-in</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad Z1F (manual p. 10)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5–10 ml silicone oil; too much causes slipping</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z shape, centre of the walking board</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated on the lubrication page</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Power on; oil spreads in use</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UREVO Foldi 3S, URTM037 (p. 10)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5–10 mL lubrication oil; too much causes slipping</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Along the centre of the walking platform</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About every 100 miles</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Run the belt a few minutes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT TM037 (pp. 22–23)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5–10 ml methyl silicone oil; excess not recommended</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Inner side of the belt, towards the centre</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Before first use; then under 3 h/week every 6 months, 3–5 h every 3 months, over 5 h every 2 months</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6 mph, stepping lightly left to right for a few minutes</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sperax RM-01 walking vibration pad (p. 8)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 2 ml of the supplied lubricant per side</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Front, middle and back, from each side with the pad tilted</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Every 6 months at the lightest use, every 3 months at 3–5 h/week, monthly over 5 h/week</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–2 minutes at 1 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ascend Wooden Walking Pad (pp. 17, 20)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 5 ml of silicone oil or spray, spread evenly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Centre of the deck, at the strike zone</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Monthly or every 20 hours of use</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Then check the belt feels slick underneath</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Costway running belt guide (blog, January 2025)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15–30 ml silicone oil</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Through the filling port</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No fixed interval; check regularly by touch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three patterns stand out. <strong>5 to 10 ml is the usual dose</strong> on pads
+            lubricated through the belt edge; the larger Costway figure is for a port-filled machine,
+            so do not borrow it. <strong>Every manual warns about too much</strong>: excess oil makes
+            the belt slip. And <strong>the walk-in is slow</strong> — 0.6 mph for WELLFIT, 1 mph for
+            Sperax — to spread the silicone before a full stride loads it.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">When the maker's blog and manual disagree</h3>
+          <p>
+            UREVO is a useful warning. Its Foldi 3S manual says about every 100 miles; its July 2026
+            blog post on belt slipping says every 3 months or 30 to 50 hours of use; its December
+            2024 maintenance post suggests once a week. Weekly lubrication sits badly with every
+            manual's warning about excess oil. Follow the manual for your model number.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">DeerRun, Cardirun, Goplus and other brands</h3>
+          <p>
+            We could not open an owner's manual for a DeerRun, Cardirun or Goplus walking pad on
+            1 January 2027: ManualsLib has no DeerRun or Cardirun brand page, none of its Goplus
+            manuals is described as a walking pad, and another manual site refused our requests. For those pads, the paper manual in the box is the authority; if it
+            is lost, ask the seller or the brand's support team for a copy for your model number. Our <a href="/deerrun-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">DeerRun walking pad troubleshooting</a>
+            guide covers what DeerRun says about the belt and lubrication, and our
+            <a href="/cardirun-walking-pad/" class="text-[#0F62FE] font-medium">Cardirun walking pad</a>
+            page covers that brand's pads.
+          </p>`,
+    },
+    {
       id: 'how-often',
       heading: 'How Often Should You Lubricate a Walking Pad?',
       html: `          <p>
@@ -295,6 +462,26 @@ export default {
             can work its way out onto the floor or the rollers, so more often is not automatically
             better. For a fuller treatment of intervals on all kinds of treadmill, see our guide to
             <a href="/how-often-to-lubricate-treadmill/" class="text-[#0F62FE] font-medium">how often to lubricate a treadmill</a>.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">If you use your walking pad every day</h3>
+          <p>
+            Daily use puts you in the heaviest band of every usage-based schedule we read. One hour
+            a day is 7 hours a week. On the WELLFIT TM037 schedule, anything over 5 hours a week
+            means lubricating every 2 months; on the Sperax RM-01 schedule, over 5 hours a week
+            means every month. On a mileage schedule, the same hour a day at 2 mph is 14 miles a
+            week, which reaches the UREVO Foldi 3S manual's figure of about 100 miles in roughly
+            seven weeks (our arithmetic; use your own speed and your manual's figure).
+          </p>
+          <p>
+            Several hours a day at a desk shortens all of these. Our guide to
+            <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>
+            works through more makers' intervals and usage patterns.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">When to add lube: the schedule or the touch test?</h3>
+          <p>
+            Both, whichever comes first. Treat the manual's interval as the latest date and do the
+            touch test described above once a month in between: dry means lubricate now, slightly
+            damp or a silicone residue means leave it, even if the calendar says it is due.
           </p>`,
     },
     {
@@ -326,6 +513,63 @@ export default {
             A <a href="/treadmill-burning-smell/" class="text-[#0F62FE] font-medium" data-autolink>burning smell</a> is different. Stop, unplug, let the pad cool and investigate before
             using it again; lubrication may be part of the fix, but a hot smell is a reason to stop
             rather than to carry on and hope. A pad that simply stops after a long session is a different problem, usually a run-time or heat limit, covered in our <a href="/walking-pad-overheating/" class="text-[#0F62FE] font-medium">walking pad overheating</a> guide.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What the makers say to look for</h3>
+          <p>
+            The makers' own descriptions line up with the list above. UREVO's July 2026 article on
+            belt slipping says that without silicone the belt catches on the deck, <em>"causing
+            brief pauses when you step down"</em>, and that jerky motion can follow once the
+            lubricant has completely dried out. Merach's treadmill maintenance article (August 2025)
+            lists a dry-feeling belt or deck, more noise than usual and a less smooth feel. The
+            WELLFIT, Costway and Ascend instructions all rely on the same hand check.
+          </p>
+          <p>
+            If the deck passes the touch test but the pad is noisy, see our guide to a
+            <a href="/walking-pad-making-noise/" class="text-[#0F62FE] font-medium">walking pad making noise</a>
+            for other sources.
+          </p>`,
+    },
+    {
+      id: 'over-lubrication',
+      heading: 'How Do You Know You Used Too Much Lubricant, and How Do You Fix It?',
+      html: `          <p>
+            Over-lubrication is the mistake the manuals warn about most: the WalkingPad Z1F and
+            UREVO Foldi 3S manuals say too much oil makes the belt slip, and WELLFIT's says excessive
+            lubrication is not recommended. The signs show up in the first session afterwards.
+          </p>
+          <ul>
+            <li><strong>The belt slips or hesitates even though the tension is right.</strong> The
+            tell-tale version is a belt that was fine before you lubricated and slips after, and
+            keeps slipping after several minutes of slow walking.</li>
+            <li><strong>Silicone appears at the belt edges or on the floor.</strong> Excess works its
+            way out sideways. The Ascend manual warns that lubricant leaking onto the pad or floor
+            can stain and make surfaces slippery.</li>
+            <li><strong>The top of the belt feels slick.</strong> Silicone has worked round onto the
+            walking surface, which is a slip risk for your feet as well as for the belt.</li>
+          </ul>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">How to fix an over-lubricated walking pad</h3>
+          <ol>
+            <li><strong>Unplug it.</strong> Always first, as every manual says.</li>
+            <li><strong>Clean up the outside.</strong> Wipe the belt top, side rails and floor with a
+            dry lint-free cloth until nothing feels slick.</li>
+            <li><strong>Lift each belt edge and blot the deck.</strong> Working in from both sides,
+            wipe the excess from the deck surface you can reach, concentrating on the edges where it
+            collects. Use a dry cloth; do not add a cleaner under the belt, since lubricant makers
+            such as SEKODAY warn that cleaning agents left there can react with the silicone.</li>
+            <li><strong>Walk it in slowly.</strong> A few minutes at the manual's walk-in speed
+            spreads what remains into an even film instead of pools.</li>
+            <li><strong>Re-check.</strong> Unplug, wipe any fresh excess at the edges, and repeat if needed.</li>
+            <li><strong>Only then touch the tension.</strong> If the belt still slips once the
+            excess is gone, the tension may not have been fully restored; tighten both rear bolts a
+            quarter turn and test, as described above.</li>
+          </ol>
+          <p>
+            Do not add anything more until the touch test says the deck is dry again. If the belt
+            still slips after the excess is gone and the tension has been checked, our guide to a
+            <a href="/walking-pad-belt-slipping/" class="text-[#0F62FE] font-medium">walking pad belt slipping</a>
+            covers the other causes, and if you notice a hot smell at any point, stop and see our
+            <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a>
+            guide before using it again.
           </p>`,
     },
     {
@@ -379,11 +623,15 @@ export default {
     },
     {
       q: 'How much lubricant does a walking pad need?',
-      a: `Use the quantity in the manual. If it gives none, a modest amount is right: a thin line under each side of the belt, towards the middle of the deck. Too much makes the belt slip and can spread onto the floor or rollers. You can always add a little more later; removing excess is more work.`,
+      a: `Use the quantity in the manual. The WalkingPad Z1F, UREVO Foldi 3S and WELLFIT TM037 manuals all give 5 to 10 ml per application. If yours gives none, a modest amount is right: a thin line under each side of the belt, towards the middle of the deck. Too much makes the belt slip and can spread onto the floor or rollers. You can always add a little more later; removing excess is more work.`,
     },
     {
       q: 'Where do you put the lubricant on a walking pad?',
       a: `On the deck surface under the belt, towards the middle of the pad where your feet land, applied from each side by lifting the belt edge. Not on top of the belt, not on the rollers and not near the motor at the front. Walking at a low speed for a few minutes afterwards spreads it across the whole contact area.`,
+    },
+    {
+      q: 'Do you need to lubricate a new walking pad before using it?',
+      a: `Only if the manual says so. WELLFIT's TM037 manual says you will need to lubricate before first use; the lubrication pages of the WalkingPad Z1F, UREVO Foldi 3S and Sperax RM-01 manuals we read give no such instruction. If yours is silent, feel the centre of the belt's underside: slightly damp or silicone residue means leave it, dry means lubricate. Do not add silicone on top of a factory application by reflex.`,
     },
     {
       q: 'Is it bad to never lubricate a walking pad?',
