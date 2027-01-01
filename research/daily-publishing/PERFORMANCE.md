@@ -14,17 +14,19 @@ Built 2027-01-01 by `node scripts/perf-report.mjs` from 265 export(s) in `resear
 
 The daily run writes these six. Each engine's picks come from the page types that engine rewards (its own visitors per page; for Bing also its click-through rate). If a pick turns out to be covered by an existing page, mark it skipped and take the next item in that engine's ranking.
 
-**Bing (also Yahoo, MSN, Copilot)** (194 visitors, 2026-12-25 to 2027-01-01; top types: guide/question 2.79x, roundup: home gym & accessories 2.37x, roundup: treadmills & pads 1.92x, health/fitness question 1.88x)
+**Bing (also Yahoo, MSN, Copilot)** (Vercel 25-31 Dec: Bing 366, Yahoo 171 + uk 11 visitors). Picked 1 Jan 2027 from SUPPORT.md parents (queue picks above replaced):
 
-- **PICK** `best-2-5-hp-treadmills`: roundup: treadmills & pads (roundup-queue.md)
-- **PICK** `tempo-treadmill-troubleshooting`: fix (queue.md)
-- **PICK** `horizon-treadmill-error-codes`: fix (queue.md)
+- **PICK** `can-you-use-nordictrack-commercial-1750-without-ifit` → /can-you-use-nordictrack-without-ifit/ (top page, 87 search visitors, rising 81 → 87): "nordictrack commercial 1750 what does the screen show without ifit subscription" 6 imp, pos 4.5
+- **PICK** `ifit-train-vs-pro` → /is-ifit-worth-it/ (Bing 7): "difference in ifit subscriptions", "how much does an ifit family plan cost" (compare)
+- **PICK** `do-walking-pads-need-electricity` → /walking-pad-buying-guide/ (FROZEN, rising 24 → 31): "do walking pads have a motor" 3 imp, "are all walking pads electric or gas" 2 imp (question)
 
-**DuckDuckGo** (546 visitors, 2026-12-25 to 2027-01-01; top types: guide/question 2.13x, roundup: treadmills & pads 1.87x, model review 1.19x, brand 1.13x)
+**DuckDuckGo** (894 visitors 25-31 Dec)
 
-- **PICK** `best-cat-treadmills`: roundup: treadmills & pads (roundup-queue.md)
-- **PICK** `lifesmart-60ts-proflex-treadmill`: model review (queue.md)
-- **PICK** `how-much-does-a-star-trac-treadmill-cost`: cost/price (queue.md)
+- **PICK** `stryd-vs-garmin-foot-pod` → /best-foot-pods-for-treadmill/ (rising 17 → 23): "garmin treadmill footpod vs stryd vs hrm-pro", "garmin running dynamics pod coros pod 2 stryd" (compare)
+- **PICK** `best-walking-treadmills-with-incline` → /best-walking-treadmills/ (FROZEN, DDG 22): "walking treadmill with incline" 3 imp, "best hiking and walking treadmill" 4 imp (roundup)
+- **PICK** `walking-pad-dimensions` → /walking-pad-buying-guide/ (FROZEN, DDG 22): "typical size of walking pad", "how small does a walking pad compress to" (guide)
+
+Also today (non-frozen only): CTR fix /gymproluxe-review/ ("gym pro luxe" 100 imp, pos 7.1, 1 click); expand /how-to-lubricate-a-walking-pad/ (rising 18 → 21).
 
 ### Queue order (for reference)
 
