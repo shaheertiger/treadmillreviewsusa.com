@@ -1,0 +1,783 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "iFIT Train vs Pro (2027): $144 or $396 a Year and Which You Need";
+const description =
+  "iFIT Train is $144 a year for phone-and-tablet use on screenless machines; iFIT Pro is $396 a year for touchscreens and covers the household.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Comparisons", item: "https://www.treadmillreviewsusa.com/compare/" },
+        { "@type": "ListItem", position: 3, name: "iFIT Train vs Pro", item: "https://www.treadmillreviewsusa.com/ifit-train-vs-pro/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is the difference between iFIT Train and iFIT Pro?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Train runs on your phone or tablet and is meant for Bluetooth, iFIT-ready machines without a built-in touchscreen; it is $144 a year on Amazon (1 Jan 2027). Pro is the plan for NordicTrack, ProForm and Freemotion machines with a touchscreen, adds streaming and Workout Creator, covers the household, and is $396 a year or $39 a month.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I use iFIT Train on a touchscreen NordicTrack?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "iFIT’s own Train listing says no: “A Pro membership is required for equipment that has a built-in touch-screen.” On a touchscreen machine your choices are Pro or no plan at all, and the treadmill still runs in manual mode without either.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much does an iFIT family plan cost?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No separate Family plan is sold on Amazon as of 1 January 2027. The household plan is iFIT Pro, at $39 a month or $396 a year, which the treadmill listings describe as covering your whole household. Older ProForm listings still call the same 30-day trial a “Family Membership” with up to 5 users and a $39 value.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is iFIT Pro worth the extra money over Train?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Only if your machine has a touchscreen or several people will use it. The core features, trainer-controlled speed and incline, SmartAdjust and ActivePulse, appear on both plans’ listings. Pro’s extras are streaming, Workout Creator, the TV app and household profiles, for $252 a year more.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is it cheaper to pay for iFIT monthly or yearly?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yearly, if you keep it more than about ten months. Pro is $396 a year against $468 paid monthly at $39, and Train is $144 a year against $180 at $15 a month. Monthly is the cheaper way to try a plan you may drop.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the iFIT membership auto-renew?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. The Commercial 1750 bundle says its year of Pro “auto-renews after 1 year for $396+ tax”, and iFIT’s terms as recorded on our sibling guide (1 Dec 2026) say payments are not refundable and you cancel at iFIT.com/cancel. Put the renewal date in your calendar when you sign up.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do I need iFIT to use my treadmill at all?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. Every current NordicTrack runs in manual mode with no membership, and the touchscreen listings call the machines full-featured out of the box. What you lose without a plan is the workout library, automatic speed and incline control, app syncing and, on touchscreens, streaming.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2027-01-01",
+      dateModified: "2027-01-01",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/ifit-train-vs-pro/";
+const HUB = SECTIONS.find((s) => s.slug === "compare");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2027-01-01",
+    modifiedTime: "2027-01-01",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "ifit train vs pro",
+      "difference in ifit subscriptions",
+      "ifit membership plans",
+      "how much does an ifit family plan cost",
+      "ifit pro price",
+      "ifit train price",
+      "ifit family plan",
+      "ifit pro vs train",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See Plans and Prices", link: "#plans-and-prices" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/compare/">Comparisons</a>
+        <span aria-hidden="true">›</span>
+        <span>Comparison</span>
+      </nav>
+      <h1 class="ed-title">iFIT Train vs Pro: The Two Plans, What They Cost and Who Needs Which</h1>
+      <p class="ed-dek">
+        iFIT Train costs $144 a year and runs on your phone or tablet with iFIT-ready machines that have no built-in touchscreen. iFIT Pro costs $396 a year (or $39 a month) and is the plan for NordicTrack, ProForm and Freemotion machines with a touchscreen. Your machine, not your taste, mostly decides which one you need.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated January 1, 2027 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on both makers’ published specifications and warranty terms, and owner reports.</span>
+        </div>
+        <a href="#short-answer" class="btn-ghost">The Short Answer</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          iFIT sells two memberships for its equipment, and the names make them sound like a good
+          plan and a better one. They are closer to two different keys. Train is built for a
+          phone or tablet sitting on the device shelf of a treadmill that has no screen of its
+          own; Pro is built for the touchscreen. This page puts the two side by side with the
+          prices on sale on 1 January 2027, the features each listing claims, what became of the
+          old Family plan, and which plan each current NordicTrack and ProForm treadmill expects.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this comparison">
+          <h2>In this comparison</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#plans-and-prices">iFIT Membership Plans and Prices on 1 January 2027</a></li>
+            <li><a href="#difference">The Real Difference in iFIT Subscriptions: Which Screen You Train On</a></li>
+            <li><a href="#features">iFIT Train vs Pro Feature by Feature</a></li>
+            <li><a href="#family-plan">How Much Does an iFIT Family Plan Cost?</a></li>
+            <li><a href="#cost-over-time">Monthly or Yearly, and What Each Plan Costs Over Time</a></li>
+            <li><a href="#which-machine">Which Plan Each Current NordicTrack and ProForm Treadmill Uses</a></li>
+            <li><a href="#who-should-pick">Who Should Pick Train, Who Should Pick Pro and Who Should Pick Neither</a></li>
+            <li><a href="#ai-tailor">Where iFIT AI Tailor Fits Alongside Train and Pro</a></li>
+            <li><a href="#sources">Where These Facts Come From</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>The difference between iFIT Train and iFIT Pro is mainly the hardware they are
+            made for: Train ($144 a year on Amazon on 1 January 2027) runs on your own phone or
+            tablet with iFIT-ready machines that have no built-in touchscreen, while Pro ($396 a
+            year, or $39 a month) is the plan for NordicTrack, ProForm and Freemotion machines
+            with a touchscreen and adds streaming, Workout Creator and use across your household.</strong> If you own a touchscreen machine, iFIT’s own listing says you need Pro. If your
+            machine has an LCD and a tablet shelf, Train is the plan it was designed around and
+            costs about a third as much.
+          </p>
+          <ul>
+            <li><strong>iFIT Train:</strong> $144 a year on iFIT’s Amazon listing; phone and
+            tablet only; for Bluetooth, iFIT-ready machines “that do not have a built-in
+            touch-screen”.</li>
+            <li><strong>iFIT Pro:</strong> $396 a year on Amazon, $39 a month on NordicTrack’s and
+            ProForm’s treadmill listings; for touchscreen equipment, plus the mobile app and the
+            iFIT TV app.</li>
+            <li><strong>Family plan:</strong> no separate Family plan is sold on Amazon today.
+            Older ProForm listings describe a “30-Day iFIT Family Membership” with up to 5 users
+            and a “$39 value”, which is the same price and household reach today’s listings give
+            Pro.</li>
+            <li><strong>No plan at all:</strong> every current NordicTrack runs in manual mode
+            without either membership.</li>
+          </ul>
+          <p>
+            Whether paying for either is a good idea is a separate question, and our guide to
+            whether <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">is iFIT worth it</a> does the five- and ten-year sums against life without a membership. This page sticks
+            to the narrower choice: if you are going to pay, which plan, at what price, and why.
+          </p>
+        </div>
+
+        <div id="plans-and-prices" class="scroll-mt-24">
+          <h2>iFIT Membership Plans and Prices on 1 January 2027</h2>
+<p>
+            <strong>Two plans are on sale for iFIT equipment, Train and Pro, with a yearly Train
+            membership at $144 and a yearly Pro membership at $396 on Amazon on 1 January
+            2027.</strong> Both annual memberships are sold on Amazon as their own products: the
+            Train listing (ASIN B0823GJF8B) is branded iFIT and the Pro listing (ASIN B08QDG92H2)
+            carries a different brand name on Amazon’s page, but both describe iFIT memberships.
+            Monthly prices are not sold as Amazon products, so they come from elsewhere, and the
+            table says where.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Plan and term</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Price</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where the price comes from</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>iFIT Train, 1 year</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$144</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFIT Train annual listing on Amazon, 1 Jan 2027</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>iFIT Train, monthly</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$15 a month</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFIT’s membership page as recorded on our sibling guide, 1 Dec 2026 (not re-checked today)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>iFIT Pro, 1 year</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$396</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFIT Pro annual listing on Amazon, 1 Jan 2027; also the renewal price on the Commercial 1750 + Pro bundle</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>iFIT Pro, monthly</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$39 a month</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NordicTrack T Series 16, Commercial 1750 and ProForm Carbon Pro 2000 listings on Amazon, 1 Jan 2027</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>iFIT Pro, 2 years / 3 years</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$699 / $899</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFIT’s membership page as recorded on our sibling guide, 1 Dec 2026 (not re-checked today)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>iFIT AI Tailor</strong> (separate app)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$0.01 for a 1-month included trial</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFIT AI Tailor listing on Amazon, 1 Jan 2027; no after-trial price stated</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            We tried to read iFIT’s own membership page on 1 January 2027 to confirm the monthly
+            and multi-year figures, and the site refused the request, as did the NordicTrack and
+            ProForm websites. So the two rows marked “not re-checked today” are the figures our
+            guide on <a href="/can-you-use-nordictrack-without-ifit/" class="text-[#0F62FE] font-medium">using a NordicTrack without iFIT</a> recorded from iFIT’s page on 1 December 2026. They agree with what we could check
+            today: the $144 and $396 annual prices on that page match the Amazon listings exactly,
+            and the $39 monthly Pro price matches the treadmill listings. A sibling page also
+            recorded iFIT’s page showing Pro as $39.99 on one plan card and $39 in a comparison
+            chart on 8 December 2026; the Amazon listings say $39. If the cents matter, check the
+            price on the sign-up screen.
+          </p>
+          <p>
+            Prices are before tax. The Commercial 1750 bundle states it plainly: its year of Pro
+            “auto-renews after 1 year for $396+ tax”. Expect the same on any plan bought direct.
+          </p>
+        </div>
+
+        <div id="difference" class="scroll-mt-24">
+          <h2>The Real Difference in iFIT Subscriptions: Which Screen You Train On</h2>
+<p>
+            <strong>The single biggest difference between the iFIT subscriptions is not the
+            workout library, which both plans describe as 10,000-plus workouts; it is where the
+            workouts run.</strong> iFIT’s Train listing on Amazon, read on 1 January 2027, opens
+            with the rule in its own words: “The iFIT Train membership is available on mobile and
+            tablet devices and is intended for use with Bluetooth-enabled, iFIT-ready machines that
+            do not have a built-in touch-screen. A Pro membership is required for equipment that
+            has a built-in touch-screen.”
+          </p>
+          <p>
+            The Pro listing describes itself from the other side, as “the companion membership for
+            iFIT-enabled equipment with built-in touch screens from NordicTrack, ProForm, and
+            FreeMotion”. The Commercial 1750 bundle, which sells the treadmill with a year of Pro,
+            adds where Pro works: “Available on iFit-enabled equipment, the iFit mobile app, &amp;
+            the iFit TV app”, and “iFIT Pro level membership for use on Mobile, Tablet, and
+            on-Equipment with built-in monitor.”
+          </p>
+          <p>
+            Put together, the split is simple. With Train, your phone or tablet is the screen: you
+            prop it on the device shelf, pair it with the treadmill over Bluetooth, and the app
+            changes speed and incline as the trainer does. The Train listing’s own bullet says
+            exactly that: “Connect your mobile or tablet device via Bluetooth and your machine
+            auto-adjusts speed, incline, and resistance to match your iFIT Trainer.” With Pro, the
+            treadmill’s own touchscreen is the screen, and you can also use the app on phones,
+            tablets and a television.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">What this means if you already own the machine</h3>
+          <p>
+            If your treadmill has a built-in touchscreen, the Train listing rules out the cheaper
+            plan for it. Some owners hope to pay for Train and run it on a tablet balanced on a
+            touchscreen treadmill. iFIT’s wording does not say that fails technically; it says Pro
+            “is required for equipment that has a built-in touch-screen”, and that is the terms you
+            would be signing up to. Plan on Pro, or on no plan, for a touchscreen machine.
+          </p>
+          <p>
+            If your treadmill has an LCD and a device shelf, the answer runs the other way. Pro
+            would work through the app, because Pro covers mobile and tablet too, but you would be
+            paying for a touchscreen experience your machine cannot show. Train is the plan the
+            screenless NordicTrack listings name (“iFIT Train Membership Required” on the T
+            Series 5), and at $144 against $396 a year the saving is $252 a year.
+          </p>
+        </div>
+
+        <div id="features" class="scroll-mt-24">
+          <h2>iFIT Train vs Pro Feature by Feature</h2>
+<p>
+            <strong>Most of the headline features appear on both plans’ listings; the ones only Pro
+            claims are Workout Creator, streaming shows and music, the touchscreen itself, the TV
+            app and use across a household.</strong> The table below takes each feature only from
+            listings read on 1 January 2027 and says “not listed” where a listing is silent, which
+            is not the same as “not included”.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Feature</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">iFIT Train</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">iFIT Pro</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Annual price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$144</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$396</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFIT annual listings on Amazon</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Workout library</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Over 10,000 iFIT workouts and series”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“10,000 workouts”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Train and Pro listings</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Where it runs</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Phone and tablet</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Built-in touchscreen, phone, tablet, iFIT TV app</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Train listing; Commercial 1750 + Pro bundle</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Machine auto-adjusts speed and incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, over Bluetooth</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Train listing; T Series 16 and 1750 listings</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">AI Coach (text-based, US only)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Train and Pro listings</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">ActivePulse (heart-rate control, treadmills only, monitor sold separately)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Train and Pro listings</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">SmartAdjust</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes (T Series 5 listing, “iFIT Train Membership Required”)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes (T Series 16 listing, “iFIT Pro Membership Required”)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NordicTrack listings</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sync with Strava, Garmin, Apple Health</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes (T Series 5 listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes (T Series 16 and 1750 listings)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">NordicTrack listings</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Google Maps workouts</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes (T Series 5 listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">T Series 5 listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Workout Creator</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pro listing</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Stream music, movies and shows</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Yes, on the touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pro listing; T Series 16 and 1750 listings</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Whole household</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not listed (1 user per iFIT’s page, as recorded 1 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Streaming for your whole household” (5 users per iFIT’s page, as recorded 1 Dec 2026)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Treadmill listings; sibling guide</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things stand out. First, the training features most people buy iFIT for, the
+            trainer changing your speed and incline, SmartAdjust scaling a workout and ActivePulse
+            steering by heart rate, are on both plans. A walker or runner on a screenless T Series
+            gets the same core experience through a tablet that a Commercial 1750 owner gets on
+            the 16-inch screen. Second, Pro’s extras are mostly about the screen and the household:
+            streaming Netflix-style services on the treadmill, building your own workouts, casting
+            to a television and letting several people in the house keep their own profiles.
+          </p>
+          <p>
+            If streaming on the built-in screen is the part that matters to you, note that the
+            touchscreen listings tag it “Pro Membership Required” in so many words; it is the
+            clearest single feature that separates the two plans on a NordicTrack.
+          </p>
+        </div>
+
+        <div id="family-plan" class="scroll-mt-24">
+          <h2>How Much Does an iFIT Family Plan Cost?</h2>
+<p>
+            <strong>There is no separate iFIT Family plan on sale on Amazon on 1 January 2027; the
+            plan that covers a household is iFIT Pro, at $39 a month or $396 a year.</strong> The
+            word “Family” survives on older listings. ProForm’s Carbon T7 listing (ASIN
+            B08N2XSLY6) still reads “30-Day iFIT Family Membership Included”, with the bullet “Add
+            Up To 5 Users”. The ProForm Pro 2000 listing (ASIN B08N3NL32C) is the telling one: its
+            title says “30-Day iFIT Pro Membership”, while its first bullet says “30-Day iFIT
+            Family Membership Included ... Add up to 5 users ... (dollar 39 value)”. The same
+            listing uses both names for the same 30 days.
+          </p>
+          <p>
+            That matches what the current listings say about Pro. NordicTrack’s T Series 16 and
+            Commercial 1750 listings describe Pro at “$39/mo” with “streaming for your whole
+            household”, and ProForm’s Carbon Pro 2000 listing says Pro covers connected features
+            “for your entire household”. iFIT’s own membership page, as recorded on our sibling
+            guide on 1 December 2026, listed 5 users for Pro and 1 for Train. Our parent page also
+            notes that, historically, a family membership was priced around $39 a month against
+            about $15 for an individual one, which lines up with today’s Pro and Train monthly
+            prices.
+          </p>
+          <p>
+            We could not reach iFIT’s site on 1 January 2027, so we cannot quote iFIT saying in so
+            many words that Family was renamed Pro. What the listings show is narrower and enough
+            for a buying decision: the household plan costs $39 a month or $396 a year, and it is
+            called Pro.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Household plan cost</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Per year</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Per user, 2 users</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Per user, 5 users</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>iFIT Pro, paid yearly</strong> ($396)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$396</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$198</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$79.20</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>iFIT Pro, paid monthly</strong> ($39)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$468</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$234</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$93.60</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Two Train plans</strong> ($144 each, if each user had a screenless machine)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$288</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$144</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">n/a</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The per-user arithmetic flatters Pro in a big household and hurts it for one person.
+            A single runner on a touchscreen treadmill pays the full household price because the
+            machine requires Pro. Five regular users on the same machine pay under $80 a head per
+            year. A couple with one screenless treadmill, on the other hand, does not need Pro at
+            all for the treadmill’s sake, though Train’s single-user limit means the second person
+            would follow along without their own profile.
+          </p>
+        </div>
+
+        <div id="cost-over-time" class="scroll-mt-24">
+          <h2>Monthly or Yearly, and What Each Plan Costs Over Time</h2>
+<p>
+            <strong>Paying yearly saves $72 a year on Pro ($396 against 12 × $39 = $468) and $36 a
+            year on Train ($144 against 12 × $15 = $180), and the yearly plan pays for itself after
+            about ten months of use.</strong> If you are confident you will still be training in
+            month eleven, the annual plan is the cheaper way to buy either membership. If you are
+            not, monthly is the cheaper way to find out.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Plan</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">1 year</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">3 years</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">5 years</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Per week</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Train, yearly</strong> ($144)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$144</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$432</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$720</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about $2.77</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Train, monthly</strong> ($15)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$180</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$540</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$900</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about $3.46</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Pro, yearly</strong> ($396)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$396</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,188</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,980</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about $7.62</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Pro, 3-year plan</strong> ($899)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">n/a</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">n/a</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about $5.76</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Pro, monthly</strong> ($39)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$468</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,404</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,340</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">about $9.00</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            These figures use the prices in the table above, before tax, and assume they never
+            change, which nobody can promise. The break-even points come straight from them: $396
+            divided by $39 is about 10.2 months, and $144 divided by $15 is 9.6 months. The 3-year
+            Pro plan, at the $899 recorded from iFIT’s page on 1 December 2026, works out to about
+            $300 a year, the cheapest way to hold Pro if you are sure you will keep it that long.
+          </p>
+          <p>
+            The gap between the plans grows with time. Over five years of yearly renewals Pro
+            costs $1,260 more than Train. Set that against the hardware and the choice of machine
+            starts to look different: on Amazon on 1 January 2027 the NordicTrack T Series 16 was
+            $1,299 and the T Series 5 was $599, a $700 difference at checkout that becomes nearly
+            $2,000 over five years once each machine’s plan is added. Our guide to whether <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">NordicTrack requires a subscription</a> sets out, model by model, which plan each treadmill uses and how long its included
+            trial runs.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Renewal terms to know before you pick a term</h3>
+          <p>
+            Our sibling guide recorded these terms from iFIT’s membership page on 1 December 2026:
+            a one-year plan renews at the yearly price, two- and three-year and monthly plans renew
+            into a monthly plan, payments are not refundable, and cancellation is done at
+            iFIT.com/cancel. We could not re-read those terms today. The one renewal term we could
+            read on 1 January 2027 is the Commercial 1750 bundle’s, which renews “after 1 year for
+            $396+ tax”. If the three-year plan really does roll into monthly billing at the end,
+            that is the moment to decide again, because monthly is the most expensive way to keep
+            Pro.
+          </p>
+        </div>
+
+        <div id="which-machine" class="scroll-mt-24">
+          <h2>Which Plan Each Current NordicTrack and ProForm Treadmill Uses</h2>
+<p>
+            <strong>Screenless treadmills with an LCD and a device shelf use Train; treadmills with
+            a built-in touchscreen use Pro.</strong> The listings below were read on Amazon on 1
+            January 2027, and the plan column follows what each listing’s bullets say the features
+            require.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon price, 1 Jan 2027</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Display</th>
+                <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Plan the listing names</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>NordicTrack T Series 5</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">LCD, use your own device</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFIT Train</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>NordicTrack T 6.5 S</strong> (with 1 month of Train)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$598.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5-inch LCD and device shelf</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFIT Train</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>NordicTrack Commercial LE</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$999.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7-inch LCD and device shelf</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Train in the bullets (title says Pro; see below)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>ProForm Carbon Pro 2000</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,098</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10-inch touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Pro in the bullets (title says Train; see below)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>NordicTrack T Series 16</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,299</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16-inch tilting touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFIT Pro ($39/mo)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>ProForm Pro 2000</strong> (older listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,340.11</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10-inch touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">30 days of Pro / Family included</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>NordicTrack Commercial 1750</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16-inch pivoting touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">iFIT Pro ($39/mo)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Commercial 1750 + iFIT Pro Annual Membership</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$2,195</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">16-inch pivoting touchscreen</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year of Pro included, renews at $396</td></tr>
+            </tbody>
+          </table></div>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Two listings whose titles contradict their own bullets</h3>
+          <p>
+            Two bundle listings name the wrong plan in the title, judged by their own text. The
+            NordicTrack Commercial LE listing (ASIN B0GZJFPY2C) is titled “+ iFIT Pro Monthly
+            Membership - 1 Month Included”, yet its display bullet describes a 7-inch LCD and a
+            device shelf and ends “(Train Membership Required)”. The ProForm Carbon Pro 2000
+            listing (ASIN B0HPQLY5VB) is titled “with iFIT Train Monthly Membership - 1 Month
+            Included”, yet its bullets say “An iFIT Pro Membership ($39/mo) is required to access
+            all iFIT content” and that streaming needs Pro, and it has a 10-inch touchscreen. By
+            iFIT’s rule, the LE is a Train machine and the Carbon Pro 2000 is a Pro machine.
+          </p>
+          <p>
+            We cannot tell from the listings which trial actually arrives in the box. If you buy
+            either bundle, check which membership is activated when you set the machine up, and
+            what it converts to when the month ends. A Pro trial on an LE does no harm, but a Train
+            trial on a touchscreen ProForm may not unlock the screen features the listing
+            describes.
+          </p>
+          <p>
+            If you are still choosing the machine, our ranking of the <a href="/best-ifit-treadmills/" class="text-[#0F62FE] font-medium">best iFIT treadmills</a> covers NordicTrack and ProForm models from tablet-based to touchscreen, and the plan
+            each one will cost you is worth adding to its price before you compare.
+          </p>
+        </div>
+
+        <div id="who-should-pick" class="scroll-mt-24">
+          <h2>Who Should Pick Train, Who Should Pick Pro and Who Should Pick Neither</h2>
+<p>
+            <strong>Pick Train if your treadmill has no touchscreen and you are happy following
+            workouts on a phone or tablet; pick Pro if your treadmill has a touchscreen you want to
+            use for classes, or several people in the house will train; pick neither if you mostly
+            set a speed and go.</strong> Here is how that plays out for common buyers.
+          </p>
+          <p>
+            <strong>The solo walker or runner on a screenless machine.</strong> Train is the
+            obvious fit. You get the trainer-controlled speed and incline, SmartAdjust and
+            ActivePulse the T Series 5 listing names, on a tablet you already own, for $144 a year.
+            Paying $252 a year more for Pro buys features, streaming and a built-in screen, that
+            your machine cannot use.
+          </p>
+          <p>
+            <strong>The solo user on a touchscreen machine.</strong> Pro is the only paid option
+            iFIT’s wording allows, so the real choice is Pro or no plan. The touchscreen NordicTrack
+            listings call these machines “full-featured” and say they work “great out of the box”,
+            with Pro as an add-on. If you bought the machine for the screen’s classes, Pro is what
+            the screen was priced around. If you bought it for the motor and deck, manual mode
+            costs nothing.
+          </p>
+          <p>
+            <strong>A couple or family sharing one touchscreen treadmill.</strong> This is where Pro
+            is best value: the listings describe it as covering the whole household, and at five
+            users the yearly plan is under $80 a person. If more than one person in the house will
+            use classes regularly, the household price is spread across all of them.
+          </p>
+          <p>
+            <strong>A household with a screenless treadmill and a touchscreen bike.</strong> The
+            touchscreen machine decides: it needs Pro, and the Pro bundle listing says Pro works on
+            mobile and tablet as well as on the equipment, so the tablet on the treadmill’s shelf
+            should be covered by the same membership. Check that before buying Train on top, which
+            would otherwise be paying twice.
+          </p>
+          <p>
+            <strong>The runner following a coach’s plan or a podcast.</strong> Neither plan is
+            likely to earn its fee. Set paces from the console, and keep the money. Our guide on
+            using a NordicTrack without iFIT shows what manual mode does on each console.
+          </p>
+          <p>
+            <strong>The shopper choosing between platforms.</strong> If you have not yet committed
+            to iFIT hardware, the plan comparison that matters may be a different one, and our <a href="/ifit-vs-peloton/" class="text-[#0F62FE] font-medium">iFIT vs Peloton</a> comparison sets out the hardware lock-in and what each platform is like without its
+            subscription.
+          </p>
+        </div>
+
+        <div id="ai-tailor" class="scroll-mt-24">
+          <h2>Where iFIT AI Tailor Fits Alongside Train and Pro</h2>
+<p>
+            <strong>iFIT AI Tailor is a separate app product, not a third tier of equipment
+            membership, and its Amazon listing is sold as a 1-month included trial for
+            $0.01.</strong> It turned up in the same Amazon search as Train and Pro on 1 January
+            2027, so it is worth knowing what it is before it confuses the choice.
+          </p>
+          <p>
+            The listing describes Tailor as an AI fitness coach that “builds custom workouts and a
+            weekly plan around your goals, fitness level, health data, workout history, and the
+            time you actually have”. Its second bullet is headed “NO EQUIPMENT REQUIRED” and says
+            it adapts to “a hotel gym, or out on a trail”. It lists strength, HIIT, cardio,
+            cycling, Pilates, yoga, bodyweight and meditation workouts, “180+ expert iFIT
+            trainers”, syncing with Strava, Apple Health, Google Health Connect and MyFitnessPal,
+            guided outdoor running, and a feature it calls SmartAdjust that reads “sleep, caloric
+            intake, HRV, and effort” and pairs with a compatible Apple Watch or Galaxy Watch.
+          </p>
+          <p>
+            What the listing does not say is as useful. It does not mention controlling a
+            NordicTrack or ProForm treadmill’s speed and incline, it does not name a price after
+            the trial, and it does not say whether Train or Pro members get it included. On that
+            evidence, Tailor is a phone coaching app in iFIT’s family, not a substitute for the
+            membership your machine needs. Note too that Train and Pro already include a text-based
+            “AI Coach” on their own listings, which is a different feature from the Tailor app.
+          </p>
+          <p>
+            If you take the $0.01 trial, treat it like any other bundled trial: note the date it
+            ends and check what it converts to before it does, because the listing does not tell
+            you.
+          </p>
+        </div>
+
+        <div id="sources" class="scroll-mt-24">
+          <h2>Where These Facts Come From</h2>
+<p>
+            Plan prices, features and device rules come from Amazon listings read on 1 January
+            2027: iFIT Train annual membership (B0823GJF8B), iFIT Pro annual membership
+            (B08QDG92H2), iFIT AI Tailor 1-month trial (B0HLRWG8QM), Commercial 1750 + iFIT Pro
+            Annual Membership (B0DKVVQJD7), NordicTrack Commercial 1750 (B0D5YKF4SK), NordicTrack
+            T Series 16 (B0FBYJPXQ9), NordicTrack T Series 5 (B0CJ9W38VQ), NordicTrack T 6.5 S with
+            1 month of Train (B0GZJ472M8), NordicTrack Commercial LE with 1 month of Pro
+            (B0GZJFPY2C), ProForm Carbon Pro 2000 with 1 month of Train (B0HPQLY5VB), ProForm
+            Carbon T7 (B08N2XSLY6) and ProForm Pro 2000 (B08N3NL32C).
+          </p>
+          <p>
+            iFIT’s membership page, nordictrack.com and proform.com refused our requests on 1
+            January 2027, so nothing here is taken from them today. The Train monthly price, the
+            Pro two- and three-year prices, the user counts and the renewal and cancellation terms
+            are iFIT’s membership page as recorded on our sibling guide on 1 December 2026, and the
+            $39.99 plan-card figure is from a sibling page, 8 December 2026. Prices change; check
+            them on the day you subscribe.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Where People Go Wrong When Choosing Between iFIT Train and Pro</h2>
+          <p>Most people who overpay for iFIT do so by picking the plan by its name rather than by the machine it has to run on.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Buying Train for a touchscreen treadmill</h3>
+              <p>Train is $252 a year cheaper, which is why people try it, but iFIT’s listing says Pro is required for equipment with a built-in touchscreen. Check the display before you check the price: LCD and tablet shelf means Train, touchscreen means Pro or no plan.</p>
+            </li>
+            <li>
+              <h3>Paying for Pro on a screenless machine</h3>
+              <p>Pro works on phones and tablets, so it will run on a T Series 5, but you pay $396 a year for streaming and a built-in screen your machine does not have. Unless a touchscreen machine elsewhere in the house already needs Pro, Train at $144 is the right plan.</p>
+            </li>
+            <li>
+              <h3>Trusting a bundle title over its bullets</h3>
+              <p>On 1 January 2027 the Commercial LE listing’s title promised a month of Pro while its bullets said Train, and the ProForm Carbon Pro 2000 title said Train while its bullets required Pro. Read the bullets, then check which trial activates at setup and what it converts to.</p>
+            </li>
+            <li>
+              <h3>Paying monthly for a plan you will keep for years</h3>
+              <p>Monthly Pro at $39 costs $468 a year against $396 paid yearly, and $2,340 over five years against $1,980. If you have used iFIT for a few months and know you will keep it, switch to annual billing before the next renewal.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Which one to buy</h2>
+          <p>
+            <strong class="text-white">Let the screen choose the plan: Train at $144 a year for a treadmill with an LCD and a tablet shelf, Pro at $396 a year for a touchscreen.</strong> The training features most people want, the trainer driving speed and incline,
+            SmartAdjust and ActivePulse, appear on both plans’ listings. Pro’s extra $252 a year
+            buys streaming, Workout Creator, the TV app and a household of users, which is good
+            value for a family on one touchscreen machine and poor value for one person on a
+            screenless one. There is no separate Family plan on sale any more; Pro is the
+            household plan.
+          </p>
+          <p>
+            Whichever plan you choose, pay yearly once you know you will keep it, watch the trial
+            that comes with a bundle, and remember that no plan at all is a real option: every
+            current NordicTrack runs in manual mode. If you are still deciding whether to pay, our
+            guide to whether <a href="/is-ifit-worth-it/" class="text-[#5AA9FF] font-bold no-underline">iFIT is worth it</a> puts the membership against the treadmill’s own price over the years you will own it.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/is-ifit-worth-it/">Is iFIT Worth It?</a></li>
+            <li><a href="/does-nordictrack-require-a-subscription/">Does NordicTrack Require a Subscription?</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>What is the difference between iFIT Train and iFIT Pro?</h3></summary>
+            <p class="faq-a">
+              Train runs on your phone or tablet and is meant for Bluetooth, iFIT-ready machines without a built-in touchscreen; it is $144 a year on Amazon (1 Jan 2027). Pro is the plan for NordicTrack, ProForm and Freemotion machines with a touchscreen, adds streaming and Workout Creator, covers the household, and is $396 a year or $39 a month.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can I use iFIT Train on a touchscreen NordicTrack?</h3></summary>
+            <p class="faq-a">
+              iFIT’s own Train listing says no: “A Pro membership is required for equipment that has a built-in touch-screen.” On a touchscreen machine your choices are Pro or no plan at all, and the treadmill still runs in manual mode without either.
+            </p>
+          </details>
+          <details>
+            <summary><h3>How much does an iFIT family plan cost?</h3></summary>
+            <p class="faq-a">
+              No separate Family plan is sold on Amazon as of 1 January 2027. The household plan is iFIT Pro, at $39 a month or $396 a year, which the treadmill listings describe as covering your whole household. Older ProForm listings still call the same 30-day trial a “Family Membership” with up to 5 users and a $39 value.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is iFIT Pro worth the extra money over Train?</h3></summary>
+            <p class="faq-a">
+              Only if your machine has a touchscreen or several people will use it. The core features, trainer-controlled speed and incline, SmartAdjust and ActivePulse, appear on both plans’ listings. Pro’s extras are streaming, Workout Creator, the TV app and household profiles, for $252 a year more.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is it cheaper to pay for iFIT monthly or yearly?</h3></summary>
+            <p class="faq-a">
+              Yearly, if you keep it more than about ten months. Pro is $396 a year against $468 paid monthly at $39, and Train is $144 a year against $180 at $15 a month. Monthly is the cheaper way to try a plan you may drop.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the iFIT membership auto-renew?</h3></summary>
+            <p class="faq-a">
+              Yes. The Commercial 1750 bundle says its year of Pro “auto-renews after 1 year for $396+ tax”, and iFIT’s terms as recorded on our sibling guide (1 Dec 2026) say payments are not refundable and you cancel at iFIT.com/cancel. Put the renewal date in your calendar when you sign up.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Do I need iFIT to use my treadmill at all?</h3></summary>
+            <p class="faq-a">
+              No. Every current NordicTrack runs in manual mode with no membership, and the touchscreen listings call the machines full-featured out of the box. What you lose without a plan is the workout library, automatic speed and incline control, app syncing and, on touchscreens, streaming.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Comparisons">
+          <h2 class="section-title">More in Comparisons</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/compare/" class="btn-ghost">See all Comparisons</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related iFIT Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/is-ifit-worth-it/" class="card">
+            <div class="c-kicker">Cost</div>
+            <div class="c-title">Is iFIT Worth It?</div>
+            <p class="c-blurb">The five- and ten-year arithmetic, and who keeps paying.</p>
+          </a>
+          <a href="/does-nordictrack-require-a-subscription/" class="card">
+            <div class="c-kicker">Subscriptions</div>
+            <div class="c-title">Does NordicTrack Require a Subscription?</div>
+            <p class="c-blurb">Model by model: which plan, which trial, and what it costs.</p>
+          </a>
+          <a href="/can-you-use-nordictrack-without-ifit/" class="card">
+            <div class="c-kicker">Manual Mode</div>
+            <div class="c-title">Can You Use a NordicTrack Without iFIT?</div>
+            <p class="c-blurb">What the console does with no plan at all.</p>
+          </a>
+          <a href="/ifit-vs-peloton/" class="card">
+            <div class="c-kicker">Comparison</div>
+            <div class="c-title">iFIT vs Peloton</div>
+            <p class="c-blurb">Two ecosystems, their hardware lock-in and life without them.</p>
+          </a>
+          <a href="/best-ifit-treadmills/" class="card">
+            <div class="c-kicker">Best</div>
+            <div class="c-title">Best iFIT Treadmills</div>
+            <p class="c-blurb">NordicTrack and ProForm picks from tablet-based to touchscreen.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
