@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'NordicTrack Bike Without iFIT',
   breadcrumb: { name: 'Home Gym', url: '/home-gym/' },
   kicker: 'Question Answered',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-12',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '1.0k',
   h1: ['Can You Use a NordicTrack Bike', 'Without iFIT?'],
   standfirst:
@@ -74,7 +74,7 @@ export default {
             the handlebars, and the incline of the frame with the Incline/Decline increase and
             decrease buttons on the left handlebar. Nothing in that section mentions an iFIT account,
             a membership or a wireless connection.
-           On the 24-inch <a href="/nordictrack-commercial-2450-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 2450</a> specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro. Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts. NordicTrack rowers work the same way: our guide to <a href="/can-you-use-nordictrack-rower-without-ifit/" class="text-[#0F62FE] font-medium">whether a NordicTrack rowing machine can be used without a subscription</a> walks through manual mode on the RW200, RW500, RW600, RW700 and RW900. If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost.</p>
+           On the 24-inch <a href="/nordictrack-commercial-2450-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 2450</a> specifically, our guide to <a href="/can-you-use-nordictrack-2450-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack 2450 without iFIT</a> walks through what the touchscreen shows in manual mode and which features need Wi-Fi or iFIT Pro. Owners of the flagship can check <a href="/can-you-use-nordictrack-2950-without-ifit/" class="text-[#0F62FE] font-medium">what you can use on a NordicTrack 2950 without iFIT</a>, where older consoles still carry 32+ onboard workouts. NordicTrack rowers work the same way: our guide to <a href="/can-you-use-nordictrack-rower-without-ifit/" class="text-[#0F62FE] font-medium">whether a NordicTrack rowing machine can be used without a subscription</a> walks through manual mode on the RW200, RW500, RW600, RW700 and RW900. If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost. If you are deciding between the two plans, our comparison of <a href="/ifit-train-vs-pro/" class="text-[#0F62FE] font-medium">iFIT Train vs Pro</a> sets out the $144 and $396 yearly prices, which machines need which plan and what became of the Family plan.</p>
           <p>
             While you ride, the manual says the console shows continuous exercise feedback, offers
             several display modes and lets you monitor watts and RPM directly on the console. It also

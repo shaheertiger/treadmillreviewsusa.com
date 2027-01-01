@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best 30% Incline Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-09',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   socialProof: '1.2k',
   h1: ['Best 30% Incline', 'Treadmills'],
   standfirst:
@@ -65,7 +65,7 @@ export default {
       html: `          <p>
             Six treadmills whose highest stated incline is between 25% and 32%, each picked for a different reason.
             Every price is the one Amazon showed on Wednesday 9 December 2026.
-           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out. If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus. For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile. If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out. If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus. For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile. If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word. If you walk uphill more than you run, our guide to the <a href="/best-walking-treadmills-with-incline/" class="text-[#0F62FE] font-medium">best walking treadmills with incline</a> compares six full treadmills from $399.99 to $1,699.99 by incline range, deck length and weight rating.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

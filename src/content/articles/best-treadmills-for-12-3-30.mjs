@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills for 12-3-30',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-07',
-  modified: '2026-12-20',
+  modified: '2027-01-01',
   socialProof: '1.2k',
   h1: ['Best Treadmills', 'for 12-3-30'],
   standfirst:
@@ -63,7 +63,7 @@ export default {
             Seven treadmills that reach at least 12%, each the best answer to a different question: the best-built
             12% machine for the money, the most headroom above 12%, the best screen, the best folding pad and the
             lowest price. Every price is the one Amazon showed on Monday 7 December 2026.
-           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out.</p>
+           Our <a href="/jagjog-treadmills/" class="text-[#0F62FE] font-medium">JAGJOG treadmill reviews</a> check all five JAGJOG models on Amazon, from the $289 15% folder to the $468 24% auto-incline treadmill, and what each listing leaves out. If you walk uphill more than you run, our guide to the <a href="/best-walking-treadmills-with-incline/" class="text-[#0F62FE] font-medium">best walking treadmills with incline</a> compares six full treadmills from $399.99 to $1,699.99 by incline range, deck length and weight rating.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

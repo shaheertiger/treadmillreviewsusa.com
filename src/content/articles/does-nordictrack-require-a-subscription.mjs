@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Does NordicTrack Require a Subscription?',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-30',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '1.1k',
   h1: ['Does NordicTrack', 'Require a Subscription?'],
   standfirst:
@@ -83,7 +83,7 @@ export default {
             iFIT Pro Membership” in the title. And one bundle, the Commercial 1750 + iFIT Pro
             Annual Membership, packages a year of Pro with the treadmill for $2,195, against $1,799
             for the treadmill alone the same day.
-          </p>
+           On the 16-inch model specifically, our guide to <a href="/can-you-use-nordictrack-commercial-1750-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack Commercial 1750 without iFIT</a> shows what the screen displays in manual mode and which features need Wi-Fi, an account or iFIT Pro. If you are deciding between the two plans, our comparison of <a href="/ifit-train-vs-pro/" class="text-[#0F62FE] font-medium">iFIT Train vs Pro</a> sets out the $144 and $396 yearly prices, which machines need which plan and what became of the Family plan.</p>
           <p>
             Our parent guide quotes NordicTrack’s iFIT FAQ (checked 1 December 2026) as saying the
             subscription is not mandatory to purchase. iFIT’s membership page footnote, quoted on

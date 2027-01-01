@@ -367,6 +367,13 @@ export const SECTIONS: Section[] = [
             url: '/best-walking-treadmills/',
           },
           {
+            title: 'Best Walking Treadmills With Incline (2027): 6 Picks From $400',
+            description:
+              'The Horizon T202 is the best walking treadmill with incline: 12 incline levels, a 20 x 60 in. deck and 325 lb rating for $799.99 on 1 Jan 2027. Six picks.',
+            badge: 'Roundup',
+            url: '/best-walking-treadmills-with-incline/',
+          },
+          {
             title: 'Best Walking Treadmills for Home (2026): 6 Picks From $380',
             description:
               'The Horizon T101 Connect is the best walking treadmill for home: 20 x 55 in. deck, 7 1/8 in. step-on, 300 lb, $739.99 on 18 Dec 2026. Six picks from $380.',
@@ -3338,6 +3345,20 @@ export const SECTIONS: Section[] = [
         name: 'Format decisions',
         pages: [
           {
+            title: 'Stryd vs Garmin Foot Pod (2027): HRM 600, RD Pod and COROS POD 2',
+            description:
+              'Stryd vs Garmin foot pod: Garmin\'s pod is gone, so it is Stryd 5.0 ($199 to $299) vs the HRM 600 ($130, Amazon). Only Stryd adds power and fits 7 watch brands.',
+            badge: 'Comparison',
+            url: '/stryd-vs-garmin-foot-pod/',
+          },
+          {
+            title: 'iFIT Train vs Pro (2027): $144 or $396 a Year and Which You Need',
+            description:
+              'iFIT Train is $144 a year for phone-and-tablet use on screenless machines; iFIT Pro is $396 a year for touchscreens and covers the household.',
+            badge: 'Comparison',
+            url: '/ifit-train-vs-pro/',
+          },
+          {
             title: 'Landice L7 vs L8 (2026): Deck, 500 lb Rating and the $900 Gap',
             description:
               'Landice L7 vs L8: the same 4 HP motor, 12 mph and 15% incline. The L8 adds a 22 x 63 in. deck and a 500 lb rating for $900 to $1,000 more (21 Dec 2026).',
@@ -3626,6 +3647,27 @@ export const SECTIONS: Section[] = [
       {
         name: 'Start here',
         pages: [
+          {
+            title: 'NordicTrack Commercial 1750 Without iFIT: What the Screen Shows',
+            description:
+              'Yes. The Commercial 1750 runs in manual mode with no iFIT plan: 0-12 mph, -3% to 12% incline and live stats on its 16-inch screen. Streaming needs $39/mo Pro.',
+            badge: 'Guide',
+            url: '/can-you-use-nordictrack-commercial-1750-without-ifit/',
+          },
+          {
+            title: 'Walking Pad Dimensions: Typical Sizes of 20 Pads, Flat and Folded',
+            description:
+              'Most walking pads are 42 to 57 in. long, 19 to 25 in. wide and 4 to 6 in. tall; the median of 14 listed pads is 47.7 x 21.4 in. Folded sizes and weights too.',
+            badge: 'Guide',
+            url: '/walking-pad-dimensions/',
+          },
+          {
+            title: 'Do Walking Pads Need Electricity? Yes, and 5 Non-Electric Options',
+            description:
+              'Yes. Every motorized walking pad runs from a wall outlet; Sunny asks for 3.65 amps on a grounded 120 V circuit. 5 non-electric options run from $119.99.',
+            badge: 'Guide',
+            url: '/do-walking-pads-need-electricity/',
+          },
           {
             title: 'Apple Fitness+ on a Treadmill: How to Use It on Any Machine',
             description:

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills for the Peloton App',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 26, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-11-21',
-  modified: '2026-12-26',
+  modified: '2027-01-01',
   socialProof: '1.4k',
   h1: ['Best Treadmills for', 'the Peloton App'],
   standfirst:
@@ -84,7 +84,7 @@ export default {
             you are paying Peloton for classes. Our
             <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">best treadmills without subscriptions</a>
             covers that idea more broadly.
-           If you want trainer-led classes rather than tap pairing, our guide to <a href="/apple-fitness-plus-on-a-treadmill/" class="text-[#0F62FE] font-medium">using Apple Fitness+ on a treadmill</a> shows which screen to use, what the watch adds and what it costs.</p>
+           If you want trainer-led classes rather than tap pairing, our guide to <a href="/apple-fitness-plus-on-a-treadmill/" class="text-[#0F62FE] font-medium">using Apple Fitness+ on a treadmill</a> shows which screen to use, what the watch adds and what it costs. If you are deciding between the two plans, our comparison of <a href="/ifit-train-vs-pro/" class="text-[#0F62FE] font-medium">iFIT Train vs Pro</a> sets out the $144 and $396 yearly prices, which machines need which plan and what became of the Family plan.</p>
           <p>
             We left out NordicTrack and ProForm. They work as plain treadmills, but they are designed
             around iFIT, and paying for both <a href="/ifit-vs-peloton/" class="text-[#0F62FE] font-medium" data-autolink>iFIT and Peloton</a> makes little sense. If you already own one,

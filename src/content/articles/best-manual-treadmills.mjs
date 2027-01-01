@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Manual Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 2, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-13',
-  modified: '2026-12-02',
+  modified: '2027-01-01',
   socialProof: '2.1k',
   h1: ['Best Manual Treadmills', 'Flat Walkers and Curved Runners'],
   standfirst:
@@ -77,7 +77,7 @@ export default {
             picks were selected from published specifications, manufacturer listings, warranty
             terms and independent coverage — specialist review sites, retailer specification
             tables and the patterns that recur across owner reviews on more than one retailer.
-          </p>
+           If you are wondering whether a pad can run without a plug, our guide to <a href="/do-walking-pads-need-electricity/" class="text-[#0F62FE] font-medium">do walking pads need electricity</a> explains the motor, what the manuals ask of the outlet, and the five non-electric manual options on Amazon from $119.99.</p>
           <p>
             Every product here was confirmed as currently sold on 13 October 2026, on the
             manufacturer's site, at a major retailer, or both. That rule removed more candidates

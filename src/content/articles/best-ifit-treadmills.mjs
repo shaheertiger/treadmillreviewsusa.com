@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best iFIT Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-11-06',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '2.1k',
   h1: ['The Best Treadmills', 'With iFIT'],
   standfirst:
@@ -68,7 +68,7 @@ export default {
             <a href="/best-nordictrack-treadmills/" class="text-[#0F62FE] font-medium">best NordicTrack treadmills</a>
             roundup covers it. This page is about choosing among iFIT machines you can order from
             Amazon today.
-           If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost.</p>`,
+           If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost. If you are deciding between the two plans, our comparison of <a href="/ifit-train-vs-pro/" class="text-[#0F62FE] font-medium">iFIT Train vs Pro</a> sets out the $144 and $396 yearly prices, which machines need which plan and what became of the Family plan.</p>`,
     },
     {
       id: 'picks',

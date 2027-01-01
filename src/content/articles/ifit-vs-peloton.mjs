@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'iFIT vs Peloton',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-08',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '2.1k',
   h1: ['iFIT vs Peloton:', 'Two Ecosystems, Two Kinds of Treadmill Buyer'],
   standfirst:
@@ -55,7 +55,7 @@ export default {
             works through that decision on its own, and our list of
             <a href="/best-treadmills-without-subscriptions/" class="text-[#0F62FE] font-medium">treadmills without subscriptions</a>
             covers the machines.
-           Echelon says every current Stride runs in Manual Mode from the console with no membership; our guide on <a href="/can-you-use-echelon-treadmill-without-membership/" class="text-[#0F62FE] font-medium">whether you can use an Echelon treadmill without a membership</a> sets out, model by model, what still works and what you give up. NordicTrack rowers work the same way: our guide to <a href="/can-you-use-nordictrack-rower-without-ifit/" class="text-[#0F62FE] font-medium">whether a NordicTrack rowing machine can be used without a subscription</a> walks through manual mode on the RW200, RW500, RW600, RW700 and RW900. On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals. If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost.</p>`,
+           Echelon says every current Stride runs in Manual Mode from the console with no membership; our guide on <a href="/can-you-use-echelon-treadmill-without-membership/" class="text-[#0F62FE] font-medium">whether you can use an Echelon treadmill without a membership</a> sets out, model by model, what still works and what you give up. NordicTrack rowers work the same way: our guide to <a href="/can-you-use-nordictrack-rower-without-ifit/" class="text-[#0F62FE] font-medium">whether a NordicTrack rowing machine can be used without a subscription</a> walks through manual mode on the RW200, RW500, RW600, RW700 and RW900. On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals. If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost. If you are deciding between the two plans, our comparison of <a href="/ifit-train-vs-pro/" class="text-[#0F62FE] font-medium">iFIT Train vs Pro</a> sets out the $144 and $396 yearly prices, which machines need which plan and what became of the Family plan.</p>`,
     },
     {
       id: 'what-ifit-is',

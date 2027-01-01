@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmill Workout Apps',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 26, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-15',
-  modified: '2026-12-26',
+  modified: '2027-01-01',
   socialProof: '2.2k',
   h1: ['Best Treadmill Workout Apps', 'and What Each One Controls'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             We have not tested these apps. They were chosen because they are the apps treadmill
             owners most often weigh up, and because together they cover the four things a treadmill
             app can be: a system that controls the machine, a virtual world, a coach and a log.
-           If you want trainer-led classes rather than tap pairing, our guide to <a href="/apple-fitness-plus-on-a-treadmill/" class="text-[#0F62FE] font-medium">using Apple Fitness+ on a treadmill</a> shows which screen to use, what the watch adds and what it costs.</p>
+           If you want trainer-led classes rather than tap pairing, our guide to <a href="/apple-fitness-plus-on-a-treadmill/" class="text-[#0F62FE] font-medium">using Apple Fitness+ on a treadmill</a> shows which screen to use, what the watch adds and what it costs. If you are deciding between the two plans, our comparison of <a href="/ifit-train-vs-pro/" class="text-[#0F62FE] font-medium">iFIT Train vs Pro</a> sets out the $144 and $396 yearly prices, which machines need which plan and what became of the Family plan.</p>
           <p>
             For each app we checked four things on 15 October 2026: what it does on a treadmill;
             whether it can change the treadmill's speed or incline, and on which equipment; which

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'How Much Does a Manual Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-02',
-  modified: '2026-12-19',
+  modified: '2027-01-01',
   h1: ['How Much Does a', 'Manual Treadmill Cost?'],
   standfirst:
     'A manual treadmill costs about $50 to $257 for a flat-belt folding walker, $800 to $1,100 for a basic curved walker, $1,349 to $2,500 for a curved home treadmill with adjustable (usually magnetic) resistance, and $2,995 to $10,195 for a commercial curved trainer from Assault Fitness, Woodway or TrueForm. The median curved model we priced was about $2,100. Every price below is from Amazon or the maker on 2 December 2026, with delivery, running costs and the motorized equivalent at each price added.',
@@ -71,7 +71,7 @@ export default {
             price we found from Amazon or the maker&rsquo;s own store for each. The tiers below follow what you actually
             get for the money rather than round numbers.
            A compact folding treadmill with rails and a console costs less than a full-size one; see our guide to <a href="/how-much-does-a-small-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a small treadmill costs</a> for prices by type.
-          </p>
+           If you are wondering whether a pad can run without a plug, our guide to <a href="/do-walking-pads-need-electricity/" class="text-[#0F62FE] font-medium">do walking pads need electricity</a> explains the motor, what the manuals ask of the outlet, and the five non-electric manual options on Amazon from $119.99.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
               <tr>

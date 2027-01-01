@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Commercial LE vs 1250',
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-09',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   h1: ['NordicTrack Commercial LE', 'vs Commercial 1250'],
   standfirst:
     'The same deck, speed, incline, decline, capacity and warranty on paper; the real differences are a 10-inch touchscreen, the iFIT plan each one uses and $500 on Amazon. On noise, NordicTrack publishes no decibel figure for either machine, so neither can honestly be called the quieter one.',
@@ -112,7 +112,7 @@ export default {
             lists the LE's motor as 4.25. The section on
             <a href="#motor-deck-warranty" class="text-[#0F62FE] font-medium">motor, deck and warranty</a>
             explains why we treat the maker's figure as the working one.
-           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline. On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals. If your budget stops at $1,000, our guide to the <a href="/best-treadmills-with-decline-under-1000/" class="text-[#0F62FE] font-medium">best treadmills with decline under $1000</a> names five machines from -1% to -5%, led by the NordicTrack Commercial LE at $999.99. If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost.</p>`,
+           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline. On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals. If your budget stops at $1,000, our guide to the <a href="/best-treadmills-with-decline-under-1000/" class="text-[#0F62FE] font-medium">best treadmills with decline under $1000</a> names five machines from -1% to -5%, led by the NordicTrack Commercial LE at $999.99. If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost. On the 16-inch model specifically, our guide to <a href="/can-you-use-nordictrack-commercial-1750-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack Commercial 1750 without iFIT</a> shows what the screen displays in manual mode and which features need Wi-Fi, an account or iFIT Pro.</p>`,
     },
     {
       id: 'side-by-side',

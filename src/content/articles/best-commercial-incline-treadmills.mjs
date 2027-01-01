@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Commercial Incline Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-31',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   h1: ['Best Commercial', 'Incline Treadmills'],
   standfirst:
     'Search Amazon for a commercial treadmill with incline and you get gym machines, home machines with “Commercial” in the model name, and $400 folding treadmills that call themselves commercial. Only a maker’s commercial warranty settles it. Here are six incline treadmills, with what each maker and listing actually says about commercial use, checked on 31 December 2026.',
@@ -61,7 +61,7 @@ export default {
       html: `          <p>
             The column that matters most is the last one: what the maker says about use outside a home. Everything
             else follows from it.
-          </p>
+           If you walk uphill more than you run, our guide to the <a href="/best-walking-treadmills-with-incline/" class="text-[#0F62FE] font-medium">best walking treadmills with incline</a> compares six full treadmills from $399.99 to $1,699.99 by incline range, deck length and weight rating.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
             <thead>
               <tr>

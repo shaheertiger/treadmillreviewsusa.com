@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Walking Pad Extension Cord',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-28',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   socialProof: '1.0k',
   h1: ['Walking Pad Extension Cord:', 'What the Makers Actually Say'],
   standfirst:
@@ -97,7 +97,7 @@ export default {
             Silence is not permission. A maker that tells you to use an outlet that "meet[s] the
             requirements on the rating label and in the user manual", as <a href="/urevo-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>UREVO</a> does, is telling you
             to read your own model's manual, and a warranty claim will be judged against that.
-           If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place.</p>
+           If the breaker that trips has a test button and sits on a bedroom or living-room circuit, our guide to why a <a href="/treadmill-trips-afci-breaker/" class="text-[#0F62FE] font-medium">treadmill trips an AFCI breaker</a> explains the arc-fault side and the fixes that keep the protection in place. If you are wondering whether a pad can run without a plug, our guide to <a href="/do-walking-pads-need-electricity/" class="text-[#0F62FE] font-medium">do walking pads need electricity</a> explains the motor, what the manuals ask of the outlet, and the five non-electric manual options on Amazon from $119.99.</p>
           <p>
             <strong>Brands we could not verify.</strong> We also looked for <a href="/deer-run-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>DeerRun</a> and Goplus
             walking pad manuals and could not open a copy from the maker or a maker-published

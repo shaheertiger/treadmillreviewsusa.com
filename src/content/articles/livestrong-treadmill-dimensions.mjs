@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'LIVESTRONG Treadmill Dimensions',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Size Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-22',
-  modified: '2026-12-28',
+  modified: '2027-01-01',
   socialProof: '1.2k',
   h1: ['LIVESTRONG Treadmill Dimensions:', 'Every Model, Folded and Apart'],
   standfirst:
@@ -79,7 +79,7 @@ export default {
             listing next to the figures those documents actually print. Two columns matter most for a move: the
             weight limit, which hints at how heavy the frame is, and the &ldquo;printed size&rdquo;, which is almost
             always empty.
-           For the top model of the 2012 range, with its touchscreen engineering mode and the motor-board blink codes behind sudden stops, see our <a href="/livestrong-ls15-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS15.0T treadmill</a> guide. The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals.</p>
+           For the top model of the 2012 range, with its touchscreen engineering mode and the motor-board blink codes behind sudden stops, see our <a href="/livestrong-ls15-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS15.0T treadmill</a> guide. The entry model of the range has its own page: our <a href="/livestrong-ls8-0t-treadmill/" class="text-[#0F62FE] font-medium">LiveStrong LS8.0T treadmill</a> guide covers its 325 lb limit, eight programs, warranty and engineering mode from Johnson's own manuals. For the listed length, width, height, belt and folded size of 20 current pads, and the typical ranges they add up to, see our guide to <a href="/walking-pad-dimensions/" class="text-[#0F62FE] font-medium">walking pad dimensions</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead><tr><th class="${th}">Model</th><th class="${th}">TM code, year (Johnson)</th><th class="${th}">Type</th><th class="${th}">Max user weight</th><th class="${th}">Printed size</th></tr></thead>
             <tbody>

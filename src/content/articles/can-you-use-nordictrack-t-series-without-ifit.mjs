@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'NordicTrack T Series Without iFIT',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-26',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '1.1k',
   h1: ['Can You Use a NordicTrack T Series', 'Without iFIT?'],
   standfirst:
@@ -208,7 +208,7 @@ export default {
             Amazon</a> on 26 December 2026. The older ones are the T Series names whose owner's manuals
             we could read on ManualsLib the same day. Model numbers are from the manual cover, or
             from our T Series review where no manual was available.
-           If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost.</p>
+           If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost. On the 16-inch model specifically, our guide to <a href="/can-you-use-nordictrack-commercial-1750-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack Commercial 1750 without iFIT</a> shows what the screen displays in manual mode and which features need Wi-Fi, an account or iFIT Pro. If you are deciding between the two plans, our comparison of <a href="/ifit-train-vs-pro/" class="text-[#0F62FE] font-medium">iFIT Train vs Pro</a> sets out the $144 and $396 yearly prices, which machines need which plan and what became of the Family plan.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

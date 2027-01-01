@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'What Incline Should I Walk On?',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-06',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '2.4k',
   h1: ['What Incline Should I Walk', 'On a Treadmill?'],
   standfirst:
@@ -62,7 +62,7 @@ export default {
            If your machine needs to climb as well as fit the room, our guide to the <a href="/best-incline-treadmills-for-home/" class="text-[#0F62FE] font-medium">best incline treadmills for home</a> works out the ceiling height and floor space for six picks.
            If you are buying for an older walker, our guide to the <a href="/best-incline-treadmills-for-seniors/">best incline treadmills for seniors</a> compares starting speed, step-on height and handrails.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting. If you want to add load to your walks, our guide to <a href="/walking-on-a-treadmill-with-a-weighted-vest/" class="text-[#0F62FE] font-medium">walking on a treadmill with a weighted vest</a> explains how heavy to start (about 3 to 5% of body weight) and how to progress without overloading your joints or your treadmill. If you are shopping by height, stride and room rather than by label, our guide to the <a href="/best-incline-treadmills-for-women/" class="text-[#0F62FE] font-medium">best incline treadmills for women</a> sorts five 12–18% incline machines from $399.99 by belt length, step-up height and folded size. For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile.</p>
+           On the treadmills you meet in gyms, the incline figure is a percent grade, and our guide to <a href="/gym-treadmill-incline-settings/" class="text-[#0F62FE] font-medium">gym treadmill incline settings</a> lists the range for each Technogym, Life Fitness, Precor, Matrix and Star Trac model, from 15% to 25%, with the degrees at the top setting. If you want to add load to your walks, our guide to <a href="/walking-on-a-treadmill-with-a-weighted-vest/" class="text-[#0F62FE] font-medium">walking on a treadmill with a weighted vest</a> explains how heavy to start (about 3 to 5% of body weight) and how to progress without overloading your joints or your treadmill. If you are shopping by height, stride and room rather than by label, our guide to the <a href="/best-incline-treadmills-for-women/" class="text-[#0F62FE] font-medium">best incline treadmills for women</a> sorts five 12–18% incline machines from $399.99 by belt length, step-up height and folded size. For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile. If you walk uphill more than you run, our guide to the <a href="/best-walking-treadmills-with-incline/" class="text-[#0F62FE] font-medium">best walking treadmills with incline</a> compares six full treadmills from $399.99 to $1,699.99 by incline range, deck length and weight rating.</p>
           <p>
             The logic is sound for running. Outdoors, a runner has to push through the air, and
             that costs energy that rises steeply with speed. On a treadmill you are stationary

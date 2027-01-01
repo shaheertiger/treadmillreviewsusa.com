@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Commercial 1250 vs 1750',
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-08',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '2.2k',
   h1: ['NordicTrack Commercial 1250', 'vs Commercial 1750'],
   standfirst:
@@ -103,7 +103,7 @@ export default {
             a heavier user — get it in writing for the exact model year before you order. The
             section on <a href="#confirm-specs" class="text-[#0F62FE] font-medium">confirming the specs</a>
             sets out how.
-           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline. On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals. If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost.</p>`,
+           Weighing the top of each tier? Our <a href="/nordictrack-t-series-16-vs-commercial-2450/" class="text-[#0F62FE] font-medium">NordicTrack Commercial 2450 vs T Series 16</a> comparison shows what the $1,000 gap buys: 14 mph, decline, a 24-inch screen and lifetime motor cover, but no extra incline. On older PowerTread models, our guide to <a href="/nordictrack-treadmill-error-codes/" class="text-[#0F62FE] font-medium">NordicTrack treadmill error codes</a> explains what E1, E6 and E20 to E24 mean model by model, word for word from NordicTrack's manuals. If you just want the money side, our guide to <a href="/does-nordictrack-require-a-subscription/" class="text-[#0F62FE] font-medium">whether NordicTrack requires a subscription</a> sets out, model by model, which iFIT plan each treadmill uses, how long the included trial lasts and what Train and Pro cost. On the 16-inch model specifically, our guide to <a href="/can-you-use-nordictrack-commercial-1750-without-ifit/" class="text-[#0F62FE] font-medium">using the NordicTrack Commercial 1750 without iFIT</a> shows what the screen displays in manual mode and which features need Wi-Fi, an account or iFIT Pro.</p>`,
     },
     {
       id: 'side-by-side',

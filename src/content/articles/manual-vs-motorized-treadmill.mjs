@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Manual vs. Motorized Treadmill',
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2027-01-01',
   socialProof: '2.1k',
   h1: ['Manual vs. Motorized', 'Treadmill'],
   standfirst:
@@ -47,7 +47,7 @@ export default {
             athlete who wants sprints, intervals and sled-style pushes, and you have the budget
             for a commercial-class machine. It is excellent at that job, and it is not a cheaper
             treadmill — it is usually a more expensive one. A proper curved treadmill costs about $1,100 to $4,500, and most home buyers pay $1,900 to $3,500, as our <a href="/how-much-does-a-curved-treadmill-cost/" class="text-[#0F62FE] font-medium">curved treadmill cost breakdown</a> shows.
-          </p>
+           If you are wondering whether a pad can run without a plug, our guide to <a href="/do-walking-pads-need-electricity/" class="text-[#0F62FE] font-medium">do walking pads need electricity</a> explains the motor, what the manuals ask of the outlet, and the five non-electric manual options on Amazon from $119.99.</p>
           <p>
             The rest of this page explains why, because the reasons decide which side of those
             lines you fall on.

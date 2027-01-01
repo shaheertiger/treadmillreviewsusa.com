@@ -17,10 +17,10 @@ export default {
   crumbLabel: 'Best Low Step Up Walking Pads',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-30',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '2.1k',
   h1: ['Best Low Step Up Walking Pads', 'and What the Height Figures Mean'],
   standfirst:
@@ -87,7 +87,7 @@ ${table(
             Every figure in the table comes from the pad’s Amazon listing title or feature bullets as
             read on 30 December 2026. Where a cell says “not stated”, the listing did not give it, and
             we have not filled it in from elsewhere.
-          </p>`,
+           For the listed length, width, height, belt and folded size of 20 current pads, and the typical ranges they add up to, see our guide to <a href="/walking-pad-dimensions/" class="text-[#0F62FE] font-medium">walking pad dimensions</a>.</p>`,
     },
     {
       id: 'height-types',

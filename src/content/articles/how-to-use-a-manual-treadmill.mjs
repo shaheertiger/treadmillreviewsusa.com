@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How to Use a Manual Treadmill',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-13',
-  modified: '2026-12-07',
+  modified: '2027-01-01',
   socialProof: '1.6k',
   h1: ['How to Use a Manual Treadmill', 'Without Fighting the Belt'],
   standfirst:
@@ -59,7 +59,7 @@ export default {
             belt behaves the way it does, our
             <a href="/manual-vs-motorized-treadmill/" class="text-[#0F62FE] font-medium">manual versus motorised comparison</a>
             explains them.
-          </p>`,
+           If you are wondering whether a pad can run without a plug, our guide to <a href="/do-walking-pads-need-electricity/" class="text-[#0F62FE] font-medium">do walking pads need electricity</a> explains the motor, what the manuals ask of the outlet, and the five non-electric manual options on Amazon from $119.99.</p>`,
     },
     {
       id: 'which-kind',

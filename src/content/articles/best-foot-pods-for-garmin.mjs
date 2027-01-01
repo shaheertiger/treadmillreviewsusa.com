@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Foot Pods for Garmin',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-24',
-  modified: '2026-12-24',
+  modified: '2027-01-01',
   socialProof: '1.1k',
   h1: ['Best Foot Pods', 'for Garmin Watches'],
   standfirst:
@@ -78,7 +78,7 @@ export default {
             not pair with Garmin or are no longer sold.</strong> The table puts them side by side. &ldquo;Not
             confirmed&rdquo; means neither the sensor maker nor Garmin says so on a page we read, not that it
             definitely fails.
-          </p>
+           Still deciding between a shoe pod and a Garmin strap? Our <a href="/stryd-vs-garmin-foot-pod/" class="text-[#0F62FE] font-medium">Stryd vs Garmin foot pod</a> comparison puts the Stryd 5.0, HRM 600, HRM-Pro Plus, Running Dynamics Pod and COROS POD 2 side by side.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[720px] w-full text-sm border-collapse">
             <thead>
               <tr>

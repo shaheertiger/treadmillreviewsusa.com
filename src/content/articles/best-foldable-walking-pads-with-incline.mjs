@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Foldable Walking Pads With Incline',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-31',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   socialProof: '1.1k',
   h1: ['Best Foldable Walking Pads', 'With Incline'],
   standfirst:
@@ -67,7 +67,7 @@ export default {
             motor, the longest belt, the steepest grade, the best for jogging with a warranty, the best for a small
             budget with a lifting rail, and the cheapest. Every price is the one Amazon showed on Thursday 31 December
             2026. The "fold" column says what physically folds, as the listing describes it.
-          </p>
+           For the listed length, width, height, belt and folded size of 20 current pads, and the typical ranges they add up to, see our guide to <a href="/walking-pad-dimensions/" class="text-[#0F62FE] font-medium">walking pad dimensions</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

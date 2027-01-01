@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Wooden Walking Pad Guide',
   kicker: 'Buyer\'s Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-20',
-  modified: '2026-12-28',
+  modified: '2027-01-01',
   socialProof: '1.2k',
   h1: ['Wooden Walking Pad', 'Buyer’s Guide'],
   standfirst:
@@ -110,7 +110,7 @@ export default {
       heading: 'What People Mean by a Wooden Walking Pad',
       html: `          <p>
             The phrase covers three quite different products, and listings and search results mix them freely.
-          </p>
+           If you are wondering whether a pad can run without a plug, our guide to <a href="/do-walking-pads-need-electricity/" class="text-[#0F62FE] font-medium">do walking pads need electricity</a> explains the motor, what the manuals ask of the outlet, and the five non-electric manual options on Amazon from $119.99.</p>
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">1. Motorised pads with a wood or wood-look housing</h3>
           <p>
             These are standard under-desk walking pads — a motor, a rubber or PVC belt over a flat deck, a

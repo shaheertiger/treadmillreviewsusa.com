@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills for Walking and Running',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2027-01-01',
   socialProof: '1.3k',
   h1: ['Best Treadmills for Walking and Running', 'One Machine for Both'],
   standfirst:
@@ -79,7 +79,7 @@ export default {
             We do not print Amazon star ratings or review counts. They change daily, and listings for long-running
             models pool reviews across older versions of the machine, so a figure printed here would not describe
             the treadmill you receive.
-          </p>`,
+           If you walk uphill more than you run, our guide to the <a href="/best-walking-treadmills-with-incline/" class="text-[#0F62FE] font-medium">best walking treadmills with incline</a> compares six full treadmills from $399.99 to $1,699.99 by incline range, deck length and weight rating.</p>`,
     },
     {
       id: 'picks',
