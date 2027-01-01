@@ -79,7 +79,7 @@ export default {
             We do not print Amazon star ratings or review counts. They change daily, and listings for long-running
             models pool reviews across older versions of the machine, so a figure printed here would not describe
             the treadmill you receive.
-          </p>`,
+           If you walk uphill more than you run, our guide to the <a href="/best-walking-treadmills-with-incline/" class="text-[#0F62FE] font-medium">best walking treadmills with incline</a> compares six full treadmills from $399.99 to $1,699.99 by incline range, deck length and weight rating.</p>`,
     },
     {
       id: 'picks',

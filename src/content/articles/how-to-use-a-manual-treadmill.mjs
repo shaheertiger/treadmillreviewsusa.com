@@ -59,7 +59,7 @@ export default {
             belt behaves the way it does, our
             <a href="/manual-vs-motorized-treadmill/" class="text-[#0F62FE] font-medium">manual versus motorised comparison</a>
             explains them.
-          </p>`,
+           If you are wondering whether a pad can run without a plug, our guide to <a href="/do-walking-pads-need-electricity/" class="text-[#0F62FE] font-medium">do walking pads need electricity</a> explains the motor, what the manuals ask of the outlet, and the five non-electric manual options on Amazon from $119.99.</p>`,
     },
     {
       id: 'which-kind',

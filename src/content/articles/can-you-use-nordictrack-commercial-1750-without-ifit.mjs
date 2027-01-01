@@ -84,7 +84,7 @@ export default {
             views, and a workout summary at the end.</strong> That is the specific question behind
             the search "NordicTrack Commercial 1750, what does the screen show without an iFIT
             subscription", and the manual answers it in more detail than most owners expect.
-          </p>
+           If you are deciding between the two plans, our comparison of <a href="/ifit-train-vs-pro/" class="text-[#0F62FE] font-medium">iFIT Train vs Pro</a> sets out the $144 and $396 yearly prices, which machines need which plan and what became of the Family plan.</p>
           <p>
             Here is what the NTL14129.9 manual says happens on the screen during a manual workout,
             in order. The NTL14116.2 edition describes the same screens step for step.

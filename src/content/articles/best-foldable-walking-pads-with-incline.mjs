@@ -67,7 +67,7 @@ export default {
             motor, the longest belt, the steepest grade, the best for jogging with a warranty, the best for a small
             budget with a lifting rail, and the cheapest. Every price is the one Amazon showed on Thursday 31 December
             2026. The "fold" column says what physically folds, as the listing describes it.
-          </p>
+           For the listed length, width, height, belt and folded size of 20 current pads, and the typical ranges they add up to, see our guide to <a href="/walking-pad-dimensions/" class="text-[#0F62FE] font-medium">walking pad dimensions</a>.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

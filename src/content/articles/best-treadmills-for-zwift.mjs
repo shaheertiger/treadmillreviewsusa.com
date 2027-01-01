@@ -67,7 +67,7 @@ export default {
             If you would rather follow real-world route videos than an animated world, our
             <a href="/best-treadmills-with-kinomap/" class="text-[#0F62FE] font-medium">best treadmills with Kinomap</a>
             covers six machines whose listings name that app, several of which also name Zwift.
-          </p>`,
+           Still deciding between a shoe pod and a Garmin strap? Our <a href="/stryd-vs-garmin-foot-pod/" class="text-[#0F62FE] font-medium">Stryd vs Garmin foot pod</a> comparison puts the Stryd 5.0, HRM 600, HRM-Pro Plus, Running Dynamics Pod and COROS POD 2 side by side.</p>`,
     },
     {
       id: 'picks',

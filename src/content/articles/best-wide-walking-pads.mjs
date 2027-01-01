@@ -90,7 +90,7 @@ export default {
             not give it. Prices move often, so check the live price before you buy; the
             <a href="#price-check" class="text-[#0F62FE] font-medium">30 December price check</a> shows how far each pick moved in a month. We do not print
             star ratings, which change constantly and are often pooled across versions of a pad.
-           When to buy a pad: our <a href="/best-time-to-buy-a-walking-pad/" class="text-[#0F62FE] font-medium">best time to buy a walking pad</a> guide shows that 10 of 11 pads we re-priced on 29 Dec 2026 cost 5.9% to 42.9% more than in Black Friday week. Only a few pads reach a full 20 inches, from the $699.99 Sunny to LifeSpan's $1,799 desk pad (and Bowflex makes none): see our <a href="/best-20-inch-wide-walking-pads/" class="text-[#0F62FE] font-medium">20 inch wide walking pads</a> guide.</p>`,
+           When to buy a pad: our <a href="/best-time-to-buy-a-walking-pad/" class="text-[#0F62FE] font-medium">best time to buy a walking pad</a> guide shows that 10 of 11 pads we re-priced on 29 Dec 2026 cost 5.9% to 42.9% more than in Black Friday week. Only a few pads reach a full 20 inches, from the $699.99 Sunny to LifeSpan's $1,799 desk pad (and Bowflex makes none): see our <a href="/best-20-inch-wide-walking-pads/" class="text-[#0F62FE] font-medium">20 inch wide walking pads</a> guide. For the listed length, width, height, belt and folded size of 20 current pads, and the typical ranges they add up to, see our guide to <a href="/walking-pad-dimensions/" class="text-[#0F62FE] font-medium">walking pad dimensions</a>.</p>`,
     },
     {
       id: 'picks',
