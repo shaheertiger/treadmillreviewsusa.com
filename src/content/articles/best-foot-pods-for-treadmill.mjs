@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Foot Pods for Treadmill',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-15',
-  modified: '2026-12-28',
+  modified: '2027-01-01',
   socialProof: '1.7k',
   h1: ['Best Foot Pods', 'for Treadmill Running'],
   standfirst:

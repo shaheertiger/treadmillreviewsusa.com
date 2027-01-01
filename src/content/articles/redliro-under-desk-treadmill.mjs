@@ -4,10 +4,10 @@ export default {
   description: "Redliro under desk treadmills are $150–$200 walking pads: 4 mph, a 265 lb claim and a 1-year warranty, sold via Walmart, Best Buy and Target. What to check.",
   crumbLabel: 'Redliro Under Desk Treadmill',
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-14',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '1.7k',
   h1: ['Redliro Under Desk Treadmill', 'Review: Read the Listing'],
   standfirst:

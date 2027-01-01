@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Incline Treadmills for Women',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-26',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   h1: ['Best Incline Treadmills for Women', 'Sorted by Height, Space and Budget'],
   standfirst:
     'There is no such thing as a women’s treadmill: any incline treadmill works for anyone. What changes from buyer to buyer is height, stride, room and budget. Sorted on those, the Horizon T202 ($799.99 on Amazon, 12% incline, a published 7 1/4-inch step-on height) is the best all-round pick on 26 December 2026, with four cheaper or smaller machines from $399.99.',

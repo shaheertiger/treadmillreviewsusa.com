@@ -4,8 +4,8 @@ export default {
   description: "NordicTrack Commercial 1750 review: lifetime motor warranty, 400 lb rating, 22 x 60 in. deck and -3% to 12% incline for about $2,000. Durability and faults.",
   crumbLabel: 'NordicTrack Commercial 1750',
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-14',
   socialProof: '1.9k',
   h1: ['NordicTrack Commercial 1750', 'Treadmill Review'],
@@ -733,5 +733,5 @@ export default {
             does the same work on the belt for less. Whichever you choose, buy by model number, not by
             name — the figures that circulate for the 1750 describe more than one machine.`,
   ],
-  modified: '2026-12-30',
+  modified: '2027-01-01',
 };

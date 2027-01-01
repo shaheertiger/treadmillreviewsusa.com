@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills for Walking and Running',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-11-24',
-  modified: '2026-12-07',
+  modified: '2027-01-01',
   socialProof: '1.3k',
   h1: ['Best Treadmills for Walking and Running', 'One Machine for Both'],
   standfirst:

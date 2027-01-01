@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Walking Pad Making Noise',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-11-27',
-  modified: '2026-12-27',
+  modified: '2027-01-01',
   socialProof: '1.1k',
   h1: ['Walking Pad Making Noise?', 'Squeak, Click and Hum Fixes'],
   standfirst:
@@ -79,7 +79,7 @@ export default {
             No <a href="/best-walking-pads/" class="text-[#0F62FE] font-medium" data-autolink>walking pad</a> is silent, so before chasing a noise it helps to know what you are comparing against. A pad that
             is working properly makes three kinds of sound, and all three are steady and predictable: they rise and fall with
             speed and with your footsteps, and they do not change from one week to the next.
-           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing. For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>. If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>
+           If you need to buy more silicone, our roundup of the <a href="/best-walking-pad-lubricant/" class="text-[#0F62FE] font-medium">best walking pad lubricant</a> compares seven 100% silicone bottles from $6.98, with what UREVO and WalkingPad manuals say about amount and timing. For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>. If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>. If you are wondering whether a pad can run without a plug, our guide to <a href="/do-walking-pads-need-electricity/" class="text-[#0F62FE] font-medium">do walking pads need electricity</a> explains the motor, what the manuals ask of the outlet, and the five non-electric manual options on Amazon from $119.99.</p>
           <ul>
             <li><strong>A motor note.</strong> A smooth whirr or soft hum from the front of the pad that climbs in pitch as the
             speed goes up. It should be the same every time you use the pad at the same speed.</li>

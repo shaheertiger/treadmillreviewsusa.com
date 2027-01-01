@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'What Incline Should I Walk On?',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-06',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '2.4k',
   h1: ['What Incline Should I Walk', 'On a Treadmill?'],
   standfirst:

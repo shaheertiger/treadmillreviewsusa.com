@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmill Workout Apps',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 26, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-15',
-  modified: '2026-12-26',
+  modified: '2027-01-01',
   socialProof: '2.2k',
   h1: ['Best Treadmill Workout Apps', 'and What Each One Controls'],
   standfirst:

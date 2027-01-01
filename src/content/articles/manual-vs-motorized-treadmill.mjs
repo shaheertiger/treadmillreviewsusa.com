@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Manual vs. Motorized Treadmill',
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'December 2026',
-  updatedLong: 'December 7, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-06',
-  modified: '2026-12-07',
+  modified: '2027-01-01',
   socialProof: '2.1k',
   h1: ['Manual vs. Motorized', 'Treadmill'],
   standfirst:

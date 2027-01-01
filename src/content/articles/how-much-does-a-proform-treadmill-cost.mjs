@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'How Much Does a ProForm Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 19, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-11-22',
-  modified: '2026-12-19',
+  modified: '2027-01-01',
   socialProof: '1.1k',
   h1: ['How Much Does a', 'ProForm Treadmill Cost?'],
   standfirst:

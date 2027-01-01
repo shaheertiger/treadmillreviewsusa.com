@@ -156,7 +156,7 @@ export default {
             </tbody>
           </table></div>
           <p>
-            The Merach W50's belt is left out of the length figures because its listing gives two
+            The <a href="/merach-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Merach W50</a>'s belt is left out of the length figures because its listing gives two
             different lengths; its 16.5-inch width, which both figures agree on, is included. The
             Acezoe's 5.3-inch height is left out of the height rows because the listing does not say
             whether the handlebar is up or down for that figure. The Superun's 4-inch "slim profile"
@@ -168,7 +168,7 @@ export default {
             inches wide. The median footprint, 47.7 by 21.4 inches, is about 1,021 square inches or 7.1
             square feet. The smallest in the table (the Vitalwalk and the SpaceWalk Air, both about
             838 square inches) cover about 5.8 square feet; the largest footprint belongs to the
-            TOPUTURE TP11 at about 8.8 square feet, because its handlebar uprights add width.
+            <a href="/toputure-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>TOPUTURE</a> TP11 at about 8.8 square feet, because its handlebar uprights add width.
           </p>
           <p>
             <strong>Are there different sizes of walking pad?</strong> Yes, though not in the way
@@ -270,7 +270,7 @@ export default {
             when the bar is down and something closer to a small treadmill when it is up. The four
             handle models that state a raised height are 38.6 to 41.5 inches tall with the bar up;
             LONTEK quotes 51-inch handrails. Folded down, the same pads are listed at 6 to 8 inches
-            (WELLFIT 6 inches, LONTEK about 6.1, TOPUTURE TP11 8), which is taller than most flat
+            (<a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>WELLFIT</a> 6 inches, LONTEK about 6.1, TOPUTURE TP11 8), which is taller than most flat
             pads because the folded bar lies on top of the deck.
           </p>
           <p>
@@ -308,7 +308,7 @@ export default {
             <strong>So how small does a walking pad compress?</strong> The furthest any pad in the
             table goes is a fold-in-half model. The WalkingPad C2 goes from 56.9 by 20.4 inches to
             32.5 by 20.4 by 5.4 inches, which is 24.4 inches shorter and a folded footprint of about
-            663 square inches (4.6 square feet). The A1 Pro does almost the same, from 56.5 to 32.5
+            663 square inches (4.6 square feet). The <a href="/walkingpad-a1-pro-review/" class="text-[#0F62FE] font-medium" data-autolink>A1 Pro</a> does almost the same, from 56.5 to 32.5
             inches long at 5 inches high. FLEXISPOT does not state its open size, but its folded
             size of 21.6 by 28 by 5.7 inches covers about 605 square inches (4.2 square feet), the
             smallest folded footprint we found stated. WalkingPad's P1 listing claims its fold cuts
@@ -337,7 +337,7 @@ export default {
             pads are the short, flat ones with 35-inch belts: the SpaceWalk Air, the Strol Air
             (35.9 pounds) and the Superun (41 pounds). Pads with auto incline, longer belts or a
             fold-in-half hinge cluster between about 50 and 63 pounds: the SpaceWalk 5L (50.7),
-            Acezoe (51), WalkingPad C2 (55), TOPUTURE 15% (55.1) and A1 Pro (63).
+            Acezoe (51), <a href="/walkingpad-c2-review/" class="text-[#0F62FE] font-medium" data-autolink>WalkingPad C2</a> (55), TOPUTURE 15% (55.1) and A1 Pro (63).
           </p>
           <p>
             Weight matters mostly for storage that involves lifting. Rolling a pad on its built-in
@@ -490,7 +490,7 @@ export default {
             "wider" without a figure. If a belt size matters to you, do not buy on an adjective.</li>
             <li><strong>Other spec conflicts.</strong> The same caution applies beyond size. The
             WalkingPad C2's Amazon listing describes a 2.0HP motor; WalkingPad's own page lists a 3
-            HP brushless motor. We have left such figures out of the table.</li>
+            HP <a href="/best-treadmills-with-brushless-motor/" class="text-[#0F62FE] font-medium" data-autolink>brushless motor</a>. We have left such figures out of the table.</li>
           </ul>
           <p>
             If the dimension you need is missing everywhere, ask the seller through the listing's

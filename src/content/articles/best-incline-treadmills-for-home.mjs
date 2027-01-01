@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Incline Treadmills for Home',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-18',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   h1: ['Best Incline Treadmills', 'for Home'],
   standfirst:
     'A home incline treadmill has to do two jobs: climb, and fit the room you actually have. The Horizon 7.8 AT does both best for most homes, with a 375 lb rating, a 22 by 60-inch deck, an 8 3/4-inch step-on height and a fold to 42 inches long; the Echelon Stride-6 folds flat to about 10.5 inches for low ceilings and under-bed storage, and the Sunny fully assembled auto-incline model costs $699.99 and needs no tools.',

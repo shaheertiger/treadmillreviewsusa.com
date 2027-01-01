@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Treadmill Calibration',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Spec Explainer',
-  updated: 'December 2026',
-  updatedLong: 'December 29, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-08',
-  modified: '2026-12-29',
+  modified: '2027-01-01',
   socialProof: '1.9k',
   h1: ['Treadmill Calibration:', 'The Machine, the Watch and Which to Trust'],
   standfirst:

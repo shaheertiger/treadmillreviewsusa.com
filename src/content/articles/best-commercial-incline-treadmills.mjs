@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Commercial Incline Treadmills',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-31',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   h1: ['Best Commercial', 'Incline Treadmills'],
   standfirst:
     'Search Amazon for a commercial treadmill with incline and you get gym machines, home machines with “Commercial” in the model name, and $400 folding treadmills that call themselves commercial. Only a maker’s commercial warranty settles it. Here are six incline treadmills, with what each maker and listing actually says about commercial use, checked on 31 December 2026.',

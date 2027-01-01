@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'NordicTrack Rower Without iFIT',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Question Answered',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-26',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '1.0k',
   h1: ['Can a NordicTrack Rowing Machine', 'Be Used Without a Subscription?'],
   standfirst:

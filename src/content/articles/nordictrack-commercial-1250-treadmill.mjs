@@ -5,10 +5,10 @@ export default {
     'The NordicTrack Commercial 1250 treadmill as sold now (NTL14125): 3.6 CHP, 22 x 60 in. belt, 400 lb rating, -3% to 12% incline, 10 in. screen. What changed, and who should buy it.',
   crumbLabel: 'NordicTrack Commercial 1250',
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-14',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '1.4k',
   h1: ['NordicTrack Commercial 1250', 'Treadmill Review'],
   standfirst:

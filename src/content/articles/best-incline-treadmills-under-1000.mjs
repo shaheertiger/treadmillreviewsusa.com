@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Incline Treadmills Under $1000',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-01',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   socialProof: '1.2k',
   h1: ['Best Incline Treadmills', 'Under $1000'],
   standfirst:

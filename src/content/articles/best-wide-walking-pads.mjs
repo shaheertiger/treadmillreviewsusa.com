@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Wide Walking Pads',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-11-30',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   socialProof: '1.1k',
   h1: ['Best Wide', 'Walking Pads'],
   standfirst:

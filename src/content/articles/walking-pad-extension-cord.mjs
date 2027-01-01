@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Walking Pad Extension Cord',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-28',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   socialProof: '1.0k',
   h1: ['Walking Pad Extension Cord:', 'What the Makers Actually Say'],
   standfirst:

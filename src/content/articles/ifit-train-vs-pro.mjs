@@ -126,7 +126,7 @@ export default {
           <p>
             The Pro listing describes itself from the other side, as “the companion membership for
             iFIT-enabled equipment with built-in touch screens from NordicTrack, ProForm, and
-            FreeMotion”. The Commercial 1750 bundle, which sells the treadmill with a year of Pro,
+            <a href="/freemotion-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>FreeMotion</a>”. The Commercial 1750 bundle, which sells the treadmill with a year of Pro,
             adds where Pro works: “Available on iFit-enabled equipment, the iFit mobile app, &amp;
             the iFit TV app”, and “iFIT Pro level membership for use on Mobile, Tablet, and
             on-Equipment with built-in monitor.”
@@ -144,7 +144,7 @@ export default {
           <p>
             If your treadmill has a built-in touchscreen, the Train listing rules out the cheaper
             plan for it. Some owners hope to pay for Train and run it on a tablet balanced on a
-            touchscreen treadmill. iFIT’s wording does not say that fails technically; it says Pro
+            <a href="/best-treadmills-with-screens/" class="text-[#0F62FE] font-medium" data-autolink>touchscreen treadmill</a>. iFIT’s wording does not say that fails technically; it says Pro
             “is required for equipment that has a built-in touch-screen”, and that is the terms you
             would be signing up to. Plan on Pro, or on no plan, for a touchscreen machine.
           </p>
@@ -213,7 +213,7 @@ export default {
             plan that covers a household is iFIT Pro, at $39 a month or $396 a year.</strong> The
             word “Family” survives on older listings. ProForm’s Carbon T7 listing (ASIN
             B08N2XSLY6) still reads “30-Day iFIT Family Membership Included”, with the bullet “Add
-            Up To 5 Users”. The ProForm Pro 2000 listing (ASIN B08N3NL32C) is the telling one: its
+            Up To 5 Users”. The <a href="/proform-pro-2000-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>ProForm Pro 2000</a> listing (ASIN B08N3NL32C) is the telling one: its
             title says “30-Day iFIT Pro Membership”, while its first bullet says “30-Day iFIT
             Family Membership Included ... Add up to 5 users ... (dollar 39 value)”. The same
             listing uses both names for the same 30 days.
@@ -347,7 +347,7 @@ export default {
           <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Two listings whose titles contradict their own bullets</h3>
           <p>
             Two bundle listings name the wrong plan in the title, judged by their own text. The
-            NordicTrack Commercial LE listing (ASIN B0GZJFPY2C) is titled “+ iFIT Pro Monthly
+            NordicTrack <a href="/sams-club-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Commercial LE</a> listing (ASIN B0GZJFPY2C) is titled “+ iFIT Pro Monthly
             Membership - 1 Month Included”, yet its display bullet describes a 7-inch LCD and a
             device shelf and ends “(Train Membership Required)”. The ProForm Carbon Pro 2000
             listing (ASIN B0HPQLY5VB) is titled “with iFIT Train Monthly Membership - 1 Month
@@ -440,7 +440,7 @@ export default {
           </p>
           <p>
             What the listing does not say is as useful. It does not mention controlling a
-            NordicTrack or ProForm treadmill’s speed and incline, it does not name a price after
+            <a href="/nordictrack-vs-proform/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack or ProForm</a> treadmill’s speed and incline, it does not name a price after
             the trial, and it does not say whether Train or Pro members get it included. On that
             evidence, Tailor is a phone coaching app in iFIT’s family, not a substitute for the
             membership your machine needs. Note too that Train and Pro already include a text-based
@@ -460,7 +460,7 @@ export default {
             2027: iFIT Train annual membership (B0823GJF8B), iFIT Pro annual membership
             (B08QDG92H2), iFIT AI Tailor 1-month trial (B0HLRWG8QM), Commercial 1750 + iFIT Pro
             Annual Membership (B0DKVVQJD7), NordicTrack Commercial 1750 (B0D5YKF4SK), NordicTrack
-            T Series 16 (B0FBYJPXQ9), NordicTrack T Series 5 (B0CJ9W38VQ), NordicTrack T 6.5 S with
+            T Series 16 (B0FBYJPXQ9), NordicTrack T Series 5 (B0CJ9W38VQ), <a href="/nordictrack-t-6-5-s-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack T 6.5 S</a> with
             1 month of Train (B0GZJ472M8), NordicTrack Commercial LE with 1 month of Pro
             (B0GZJFPY2C), ProForm Carbon Pro 2000 with 1 month of Train (B0HPQLY5VB), ProForm
             Carbon T7 (B08N2XSLY6) and ProForm Pro 2000 (B08N3NL32C).

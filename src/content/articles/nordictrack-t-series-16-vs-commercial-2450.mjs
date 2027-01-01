@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'NordicTrack Commercial 2450 vs T Series 16',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-21',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '1.0k',
   h1: ['NordicTrack Commercial 2450', 'vs T Series 16'],
   standfirst:

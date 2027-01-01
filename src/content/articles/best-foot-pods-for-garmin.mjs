@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Foot Pods for Garmin',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 24, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-24',
-  modified: '2026-12-24',
+  modified: '2027-01-01',
   socialProof: '1.1k',
   h1: ['Best Foot Pods', 'for Garmin Watches'],
   standfirst:

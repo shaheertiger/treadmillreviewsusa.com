@@ -171,7 +171,7 @@ export default {
             of the buttons on screen and a handful of extras. The NTL14116.2 edition, for example,
             describes an HDMI port that shows the console screen on a TV or monitor, and a holder
             designed for most full-size tablets. The NTL14122.2 edition is the only one of the three
-            that describes pairing Bluetooth headphones from the screen.
+            that describes pairing Bluetooth <a href="/best-headphones-for-treadmill-running/" class="text-[#0F62FE] font-medium" data-autolink>headphones</a> from the screen.
           </p>
           <p>
             <strong>What about the current model?</strong> Our
@@ -314,7 +314,7 @@ export default {
             edition repeats:
           </p>
           <ol>
-            <li><strong>Power on.</strong> Plug in the cord and press the power switch on the
+            <li><strong>Power on.</strong> Plug in the cord and press the <a href="/how-to-turn-on-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>power switch</a> on the
             frame, near the cord, into the reset position. If the treadmill has been somewhere cold,
             let it warm to room temperature first; the manual says powering up cold can damage the
             console displays or other electrical parts.</li>
@@ -350,7 +350,7 @@ export default {
             you. Decide your intervals before you start, use the numbered speed buttons to jump
             between two or three set speeds, and use the elapsed-time view as a timer. For hills, do
             the same with the numbered incline buttons, and use decline for the recoveries if you
-            want to practise downhill running. If you would rather a trainer or the machine made
+            want to practise <a href="/what-is-treadmill-decline-good-for/" class="text-[#0F62FE] font-medium" data-autolink>downhill running</a>. If you would rather a trainer or the machine made
             those changes, that is exactly what the subscription sells; our guide on whether
             <a href="/is-ifit-worth-it/" class="text-[#0F62FE] font-medium">iFIT is worth it</a>
             weighs its cost against the alternatives.
@@ -373,7 +373,7 @@ export default {
           </p>
           <p>
             <strong>Chest strap or other monitor.</strong> The console works with "any Bluetooth
-            Smart heart rate monitor", and the manual treats a chest strap as an optional accessory.
+            Smart <a href="/best-heart-rate-monitors-for-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>heart rate monitor</a>", and the manual treats a chest strap as an optional accessory.
             If you use a strap and the grips at the same time, the strap takes priority. Without Pro,
             heart rate is a number on the screen; ActivePulse, which changes speed and incline to
             hold you in a heart-rate zone, is the Pro feature. Console heart-rate figures are a
@@ -530,7 +530,7 @@ export default {
           </p>
           <p>
             <strong>Should you buy a 1750 to use without iFIT?</strong> Usually not, if the screen is
-            the only reason. On their Amazon listings on 1 January 2027, the Commercial 1250
+            the only reason. On their Amazon listings on 1 January 2027, the <a href="/nordictrack-commercial-1250-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Commercial 1250</a>
             ($1,199.99) matches the 1750 on 0–12 mph, the -3% to 12% range, RunFlex cushioning and
             the folding frame. What the 1750 adds is a 16-inch pivoting touchscreen instead of the
             1250's 10-inch tilting one. The pivot exists for off-treadmill classes such as yoga and
@@ -551,7 +551,7 @@ export default {
             years and labour for one year from the date of purchase, for the original buyer only. It
             is void if the treadmill is used without following the manual's instructions and
             warnings, abused or used improperly. Our review, from NordicTrack's page for NTL17125,
-            lists a lifetime motor warranty and one year on the touchscreen, which the page of the
+            lists a <a href="/best-treadmills-with-long-warranty/" class="text-[#0F62FE] font-medium" data-autolink>lifetime motor warranty</a> and one year on the touchscreen, which the page of the
             manual we read did not mention. Terms change between production runs, so the document
             that came with your machine is the one that counts.
           </p>`,

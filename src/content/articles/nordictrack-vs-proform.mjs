@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'NordicTrack vs ProForm',
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-06',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '1.9k',
   h1: ['NordicTrack vs', 'ProForm'],
   standfirst:

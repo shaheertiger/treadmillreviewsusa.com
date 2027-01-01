@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'NordicTrack Treadmills Without iFIT',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-08',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '1.2k',
   h1: ['NordicTrack Treadmills', 'Without iFIT'],
   standfirst:

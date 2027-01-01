@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Walking Pad vs Folding Treadmill',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-13',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   socialProof: '2.1k',
   h1: ['Walking Pad vs', 'Folding Treadmill'],
   standfirst:

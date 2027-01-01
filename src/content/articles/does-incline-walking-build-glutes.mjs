@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Does Incline Walking Build Glutes',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-09',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '2.3k',
   h1: ['Does Incline Walking', 'Build Glutes?'],
   standfirst:

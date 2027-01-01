@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Commercial 1250 vs 1750',
   kicker: 'Comparison',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-10-08',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '2.2k',
   h1: ['NordicTrack Commercial 1250', 'vs Commercial 1750'],
   standfirst:

@@ -40,12 +40,12 @@ export default {
             incline control, for $799.99 on Amazon on 1 January 2027.</strong>
           </p>
           <ul>
-            <li><strong>Best overall:</strong> Horizon T202, $799.99 on Amazon; 12 incline levels, 0.5 to 12 mph, lifetime frame and motor warranty per Horizon.</li>
+            <li><strong>Best overall:</strong> <a href="/horizon-t202-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>Horizon T202</a>, $799.99 on Amazon; 12 incline levels, 0.5 to 12 mph, lifetime frame and motor warranty per Horizon.</li>
             <li><strong>Best for heavy daily incline walking:</strong> Sole F83, $1,699.99; 0 to 15% incline, a 22 by 60-inch deck, a 3.5 HP motor and a 350 lb rating.</li>
-            <li><strong>Best hiking and walking treadmill:</strong> Sunny Health &amp; Fitness Auto Incline/Decline Treadmill, $899.99; -5% decline to 12% incline in 22 levels.</li>
-            <li><strong>Best under $600 from a big brand:</strong> NordicTrack T Series 6.5 S, $598.99; 0 to 10% incline and a folding frame with assisted lowering.</li>
-            <li><strong>Best for small rooms:</strong> Vitalwalk Apollo 11 Pro, $699.98; 15% auto incline, a 60 by 28.4-inch footprint and a flat fold to about 9.5 inches high.</li>
-            <li><strong>Steepest under $400:</strong> LONTEK 20% Auto Incline Treadmill, $399.99; 2% to 20% in 20 levels, a 400 lb rating and a height-adjustable handle.</li>
+            <li><strong>Best hiking and walking treadmill:</strong> Sunny Health &amp; Fitness Auto Incline/<a href="/best-treadmills-with-decline/" class="text-[#0F62FE] font-medium" data-autolink>Decline Treadmill</a>, $899.99; -5% decline to 12% incline in 22 levels.</li>
+            <li><strong>Best under $600 from a big brand:</strong> <a href="/nordictrack-t-series-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>NordicTrack T Series</a> 6.5 S, $598.99; 0 to 10% incline and a folding frame with assisted lowering.</li>
+            <li><strong>Best for small rooms:</strong> <a href="/vitalwalk-walking-pad/" class="text-[#0F62FE] font-medium" data-autolink>Vitalwalk Apollo 11</a> Pro, $699.98; 15% auto incline, a 60 by 28.4-inch footprint and a flat fold to about 9.5 inches high.</li>
+            <li><strong>Steepest under $400:</strong> LONTEK 20% <a href="/best-auto-incline-treadmills/" class="text-[#0F62FE] font-medium" data-autolink>Auto Incline Treadmill</a>, $399.99; 2% to 20% in 20 levels, a 400 lb rating and a height-adjustable handle.</li>
           </ul>
           <p>
             This page answers one question from our main guide to the
@@ -278,7 +278,7 @@ export default {
           </p>
           <p>
             <strong>Weight rating.</strong> The ratings as stated are LONTEK 400 lb, Sole F83 and Vitalwalk 350 lb, Horizon
-            T202 325 lb and Sunny 300 lb. The NordicTrack listing states none. If you walk with a weighted vest or pack,
+            T202 325 lb and Sunny 300 lb. The NordicTrack listing states none. If you walk with a <a href="/best-weighted-vests-for-walking/" class="text-[#0F62FE] font-medium" data-autolink>weighted vest</a> or pack,
             add its weight to yours before you compare.
           </p>
           <p>

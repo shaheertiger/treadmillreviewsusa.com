@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'LifeSpan TX6-GlowUp Under Desk Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-11-05',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   socialProof: '1.4k',
   h1: ['LifeSpan TX6-GlowUp', 'Under Desk Treadmill Review'],
   standfirst:

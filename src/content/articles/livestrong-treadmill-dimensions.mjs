@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'LIVESTRONG Treadmill Dimensions',
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Size Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 1, 2027',
   published: '2026-12-22',
-  modified: '2026-12-28',
+  modified: '2027-01-01',
   socialProof: '1.2k',
   h1: ['LIVESTRONG Treadmill Dimensions:', 'Every Model, Folded and Apart'],
   standfirst:
