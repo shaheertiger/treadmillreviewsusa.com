@@ -5,10 +5,10 @@ export default {
     'The Wellfit TM037 is a real $140-$260 walking pad, not a scam, but its 3.0 HP brushless motor claim is disputed and motor cover is one year. Who it suits.',
   crumbLabel: 'Wellfit TM037',
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-10-08',
-  modified: '2026-12-31',
+  modified: '2027-01-02',
   socialProof: '1.9k',
   h1: ['Wellfit Treadmill Reviews:', 'The TM037 Walking Pad'],
   standfirst:
@@ -82,7 +82,7 @@ export default {
             hours, or in the expectation of long manufacturer support. The rest of this page explains
             why each of those conditions is there.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
-           Amazon brand CIIHI sells 15% and 18% auto-incline treadmills from $199.99, a 450 lb model and a senior walker with front and side rails; our <a href="/ciihi-treadmills/" class="text-[#0F62FE] font-medium">CIIHI treadmill reviews</a> check each listing's specs and warranty. Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price. For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>. For every WELLFIT treadmill and walking pad on Amazon, what WELLFIT's warranty and return terms really say, and whether the brand is worth buying, see our <a href="/wellfit-treadmills/" class="text-[#0F62FE] font-medium">WELLFIT treadmill reviews</a>.</p>`,
+           Amazon brand CIIHI sells 15% and 18% auto-incline treadmills from $199.99, a 450 lb model and a senior walker with front and side rails; our <a href="/ciihi-treadmills/" class="text-[#0F62FE] font-medium">CIIHI treadmill reviews</a> check each listing's specs and warranty. Famistar's own store listed its treadmills at $268.99 to $799.99 and its walking pad at $165.99 on 23 December 2026; our <a href="/how-much-does-a-famistar-treadmill-cost/" class="text-[#0F62FE] font-medium">Famistar treadmill price guide</a> lists every model, the shipping terms and the Amazon alternatives at each price. For the exact bolt, turn size and test speed each brand's manual gives, see our guide to <a href="/how-to-adjust-a-walking-pad-belt/" class="text-[#0F62FE] font-medium">how to adjust a walking pad belt</a>. For every WELLFIT treadmill and walking pad on Amazon, what WELLFIT's warranty and return terms really say, and whether the brand is worth buying, see our <a href="/wellfit-treadmills/" class="text-[#0F62FE] font-medium">WELLFIT treadmill reviews</a>. If you are choosing between two near-identical budget pads, our <a href="/cardirun-vs-wellfit-walking-pad/" class="text-[#0F62FE] font-medium">Cardirun vs Wellfit walking pad</a> comparison lines up both brands' 10% and 12% pads on price, incline, capacity and the warranty each listing actually states.</p>`,
     },
     {
       id: 'is-wellfit-legit',

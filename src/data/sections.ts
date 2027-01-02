@@ -423,6 +423,13 @@ export const SECTIONS: Section[] = [
             url: '/best-treadmills-for-seniors/',
           },
           {
+            title: 'Best Treadmill for Seniors Under $500 (2027): 7 Picks From $300',
+            description:
+              'The best treadmill for seniors under $500 is the Exerpeutic Senior Fitness at $349: full-length rails, a 0.3 mph start and 400 lb capacity. Seven from $300.',
+            badge: 'Roundup',
+            url: '/best-treadmills-for-seniors-under-500/',
+          },
+          {
             title: 'Best Folding Treadmills for Seniors (2026): 6 Easy-Fold Picks',
             description:
               'The Redliro Treadmill for Seniors folds on a gas spring, starts at 0.3 mph and cost $339.97 on 30 Dec 2026. Six folding treadmills compared by lift and size.',
@@ -3345,6 +3352,20 @@ export const SECTIONS: Section[] = [
         name: 'Format decisions',
         pages: [
           {
+            title: 'Cardirun vs Wellfit Walking Pad (2027): 7 Pads, Prices, Warranty',
+            description:
+              'Cardirun vs Wellfit: the 10% pads cost $139.98 and $142.99, the 12% auto pads $299.98 and $299.99 on Amazon (2 Jan 2027). Warranty terms are the real gap.',
+            badge: 'Comparison',
+            url: '/cardirun-vs-wellfit-walking-pad/',
+          },
+          {
+            title: 'Yesoul T5 Plus vs T5 Max (2027): Same Treadmill, $200 Screen',
+            description:
+              'Yesoul T5 Plus vs T5 Max: the same 30% incline, 20 x 60 in. deck and motor. The Max adds a touchscreen, built-in apps and a camera for $200 more.',
+            badge: 'Comparison',
+            url: '/yesoul-t5-plus-vs-t5-max/',
+          },
+          {
             title: 'Stryd vs Garmin Foot Pod (2027): HRM 600, RD Pod and COROS POD 2',
             description:
               'Stryd vs Garmin foot pod: Garmin\'s pod is gone, so it is Stryd 5.0 ($199 to $299) vs the HRM 600 ($130, Amazon). Only Stryd adds power and fits 7 watch brands.',
@@ -3647,6 +3668,13 @@ export const SECTIONS: Section[] = [
       {
         name: 'Start here',
         pages: [
+          {
+            title: 'Does WalkingPad Have an Incline Option? Yes, but Only 3 Models',
+            description:
+              'Only 3 WalkingPads incline: the G5i (18% powered, $1,699), the Massage Step (5% manual, $229) and the W1 Plus. None on Amazon on 2 Jan 2027.',
+            badge: 'Guide',
+            url: '/does-walkingpad-have-incline/',
+          },
           {
             title: 'NordicTrack Commercial 1750 Without iFIT: What the Screen Shows',
             description:
@@ -4545,6 +4573,20 @@ export const SECTIONS: Section[] = [
               'Resetting the console, iFIT screens that freeze, belt and incline faults, and what to have ready for support.',
             badge: 'ProForm',
             url: '/proform-treadmill-troubleshooting/',
+          },
+          {
+            title: 'How to Update Pro-Form Treadmill Firmware: 4 Console Types',
+            description:
+              'Update a ProForm touchscreen from Settings > Maintenance > Update on Wi-Fi; Bluetooth models update in the iFIT app in 15-20 minutes. Never unplug mid-update.',
+            badge: 'Fix',
+            url: '/how-to-update-proform-treadmill/',
+          },
+          {
+            title: 'ProForm Sport 1200 Treadmill Troubleshooting: 5 Manual Fixes',
+            description:
+              'ProForm Sport 1200 troubleshooting from its PFTL59506.0 manual: reset the breaker after 5 minutes, set a 3 to 4 inch belt lift and recalibrate the incline.',
+            badge: 'Fix',
+            url: '/proform-sport-1200-treadmill/',
           },
           {
             title: 'ProForm 735CS Troubleshooting: Manual Fixes, Specs and Parts',

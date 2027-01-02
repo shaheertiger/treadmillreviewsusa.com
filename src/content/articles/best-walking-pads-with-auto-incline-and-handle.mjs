@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Walking Pads With Auto Incline and Handle',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-20',
-  modified: '2026-12-28',
+  modified: '2027-01-02',
   socialProof: '1.1k',
   h1: ['Best Walking Pads With', 'Auto Incline and Handle'],
   standfirst:
@@ -89,7 +89,7 @@ export default {
             because it states a 2-year warranty and the WELLFIT listing states none. Our
             <a href="/cardirun-walking-pad/" class="text-[#0F62FE] font-medium">Cardirun walking pad review</a>
             covers its cheaper manual-incline models.
-          </p>`,
+           Only three WalkingPads tilt at all (the G5i, the Massage Step and the W1 Plus), and our guide to <a href="/does-walkingpad-have-incline/" class="text-[#0F62FE] font-medium">whether WalkingPad has an incline option</a> checks every model, manual or powered, with 2 Jan 2027 prices.</p>`,
     },
     {
       id: 'picks',

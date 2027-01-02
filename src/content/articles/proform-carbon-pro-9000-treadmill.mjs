@@ -5,10 +5,10 @@ export default {
     'The ProForm Carbon Pro 9000 treadmill (PFTL16925): 16 in. screen, 3.6 CHP, 20 x 60 in. belt, 0-12% incline, 350 lb. How it differs from the older 22 in. Pro 9000, and who should buy it.',
   crumbLabel: 'ProForm Carbon Pro 9000',
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-10-14',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   socialProof: '1.2k',
   h1: ['ProForm Carbon Pro 9000', 'Treadmill Review'],
   standfirst:
@@ -85,7 +85,7 @@ export default {
             For the whole current ProForm range ranked, see our
             <a href="/best-proform-treadmills/" class="text-[#0F62FE] font-medium">best ProForm treadmills</a>
             roundup.
-           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean. Own the Sears-era 735 CS? Our <a href="/proform-735-cs-treadmill/" class="text-[#0F62FE] font-medium">ProForm 735CS troubleshooting</a> guide gives that manual's 3 to 4 inch belt lift, two-bolt tracking turns and key-pull incline recalibration.</p>`,
+           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean. Own the Sears-era 735 CS? Our <a href="/proform-735-cs-treadmill/" class="text-[#0F62FE] font-medium">ProForm 735CS troubleshooting</a> guide gives that manual's 3 to 4 inch belt lift, two-bolt tracking turns and key-pull incline recalibration. Touchscreen ProForms update from the Maintenance menu in Settings, and our guide on <a href="/how-to-update-proform-treadmill/" class="text-[#0F62FE] font-medium">how to update a ProForm treadmill</a> gives the exact path for each console type and what to do if an update stalls.</p>`,
     },
     {
       id: 'which-9000',

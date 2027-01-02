@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'LifeSmart TM4500 Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-07',
-  modified: '2026-12-20',
+  modified: '2027-01-02',
   socialProof: '1.2k',
   h1: ['LifeSmart TM4500', 'PowerTouch Treadmill Review'],
   standfirst:
@@ -124,7 +124,7 @@ export default {
             brushless motor and PowerTouch fold. On 7 December 2026 our connection to LifeSmart&rsquo;s site failed, so we
             have no newer reading of that page; nothing we found since contradicts it.
            Our <a href="/lifesmart-tm5000-vs-tm6500/" class="text-[#0F62FE] font-medium">LifeSmart TM5000 vs TM6500</a> comparison sets the two side by side, row by row.
-           For every spec side by side, plus who each one suits, see our full <a href="/lifesmart-tm6500-vs-yesoul-t5-plus/" class="text-[#0F62FE] font-medium">LifeSmart TM6500 vs Yesoul T5 Plus comparison</a>.</p>
+           For every spec side by side, plus who each one suits, see our full <a href="/lifesmart-tm6500-vs-yesoul-t5-plus/" class="text-[#0F62FE] font-medium">LifeSmart TM6500 vs Yesoul T5 Plus comparison</a>. If you are choosing between the two cheaper T5 models, our <a href="/yesoul-t5-plus-vs-t5-max/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs T5 Max comparison</a> shows that the extra $200 buys a touchscreen with built-in apps and a camera, not a stronger treadmill.</p>
           <p>
             Three things can make the TM4500 look current when it is not:
           </p>

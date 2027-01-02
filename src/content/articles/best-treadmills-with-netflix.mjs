@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmills With Netflix',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-11-24',
-  modified: '2026-12-21',
+  modified: '2027-01-02',
   socialProof: '1.1k',
   h1: ['Best Treadmills With Netflix', 'Which Screens Actually Stream'],
   standfirst:
@@ -82,7 +82,7 @@ export default {
             We do not print Amazon <a href="/how-to-read-treadmill-reviews/" class="text-[#0F62FE] font-medium" data-autolink>star ratings</a> or review counts. They change daily, and several of
             these listings pool reviews across older versions of the machine whose consoles ran
             different software, so a figure printed here would not describe the screen you receive.
-           If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus.</p>`,
+           If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus. If you are choosing between the two cheaper T5 models, our <a href="/yesoul-t5-plus-vs-t5-max/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs T5 Max comparison</a> shows that the extra $200 buys a touchscreen with built-in apps and a camera, not a stronger treadmill.</p>`,
     },
     {
       id: 'picks',

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'ProForm 735 CS Treadmill',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-30',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   socialProof: '1.0k',
   h1: ['ProForm 735CS Troubleshooting:', 'Power, Belt, Incline and Display Fixes From the 735 CS Manual'],
   standfirst:
@@ -79,7 +79,7 @@ export default {
             and serial numbers are on a decal attached to the frame, and asks you to have both ready, together
             with the part&rsquo;s key number and description, when you call about parts. Write them down before you
             start: everything below assumes you know which manual matches your treadmill.
-          </p>
+           For the 2007-era Sport 1200 (model PFTL59506.0), our <a href="/proform-sport-1200-treadmill/" class="text-[#0F62FE] font-medium">ProForm Sport 1200 treadmill troubleshooting</a> guide walks through its manual's belt, incline and reed switch fixes. Touchscreen ProForms update from the Maintenance menu in Settings, and our guide on <a href="/how-to-update-proform-treadmill/" class="text-[#0F62FE] font-medium">how to update a ProForm treadmill</a> gives the exact path for each console type and what to do if an update stalls.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

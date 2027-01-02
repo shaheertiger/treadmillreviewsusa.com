@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'AKLUER Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 29, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-11-21',
-  modified: '2026-12-29',
+  modified: '2027-01-02',
   h1: ['AKLUER Treadmill Reviews:', 'Models and What to Check'],
   standfirst:
     'AKLUER is a real brand selling budget walking pads on Amazon, not a scam, and its pads are a reasonable buy for slow desk walking. Every current model is rated for 330 lb, most stop at 4 mph, the motor is given only as "2.5 HP", and the one-year warranty has to be activated on AKLUER’s own site. This guide lists each model on Amazon, who sells it, and what to check before you order.',
@@ -239,7 +239,7 @@ export default {
             written warranty and return policy, a US support email and phone line, and replacement parts and remotes for
             its own models. Amazon's product data lists AKLUER as both the brand and the manufacturer on every listing on
             this page. That is more than many walking pad names on Amazon can show.
-           Only four Amazon walking pads say they have a cooling fan, and every one cools the motor rather than you; our guide to the <a href="/best-walking-pads-with-cooling-fan/" class="text-[#0F62FE] font-medium">best walking pad with cooling fan</a> names them and explains how to add a fan that does cool you.</p>
+           Only four Amazon walking pads say they have a cooling fan, and every one cools the motor rather than you; our guide to the <a href="/best-walking-pads-with-cooling-fan/" class="text-[#0F62FE] font-medium">best walking pad with cooling fan</a> names them and explains how to add a fan that does cool you. If you are choosing between two near-identical budget pads, our <a href="/cardirun-vs-wellfit-walking-pad/" class="text-[#0F62FE] font-medium">Cardirun vs Wellfit walking pad</a> comparison lines up both brands' 10% and 12% pads on price, incline, capacity and the warranty each listing actually states.</p>
           <p>
             What AKLUER does not publish is who it is. Its About page says only that "since 2022, we have been
             researching and developing fitness equipment for the home office", and that its products are sold across the

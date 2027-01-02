@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Incline Trainers',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-11-06',
-  modified: '2026-12-31',
+  modified: '2027-01-02',
   socialProof: '1.8k',
   h1: ['The Best', 'Incline Trainers'],
   standfirst:
@@ -71,7 +71,7 @@ export default {
             X-series. The X16 and X24 reach 40% with a -6% decline, but we could not find either sold
             on Amazon US when we checked. We cover where they fit, and what they cost direct, in
             <a href="#nordictrack-x-series" class="text-[#0F62FE] font-medium">the X-series section below</a>.
-           If your budget stops at $1,000, our guide to the <a href="/best-treadmills-with-decline-under-1000/" class="text-[#0F62FE] font-medium">best treadmills with decline under $1000</a> names five machines from -1% to -5%, led by the NordicTrack Commercial LE at $999.99. For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile. If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word.</p>`,
+           If your budget stops at $1,000, our guide to the <a href="/best-treadmills-with-decline-under-1000/" class="text-[#0F62FE] font-medium">best treadmills with decline under $1000</a> names five machines from -1% to -5%, led by the NordicTrack Commercial LE at $999.99. For full-size machines that climb to exactly 15%, our guide to the <a href="/best-treadmills-with-15-percent-incline/" class="text-[#0F62FE] font-medium">best treadmills with 15% incline</a> compares seven from $299.99 to $2,799.99, with what 15% means in degrees and feet climbed per mile. If you need a machine your maker will warrant in an office, apartment or gym fitness room, our guide to the <a href="/best-commercial-incline-treadmills/" class="text-[#0F62FE] font-medium">best commercial incline treadmills</a> separates real commercial and light-commercial warranties from listings that only use the word. If you are choosing between the two cheaper T5 models, our <a href="/yesoul-t5-plus-vs-t5-max/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs T5 Max comparison</a> shows that the extra $200 buys a touchscreen with built-in apps and a camera, not a stronger treadmill.</p>`,
     },
     {
       id: 'picks',

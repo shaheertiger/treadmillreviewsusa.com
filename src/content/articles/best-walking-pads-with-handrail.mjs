@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Walking Pads With Handrail',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-10-13',
-  modified: '2026-12-28',
+  modified: '2027-01-02',
   socialProof: '1.9k',
   h1: ['Best Walking Pads', 'With Handrail'],
   standfirst:
@@ -73,7 +73,7 @@ export default {
             not sell.
            Cardirun sells a cheaper twin of these two-in-one pads from $139.99; our <a href="/cardirun-walking-pad/">Cardirun walking pad</a> review checks all four of its models and which listing states a warranty.
            Our <a href="/trisomy-walking-pad/">Trisomy walking pad review</a> checks all eight Trisomy pads on Amazon, from the $95.99 12% model to the $195.99 15% auto-incline pad with a handle bar.
-           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down. Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model. If you want the simplest console and no app at all, our guide to the <a href="/best-treadmills-for-seniors-without-subscription/" class="text-[#0F62FE] font-medium">best treadmill for seniors without subscription</a> compares six machines by start speed, step-up height, rails and warranty. If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets.</p>`,
+           Only a few pads pair a motorized incline with a fold-up bar; our <a href="/best-walking-pads-with-auto-incline-and-handle/" class="text-[#0F62FE] font-medium">best walking pads with auto incline and handle</a> compares six, with the top speed each allows with the handle up and down. Amazon brand FLIMDER sells walking pads from $129.99 and a handrail "Senior Treadmill" from $319.99; our <a href="/flimder-treadmills/" class="text-[#0F62FE] font-medium">FLIMDER treadmill reviews</a> check which listing is which model. If you want the simplest console and no app at all, our guide to the <a href="/best-treadmills-for-seniors-without-subscription/" class="text-[#0F62FE] font-medium">best treadmill for seniors without subscription</a> compares six machines by start speed, step-up height, rails and warranty. If the machine is an under-desk pad rather than a full treadmill, our guide to the <a href="/walking-pad-extension-cord/" class="text-[#0F62FE] font-medium">walking pad extension cord</a> question sets out what five makers' manuals say about cords, power strips and GFCI outlets. If your budget stops at $500, our guide to the <a href="/best-treadmills-for-seniors-under-500/" class="text-[#0F62FE] font-medium">best treadmills for seniors under $500</a> compares seven full-rail machines from $299.99, led by the $349 Exerpeutic Senior Fitness with a 0.3 mph start and a 400 lb rating.</p>`,
     },
     {
       id: 'how-we-chose',

@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'ProForm Treadmill Speeds Up on Its Own',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-18',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   h1: ['ProForm Treadmill Speeds Up on Its Own?', 'What Your Console Is Doing, and When It Is a Fault'],
   standfirst:
     'Most ProForm treadmills that change speed by themselves are running something designed to do exactly that: an iFIT class, Smart Adjust, a one-minute programme segment, an older HeartRateControl workout or an iFIT app on a phone. Which one depends on the console you own. If the belt speeds up in plain manual mode, pull the key, unplug it and treat it as a fault.',
@@ -102,7 +102,7 @@ export default {
             &ldquo;causing the walking belt to slow to a stop.&rdquo; That only works if the clip is on you. The
             PFTL79925.1 manual tells you to slide the clip onto your waistband before inserting the key, and then
             to test it by carefully taking a few steps backward; if the key does not come out, move the clip.
-           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean. Own the Sears-era 735 CS? Our <a href="/proform-735-cs-treadmill/" class="text-[#0F62FE] font-medium">ProForm 735CS troubleshooting</a> guide gives that manual's 3 to 4 inch belt lift, two-bolt tracking turns and key-pull incline recalibration.</p>
+           Seeing a letter or code on the console? Our guide to <a href="/proform-treadmill-error-codes/" class="text-[#0F62FE] font-medium">ProForm treadmill error codes</a> shows that ProForm manuals print no numbered codes, and what d, E, CAL and DON actually mean. Own the Sears-era 735 CS? Our <a href="/proform-735-cs-treadmill/" class="text-[#0F62FE] font-medium">ProForm 735CS troubleshooting</a> guide gives that manual's 3 to 4 inch belt lift, two-bolt tracking turns and key-pull incline recalibration. For the 2007-era Sport 1200 (model PFTL59506.0), our <a href="/proform-sport-1200-treadmill/" class="text-[#0F62FE] font-medium">ProForm Sport 1200 treadmill troubleshooting</a> guide walks through its manual's belt, incline and reed switch fixes. Touchscreen ProForms update from the Maintenance menu in Settings, and our guide on <a href="/how-to-update-proform-treadmill/" class="text-[#0F62FE] font-medium">how to update a ProForm treadmill</a> gives the exact path for each console type and what to do if an update stalls.</p>
           <ol>
             <li><strong>Grab the handrails and step onto the foot rails</strong> on either side of the belt. Do
             not try to keep pace with a belt that is accelerating.</li>

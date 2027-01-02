@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Best Treadmills With Decline',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'December 2026',
-  updatedLong: 'December 29, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-10-13',
-  modified: '2026-12-29',
+  modified: '2027-01-02',
   socialProof: '1.6k',
   h1: ['Best Treadmills With Decline', 'Machines That Really Go Downhill'],
   standfirst:
@@ -198,7 +198,7 @@ export default {
             We have not tested these treadmills. The list is built from manufacturers' published
             specifications and warranty terms, retailer listings and independent review coverage,
             all checked on 13 October 2026.
-           Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%. If you also want downhill work, our <a href="/yesoul-t5-ultra-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Ultra treadmill</a> review covers the only T5 with a −3% decline and a built-in fan, $200 more than the T5 Max. Yesoul's own store lists every model from $449.99 to $1,799.99, and our guide to <a href="/how-much-does-a-yesoul-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Yesoul treadmill costs</a> prices each one with the chest strap, delivery and return fees. If your budget stops at $1,000, our guide to the <a href="/best-treadmills-with-decline-under-1000/" class="text-[#0F62FE] font-medium">best treadmills with decline under $1000</a> names five machines from -1% to -5%, led by the NordicTrack Commercial LE at $999.99.</p>
+           Only three walking pads we could confirm go downhill, all to -4%; our guide to the <a href="/best-walking-pads-with-decline/" class="text-[#0F62FE] font-medium">best walking pads with decline</a> compares them with four folding treadmills that offer powered decline from -1% to -5%. If you also want downhill work, our <a href="/yesoul-t5-ultra-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Ultra treadmill</a> review covers the only T5 with a −3% decline and a built-in fan, $200 more than the T5 Max. Yesoul's own store lists every model from $449.99 to $1,799.99, and our guide to <a href="/how-much-does-a-yesoul-treadmill-cost/" class="text-[#0F62FE] font-medium">how much a Yesoul treadmill costs</a> prices each one with the chest strap, delivery and return fees. If your budget stops at $1,000, our guide to the <a href="/best-treadmills-with-decline-under-1000/" class="text-[#0F62FE] font-medium">best treadmills with decline under $1000</a> names five machines from -1% to -5%, led by the NordicTrack Commercial LE at $999.99. If you are choosing between the two cheaper T5 models, our <a href="/yesoul-t5-plus-vs-t5-max/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs T5 Max comparison</a> shows that the extra $200 buys a touchscreen with built-in apps and a camera, not a stronger treadmill.</p>
           <p>
             The first filter was strict: a machine qualified only if its manufacturer's own product
             or specification page lists a negative grade. Reviews and retailer pages sometimes

@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'ProForm Black Friday Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-11-23',
-  modified: '2026-11-30',
+  modified: '2027-01-02',
   socialProof: '1.2k',
   h1: ['ProForm Treadmill', 'Black Friday Deals 2026'],
   standfirst:
@@ -76,7 +76,7 @@ export default {
             guide, and again on 23 November, four days before Black Friday. The October column is the price on
             ProForm’s own US site, or another named retailer, from our earlier checks; a dash means we had no earlier
             dated price.
-          </p>
+           Touchscreen ProForms update from the Maintenance menu in Settings, and our guide on <a href="/how-to-update-proform-treadmill/" class="text-[#0F62FE] font-medium">how to update a ProForm treadmill</a> gives the exact path for each console type and what to do if an update stalls.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
             <thead>
               <tr>

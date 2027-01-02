@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'January 2027',
-  updatedLong: 'January 1, 2027',
+  updatedLong: 'January 2, 2027',
   published: '2027-01-01',
-  modified: '2027-01-01',
+  modified: '2027-01-02',
   socialProof: '1.0k',
   h1: ['Do Walking Pads Need Electricity?', 'Motors, Plugs and Manual Options'],
   standfirst:
@@ -74,7 +74,7 @@ export default {
             speed you set. You walk to keep up with it. That is the whole difference between a
             motorized machine and a manual one: on a walking pad the motor sets the pace and you
             follow it; on a manual treadmill your stride pushes the belt and the belt follows you.
-          </p>
+           Only three WalkingPads tilt at all (the G5i, the Massage Step and the W1 Plus), and our guide to <a href="/does-walkingpad-have-incline/" class="text-[#0F62FE] font-medium">whether WalkingPad has an incline option</a> checks every model, manual or powered, with 2 Jan 2027 prices.</p>
           <p>
             Sunny Health &amp; Fitness's manual for its TreadPad 100 Smart Walking Treadmill
             (SF-T724064), which we read on 1 January 2027, makes the point in its parts list and its

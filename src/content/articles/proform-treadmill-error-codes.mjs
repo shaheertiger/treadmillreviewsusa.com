@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'ProForm Treadmill Error Codes',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-29',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   h1: ['ProForm Treadmill Error Codes:', 'What the Manuals Print, and What They Do Not'],
   standfirst:
     'ProForm does not publish an error code list in the owner&rsquo;s manuals we could open. Fifteen of them, from 2000s Sears-era models to the 2022 Trainer 8.7, sort their troubleshooting by symptom. What the consoles do show are letters and words that look like codes but are settings: a &ldquo;d&rdquo; or &ldquo;DON&rdquo; for demo mode, &ldquo;E&rdquo; or &ldquo;M&rdquo; for miles or kilometres, &ldquo;CAL&rdquo; for incline calibration. Here is every one we found, model by model, and what to do when your display shows HELLO, a code, or nothing at all.',
@@ -91,7 +91,7 @@ export default {
             meaning and fix columns follow the manual&rsquo;s own instructions, shortened but with nothing added. The
             page number is the manual page as ManualsLib numbers it, so you can check it yourself. None of these is a
             fault code in the sense of a numbered error; that is the honest result of the search.
-           Own the Sears-era 735 CS? Our <a href="/proform-735-cs-treadmill/" class="text-[#0F62FE] font-medium">ProForm 735CS troubleshooting</a> guide gives that manual's 3 to 4 inch belt lift, two-bolt tracking turns and key-pull incline recalibration.</p>
+           Own the Sears-era 735 CS? Our <a href="/proform-735-cs-treadmill/" class="text-[#0F62FE] font-medium">ProForm 735CS troubleshooting</a> guide gives that manual's 3 to 4 inch belt lift, two-bolt tracking turns and key-pull incline recalibration. For the 2007-era Sport 1200 (model PFTL59506.0), our <a href="/proform-sport-1200-treadmill/" class="text-[#0F62FE] font-medium">ProForm Sport 1200 treadmill troubleshooting</a> guide walks through its manual's belt, incline and reed switch fixes. Touchscreen ProForms update from the Maintenance menu in Settings, and our guide on <a href="/how-to-update-proform-treadmill/" class="text-[#0F62FE] font-medium">how to update a ProForm treadmill</a> gives the exact path for each console type and what to do if an update stalls.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
             <thead>
               <tr>

@@ -1,15 +1,15 @@
 export default {
   slug: 'best-low-profile-treadmills',
-  title: 'Best Low Profile Treadmills (2026): Slimline and Fold-Flat',
+  title: 'Best Low Profile Treadmills (2027): Slimline and Fold-Flat',
   description:
     'The Echelon Stride-6s is the best low profile treadmill: a 60-inch deck that folds flat, a 7-inch step-up and about 182 lb. Five picks by height or weight.',
   crumbLabel: 'Best Low Profile Treadmills',
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-10-14',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   socialProof: '2.1k',
   h1: ['Best Low Profile Treadmills', 'Slimline, Fold-Flat and Lightweight'],
   standfirst:
@@ -55,7 +55,7 @@ export default {
       name: "Sunny Health & Fitness Low Deck Treadmill with Extended Safety Handrails",
       category: "Low-Deck Treadmill With Full Handrails",
       badge: "Easiest to Step On",
-      priceRange: "About $680 (Amazon, 6 Nov 2026)",
+      priceRange: "About $720 (Amazon, 2 Jan 2027)",
       amazonUrl: 'https://www.amazon.com/dp/B0BV5FMX74?tag=sktiger-20',
       specs: "4 in. floor-to-deck height (listing and Sunny) · 47.2 x 18.9 in. running surface (Sunny) · up to 8.5 mph · 245 lb capacity (Sunny)",
       pros: [
@@ -66,20 +66,20 @@ export default {
       ],
       cons: [
         "A 245 lb limit, lower than the SF-T7718’s",
-        "About $680, the most expensive pick here",
+        "About $720 on Amazon on 2 January 2027, the most expensive pick here on Amazon after the Echelon",
         "The listing does not say whether or how it folds",
       ],
       bottomLine:
         "The low profile treadmill to choose if an easy, steady step onto the deck matters most: a 4-inch step-up with rails to hold, and enough speed for a jog.",
       description:
-        "This Sunny treadmill is built around easy access, which is what low profile means to many buyers. The Amazon listing describes a floor-to-deck height of only 4 inches, extended safety railings, a safety clip, a non-slip deck 18.9 inches wide, speeds up to 8.5 mph, a shock absorption system, pulse sensors, a console with large buttons and Bluetooth to the SunnyFit app. Sunny's own store lists a matching running treadmill with handrails (SF-T722062) with the same 4-inch deck height and 8.5 mph top speed, a 47.2 by 18.9-inch running surface, a 2.5 HP peak motor, a 245 lb maximum user weight and a 115.5 lb product weight. The long side rails are the reason to choose it over the SF-T7718: they give support all the way along the deck, which helps older users, anyone recovering from injury and anyone nervous about stepping on and off a moving belt. The cost is about 1.2 inches more step-up height than the SF-T7718, a lower weight limit and a higher price. Amazon showed it at $679.96 on 6 November 2026. It takes the slot the Life Fitness F3 held on this page; the F3, which Life Fitness lists with a 6-inch step-up, is sold through Life Fitness and dealers rather than on Amazon, and this Sunny's 4-inch deck is lower still, though on a much lighter, shorter-decked machine.",
+        "This Sunny treadmill is built around easy access, which is what low profile means to many buyers. The Amazon listing describes a floor-to-deck height of only 4 inches, extended safety railings, a safety clip, a non-slip deck 18.9 inches wide, speeds up to 8.5 mph, a shock absorption system, pulse sensors, a console with large buttons and Bluetooth to the SunnyFit app. Sunny's own store lists a matching running treadmill with handrails (SF-T722062) with the same 4-inch deck height and 8.5 mph top speed, a 47.2 by 18.9-inch running surface, a 2.5 HP peak motor, a 245 lb maximum user weight and a 115.5 lb product weight. The long side rails are the reason to choose it over the SF-T7718: they give support all the way along the deck, which helps older users, anyone recovering from injury and anyone nervous about stepping on and off a moving belt. The cost is about 1.2 inches more step-up height than the SF-T7718, a lower weight limit and a higher price. Amazon showed it at $679.96 on 6 November 2026 and $719.96 on 2 January 2027, when Sunny's own store still gave the 4-inch deck to floor height. It takes the slot the Life Fitness F3 held on this page; the F3, which Life Fitness lists with a 6-inch step-up, is sold through Life Fitness and dealers rather than on Amazon, and this Sunny's 4-inch deck is lower still, though on a much lighter, shorter-decked machine.",
     },
     {
       id: "sunny-treadpad-auto-incline",
       name: "Sunny Health & Fitness Treadpad Treadmill 7% Auto Incline",
       category: "Best low-profile walking pad with powered incline",
       badge: "Best Walking Pad",
-      priceRange: "About $487 (Amazon, 6 Nov 2026)",
+      priceRange: "About $439 (Amazon, 2 Jan 2027)",
       specs: "45.7 x 16 in. running surface · 0.5–3.7 mph handlebar down, to 6 mph handlebar up · 7% auto incline · 265 lb capacity (Sunny)",
       pros: [
         "A powered incline to 7% in six preset steps, changed at the press of a button",
@@ -88,12 +88,12 @@ export default {
         "A US-based brand with its own support and the SunnyFit app",
       ],
       cons: [
-        "About $487, well above most walking pads",
+        "About $439 on 2 January 2027, well above most walking pads",
         "Running mode stops at 6 mph, and the belt is only 16 inches wide",
         "At 79.4 lb by Sunny’s figure, heavier to move than most pads",
       ],
       bottomLine: "For walkers who want a powered incline on a deck that stays about 4 inches off the floor, with a handlebar for a short jog.",
-      description: "Sunny’s Treadpad with 7% auto incline is the lowest machine we could check on Amazon that still gives you powered incline. Sunny’s own store gives a deck that sits 4.1 inches off the floor flat and 5.7 inches at full incline, a 265 lb maximum user weight, a 79.4 lb product weight and a 2.0 HP peak motor, and the Amazon listing agrees on a 45.7 by 16-inch running surface, a walking mode of 0.5 to 3.7 mph with the handlebar folded, a running mode to 6 mph with it raised and a powered incline with six preset levels up to 7%, plus a remote and the SunnyFit app. That makes it lower than the UREVO SpaceWalk 3S’s 6.5 inches, which we could not find on Amazon US, though the 3S climbs further, to 9%. The handlebar folds for desk walking and raises for a short jog. The trade-offs are the price and the weight: at nearly 80 lb it is a two-handed job to move. Amazon showed it at $487.26 on 6 November 2026, and Sunny’s warranty on its own store is three years on the frame and 180 days on other parts.",
+      description: "Sunny’s Treadpad with 7% auto incline is the lowest machine we could check on Amazon that still gives you powered incline. Sunny’s own store gives a deck that sits 4.1 inches off the floor flat and 5.7 inches at full incline, a 265 lb maximum user weight, a 79.4 lb product weight and a 2.0 HP peak motor, and the Amazon listing agrees on a 45.7 by 16-inch running surface, a walking mode of 0.5 to 3.7 mph with the handlebar folded, a running mode to 6 mph with it raised and a powered incline with six preset levels up to 7%, plus a remote and the SunnyFit app. That makes it lower than the UREVO SpaceWalk 3S’s 6.5 inches, which we could not find on Amazon US, though the 3S climbs further, to 9%. The handlebar folds for desk walking and raises for a short jog. The trade-offs are the price and the weight: at nearly 80 lb it is a two-handed job to move. Amazon showed it at $487.26 on 6 November 2026 and $438.53 on 2 January 2027, and Sunny’s warranty on its own store is three years on the frame and 180 days on other parts.",
     },
     {
       id: "ancheer-walking-pad-handle-bar",
@@ -209,7 +209,8 @@ export default {
       html: `          <p>
             We have not tested these treadmills. The list is built from manufacturers' published
             specifications and warranty terms, retailer listings and independent coverage, all checked
-            on 14 October 2026.
+            on 14 October 2026. On 2 January 2027 we re-read the makers' specification pages and the
+            Amazon listings for the step-up height table and updated prices where they had changed.
           </p>
           <p>
             Each machine had to be low by a measure we could document: a step-up height, a folded or
@@ -272,6 +273,46 @@ export default {
           </p>`,
     },
     {
+      id: 'low-ceilings',
+      heading: 'Low Profile for Low Ceilings: Step-Up Height, Not Overall Height',
+      navLabel: 'Low ceilings',
+      html: `          <p>
+            People shopping for a treadmill for a basement or an attic room often search for a "low
+            profile" machine and then compare the wrong number. The overall height on a listing is
+            usually the height of the console or handrail, and it barely matters in a low room: the
+            console on the Echelon Stride-6s, for example, stands 57 inches high in use by Echelon's
+            figure, well below anyone's head. What decides whether you hit the ceiling is how high the
+            deck lifts you, plus how far your head rises with each stride.
+          </p>
+          <p>
+            That makes the sum simple. Take your height, add the step-up height of the deck, and then
+            leave room for the bounce in your stride, which is larger when you jog than when you walk.
+            A 6-foot (72-inch) walker on a deck with Horizon's 8 5/8-inch step-up starts at about 80.6
+            inches before any bounce; the same person on the 3G Cardio Pro Runner X, which 3G Cardio
+            lists at 6.5 inches, starts at 78.5 inches; on Sunny's 4-inch low-deck treadmill, 76
+            inches. In a 7-foot (84-inch) basement, that difference is most of your spare headroom.
+          </p>
+          <p>
+            <strong>Incline raises the deck.</strong> This is the part that catches people out. The
+            front of the deck climbs as the grade increases, so a machine that fits at 0% may not at
+            full incline. The makers who publish both figures show how large the change is: 3G Cardio
+            gives the Pro Runner X as 6.5 inches flat and 10 inches at full incline, and its Elite Runner X
+            as 7.5 inches flat and 14 inches at full incline; Sunny gives its 2-in-1 auto-incline
+            Treadpad as 4.1 inches at minimum and 5.7 inches at maximum. If the ceiling is tight, plan
+            around the full-incline figure, or decide in advance that you will walk flat.
+          </p>
+          <p>
+            <strong>Overall height still matters for storage.</strong> The folded or stored height is
+            the number to check if the machine has to slide under a bed or sofa, and an upright folder
+            such as the Horizon 7.0 AT stands 68 inches tall folded by Horizon's figure, so a low
+            sloping ceiling can block the fold even when the deck fits. Our guide to the
+            <a href="/best-treadmills-for-low-ceilings/" class="text-[#0F62FE] font-medium">best treadmills for low ceilings</a>
+            works through headroom by ceiling height, and our
+            <a href="/walking-pad-dimensions/" class="text-[#0F62FE] font-medium">walking pad dimensions</a>
+            page sets out the stored sizes of slim pads.
+          </p>`,
+    },
+    {
       id: 'step-up',
       heading: 'Why Step-Up Height Matters, and How to Measure It',
       html: `          <p>
@@ -292,10 +333,149 @@ export default {
             The catch is that manufacturers do not measure it the same way. Some quote the height to
             the belt surface, some to the top of the side rails, and older figures persist after a
             redesign. That is why the Horizon 7.0 AT appears as 8 5/8 inches on Horizon's page and 9.5
-            inches to the side rails in an independent review, and why the F3 appears as 6 inches from
-            Life Fitness and 8 inches in an older testing listing. If step-up height is the reason you
+            inches to the side rails in an independent review, and why the F3 has appeared as 6 inches from
+            Life Fitness and 8 inches in an older testing listing (Life Fitness's current F3 page, checked on
+            2 January 2027, gives no step-up figure at all). If step-up height is the reason you
             are buying, ask the retailer how the figure is measured, or measure a floor model from the
             floor to the top of the belt.
+          </p>`,
+    },
+    {
+      id: 'how-makers-state',
+      heading: 'How Makers State Step-Up Height (and Where They Leave It Out)',
+      navLabel: 'How makers state it',
+      html: `          <p>
+            There is no single name for this measurement, so it helps to know what to look for on a
+            spec sheet. On 2 January 2027 we read the specification tables on the makers' own sites
+            and the Amazon listings for the machines in the table below. This is how each one words it.
+          </p>
+          <ul>
+            <li><strong>Horizon Fitness</strong> calls it "Step on Height (inches)" and gives it in
+            fractions in the comparison table on each product page: 7 1/8 inches for the T101, 7 1/4 for the
+            T202, 8 5/8 for the 7.0 AT and 8 3/4 for the 7.4 AT and 7.8 AT.</li>
+            <li><strong>Echelon</strong> lists "Step-up height" with a metric conversion: 7 inches
+            (17.8 cm) for the Stride-6s.</li>
+            <li><strong>Sunny Health &amp; Fitness</strong> uses "deck to floor height" in the Comfort
+            block of its specifications, and gives a minimum and a maximum for machines with powered
+            incline.</li>
+            <li><strong>3G Cardio</strong> is the most explicit: "Deck Step Up Height (Floor to top of
+            Treadmill belt)", with separate flat and full-incline figures in its quick specs.</li>
+            <li><strong>Sole</strong>'s product pages for the F63, F80 and F85 give unit measurements,
+            folded measurements, box size and unit weight, but none of the five Sole folding treadmill
+            pages we read (F63, F65, F80, F83 and F85) gives a step-up height.</li>
+            <li><strong>Amazon listings</strong> vary most. Sunny's low-deck listing puts "4" Low-Step
+            Platform" in the title and "floor-to-deck height of only 4 inches" in the bullets, and
+            3G Cardio's Pro Runner X listing puts "Low 6.5" Step-up Height" in its title. But several
+            senior-market listings, including Exerpeutic's Senior Fitness Treadmill and an INOVOFAI
+            wide-belt walking treadmill, say "low step-up height" in the title and give no number anywhere
+            in the listing. Horizon's and Sole's Amazon listings do not give one either.</li>
+          </ul>
+          <p>
+            Two things follow. First, only 3G Cardio says in writing where it measures to, so for the
+            others you cannot be sure whether the figure is to the belt, to the deck board or to the
+            top of the side rails; on the same machine those can differ by close to an inch, as the
+            Horizon 7.0 AT example above shows. Second, "low step-up" with no figure is a
+            marketing phrase, not a specification. If the number matters to you, buy from a maker or
+            listing that states it, or ask the seller to measure it before you order.
+          </p>
+          <p>
+            Walking pads are a special case. Their listings usually give the overall height of the pad,
+            sometimes with the handrail folded, rather than the height of the belt surface, so the true
+            step-up is a little lower than the listed figure. Our guide to the
+            <a href="/best-low-step-up-walking-pads/" class="text-[#0F62FE] font-medium">best low step up walking pads</a>
+            covers that category in detail.
+          </p>`,
+    },
+    {
+      id: 'step-up-table',
+      heading: 'Treadmills With a Low Step-Up Height: Stated Figures (January 2027)',
+      navLabel: 'Step-up height table',
+      html: `          <p>
+            This table lists current treadmills whose maker or Amazon listing states a step-up or
+            deck height, lowest first, as read on 2 January 2027. We have not measured these machines;
+            every figure is the one the named source gave that day. Prices are the ones shown on that
+            date and change often.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[480px] w-full text-sm border-collapse">
+            <thead><tr>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Treadmill</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Stated step-up height</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Deck and limits (maker)</th>
+              <th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source, 2 Jan 2027</th>
+            </tr></thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny Interactive Slim Treadmill (SF-T722021)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2.8 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47 x 17.3 in., 0.6–9 mph, fixed 0.8° incline, 265 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny store; not found in an Amazon search</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny Treadmill with Handrails, Low Deck (SF-T722062)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">47.2 x 18.9 in., 0.5–8.5 mph, 245 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny store; Amazon listing (4 in., $719.96)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny 2-in-1 Auto-Incline Treadpad (SF-T722876)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.1 in. flat, 5.7 in. at max incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">45.7 x 16 in., to 6 mph with handlebar up, 265 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sunny store; Amazon listing gives no height ($438.53)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3G Cardio Pro Runner X</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6.5 in. flat, 10 in. at full incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20.5 x 58 in. belt, to 12 mph, 350 lb, 216 lb machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3gcardio.com ($2,399); Amazon title (6.5 in., $2,399.00)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Echelon Stride-6s</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7 in. (17.8 cm)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20.5 x 60 in., to 12.5 mph, 330 lb, 182.35 lb machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">echelonfit.com ($1,799.99)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon T101</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7 1/8 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 55 in., 300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">horizonfitness.com</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon T202</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7 1/4 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in., 325 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">horizonfitness.com; Amazon listing gives no height ($799.99)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3G Cardio Elite Runner X</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.5 in. flat, 14 in. at full incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 62 in. belt, to 12 mph, 400 lb, 366 lb machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3gcardio.com ($4,250)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.0 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8 5/8 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in., to 12 mph, 325 lb, 277 lb machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">horizonfitness.com; Amazon listing gives no height ($934.99)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Horizon 7.4 AT and 7.8 AT</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8 3/4 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">22 x 60 in., 350 lb and 375 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">horizonfitness.com</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Exerpeutic Senior Fitness Treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">"Low step-up height", no figure</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">43.5 x 16 in. belt, 0.3–4 mph, 400 lb (listing)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Amazon listing ($349.00)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Sole F63</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">20 x 60 in., to 12 mph, 325 lb, 187 lb machine</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">soletreadmills.com; Amazon ($1,099.99)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            <strong>Is there a treadmill with a step-up height under 6 inches?</strong> Yes, but on the
+            sources we read they are all walking-and-jogging machines rather than running treadmills. The three
+            under 6 inches are Sunny's: the Interactive Slim at 2.8 inches, the handrail low-deck model at 4
+            inches and the 2-in-1 Treadpad at 4.1 inches flat, rising to 5.7 inches at full incline. Their
+            running surfaces are 45.7 to 47.2 inches long and their top speeds 6 to 9 mph. The lowest
+            running-length deck we found stated was the 3G Cardio Pro Runner X, at 6.5 inches on a 58-inch
+            belt, followed by the Echelon Stride-6s at 7 inches and Horizon's T101 and T202 at just over 7.
+            Nothing we read pairs a 60-inch deck with a step-up under 6 inches.
+          </p>
+          <p>
+            Two points on reading the table. Prices differ by seller: Sunny's low-deck handrail
+            treadmill was $679.96 on Amazon on 6 November 2026 and $719.96 on 2 January 2027, and
+            Echelon's store showed the Stride-6s at $1,799.99 on 2 January 2027 against $1,599.99 on
+            26 November 2026. And the Sunny Treadpad's Amazon listing does not give a deck height at all,
+            so the 4.1-inch figure comes from Sunny's own store, for the model Sunny numbers SF-T722876.
+          </p>`,
+    },
+    {
+      id: 'who-needs',
+      heading: 'Who Needs a Low-Deck Treadmill',
+      navLabel: 'Who needs one',
+      html: `          <p>
+            A lower deck is not better for everyone; it is a trade against belt length, speed and
+            sometimes price. It earns its place for four kinds of buyer.
+          </p>
+          <p>
+            <strong>Older walkers.</strong> Getting on and off is the moment many older users find
+            hardest, because it involves lifting one foot onto a raised surface while the other bears
+            all your weight. A 4-inch deck asks for less than half the lift of the 8 5/8-inch deck on
+            Horizon's 7.0 AT. Pair the low deck with rails you can hold on both sides: Sunny's
+            handrail model runs its rails along the deck, and our guide to the
+            <a href="/best-treadmills-for-seniors-with-handrails/" class="text-[#0F62FE] font-medium">best treadmills for seniors with handrails</a>
+            compares rail length and start speeds across more machines.
+          </p>
+          <p>
+            <strong>Anyone with balance or mobility concerns.</strong> People recovering from surgery
+            or a fall, or living with a condition that affects balance, benefit from the smallest
+            possible step, long rails and a slow start speed. Several of the senior-market machines on
+            Amazon start at 0.3 mph, among them Exerpeutic's Senior Fitness Treadmill, whose listing gives
+            0.3 to 4 mph in 0.1 mph steps. If a clinician is guiding your recovery, ask them what
+            step height and speed they are comfortable with before you buy; a treadmill is not a
+            substitute for supervised therapy.
+          </p>
+          <p>
+            <strong>Tall users and low rooms.</strong> As worked through above, every inch of deck
+            height comes straight off your headroom. A basement with a beam or duct at 7 feet can turn a
+            standard 8- to 9-inch deck into a problem for a six-footer, where a 6.5- or 7-inch deck may
+            still leave room for walking.
+          </p>
+          <p>
+            <strong>Households with more than one user.</strong> A lower deck is easier for a shorter
+            partner or a teenager to get onto and off, and it is less of a drop if someone steps off the
+            back of the belt unexpectedly. It does not remove the need for the safety key and clip.
+          </p>
+          <p>
+            If none of those apply and you want to run, the height of the deck matters less than belt
+            length, motor and cushioning, and a standard folding treadmill will usually serve you better.
           </p>`,
     },
     {
@@ -423,6 +603,41 @@ export default {
           </p>`,
     },
     {
+      id: 'measure-step-up',
+      heading: 'How to Measure Step-Up Height Yourself',
+      navLabel: 'Measuring step-up height',
+      html: `          <p>
+            Because makers measure to different points, and many listings give no figure at all, the
+            only number you can fully trust is one you take yourself, on a floor model in a store or on
+            a machine you already own. It takes a tape measure and two minutes.
+          </p>
+          <ol>
+            <li><strong>Set the incline to zero</strong> and switch the machine off, with the safety
+            key removed. If it is a folding model, make sure the deck is fully down and latched.</li>
+            <li><strong>Measure at the point where you stand</strong>, roughly the middle of the belt,
+            from the floor straight up to the top surface of the belt. Hold a book or a ruler flat on the
+            belt if the tape is hard to read at the edge.</li>
+            <li><strong>Measure the side rails or foot rails too.</strong> Many people step onto the
+            rails first, then onto the belt, so that is your real first step. Note it separately.</li>
+            <li><strong>Measure at the rear roller.</strong> On many treadmills the deck slopes slightly
+            even at 0%, so the back of the belt, where you step off, can differ from the middle.</li>
+            <li><strong>Raise it to full incline</strong> and measure the front of the belt again if
+            headroom is the reason you are checking. That figure, not the flat one, is the one to put
+            into the ceiling sum.</li>
+            <li><strong>Add anything that goes underneath.</strong> An equipment mat or a thick rug
+            raises the whole machine by its own thickness, so include it in both the step-up and the
+            headroom.</li>
+          </ol>
+          <p>
+            For headroom, measure the ceiling at its lowest point over the belt, under any beam, duct,
+            light fitting or sloping section, not in the middle of the room. Then compare: your height,
+            plus the full-incline deck height, plus several inches for the bounce in your stride, should
+            come in under that ceiling with room to spare. If you are buying online with no floor model
+            to measure, ask the seller in writing where their step-up figure is measured to, and
+            work from the highest figure you can find.
+          </p>`,
+    },
+    {
       id: 'who-should-skip',
       heading: 'Who Should Buy Something Else',
       html: `          <p>
@@ -453,7 +668,11 @@ export default {
     },
     {
       q: 'What is the lowest step-up height on a treadmill?',
-      a: 'Among treadmills we checked, Sunny’s low-deck treadmill with extended handrails is listed at 4 inches by both Sunny and its Amazon listing, and Sunny’s SF-T7718 at 2.76 inches. Among gym-brand folding treadmills, Life Fitness lists 6 inches for the F3, and Echelon lists 7 inches for the Stride-6s. Most full-size folding treadmills sit around 8 to 9 inches, and incline trainers such as the NordicTrack X Series are over 13 inches.',
+      a: 'Among treadmills we checked, Sunny’s low-deck treadmill with extended handrails is listed at 4 inches by both Sunny and its Amazon listing, and Sunny’s SF-T7718 at 2.76 inches. Among full-length folding treadmills, 3G Cardio lists 6.5 inches for the Pro Runner X and Echelon 7 inches for the Stride-6s, and Life Fitness has listed 6 inches for the F3, though its current F3 page no longer gives a figure. Most full-size folding treadmills sit around 8 to 9 inches, and incline trainers such as the NordicTrack X Series are over 13 inches.',
+    },
+    {
+      q: 'Is there a treadmill with a step-up height under 6 inches?',
+      a: 'Yes. On 2 January 2027 Sunny Health & Fitness listed its Interactive Slim Treadmill at 2.8 inches deck to floor, its low-deck treadmill with handrails at 4 inches (also stated on its Amazon listing) and its 2-in-1 auto-incline Treadpad at 4.1 inches flat and 5.7 inches at full incline. All three have running surfaces of about 46 to 47 inches and top out at 6 to 9 mph. The lowest running-length deck we found stated was the 3G Cardio Pro Runner X, at 6.5 inches on a 58-inch belt.',
     },
     {
       q: 'Is there a full-size treadmill that folds flat?',
