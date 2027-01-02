@@ -154,7 +154,7 @@ export default {
           </p>
           <p>
             The left side of the display shows incline, elapsed time (time remaining in a program) and distance;
-            the right side shows speed, approximate calories and pace in minutes per mile, and your heart rate
+            the right side shows speed, approximate calories and pace in <a href="/treadmill-pace-and-speed-chart/" class="text-[#0F62FE] font-medium" data-autolink>minutes per mile</a>, and your heart rate
             when you hold the handgrip contacts. The matrix draws a track that represents a quarter mile and
             fills in as you walk. For a pulse reading, remove any clear plastic from the metal contacts, stand on
             the foot rails and hold the contacts for about 15 seconds without moving your hands. Using the
@@ -320,7 +320,7 @@ export default {
           </ul>
           <p>
             If the belt still slows after the suppressor and tension steps, the manual says call for service. The
-            Sport 1200 also has a separate Motor Belt (key 26), the short drive belt between the motor and the
+            Sport 1200 also has a separate <a href="/treadmill-drive-belt/" class="text-[#0F62FE] font-medium" data-autolink>Motor Belt</a> (key 26), the short drive belt between the motor and the
             Front Roller/Pulley (47) under the hood. A worn motor belt can cause hesitation or slipping that tension
             on the walking belt will not cure, but the manual gives no owner procedure for it, and its precautions
             say not to remove the motor hood unless an authorized service representative tells you to.
@@ -368,7 +368,7 @@ export default {
             out power (the suppressor and non-GFCI outlet above); make sure the console is not in demo mode, where
             buttons do nothing; unplug and look under the front of the deck for anything trapped around the
             incline motor; and remember the folding rule, because the manual says the incline must be at its
-            lowest setting when you fold the treadmill or it can be damaged. Try the calibration once more after
+            lowest setting when you <a href="/how-to-fold-a-treadmill/" class="text-[#0F62FE] font-medium" data-autolink>fold the treadmill</a> or it can be damaged. Try the calibration once more after
             setting the breaker to off and unplugging for a few minutes. If the motor hums but will not move, or
             never returns from maximum, the parts by the list are the Incline Motor (88), its Incline Motor Pin
             (86) and the Controller (38), and that is a job for a technician. A dead incline does not stop the belt
@@ -380,7 +380,7 @@ export default {
       heading: 'ProForm Sport 1200 Display Problems: Speed Reading, Demo Mode and Units',
       html: `          <h3 class="text-xl font-bold text-gray-900 mt-2 mb-3">1. The console display does not function properly</h3>
           <p>
-            The console reads belt speed and distance from a Reed Switch (key 63) on the frame and a Magnet (key 46)
+            The console reads belt speed and distance from a <a href="/treadmill-speed-sensor/" class="text-[#0F62FE] font-medium" data-autolink>Reed Switch</a> (key 63) on the frame and a Magnet (key 46)
             on the left side of the Front Roller/Pulley (47). If speed, distance or pace read wrong or not at all,
             the manual&rsquo;s fix is to line them up. It starts on page 19 and finishes on page 20:
           </p>
@@ -488,7 +488,7 @@ export default {
             treadmill at a time, and never to leave it running unattended.
           </p>
           <p>
-            Its conditioning pages add a 5 to 10 minute warm-up and cool-down with stretching, about three
+            Its conditioning pages add a 5 to 10 minute <a href="/treadmill-warm-up-and-cool-down/" class="text-[#0F62FE] font-medium" data-autolink>warm-up and cool-down</a> with stretching, about three
             workouts a week with a rest day between them, and say to consult your physician before starting any
             exercise programme, especially if you are over 35 or have a health problem. That is sensible advice
             from the maker; talk to your doctor or physical therapist before using the treadmill if you have any
@@ -573,8 +573,8 @@ export default {
           <p>
             When you contact a repair shop or parts seller, have the model number (PFTL59506.0), the serial number
             from the frame decal, the key number of the part you suspect, and the total miles and hours from
-            information mode. Free fixes (outlet, suppressor, breaker, belt tension and tracking, incline
-            calibration, reed switch gap) are always worth doing first. A new walking belt at about $130 is often
+            information mode. Free fixes (outlet, suppressor, breaker, belt tension and tracking, <a href="/treadmill-calibration/" class="text-[#0F62FE] font-medium" data-autolink>incline
+            calibration</a>, reed switch gap) are always worth doing first. A new walking belt at about $130 is often
             worth it on a frame that is otherwise sound. A controller, motor or console on a treadmill this old is
             a harder call, because the parts are hard to match and a fitted repair can approach the cost of a newer
             used machine. Keep the 350-pound user limit and the 8 feet of space behind it in mind if you are
