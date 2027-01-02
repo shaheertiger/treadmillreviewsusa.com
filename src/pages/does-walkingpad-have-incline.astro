@@ -1,0 +1,782 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Does WalkingPad Have an Incline Option? Yes, but Only 3 Models";
+const description =
+  "Only 3 WalkingPads incline: the G5i (18% powered, $1,699), the Massage Step (5% manual, $229) and the W1 Plus. None on Amazon on 2 Jan 2027.";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Buying Guides", item: "https://www.treadmillreviewsusa.com/guides/" },
+        { "@type": "ListItem", position: 3, name: "Does WalkingPad Have Incline?", item: "https://www.treadmillreviewsusa.com/does-walkingpad-have-incline/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Does WalkingPad have an incline option?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Only on three models. On 2 January 2027 WalkingPad.com sold the G5i with a powered incline up to 18% ($1,699), the Massage Step with a 5% manual incline ($229) and the W1 Plus Stride Station with a manual incline of unstated angle ($129). The popular Z1, C2, A1 Pro, P1 and R3 are flat.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the WalkingPad Z1 have incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. Neither WalkingPad's Z1 product page nor its Amazon listing mentions incline; the Z1 is a flat fold-in-half pad with 1 to 4 mph and a 242 lb limit. It cost $299 on both Amazon and WalkingPad.com on 2 January 2027.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the WalkingPad C2 or A1 Pro have incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No. Both are flat fold-in-half pads: the C2 runs 1 to 4 mph with a 220 lb limit and the A1 Pro up to 3.75 mph with a 300 lb headline rating. Neither product page nor Amazon listing mentions incline.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is there a KingSmith WalkingPad with automatic incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "One: the G5i folding treadmill, with 25 powered incline levels up to 18%, 1 to 10 mph and a 300 lb rating, at $1,699 on WalkingPad.com on 2 January 2027. WalkingPad's FAQ also mentions the H1 Plus with nine automatic incline levels, but says it is no longer sold.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I buy a WalkingPad with incline on Amazon?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Not as of 2 January 2027. All thirteen WalkingPad-brand listings we checked on Amazon were flat, and the G5i, Massage Step and W1 Plus were not listed. Incline pads that appear in an Amazon search for \"WalkingPad incline\" are other brands.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is the WalkingPad Massage Step incline adjustable?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "WalkingPad describes it as a \"5% manual incline\" but does not explain how it is set or whether the deck can also sit flat. Treat it as a single 5% setting, about 2.9 degrees, unless WalkingPad support tells you otherwise.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What walking pad should I buy instead of a WalkingPad for incline?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "On 2 January 2027 the MERACH W50 and a WELLFIT pad with handle bar each listed a powered 12% incline at $299.99 on Amazon, about the price of a flat Z1. Compare folded height, belt length and warranty, since none of them folds in half like a WalkingPad.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2027-01-02",
+      dateModified: "2027-01-02",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/does-walkingpad-have-incline/";
+const HUB = SECTIONS.find((s) => s.slug === "guides");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2027-01-02",
+    modifiedTime: "2027-01-02",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "does walkingpad have incline",
+      "does walkingpad have an incline option",
+      "walkingpad with incline",
+      "kingsmith walkingpad incline",
+      "walkingpad incline",
+      "walkingpad g5i",
+      "walkingpad massage step",
+      "walkingpad w1 plus stride station",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "See Every Model Checked", link: "#model-by-model" }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/guides/">Buying Guides</a>
+        <span aria-hidden="true">›</span>
+        <span>Question Answered</span>
+      </nav>
+      <h1 class="ed-title">Does WalkingPad Have an Incline Option?</h1>
+      <p class="ed-dek">
+        Only three current WalkingPads have any incline, and none of them is the fold-in-half pad most people mean. On WalkingPad.com on 2 January 2027 the G5i treadmill had a powered incline up to 18% ($1,699), the Massage Step a 5% manual incline ($229) and the W1 Plus Stride Station a manual incline with no stated angle ($129). Every WalkingPad sold on Amazon that day was flat.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated January 2, 2027 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on manufacturer specifications and manuals, and independent sources.</span>
+        </div>
+        <a href="#model-by-model" class="btn-ghost">Every Model Checked</a>
+      </div>
+      <p class="ed-disclosure">
+        Nothing on this page is a paid placement, and it carries no affiliate links. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          WalkingPad, the brand name KingSmith sells its pads under, made its name with a flat deck that folds in half
+          and slides under a sofa. Incline has never been part of that design, and in 2027 it still is not: the Z1, C2,
+          A1 Pro, P1, R3 and Z3 are all flat. What has changed is that KingSmith now sells a few machines that do tilt, and
+          its own store even has an "Incline Series" menu. This page goes model by model through the WalkingPad range as it
+          stood on 2 January 2027, using WalkingPad.com's product pages and FAQ and the brand's Amazon listings checked the
+          same day, and says which models incline, whether by motor or by hand, how steep, and what to buy instead if the
+          one you wanted is flat. We compared listings and maker pages; we have not tested these machines hands-on.
+        </p>
+
+        <nav class="ed-toc not-prose" aria-label="In this guide">
+          <h2>In this guide</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#model-by-model">Every WalkingPad Model: Incline or Not</a></li>
+            <li><a href="#g5i">WalkingPad G5i: The Only Powered-Incline WalkingPad</a></li>
+            <li><a href="#massage-step">WalkingPad Massage Step: A 5% Manual Incline</a></li>
+            <li><a href="#w1-plus">WalkingPad W1 Plus Stride Station: Manual Incline, Angle Not Given</a></li>
+            <li><a href="#flat-models">Why the Z1, C2, A1 Pro and Other Popular WalkingPads Are Flat</a></li>
+            <li><a href="#amazon">Is There a WalkingPad With Incline on Amazon?</a></li>
+            <li><a href="#grades">What 5% and 18% Incline Actually Mean</a></li>
+            <li><a href="#alternatives">Incline Walking Pads on Amazon Instead of a WalkingPad</a></li>
+            <li><a href="#no-diy">Can You Add Incline to a Flat WalkingPad?</a></li>
+            <li><a href="#which-to-choose">Which WalkingPad Should You Buy If You Want Incline?</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>Mostly no. Of the WalkingPads on sale on 2 January 2027, only three have an incline: the G5i folding
+            treadmill (powered, up to 18%, 25 levels, $1,699), the Massage Step (a 5% manual incline, $229) and the
+            W1 Plus Stride Station (a manual incline with no stated angle, $129). All three are sold only on WalkingPad.com;
+            every WalkingPad listed on Amazon is flat.</strong>
+          </p>
+          <ul>
+            <li><strong>Powered (automatic) incline:</strong> the G5i only. It is a full-size folding running treadmill,
+            not an under-desk pad, and it weighs 150 lb.</li>
+            <li><strong>Manual incline:</strong> the Massage Step (5%) and the W1 Plus Stride Station (angle not given).
+            Both are non-folding walking pads capped at 4 mph and 265 lb.</li>
+            <li><strong>No incline:</strong> the Z1, C2, A1 Pro, P1, R2, R3, Z1R, Z3 family, WalkingCase, H1 2-in-1 and the
+            whole X series, including the $1,799 X218.</li>
+            <li><strong>Discontinued:</strong> the H1 Plus, which WalkingPad's FAQ says had nine automatic incline levels and
+            is no longer sold.</li>
+          </ul>
+          <p>
+            If incline is the reason you are shopping, a WalkingPad is usually not the best value: several other brands sell
+            folding pads with a powered 12% to 14% incline on Amazon for less than the flat WalkingPad A1 Pro. Our guide to the <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">best walking pads with incline</a> ranks those pads by how steep they really go. If you want a WalkingPad anyway, the sections below show exactly
+            what each model does and does not do.
+          </p>
+        </div>
+
+        <div id="model-by-model" class="scroll-mt-24">
+          <h2>Every WalkingPad Model: Incline or Not</h2>
+<p>
+            <strong>Three models incline, one discontinued model used to, and the rest of the range is flat.</strong> The table
+            covers every walking pad and treadmill on WalkingPad.com's "Shop All WalkingPads" and "Treadmills" pages and its
+            "Non-folding | Incline" collection on 2 January 2027, with the Amazon price where Amazon had the same model that
+            day. Where a model's own product page was not opened, its status comes from the collection grid (which showed
+            no incline wording for it) and from WalkingPad's FAQ, which answers "Which WalkingPad models have incline?" by
+            naming only the Massage Step and the G5i.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Model</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Type</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">WalkingPad.com, 2 Jan 2027</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon, 2 Jan 2027</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>G5i</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding running treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Powered, up to 18%, 25 levels</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699 (from $1,899)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not found</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Massage Step</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Non-folding pad, foot massager on the reverse</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>5% manual</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$229 (from $399)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not found</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>W1 Plus Stride Station</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Non-folding pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700"><strong>Manual, angle not stated</strong></td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$129 (from $199)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not found</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1 / Z1 white</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold-in-half pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299 (from $329)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">C2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold-in-half pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399 (from $599)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A1 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold-in-half pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499 (from $699)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">P1 / Pink P1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold-in-half pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399 / $349 (Pink sold out)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold-in-half pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599 (sold out)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Listed, no price</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z3 Just Walk</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold-in-half pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599 (from $699)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$559.00 (Z3 listing)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1R</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fold-in-half pad with handle</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$359.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hybrid: fold-in-half, handrail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599 (from $799)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R3 Hybrid+</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hybrid: handrails</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799 (sold out)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z3 Hybrid / Hybrid+</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Hybrid</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$649 / $899 (Hybrid+ sold out)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not found</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">H1 2-in-1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Non-folding pad, foldable handrail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299 (from $499)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not found</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingCase</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$479 (from $799)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not found</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MX3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding treadmill with handrail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599 (sold out)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not found</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X21</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Vertical-fold treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None ("isn't incline", per its FAQ)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799 (from $999)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X214</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Vertical-fold treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899 (from $1,199)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X25 / X25+</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Vertical-fold treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899 / $1,299</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899.00 (X25)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MX10</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Vertical-fold treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not found</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X218</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Vertical-fold treadmill, 11.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,799</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,299.00</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">G1 / G1+ (Denise Austin)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399 (sold out) / $429</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not found</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">H1 Plus</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Discontinued</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Nine automatic levels (per FAQ)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No longer sold</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Two things stand out. First, the three incline models are spread across the price range, from the cheapest
+            WalkingPad of all ($129) to nearly the dearest ($1,699), with nothing in between: there is no fold-in-half
+            WalkingPad with incline at any price. Second, Amazon carries none of the three. If you searched Amazon for
+            "WalkingPad incline" on 2 January 2027, every WalkingPad-branded result was flat, and the incline pads that
+            filled the page were from other brands, among them MERACH, UREVO and WELLFIT.
+          </p>
+          <p>
+            The table also shows a few price quirks worth knowing if you are buying a flat WalkingPad anyway. Amazon
+            matched WalkingPad.com on the Z1, C2, A1 Pro, P1, R2, X21, X214 and X25, but was $140 cheaper on the Z1R ($359
+            against $499) and $500 cheaper on the X218 ($1,299 against $1,799, though the store page also showed a "$500 Off"
+            banner and coupon code). Our guide to <a href="/how-much-does-a-walkingpad-cost/" class="text-[#0F62FE] font-medium">how much a WalkingPad costs</a> tracks those prices over
+            time, including shipping and return costs.
+          </p>
+        </div>
+
+        <div id="g5i" class="scroll-mt-24">
+          <h2>WalkingPad G5i: The Only Powered-Incline WalkingPad</h2>
+<p>
+            <strong>The G5i is the one WalkingPad with a motorised incline: 25 powered levels up to 18%, changed from the
+            console or by workout programs.</strong> WalkingPad's product page puts it this way: "25 powered incline levels",
+            adjustable "from the console or through supported workout programs", and its FAQ adds that "you can change the
+            incline without manually lifting or repositioning the treadmill". The page does not give the starting grade or
+            the percentage at each level, so whether it starts at 0% and how big each step is are not stated.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">G5i spec (WalkingPad.com, 2 Jan 2027)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Figure</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,699 (compare-at $1,899)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 18%, 25 powered levels</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–10 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">4.5 HP brushless</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Running area</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">51.2 x 19.7 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unfolded size</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">64.6 x 33.4 x 43.4 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folded size</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">45.7 x 33.4 x 10.2 in.; folds flat or stores vertically</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Net weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">150 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year, with optional extension</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read those numbers before you think of the G5i as a "WalkingPad with incline". It is a full treadmill with a
+            console and a 51-inch deck, 64.6 inches long when open and 150 lb to move. It will not slide under a standing desk
+            the way a Z1 does, and it is more than five times the Z1's price. What it does offer is a steep grade: 18% is
+            steeper than the 6% to 14% of the rival incline pads in our Amazon table further down. Pairing that with 10 mph and a 300 lb rating makes it a serious incline-walking and running machine
+            that happens to carry the WalkingPad badge.
+          </p>
+          <p>
+            The G5i was not on Amazon on 2 January 2027; an Amazon search for "WalkingPad G5i" returned only X-series and R2
+            listings. Its WalkingPad.com price has also moved: we recorded it at $1,599 on 30 November 2026 and $1,699 on
+            28 December 2026, and it was still $1,699 on 2 January 2027. If you are shopping at this price, compare it with
+            other folding incline treadmills, not with walking pads.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Who the G5i suits</h3>
+          <ul>
+            <li>People who want steep incline walking (15% and up) and some running in one machine, and have room to open
+            a 64.6-inch treadmill.</li>
+            <li>Walkers up to 300 lb who would outgrow the 265 lb limit of the two manual-incline WalkingPads.</li>
+            <li>Buyers who like WalkingPad's fold-and-stand storage and are happy to pay for it.</li>
+          </ul>
+          <p>
+            It does not suit anyone who wanted an under-desk pad with a bit of tilt. For that, the cheaper route is another
+            brand's incline pad (see the alternatives table further down) or, within WalkingPad, the Massage Step.
+          </p>
+        </div>
+
+        <div id="massage-step" class="scroll-mt-24">
+          <h2>WalkingPad Massage Step: A 5% Manual Incline</h2>
+<p>
+            <strong>The Massage Step has a 5% incline that you set by hand, not by motor, and WalkingPad's FAQ calls it
+            "a 5% manual incline".</strong> The product page's headline reads "5% Incline" and its feature block says
+            "5% MANUAL INCLINE", but it does not explain how the incline is set or whether the deck can also sit flat. Our
+            earlier check of the brand range described it as a fixed 5%; WalkingPad's own wording does not settle whether it
+            is adjustable, so treat it as a single 5% setting unless WalkingPad tells you otherwise.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Massage Step spec (WalkingPad.com, 2 Jan 2027)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Figure</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$229 (compare-at $399)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5%, manual</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–4 mph, by remote</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking area</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">35.4 x 15.7 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Size</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">43.5 x 21.5 x 5.1 in. in the spec table; image labels say 43.9 x 20 in. and 4.2 in. tall</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Net weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">46.3 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not foldable; built-in wheels</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Other side</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Flip it over for a shiatsu-style foot massager; each side has its own display</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1 year, with optional extension</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The idea is unusual. Walk on one side with a gentle slope; turn the pad over, take your shoes off and stand on
+            the bumps underneath for a foot massage. The product page's size figures do not agree with each other (the spec
+            table and the image labels give different lengths and heights), so measure the space under your desk generously.
+          </p>
+          <p>
+            The bigger limit is the walking area. At 35.4 by 15.7 inches it is shorter than every fold-in-half WalkingPad:
+            the Z1's belt is 47.6 inches long and the A1 Pro's 47 inches. A 35-inch deck is fine for slow, short steps at a
+            desk, but taller walkers and anyone who lengthens their stride will feel it, especially at 3 to 4 mph. The
+            4 mph ceiling and 265 lb rating put it in under-desk territory only.
+          </p>
+          <p>
+            Five per cent is also a modest grade, about 2.9 degrees. It makes a walk noticeably harder than flat ground
+            without the calf strain of the 12% to 15% grades many other incline pads offer. If you want a little extra effort
+            while you type and like the massage side, it is a reasonable $229 buy. If you want a real hill workout, it is
+            not enough.
+          </p>
+        </div>
+
+        <div id="w1-plus" class="scroll-mt-24">
+          <h2>WalkingPad W1 Plus Stride Station: Manual Incline, Angle Not Given</h2>
+<p>
+            <strong>The W1 Plus Stride Station has a manual incline, but WalkingPad does not say how steep it is.</strong> Its product page states that "incline is adjusted manually before walking" and gives no angle, percentage or
+            number of positions. The "Non-folding | Incline" collection lists it beside the Massage Step with the words
+            "manual incline" and nothing more.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[520px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">W1 Plus spec (WalkingPad.com, 2 Jan 2027)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Figure</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$129 (compare-at $199)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manual, set before walking; angle not stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–4 mph in 0.1 mph steps, by remote or KS Fit app</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.65 HP (500 W) brushed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">265 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Walking area</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">15 x 36.6 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Size</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">42.9 x 18.9 x 4.2 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Net weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">38 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folding</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not mentioned; built-in transport wheels</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Connectivity</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bluetooth FTMS</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            There is a small contradiction on WalkingPad's own site here. The FAQ's answer to "Which WalkingPad models have
+            incline?" names only the Massage Step and the G5i, yet the W1 Plus product page and the incline collection both
+            say it has a manual incline. The product page is the more specific source, so we count it, but without an
+            angle we cannot tell you whether it is closer to 2% or 10%. Ask WalkingPad support before you buy it for the
+            incline.
+          </p>
+          <p>
+            At $129 it is the cheapest WalkingPad on the store, and the spec reflects that: a brushed 0.65 HP motor where the
+            fold-in-half pads use brushless motors, a 36.6-inch walking area, and no fold. It is a budget under-desk walker
+            that happens to tilt, not an incline trainer.
+          </p>
+        </div>
+
+        <div id="flat-models" class="scroll-mt-24">
+          <h2>Why the Z1, C2, A1 Pro and Other Popular WalkingPads Are Flat</h2>
+<p>
+            <strong>The fold-in-half design is the reason: every WalkingPad whose deck folds in half, from the $299 Z1 to the
+            $599 R3, is flat, and none of their product pages or Amazon listings mentions incline.</strong> A powered incline
+            needs a lift motor and linkage under the front of the deck; a manual one needs legs or a riser. WalkingPad's core
+            pads are built to be thin (the Z1 is 4.1 inches high, per its Amazon listing) and to fold along the middle, and
+            adding a lift mechanism works against both. The rival incline pads we found on Amazon fold differently, or not at all.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The under-desk pads</h3>
+          <ul>
+            <li><strong>Z1</strong> ($299 on both Amazon and WalkingPad.com): 1 to 4 mph, 242 lb, 47.6-inch belt, no
+            incline. Our <a href="/walkingpad-z1-review/" class="text-[#0F62FE] font-medium">WalkingPad Z1 review</a> covers it in full.</li>
+            <li><strong>C2</strong> ($399): 1 to 4 mph, 220 lb, folds to 5.4 inches high, no incline. See our <a href="/walkingpad-c2-review/" class="text-[#0F62FE] font-medium">WalkingPad C2 review</a>.</li>
+            <li><strong>A1 Pro</strong> ($499): 0.5 to 3.75 mph on the store page (1 to 3.75 mph on the Amazon listing),
+            300 lb headline rating, no incline. Our <a href="/walkingpad-a1-pro-review/" class="text-[#0F62FE] font-medium">WalkingPad A1 Pro
+            review</a> explains why its capacity figures vary (the store lists both 230 lb and 300 lb versions).</li>
+            <li><strong>P1</strong> ($399): 1 to 3.75 mph, 16.5-inch-wide belt, no incline.</li>
+            <li><strong>R3</strong>: 330 lb, 47.2 by 17.3-inch belt, FootSense, no incline. Sold out on WalkingPad.com and
+            listed without a price on Amazon on 2 January 2027.</li>
+            <li><strong>Z3 Just Walk</strong> ($559 on Amazon, $599 on the store): 1 to 4 mph, 47.2 by 15.7-inch belt,
+            8-layer cushioning, no incline.</li>
+          </ul>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The Hybrid pads and X-series treadmills</h3>
+          <p>
+            Handles and faster speeds have not brought incline with them. The Z1R adds a removable handle and 5 mph; the R2
+            and R3 Hybrid+ raise the handrail to unlock 7.5 mph; the X21, X214, X25 and X218 fold twice and stand upright,
+            with top speeds from 7.5 to 11.5 mph. None of their Amazon bullets or WalkingPad pages mentions incline, and the
+            X21's own FAQ answers the question directly: "x21 treadmill isn't incline." Even the X218, at $1,799 on the
+            store the most expensive WalkingPad after discounts, is flat.
+          </p>
+          <p>
+            That makes the WalkingPad range an outlier. Among the walking pads on Amazon, incline has become a common
+            feature, and other brands use it as their main selling point against WalkingPad. WalkingPad competes instead on
+            the fold, the slim deck and the brand's design. If those matter more to you than incline, a flat WalkingPad is a
+            sensible choice; if incline matters more, it is not.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">The H1 Plus: an incline WalkingPad that is gone</h3>
+          <p>
+            Some older reviews and forum posts mention a WalkingPad with automatic incline. That is likely the H1 Plus.
+            WalkingPad's FAQ, in its answer about manuals and repairs for that model, says "we no longer sell the H1 Plus
+            with nine automatic incline levels". The H1 2-in-1 that the store sells now at $299 is a different machine: its
+            product page has no incline wording at all. If you find an H1 Plus second-hand, know that it is discontinued
+            and that WalkingPad points owners to support for manuals and repairs.
+          </p>
+        </div>
+
+        <div id="amazon" class="scroll-mt-24">
+          <h2>Is There a WalkingPad With Incline on Amazon?</h2>
+<p>
+            <strong>No. On 2 January 2027 every WalkingPad on Amazon was flat; none of the G5i, Massage Step or W1 Plus was
+            listed.</strong> We searched Amazon for "WalkingPad incline", "KingSmith WalkingPad", "WalkingPad G5i" and
+            "WalkingPad Massage Step" and read the feature bullets of thirteen WalkingPad listings. Not one bullet mentions
+            incline.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">WalkingPad on Amazon</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon price, 2 Jan 2027</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed (per listing)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline in listing?</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1R</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$359.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">C2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">P1</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–3.75 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A1 Pro</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$499.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–3.75 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z3</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$559.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1–4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R3 (330 lb)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No price shown</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R2</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$599.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 7.5 mph (3.7 mph walking mode)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">R3 Hybrid+</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 7.5 mph (4 mph handrail down)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X21</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$799.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 7.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X214</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 8.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X25</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$899.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 10 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">X218</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$1,299.00</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 11.5 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Be careful with search results. An Amazon search for "WalkingPad incline" returns plenty of incline pads, but
+            they are other brands whose titles use "walking pad" as a generic term. Check the brand line under the title: a
+            genuine WalkingPad listing shows the brand as "WALKINGPAD". If the listing shows another brand, it is not a
+            KingSmith machine, whatever the title says, and its warranty, app and support come from that other company.
+          </p>
+          <p>
+            If you specifically want a KingSmith machine with incline, WalkingPad.com is the only place we found the three
+            models. The store says it ships free over $100 to the contiguous US; check its return terms before you order a
+            150 lb treadmill like the G5i, because returning a large machine is rarely free.
+          </p>
+        </div>
+
+        <div id="grades" class="scroll-mt-24">
+          <h2>What 5% and 18% Incline Actually Mean</h2>
+<p>
+            <strong>A 5% grade rises 5 inches for every 100 inches travelled, about 2.9 degrees; 18% is about 10.2 degrees,
+            a steep hill.</strong> Treadmill incline is quoted as percent grade (rise divided by run, times 100), not as
+            degrees, which is why the figures sound smaller than they feel. The conversion is simple trigonometry: the angle
+            is the arctangent of the grade.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Grade</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Angle</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Which WalkingPad</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it feels like</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Z1, C2, A1 Pro, P1, R3, Z3, Hybrids, X series</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Flat pavement</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 2.9°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Massage Step</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A gentle but steady uphill street</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unknown</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">W1 Plus Stride Station</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ask WalkingPad before buying for incline</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 5.7°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">G5i, partway up its 25 levels</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A steep road; breathing rises quickly</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 6.8°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">G5i; also the top of many rival pads</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A hard hill walk</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">18%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">About 10.2°</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">G5i at maximum</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A very steep hill; hard on calves and Achilles</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            As general guidance, walking uphill asks more of the heart, lungs and the muscles at the back of the legs than
+            walking on the flat at the same speed, which is why incline lets you make a walk harder without going faster.
+            That is useful on a walking pad capped at 4 mph. It also means the jump from flat to steep should be gradual. If
+            you have not walked on an incline before, start at a low grade for short blocks and build up over weeks; for how
+            steep to go and how to progress, see our guide on
+            what incline to walk on, linked from the related guides below.
+          </p>
+          <p>
+            If you have heart, lung, knee, ankle, hip or back problems, or you are returning from injury, talk to your doctor
+            or physical therapist about what grade and duration suit you before you buy a machine for incline walking. This
+            site reviews equipment; it does not give medical advice.
+          </p>
+        </div>
+
+        <div id="alternatives" class="scroll-mt-24">
+          <h2>Incline Walking Pads on Amazon Instead of a WalkingPad</h2>
+<p>
+            <strong>For the price of a flat WalkingPad, several other brands sell pads with a powered 12% to 14%
+            incline.</strong> These are examples from our Amazon search on 2 January 2027, with figures from each listing's
+            title and bullets; they are not a full ranking, which is what our parent guide to incline walking pads is for.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pad (brand on listing)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon, 2 Jan 2027</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline (per listing)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Speed</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Handle</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Superun walking pad (Superun)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$111.10</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6%</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">300 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–3.8 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Side rails</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">MERACH W50 (MERACH)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 4 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT walking pad with handle bar (WELLFIT)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–12% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">375 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–7.6 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Dual handrails</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">UREVO CyberPad (UREVO)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$479.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">14% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in bullets</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Set that against WalkingPad. The MERACH W50 and the WELLFIT were each $299.99, about the same as the flat Z1
+            ($299) and $199 less than the flat A1 Pro ($499), and both list a powered 12% incline and a higher weight limit
+            than any WalkingPad pad. The Superun's 6% incline is close to the Massage Step's 5% for about half the price,
+            with a 300 lb rating. The UREVO CyberPad lists a 14% automatic incline at $479.99, still below the A1 Pro.
+          </p>
+          <p>
+            What those pads do not offer is WalkingPad's fold-in-half deck: most fold differently or not at all, and some are
+            taller than a Z1. Their listings also make bold claims (calorie multipliers, noise figures, motor lifespans) that
+            we have not verified and do not repeat here as fact. Compare folded height, belt length and warranty on each
+            listing before you decide. Our comparison of MERACH and KingSmith pads, linked below, goes through that trade-off
+            model by model.
+          </p>
+        </div>
+
+        <div id="no-diy" class="scroll-mt-24">
+          <h2>Can You Add Incline to a Flat WalkingPad?</h2>
+<p>
+            <strong>Not in any way WalkingPad describes: we found no incline kit or riser on WalkingPad.com, and none of the
+            flat models' pages says the deck may be propped up.</strong> Some owners wedge books or blocks under the front
+            feet of a flat pad. We would not. A walking pad's frame, belt tracking and motor are designed for the deck to sit
+            on the floor as shipped, and lifting one end changes how the belt runs and how your weight loads the frame.
+          </p>
+          <p>
+            A pad that drifts, slips or overheats on a homemade slope is also harder to get fixed under a one-year
+            warranty if the damage looks like misuse. If you already own a flat WalkingPad and want incline, ask WalkingPad
+            support whether any accessory is approved for your model; if the answer is no, the honest options are to walk a
+            little faster, add time, or buy a pad built with incline.
+          </p>
+          <p>
+            The same goes for decline. No WalkingPad lists a decline setting, and most walking pads of any brand have none;
+            our guide to whether <a href="/do-walking-pads-have-decline/" class="text-[#0F62FE] font-medium">walking pads have decline</a> lists the few that go to
+            -4% and explains what downhill walking is for.
+          </p>
+        </div>
+
+        <div id="which-to-choose" class="scroll-mt-24">
+          <h2>Which WalkingPad Should You Buy If You Want Incline?</h2>
+<p>
+            <strong>Choose by how steep you want to walk and where the machine will live.</strong> The honest answer for
+            most people is that incline and WalkingPad do not go together well, but there are three cases where a WalkingPad
+            still makes sense.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Your situation</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Best fit</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Want a slight slope under a desk and like the foot massager</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad Massage Step ($229)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5% manual incline, 265 lb, 4 mph; short 35.4 in. deck</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Want the cheapest possible KingSmith pad with some tilt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">W1 Plus Stride Station ($129)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Manual incline, angle not stated; check with WalkingPad first</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Want steep incline and running in a folding treadmill</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad G5i ($1,699)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Powered 18%, 25 levels, 10 mph, 300 lb; 150 lb machine</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Want a fold-in-half under-desk pad with powered incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not a WalkingPad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No fold-in-half WalkingPad has incline; look at other brands</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Want a WalkingPad and can live without incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WalkingPad Z1 ($299)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The slimmest, cheapest fold-in-half model; 242 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Over 265 lb and want incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">G5i or another brand</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Both manual-incline WalkingPads stop at 265 lb</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Before you order, check three things on the product page. First, the incline itself: grade, whether it is
+            powered or manual, and (for manual) whether you have to lift the deck to change it. Second, the walking area:
+            the two manual-incline WalkingPads are short, at 35.4 and 36.6 inches, against 47 to 47.6 inches on the
+            fold-in-half pads. Third, the weight limit, which for the manual-incline pads is 265 lb.
+          </p>
+          <p>
+            And check the price on the day. WalkingPad's store prices change often, with compare-at prices and coupon
+            banners that come and go; the G5i alone has been $1,599 and $1,699 within five weeks. If you are weighing
+            WalkingPad's flat pads against incline pads from other brands, our <a href="/best-walking-pads-with-incline/" class="text-[#0F62FE] font-medium">incline walking pad guide</a> is the place to compare
+            like with like.
+          </p>
+        </div>
+
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Where People Go Wrong When Looking for a WalkingPad With Incline</h2>
+          <p>Most wrong purchases come from assuming the WalkingPad name means one design, or trusting a search result title.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Buying an "incline WalkingPad" that is another brand</h3>
+              <p>Amazon titles use "walking pad" as a generic term, so a search for WalkingPad incline shows many non-KingSmith pads. Check the brand line reads WALKINGPAD. If it shows another brand, warranty and support come from that company.</p>
+            </li>
+            <li>
+              <h3>Expecting a fold-in-half WalkingPad to tilt</h3>
+              <p>The Z1, C2, A1 Pro, P1, R3 and Z3 are all flat. If you want the fold-in-half deck and incline together, no WalkingPad offers both; choose which matters more.</p>
+            </li>
+            <li>
+              <h3>Treating the G5i as an under-desk pad</h3>
+              <p>The G5i has the only powered incline in the range, but it is a 150 lb treadmill, 64.6 inches long when open, with a console. Measure your room, not your desk, before ordering it.</p>
+            </li>
+            <li>
+              <h3>Propping up a flat pad for a homemade slope</h3>
+              <p>Blocks under the front feet change how the belt tracks and loads the frame, and WalkingPad sells no approved riser. Walk faster or longer instead, or buy a pad built with incline.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>The bottom line</h2>
+          <p>
+            <strong class="text-white">WalkingPad mostly does not do incline. On 2 January 2027 only three models did: the G5i
+            treadmill with a powered 18% ($1,699), the Massage Step with a 5% manual incline ($229) and the W1 Plus Stride
+            Station with a manual incline of unstated angle ($129)</strong>, all sold only on WalkingPad.com. Every
+            fold-in-half WalkingPad, every Hybrid and every X-series treadmill is flat, and so is every WalkingPad on Amazon.
+          </p>
+          <p>
+            If you want WalkingPad's slim, fold-in-half deck, buy a flat Z1 and accept walking on the level. If you want
+            incline under a desk, you will usually get more for less from another brand; start with our <a href="/best-walking-pads-with-incline/" class="text-[#5AA9FF] font-bold no-underline">best walking pads with incline</a>.
+            And if you have heart, joint or balance concerns, talk to your doctor or physical therapist before you start
+            incline walking.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/best-walking-pads-with-incline/">Best Walking Pads With Incline</a></li>
+            <li><a href="/kingsmith-walkingpad/">KingSmith WalkingPad</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Does WalkingPad have an incline option?</h3></summary>
+            <p class="faq-a">
+              Only on three models. On 2 January 2027 WalkingPad.com sold the G5i with a powered incline up to 18% ($1,699), the Massage Step with a 5% manual incline ($229) and the W1 Plus Stride Station with a manual incline of unstated angle ($129). The popular Z1, C2, A1 Pro, P1 and R3 are flat.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the WalkingPad Z1 have incline?</h3></summary>
+            <p class="faq-a">
+              No. Neither WalkingPad's Z1 product page nor its Amazon listing mentions incline; the Z1 is a flat fold-in-half pad with 1 to 4 mph and a 242 lb limit. It cost $299 on both Amazon and WalkingPad.com on 2 January 2027.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Does the WalkingPad C2 or A1 Pro have incline?</h3></summary>
+            <p class="faq-a">
+              No. Both are flat fold-in-half pads: the C2 runs 1 to 4 mph with a 220 lb limit and the A1 Pro up to 3.75 mph with a 300 lb headline rating. Neither product page nor Amazon listing mentions incline.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is there a KingSmith WalkingPad with automatic incline?</h3></summary>
+            <p class="faq-a">
+              One: the G5i folding treadmill, with 25 powered incline levels up to 18%, 1 to 10 mph and a 300 lb rating, at $1,699 on WalkingPad.com on 2 January 2027. WalkingPad's FAQ also mentions the H1 Plus with nine automatic incline levels, but says it is no longer sold.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Can I buy a WalkingPad with incline on Amazon?</h3></summary>
+            <p class="faq-a">
+              Not as of 2 January 2027. All thirteen WalkingPad-brand listings we checked on Amazon were flat, and the G5i, Massage Step and W1 Plus were not listed. Incline pads that appear in an Amazon search for "WalkingPad incline" are other brands.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is the WalkingPad Massage Step incline adjustable?</h3></summary>
+            <p class="faq-a">
+              WalkingPad describes it as a "5% manual incline" but does not explain how it is set or whether the deck can also sit flat. Treat it as a single 5% setting, about 2.9 degrees, unless WalkingPad support tells you otherwise.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What walking pad should I buy instead of a WalkingPad for incline?</h3></summary>
+            <p class="faq-a">
+              On 2 January 2027 the MERACH W50 and a WELLFIT pad with handle bar each listed a powered 12% incline at $299.99 on Amazon, about the price of a flat Z1. Compare folded height, belt length and warranty, since none of them folds in half like a WalkingPad.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Buying Guides">
+          <h2 class="section-title">More in Buying Guides</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/guides/" class="btn-ghost">See all Buying Guides</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related WalkingPad and Incline Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/best-walking-pads-with-incline/" class="card">
+            <div class="c-kicker">Buying Guide</div>
+            <div class="c-title">Best Walking Pads With Incline</div>
+            <p class="c-blurb">The pads that really tilt, ranked by how steep they go.</p>
+          </a>
+          <a href="/kingsmith-walkingpad/" class="card">
+            <div class="c-kicker">Brand Guide</div>
+            <div class="c-title">KingSmith WalkingPad</div>
+            <p class="c-blurb">Every WalkingPad model, what it costs and which to buy.</p>
+          </a>
+          <a href="/how-much-does-a-walkingpad-cost/" class="card">
+            <div class="c-kicker">Prices</div>
+            <div class="c-title">How Much Does a WalkingPad Cost?</div>
+            <p class="c-blurb">Every model’s price on WalkingPad.com and Amazon, plus shipping and returns.</p>
+          </a>
+          <a href="/merach-vs-kingsmith-walking-pad/" class="card">
+            <div class="c-kicker">Comparison</div>
+            <div class="c-title">Merach vs KingSmith Walking Pad</div>
+            <p class="c-blurb">MERACH’s incline pads against the flat WalkingPad Z1, C2 and A1 Pro.</p>
+          </a>
+          <a href="/what-incline-should-i-walk-on-a-treadmill/" class="card">
+            <div class="c-kicker">Training</div>
+            <div class="c-title">What Incline Should I Walk On?</div>
+            <p class="c-blurb">How steep to start, how to progress and when to hold back.</p>
+          </a>
+          <a href="/do-walking-pads-have-decline/" class="card">
+            <div class="c-kicker">Question Answered</div>
+            <div class="c-title">Do Walking Pads Have Decline?</div>
+            <p class="c-blurb">The few pads that go to -4%, and what downhill walking is for.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
