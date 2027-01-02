@@ -1,15 +1,15 @@
 export default {
   slug: 'is-ifit-worth-it',
-  title: 'Is iFIT Worth It? (2026): Membership Cost and Life Without It',
+  title: 'Is iFIT Worth It? (2027): Membership Cost $144 or $396 a Year',
   description:
-    'iFIT can cost more over a treadmill\'s life than the treadmill did. Here is what the membership gets you, what a NordicTrack or ProForm does without it, and who should pay.',
+    'iFIT membership cost on Amazon (1 Jan 2027): Train $144 a year, Pro $396. What each gets you, what a NordicTrack or ProForm does without it, and who should pay.',
   crumbLabel: 'Is iFIT Worth It?',
   kicker: 'Ownership Cost',
   breadcrumb: { name: 'By Price', url: '/price/' },
   updated: 'January 2027',
-  updatedLong: 'January 1, 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-10-06',
-  modified: '2027-01-01',
+  modified: '2027-01-02',
   socialProof: '3.2k',
   h1: ['Is iFIT', 'Worth It?'],
   standfirst:
@@ -168,7 +168,8 @@ export default {
             more than once, so any figure on a review site — this one included — should be treated
             as a starting point for checking rather than a quote.
           </p>
-          <p>
+          <p>Current prices first: on 1 January 2027 Amazon listed the iFIT Train annual membership at $144 and the iFIT Pro annual membership at $396. Train covers phone and tablet use on machines without a touchscreen; touchscreen machines need Pro. Our comparison of <a href="/ifit-train-vs-pro/" class="text-[#0F62FE] font-medium">iFIT Train vs Pro</a> sets out what each plan includes.</p>
+            <p>
             Historically, plans have been priced in the region of $15 a month for an individual
             membership and around $39 a month for a family membership, with annual billing
             generally working out cheaper per month than paying monthly. At the time of writing,
