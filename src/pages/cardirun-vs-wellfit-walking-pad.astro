@@ -1,0 +1,1081 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SECTIONS } from "../data/sections";
+
+const title = "Cardirun vs Wellfit Walking Pad (2027): 7 Pads, Prices, Warranty";
+const description =
+  "Cardirun vs Wellfit: the 10% pads cost $139.98 and $142.99, the 12% auto pads $299.98 and $299.99 on Amazon (2 Jan 2027). Warranty terms are the real gap.";
+
+const PRODUCTS = [
+  {
+    id: "cardirun-10-incline-handle-bar",
+    name: "Cardirun Walking Pad With 10% Incline & Handle Bar",
+    brand: "Cardirun",
+    category: "The Cheapest Pad From Either Brand",
+    badge: "Best Value",
+    amazonUrl: "https://www.amazon.com/dp/B0FT38DHTT?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41jiC3XB86L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $140 (Amazon, 2 Jan 2027)",
+    priceBounds: {"low":140,"high":140},
+    specs: "10% manual incline · 0.6–3.8 mph walking mode, 0.6–6.2 mph running mode · 350+ lb (title) · 3.0 HP (title) · 36 x 16 in. belt · 5.0 in. folded · handlebar buttons, remote, voice and app · Kinomap, Apple Health (per the Amazon listing)",
+    pros: [
+      "The lowest price of any pad on this page, $139.98 on 2 January 2027",
+      "Both speed ranges stated: 0.6–3.8 mph walking, 0.6–6.2 mph running with the handle up",
+      "Arrives ready to use, folds to 5.0 inches and has an auto-aligning belt, per the listing",
+    ],
+    cons: [
+      "No warranty term anywhere in the listing",
+      "The 3.0 HP and 350+ lb figures appear only in the title, not the bullets",
+      "No noise figure, unlike the pink Cardirun listings",
+    ],
+    bottomLine: "The pick if price decides it and you are happy to rely on Amazon’s return window rather than a written warranty.",
+    description: "Cardirun’s black 10% pad (ASIN B0FT38DHTT) cost $139.98 on Amazon on 2 January 2027. Its title gives a 350+ lb capacity and a 3.0 HP motor; its bullets give a 10% manual incline, a Running Mode of 0.6 to 6.2 mph and a Walking Mode of 0.6 to 3.8 mph, handlebar buttons for Start/Stop, Speed± and 3 and 6 mph, a remote with mute, voice commands and app control, an LED display, Kinomap and Apple Health with no subscription, an auto-alignment belt, a 36 by 16-inch slip-resistant belt with shock absorbers, no assembly, transport wheels and a 5.0-inch folded height. It states no warranty.",
+  },
+  {
+    id: "wellfit-tm037",
+    name: "Wellfit TM037",
+    brand: "Wellfit",
+    category: "The WELLFIT Twin of the $140 Cardirun",
+    badge: "Best Stated Warranty Under $150",
+    amazonUrl: "https://www.amazon.com/dp/B0G3W39ZMG?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41z+CrVwkXL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $143 (Amazon, 2 Jan 2027)",
+    priceBounds: {"low":143,"high":143},
+    specs: "350+ lb (title) · 36 x 16 in. 5-layer belt · 42.9 x 21.3 x 41.5 in. open, 6 in. folded · handlebar buttons, remote, app and app voice control · WELLFIT app, Kinomap, Apple Health · 3-year frame, 1-year motor or parts “support” (per the Amazon listing)",
+    pros: [
+      "A written warranty line on Amazon: 3-year frame, 1-year motor or parts, lifetime tech support",
+      "The same handlebar buttons as the Cardirun: Start/Stop, 3 and 6 mph, Speed±",
+      "Its own WELLFIT app plus Kinomap and Apple Health, per the listing",
+    ],
+    cons: [
+      "The Amazon bullets give no incline percentage, speed range or motor rating",
+      "WELLFIT’s store warranty policy gives 1 year on the frame and 180 days on other parts, not 3 years",
+      "Folds to 6 inches, an inch taller than the Cardirun",
+    ],
+    bottomLine: "Worth the $3 over the Cardirun for the warranty line alone, as long as you save the listing and get the term confirmed in writing.",
+    description: "The Amazon listing (ASIN B0G3W39ZMG) that our TM037 review follows cost $142.99 on 2 January 2027. Its bullets give an open size of 42.9 by 21.3 by 41.5 inches and a 6-inch folded height, an auto-alignment belt, four control modes (handlebar buttons for Start/Stop, 3 and 6 mph and Speed±, a remote with mute, the app and app voice control), a five-layer 36 by 16-inch belt, transport wheels, sync with WELLFIT, Kinomap and Apple Health, and “3-year frame support, 1-year motor or parts support, and lifetime tech support—plus a 24-month satisfaction”. The title gives 350+ lb. WELLFIT’s store page for the TM037 adds a 0-6-12% manual incline, 0.6 to 6.2 mph, a 350 lb maximum and a Bosch motor, at $159.99 and marked sold out.",
+  },
+  {
+    id: "wellfit-pink-10-incline",
+    name: "WELLFIT Pink Walking Pad With 10% Incline and Handle Bar",
+    brand: "WELLFIT",
+    category: "The Most Fully Described 10% Pad",
+    badge: "Best-Documented Listing",
+    amazonUrl: "https://www.amazon.com/dp/B0DDKHWLLN?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/414foEH58bL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $160 (Amazon, 2 Jan 2027)",
+    priceBounds: {"low":160,"high":160},
+    specs: "10% manual incline · 0.6–3.8 mph handle down, 0.6–6.2 mph handle up · 350 lb · 3.0 HP · 36 x 16 in. 7-layer belt · 8 silicone shock absorbers · 41 x 19.5 x 4.4 in., 42.2 lb · WellFit app, Zwift, Kinomap (per the Amazon listing)",
+    pros: [
+      "The only pad here whose bullets give its own size and weight: 41 by 19.5 by 4.4 inches, 42.2 lb",
+      "Lists Zwift as well as Kinomap, and WellFit app voice control with preset programs",
+      "Fully assembled, with a tool-free incline change, per the listing",
+    ],
+    cons: [
+      "No warranty term in the bullets",
+      "$17 more than the black TM037 for a pad with the same headline figures",
+      "Pink only",
+    ],
+    bottomLine: "Buy it if you want pink, or want every figure in writing before you order; otherwise the black pads are cheaper.",
+    description: "WELLFIT’s pink 10% pad (ASIN B0DDKHWLLN) cost $159.99 on 2 January 2027, the same as both pink Cardirun listings. Its bullets give 0.6 to 3.8 mph with the handle down and 0.6 to 6.2 mph with it raised, a 3.0 HP motor, a 350 lb limit, a 10% manual incline set in one step without tools, a 36 by 16-inch running area with a seven-layer anti-slip belt, eight silicone shock absorbers and two rubber pads, voice control through the WellFit app, preset programs with no subscription fee, compatibility with Zwift and Kinomap, full assembly at delivery and a size of 41 by 19.5 by 4.4 inches at 42.2 lb.",
+  },
+  {
+    id: "cardirun-12-auto-incline-bosch",
+    name: "Cardirun Walking Pad With 12% Auto Incline & Handle Bar, Powered by Bosch",
+    brand: "Cardirun",
+    category: "Cardirun’s Powered-Incline Pad",
+    badge: "Best Warranty on a 12% Pad",
+    amazonUrl: "https://www.amazon.com/dp/B0H6PLWDJZ?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41HBXeQYIoL._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $300 (Amazon, 2 Jan 2027)",
+    priceBounds: {"low":300,"high":300},
+    specs: "6-level auto incline to 12% · up to 7.6 mph · 375+ lb · Bosch brushless motor · 40 x 16 in. belt · console, remote, voice and app · magnetic safety key · 2-year warranty and lifetime technical support (per the Amazon listing)",
+    pros: [
+      "A 2-year warranty stated in the listing, the clearest term on any pad here",
+      "Incline changes from the console, remote or app while you walk, in six steps to 12%",
+      "A 40 by 16-inch belt, four inches longer than the 10% pads",
+    ],
+    cons: [
+      "No noise figure or folded height in the bullets",
+      "The app is now called only “the companion app”; the listing does not name it",
+      "One cent dearer than WELLFIT’s near-identical pad, with fewer details",
+    ],
+    bottomLine: "The better of the two 12% pads on paper, because it is the one that states a two-year warranty on Amazon.",
+    description: "Cardirun’s 12% pad (ASIN B0H6PLWDJZ) cost $299.98 on 2 January 2027. The listing gives six incline levels up to 12%, changed from the console, remote or app without stopping, a Bosch brushless motor, speeds up to 7.6 mph, a reinforced steel frame rated for 375 lb, a handle bar that folds down for desk walking, transport wheels, a 40 by 16-inch anti-slip belt with multi-layer cushioning, a magnetic safety key, voice, console, remote and companion-app control with incline shown in the stats, and “a 2-year warranty, lifetime technical support, and responsive customer service”.",
+  },
+  {
+    id: "wellfit-12-auto-incline",
+    name: "WELLFIT Walking Pad with 12% Auto Incline & Handle Bar",
+    brand: "WELLFIT",
+    category: "WELLFIT’s Powered-Incline Pad (TM037 Pro)",
+    badge: "Most Detailed 12% Listing",
+    amazonUrl: "https://www.amazon.com/dp/B0H6WZD58J?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/41nAvEOL19L._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $300 (Amazon, 2 Jan 2027)",
+    priceBounds: {"low":300,"high":300},
+    specs: "0–12% auto incline · 0.6–7.6 mph · 375 lb · Bosch brushless motor · under 40 dB · 40 x 16 in. 7-layer belt · 8 silicone shock absorbers · 5.5 in. folded · 6 console buttons, remote, voice and WELLFIT app · Kinomap, Apple Health (per the Amazon listing)",
+    pros: [
+      "States a noise figure (under 40 dB), a folded height and a lubrication port; the Cardirun does not",
+      "Names its own WELLFIT app, with Kinomap and Apple Health",
+      "Auto-aligning belt and “extended dual handrails”, per the listing",
+    ],
+    cons: [
+      "No warranty in the Amazon bullets; WELLFIT’s store page for the TM037 Pro says one year",
+      "Folded height 5.5 inches on Amazon but 6.9 inches on WELLFIT’s store",
+      "The store gives both under 40 dB and under 45 dB for this pad",
+    ],
+    bottomLine: "Choose it over the Cardirun if you value the named app and the fuller spec sheet more than a written two-year term.",
+    description: "WELLFIT’s 12% pad (ASIN B0H6WZD58J) cost $299.99 on Amazon on 2 January 2027; WELLFIT’s store sold it as the TM037 Pro at $299.99 (marked sold out). The listing gives a 0 to 12% automatic incline, a Bosch brushless motor, a 375 lb capacity, operation under 40 dB, 0.6 to 7.6 mph, extended dual handrails, a 40 by 16-inch seven-layer belt on eight silicone shock absorbers, six console buttons plus remote, voice and WELLFIT App control, Kinomap and Apple Health, a 5.5-inch folded height, an auto-alignment belt and a lubrication port. The store page adds six incline levels, a 3.5 HP brushless motor, a folded size of 53.5 by 24.8 by 6.9 inches, 56.43 lb and a one-year warranty.",
+  },
+  {
+    id: "cardirun-foldable-treadmill-bosch",
+    name: "Cardirun Foldable Treadmill With 10% Incline, Powered by Bosch",
+    brand: "Cardirun",
+    category: "Cardirun’s Folding Treadmill With Handrails",
+    badge: "Cheapest 400 lb Machine",
+    amazonUrl: "https://www.amazon.com/dp/B0DHLB1PWT?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/411FK8v3aaL._SL500_.jpg","width":460,"height":500},
+    reviewUrl: null,
+    priceRange: "About $250 (Amazon, 2 Jan 2027)",
+    priceBounds: {"low":250,"high":250},
+    specs: "3-step manual incline 0/3/10% · 1.0–7.6 mph · 400 lb · Bosch brushless motor · 40 x 16 in. 7-layer belt · 8 shock absorbers + 6 cushions · pulse sensor · speaker · 12 programs · 95% pre-assembled · voice control in the Wellfit App (per the Amazon listing)",
+    pros: [
+      "A 400 lb rating for $249.98, $140 less than WELLFIT’s 400 lb TM032",
+      "Handrails with a pulse sensor, a speaker and 12 preset programs",
+      "Hydraulic fold assist, per the listing",
+    ],
+    cons: [
+      "The incline is manual and in three fixed steps",
+      "No warranty term in the bullets",
+      "A folding treadmill with a console, not a flat desk pad",
+    ],
+    bottomLine: "The budget choice for a heavier walker who wants handrails; it is also the listing that names the Wellfit App outright.",
+    description: "This Cardirun listing (ASIN B0DHLB1PWT) cost $249.98 on 2 January 2027; two more listings of the same machine were $249.99 (B0HTV5BZJS) and $239.97 (B0H6G8YGBZ). The bullets give a Bosch brushless motor, a 400 lb limit, 1.0 to 7.6 mph, a three-step manual incline (0, 3 and 10%), a 16 by 40-inch running area with a seven-layer belt, eight shock absorbers and six cushions, an LED console showing pulse, 12 programs and 3 countdown modes, a Bluetooth speaker, 95% pre-assembly, a hydraulic EasyLift fold, a handrail pulse sensor and “the voice command feature in the Wellfit App”, with Kinomap and Apple Health and no subscription.",
+  },
+  {
+    id: "wellfit-tm032-adjustable-height",
+    name: "WELLFIT Foldable Treadmill with Auto Incline, 400 LBS, Adjustable Height",
+    brand: "WELLFIT",
+    category: "WELLFIT’s Adjustable-Handle Pad (TM032)",
+    badge: "Best for Mixed Heights",
+    amazonUrl: "https://www.amazon.com/dp/B0FT7LK9DP?tag=sktiger-20&linkCode=ll1",
+    amazonLabel: "Check Price on Amazon",
+    image: {"url":"https://m.media-amazon.com/images/I/416fUE+SyML._SL500_.jpg","width":500,"height":500},
+    reviewUrl: null,
+    priceRange: "About $390 (Amazon, 2 Jan 2027)",
+    priceBounds: {"low":390,"high":390},
+    specs: "0–10% auto incline · 0.6–8.6 mph · 400 lb · Bosch brushless motor · under 45 dB · 44 x 17 in. 7-layer belt · handrail in 5 heights, 30.5–41 in. · 5.7 in. folded (per the Amazon listing)",
+    pros: [
+      "A handrail in five heights from 30.5 to 41 inches, which no Cardirun listing offers",
+      "The longest and widest belt here, 44 by 17 inches, and the fastest top speed, 8.6 mph",
+      "A powered 10% incline and a 400 lb rating",
+    ],
+    cons: [
+      "$389.99, $140 more than Cardirun’s 400 lb folding treadmill",
+      "No warranty term in the bullets",
+      "Under 45 dB, a higher noise claim than WELLFIT’s 12% pad",
+    ],
+    bottomLine: "The one to buy if several people of different heights will share the pad; Cardirun has no equivalent.",
+    description: "WELLFIT’s TM032 listing (ASIN B0FT7LK9DP) cost $389.99 on Amazon on 2 January 2027, against $399.99 on WELLFIT’s store. The bullets give handrails in five heights from 30.5 to 41 inches, a 0 to 10% automatic incline, 0.6 to 8.6 mph, a Bosch brushless motor, a 400 lb limit, operation under 45 dB, a 44 by 17-inch running area with a seven-layer belt and eight silicone shock absorbers, console, remote, voice and app control with no subscription, a phone and tablet holder, delivery ready to use and a 5.7-inch folded height.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.treadmillreviewsusa.com/" },
+        { "@type": "ListItem", position: 2, name: "Compare", item: "https://www.treadmillreviewsusa.com/compare/" },
+        { "@type": "ListItem", position: 3, name: "Cardirun vs Wellfit Walking Pad", item: "https://www.treadmillreviewsusa.com/cardirun-vs-wellfit-walking-pad/" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Is Cardirun or WELLFIT better for a walking pad?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Neither is better on hardware: their pads claim the same figures at almost the same prices (the 10% pads $139.98 and $142.99, the 12% auto pads $299.98 and $299.99 on Amazon on 2 January 2027). Choose the WELLFIT TM037 for the basic pad and the Cardirun for the 12% pad, because those are the listings that state a warranty.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is Cardirun the same company as WELLFIT?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "We cannot say. A Cardirun folding treadmill listing tells buyers to use voice control in the Wellfit App, and the two brands’ pads share button layouts, title wording and figures. But neither brand says who makes its pads, and a shared app does not prove a shared owner or factory.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Are WELLFIT walking pad reviews reliable?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Use them as a rough signal. WELLFIT’s store shows its own reviews (266 on the TM037 on 2 January 2027), which the seller hosts, and both brands sell the same pad under several Amazon listings. Read reviews for the exact ASIN, favour ones written months after purchase, and look for warranty-claim outcomes.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What warranty do Cardirun and WELLFIT walking pads have?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Cardirun’s 12% auto pad states 2 years; its other listings state none. WELLFIT’s TM037 Amazon listing states a 3-year frame and 1-year motor or parts term, but WELLFIT’s warranty policy gives 1 year on the frame and 180 days on other parts. Confirm the term for your ASIN with the seller in writing.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Which has the higher weight limit, Cardirun or WELLFIT?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "They match. The 10% pads claim 350 lb, the 12% auto pads 375 lb, and each brand sells a 400 lb machine: Cardirun’s folding treadmill at $249.98 and WELLFIT’s TM032 at $389.99 on 2 January 2027. Keep some headroom below the rating for a longer motor and belt life.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do Cardirun walking pads use the WELLFIT app?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "At least one does. The Cardirun folding treadmill listing names voice control in the Wellfit App on 2 January 2027. Cardirun’s 12% pad named the WELLFIT app in December 2026 but now says only “companion app”, and the 10% pad lists Kinomap and Apple Health.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is the WELLFIT TM037 the same as the Cardirun 10% walking pad?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "They are very close on paper: both have a 36 by 16-inch belt, the same four handlebar buttons, an auto-aligning belt and a 350+ lb title claim. The Cardirun states a 10% incline and folds to 5.0 inches; WELLFIT’s store lists the TM037 at 12% and it folds to 6 inches.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "Article",
+      headline: title,
+      description: description,
+      author: { "@type": "Person", "@id": "https://www.treadmillreviewsusa.com/editorial-standards/#shaheer-ali-khan", name: "Shaheer Ali Khan", honorificSuffix: "PhD", jobTitle: "Exercise Physiology & Biomechanics Specialist", url: "https://www.treadmillreviewsusa.com/editorial-standards/#who", sameAs: ["https://www.linkedin.com/in/shaheer-ali-khan-data/"], worksFor: { "@type": "Organization", name: "Treadmill Reviews USA" } },
+      datePublished: "2027-01-02",
+      dateModified: "2027-01-02",
+      publisher: { "@type": "Organization", name: "Treadmill Reviews USA" },
+    },
+    ...PRODUCTS.map((product) => ({
+      "@type": "Product",
+      name: product.name,
+      description: product.description,
+      ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
+      ...(product.image ? { image: product.image.url } : {}),
+      ...(product.priceBounds
+        ? {
+            offers: {
+              "@type": "AggregateOffer",
+              priceCurrency: "USD",
+              lowPrice: product.priceBounds.low,
+              highPrice: product.priceBounds.high,
+              ...(product.amazonUrl ? { url: product.amazonUrl } : {}),
+            },
+          }
+        : {}),
+    })),
+    {
+      "@type": "ItemList",
+      name: title,
+      numberOfItems: 7,
+      itemListElement: PRODUCTS.map((product, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: product.name,
+        url: `https://www.treadmillreviewsusa.com/cardirun-vs-wellfit-walking-pad/#${product.id}`,
+      })),
+    },
+  ],
+};
+
+// "More in" links: the other pages in this article's hub group.
+const HERE = "/cardirun-vs-wellfit-walking-pad/";
+const HUB = SECTIONS.find((s) => s.slug === "compare");
+const GROUP = HUB?.groups.find((g) => g.pages.some((p) => p.url === HERE)) ?? HUB?.groups[0];
+const GROUP_PAGES = GROUP?.pages ?? [];
+const HERE_AT = GROUP_PAGES.findIndex((p) => p.url === HERE);
+// The group's first 2 pages (its leads), then the pages after this one, wrapping round, so every page in a long
+// hub group gets sibling links and the leads keep theirs (PLAYBOOK §0b L1).
+const MORE = [...new Set([...GROUP_PAGES.slice(0, 2), ...GROUP_PAGES.slice(HERE_AT + 1), ...GROUP_PAGES.slice(0, Math.max(HERE_AT, 0))])].filter((p) => p.url !== HERE).slice(0, 6);
+---
+
+<Layout
+  title={`${title} | Treadmill Reviews USA`}
+  description={description}
+  ogType="article"
+  article={{
+    publishedTime: "2027-01-02",
+    modifiedTime: "2027-01-02",
+    author: "Shaheer Ali Khan",
+    section: "Fitness Equipment",
+    tags: [
+      "cardirun vs wellfit walking pad",
+      "wellfit vs cardirun",
+      "cardirun or wellfit",
+      "are wellfit walking pad reviews reliable",
+      "wellfit walking pad reviews",
+      "cardirun walking pad vs wellfit tm037",
+      "cardirun 12% auto incline vs wellfit tm037 pro",
+      "is cardirun the same as wellfit",
+    ],
+  }}
+  jsonLd={schema}
+  stickyCta={{ text: "Best Value: Cardirun Walking Pad With 10% Incline & Handle Bar", link: PRODUCTS[0].amazonUrl }}
+>
+  <article class="ed-article" data-template="editorial">
+    <div class="ed-col">
+      <nav class="ed-crumbs" aria-label="Breadcrumb">
+        <a href="/compare/">Compare</a>
+        <span aria-hidden="true">›</span>
+        <span>Comparison</span>
+      </nav>
+      <h1 class="ed-title">Cardirun vs Wellfit Walking Pad</h1>
+      <p class="ed-dek">
+        Cardirun and WELLFIT sell walking pads that match almost figure for figure on Amazon. On 2 January 2027 the basic 10% two-in-one pads cost $139.98 (Cardirun) and $142.99 (WELLFIT), and the 12% auto-incline Bosch pads $299.98 and $299.99, with the same 375 lb, 40 by 16-inch and 7.6 mph claims. Price will not decide it. What differs is the written warranty, the detail in each listing and the support behind it.
+      </p>
+
+      <!-- Byline -->
+      <div class="ed-byline">
+        <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="44" height="44" />
+        <div class="ed-byline-text">
+          By <a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a><br />
+          Updated January 2, 2027 · Exercise Physiology & Biomechanics Specialist · ACSM-EP, CSCS<br />
+          <span class="ed-method">Based on Cardirun and WELLFIT Amazon listings and WELLFIT’s own store, checked 2 January 2027. Not tested hands-on.</span>
+        </div>
+        <a href="#top-picks" class="btn-ghost">View products</a>
+      </div>
+      <p class="ed-disclosure">
+        Some links on this page are affiliate links: we may earn a commission at no cost to you. <a href="/editorial-standards/">How we review.</a>
+      </p>
+
+      <figure class="ed-hero">
+        <div class="ed-hero-collage">
+          <a href="#cardirun-10-incline-handle-bar"><img src="https://m.media-amazon.com/images/I/41jiC3XB86L._SL500_.jpg" alt="Cardirun Walking Pad With 10% Incline &amp; Handle Bar" width="500" height="500" decoding="async" /></a>
+          <a href="#wellfit-tm037"><img src="https://m.media-amazon.com/images/I/41z+CrVwkXL._SL500_.jpg" alt="Wellfit TM037" width="500" height="500" decoding="async" /></a>
+          <a href="#wellfit-pink-10-incline"><img src="https://m.media-amazon.com/images/I/414foEH58bL._SL500_.jpg" alt="WELLFIT Pink Walking Pad With 10% Incline and Handle Bar" width="500" height="500" decoding="async" /></a>
+        </div>
+        <figcaption>Cardirun Walking Pad With 10% Incline &amp; Handle Bar · Wellfit TM037 · WELLFIT Pink Walking Pad With 10% Incline and Handle Bar</figcaption>
+      </figure>
+
+      <div class="ed-body prose prose-lg">
+        <p class="ed-lead">
+          Search Amazon for a walking pad with a fold-up handle bar and two brand names keep coming up side by side:
+          Cardirun and WELLFIT. Their pads look alike, their listings read alike, and at the two most popular price points
+          they cost within a few dollars of each other. This page compares the two brands’ current walking pads pad against
+          pad. We have not tested any of them hands-on and give no star ratings. Every figure below comes from the Amazon
+          listing as it read on 2 January 2027, or from WELLFIT’s own store at wellfittreadmill.com, read the same day. We
+          tried to open a Cardirun website on 2 January 2027 and got a “service unavailable” error, so for Cardirun the
+          Amazon listings are the only source. Where two sources disagree, we say so, and where neither states a figure,
+          we leave it out.
+        </p>
+
+        <section id="top-picks" class="ed-toppicks not-prose">
+          <h2>Our top picks:</h2>
+          <ul>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best Value:</span> <a href="#cardirun-10-incline-handle-bar">Cardirun Walking Pad With 10% Incline & Handle Bar</a></span>
+              <a href={PRODUCTS[0].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best Stated Warranty Under $150:</span> <a href="#wellfit-tm037">Wellfit TM037</a></span>
+              <a href={PRODUCTS[1].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best-Documented Listing:</span> <a href="#wellfit-pink-10-incline">WELLFIT Pink Walking Pad With 10% Incline and Handle Bar</a></span>
+              <a href={PRODUCTS[2].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best Warranty on a 12% Pad:</span> <a href="#cardirun-12-auto-incline-bosch">Cardirun Walking Pad With 12% Auto Incline & Handle Bar, Powered by Bosch</a></span>
+              <a href={PRODUCTS[3].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Most Detailed 12% Listing:</span> <a href="#wellfit-12-auto-incline">WELLFIT Walking Pad with 12% Auto Incline & Handle Bar</a></span>
+              <a href={PRODUCTS[4].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Cheapest 400 lb Machine:</span> <a href="#cardirun-foldable-treadmill-bosch">Cardirun Foldable Treadmill With 10% Incline, Powered by Bosch</a></span>
+              <a href={PRODUCTS[5].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+            <li>
+              <span class="tp-label"><span class="tp-award">Best for Mixed Heights:</span> <a href="#wellfit-tm032-adjustable-height">WELLFIT Foldable Treadmill with Auto Incline, 400 LBS, Adjustable Height</a></span>
+              <a href={PRODUCTS[6].amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy-pill">Amazon &rarr;</a>
+            </li>
+          </ul>
+        </section>
+
+        <nav class="ed-toc not-prose" aria-label="In this comparison">
+          <h2>In this comparison</h2>
+          <ol>
+            <li><a href="#short-answer">The Short Answer</a></li>
+            <li><a href="#prices">Prices Today</a></li>
+            <li><a href="#basic-pads">$140 Pads</a></li>
+            <li><a href="#pink-pads">Pink Pads</a></li>
+            <li><a href="#auto-incline">12% Auto Pads</a></li>
+            <li><a href="#four-hundred-lb">400 lb Machines</a></li>
+            <li><a href="#shared-platform">Same Company?</a></li>
+            <li><a href="#warranty">Warranty</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#who-buys-which">Who Buys Which</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <div id="short-answer" class="scroll-mt-24">
+          <h2>The Short Answer</h2>
+<p>
+            <strong>Cardirun and WELLFIT sell walking pads with the same headline figures at almost the same prices, so
+            choose on the warranty each listing states: WELLFIT for the basic 10% pad, Cardirun for the 12% auto-incline
+            pad.</strong> On 2 January 2027 the Cardirun 10% pad cost $139.98 and states no warranty, while the <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium">Wellfit TM037</a> cost $142.99 and lists a 3-year frame and 1-year motor
+            or parts term. At $299.98 and $299.99 the two 12% Bosch pads swap places: the Cardirun states two years and the
+            WELLFIT listing states none.
+          </p>
+          <ul>
+            <li><strong>About $140:</strong> Cardirun 10% pad $139.98 vs WELLFIT TM037 $142.99. Same 36 by 16-inch belt, same
+            handlebar buttons, same 350+ lb title claim.</li>
+            <li><strong>About $160 (pink):</strong> both brands’ pink pads were $159.99. WELLFIT’s listing gives the most
+            figures; one pink Cardirun listing now says 12% manual incline.</li>
+            <li><strong>About $300:</strong> Cardirun 12% auto pad $299.98 vs WELLFIT 12% auto pad $299.99. Same 375 lb,
+            40 by 16-inch belt, 7.6 mph and Bosch brushless motor claims.</li>
+            <li><strong>400 lb:</strong> Cardirun’s folding treadmill, $249.98, manual 0/3/10% incline, vs WELLFIT’s TM032,
+            $389.99, auto 10% incline and an adjustable-height handrail.</li>
+            <li><strong>Shared platform:</strong> a Cardirun listing tells you to use voice control “in the Wellfit App”.
+            That shows a shared app, not a shared factory; neither brand says who makes its pads.</li>
+          </ul>
+          <p>
+            Our <a href="/cardirun-walking-pad/" class="text-[#0F62FE] font-medium">Cardirun walking pad</a> guide covers every Cardirun listing in more depth, and
+            the <a href="/wellfit-treadmills/" class="text-[#0F62FE] font-medium">WELLFIT treadmills</a> guide covers all of WELLFIT’s range, including the heavy
+            treadmills that Cardirun has only just started to match.
+          </p>
+        </div>
+      <!-- Product blocks -->
+      <div class="not-prose">
+        {
+          PRODUCTS.map((product, index) => (
+            <section id={product.id} class="ed-product">
+              <div class="ed-p-head">
+                <div class="ed-p-num">{index + 1}</div>
+                <div>
+                  <div class="ed-p-award">{product.badge}</div>
+                  <h3 class="ed-p-name">{product.name}</h3>
+                  <p class="ed-p-cat">{product.category}</p>
+                </div>
+              </div>
+              <div class={`ed-p-media${product.image ? " has-img" : ""}`}>
+                {product.image && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="ed-p-img">
+                    <img src={product.image.url} alt={product.name} width={product.image.width} height={product.image.height} loading="lazy" decoding="async" />
+                  </a> )}
+                <div class="ed-p-buy">
+                  {product.amazonUrl && ( <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="buy">
+                      <span>{product.amazonLabel.replace(/ on Amazon$/, "")}</span>
+                      <span>Amazon &rarr;</span>
+                    </a> )} <span class="ed-buy-note">
+                    {product.priceRange && <><strong>Typical price:</strong> {product.priceRange}. </>}
+                    Prices and availability change often, so check the seller's own page for today's price before you buy.
+                  </span> {!product.amazonUrl && ( <span class="ed-buy-note">No current Amazon listing matches this model, so there is no buy link; check the maker's own store.</span> )}
+                </div>
+              </div>
+              <div class="ed-proscons">
+                <div class="pros">
+                  <h4>Pros</h4>
+                  <ul>{product.pros.map((pro) => <li>{pro}</li>)}</ul>
+                </div>
+                <div class="cons">
+                  <h4>Cons</h4>
+                  <ul>{product.cons.map((con) => <li>{con}</li>)}</ul>
+                </div>
+              </div>
+              <div class="ed-p-copy">
+                <p><span class="ed-lbl">Why we picked it:</span> <Fragment set:html={product.description} /></p>
+                <p><span class="ed-lbl">Bottom line:</span> {product.bottomLine}</p>
+              </div>
+              {product.specs && (
+                <>
+                  <div class="ed-glance-h">Features at a glance</div>
+                  <div class="ed-glance">
+                    {product.priceRange && <div><span class="g-k">Price</span>{product.priceRange}</div>}
+                    {product.specs.split(/\s+·\s+/).filter(Boolean).map((s) => <div>{s}</div>)}
+                  </div>
+                </>
+              )}
+              <p class="ed-p-links">
+                {product.amazonUrl && <a href={product.amazonUrl} target="_blank" rel="sponsored nofollow noopener">See the {product.name} on Amazon &rarr;</a>}
+                {product.reviewUrl && <a href={product.reviewUrl} class="ed-p-more">Read our full {product.name} review &rarr;</a>}
+              </p>
+            </section>
+          ))
+        }
+      </div>
+
+        <div id="prices" class="scroll-mt-24">
+          <h2>Cardirun and WELLFIT Walking Pad Prices Today (2 January 2027)</h2>
+<p>
+            <strong>At every price point where both brands sell a walking pad, they were within $3 of each other on Amazon
+            on 2 January 2027.</strong> The table lists each brand’s walking pads and compact folding treadmills with the
+            price we read that day, plus WELLFIT’s own store price where we could match the model. Cardirun has no store we
+            could open, so its column is Amazon only. Prices on both brands move often; treat these as a snapshot.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[680px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Pad (ASIN)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Amazon, 2 Jan 2027</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">WELLFIT store, 2 Jan 2027</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Incline</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Max user</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun 10% pad, black (B0FT38DHTT)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$139.98</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350+ lb (title)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT TM037 (B0G3W39ZMG)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$142.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$159.99 (sold out)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in Amazon bullets; 0-6-12% manual on store</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350+ lb (title)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun pink pad (B0HCCC7VXD)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$159.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350+ lb (title)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun pink pad (B0FT38T6Q8)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$159.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12% manual (bullets)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT pink 10% pad (B0DDKHWLLN)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$159.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">From $169.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun folding treadmill, Bosch (B0DHLB1PWT)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$249.98</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0/3/10% manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun 12% auto pad, Bosch (B0H6PLWDJZ)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.98</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">—</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6 levels to 12%, auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">375+ lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT 12% auto pad, Bosch (B0H6WZD58J)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99 as TM037 Pro (sold out)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–12% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">375 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT TM032, Bosch (B0FT7LK9DP)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$389.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$399.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–10% auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Three things stand out. First, there is no price reason to prefer one brand. The two basic pads are $3 apart and
+            the two 12% pads are one cent apart, which looks more like two sellers pricing against the same shopper than a
+            difference in what you get. Second, WELLFIT’s own store was not cheaper than Amazon on any pad we could match:
+            the TM037 was $159.99 on the store (and sold out) against $142.99 on Amazon, and the pink pad started at $169.99
+            against $159.99. Our <a href="/how-much-does-a-wellfit-treadmill-cost/" class="text-[#0F62FE] font-medium">WELLFIT treadmill cost</a> guide tracks
+            those store prices, sale banners and return fees over time. Third, Cardirun sells the same machine under more
+            than one listing. Its Bosch folding treadmill appeared three times, at $249.98, $249.99 and $239.97, and its pink
+            10% pad appears twice at $159.99 with bullets that no longer agree with each other.
+          </p>
+          <p>
+            Both brands also sell bigger treadmills, and that is where they stop overlapping so closely. WELLFIT’s Amazon
+            range runs to a 15% auto-incline, 500 lb treadmill at $849.99. Cardirun’s search results on 2 January 2027
+            included two newer full-size machines: a 10-level auto-incline, 450 lb treadmill with a 48 by 16.14-inch belt at
+            $599.99, and a 15% auto-incline, 500 lb folding treadmill with a 48 by 18.1-inch belt and 0.6 to 10 mph at
+            $999.99, both titled “Powered by Bosch”. Those are outside the scope of a walking pad comparison, but they show
+            Cardirun growing from a pad brand into a fuller range like WELLFIT’s.
+          </p>
+        </div>
+
+        <div id="basic-pads" class="scroll-mt-24">
+          <h2>Cardirun 10% Pad vs Wellfit TM037: The $140 Pair</h2>
+<p>
+            <strong>These two pads are the heart of the “Cardirun vs WELLFIT” question, and on paper they are the same
+            machine in different packaging: the Cardirun states more of its specifications, the WELLFIT states a
+            warranty.</strong> Both are flat walking pads with a handle bar that folds down for desk walking and folds up for
+            a faster walk or a light jog. The table puts what each Amazon listing says side by side.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the listing states</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cardirun 10% pad (B0FT38DHTT)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">WELLFIT TM037 (B0G3W39ZMG)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price, 2 Jan 2027</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$139.98</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$142.99</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in the bullets (store: 0-6-12% manual)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–3.8 mph walking, 0.6–6.2 mph running</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not in the bullets (store: 0.6–6.2 mph)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350+ lb (title)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350+ lb (title)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP (title)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not on Amazon (store: “Powered by Bosch® Motor”, no HP)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 x 16 in., slip-resistant</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 x 16 in., 5-layer cushioned</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handlebar buttons</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Start/Stop, Speed±, 3/6 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Start/Stop, 3/6 mph, Speed±</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Other controls</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mute remote, voice, app</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Mute remote, app, app voice control</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apps named</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Kinomap, Apple Health</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT, Kinomap, Apple Health</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt tracking</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Auto-alignment belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Auto-alignment belt</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folded height</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.0 in.</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3-yr frame, 1-yr motor or parts, lifetime tech support</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            Read closely, the overlap is striking. Both listings describe an auto-aligning belt, a 36 by 16-inch deck, a
+            phone or tablet holder, transport wheels and exactly the same four handlebar buttons. Both claim 350+ lb in the
+            title rather than the bullets. The differences are in what each seller chose to write down. Cardirun’s bullets
+            give the two speed modes and the incline; WELLFIT’s Amazon bullets give neither, so you have to go to WELLFIT’s
+            store, which lists a 0-6-12% manual incline and 0.6 to 6.2 mph for the TM037. That store figure is worth
+            noticing: it calls the current TM037 a 12% pad, where Cardirun’s black pad says 10%. We cannot tell you
+            whether that is a hardware change or a relabelled riser, because neither listing shows a measured angle.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Which $140 pad to buy</h3>
+          <p>
+            For most desk walkers, the WELLFIT. It costs $3 more and is the only one of the two whose Amazon listing puts
+            a warranty in writing. The Cardirun is the choice if you want the lower folded height (5.0 against 6 inches)
+            for a low bed or sofa, or if you would rather buy from the listing that states its speed and incline on Amazon
+            itself. Whichever you pick, screenshot the listing on the day you order: a warranty line or a spec that
+            disappears later is hard to argue over if you cannot show what you were promised.
+          </p>
+          <p>
+            Both pads are slow machines. The 3.8 mph walking-mode cap applies with the handle down on the Cardirun, and the
+            6.2 mph top speed with the handle up is a brisk walk or a very light jog on a 36-inch belt. If you want to run,
+            neither brand’s 10% pad is the right tool; skip ahead to the 12% pads, which have a 40-inch belt and 7.6 mph.
+          </p>
+        </div>
+
+        <div id="pink-pads" class="scroll-mt-24">
+          <h2>The Pink Pads: Three Listings at $159.99</h2>
+<p>
+            <strong>Both brands charge $159.99 for a pink version of their 10% pad, $17 to $20 more than the black one, and
+            the WELLFIT listing is the best described of the three.</strong> On 2 January 2027 Cardirun had two pink
+            listings and WELLFIT one, all at the same price.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the listing states</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">WELLFIT pink (B0DDKHWLLN)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cardirun pink (B0HCCC7VXD)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cardirun pink (B0FT38T6Q8)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% manual, tool-free</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">10% manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12% manual (bullets)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–3.8 / 0.6–6.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–3.8 / 0.6–6.2 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–3.8 / 0.6–6.2 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350+ lb (title)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">350 lb, steel frame</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP, under 40 dB</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3.0 HP, below 45 dB</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 x 16 in., 7 layers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 x 16 in., 5 layers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">36 x 16 in., 7 layers</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Shock absorbers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8 silicone + 2 rubber pads</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8 silicone</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">8</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Size / weight</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">41 x 19.5 x 4.4 in., 42.2 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.0 in. folded</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 in. folded</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apps</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WellFit app voice control, Zwift, Kinomap</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Popular fitness apps”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Compatible fitness app”</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The two Cardirun pink listings are a good example of why you should read the bullets of the exact listing you
+            buy. They share a price and most of a title, but one gives a 10% incline, a five-layer belt and under 40 dB, and
+            the other gives a 12% incline, a seven-layer belt and below 45 dB. When our Cardirun guide read the pink
+            listings on 19 December 2026 they gave 10%; on 2 January 2027 the B0FT38T6Q8 bullets said 12% while its title
+            still said only “with Incline”. Either the pad has changed or the copy has. Ask the seller which you will
+            receive, and keep the answer.
+          </p>
+          <p>
+            The WELLFIT pink pad has no such contradiction, and it is the only pad on this page whose Amazon listing gives
+            its own weight (42.2 lb) and unfolded size. It also names Zwift alongside Kinomap. If you want a pink pad, it is
+            the one to buy; if colour does not matter, the black pads do the same job for $17 to $20 less.
+          </p>
+        </div>
+
+        <div id="auto-incline" class="scroll-mt-24">
+          <h2>Cardirun vs Wellfit 12% Auto Incline Pads</h2>
+<p>
+            <strong>The two brands’ powered-incline pads are near copies, down to the wording of their titles, and the
+            deciding difference is again the warranty: Cardirun’s listing states two years, WELLFIT’s Amazon listing states
+            nothing and its store says one year.</strong> Both titles read “Walking Pad with 12% Auto Incline & Handle Bar,
+            Powered by Bosch® | 375+ LBS Capacity, 40" x 16" … Belt, Max 7.6 MPH”.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the listing states</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cardirun 12% (B0H6PLWDJZ)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">WELLFIT 12% (B0H6WZD58J)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price, 2 Jan 2027</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.98</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$299.99 (store: $299.99, sold out)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6 levels up to 12%, auto</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–12% auto (store: 6 levels)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Up to 7.6 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–7.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">375 lb, reinforced steel frame</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">375 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bosch brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bosch brushless (store: 3.5 HP brushless)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Noise</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Under 40 dB (store: under 40 dB and under 45 dB)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40 x 16 in., multi-layer cushioning</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40 x 16 in., 7 layers, 8 silicone absorbers</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Controls</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console, remote, voice, companion app</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">6 console buttons, remote, voice, WELLFIT App</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Apps named</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Popular fitness apps”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT, Kinomap, Apple Health</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Folded height</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5.5 in. (store: 6.9 in.)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Maintenance features</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Magnetic safety key</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Auto-alignment belt, lubrication port</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 years + lifetime technical support</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None on Amazon (store: 1 year)</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            WELLFIT writes the fuller spec sheet. Its listing gives a noise figure, a folded height, a lubrication port and
+            an auto-aligning belt, and names its own app along with Kinomap and Apple Health. Cardirun’s listing gives the
+            core figures and then a warranty paragraph: “backed by a 2-year warranty, lifetime technical support, and
+            responsive customer service”, offering help with assembly, replacement parts and troubleshooting. Both describe
+            the motor only as a Bosch brushless unit on Amazon. WELLFIT’s store adds 3.5 HP; our <a href="/bosch-treadmill-motor/" class="text-[#0F62FE] font-medium">Bosch treadmill motor</a> guide explains what the Bosch badge on these budget pads
+            does and does not tell you.
+          </p>
+          <p>
+            WELLFIT’s own figures do not all agree. The store’s TM037 Pro page gives under 40 dB in its main specifications
+            and under 45 dB in a Bosch comparison on the same page, and a folded height of 6.9 inches where the Amazon
+            listing says 5.5 inches. Those are small gaps, but if you are buying for a quiet office or a low bed, they are
+            the two numbers you care about. Measure the gap under your furniture against the larger figure.
+          </p>
+          <h3 class="text-xl font-bold text-gray-900 mt-8 mb-3">Which 12% pad to buy</h3>
+          <p>
+            The Cardirun, for most buyers. A pad with a motorized lift has more to go wrong than a flat 10% pad, and the
+            Cardirun is the only one of the two whose Amazon listing commits to a term longer than a year. Pick the WELLFIT
+            if you want the named app with Kinomap and Apple Health listed, or if you trust WELLFIT’s published support pages
+            more than an Amazon-only brand. The hardware claims give you no reason to choose one over the other.
+          </p>
+        </div>
+
+        <div id="four-hundred-lb" class="scroll-mt-24">
+          <h2>For 400 lb: Cardirun Folding Treadmill vs Wellfit TM032</h2>
+<p>
+            <strong>Above the 12% pads the two brands stop matching: Cardirun’s 400 lb machine is a $249.98 folding treadmill
+            with a manual incline, and WELLFIT’s is a $389.99 pad with a powered incline and an adjustable handrail.</strong> Both are worth knowing about if the 350 to 375 lb pads are too close to your weight.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What the listing states</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Cardirun folding treadmill (B0DHLB1PWT)</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">WELLFIT TM032 (B0FT7LK9DP)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Price, 2 Jan 2027</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$249.98</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$389.99 (store: $399.99)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0, 3 or 10%, manual</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0–10% auto</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Speed</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1.0–7.6 mph</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">0.6–8.6 mph</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Max user</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Motor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bosch brushless</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Bosch brushless, under 45 dB</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Belt</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">40 x 16 in., 7 layers</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">44 x 17 in., 7 layers</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Handrail</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Fixed, with pulse sensor</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 heights, 30.5–41 in.</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Extras</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">12 programs, speaker, hydraulic fold</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Phone and tablet holder</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">App</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Voice control “in the Wellfit App”, Kinomap, Apple Health</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Console, remote, voice and apps</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Assembly</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">95% pre-assembled</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Ready to use out of the box</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Warranty stated</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">None</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The Cardirun is the better value: the same 400 lb rating for $140 less, plus a pulse sensor, a speaker and
+            programs. The WELLFIT is the better machine for a household: a powered incline you change mid-walk, a belt
+            four inches longer and an inch wider, and a handrail that adjusts from 30.5 to 41 inches, which suits a tall
+            and a short user sharing one pad. Neither listing states a warranty, so ask before you buy.
+          </p>
+          <p>
+            This Cardirun listing is also the clearest evidence of a shared platform between the brands: it tells you to
+            control the treadmill “using the voice command feature in the Wellfit App”. That is a Cardirun machine on
+            Amazon pointing buyers to WELLFIT’s software, stated in its own words.
+          </p>
+        </div>
+
+        <div id="shared-platform" class="scroll-mt-24">
+          <h2>Is Cardirun the Same as WELLFIT? What the Listings Share</h2>
+<p>
+            <strong>The listings show a shared app and near-identical product copy, but no source we could read says the two
+            brands are one company or that their pads come from the same factory.</strong> Here is what is stated, and by whom,
+            on 2 January 2027.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[600px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Shared detail</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Where it is stated</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">What it shows</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Voice control “in the Wellfit App”</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun folding treadmill listing (B0DHLB1PWT)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A Cardirun machine uses WELLFIT’s app</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same handlebar buttons (Start/Stop, Speed±, 3/6 mph)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun 10% pad and WELLFIT TM037 listings</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matching control layout</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same title wording for the 12% pads</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">B0H6PLWDJZ and B0H6WZD58J</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matching listing copy</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same figures: 375 lb, 40 x 16 in., 7.6 mph, Bosch</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Both 12% pad listings</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matching specifications as claimed</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“Auto-alignment belt”, Kinomap, Apple Health</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun 10% pad, WELLFIT TM037 and 12% pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Matching feature claims</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Brand ownership, factory, maker</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Not stated by either brand</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Unknown</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            WELLFIT does publish something about itself. Its About page names the company as WELLFITNESS INC, at 8 The Green,
+            Ste D, Dover, DE 19901, a Delaware registered address; it does not say where the machines are made, and it does
+            not mention Cardirun. Cardirun publishes nothing we could reach: its website returned a “service unavailable”
+            error on 2 January 2027, and its Amazon listings give no company name or address. So the honest answer to “is
+            Cardirun the same as WELLFIT?” is that we cannot tell.
+          </p>
+          <p>
+            There is also a small change worth recording. When our Cardirun guide read the Cardirun 12% pad’s listing on
+            19 December 2026, it named “the WELLFIT companion app”; on 2 January 2027 the same listing said only “companion
+            app”. The folding treadmill listing still names the Wellfit App. Sellers edit listings all the time, so do not
+            read too much into that, but it means the 12% Cardirun may or may not ship with WELLFIT’s app in future.
+          </p>
+          <p>
+            Why does it matter? Partly because a shared app means shared software behaviour: if one brand’s pad pairs with
+            the WELLFIT app, its connection quirks and updates are WELLFIT’s. Our <a href="/wellfit-walking-pad-troubleshooting/" class="text-[#0F62FE] font-medium">WELLFIT walking pad troubleshooting</a> guide covers the app,
+            remote and error-code problems owners report, and much of it is worth reading before you buy either brand’s
+            two-in-one pad. Mostly, though, it matters because if the hardware claims are the same, the thing you are
+            really choosing between is the seller: whose warranty is in writing, and who answers the email.
+          </p>
+        </div>
+
+        <div id="warranty" class="scroll-mt-24">
+          <h2>Warranty and Support: Where the Brands Really Differ</h2>
+<p>
+            <strong>Neither brand states a warranty consistently. Cardirun states two years on one listing and nothing on
+            the rest; WELLFIT states 3 years on the frame on one Amazon listing, while its own warranty policy gives 1 year
+            on the frame and 180 days on other parts.</strong> The table collects every term we could read on 2 January
+            2027.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[620px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Source</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Warranty stated</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun 12% auto pad, Amazon (B0H6PLWDJZ)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">2 years, lifetime technical support</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun 10% pad, both pink pads, folding treadmill, Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No term stated</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT TM037, Amazon (B0G3W39ZMG)</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">3-year frame, 1-year motor or parts “support”, lifetime tech support, “24-month satisfaction”</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT pink pad, 12% pad and TM032, Amazon</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">No term stated in the bullets</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT store, TM037 Pro page</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">1-year warranty, 30-day risk-free return</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT store, TM037 page and home page</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">“1-3 Year Warranty” banner, not model-specific</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT warranty policy page</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Frame 1 year (3 years on TM029 Pro, TM029 FOLD, TM007, TM007MAX); other parts 180 days</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            WELLFIT’s warranty policy sets conditions that matter for an Amazon buyer. It applies to the original purchaser
+            (or a gift recipient with proof of purchase) of a product bought new “from WELLFIT or an authorized reseller”,
+            for personal household use only, and claims need photo or video evidence and proof of purchase. The page does not
+            say whether an Amazon order counts as an authorized reseller purchase. Its support hours are Monday to Friday,
+            9:00 am to 3:00 pm GMT+8, which is the evening and small hours in the United States, and the contact email is
+            service@wellfittreadmill.com. The running deck, the policy says, counts as a part, not the frame, so it falls
+            under the 180-day term.
+          </p>
+          <p>
+            The 3-year frame line on the TM037’s Amazon listing and the 1-year frame term on WELLFIT’s policy page cannot both
+            be the whole story. The word “support” in the Amazon wording (“3-year frame support, 1-year motor or parts
+            support”) may be doing some work. If the longer term is why you chose WELLFIT, message the seller through Amazon
+            before ordering, ask which term applies to an Amazon purchase of that ASIN, and keep the reply with a screenshot
+            of the listing.
+          </p>
+          <p>
+            Cardirun’s position is simpler and thinner. Its 12% pad states two years; everything else states nothing, and the
+            listings close with “Any questions, please reach out to us”, which in practice means Amazon’s Contact Seller
+            button. With no website we could reach, no published policy and no manuals we could find, Amazon’s own return
+            window is the protection you can count on for most Cardirun pads. Check the “Sold by” and “Ships from” lines
+            in the buy box before you order, because they decide whose return terms apply.
+          </p>
+        </div>
+
+        <div id="reviews" class="scroll-mt-24">
+          <h2>Are WELLFIT Walking Pad Reviews Reliable? And Cardirun’s?</h2>
+<p>
+            <strong>Treat the review scores on both brands as a rough signal, not proof: the listings are near-identical, the
+            same machine is sold under several listings, and WELLFIT’s store hosts its own reviews.</strong> We do not
+            quote or rate reviews on this page, but we can tell you what to check before trusting them.
+          </p>
+          <p>
+            WELLFIT’s store showed review counts on its walking pads on 2 January 2027: 266 on the TM037, 137 on the TM037 Pro,
+            125 on the pink pad and 90 on the TM032. Those reviews sit on a store the seller runs, so the seller controls what
+            is shown. They are useful for owner photos and setup tips, less so as an independent verdict. Cardirun has no store
+            we could open, so its only reviews are on Amazon.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[560px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Check</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why it matters for these two brands</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Is the review for this exact ASIN and colour?</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Each brand sells the same pad under several listings, and details differ between them (10% vs 12%, 40 vs 45 dB)</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">When was it written?</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Listings change: the pink Cardirun moved from 10% to 12% in its bullets within two weeks</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Does it mention a warranty claim?</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The stated terms conflict, so real claim outcomes tell you more than any star score</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Is it from the first week?</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A pad that arrived working says little about how it holds up after months of desk use</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Does it describe the app?</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Both brands can route you to the WELLFIT app, so app complaints may apply to either</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            The most useful reviews for this comparison are the three-star and two-star ones written after three months or
+            more, because they describe how a pad behaves once the novelty wears off and whether the seller answered. A long
+            run of short five-star reviews from the first few days tells you the pad arrived working, which is all it can
+            tell you. The “caridum are wellfit walkingpad reviews” searches we see suggest many shoppers are asking exactly
+            this: whether the two brands’ reviews reflect one product. On the evidence of the listings, they may well describe
+            very similar hardware, so read both brands’ reviews for the pad type you want, then choose on the warranty.
+          </p>
+          <p>
+            Our <a href="/wellfit-tm037-treadmill/" class="text-[#0F62FE] font-medium">Wellfit TM037</a> review sets out the complaints that come up most on
+            that pad, and the WELLFIT brand guide covers what the complaint paperwork shows across the range.
+          </p>
+        </div>
+
+        <div id="who-buys-which" class="scroll-mt-24">
+          <h2>Cardirun or WELLFIT: Which Walking Pad to Buy</h2>
+<p>
+            <strong>Pick by the pad type first, then by whichever listing states the warranty.</strong> Here is the verdict
+            by buyer, at 2 January 2027 Amazon prices.
+          </p>
+          <div class="not-prose overflow-x-auto my-8"><table class="min-w-[580px] w-full text-sm border-collapse">
+            <thead>
+              <tr><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">If you want…</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Buy</th><th class="text-left font-black text-gray-900 border-b border-gray-200 py-2 pr-4">Why</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The cheapest desk pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun 10% pad, $139.98</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Lowest price; both speed modes and the incline stated on Amazon</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A cheap pad with a written warranty</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT TM037, $142.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">$3 more, with a 3-year frame and 1-year motor or parts line</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A pink pad</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT pink 10% pad, $159.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">The most complete listing; no 10% vs 12% confusion</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A powered incline</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun 12% auto pad, $299.98</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Same claims as the WELLFIT, plus a stated 2-year warranty</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A powered incline with a named app</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT 12% auto pad, $299.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT App, Kinomap and Apple Health named; noise and fold figures</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb on a budget</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Cardirun folding treadmill, $249.98</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">400 lb, handrails and pulse sensor for $140 less than the TM032</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">A pad shared by tall and short users</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">WELLFIT TM032, $389.99</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">5 handrail heights, 44 x 17 in. belt, auto 10% incline</td></tr>
+              <tr><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Real running</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">Neither</td><td class="border-b border-gray-100 py-2 pr-4 text-gray-700">7.6 to 8.6 mph on a 36 to 44-inch belt is walking and light jogging</td></tr>
+            </tbody>
+          </table></div>
+          <p>
+            If you are still undecided between two near-identical pads, ask three questions. Which listing states a warranty
+            for the exact ASIN you are buying? Will the pad fit under your furniture at the larger of the folded heights
+            quoted? And do you want to rely on an app named in the listing, or are you happy with the remote? For the 10% pad
+            those answers usually point to WELLFIT; for the 12% pad, to Cardirun.
+          </p>
+          <p>
+            Whichever you buy, set it up the way a budget pad needs: on a hard, level surface or a firm mat, with the belt
+            checked for centring after the first few hours, and a lubrication routine from day one. These pads have short
+            decks and small rollers, so they reward the light, regular care that keeps a belt from slipping or overheating.
+            And keep your order page, the listing screenshot and any seller messages together, because with both brands the
+            written record is your warranty.
+          </p>
+        </div>
+
+        <!-- Common mistakes -->
+        <div id="common-mistakes" class="scroll-mt-24">
+          <h2>Avoid These When Choosing Between Cardirun and WELLFIT</h2>
+          <p>With two brands this alike, most mistakes come from trusting the title over the bullets, or the price over the warranty.</p>
+          <ol class="ed-mistakes not-prose">
+            <li>
+              <h3>Choosing on a $3 price gap</h3>
+              <p>The basic pads were $3 apart and the 12% pads one cent apart on 2 January 2027. That gap is noise. The warranty stated for the exact listing is the real difference, so compare that first and pay the extra few dollars for the written term.</p>
+            </li>
+            <li>
+              <h3>Assuming every listing of a pad is the same</h3>
+              <p>Cardirun’s two pink listings at $159.99 give different inclines (10% and 12%), belts and noise figures. Read the bullets of the ASIN in your basket, not a similar listing, and ask the seller if two listings disagree.</p>
+            </li>
+            <li>
+              <h3>Taking a warranty line at face value</h3>
+              <p>WELLFIT’s TM037 Amazon listing says 3-year frame support; WELLFIT’s own policy page says 1 year on the frame and 180 days on parts, for purchases from WELLFIT or an authorized reseller. Get the term for an Amazon order confirmed in a seller message before you buy.</p>
+            </li>
+            <li>
+              <h3>Buying a 10% pad to run on</h3>
+              <p>Both brands’ 10% pads top out at 6.2 mph with the handle up on a 36-inch belt, and cap walking mode at 3.8 mph. If you want to jog regularly, start at the 12% pads (40-inch belt, 7.6 mph) or WELLFIT’s TM032 (44-inch belt, 8.6 mph).</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- The bottom line -->
+        <div id="bottom-line" class="ed-bottomline">
+          <h2>Which one to buy</h2>
+          <p>
+            <strong class="text-white">Cardirun and WELLFIT sell walking pads that are, on paper, the same machines at the same
+            prices.</strong> On 2 January 2027 the 10% two-in-one pads cost $139.98 and $142.99 on Amazon, the 12%
+            auto-incline Bosch pads $299.98 and $299.99, with matching 350 lb and 375 lb claims, matching belts and, on one
+            Cardirun listing, WELLFIT’s own app. Nothing we could read says they come from the same company or factory, and
+            nothing in the specifications gives you a reason to prefer one brand’s hardware.
+          </p>
+          <p>
+            So choose on the paperwork. For the basic pad, buy the WELLFIT TM037, the listing with a written warranty line; for
+            the 12% auto-incline pad, buy the Cardirun, the one that states two years. Either way, screenshot the listing,
+            confirm the warranty with the seller, and keep the reply. For more on the WELLFIT pad this page starts from, see
+            our <a href="/wellfit-tm037-treadmill/" class="text-[#5AA9FF] font-bold no-underline">Wellfit TM037 review</a>.
+          </p>
+        </div>
+
+        <aside class="ed-more not-prose">
+          <div class="ed-more-k">Keep reading</div>
+          <ul>
+            <li><a href="/wellfit-tm037-treadmill/">Wellfit TM037 Treadmill Review</a></li>
+            <li><a href="/cardirun-walking-pad/">Cardirun Walking Pad Reviews</a></li>
+          </ul>
+        </aside>
+
+        <!-- FAQ -->
+        <section id="faq" class="ed-faq scroll-mt-24">
+          <h2>Frequently asked questions</h2>
+          <details open>
+            <summary><h3>Is Cardirun or WELLFIT better for a walking pad?</h3></summary>
+            <p class="faq-a">
+              Neither is better on hardware: their pads claim the same figures at almost the same prices (the 10% pads $139.98 and $142.99, the 12% auto pads $299.98 and $299.99 on Amazon on 2 January 2027). Choose the WELLFIT TM037 for the basic pad and the Cardirun for the 12% pad, because those are the listings that state a warranty.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is Cardirun the same company as WELLFIT?</h3></summary>
+            <p class="faq-a">
+              We cannot say. A Cardirun folding treadmill listing tells buyers to use voice control in the Wellfit App, and the two brands’ pads share button layouts, title wording and figures. But neither brand says who makes its pads, and a shared app does not prove a shared owner or factory.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Are WELLFIT walking pad reviews reliable?</h3></summary>
+            <p class="faq-a">
+              Use them as a rough signal. WELLFIT’s store shows its own reviews (266 on the TM037 on 2 January 2027), which the seller hosts, and both brands sell the same pad under several Amazon listings. Read reviews for the exact ASIN, favour ones written months after purchase, and look for warranty-claim outcomes.
+            </p>
+          </details>
+          <details>
+            <summary><h3>What warranty do Cardirun and WELLFIT walking pads have?</h3></summary>
+            <p class="faq-a">
+              Cardirun’s 12% auto pad states 2 years; its other listings state none. WELLFIT’s TM037 Amazon listing states a 3-year frame and 1-year motor or parts term, but WELLFIT’s warranty policy gives 1 year on the frame and 180 days on other parts. Confirm the term for your ASIN with the seller in writing.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Which has the higher weight limit, Cardirun or WELLFIT?</h3></summary>
+            <p class="faq-a">
+              They match. The 10% pads claim 350 lb, the 12% auto pads 375 lb, and each brand sells a 400 lb machine: Cardirun’s folding treadmill at $249.98 and WELLFIT’s TM032 at $389.99 on 2 January 2027. Keep some headroom below the rating for a longer motor and belt life.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Do Cardirun walking pads use the WELLFIT app?</h3></summary>
+            <p class="faq-a">
+              At least one does. The Cardirun folding treadmill listing names voice control in the Wellfit App on 2 January 2027. Cardirun’s 12% pad named the WELLFIT app in December 2026 but now says only “companion app”, and the 10% pad lists Kinomap and Apple Health.
+            </p>
+          </details>
+          <details>
+            <summary><h3>Is the WELLFIT TM037 the same as the Cardirun 10% walking pad?</h3></summary>
+            <p class="faq-a">
+              They are very close on paper: both have a 36 by 16-inch belt, the same four handlebar buttons, an auto-aligning belt and a 350+ lb title claim. The Cardirun states a 10% incline and folds to 5.0 inches; WELLFIT’s store lists the TM037 at 12% and it folds to 6 inches.
+            </p>
+          </details>
+        </section>
+
+        <!-- Why trust us -->
+        <section id="why-trust-us" class="ed-trust not-prose">
+          <h2>Why trust Treadmill Reviews USA?</h2>
+          <p>
+            Every recommendation is checked against the numbers that matter for a treadmill: the maker's own
+            listing and manual, at least one independent source, the warranty terms and the CPSC recall
+            database. Where sources disagree we say so rather than pick a number, we say plainly when a
+            machine has not been tested hands-on, and we never accept payment for a placement. <a href="/editorial-standards/">Read our review process.</a>
+          </p>
+          <div class="author-card">
+            <img src="/authors/shaheer-ali-khan.png" alt="Shaheer Ali Khan, PhD" width="56" height="56" loading="lazy" />
+            <div>
+              <div class="ac-k">Written by</div>
+              <div class="ac-n"><a href="/editorial-standards/#who" rel="author">Shaheer Ali Khan, PhD</a></div>
+              <p class="ac-b">
+                Exercise Physiology &amp; Biomechanics Specialist · ACSM-EP, CSCS. PhD in Kinesiology
+                (Biomechanics), University of Michigan. His evaluations look at motor performance, belt
+                stability, shock absorption, incline accuracy, noise and long-term durability. <a href="https://www.linkedin.com/in/shaheer-ali-khan-data/" rel="noopener" target="_blank">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      {MORE.length > 0 && (
+        <nav class="more-in" aria-label="More in Compare">
+          <h2 class="section-title">More in Compare</h2>
+          <ul>
+            {MORE.map((p) => <li><a href={p.url}>{p.title}</a></li>)}
+          </ul>
+          <a href="/compare/" class="btn-ghost">See all Compare</a>
+        </nav>
+      )}
+
+      <!-- Related -->
+      <section class="ed-related" aria-label="Related Cardirun and WELLFIT Guides">
+        <h2 class="section-title">Readers also read</h2>
+        <div class="card-grid">
+          <a href="/wellfit-tm037-treadmill/" class="card">
+            <div class="c-kicker">Parent Review</div>
+            <div class="c-title">Wellfit TM037 Treadmill Review</div>
+            <p class="c-blurb">The WELLFIT pad this comparison starts from: specs, motor claims, complaints and who should buy it.</p>
+          </a>
+          <a href="/cardirun-walking-pad/" class="card">
+            <div class="c-kicker">Brand Guide</div>
+            <div class="c-title">Cardirun Walking Pad Reviews</div>
+            <p class="c-blurb">Every Cardirun listing on Amazon, the gaps in the bullets and the one with a warranty.</p>
+          </a>
+          <a href="/wellfit-treadmills/" class="card">
+            <div class="c-kicker">Brand Guide</div>
+            <div class="c-title">WELLFIT Treadmill Reviews</div>
+            <p class="c-blurb">All 15 WELLFIT listings, the store vs Amazon, and what the complaints show.</p>
+          </a>
+          <a href="/how-much-does-a-wellfit-treadmill-cost/" class="card">
+            <div class="c-kicker">Price Guide</div>
+            <div class="c-title">How Much Does a WELLFIT Treadmill Cost?</div>
+            <p class="c-blurb">WELLFIT prices by model, sale banners, return fees and extended warranty costs.</p>
+          </a>
+          <a href="/wellfit-walking-pad-troubleshooting/" class="card">
+            <div class="c-kicker">Fix</div>
+            <div class="c-title">WELLFIT Walking Pad Troubleshooting</div>
+            <p class="c-blurb">Error codes, remote pairing, the 3.8 mph cap and belt problems, step by step.</p>
+          </a>
+          <a href="/walking-pad-brands-compared/" class="card">
+            <div class="c-kicker">Comparison</div>
+            <div class="c-title">Walking Pad Brands Compared</div>
+            <p class="c-blurb">Eleven walking pad brands side by side on price, incline, weight limit and warranty.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</Layout>
