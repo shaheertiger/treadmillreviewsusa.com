@@ -18,7 +18,7 @@ The daily run writes these six. Each engine's picks come from the page types tha
 
 - **PICK** `how-to-update-proform-treadmill` → /proform-treadmill-troubleshooting/ (FROZEN, rising 13 → 16): "how to update pro-form treadmill" 3 imp, "pro form ifit treadmill white screen fix" 3 imp (how-to/fix)
 - **PICK** `yesoul-t5-plus-vs-t5-max` → /yesoul-treadmills/ (FROZEN, Bing 15): "tapis roulant yesoul t5 plus vs", "yesoul t5 max treadmill test" (compare)
-- **PICK** `lifesmart-tm2000c-treadmill` → /lifesmart-treadmills/ (FROZEN, rising 15 → 19): "tm2000c" 3 imp (model review)
+- **PICK** `proform-sport-1200-treadmill` → /proform-treadmill-troubleshooting/ (FROZEN): "proform sport 1200 treadmill troubleshooting" 2 imp (model + fix). Replaced lifesmart-tm2000c-treadmill: no TM2000C listing on Amazon since 7 Dec and no manual on manualslib; lifesmart.com 503.
 
 **DuckDuckGo** (975 visitors 26 Dec-1 Jan)
 
