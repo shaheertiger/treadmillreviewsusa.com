@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Buying Guides', url: '/guides/' },
   kicker: 'Buying Guide',
   updated: 'January 2027',
-  updatedLong: 'January 1, 2027',
+  updatedLong: 'January 2, 2027',
   published: '2027-01-01',
-  modified: '2027-01-01',
+  modified: '2027-01-02',
   socialProof: '1.0k',
   h1: ['Do Walking Pads Need Electricity?', 'Motors, Plugs and Manual Options'],
   standfirst:

@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'ProForm Treadmill Speeds Up on Its Own',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-18',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   h1: ['ProForm Treadmill Speeds Up on Its Own?', 'What Your Console Is Doing, and When It Is a Fault'],
   standfirst:
     'Most ProForm treadmills that change speed by themselves are running something designed to do exactly that: an iFIT class, Smart Adjust, a one-minute programme segment, an older HeartRateControl workout or an iFIT app on a phone. Which one depends on the console you own. If the belt speeds up in plain manual mode, pull the key, unplug it and treat it as a fault.',

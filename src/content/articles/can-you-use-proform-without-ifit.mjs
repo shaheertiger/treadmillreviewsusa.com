@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Question Answered',
   updated: 'January 2027',
-  updatedLong: 'January 1, 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-07',
-  modified: '2027-01-01',
+  modified: '2027-01-02',
   h1: ['Can You Use a ProForm', 'Without iFIT?'],
   standfirst:
     'Yes. Every ProForm treadmill runs in manual mode with no paid iFIT membership: the belt, the speed and incline buttons and the full hardware range all work. What you lose is the class library, the automatic trainer control and, on the touchscreen models, the streaming apps.',

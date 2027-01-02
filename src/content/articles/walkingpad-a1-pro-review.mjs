@@ -17,10 +17,10 @@ export default {
   description: "The WalkingPad A1 Pro is still sold at $499 and folds to 32.5 in. long. Check whether it is the 230 or 300 lb version, and compare the $299 Z1 and $399 C2.",
   crumbLabel: 'WalkingPad A1 Pro Review',
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-11-05',
-  modified: '2026-12-28',
+  modified: '2027-01-02',
   socialProof: '1.2k',
   h1: ['WalkingPad A1 Pro', 'Under-Desk Treadmill Review'],
   standfirst:

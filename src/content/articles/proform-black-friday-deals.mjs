@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'ProForm Black Friday Deals',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Black Friday 2026',
-  updated: 'November 2026',
-  updatedLong: 'November 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-11-23',
-  modified: '2026-11-30',
+  modified: '2027-01-02',
   socialProof: '1.2k',
   h1: ['ProForm Treadmill', 'Black Friday Deals 2026'],
   standfirst:

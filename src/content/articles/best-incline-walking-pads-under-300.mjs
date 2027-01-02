@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Incline Walking Pads Under $300',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-29',
-  modified: '2026-12-31',
+  modified: '2027-01-02',
   method:
     'How we chose: Amazon listings (titles and bullet points) read through Amazon’s product API on 29 Dec 2026, every pick priced between $200 and $300 that day. Not tested hands-on.',
   h1: ['Best Incline Walking Pads', 'Under $300'],

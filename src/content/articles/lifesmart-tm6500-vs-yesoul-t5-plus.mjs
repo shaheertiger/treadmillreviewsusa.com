@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'LifeSmart TM6500 vs Yesoul T5 Plus',
   breadcrumb: { name: 'Comparisons', url: '/compare/' },
   kicker: 'Comparison',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-20',
-  modified: '2026-12-28',
+  modified: '2027-01-02',
   h1: ['LifeSmart TM6500', 'vs Yesoul T5 Plus'],
   standfirst:
     'Two big-screen folding treadmills on a 20 by 60-inch deck, built for different jobs. The LifeSmart TM6500 is the runner’s machine: 14 mph, -3% to 15% incline, a 22-inch pivoting touchscreen and a deck that folds itself, sold only through Costco with a one-year warranty. The Yesoul T5 Plus is the walker’s machine: 30% incline, 350 lb, a 21.5-inch swivel screen fed by your phone, and five years on the frame, for $1,399.99 at Yesoul on 20 December 2026.',

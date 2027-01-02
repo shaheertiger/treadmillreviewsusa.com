@@ -21,10 +21,10 @@ export default {
   crumbLabel: 'Cardirun Walking Pad',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-19',
-  modified: '2026-12-28',
+  modified: '2027-01-02',
   h1: ['Cardirun Walking Pad Reviews:', 'Four Models, Checked'],
   standfirst:
     'Cardirun sells four machines on Amazon US, spread over eight listings, from $139.99 to $299.99 on 19 December 2026. The $139.99 10% Incline Walking Pad with a handle bar is the value pick for desk walking: 350 lb, 6.2 mph with the handle up and a 36 by 16-inch belt. The $299.99 12% Auto Incline pad is the one to buy for a powered slope, and the only Cardirun listing that states a warranty (two years).',

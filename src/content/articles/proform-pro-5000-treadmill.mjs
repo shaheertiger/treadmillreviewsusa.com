@@ -5,10 +5,10 @@ export default {
     "The ProForm Pro 5000 has running specs at a mid-market price: a 3.75 CHP motor, a 22 x 60-inch deck and decline to -3%. The catch is the iFIT console's cost.",
   crumbLabel: 'ProForm Pro 5000',
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-09-15',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   socialProof: '2.4k',
   h1: ['ProForm Pro 5000', 'Treadmill Review'],
   standfirst:

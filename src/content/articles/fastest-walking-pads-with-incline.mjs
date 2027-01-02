@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Fastest Walking Pads With Incline',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-16',
-  modified: '2026-12-31',
+  modified: '2027-01-02',
   socialProof: '1.1k',
   h1: ['Fastest Walking Pads', 'With Incline'],
   standfirst:

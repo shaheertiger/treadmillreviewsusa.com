@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'ProForm Incline Not Working',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-07',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   h1: ['ProForm Treadmill Incline Not Working:', 'Calibration, Stuck Levels, Decline and iFIT'],
   standfirst:
     'Every ProForm manual we read gives the same fix for an incline that will not move, sticks at one level or reads wrong: calibrate the incline system. How you start the calibration depends on your console, and there are three ways in. If calibration does not work, the cause is mechanical or electrical: the incline motor, its frame and pins, the upright wire or the controller.',

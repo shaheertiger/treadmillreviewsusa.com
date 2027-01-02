@@ -7,9 +7,9 @@ export default {
   kicker: 'Buying Guide',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   updated: 'January 2027',
-  updatedLong: 'January 1, 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-11-21',
-  modified: '2027-01-01',
+  modified: '2027-01-02',
   socialProof: '1.6k',
   h1: ['Best Treadmills for Hiking', 'Incline and Decline for Trail Prep'],
   standfirst:

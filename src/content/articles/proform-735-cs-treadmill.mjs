@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'ProForm 735 CS Treadmill',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-30',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   socialProof: '1.0k',
   h1: ['ProForm 735CS Troubleshooting:', 'Power, Belt, Incline and Display Fixes From the 735 CS Manual'],
   standfirst:

@@ -10,9 +10,9 @@ export default {
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
   updated: 'January 2027',
-  updatedLong: 'January 1, 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-31',
-  modified: '2027-01-01',
+  modified: '2027-01-02',
   h1: ['20 Inch Wide', 'Walking Pads'],
   standfirst:
     'A 20-inch belt is the width of most home treadmills, and only a handful of walking pads have one. On 31 December 2026 we found six machines sold as walking pads or under the WalkingPad name whose Amazon listing or maker states a belt or running surface of about 20 inches, from the $699.99 Sunny Auto Incline to LifeSpan’s $1,799 all-day desk pad. Bowflex does not sell a walking pad at all.',

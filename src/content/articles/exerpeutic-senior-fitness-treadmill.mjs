@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Exerpeutic Senior Fitness Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-21',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   h1: ['Senior Fitness Treadmill Reviews:', 'The Exerpeutic 4002'],
   standfirst:
     'Exerpeutic’s Senior Fitness Treadmill is a walking-only machine with padded rails along both sides, an extra front rail, a 0.3 mph start and a 400 lb rating. At $349 on Amazon on 21 December 2026 it is one of the cheapest full-rail treadmills sold for older walkers. Here is what its listing and its maker actually say, what they leave out, and who should buy it.',

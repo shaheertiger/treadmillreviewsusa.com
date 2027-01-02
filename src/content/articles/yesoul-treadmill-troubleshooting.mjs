@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'Yesoul Treadmill Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-01',
-  modified: '2026-12-28',
+  modified: '2027-01-02',
   socialProof: '1.0k',
   h1: ['Yesoul Treadmill Troubleshooting:', 'Error Codes, Safety Key, Remote, App and Belt'],
   standfirst:

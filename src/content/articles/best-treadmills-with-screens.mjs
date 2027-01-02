@@ -5,10 +5,10 @@ export default {
   crumbLabel: 'Best Treadmills With Screens',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 21, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-11-05',
-  modified: '2026-12-21',
+  modified: '2027-01-02',
   socialProof: '1.6k',
   h1: ['Best Treadmills', 'With Screens'],
   standfirst:

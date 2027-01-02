@@ -22,10 +22,10 @@ export default {
   crumbLabel: 'WELLFIT Treadmills',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Brand Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-31',
-  modified: '2026-12-31',
+  modified: '2027-01-02',
   h1: ['Wellfit Treadmill Reviews:', 'Every Model, Every Complaint'],
   standfirst:
     'WELLFIT is a real brand run by WELLFITNESS INC, with 15 treadmill and walking pad listings on Amazon US priced $142.99 to $849.99 on 31 December 2026. The machines are ordinary budget-to-midrange designs; the complaints people search for come mostly from the paperwork: a written warranty of one year on the frame and 180 days on everything else, 20% fees on store returns, and listings that disagree with each other.',

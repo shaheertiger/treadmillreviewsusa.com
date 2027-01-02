@@ -9,10 +9,10 @@ export default {
   crumbLabel: "ProForm Won't Speed Up",
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-08',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   h1: ["ProForm Treadmill Won't Speed Up:", 'iFIT Limits, Top Speed, Power, Belt and Sensor'],
   standfirst:
     "When a ProForm treadmill will not go faster, check the settings before the hardware. An iFIT workout, SmartAdjust's Max Treadmill Speed, the model's top speed or a console switched to km/h can all hold the number down. If the belt slows when you step on it, ProForm's manuals point to the surge suppressor and an over-tight belt. A speed reading that drops out points to the speed sensor.",

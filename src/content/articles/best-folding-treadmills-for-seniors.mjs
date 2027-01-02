@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Folding Treadmills for Seniors',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-30',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   h1: ['Best Folding Treadmills', 'for Seniors'],
   standfirst:
     'A folding treadmill for an older walker has to be easy to fold, not just able to fold. The Redliro Treadmill for Seniors lifts on a gas spring, starts at 0.3 mph and has front and side rails for $339.97; the Echelon Stride-S folds itself, and the Horizon T101 Connect is the only pick with a published step-up height.',

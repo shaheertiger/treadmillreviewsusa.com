@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'ProForm 680 LT Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-18',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   socialProof: '1.0k',
   h1: ['ProForm 680 LT Troubleshooting:', 'Power, Display, Belt and Incline Fixes From the Manual'],
   standfirst:

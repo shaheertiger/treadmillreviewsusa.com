@@ -17,10 +17,10 @@ export default {
   crumbLabel: 'Best Walking Pads for Seniors',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-11-17',
-  modified: '2026-12-31',
+  modified: '2027-01-02',
   h1: ['Best Walking Pads', 'for Seniors'],
   standfirst:
     'A walking pad sits only a few inches off the floor, which makes it easier to step onto than any full-size treadmill. For an older walker that is a real advantage, but only on a pad with something to hold. Here are five pads with a handrail, what to check before you buy, and when a pad is the wrong machine.',

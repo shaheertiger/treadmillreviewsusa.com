@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'ProForm XP 550 Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-17',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   socialProof: '1.0k',
   h1: ['ProForm XP 550 Treadmill Troubleshooting:', 'Power, Display, Belt and Incline Fixes From the Manual'],
   standfirst:

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'ProForm Treadmill Display Not Working',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-12',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   h1: ['ProForm Treadmill Display Not Working:', 'Blank, Dim, Wrong or Frozen Console Fixes'],
   standfirst:
     'Most ProForm displays that "won\'t work" are not broken. Older consoles such as the 485 PI run on three AA batteries, newer ones stay dark until the safety key is in and the frame switch is reset, and touchscreens freeze until they are factory reset. Here is the order to check, taken from ProForm\'s own manuals, and the point where it really is a part.',

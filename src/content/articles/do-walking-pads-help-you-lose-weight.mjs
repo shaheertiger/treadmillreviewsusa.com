@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'Do Walking Pads Help You Lose Weight',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Question Answered',
-  updated: 'December 2026',
-  updatedLong: 'December 27, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-10-09',
-  modified: '2026-12-27',
+  modified: '2027-01-02',
   socialProof: '1.6k',
   h1: ['Do Walking Pads Help', 'You Lose Weight?'],
   standfirst:

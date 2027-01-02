@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'How Much Does a WELLFIT Treadmill Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-07',
-  modified: '2026-12-31',
+  modified: '2027-01-02',
   socialProof: '1.0k',
   h1: ['How Much Does a', 'WELLFIT Treadmill Cost?'],
   standfirst:

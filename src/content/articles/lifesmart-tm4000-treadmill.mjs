@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'LifeSmart TM4000 Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 20, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-07',
-  modified: '2026-12-20',
+  modified: '2027-01-02',
   socialProof: '1.1k',
   h1: ['LifeSmart TM4000', 'PowerTouch Treadmill Review'],
   standfirst:

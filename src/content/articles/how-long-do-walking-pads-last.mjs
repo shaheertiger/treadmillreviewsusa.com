@@ -6,10 +6,10 @@ export default {
   crumbLabel: 'How Long Do Walking Pads Last',
   breadcrumb: { name: 'Maintenance', url: '/maintenance/' },
   kicker: 'Question Answered',
-  updated: 'December 2026',
-  updatedLong: 'December 29, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-10-13',
-  modified: '2026-12-29',
+  modified: '2027-01-02',
   socialProof: '1.6k',
   h1: ['How Long Do', 'Walking Pads Last?'],
   standfirst:

@@ -10,10 +10,10 @@ export default {
     '220 lb limit, 47.2 in. walking area, folds to 5.4 in.: the WalkingPad C2 was $362.57 on Amazon on 1 Dec 2026. Specs, price history and Z1 comparison.',
   crumbLabel: 'WalkingPad C2',
   kicker: 'Product Review',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-01',
-  modified: '2026-12-28',
+  modified: '2027-01-02',
   socialProof: '1.9k',
   h1: ['WalkingPad C2', 'Review: The Narrowest Fold, the Lowest Limit'],
   standfirst:

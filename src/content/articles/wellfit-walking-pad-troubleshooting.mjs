@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'WELLFIT Walking Pad Troubleshooting',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-03',
-  modified: '2026-12-31',
+  modified: '2027-01-02',
   socialProof: '1.0k',
   h1: ['WELLFIT Walking Pad Troubleshooting:', 'Safety Key, Remote, Error Codes and Belt'],
   standfirst:

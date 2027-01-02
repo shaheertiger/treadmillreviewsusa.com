@@ -10,10 +10,10 @@ export default {
   crumbLabel: 'Merach vs KingSmith Walking Pad',
   breadcrumb: { name: 'Brands', url: '/brands/' },
   kicker: 'Comparison',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-26',
-  modified: '2026-12-28',
+  modified: '2027-01-02',
   h1: ['Merach vs KingSmith', 'Walking Pad'],
   standfirst:
     'Merach and KingSmith build walking pads for different jobs. Merach sells flat-storing pads with powered incline, a 4 mph top speed and capacity claims up to 400 lb, from $269.99 on Amazon on 26 December 2026. KingSmith’s WalkingPads have no incline but fold in half to about half their length, carry 220 to 300 lb and start at $299. Choose Merach to walk uphill or if you are heavier; choose WalkingPad if storage space decides it.',

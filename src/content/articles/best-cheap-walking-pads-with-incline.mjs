@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Cheap Walking Pads With Incline',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 31, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-16',
-  modified: '2026-12-31',
+  modified: '2027-01-02',
   h1: ['Best Cheap Walking Pads', 'With Incline'],
   standfirst:
     'You do not have to spend $300 to get a walking pad that tilts. On 16 December 2026 Amazon had motorized 12% and 15% incline pads from $99.99 to $195.99, and manual 10% to 16% pads with handles from $99.98. The Trisomy 15% Auto Incline Walking Pad with Handle Bar is the best of them for $195.99; the Trygoal 12% auto incline pad is the cheapest at $99.99.',

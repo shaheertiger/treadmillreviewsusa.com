@@ -11,10 +11,10 @@ export default {
   crumbLabel: 'ProForm Treadmill Error Codes',
   breadcrumb: { name: 'Fault Diagnosis', url: '/problems/' },
   kicker: 'Troubleshooting',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-29',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   h1: ['ProForm Treadmill Error Codes:', 'What the Manuals Print, and What They Do Not'],
   standfirst:
     'ProForm does not publish an error code list in the owner&rsquo;s manuals we could open. Fifteen of them, from 2000s Sears-era models to the 2022 Trainer 8.7, sort their troubleshooting by symptom. What the consoles do show are letters and words that look like codes but are settings: a &ldquo;d&rdquo; or &ldquo;DON&rdquo; for demo mode, &ldquo;E&rdquo; or &ldquo;M&rdquo; for miles or kilometres, &ldquo;CAL&rdquo; for incline calibration. Here is every one we found, model by model, and what to do when your display shows HELLO, a code, or nothing at all.',

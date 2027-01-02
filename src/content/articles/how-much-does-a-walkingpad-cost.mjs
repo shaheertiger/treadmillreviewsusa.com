@@ -21,10 +21,10 @@ export default {
   crumbLabel: 'How Much Does a WalkingPad Cost?',
   breadcrumb: { name: 'By Price', url: '/price/' },
   kicker: 'Price Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 29, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-28',
-  modified: '2026-12-29',
+  modified: '2027-01-02',
   h1: ['How Much Does a', 'WalkingPad Cost?'],
   standfirst:
     'On 28 December 2026 a WalkingPad cost $129 to $1,699 on WalkingPad’s own US store, and $299 to $1,299 on Amazon. The two best-known models were the same price in both places: the WalkingPad Z1 at $299 and the WalkingPad C2 at $399. The 300 lb A1 Pro was $499, the R3 Hybrid+ $799 and the X-series running treadmills $799 to $1,299. Here is every current model, the “compare at” price beside it, what Amazon charged the same day, how that compares with Cyber Monday, and what shipping, returns, warranty and spare parts add.',

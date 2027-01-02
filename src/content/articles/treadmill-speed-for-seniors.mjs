@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Treadmill Speed for Seniors',
   breadcrumb: { name: 'Workouts & Training', url: '/training/' },
   kicker: 'Training',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-11-17',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   socialProof: '1.4k',
   h1: ['What Speed Should a Senior', 'Walk on a Treadmill?'],
   standfirst:

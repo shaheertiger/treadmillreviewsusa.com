@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Yesoul T5 Ultra Treadmill',
   breadcrumb: { name: 'Reviews', url: '/reviews/' },
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 28, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-26',
-  modified: '2026-12-28',
+  modified: '2027-01-02',
   h1: ['Yesoul T5 Ultra', 'Treadmill Review'],
   standfirst:
     'The T5 Ultra is the top of Yesoul’s three full-size T5 treadmills: the T5 Max’s touchscreen, camera, 20 by 60-inch deck and 30% incline, plus a deck that tilts down to −3% and a built-in fan. Here is what Yesoul’s own pages say on 26 December 2026, what it costs, what the decline and fan really add, which reviews exist, and when the Plus or Max is the smarter buy.',

@@ -9,10 +9,10 @@ export default {
   crumbLabel: 'Best Treadmill for Seniors Without Subscription',
   breadcrumb: { name: 'Best Treadmills', url: '/best/' },
   kicker: 'Buying Guide',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-12-28',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   socialProof: '1.0k',
   h1: ['Best Treadmill for Seniors', 'Without a Subscription'],
   standfirst:

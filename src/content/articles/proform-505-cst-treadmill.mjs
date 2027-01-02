@@ -5,10 +5,10 @@ export default {
     "The ProForm 505 CST has a 2.5 CHP motor, a 20 x 55-inch deck and a 325 lb capacity at the budget end. What it gets right, and where the money was saved.",
   crumbLabel: 'ProForm 505 CST',
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-09-15',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   socialProof: '1.9k',
   h1: ['ProForm 505 CST', 'Treadmill Review'],
   standfirst:

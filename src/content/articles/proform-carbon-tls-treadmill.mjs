@@ -5,10 +5,10 @@ export default {
     'The ProForm Carbon TLS is a compact walking treadmill, not a runner: 18 x 55 in. belt, 12% incline, 10 mph, 300 lb. The older Carbon TL is a different model.',
   crumbLabel: 'ProForm Carbon TLS Treadmill',
   kicker: 'Model Review',
-  updated: 'December 2026',
-  updatedLong: 'December 30, 2026',
+  updated: 'January 2027',
+  updatedLong: 'January 2, 2027',
   published: '2026-10-14',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   socialProof: '1.4k',
   h1: ['ProForm Carbon TLS', 'Treadmill Review'],
   standfirst:
