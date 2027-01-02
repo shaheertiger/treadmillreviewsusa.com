@@ -56,7 +56,7 @@ export default {
             becomes the reason you skip your evening walk, the net gain shrinks. Get those right
             and a walking pad is a sensible, low-effort contributor. Expect it to do the job of a
             diet and it will disappoint. A basic flat pad costs about $130 to $250, per our <a href="/how-much-does-a-walking-pad-cost/" class="text-[#0F62FE] font-medium">guide to walking pad prices</a>.
-           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>.</p>`,
+           If the smell is coming from a walking pad rather than a full treadmill, our guide to a <a href="/walking-pad-burning-smell/" class="text-[#0F62FE] font-medium">walking pad burning smell</a> covers the dry-belt, under-desk and new-pad causes specific to pads. For the intervals each maker prints, and what that means if you walk every day, see our guide on <a href="/how-often-to-lubricate-a-walking-pad/" class="text-[#0F62FE] font-medium">how often to lubricate a walking pad</a>. Only three WalkingPads tilt at all (the G5i, the Massage Step and the W1 Plus), and our guide to <a href="/does-walkingpad-have-incline/" class="text-[#0F62FE] font-medium">whether WalkingPad has an incline option</a> checks every model, manual or powered, with 2 Jan 2027 prices.</p>`,
     },
     {
       id: 'calories-per-hour',

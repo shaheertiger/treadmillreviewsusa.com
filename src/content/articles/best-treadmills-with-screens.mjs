@@ -84,7 +84,7 @@ export default {
             actually ask: how big a screen, which platform, and how much of it works without paying. That
             gave us two iFIT machines, one each from Bowflex, Echelon and Peloton, and Sole's
             no-membership F80. Echelon’s Premier membership adds $39.99 a month or $399.99 a year, as our <a href="/how-much-does-an-echelon-treadmill-cost/" class="text-[#0F62FE] font-medium">Echelon cost breakdown</a> sets out.
-           If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus.</p>
+           If you want the screen to run Netflix and other apps itself, without a phone and cable, our <a href="/yesoul-t5-max-treadmill/" class="text-[#0F62FE] font-medium">Yesoul T5 Max review</a> sets out what the extra $200 buys over the T5 Plus. If you are choosing between the two cheaper T5 models, our <a href="/yesoul-t5-plus-vs-t5-max/" class="text-[#0F62FE] font-medium">Yesoul T5 Plus vs T5 Max comparison</a> shows that the extra $200 buys a touchscreen with built-in apps and a camera, not a stronger treadmill.</p>
           <p>
             We judged the treadmill first and the screen second. A large screen on a weak treadmill is a poor
             buy, so every pick here has at least a 20 by 60-inch running surface and incline, and we note

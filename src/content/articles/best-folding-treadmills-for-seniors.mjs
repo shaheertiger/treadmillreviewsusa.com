@@ -64,7 +64,7 @@ export default {
             fold for the money, which carries the most weight, which is a real full-size treadmill with a known step-up
             height, which needs no lifting at all, which needs no assembly, and which gives the most incline for under $600.
             Every price is the one Amazon showed on Wednesday 30 December 2026, and prices move daily.
-          </p>
+           If your budget stops at $500, our guide to the <a href="/best-treadmills-for-seniors-under-500/" class="text-[#0F62FE] font-medium">best treadmills for seniors under $500</a> compares seven full-rail machines from $299.99, led by the $349 Exerpeutic Senior Fitness with a 0.3 mph start and a 400 lb rating.</p>
           <div class="not-prose overflow-x-auto my-8"><table class="min-w-[640px] w-full text-sm border-collapse">
             <thead>
               <tr>

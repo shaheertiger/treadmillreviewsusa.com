@@ -13,6 +13,11 @@
   "academy-sports-treadmills": [
     "academy sports"
   ],
+  "acezoe-treadmills": [
+    "Acezoe treadmill reviews",
+    "Acezoe walking pad",
+    "Acezoe 2-in-1 walking pad"
+  ],
   "ajoosos-treadmills": [
     "ajoosos",
     "ajoosos 2 in 1",
@@ -23,6 +28,11 @@
     "akluer treadmill",
     "akluer 480l-a"
   ],
+  "alterg-anti-gravity-treadmill": [
+    "AlterG anti-gravity treadmill",
+    "AlterG weight limit",
+    "AlterG NEO vs NEO+"
+  ],
   "ancheer-treadmills": [
     "ancheer treadmill",
     "ancheer"
@@ -31,6 +41,11 @@
     "anti-gravity treadmill",
     "anti-gravity treadmills",
     "alterg"
+  ],
+  "apple-fitness-plus-on-a-treadmill": [
+    "Apple Fitness+ on a treadmill",
+    "Fitness+ treadmill workouts",
+    "use Apple Fitness+ on any treadmill"
   ],
   "are-treadmill-calories-accurate": [
     "calorie readout",
@@ -59,10 +74,25 @@
     "assaultrunner pro",
     "assaultrunner"
   ],
+  "average-jogging-speed-by-age": [
+    "average jogging speed by age",
+    "average running speed by age",
+    "jogging pace by age"
+  ],
   "average-time-on-treadmill-stress-test-by-age": [
     "stress test time by age",
     "average time on a treadmill stress test",
     "modified bruce protocol"
+  ],
+  "average-treadmill-belt-size": [
+    "average treadmill belt size",
+    "average width of a treadmill belt",
+    "median treadmill belt size by category"
+  ],
+  "average-walking-speed-on-a-treadmill": [
+    "average walking speed on a treadmill",
+    "normal walking speed for women",
+    "brisk walking speed in km/h"
   ],
   "aviron-treadmill": [
     "aviron treadmill",
@@ -78,11 +108,50 @@
     "treadmill benefits",
     "benefits of a treadmill"
   ],
+  "best-15-percent-incline-walking-pads": [
+    "best 15% incline walking pads",
+    "15% incline walking pad",
+    "highest incline on a walking pad"
+  ],
+  "best-20-inch-wide-treadmills": [
+    "best 20-inch wide treadmills",
+    "20-inch wide treadmill",
+    "treadmill with a 20-inch belt"
+  ],
+  "best-20-inch-wide-walking-pads": [
+    "20 inch wide walking pads",
+    "walking pad with 20 inch belt",
+    "20-inch walking pad"
+  ],
+  "best-25-percent-incline-treadmills": [
+    "best 25 percent incline treadmill",
+    "25% incline treadmill",
+    "treadmills with 25% incline"
+  ],
   "best-3-hp-treadmills": [
     "3 hp treadmill",
     "3.0 hp treadmill",
     "3 hp treadmills",
     "3 hp continuous duty"
+  ],
+  "best-30-percent-incline-treadmills": [
+    "best 30% incline treadmills",
+    "treadmills with 30% incline"
+  ],
+  "best-4-hp-treadmills": [
+    "best 4 HP treadmills",
+    "4.0 HP treadmill",
+    "4 HP peak vs continuous"
+  ],
+  "best-40-percent-incline-treadmills": [
+    "40% incline treadmills",
+    "treadmill with 40% incline",
+    "40% incline treadmill with a 15-inch deck height"
+  ],
+  "best-48-inch-rebounders": [
+    "best 48-inch rebounders",
+    "large rebounders for tall users",
+    "48-inch rebounder"
   ],
   "best-adjustable-dumbbells": [
     "adjustable dumbbells",
@@ -103,10 +172,19 @@
     "fan bike",
     "airdyne"
   ],
+  "best-anti-static-treadmill-mats": [
+    "anti-static treadmill mat",
+    "best anti-static mats for a treadmill"
+  ],
   "best-auto-incline-treadmills": [
     "auto incline treadmill",
     "auto-incline treadmill",
     "automatic incline"
+  ],
+  "best-auto-incline-walking-pads": [
+    "best auto incline walking pads",
+    "auto incline walking pad",
+    "walking pads with automatic incline"
   ],
   "best-balance-boards": [
     "balance board",
@@ -118,6 +196,11 @@
     "olympic barbell",
     "olympic barbells",
     "best barbell"
+  ],
+  "best-basic-treadmills-for-walking": [
+    "best basic treadmills for walking",
+    "basic walking treadmill",
+    "simple treadmill for walking"
   ],
   "best-boxing-equipment-for-home": [
     "boxing equipment",
@@ -138,6 +221,11 @@
     "budget running treadmill",
     "best treadmill for runners on a budget",
     "cheap treadmill for running"
+  ],
+  "best-budget-treadmills-without-subscription": [
+    "best budget treadmills without subscription",
+    "cheap treadmills with no subscription",
+    "budget treadmill without a monthly subscription"
   ],
   "best-bumper-plates": [
     "bumper plates",
@@ -162,11 +250,37 @@
     "cardio machines for home",
     "cardio machines"
   ],
+  "best-cheap-walking-pads": [
+    "cheap walking pad",
+    "cheap walking pads",
+    "cheapest walking pad",
+    "budget walking pad",
+    "walking pad under $100"
+  ],
+  "best-cheap-walking-pads-with-incline": [
+    "best cheap walking pads with incline",
+    "budget walking pad with incline",
+    "cheap auto incline walking pad"
+  ],
   "best-cold-plunges": [
     "cold plunge",
     "cold plunges",
     "ice bath",
     "ice baths"
+  ],
+  "best-commercial-incline-treadmills": [
+    "commercial incline treadmill",
+    "commercial treadmills with incline",
+    "commercial grade treadmill with incline"
+  ],
+  "best-commercial-treadmills-without-subscription": [
+    "commercial grade treadmills without membership",
+    "heavy-duty treadmills with no subscription"
+  ],
+  "best-commercial-walking-pads": [
+    "commercial walking pad",
+    "professional walking pad",
+    "heavy duty walking pad for office"
   ],
   "best-compact-ellipticals": [
     "compact elliptical",
@@ -198,6 +312,11 @@
     "best cushioned treadmill",
     "shock-absorbing treadmill"
   ],
+  "best-cushioned-treadmills-under-1500": [
+    "softest deck treadmill under $1500",
+    "best cushioned treadmill under $1,500",
+    "softest treadmill deck"
+  ],
   "best-dog-treadmill-harnesses": [
     "dog harness for treadmill",
     "treadmill harness for dogs",
@@ -215,6 +334,11 @@
     "treadmills for large dogs",
     "large dog treadmill",
     "large dogs"
+  ],
+  "best-dog-treadmills-for-medium-dogs": [
+    "best dog treadmills for medium dogs",
+    "dog treadmill for medium dogs",
+    "dog treadmill belt length chart"
   ],
   "best-dog-treadmills-for-small-dogs": [
     "dog treadmill for small dogs",
@@ -276,11 +400,28 @@
     "foam rollers",
     "foam rolling"
   ],
+  "best-foldable-walking-pads": [
+    "foldable walking pad",
+    "foldable walking pads",
+    "fold-in-half walking pad",
+    "walking pad that folds in half",
+    "folding walking pad"
+  ],
+  "best-foldable-walking-pads-with-incline": [
+    "best foldable walking pads with incline",
+    "foldable walking pad with incline",
+    "folding walking pad with incline"
+  ],
   "best-folding-exercise-bikes": [
     "folding exercise bike",
     "folding exercise bikes",
     "foldable exercise bike",
     "x-bike"
+  ],
+  "best-folding-rebounders": [
+    "best folding rebounder",
+    "foldable rebounder trampoline",
+    "rebounder that folds"
   ],
   "best-folding-squat-racks": [
     "folding squat rack",
@@ -297,11 +438,31 @@
     "folding treadmill reviews",
     "folding treadmill rankings"
   ],
+  "best-folding-treadmills-for-seniors": [
+    "best folding treadmill for seniors",
+    "senior treadmill that folds",
+    "folding treadmill for seniors"
+  ],
+  "best-folding-treadmills-under-500": [
+    "best folding treadmill under $500",
+    "folding treadmill under $500",
+    "cheap folding treadmill"
+  ],
   "best-folding-treadmills-with-incline": [
     "folding treadmill with incline",
     "foldable treadmill with incline",
     "folding incline treadmill",
     "folding treadmills with incline"
+  ],
+  "best-folding-treadmills-with-touchscreen": [
+    "best folding treadmills with touchscreen",
+    "folding treadmill with a touchscreen",
+    "foldable treadmill with a screen"
+  ],
+  "best-foot-pods-for-garmin": [
+    "best foot pods for Garmin",
+    "foot pod for a Garmin watch",
+    "Stryd on a Garmin"
   ],
   "best-foot-pods-for-treadmill": [
     "best foot pod",
@@ -335,6 +496,11 @@
     "heart rate monitors",
     "heart rate strap",
     "polar h10"
+  ],
+  "best-heavy-duty-incline-treadmills": [
+    "best heavy-duty incline treadmills",
+    "heavy duty incline treadmill",
+    "heavy-duty treadmill with incline"
   ],
   "best-hip-thrust-machines": [
     "hip thrust machine",
@@ -380,6 +546,36 @@
     "best incline treadmill",
     "best incline treadmills"
   ],
+  "best-incline-treadmills-for-home": [
+    "best incline treadmills for home",
+    "home treadmill with incline",
+    "incline treadmill ceiling height"
+  ],
+  "best-incline-treadmills-for-seniors": [
+    "best incline treadmills for seniors",
+    "treadmills for seniors with incline",
+    "incline treadmill for seniors"
+  ],
+  "best-incline-treadmills-for-women": [
+    "incline treadmills for women",
+    "best incline treadmill for women",
+    "incline treadmill for women prices"
+  ],
+  "best-incline-treadmills-under-1000": [
+    "incline treadmill under $1,000",
+    "incline treadmills under $1,000",
+    "incline treadmills under $1000"
+  ],
+  "best-incline-treadmills-without-subscription": [
+    "best incline treadmills without subscription",
+    "treadmills with steep inclines that don't require a subscription",
+    "treadmills with greater than 15% incline"
+  ],
+  "best-incline-walking-pads-under-300": [
+    "best incline walking pad under 300",
+    "walking pad with incline under $300",
+    "incline walking pads under $300"
+  ],
   "best-inversion-tables": [
     "inversion table",
     "inversion tables"
@@ -415,12 +611,22 @@
     "deadlift platform",
     "drop pads"
   ],
+  "best-low-maintenance-treadmills": [
+    "best low-maintenance treadmills",
+    "easy to maintain treadmill with incline",
+    "treadmills that don't need belt lubrication"
+  ],
   "best-low-profile-treadmills": [
     "low-profile treadmill",
     "low-profile treadmills",
     "low profile treadmill",
     "low profile treadmills",
     "slimline treadmill"
+  ],
+  "best-low-step-up-walking-pads": [
+    "low step up walking pad",
+    "lowest walking pad",
+    "walking pad with low deck height"
   ],
   "best-manual-treadmills": [
     "manual treadmill",
@@ -439,6 +645,11 @@
     "men's running shoes for treadmill",
     "treadmill shoes for men",
     "inov-8 f-fly"
+  ],
+  "best-mini-trampolines": [
+    "best mini trampolines",
+    "mini trampoline for adults",
+    "mini trampoline with handle"
   ],
   "best-mini-treadmills": [
     "mini treadmill",
@@ -477,6 +688,11 @@
     "peloton alternatives",
     "alternative to peloton",
     "cheaper than peloton"
+  ],
+  "best-pink-walking-pads": [
+    "pink walking pad",
+    "pink walking pads",
+    "pink under desk treadmill"
   ],
   "best-plyo-boxes": [
     "plyo box",
@@ -526,11 +742,30 @@
     "quiet walking pads",
     "quietest walking pad"
   ],
+  "best-rebounder-brands": [
+    "best rebounder brands",
+    "rebounder brands compared",
+    "which rebounder brand is best"
+  ],
   "best-rebounders": [
     "rebounder",
     "rebounders",
     "mini trampoline",
     "mini-trampoline"
+  ],
+  "best-rebounders-for-heavy-people": [
+    "best rebounders for heavy people",
+    "rebounder for a 300 lb person",
+    "heavy-duty rebounder"
+  ],
+  "best-rebounders-for-seniors": [
+    "best rebounders for seniors",
+    "rebounder for seniors with a stability bar"
+  ],
+  "best-rebounders-for-women": [
+    "best rebounders for women",
+    "rebounder for women",
+    "mini trampoline for women"
   ],
   "best-recovery-tools-for-weightlifters": [
     "recovery tools",
@@ -548,6 +783,11 @@
     "recumbent cross trainer",
     "nustep",
     "teeter freestep"
+  ],
+  "best-resistance-band-bars": [
+    "best resistance band bars",
+    "resistance band bar kit",
+    "resistance band bar"
   ],
   "best-resistance-bands": [
     "resistance bands",
@@ -567,6 +807,11 @@
     "treadmill running shoes",
     "treadmill shoes"
   ],
+  "best-running-treadmills-without-subscription": [
+    "best running treadmills without a subscription",
+    "running treadmills with no app needed",
+    "12 mph treadmills without a subscription"
+  ],
   "best-running-watches-for-treadmill": [
     "running watch",
     "running watches",
@@ -577,6 +822,11 @@
     "safety squat bars",
     "yoke bar",
     "ssb"
+  ],
+  "best-small-treadmills-for-seniors": [
+    "best small treadmills for seniors",
+    "small treadmill for seniors",
+    "compact treadmill for seniors"
   ],
   "best-smart-bike-trainers": [
     "smart trainer",
@@ -615,6 +865,11 @@
     "sole's range",
     "sole's lineup"
   ],
+  "best-spring-rebounders": [
+    "best rebounder with springs",
+    "best spring rebounders",
+    "spring rebounder"
+  ],
   "best-squat-racks-for-home-gym": [
     "squat rack",
     "squat racks",
@@ -632,6 +887,16 @@
     "best time of year to buy a treadmill",
     "best time to buy a treadmill",
     "when to buy a treadmill"
+  ],
+  "best-time-to-buy-a-walking-pad": [
+    "best time to buy a walking pad",
+    "when do walking pads go on sale",
+    "best time of year to purchase a walking treadmill"
+  ],
+  "best-time-to-buy-exercise-equipment": [
+    "best time to buy exercise equipment",
+    "when to buy home fitness equipment",
+    "exercise equipment sale calendar"
   ],
   "best-trap-bars": [
     "trap bar",
@@ -748,6 +1013,11 @@
     "treadmill workout app",
     "treadmill apps"
   ],
+  "best-treadmills-for-12-3-30": [
+    "best treadmills for 12-3-30",
+    "treadmills with a 12% incline",
+    "treadmill for the 12-3-30 workout"
+  ],
   "best-treadmills-for-apartments": [
     "best treadmills for apartments",
     "treadmills for apartments",
@@ -760,6 +1030,11 @@
     "gymkit treadmill",
     "gymkit treadmills",
     "apple watch"
+  ],
+  "best-treadmills-for-arthritis": [
+    "best treadmills for arthritis",
+    "treadmill for arthritis",
+    "best treadmill for arthritic knees"
   ],
   "best-treadmills-for-bad-knees": [
     "treadmills for bad knees",
@@ -811,6 +1086,11 @@
     "best treadmill for home use",
     "treadmill for home use"
   ],
+  "best-treadmills-for-long-walks": [
+    "best treadmills for long walks",
+    "treadmills rated for 2 hours of walking",
+    "treadmill for walking all day"
+  ],
   "best-treadmills-for-low-ceilings": [
     "treadmill for low ceilings",
     "treadmills for low ceilings",
@@ -828,6 +1108,11 @@
     "peloton app on any treadmill",
     "peloton app treadmill"
   ],
+  "best-treadmills-for-rucking": [
+    "treadmills for rucking",
+    "treadmill for rucking",
+    "rucking on a treadmill"
+  ],
   "best-treadmills-for-running": [
     "best treadmills for running",
     "treadmills for running"
@@ -835,6 +1120,21 @@
   "best-treadmills-for-seniors": [
     "best treadmills for seniors",
     "treadmills for seniors"
+  ],
+  "best-treadmills-for-seniors-under-500": [
+    "best treadmill for seniors under 500",
+    "cheap treadmill for seniors",
+    "affordable treadmill for elderly"
+  ],
+  "best-treadmills-for-seniors-with-handrails": [
+    "senior treadmill with rails",
+    "treadmills with handrails for seniors",
+    "safest treadmills for seniors"
+  ],
+  "best-treadmills-for-seniors-without-subscription": [
+    "best treadmill for seniors without subscription",
+    "simple treadmill for seniors no app",
+    "senior treadmill with no subscription"
   ],
   "best-treadmills-for-short-people": [
     "treadmill for short people",
@@ -855,6 +1155,11 @@
     "tall runners",
     "tall runner"
   ],
+  "best-treadmills-for-tall-walkers": [
+    "best treadmills for tall walkers",
+    "treadmill for a 6-foot-4 walker",
+    "treadmill deck size for tall walkers"
+  ],
   "best-treadmills-for-two-people": [
     "treadmill for two people",
     "treadmill for couples",
@@ -874,6 +1179,15 @@
     "best treadmill on amazon",
     "treadmills on amazon",
     "best amazon treadmill"
+  ],
+  "best-treadmills-that-sync-with-strava": [
+    "treadmills that sync with strava",
+    "strava compatible treadmill",
+    "treadmill strava sync"
+  ],
+  "best-treadmills-under-100": [
+    "best treadmills under $100",
+    "treadmill under $100"
   ],
   "best-treadmills-under-200": [
     "treadmill under $200",
@@ -915,6 +1229,11 @@
     "treadmill under $800",
     "treadmills under 800"
   ],
+  "best-treadmills-with-15-percent-incline": [
+    "best treadmill with 15% incline",
+    "treadmill with high incline",
+    "high incline treadmill"
+  ],
   "best-treadmills-with-60-inch-deck": [
     "60-inch deck",
     "60-inch running deck",
@@ -924,6 +1243,11 @@
     "ac motor treadmill",
     "treadmills with an ac motor",
     "best treadmills with an ac motor"
+  ],
+  "best-treadmills-with-adjustable-handlebars": [
+    "treadmills with adjustable handlebars",
+    "adjustable handrail height",
+    "treadmill with a height-adjustable handlebar"
   ],
   "best-treadmills-with-bluetooth-speakers": [
     "treadmill with bluetooth speakers",
@@ -942,6 +1266,11 @@
     "treadmill with decline",
     "decline treadmill",
     "decline treadmills"
+  ],
+  "best-treadmills-with-decline-under-1000": [
+    "best treadmill with decline under 1000",
+    "cheap decline treadmill",
+    "treadmill with decline under $1000"
   ],
   "best-treadmills-with-fan": [
     "treadmill with a built-in fan",
@@ -977,6 +1306,11 @@
     "best treadmill warranty",
     "lifetime motor warranty"
   ],
+  "best-treadmills-with-manual-incline": [
+    "manual incline treadmill",
+    "treadmills with manual incline",
+    "manual incline vs auto incline"
+  ],
   "best-treadmills-with-netflix": [
     "treadmill with netflix",
     "treadmills with netflix",
@@ -987,6 +1321,16 @@
     "treadmill with a touchscreen",
     "touchscreen treadmill",
     "treadmill with a screen"
+  ],
+  "best-treadmills-with-usb-charging": [
+    "treadmill with usb charging port",
+    "treadmills with usb charging",
+    "usb charging port"
+  ],
+  "best-treadmills-without-apps": [
+    "best treadmills without apps",
+    "treadmills with no app needed",
+    "treadmill without apps"
   ],
   "best-treadmills-without-subscriptions": [
     "treadmills without subscriptions",
@@ -1022,6 +1366,11 @@
     "walking machines for seniors",
     "walking machines for the elderly"
   ],
+  "best-walking-pad-lubricant": [
+    "best walking pad lubricant",
+    "walking pad lubricant",
+    "silicone oil for a walking pad"
+  ],
   "best-walking-pads": [
     "best walking pad",
     "best walking pads",
@@ -1032,6 +1381,11 @@
     "walking pads for heavy people",
     "walking pad for heavy people",
     "heavy duty walking pad"
+  ],
+  "best-walking-pads-for-jogging": [
+    "best walking pads for jogging",
+    "walking pads you can jog on",
+    "2-in-1 walking pad with a running mode"
   ],
   "best-walking-pads-for-seniors": [
     "best walking pads for seniors",
@@ -1049,10 +1403,35 @@
     "amazon walking pad",
     "walking pads on amazon"
   ],
+  "best-walking-pads-under-150": [
+    "best walking pads under $150",
+    "walking pad under $150",
+    "walking pads under 150 dollars"
+  ],
   "best-walking-pads-with-app": [
     "walking pads with an app",
     "walking pad with an app",
     "smart walking pad"
+  ],
+  "best-walking-pads-with-auto-incline-and-handle": [
+    "best walking pad with auto incline and handle",
+    "walking pad with incline and handle",
+    "auto incline walking pad with handle bar"
+  ],
+  "best-walking-pads-with-cooling-fan": [
+    "walking pad with fan",
+    "best walking pad with cooling fan",
+    "walking pad with a cooling fan"
+  ],
+  "best-walking-pads-with-decline": [
+    "best walking pads with decline",
+    "walking pad with decline",
+    "walking pads with incline and decline"
+  ],
+  "best-walking-pads-with-desk": [
+    "best walking pads with desk",
+    "3 in 1 walking pad desk",
+    "walking pad with removable desk"
   ],
   "best-walking-pads-with-handrail": [
     "walking pad with handrail",
@@ -1071,9 +1450,24 @@
     "incline walking pad",
     "incline walking pads"
   ],
+  "best-walking-pads-with-long-warranty": [
+    "walking pads with the longest warranty",
+    "walking pad lifetime warranty",
+    "best walking pads with long warranty"
+  ],
   "best-walking-pads-with-remote": [
     "walking pad with a remote",
     "walking pads with a remote"
+  ],
+  "best-walking-pads-with-speakers": [
+    "walking pads with Bluetooth speakers",
+    "walking pad with a built-in speaker",
+    "best walking pad with speaker"
+  ],
+  "best-walking-pads-with-vibration": [
+    "walking pad with vibration",
+    "walking pads with vibration",
+    "vibration walking pad"
   ],
   "best-walking-shoes-for-treadmill": [
     "walking shoes",
@@ -1084,6 +1478,21 @@
     "best walking treadmills",
     "walking treadmills",
     "best treadmill for walking"
+  ],
+  "best-walking-treadmills-for-home": [
+    "best walking treadmills for home",
+    "walking treadmill for home",
+    "best home treadmills for walking"
+  ],
+  "best-walking-treadmills-with-incline": [
+    "walking treadmill with incline",
+    "best walking treadmill with incline",
+    "best hiking and walking treadmill"
+  ],
+  "best-walking-treadmills-without-subscription": [
+    "best walking treadmills without a subscription",
+    "walking treadmill without a subscription",
+    "walking treadmills with no membership required"
   ],
   "best-weight-benches": [
     "weight bench",
@@ -1163,6 +1572,16 @@
     "walking pad deals",
     "black friday walking pad deals"
   ],
+  "borgusi-treadmills": [
+    "BORGUSI treadmills",
+    "BORGUSI treadmill reviews",
+    "BORGUSI treadmill"
+  ],
+  "bosch-treadmill-motor": [
+    "Bosch treadmill motor",
+    "walking pads powered by Bosch",
+    "how long Bosch treadmill motors last"
+  ],
   "bowflex": [
     "bowflex",
     "bowflex treadmills",
@@ -1204,6 +1623,12 @@
     "bowflex treadmill problems",
     "bowflex belt slipping"
   ],
+  "buffalo-concussion-treadmill-test": [
+    "buffalo concussion treadmill test",
+    "buffalo treadmill test",
+    "concussion treadmill test",
+    "buffalo concussion bike test"
+  ],
   "buying-a-treadmill-at-costco": [
     "costco",
     "costco treadmill",
@@ -1216,10 +1641,29 @@
     "amazon treadmill",
     "amazon treadmills"
   ],
+  "calf-pain-after-incline-walking": [
+    "calf pain after incline walking",
+    "sore calves after incline walking",
+    "calves hurt after 12-3-30"
+  ],
+  "can-you-have-a-treadmill-in-an-apartment": [
+    "treadmill in an apartment",
+    "can you have a treadmill in an apartment",
+    "apartment treadmill lease"
+  ],
+  "can-you-put-a-treadmill-upstairs": [
+    "can you put a treadmill upstairs",
+    "treadmill on the second floor",
+    "treadmill noise downstairs"
+  ],
   "can-you-run-on-a-walking-pad": [
     "run on a walking pad",
     "running on a walking pad",
     "jog on a walking pad"
+  ],
+  "can-you-use-a-nordictrack-bike-without-ifit": [
+    "NordicTrack bike without iFIT",
+    "NordicTrack bike manual mode"
   ],
   "can-you-use-a-treadmill-every-day": [
     "treadmill every day",
@@ -1227,9 +1671,44 @@
     "walk on a treadmill every day",
     "run on a treadmill every day"
   ],
+  "can-you-use-echelon-treadmill-without-membership": [
+    "echelon treadmill without membership",
+    "echelon stride without membership",
+    "echelon treadmill without subscription"
+  ],
+  "can-you-use-nordictrack-2450-without-ifit": [
+    "NordicTrack 2450 without iFIT",
+    "use the NordicTrack 2450 without iFIT",
+    "what the 2450 screen shows without iFIT"
+  ],
+  "can-you-use-nordictrack-2950-without-ifit": [
+    "NordicTrack 2950 without iFIT",
+    "what can you use on a NordicTrack 2950 without iFIT",
+    "Commercial 2950 manual mode"
+  ],
+  "can-you-use-nordictrack-commercial-1750-without-ifit": [
+    "NordicTrack 1750 without iFIT",
+    "NordicTrack 1750 manual mode",
+    "what the NordicTrack 1750 screen shows without iFIT"
+  ],
+  "can-you-use-nordictrack-rower-without-ifit": [
+    "NordicTrack rowing machine without a subscription",
+    "NordicTrack rower manual mode",
+    "use a NordicTrack rower without iFIT"
+  ],
+  "can-you-use-nordictrack-t-series-without-ifit": [
+    "can you use a NordicTrack T Series without iFIT",
+    "NordicTrack T Series without iFIT",
+    "start a NordicTrack T Series without an iFIT account"
+  ],
   "can-you-use-nordictrack-without-ifit": [
     "nordictrack without ifit",
     "use a nordictrack without ifit"
+  ],
+  "can-you-use-proform-without-ifit": [
+    "can you use a ProForm without iFIT",
+    "ProForm manual mode without a membership",
+    "what still works on a ProForm without iFIT"
   ],
   "can-you-use-wd40-on-a-treadmill": [
     "wd-40",
@@ -1247,6 +1726,16 @@
     "nordictrack netflix",
     "netflix on a nordictrack",
     "netflix on nordictrack"
+  ],
+  "cardirun-vs-wellfit-walking-pad": [
+    "cardirun vs wellfit walking pad",
+    "cardirun or wellfit",
+    "is cardirun the same as wellfit"
+  ],
+  "cardirun-walking-pad": [
+    "Cardirun walking pad",
+    "Cardirun treadmill",
+    "Cardirun 12% auto incline walking pad"
   ],
   "centr-treadmills": [
     "centr runr",
@@ -1271,9 +1760,19 @@
     "treadmill for christmas",
     "christmas deals"
   ],
+  "ciihi-treadmills": [
+    "CIIHI treadmill reviews",
+    "CIIHI treadmill",
+    "CIIHI auto incline treadmill"
+  ],
   "commercial-gym-equipment": [
     "commercial gym equipment",
     "commercial fitness equipment"
+  ],
+  "commercial-treadmill-belt-size": [
+    "commercial treadmill belt size",
+    "belt width for a commercial treadmill",
+    "22 x 60 gym treadmill belt"
   ],
   "commercial-treadmills": [
     "commercial-grade treadmill",
@@ -1281,6 +1780,12 @@
     "commercial grade treadmill",
     "commercial treadmill",
     "commercial treadmills"
+  ],
+  "costco-walking-pad": [
+    "costco walking pad",
+    "walking pad at costco",
+    "costco under desk treadmill",
+    "costco walkingpad"
   ],
   "couch-to-5k-treadmill": [
     "couch to 5k",
@@ -1328,15 +1833,40 @@
     "deer run treadmill",
     "deerrun walking pad"
   ],
+  "deerrun-walking-pad-troubleshooting": [
+    "DeerRun walking pad troubleshooting",
+    "DeerRun treadmill keeps stopping",
+    "DeerRun belt slipping"
+  ],
   "dicks-sporting-goods-treadmills": [
     "dick's sporting goods",
     "dicks sporting goods",
     "dick's"
   ],
+  "dizzy-after-treadmill": [
+    "dizzy after getting off a treadmill",
+    "feeling like the floor is moving after the treadmill",
+    "lightheaded after running on a treadmill"
+  ],
+  "do-shoes-cause-treadmill-static-shock": [
+    "do shoes cause treadmill static shock",
+    "rubber soles and treadmill static",
+    "heel grounders on a treadmill"
+  ],
+  "do-walking-pads-have-decline": [
+    "do walking pads have decline",
+    "walking pad with incline and decline",
+    "decline walking pad"
+  ],
   "do-walking-pads-help-you-lose-weight": [
     "walking pads help you lose weight",
     "walking pad weight loss",
     "do walking pads help"
+  ],
+  "do-walking-pads-need-electricity": [
+    "do walking pads need electricity",
+    "do walking pads need to be plugged in",
+    "non-electric walking pad"
   ],
   "do-you-need-a-treadmill-mat": [
     "treadmill mat",
@@ -1352,16 +1882,37 @@
     "incline walking build glutes",
     "incline walking for glutes"
   ],
+  "does-nordictrack-require-a-subscription": [
+    "does NordicTrack require a subscription",
+    "NordicTrack subscription",
+    "does NordicTrack have an app"
+  ],
+  "does-sole-treadmill-require-a-subscription": [
+    "does a Sole treadmill require a subscription",
+    "is the SOLE+ app free",
+    "Sole treadmill subscription fee"
+  ],
   "does-treadmill-burn-belly-fat": [
     "belly fat",
     "burn belly fat",
     "spot reduction"
+  ],
+  "does-walkingpad-have-incline": [
+    "does walkingpad have incline",
+    "walkingpad with incline",
+    "kingsmith walkingpad incline"
   ],
   "dog-treadmill-vs-human-treadmill": [
     "dog treadmill vs human treadmill",
     "dog treadmill vs a human treadmill",
     "human treadmills",
     "human treadmill"
+  ],
+  "duke-treadmill-score": [
+    "duke treadmill score",
+    "duke score",
+    "duke treadmill score calculator",
+    "duke nomogram"
   ],
   "east-urban-home-treadmill": [
     "east urban home",
@@ -1389,12 +1940,34 @@
     "elliptical or treadmill",
     "elliptical calories"
   ],
+  "exerpeutic-senior-fitness-treadmill": [
+    "Exerpeutic Senior Fitness Treadmill review",
+    "senior fitness treadmill reviews",
+    "Exerpeutic 4002 treadmill"
+  ],
   "family-treadmill-guide": [
     "family treadmill",
     "shared household"
   ],
   "famistar-treadmill": [
     "famistar"
+  ],
+  "fastest-walking-pads-with-incline": [
+    "fastest walking pads with incline",
+    "walking pad with incline that goes faster",
+    "fast walking pads with incline"
+  ],
+  "flexispot-walking-pad": [
+    "flexispot walking pad",
+    "flexispot walking pads",
+    "flexispot foldx",
+    "flexispot treadmill",
+    "flexispot motionx"
+  ],
+  "flimder-treadmills": [
+    "FLIMDER treadmill reviews",
+    "FLIMDER walking pad",
+    "FLIMDER senior treadmill"
   ],
   "folding-treadmills": [
     "folding treadmills",
@@ -1407,6 +1980,16 @@
     "folding or non-folding",
     "folding versus non-folding"
   ],
+  "fousae-walking-pad": [
+    "FOUSAE walking pad review",
+    "FOUSAE walking pad",
+    "FOUSAE 10% incline walking pad"
+  ],
+  "freemotion-treadmill-troubleshooting": [
+    "freemotion treadmill troubleshooting",
+    "freemotion incline trainer not working",
+    "freemotion treadmill not working"
+  ],
   "freemotion-treadmills": [
     "freemotion",
     "free motion treadmill",
@@ -1416,15 +1999,35 @@
     "funmily",
     "funmily treadmill manual"
   ],
+  "fyc-treadmills": [
+    "FYC treadmill reviews",
+    "FYC treadmills",
+    "FYC treadmill"
+  ],
   "golds-gym-treadmill": [
     "gold's gym treadmill",
     "gold's gym treadmills"
+  ],
+  "good-mile-time-on-a-treadmill": [
+    "good mile time on a treadmill",
+    "mile time by age",
+    "treadmill mile pace by age and level"
   ],
   "goplus-2-in-1-treadmill": [
     "goplus superfit",
     "superfit",
     "goplus 2-in-1",
     "goplus 2 in 1"
+  ],
+  "goplus-treadmill-troubleshooting": [
+    "goplus treadmill troubleshooting",
+    "goplus error codes",
+    "goplus remote"
+  ],
+  "goplus-treadmills": [
+    "Goplus treadmill reviews",
+    "Goplus treadmills",
+    "is Goplus a good brand"
   ],
   "gym-treadmill-for-home": [
     "gym treadmill for home",
@@ -1433,8 +2036,27 @@
     "used gym treadmill",
     "ex-gym treadmill"
   ],
+  "gym-treadmill-incline-settings": [
+    "gym treadmill incline settings",
+    "gym treadmill incline percentages",
+    "Technogym incline in percent"
+  ],
+  "gymax-treadmills": [
+    "GYMAX treadmills",
+    "GYMAX walking pad"
+  ],
+  "gymproluxe-exercises": [
+    "GymProLuxe exercises",
+    "GymProLuxe leg press",
+    "what height is GymProLuxe best for"
+  ],
   "gymproluxe-review": [
     "gymproluxe"
+  ],
+  "heart-rate-too-high-on-treadmill": [
+    "heart rate so high on the treadmill",
+    "heart rate too high on a treadmill",
+    "high heart rate on the treadmill"
   ],
   "history-of-the-treadmill": [
     "history of the treadmill",
@@ -1480,6 +2102,11 @@
     "t202 treadmill",
     "horizon fitness t202"
   ],
+  "horizon-treadmill-belt-not-moving": [
+    "Horizon treadmill belt not moving",
+    "Horizon treadmill belt won't start",
+    "Horizon belt starts then stops"
+  ],
   "horizon-treadmill-black-friday-deals": [
     "horizon treadmill black friday deals",
     "horizon black friday codes",
@@ -1493,6 +2120,11 @@
   ],
   "how-fast-do-treadmills-go": [
     "how fast treadmills go"
+  ],
+  "how-long-can-a-treadmill-run-continuously": [
+    "how long a treadmill can run continuously",
+    "treadmills rated for 2 hours of continuous walking",
+    "treadmill run-time limits"
   ],
   "how-long-do-treadmill-motors-last": [
     "motor failure",
@@ -1531,6 +2163,16 @@
     "how long seniors should walk",
     "how long should a 70 year old walk"
   ],
+  "how-long-to-walk-on-a-walking-pad": [
+    "how long to walk on a walking pad",
+    "how many hours a day on a walking pad",
+    "walking pad minutes per day"
+  ],
+  "how-many-miles-should-i-walk-on-a-treadmill-a-day": [
+    "how many miles should I walk on a treadmill a day",
+    "miles to walk on a treadmill a day",
+    "how many miles to walk a day"
+  ],
   "how-many-steps-in-a-mile-on-a-treadmill": [
     "steps per mile",
     "steps in a mile",
@@ -1558,6 +2200,36 @@
     "curved treadmill cost",
     "how much a curved treadmill costs"
   ],
+  "how-much-does-a-deerrun-walking-pad-cost": [
+    "how much a DeerRun walking pad costs",
+    "DeerRun walking pad price",
+    "Deer Run walking pad prices"
+  ],
+  "how-much-does-a-dog-treadmill-cost": [
+    "how much does a dog treadmill cost",
+    "dog treadmill cost",
+    "why are non-motorized dog treadmills so expensive"
+  ],
+  "how-much-does-a-famistar-treadmill-cost": [
+    "how much does a Famistar treadmill cost",
+    "Famistar treadmill price",
+    "Famistar treadmill prices"
+  ],
+  "how-much-does-a-folding-treadmill-cost": [
+    "folding treadmill cost",
+    "folding treadmill prices",
+    "how much a folding treadmill costs"
+  ],
+  "how-much-does-a-goplus-treadmill-cost": [
+    "how much does a Goplus treadmill cost",
+    "Goplus treadmill price",
+    "Costway treadmill prices"
+  ],
+  "how-much-does-a-heavy-duty-treadmill-cost": [
+    "heavy duty treadmill cost",
+    "how much a heavy-duty treadmill costs",
+    "heavy-duty treadmill prices"
+  ],
   "how-much-does-a-horizon-treadmill-cost": [
     "horizon treadmill prices",
     "horizon treadmill cost",
@@ -1584,6 +2256,11 @@
     "lifespan treadmill prices",
     "how much a lifespan treadmill costs",
     "lifespan treadmill cost"
+  ],
+  "how-much-does-a-manual-treadmill-cost": [
+    "manual treadmill cost",
+    "manual treadmill prices",
+    "non-motorized treadmill price"
   ],
   "how-much-does-a-matrix-treadmill-cost": [
     "matrix treadmill prices",
@@ -1629,6 +2306,16 @@
     "schwinn 810 price",
     "schwinn treadmill cost"
   ],
+  "how-much-does-a-small-treadmill-cost": [
+    "how much does a small treadmill cost",
+    "small treadmill cost",
+    "compact treadmill prices"
+  ],
+  "how-much-does-a-smart-treadmill-cost": [
+    "how much does a smart treadmill cost",
+    "smart treadmill price",
+    "treadmill with a screen cost"
+  ],
   "how-much-does-a-sole-treadmill-cost": [
     "sole treadmill prices",
     "sole treadmill cost",
@@ -1644,6 +2331,11 @@
     "sunny treadmill prices",
     "sunny health & fitness treadmill prices",
     "how much a sunny treadmill costs"
+  ],
+  "how-much-does-a-technogym-treadmill-cost": [
+    "how much does a technogym treadmill cost",
+    "technogym treadmill price",
+    "technogym myrun price"
   ],
   "how-much-does-a-treadmill-cost": [
     "treadmill prices",
@@ -1666,6 +2358,11 @@
     "treadmills weigh",
     "shipping weight"
   ],
+  "how-much-does-a-umay-treadmill-cost": [
+    "how much a UMAY treadmill costs",
+    "UMAY treadmill prices",
+    "UMAY store vs Amazon prices"
+  ],
   "how-much-does-a-urevo-walking-pad-cost": [
     "urevo walking pad prices",
     "urevo prices",
@@ -1685,6 +2382,26 @@
     "walking pad costs",
     "walking pads cost"
   ],
+  "how-much-does-a-walkingpad-cost": [
+    "how much does a WalkingPad cost",
+    "WalkingPad price",
+    "WalkingPad Z1 price"
+  ],
+  "how-much-does-a-wellfit-treadmill-cost": [
+    "how much does a WELLFIT treadmill cost",
+    "WELLFIT treadmill price",
+    "WELLFIT TM037 price"
+  ],
+  "how-much-does-a-yesoul-treadmill-cost": [
+    "how much does a Yesoul treadmill cost",
+    "Yesoul treadmill price",
+    "Yesoul T5 price"
+  ],
+  "how-much-does-an-alterg-treadmill-cost": [
+    "AlterG treadmill cost",
+    "how much an AlterG costs",
+    "anti-gravity treadmill price"
+  ],
   "how-much-does-an-echelon-treadmill-cost": [
     "echelon treadmill price",
     "how much an echelon treadmill costs",
@@ -1695,6 +2412,11 @@
     "how much an incline trainer costs",
     "incline trainer cost"
   ],
+  "how-much-does-an-incline-treadmill-cost": [
+    "incline treadmill cost",
+    "incline treadmill prices",
+    "how much an incline treadmill costs"
+  ],
   "how-much-does-an-xterra-treadmill-cost": [
     "xterra treadmill prices",
     "how much an xterra treadmill costs",
@@ -1703,6 +2425,11 @@
     "xterra tr75 price",
     "xterra trx1000 price",
     "xterra sale prices"
+  ],
+  "how-much-electricity-does-a-walking-pad-use": [
+    "walking pad electricity usage",
+    "how many watts a walking pad uses",
+    "walking pad running cost per month"
   ],
   "how-much-should-you-spend-on-a-treadmill": [
     "how much to spend",
@@ -1714,6 +2441,11 @@
     "worn belt",
     "worn belts",
     "treadmill belt lifespan"
+  ],
+  "how-often-to-lubricate-a-walking-pad": [
+    "how often to lubricate a walking pad",
+    "when to add lube to a walking pad",
+    "lubricate a walking pad before first use"
   ],
   "how-often-to-lubricate-treadmill": [
     "lubrication schedule",
@@ -1731,6 +2463,11 @@
   "how-thick-should-a-treadmill-mat-be": [
     "treadmill mat thickness",
     "mat thickness"
+  ],
+  "how-to-adjust-a-walking-pad-belt": [
+    "how to adjust a walking pad belt",
+    "how to tighten a walking pad belt",
+    "walking pad belt adjustment"
   ],
   "how-to-adjust-treadmill-belt": [
     "belt adjustment",
@@ -1766,6 +2503,11 @@
   "how-to-clean-a-treadmill": [
     "clean a treadmill",
     "cleaning a treadmill"
+  ],
+  "how-to-clean-a-walking-pad": [
+    "how to clean a walking pad",
+    "clean under a walking pad belt",
+    "walking pad cleaning schedule"
   ],
   "how-to-clean-under-treadmill-belt": [
     "clean under the belt",
@@ -1806,6 +2548,11 @@
     "step onto a moving treadmill",
     "getting off a treadmill"
   ],
+  "how-to-ground-a-treadmill": [
+    "how to ground a treadmill",
+    "treadmill grounding instructions",
+    "check that the treadmill outlet is grounded"
+  ],
   "how-to-lubricate-a-walking-pad": [
     "lubricate a walking pad",
     "lubricating a walking pad",
@@ -1814,6 +2561,11 @@
   "how-to-make-a-cheap-treadmill-last-longer": [
     "cheap treadmill last longer",
     "make a cheap treadmill last"
+  ],
+  "how-to-make-a-treadmill-quieter": [
+    "how to make a treadmill quieter",
+    "treadmill noise for downstairs neighbors",
+    "quiet a noisy treadmill"
   ],
   "how-to-make-treadmill-running-less-boring": [
     "treadmill boredom",
@@ -1842,10 +2594,20 @@
     "replacing a treadmill belt",
     "fitting a new belt"
   ],
+  "how-to-reset-a-treadmill": [
+    "how to reset a treadmill",
+    "treadmill reset button",
+    "how to factory reset a treadmill"
+  ],
   "how-to-reset-nordictrack-treadmill": [
     "reset a nordictrack",
     "reset your nordictrack",
     "nordictrack reset"
+  ],
+  "how-to-reset-proform-treadmill": [
+    "how to reset a ProForm treadmill",
+    "ProForm treadmill reset button",
+    "ProForm incline calibration"
   ],
   "how-to-start-a-horizon-treadmill": [
     "start a horizon treadmill",
@@ -1871,6 +2633,11 @@
     "nordictrack treadmill disassembly",
     "disassemble a nordictrack treadmill"
   ],
+  "how-to-tell-if-treadmill-motor-is-bad": [
+    "how to tell if a treadmill motor is bad",
+    "signs of a bad treadmill motor",
+    "how to test a treadmill motor"
+  ],
   "how-to-turn-on-a-nordictrack-treadmill": [
     "turn on a nordictrack",
     "nordictrack power switch",
@@ -1880,6 +2647,11 @@
     "turn on a treadmill",
     "turn on the treadmill",
     "power switch"
+  ],
+  "how-to-update-proform-treadmill": [
+    "how to update proform treadmill",
+    "proform treadmill software update",
+    "proform firmware update"
   ],
   "how-to-use-a-manual-treadmill": [
     "using a manual treadmill",
@@ -1891,10 +2663,25 @@
     "first treadmill session",
     "using a treadmill safely"
   ],
+  "how-to-use-a-walking-pad": [
+    "how to use a walking pad",
+    "walking pad first week plan",
+    "walking pad safety key and remote"
+  ],
   "how-to-vacuum-treadmill-motor-compartment": [
     "motor compartment",
     "vacuum the motor",
     "vacuuming the motor"
+  ],
+  "ifit-train-vs-pro": [
+    "iFIT Train vs Pro",
+    "difference between iFIT Train and Pro",
+    "how much an iFIT family plan costs"
+  ],
+  "ifit-treadmill-troubleshooting": [
+    "iFIT treadmill troubleshooting",
+    "iFIT console frozen or stuck updating",
+    "iFIT treadmill won't connect to Wi-Fi"
   ],
   "ifit-vs-peloton": [
     "ifit vs peloton",
@@ -1925,6 +2712,11 @@
   "inmovement-treadmill-desk": [
     "inmovement",
     "inmovement unsit"
+  ],
+  "is-1-hp-enough-for-a-treadmill": [
+    "is 1 hp enough for a treadmill",
+    "is a 1.0 HP motor enough",
+    "is 1 hp enough for a walking pad"
   ],
   "is-a-treadmill-good-for-seniors": [
     "is a treadmill good for seniors",
@@ -1961,10 +2753,40 @@
     "walking outside",
     "walking outdoors"
   ],
+  "is-yesoul-a-good-brand": [
+    "is Yesoul a good brand",
+    "Yesoul warranty and returns"
+  ],
+  "jagjog-treadmills": [
+    "JAGJOG treadmill reviews",
+    "JAGJOG treadmills",
+    "JAGJOG 24% incline treadmill"
+  ],
+  "japanese-interval-walking-on-a-treadmill": [
+    "Japanese interval walking",
+    "3-minute interval walking method",
+    "interval walking training on a treadmill"
+  ],
+  "jumpsport-rebounders": [
+    "JumpSport rebounders",
+    "JumpSport rebounder reviews",
+    "JumpSport 350 vs 350 PRO"
+  ],
+  "kassadin-walking-pad": [
+    "KASSADIN walking pad",
+    "KASSADIN walking pad review",
+    "is KASSADIN a good brand"
+  ],
   "kids-treadmill": [
     "kids treadmill",
     "treadmill for kids",
     "children and treadmills"
+  ],
+  "kingsmith-walkingpad": [
+    "kingsmith walkingpad",
+    "kingsmith",
+    "king smith walking pad",
+    "walkingpad models"
   ],
   "ksports-treadmills": [
     "ksports treadmill",
@@ -1982,9 +2804,19 @@
     "landice l7 rtm",
     "the l7"
   ],
+  "landice-l7-vs-l8": [
+    "Landice L7 vs L8",
+    "difference between the Landice L7 and L8",
+    "what makes a Landice L7 desirable"
+  ],
   "landice-treadmills": [
     "landice",
     "m2 genesis"
+  ],
+  "lastforever-treadmills": [
+    "Lastforever treadmill reviews",
+    "Lastforever walking treadmill with handrails",
+    "Lastforever treadmills"
   ],
   "life-fitness": [
     "life fitness"
@@ -2020,9 +2852,59 @@
   "life-fitness-t3-treadmill": [
     "life fitness t3"
   ],
+  "life-fitness-treadmill-troubleshooting": [
+    "life fitness treadmill troubleshooting",
+    "life fitness treadmill not working",
+    "life fitness error messages"
+  ],
   "lifepro-waver-vibration-plate-review": [
     "lifepro waver",
     "waver mini"
+  ],
+  "lifesmart-at1-pro-treadmill": [
+    "LifeSmart AT1 Pro review",
+    "AT1 Pro self-folding walking treadmill",
+    "LifeSmart AT1 Pro vs TM2000C"
+  ],
+  "lifesmart-tm2202-treadmill": [
+    "LifeSmart TM2202 review",
+    "LifeSmart 3-in-1 walking pad",
+    "LifeSmart walking pad with tabletop"
+  ],
+  "lifesmart-tm3000-treadmill": [
+    "LifeSmart TM3000 review",
+    "LifeSmart TM3000 PowerTouch treadmill",
+    "TM3000 folded measurements"
+  ],
+  "lifesmart-tm4000-treadmill": [
+    "LifeSmart TM4000C review",
+    "LifeSmart TM4000 vs TM4000C",
+    "TM4000C PowerTouch treadmill"
+  ],
+  "lifesmart-tm4500-treadmill": [
+    "LifeSmart TM4500 review",
+    "TM4500 specs and replacement",
+    "buying a used LifeSmart TM4500"
+  ],
+  "lifesmart-tm5000-treadmill": [
+    "LifeSmart TM5000 review",
+    "LifeSmart TM5000",
+    "TM5000 vs TM4000C"
+  ],
+  "lifesmart-tm5000-vs-tm6500": [
+    "LifeSmart TM5000 vs TM6500",
+    "TM5000 vs TM6500 comparison",
+    "LifeSmart TM6500 vs TM5000"
+  ],
+  "lifesmart-tm6500-treadmill": [
+    "LifeSmart TM6500 review",
+    "LifeSmart TM6500 PowerTouch treadmill",
+    "TM6500 vs TM4500"
+  ],
+  "lifesmart-tm6500-vs-yesoul-t5-plus": [
+    "LifeSmart TM6500 vs Yesoul T5",
+    "TM6500 vs Yesoul T5 Plus",
+    "Yesoul T5 Plus vs LifeSmart TM6500"
   ],
   "lifesmart-treadmills": [
     "lifesmart",
@@ -2049,15 +2931,50 @@
     "tx6-glowup",
     "tx6"
   ],
+  "livestrong-elliptical": [
+    "LIVESTRONG elliptical",
+    "LIVESTRONG LS13.0E",
+    "LIVESTRONG elliptical parts"
+  ],
+  "livestrong-ls10-0t-treadmill": [
+    "LiveStrong LS10.0T treadmill",
+    "LS10.0T warranty terms",
+    "LS10.0T TM406 vs TM406B vs TM438"
+  ],
+  "livestrong-ls15-0t-treadmill": [
+    "livestrong ls15.0t treadmill",
+    "livestrong 15.0t treadmill",
+    "LS15.0T motor cuts out"
+  ],
+  "livestrong-ls8-0t-treadmill": [
+    "LiveStrong LS8.0T treadmill",
+    "LS 8.0T treadmill",
+    "LS8.0T manual"
+  ],
   "livestrong-treadmill": [
     "livestrong treadmill",
     "livestrong treadmills",
     "ls10.0t"
   ],
+  "livestrong-treadmill-dimensions": [
+    "LIVESTRONG treadmill dimensions",
+    "livestrong treadmill 10 dimensions",
+    "LIVESTRONG treadmill size"
+  ],
+  "livestrong-treadmill-troubleshooting": [
+    "LIVESTRONG treadmill troubleshooting",
+    "LIVESTRONG LUBE message",
+    "LIVESTRONG E1 error"
+  ],
   "lontek-walking-pad": [
     "lontek walking pad",
     "lontek treadmill",
     "32% incline walking pad"
+  ],
+  "lost-treadmill-safety-key": [
+    "lost treadmill safety key",
+    "lost your treadmill key",
+    "missing treadmill safety key"
   ],
   "manual-vs-motorized-treadmill": [
     "manual vs motorized",
@@ -2077,6 +2994,11 @@
     "t5x",
     "mx-t5x"
   ],
+  "matrix-treadmill-troubleshooting": [
+    "Matrix treadmill troubleshooting",
+    "Matrix treadmill error codes",
+    "Matrix treadmill won't turn on"
+  ],
   "maxkare-treadmill": [
     "maxkare"
   ],
@@ -2087,10 +3009,25 @@
     "merach t12",
     "merach w50"
   ],
+  "merach-vs-kingsmith-walking-pad": [
+    "Merach vs KingSmith walking pad",
+    "Merach vs WalkingPad",
+    "Merach W50 vs WalkingPad Z1"
+  ],
   "merax-treadmills": [
     "merax treadmills",
     "merax treadmill",
     "merax"
+  ],
+  "mini-trampoline-vs-rebounder": [
+    "mini trampoline vs rebounder",
+    "is a rebounder the same as a mini trampoline",
+    "kids' trampoline vs adult rebounder"
+  ],
+  "nausea-after-treadmill": [
+    "feeling sick after running on a treadmill",
+    "nausea after a treadmill run",
+    "why you feel sick after the treadmill"
   ],
   "nautilus-treadmills": [
     "nautilus treadmill",
@@ -2176,6 +3113,10 @@
     "nordictrack commercial 2950",
     "commercial 2950"
   ],
+  "nordictrack-commercial-le-vs-1250": [
+    "NordicTrack Commercial LE vs 1250",
+    "Commercial LE or Commercial 1250"
+  ],
   "nordictrack-cyber-monday-deals": [
     "nordictrack cyber monday deals",
     "nordictrack cyber monday",
@@ -2185,9 +3126,24 @@
     "nordictrack exp 7i",
     "exp 7i"
   ],
+  "nordictrack-incline-not-working": [
+    "NordicTrack incline not working",
+    "NordicTrack incline calibration",
+    "NordicTrack incline stuck"
+  ],
   "nordictrack-t-6-5-s-treadmill": [
     "nordictrack t 6.5 s",
     "t 6.5 s"
+  ],
+  "nordictrack-t-series-10-treadmill": [
+    "NordicTrack T Series 10",
+    "NordicTrack T10 review",
+    "NordicTrack T10"
+  ],
+  "nordictrack-t-series-16-vs-commercial-2450": [
+    "Commercial 2450 vs T Series 16",
+    "T16 vs 2450",
+    "difference between the T Series 16 and Commercial 2450"
   ],
   "nordictrack-t-series-treadmill": [
     "nordictrack t series",
@@ -2201,6 +3157,16 @@
     "t series and commercial",
     "t series and the commercial"
   ],
+  "nordictrack-t10-vs-t16": [
+    "NordicTrack T10 vs T16",
+    "T Series 10 vs 16",
+    "NordicTrack 16-inch vs 10-inch touchscreen"
+  ],
+  "nordictrack-treadmill-error-codes": [
+    "NordicTrack treadmill error codes",
+    "NordicTrack E1 error",
+    "NordicTrack error code"
+  ],
   "nordictrack-treadmill-repair": [
     "nordictrack treadmill repair",
     "nordictrack repair",
@@ -2211,6 +3177,10 @@
     "nordictrack treadmill troubleshooting",
     "nordictrack treadmill not working",
     "nordictrack problems"
+  ],
+  "nordictrack-treadmills-without-ifit": [
+    "NordicTrack treadmills without iFIT",
+    "which NordicTrack works without iFIT"
   ],
   "nordictrack-vs-proform": [
     "nordictrack vs proform",
@@ -2232,6 +3202,21 @@
   "nordictrack-x9i-incline-trainer-treadmill": [
     "nordictrack x9i",
     "x9i"
+  ],
+  "numb-feet-on-treadmill": [
+    "numb feet on the treadmill",
+    "feet go numb on the treadmill",
+    "toes go numb when walking on a treadmill"
+  ],
+  "old-nordictrack-treadmill-problems": [
+    "old NordicTrack treadmill problems",
+    "reset button on an old NordicTrack",
+    "NordicTrack C2300 console reset"
+  ],
+  "old-proform-treadmill-problems": [
+    "old ProForm treadmill problems",
+    "older ProForm treadmill",
+    "ProForm XP 550 troubleshooting"
   ],
   "oma-treadmills": [
     "oma treadmill",
@@ -2260,6 +3245,11 @@
     "peloton tread not working",
     "peloton tread keeps stopping"
   ],
+  "positive-treadmill-stress-test": [
+    "positive treadmill stress test",
+    "what a positive stress test means",
+    "false positive stress test"
+  ],
   "precor-treadmill-troubleshooting": [
     "precor treadmill troubleshooting",
     "precor error codes",
@@ -2279,6 +3269,16 @@
     "505 cst",
     "proform 505"
   ],
+  "proform-680-lt-treadmill-troubleshooting": [
+    "ProForm 680 LT troubleshooting",
+    "ProForm 680 LT belt slipping",
+    "ProForm 680 LT manual fixes"
+  ],
+  "proform-735-cs-treadmill": [
+    "ProForm 735CS troubleshooting",
+    "ProForm 735 CS treadmill",
+    "ProForm 735 CS manual"
+  ],
   "proform-black-friday-deals": [
     "proform black friday deals",
     "proform black friday",
@@ -2289,9 +3289,19 @@
     "carbon pro 9000",
     "pro 9000"
   ],
+  "proform-carbon-pro-9000-vs-carbon-tls": [
+    "ProForm Carbon Pro 9000 vs Carbon TLS",
+    "compare the Carbon Pro 9000 and TLS",
+    "Carbon TLS or Carbon Pro 9000"
+  ],
   "proform-carbon-tls-treadmill": [
     "proform carbon tls",
     "carbon tls"
+  ],
+  "proform-incline-not-working": [
+    "ProForm incline not working",
+    "calibrate the incline on a ProForm",
+    "ProForm treadmill stuck on incline"
   ],
   "proform-power-1295i-treadmill": [
     "proform power 1295i",
@@ -2310,20 +3320,69 @@
     "proform pro 5000",
     "pro 5000"
   ],
+  "proform-sport-1200-treadmill": [
+    "proform sport 1200 treadmill troubleshooting",
+    "proform sport 1200 manual",
+    "proform sport 1200"
+  ],
   "proform-treadmill": [
     "proform treadmills",
     "proform treadmill reviews"
+  ],
+  "proform-treadmill-display-not-working": [
+    "ProForm treadmill display not working",
+    "ProForm 485 PI display",
+    "ProForm screen will not light up"
+  ],
+  "proform-treadmill-error-codes": [
+    "ProForm treadmill error codes",
+    "ProForm error code",
+    "ProForm treadmill stuck on hello screen"
+  ],
+  "proform-treadmill-humming-but-wont-move": [
+    "ProForm treadmill humming but won't move",
+    "ProForm treadmill hums but won't start",
+    "ProForm motor hums but the belt doesn't move"
   ],
   "proform-treadmill-repair": [
     "proform treadmill repair",
     "proform repair",
     "proform warranty claim"
   ],
+  "proform-treadmill-speeds-up-on-its-own": [
+    "ProForm treadmill speeds up on its own",
+    "ProForm treadmill running on its own",
+    "ProForm changing speed by itself"
+  ],
+  "proform-treadmill-stops-after-a-few-minutes": [
+    "ProForm treadmill stops after a few minutes",
+    "ProForm treadmill runs then stops",
+    "ProForm treadmill keeps stopping mid run"
+  ],
   "proform-treadmill-troubleshooting": [
     "proform treadmill troubleshooting",
     "proform troubleshooting",
     "proform treadmill problems",
     "reset a proform"
+  ],
+  "proform-treadmill-wont-speed-up": [
+    "ProForm treadmill won't speed up",
+    "ProForm treadmill speed control not working"
+  ],
+  "proform-treadmill-wont-turn-on": [
+    "ProForm treadmill won't turn on",
+    "ProForm treadmill no power",
+    "where the safety key goes on a ProForm"
+  ],
+  "proform-xp-542-treadmill-troubleshooting": [
+    "ProForm XP 542 troubleshooting",
+    "ProForm XP 542 stuck on incline",
+    "XP 542 incline recalibration"
+  ],
+  "proform-xp-550-treadmill-troubleshooting": [
+    "ProForm XP 550 treadmill troubleshooting",
+    "ProForm XP 550 belt slipping",
+    "XP 550 incline recalibration"
   ],
   "quiet-treadmills": [
     "quiet treadmill",
@@ -2357,6 +3416,11 @@
     "rent-to-own",
     "rent to own"
   ],
+  "resistance-band-bar-vs-curl-bar": [
+    "resistance band bar vs curl bar",
+    "band bar vs EZ curl bar",
+    "resistance bands vs weights"
+  ],
   "rhythm-fun-treadmill": [
     "rhythm fun",
     "rhythmfun"
@@ -2379,6 +3443,11 @@
     "sb fitness ct700",
     "ct700"
   ],
+  "scenic-treadmill-routes-without-subscription": [
+    "scenic treadmill routes without a subscription",
+    "free scenic routes for any treadmill",
+    "Kinomap free version"
+  ],
   "scheels-treadmills": [
     "scheels"
   ],
@@ -2400,6 +3469,11 @@
     "serenelife treadmill",
     "serenelife walking pad"
   ],
+  "shin-splints-from-treadmill": [
+    "shin splints from the treadmill",
+    "treadmill shin splints",
+    "shin pain after treadmill running"
+  ],
   "shock-exercise-equipment-reviews": [
     "shock exercise equipment",
     "ems ab belt",
@@ -2419,6 +3493,11 @@
     "hold the rails",
     "holding on to the handrails"
   ],
+  "should-you-run-at-1-percent-incline": [
+    "should you run at 1% incline",
+    "1% incline on a treadmill",
+    "the 1% incline rule"
+  ],
   "smart-treadmill-vs-regular": [
     "smart treadmill vs regular",
     "smart vs regular",
@@ -2428,6 +3507,11 @@
   "sole-f63-treadmill": [
     "sole f63",
     "f63"
+  ],
+  "sole-f63-vs-f65": [
+    "Sole F63 vs F65",
+    "difference between the Sole F63 and F65",
+    "is the Sole F65 worth the extra money"
   ],
   "sole-f65-treadmill": [
     "sole f65",
@@ -2453,6 +3537,11 @@
     "sole black friday",
     "sole's black friday",
     "sole treadmill black friday"
+  ],
+  "sole-treadmill-error-codes": [
+    "Sole treadmill error codes",
+    "Sole E1 error",
+    "Sole error code table"
   ],
   "sole-treadmill-troubleshooting": [
     "sole treadmill troubleshooting",
@@ -2482,6 +3571,11 @@
     "xt685",
     "xt485"
   ],
+  "spring-vs-bungee-rebounders": [
+    "spring vs bungee rebounders",
+    "bungee or spring rebounder",
+    "springs vs bungees"
+  ],
   "stairmaster-vs-treadmill": [
     "stairmaster vs treadmill",
     "stairmaster",
@@ -2492,6 +3586,11 @@
     "standing desk height",
     "walking pad desk height",
     "treadmill desk height"
+  ],
+  "star-trac-treadmill-troubleshooting": [
+    "Star Trac treadmill troubleshooting",
+    "Star Trac error codes",
+    "Star Trac treadmill not working"
   ],
   "star-trac-treadmills": [
     "star trac"
@@ -2504,6 +3603,11 @@
   ],
   "streamdale-folding-treadmill": [
     "streamdale"
+  ],
+  "stryd-vs-garmin-foot-pod": [
+    "stryd vs garmin foot pod",
+    "Stryd vs HRM-Pro Plus",
+    "Running Dynamics Pod vs COROS POD 2 vs Stryd"
   ],
   "sunny-health-fitness-treadmills": [
     "sunny health & fitness",
@@ -2534,6 +3638,11 @@
     "airraid",
     "8ctm"
   ],
+  "toputure-walking-pad": [
+    "toputure walking pad",
+    "toputure treadmill",
+    "toputure"
+  ],
   "treadmill-after-hip-replacement": [
     "after a hip replacement",
     "hip replacement recovery",
@@ -2550,11 +3659,20 @@
     "cardio before or after",
     "before or after lifting"
   ],
+  "treadmill-belt-fraying": [
+    "treadmill belt fraying",
+    "frayed treadmill belt",
+    "treadmill belt curling at the edges"
+  ],
   "treadmill-belt-jerking": [
     "belt jerking",
     "belt surging",
     "belt jerks",
     "belt stutters"
+  ],
+  "treadmill-belt-length-for-height": [
+    "treadmill belt length for height",
+    "belt length for a 6-foot runner"
   ],
   "treadmill-belt-lubrication": [
     "lubricate a treadmill belt",
@@ -2637,6 +3755,11 @@
     "console goes blank",
     "dead console"
   ],
+  "treadmill-console-replacement-cost": [
+    "treadmill console replacement cost",
+    "console replacement cost",
+    "treadmill display board price"
+  ],
   "treadmill-cracked-deck": [
     "cracked deck",
     "cracked treadmill deck",
@@ -2677,11 +3800,26 @@
     "motor belt",
     "drive belt slipping"
   ],
+  "treadmill-drive-belt-replacement-cost": [
+    "treadmill drive belt replacement cost",
+    "cost to replace a treadmill drive belt",
+    "treadmill motor belt price"
+  ],
+  "treadmill-electric-shock-vs-static": [
+    "treadmill electric shock vs static",
+    "signs a treadmill shock is not static",
+    "treadmill recalls for shock and fire"
+  ],
   "treadmill-electricity-usage": [
     "treadmill electricity",
     "electricity usage",
     "electricity use",
     "how much electricity"
+  ],
+  "treadmill-error-codes": [
+    "treadmill error codes",
+    "what E1 means on a treadmill",
+    "treadmill error code meanings by brand"
   ],
   "treadmill-extension-cord": [
     "extension cord",
@@ -2709,6 +3847,11 @@
     "treadmill for a dog",
     "can dogs use a treadmill",
     "dog on a treadmill"
+  ],
+  "treadmill-gfci-outlet": [
+    "treadmill on a GFCI outlet",
+    "why treadmills trip GFCI outlets",
+    "treadmill arc-fault (AFCI) trips"
   ],
   "treadmill-grinding-noise": [
     "grinding noise",
@@ -2763,6 +3906,16 @@
     "garage treadmill",
     "cold garage"
   ],
+  "treadmill-incline-chart": [
+    "treadmill incline chart",
+    "treadmill incline height chart",
+    "how to calculate treadmill incline percentage"
+  ],
+  "treadmill-incline-motor-replacement-cost": [
+    "incline motor replacement cost",
+    "treadmill incline motor cost",
+    "replace the incline motor"
+  ],
   "treadmill-incline-not-working": [
     "treadmill incline not working",
     "incline not working",
@@ -2812,15 +3965,35 @@
     "motor brushes",
     "carbon brushes"
   ],
+  "treadmill-motor-control-board": [
+    "treadmill motor control board",
+    "signs a treadmill control board has failed",
+    "treadmill controller board light"
+  ],
   "treadmill-motor-replacement-cost": [
     "treadmill motor replacement cost",
     "cost to replace a treadmill motor",
     "treadmill motor cost",
     "motor replacement"
   ],
+  "treadmill-motor-size-for-heavy-people": [
+    "treadmill motor size for heavy people",
+    "treadmill horsepower for a 300 lb person",
+    "motor size by body weight"
+  ],
+  "treadmill-motor-voltage": [
+    "treadmill motor voltage",
+    "are treadmill motors 12V",
+    "what voltage is a treadmill motor"
+  ],
   "treadmill-on-carpet": [
     "treadmill on carpet",
     "treadmill on thick carpet"
+  ],
+  "treadmill-outlet-requirements": [
+    "treadmill outlet requirements",
+    "15 vs 20 amp circuit for a treadmill",
+    "does a treadmill need a dedicated circuit"
   ],
   "treadmill-overheating": [
     "treadmill overheating",
@@ -2835,12 +4008,22 @@
     "speed conversion",
     "minutes per mile"
   ],
+  "treadmill-pace-chart-with-incline": [
+    "treadmill pace chart with incline",
+    "incline equivalent pace",
+    "speed and incline chart"
+  ],
   "treadmill-parts": [
     "treadmill parts",
     "treadmill replacement parts",
     "oem parts",
     "parts supplier",
     "parts suppliers"
+  ],
+  "treadmill-price-list": [
+    "treadmill price list 2026",
+    "current treadmill prices",
+    "treadmill prices by brand"
   ],
   "treadmill-repair-guide": [
     "treadmill repair guide",
@@ -2869,6 +4052,11 @@
     "best treadmills",
     "best treadmills of 2026",
     "treadmill rankings"
+  ],
+  "treadmill-roller-replacement-cost": [
+    "treadmill roller replacement cost",
+    "how much a new treadmill roller costs",
+    "front and rear roller prices"
   ],
   "treadmill-running-form": [
     "treadmill running form",
@@ -2901,6 +4089,11 @@
     "keeps stopping",
     "thermal cut-out"
   ],
+  "treadmill-speed-chart-km-h": [
+    "treadmill speed chart in km/h",
+    "km/h to pace per km",
+    "what 6 km/h is on a treadmill"
+  ],
   "treadmill-speed-for-seniors": [
     "treadmill speed for seniors",
     "walking speed by age",
@@ -2909,6 +4102,11 @@
   "treadmill-speed-sensor": [
     "treadmill speed sensor",
     "reed switch"
+  ],
+  "treadmill-speeds-up-on-its-own": [
+    "treadmill speeds up on its own",
+    "treadmill speed changing by itself",
+    "belt that surges on its own"
   ],
   "treadmill-sprint-workout": [
     "treadmill sprint workout",
@@ -2947,6 +4145,11 @@
     "clunking noise",
     "thudding",
     "thud"
+  ],
+  "treadmill-trips-afci-breaker": [
+    "treadmill trips an AFCI breaker",
+    "arc fault breaker treadmill",
+    "can a treadmill be on an AFCI circuit"
   ],
   "treadmill-trips-breaker": [
     "tripping the breaker",
@@ -2990,12 +4193,27 @@
     "1 percent incline",
     "1% incline"
   ],
+  "treadmill-walking-for-back-pain": [
+    "treadmill walking for back pain",
+    "walking for lower back pain",
+    "treadmill for back pain"
+  ],
   "treadmill-walking-for-diabetes": [
     "treadmill walking for diabetes",
     "walking for diabetes",
     "walking after meals",
     "blood sugar after meals",
     "type 2 diabetes"
+  ],
+  "treadmill-walking-for-high-blood-pressure": [
+    "treadmill walking for high blood pressure",
+    "walking to lower blood pressure",
+    "is walking good for high blood pressure"
+  ],
+  "treadmill-walking-when-overweight": [
+    "treadmill walking when overweight",
+    "walking on a treadmill when you're overweight",
+    "treadmill walking for overweight beginners"
   ],
   "treadmill-walking-with-arthritis": [
     "treadmill walking with arthritis",
@@ -3037,6 +4255,20 @@
     "treadmill weight capacity",
     "treadmill weight limit",
     "treadmill weight limits"
+  ],
+  "treadmill-weight-limit-by-brand": [
+    "treadmill weight limit by brand",
+    "treadmill weight limits in kg",
+    "which treadmill brand has the highest weight limit"
+  ],
+  "treadmill-with-plantar-fasciitis": [
+    "treadmill with plantar fasciitis",
+    "walking on a treadmill with plantar fasciitis"
+  ],
+  "treadmill-wont-speed-up": [
+    "treadmill won't speed up",
+    "treadmill stuck at low speed",
+    "won't speed up"
   ],
   "treadmill-wont-turn-on": [
     "treadmill will not turn on",
@@ -3099,6 +4331,11 @@
     "trimline treadmills",
     "trimline"
   ],
+  "trisomy-walking-pad": [
+    "Trisomy walking pad review",
+    "Trisomy treadmill",
+    "Trisomy 15% incline walking pad"
+  ],
   "tru-grit-treadmills": [
     "tru grit",
     "grit runner"
@@ -3112,6 +4349,11 @@
     "trueform trainer",
     "trueform runner",
     "trueform treadmill"
+  ],
+  "types-of-home-exercise-equipment": [
+    "types of home exercise equipment",
+    "home exercise equipment types compared",
+    "which exercise equipment to buy first"
   ],
   "types-of-treadmills": [
     "types of treadmills",
@@ -3167,6 +4409,11 @@
     "vision fitness treadmill",
     "vision fitness treadmills"
   ],
+  "vitalwalk-walking-pad": [
+    "Vitalwalk walking pad",
+    "Vitalwalk treadmill",
+    "Vitalwalk Apollo 11"
+  ],
   "wahoo-kickr-run-treadmill": [
     "wahoo kickr run",
     "kickr run",
@@ -3178,15 +4425,54 @@
     "backward walking",
     "retro walking"
   ],
+  "walking-on-a-treadmill-with-a-weighted-vest": [
+    "walking on a treadmill with a weighted vest",
+    "how heavy a weighted vest should be",
+    "weighted vest on a treadmill"
+  ],
+  "walking-on-treadmill-after-eating": [
+    "walking on a treadmill after eating",
+    "how long to wait to walk after eating"
+  ],
+  "walking-pad-belt-replacement-cost": [
+    "walking pad belt replacement cost",
+    "replace a walking pad belt",
+    "walking pad replacement belt"
+  ],
   "walking-pad-belt-slipping": [
     "walking pad belt slipping",
     "walking pad belt off center",
     "walking pad belt drifts"
   ],
+  "walking-pad-brands-compared": [
+    "compare brands of walking pads",
+    "walking pad brands compared",
+    "best walking pad brands"
+  ],
+  "walking-pad-burning-smell": [
+    "walking pad burning smell",
+    "walking pad smells like burning rubber",
+    "new walking pad smell"
+  ],
   "walking-pad-buying-guide": [
     "walking pad buying guide",
     "what to look for in a walking pad",
     "buying a walking pad"
+  ],
+  "walking-pad-dimensions": [
+    "walking pad dimensions",
+    "typical size of a walking pad",
+    "how big is a walking pad"
+  ],
+  "walking-pad-extension-cord": [
+    "walking pad extension cord",
+    "plug a walking pad into an extension cord",
+    "walking pad power strip"
+  ],
+  "walking-pad-incline-not-working": [
+    "walking pad incline not working",
+    "walking pad incline stuck",
+    "walking pad incline calibration"
   ],
   "walking-pad-making-noise": [
     "walking pad making noise",
@@ -3197,6 +4483,11 @@
     "walking pad not working",
     "walking pad that will not start",
     "walking pad remote"
+  ],
+  "walking-pad-on-hardwood-floor": [
+    "walking pad on hardwood floor",
+    "walking pad mat for hardwood",
+    "can you put a walking pad on hardwood"
   ],
   "walking-pad-overheating": [
     "walking pad overheating",
@@ -3220,11 +4511,27 @@
     "walking pad vs treadmill for seniors",
     "walking pad for an older"
   ],
+  "walking-pad-vs-walking-outside": [
+    "walking pad vs walking outside",
+    "is a walking pad as good as walking outside",
+    "walking pad steps vs outdoor steps"
+  ],
+  "walking-pad-workouts": [
+    "walking pad workouts",
+    "walking pad workout plan",
+    "under desk treadmill workout"
+  ],
   "walkingpad-a1-pro-review": [
     "walkingpad a1 pro",
     "a1 pro walking pad",
     "kingsmith a1 pro",
     "a1 pro"
+  ],
+  "walkingpad-c2-review": [
+    "walkingpad c2",
+    "walking pad c2",
+    "kingsmith walkingpad c2",
+    "c2 walking pad"
   ],
   "walkingpad-troubleshooting": [
     "walkingpad troubleshooting",
@@ -3253,6 +4560,16 @@
     "tm037",
     "wellfit"
   ],
+  "wellfit-treadmills": [
+    "WELLFIT treadmill reviews",
+    "WELLFIT treadmill complaints",
+    "is WELLFIT a good brand"
+  ],
+  "wellfit-walking-pad-troubleshooting": [
+    "wellfit walking pad troubleshooting",
+    "wellfit treadmill error codes",
+    "wellfit remote"
+  ],
   "weslo-cadence-g-5-9-treadmill": [
     "weslo cadence g 5.9",
     "cadence g 5.9"
@@ -3270,10 +4587,20 @@
     "met minutes",
     "met-minutes"
   ],
+  "what-does-incline-mean-on-a-treadmill": [
+    "what does incline mean on a treadmill",
+    "treadmill incline levels vs percent",
+    "what incline means on a treadmill"
+  ],
   "what-does-incline-walking-do": [
     "what does incline walking do",
     "incline walking benefits",
     "benefits of incline walking"
+  ],
+  "what-does-speed-10-mean-on-a-treadmill": [
+    "what does speed 10 mean on a treadmill",
+    "speed 10 on a treadmill",
+    "what speed is the 10 on the treadmill"
   ],
   "what-happens-if-you-exceed-treadmill-weight-limit": [
     "exceeding the weight limit",
@@ -3281,17 +4608,50 @@
     "over the weight limit",
     "exceed a treadmill weight limit"
   ],
+  "what-incline-should-i-run-on-a-treadmill": [
+    "what incline to run on a treadmill",
+    "best incline for treadmill running",
+    "1% incline for running"
+  ],
   "what-incline-should-i-walk-on-a-treadmill": [
     "what incline should i walk",
     "best incline for walking"
+  ],
+  "what-is-10-incline-on-a-treadmill": [
+    "10% incline in degrees",
+    "what is 10 incline on a treadmill"
   ],
   "what-is-12-incline-on-a-treadmill": [
     "12% incline",
     "12 percent incline",
     "incline levels"
   ],
+  "what-is-15-incline-on-a-treadmill": [
+    "15 incline on a treadmill",
+    "15% incline in degrees",
+    "what level is 15% incline"
+  ],
+  "what-is-3-incline-on-a-treadmill": [
+    "what is 3% incline on a treadmill",
+    "3% incline in degrees",
+    "what does 3% incline look like"
+  ],
+  "what-is-40-incline-on-a-treadmill": [
+    "what is 40% incline on a treadmill",
+    "40% incline in degrees"
+  ],
+  "what-is-a-walking-machine": [
+    "what is a walking machine",
+    "types of walking machine",
+    "walking machines"
+  ],
   "what-is-a-walking-pad": [
     "what is a walking pad"
+  ],
+  "what-is-apple-gymkit": [
+    "what is Apple GymKit",
+    "how GymKit works on a treadmill",
+    "what data GymKit syncs"
   ],
   "what-is-treadmill-decline-good-for": [
     "treadmill decline",
@@ -3309,11 +4669,21 @@
     "10-minute mile",
     "9-minute mile"
   ],
+  "what-speed-should-i-run-on-a-treadmill": [
+    "what speed to run on a treadmill",
+    "treadmill running speed",
+    "how fast should I run on a treadmill"
+  ],
   "what-speed-should-i-walk-on-a-treadmill": [
     "what speed should i walk",
     "treadmill walking speed",
     "average walking speed",
     "brisk walking pace"
+  ],
+  "what-speed-to-walk-on-a-walking-pad": [
+    "what speed to walk on a walking pad",
+    "walking pad speed",
+    "walking pad speed while working"
   ],
   "what-treadmill-should-i-buy": [
     "what treadmill should i buy",
@@ -3352,6 +4722,11 @@
     "treadmill in the basement",
     "treadmill in a basement"
   ],
+  "which-treadmill-has-the-best-deck-and-motor": [
+    "which treadmill has the best deck and motor",
+    "best treadmill deck and motor",
+    "treadmill roller size and deck thickness"
+  ],
   "wooden-walking-pad": [
     "wooden walking pad",
     "wood walking pad",
@@ -3362,6 +4737,11 @@
     "woodway",
     "woodway treadmill",
     "woodway treadmills"
+  ],
+  "xterra-tr95h-treadmill": [
+    "XTERRA TR95H Hiker treadmill",
+    "XTERRA TR95H review",
+    "XTERRA Hiker treadmill with desk"
   ],
   "xterra-treadmill-troubleshooting": [
     "xterra treadmill troubleshooting",
@@ -3374,6 +4754,45 @@
     "tr95h",
     "trx1200",
     "tr150"
+  ],
+  "yagud-walking-pad": [
+    "yagud walking pad",
+    "yagud"
+  ],
+  "yesoul-t3s-plus-treadmill": [
+    "Yesoul T3S Plus review",
+    "Yesoul T3S vs T3S Plus",
+    "T3S Plus specs and price"
+  ],
+  "yesoul-t3s-treadmill": [
+    "Yesoul T3S",
+    "Yesoul T3S review",
+    "Yesoul T3S treadmill"
+  ],
+  "yesoul-t5-max-treadmill": [
+    "Yesoul T5 Max",
+    "Yesoul T5 Max review",
+    "T5 Max treadmill"
+  ],
+  "yesoul-t5-plus-treadmill": [
+    "Yesoul T5 Plus review",
+    "Yesoul T5 Plus treadmill",
+    "T5 Plus speed limits at steep incline"
+  ],
+  "yesoul-t5-plus-vs-t5-max": [
+    "yesoul t5 plus vs t5 max",
+    "t5 max vs t5 plus",
+    "compare the t5 plus and t5 max"
+  ],
+  "yesoul-t5-ultra-treadmill": [
+    "Yesoul T5 Ultra treadmill",
+    "Yesoul T5 Ultra review",
+    "T5 Ultra"
+  ],
+  "yesoul-treadmill-troubleshooting": [
+    "yesoul treadmill troubleshooting",
+    "yesoul error codes",
+    "yesoul treadmill not working"
   ],
   "yesoul-treadmills": [
     "yesoul treadmill",
@@ -3400,1394 +4819,5 @@
     "zwift running",
     "zwift compatible",
     "zwift"
-  ],
-  "duke-treadmill-score": [
-    "duke treadmill score",
-    "duke score",
-    "duke treadmill score calculator",
-    "duke nomogram"
-  ],
-  "kingsmith-walkingpad": [
-    "kingsmith walkingpad",
-    "kingsmith",
-    "king smith walking pad",
-    "walkingpad models"
-  ],
-  "yagud-walking-pad": [
-    "yagud walking pad",
-    "yagud"
-  ],
-  "best-foldable-walking-pads": [
-    "foldable walking pad",
-    "foldable walking pads",
-    "fold-in-half walking pad",
-    "walking pad that folds in half",
-    "folding walking pad"
-  ],
-  "toputure-walking-pad": [
-    "toputure walking pad",
-    "toputure treadmill",
-    "toputure"
-  ],
-  "walkingpad-c2-review": [
-    "walkingpad c2",
-    "walking pad c2",
-    "kingsmith walkingpad c2",
-    "c2 walking pad"
-  ],
-  "buffalo-concussion-treadmill-test": [
-    "buffalo concussion treadmill test",
-    "buffalo treadmill test",
-    "concussion treadmill test",
-    "buffalo concussion bike test"
-  ],
-  "best-cheap-walking-pads": [
-    "cheap walking pad",
-    "cheap walking pads",
-    "cheapest walking pad",
-    "budget walking pad",
-    "walking pad under $100"
-  ],
-  "costco-walking-pad": [
-    "costco walking pad",
-    "walking pad at costco",
-    "costco under desk treadmill",
-    "costco walkingpad"
-  ],
-  "flexispot-walking-pad": [
-    "flexispot walking pad",
-    "flexispot walking pads",
-    "flexispot foldx",
-    "flexispot treadmill",
-    "flexispot motionx"
-  ],
-  "how-much-does-an-incline-treadmill-cost": [
-    "incline treadmill cost",
-    "incline treadmill prices",
-    "how much an incline treadmill costs"
-  ],
-  "how-much-does-a-folding-treadmill-cost": [
-    "folding treadmill cost",
-    "folding treadmill prices",
-    "how much a folding treadmill costs"
-  ],
-  "best-incline-treadmills-under-1000": [
-    "incline treadmill under $1,000",
-    "incline treadmills under $1,000",
-    "incline treadmills under $1000"
-  ],
-  "best-walking-pads-with-vibration": [
-    "walking pad with vibration",
-    "walking pads with vibration",
-    "vibration walking pad"
-  ],
-  "goplus-treadmill-troubleshooting": [
-    "goplus treadmill troubleshooting",
-    "goplus error codes",
-    "goplus remote"
-  ],
-  "yesoul-treadmill-troubleshooting": [
-    "yesoul treadmill troubleshooting",
-    "yesoul error codes",
-    "yesoul treadmill not working"
-  ],
-  "best-pink-walking-pads": [
-    "pink walking pad",
-    "pink walking pads",
-    "pink under desk treadmill"
-  ],
-  "how-much-does-a-manual-treadmill-cost": [
-    "manual treadmill cost",
-    "manual treadmill prices",
-    "non-motorized treadmill price"
-  ],
-  "life-fitness-treadmill-troubleshooting": [
-    "life fitness treadmill troubleshooting",
-    "life fitness treadmill not working",
-    "life fitness error messages"
-  ],
-  "treadmill-wont-speed-up": [
-    "treadmill won't speed up",
-    "treadmill stuck at low speed",
-    "won't speed up"
-  ],
-  "best-treadmills-that-sync-with-strava": [
-    "treadmills that sync with strava",
-    "strava compatible treadmill",
-    "treadmill strava sync"
-  ],
-  "treadmill-console-replacement-cost": [
-    "treadmill console replacement cost",
-    "console replacement cost",
-    "treadmill display board price"
-  ],
-  "freemotion-treadmill-troubleshooting": [
-    "freemotion treadmill troubleshooting",
-    "freemotion incline trainer not working",
-    "freemotion treadmill not working"
-  ],
-  "wellfit-walking-pad-troubleshooting": [
-    "wellfit walking pad troubleshooting",
-    "wellfit treadmill error codes",
-    "wellfit remote"
-  ],
-  "best-treadmills-with-usb-charging": [
-    "treadmill with usb charging port",
-    "treadmills with usb charging",
-    "usb charging port"
-  ],
-  "best-treadmills-for-rucking": [
-    "treadmills for rucking",
-    "treadmill for rucking",
-    "rucking on a treadmill"
-  ],
-  "how-much-does-a-heavy-duty-treadmill-cost": [
-    "heavy duty treadmill cost",
-    "how much a heavy-duty treadmill costs",
-    "heavy-duty treadmill prices"
-  ],
-  "treadmill-incline-motor-replacement-cost": [
-    "incline motor replacement cost",
-    "treadmill incline motor cost",
-    "replace the incline motor"
-  ],
-  "best-walking-pads-for-jogging": [
-    "best walking pads for jogging",
-    "walking pads you can jog on",
-    "2-in-1 walking pad with a running mode"
-  ],
-  "star-trac-treadmill-troubleshooting": [
-    "Star Trac treadmill troubleshooting",
-    "Star Trac error codes",
-    "Star Trac treadmill not working"
-  ],
-  "matrix-treadmill-troubleshooting": [
-    "Matrix treadmill troubleshooting",
-    "Matrix treadmill error codes",
-    "Matrix treadmill won't turn on"
-  ],
-  "treadmill-roller-replacement-cost": [
-    "treadmill roller replacement cost",
-    "how much a new treadmill roller costs",
-    "front and rear roller prices"
-  ],
-  "how-much-does-a-goplus-treadmill-cost": [
-    "how much does a Goplus treadmill cost",
-    "Goplus treadmill price",
-    "Costway treadmill prices"
-  ],
-  "best-treadmills-for-tall-walkers": [
-    "best treadmills for tall walkers",
-    "treadmill for a 6-foot-4 walker",
-    "treadmill deck size for tall walkers"
-  ],
-  "treadmill-incline-chart": [
-    "treadmill incline chart",
-    "treadmill incline height chart",
-    "how to calculate treadmill incline percentage"
-  ],
-  "lifesmart-tm4500-treadmill": [
-    "LifeSmart TM4500 review",
-    "TM4500 specs and replacement",
-    "buying a used LifeSmart TM4500"
-  ],
-  "yesoul-t3s-plus-treadmill": [
-    "Yesoul T3S Plus review",
-    "Yesoul T3S vs T3S Plus",
-    "T3S Plus specs and price"
-  ],
-  "lifesmart-at1-pro-treadmill": [
-    "LifeSmart AT1 Pro review",
-    "AT1 Pro self-folding walking treadmill",
-    "LifeSmart AT1 Pro vs TM2000C"
-  ],
-  "what-is-10-incline-on-a-treadmill": [
-    "10% incline in degrees",
-    "what is 10 incline on a treadmill"
-  ],
-  "lifesmart-tm6500-treadmill": [
-    "LifeSmart TM6500 review",
-    "LifeSmart TM6500 PowerTouch treadmill",
-    "TM6500 vs TM4500"
-  ],
-  "what-is-15-incline-on-a-treadmill": [
-    "15 incline on a treadmill",
-    "15% incline in degrees",
-    "what level is 15% incline"
-  ],
-  "proform-treadmill-stops-after-a-few-minutes": [
-    "ProForm treadmill stops after a few minutes",
-    "ProForm treadmill runs then stops",
-    "ProForm treadmill keeps stopping mid run"
-  ],
-  "can-you-use-proform-without-ifit": [
-    "can you use a ProForm without iFIT",
-    "ProForm manual mode without a membership",
-    "what still works on a ProForm without iFIT"
-  ],
-  "treadmill-speed-chart-km-h": [
-    "treadmill speed chart in km/h",
-    "km/h to pace per km",
-    "what 6 km/h is on a treadmill"
-  ],
-  "treadmill-pace-chart-with-incline": [
-    "treadmill pace chart with incline",
-    "incline equivalent pace",
-    "speed and incline chart"
-  ],
-  "how-to-reset-proform-treadmill": [
-    "how to reset a ProForm treadmill",
-    "ProForm treadmill reset button",
-    "ProForm incline calibration"
-  ],
-  "old-proform-treadmill-problems": [
-    "old ProForm treadmill problems",
-    "older ProForm treadmill",
-    "ProForm XP 550 troubleshooting"
-  ],
-  "does-sole-treadmill-require-a-subscription": [
-    "does a Sole treadmill require a subscription",
-    "is the SOLE+ app free",
-    "Sole treadmill subscription fee"
-  ],
-  "scenic-treadmill-routes-without-subscription": [
-    "scenic treadmill routes without a subscription",
-    "free scenic routes for any treadmill",
-    "Kinomap free version"
-  ],
-  "proform-incline-not-working": [
-    "ProForm incline not working",
-    "calibrate the incline on a ProForm",
-    "ProForm treadmill stuck on incline"
-  ],
-  "treadmill-electric-shock-vs-static": [
-    "treadmill electric shock vs static",
-    "signs a treadmill shock is not static",
-    "treadmill recalls for shock and fire"
-  ],
-  "ifit-treadmill-troubleshooting": [
-    "iFIT treadmill troubleshooting",
-    "iFIT console frozen or stuck updating",
-    "iFIT treadmill won't connect to Wi-Fi"
-  ],
-  "yesoul-t5-plus-treadmill": [
-    "Yesoul T5 Plus review",
-    "Yesoul T5 Plus treadmill",
-    "T5 Plus speed limits at steep incline"
-  ],
-  "best-folding-rebounders": [
-    "best folding rebounder",
-    "foldable rebounder trampoline",
-    "rebounder that folds"
-  ],
-  "average-treadmill-belt-size": [
-    "average treadmill belt size",
-    "average width of a treadmill belt",
-    "median treadmill belt size by category"
-  ],
-  "livestrong-ls10-0t-treadmill": [
-    "LiveStrong LS10.0T treadmill",
-    "LS10.0T warranty terms",
-    "LS10.0T TM406 vs TM406B vs TM438"
-  ],
-  "lifesmart-tm2202-treadmill": [
-    "LifeSmart TM2202 review",
-    "LifeSmart 3-in-1 walking pad",
-    "LifeSmart walking pad with tabletop"
-  ],
-  "lifesmart-tm3000-treadmill": [
-    "LifeSmart TM3000 review",
-    "LifeSmart TM3000 PowerTouch treadmill",
-    "TM3000 folded measurements"
-  ],
-  "lifesmart-tm5000-treadmill": [
-    "LifeSmart TM5000 review",
-    "LifeSmart TM5000",
-    "TM5000 vs TM4000C"
-  ],
-  "how-to-ground-a-treadmill": [
-    "how to ground a treadmill",
-    "treadmill grounding instructions",
-    "check that the treadmill outlet is grounded"
-  ],
-  "best-rebounders-for-heavy-people": [
-    "best rebounders for heavy people",
-    "rebounder for a 300 lb person",
-    "heavy-duty rebounder"
-  ],
-  "commercial-treadmill-belt-size": [
-    "commercial treadmill belt size",
-    "belt width for a commercial treadmill",
-    "22 x 60 gym treadmill belt"
-  ],
-  "nordictrack-t10-vs-t16": [
-    "NordicTrack T10 vs T16",
-    "T Series 10 vs 16",
-    "NordicTrack 16-inch vs 10-inch touchscreen"
-  ],
-  "best-basic-treadmills-for-walking": [
-    "best basic treadmills for walking",
-    "basic walking treadmill",
-    "simple treadmill for walking"
-  ],
-  "nordictrack-t-series-10-treadmill": [
-    "NordicTrack T Series 10",
-    "NordicTrack T10 review",
-    "NordicTrack T10"
-  ],
-  "alterg-anti-gravity-treadmill": [
-    "AlterG anti-gravity treadmill",
-    "AlterG weight limit",
-    "AlterG NEO vs NEO+"
-  ],
-  "lifesmart-tm4000-treadmill": [
-    "LifeSmart TM4000C review",
-    "LifeSmart TM4000 vs TM4000C",
-    "TM4000C PowerTouch treadmill"
-  ],
-  "what-speed-should-i-run-on-a-treadmill": [
-    "what speed to run on a treadmill",
-    "treadmill running speed",
-    "how fast should I run on a treadmill"
-  ],
-  "lost-treadmill-safety-key": [
-    "lost treadmill safety key",
-    "lost your treadmill key",
-    "missing treadmill safety key"
-  ],
-  "how-to-clean-a-walking-pad": [
-    "how to clean a walking pad",
-    "clean under a walking pad belt",
-    "walking pad cleaning schedule"
-  ],
-  "positive-treadmill-stress-test": [
-    "positive treadmill stress test",
-    "what a positive stress test means",
-    "false positive stress test"
-  ],
-  "treadmill-motor-size-for-heavy-people": [
-    "treadmill motor size for heavy people",
-    "treadmill horsepower for a 300 lb person",
-    "motor size by body weight"
-  ],
-  "what-incline-should-i-run-on-a-treadmill": [
-    "what incline to run on a treadmill",
-    "best incline for treadmill running",
-    "1% incline for running"
-  ],
-  "walking-pad-on-hardwood-floor": [
-    "walking pad on hardwood floor",
-    "walking pad mat for hardwood",
-    "can you put a walking pad on hardwood"
-  ],
-  "how-long-to-walk-on-a-walking-pad": [
-    "how long to walk on a walking pad",
-    "how many hours a day on a walking pad",
-    "walking pad minutes per day"
-  ],
-  "best-walking-pads-with-desk": [
-    "best walking pads with desk",
-    "3 in 1 walking pad desk",
-    "walking pad with removable desk"
-  ],
-  "what-speed-to-walk-on-a-walking-pad": [
-    "what speed to walk on a walking pad",
-    "walking pad speed",
-    "walking pad speed while working"
-  ],
-  "treadmill-gfci-outlet": [
-    "treadmill on a GFCI outlet",
-    "why treadmills trip GFCI outlets",
-    "treadmill arc-fault (AFCI) trips"
-  ],
-  "average-walking-speed-on-a-treadmill": [
-    "average walking speed on a treadmill",
-    "normal walking speed for women",
-    "brisk walking speed in km/h"
-  ],
-  "livestrong-treadmill-troubleshooting": [
-    "LIVESTRONG treadmill troubleshooting",
-    "LIVESTRONG LUBE message",
-    "LIVESTRONG E1 error"
-  ],
-  "old-nordictrack-treadmill-problems": [
-    "old NordicTrack treadmill problems",
-    "reset button on an old NordicTrack",
-    "NordicTrack C2300 console reset"
-  ],
-  "how-to-use-a-walking-pad": [
-    "how to use a walking pad",
-    "walking pad first week plan",
-    "walking pad safety key and remote"
-  ],
-  "how-much-does-an-alterg-treadmill-cost": [
-    "AlterG treadmill cost",
-    "how much an AlterG costs",
-    "anti-gravity treadmill price"
-  ],
-  "best-low-maintenance-treadmills": [
-    "best low-maintenance treadmills",
-    "easy to maintain treadmill with incline",
-    "treadmills that don't need belt lubrication"
-  ],
-  "what-does-incline-mean-on-a-treadmill": [
-    "what does incline mean on a treadmill",
-    "treadmill incline levels vs percent",
-    "what incline means on a treadmill"
-  ],
-  "how-much-electricity-does-a-walking-pad-use": [
-    "walking pad electricity usage",
-    "how many watts a walking pad uses",
-    "walking pad running cost per month"
-  ],
-  "treadmill-outlet-requirements": [
-    "treadmill outlet requirements",
-    "15 vs 20 amp circuit for a treadmill",
-    "does a treadmill need a dedicated circuit"
-  ],
-  "walking-pad-vs-walking-outside": [
-    "walking pad vs walking outside",
-    "is a walking pad as good as walking outside",
-    "walking pad steps vs outdoor steps"
-  ],
-  "should-you-run-at-1-percent-incline": [
-    "should you run at 1% incline",
-    "1% incline on a treadmill",
-    "the 1% incline rule"
-  ],
-  "how-to-reset-a-treadmill": [
-    "how to reset a treadmill",
-    "treadmill reset button",
-    "how to factory reset a treadmill"
-  ],
-  "best-treadmills-with-manual-incline": [
-    "manual incline treadmill",
-    "treadmills with manual incline",
-    "manual incline vs auto incline"
-  ],
-  "do-walking-pads-have-decline": [
-    "do walking pads have decline",
-    "walking pad with incline and decline",
-    "decline walking pad"
-  ],
-  "walking-pad-incline-not-working": [
-    "walking pad incline not working",
-    "walking pad incline stuck",
-    "walking pad incline calibration"
-  ],
-  "treadmill-weight-limit-by-brand": [
-    "treadmill weight limit by brand",
-    "treadmill weight limits in kg",
-    "which treadmill brand has the highest weight limit"
-  ],
-  "treadmill-belt-fraying": [
-    "treadmill belt fraying",
-    "frayed treadmill belt",
-    "treadmill belt curling at the edges"
-  ],
-  "best-treadmills-for-12-3-30": [
-    "best treadmills for 12-3-30",
-    "treadmills with a 12% incline",
-    "treadmill for the 12-3-30 workout"
-  ],
-  "walking-pad-belt-replacement-cost": [
-    "walking pad belt replacement cost",
-    "replace a walking pad belt",
-    "walking pad replacement belt"
-  ],
-  "how-to-tell-if-treadmill-motor-is-bad": [
-    "how to tell if a treadmill motor is bad",
-    "signs of a bad treadmill motor",
-    "how to test a treadmill motor"
-  ],
-  "treadmill-motor-control-board": [
-    "treadmill motor control board",
-    "signs a treadmill control board has failed",
-    "treadmill controller board light"
-  ],
-  "best-walking-pads-with-long-warranty": [
-    "walking pads with the longest warranty",
-    "walking pad lifetime warranty",
-    "best walking pads with long warranty"
-  ],
-  "how-much-does-a-wellfit-treadmill-cost": [
-    "how much does a WELLFIT treadmill cost",
-    "WELLFIT treadmill price",
-    "WELLFIT TM037 price"
-  ],
-  "treadmill-error-codes": [
-    "treadmill error codes",
-    "what E1 means on a treadmill",
-    "treadmill error code meanings by brand"
-  ],
-  "proform-carbon-pro-9000-vs-carbon-tls": [
-    "ProForm Carbon Pro 9000 vs Carbon TLS",
-    "compare the Carbon Pro 9000 and TLS",
-    "Carbon TLS or Carbon Pro 9000"
-  ],
-  "how-much-does-a-smart-treadmill-cost": [
-    "how much does a smart treadmill cost",
-    "smart treadmill price",
-    "treadmill with a screen cost"
-  ],
-  "how-much-does-a-deerrun-walking-pad-cost": [
-    "how much a DeerRun walking pad costs",
-    "DeerRun walking pad price",
-    "Deer Run walking pad prices"
-  ],
-  "japanese-interval-walking-on-a-treadmill": [
-    "Japanese interval walking",
-    "3-minute interval walking method",
-    "interval walking training on a treadmill"
-  ],
-  "best-20-inch-wide-treadmills": [
-    "best 20-inch wide treadmills",
-    "20-inch wide treadmill",
-    "treadmill with a 20-inch belt"
-  ],
-  "how-to-make-a-treadmill-quieter": [
-    "how to make a treadmill quieter",
-    "treadmill noise for downstairs neighbors",
-    "quiet a noisy treadmill"
-  ],
-  "sole-f63-vs-f65": [
-    "Sole F63 vs F65",
-    "difference between the Sole F63 and F65",
-    "is the Sole F65 worth the extra money"
-  ],
-  "can-you-have-a-treadmill-in-an-apartment": [
-    "treadmill in an apartment",
-    "can you have a treadmill in an apartment",
-    "apartment treadmill lease"
-  ],
-  "best-4-hp-treadmills": [
-    "best 4 HP treadmills",
-    "4.0 HP treadmill",
-    "4 HP peak vs continuous"
-  ],
-  "how-much-does-a-umay-treadmill-cost": [
-    "how much a UMAY treadmill costs",
-    "UMAY treadmill prices",
-    "UMAY store vs Amazon prices"
-  ],
-  "can-you-put-a-treadmill-upstairs": [
-    "can you put a treadmill upstairs",
-    "treadmill on the second floor",
-    "treadmill noise downstairs"
-  ],
-  "good-mile-time-on-a-treadmill": [
-    "good mile time on a treadmill",
-    "mile time by age",
-    "treadmill mile pace by age and level"
-  ],
-  "xterra-tr95h-treadmill": [
-    "XTERRA TR95H Hiker treadmill",
-    "XTERRA TR95H review",
-    "XTERRA Hiker treadmill with desk"
-  ],
-  "best-treadmills-with-adjustable-handlebars": [
-    "treadmills with adjustable handlebars",
-    "adjustable handrail height",
-    "treadmill with a height-adjustable handlebar"
-  ],
-  "deerrun-walking-pad-troubleshooting": [
-    "DeerRun walking pad troubleshooting",
-    "DeerRun treadmill keeps stopping",
-    "DeerRun belt slipping"
-  ],
-  "walking-on-treadmill-after-eating": [
-    "walking on a treadmill after eating",
-    "how long to wait to walk after eating"
-  ],
-  "treadmill-walking-for-back-pain": [
-    "treadmill walking for back pain",
-    "walking for lower back pain",
-    "treadmill for back pain"
-  ],
-  "calf-pain-after-incline-walking": [
-    "calf pain after incline walking",
-    "sore calves after incline walking",
-    "calves hurt after 12-3-30"
-  ],
-  "shin-splints-from-treadmill": [
-    "shin splints from the treadmill",
-    "treadmill shin splints",
-    "shin pain after treadmill running"
-  ],
-  "treadmill-walking-for-high-blood-pressure": [
-    "treadmill walking for high blood pressure",
-    "walking to lower blood pressure",
-    "is walking good for high blood pressure"
-  ],
-  "best-folding-treadmills-with-touchscreen": [
-    "best folding treadmills with touchscreen",
-    "folding treadmill with a touchscreen",
-    "foldable treadmill with a screen"
-  ],
-  "treadmill-with-plantar-fasciitis": [
-    "treadmill with plantar fasciitis",
-    "walking on a treadmill with plantar fasciitis"
-  ],
-  "dizzy-after-treadmill": [
-    "dizzy after getting off a treadmill",
-    "feeling like the floor is moving after the treadmill",
-    "lightheaded after running on a treadmill"
-  ],
-  "bosch-treadmill-motor": [
-    "Bosch treadmill motor",
-    "walking pads powered by Bosch",
-    "how long Bosch treadmill motors last"
-  ],
-  "nausea-after-treadmill": [
-    "feeling sick after running on a treadmill",
-    "nausea after a treadmill run",
-    "why you feel sick after the treadmill"
-  ],
-  "numb-feet-on-treadmill": [
-    "numb feet on the treadmill",
-    "feet go numb on the treadmill",
-    "toes go numb when walking on a treadmill"
-  ],
-  "treadmill-drive-belt-replacement-cost": [
-    "treadmill drive belt replacement cost",
-    "cost to replace a treadmill drive belt",
-    "treadmill motor belt price"
-  ],
-  "what-is-40-incline-on-a-treadmill": [
-    "what is 40% incline on a treadmill",
-    "40% incline in degrees"
-  ],
-  "is-yesoul-a-good-brand": [
-    "is Yesoul a good brand",
-    "Yesoul warranty and returns"
-  ],
-  "treadmill-belt-length-for-height": [
-    "treadmill belt length for height",
-    "belt length for a 6-foot runner"
-  ],
-  "best-commercial-treadmills-without-subscription": [
-    "commercial grade treadmills without membership",
-    "heavy-duty treadmills with no subscription"
-  ],
-  "nordictrack-treadmills-without-ifit": [
-    "NordicTrack treadmills without iFIT",
-    "which NordicTrack works without iFIT"
-  ],
-  "proform-treadmill-wont-speed-up": [
-    "ProForm treadmill won't speed up",
-    "ProForm treadmill speed control not working"
-  ],
-  "best-treadmills-under-100": [
-    "best treadmills under $100",
-    "treadmill under $100"
-  ],
-  "best-30-percent-incline-treadmills": [
-    "best 30% incline treadmills",
-    "treadmills with 30% incline"
-  ],
-  "nordictrack-commercial-le-vs-1250": [
-    "NordicTrack Commercial LE vs 1250",
-    "Commercial LE or Commercial 1250"
-  ],
-  "gymax-treadmills": [
-    "GYMAX treadmills",
-    "GYMAX walking pad"
-  ],
-  "best-anti-static-treadmill-mats": [
-    "anti-static treadmill mat",
-    "best anti-static mats for a treadmill"
-  ],
-  "best-rebounders-for-seniors": [
-    "best rebounders for seniors",
-    "rebounder for seniors with a stability bar"
-  ],
-  "what-is-a-walking-machine": [
-    "what is a walking machine",
-    "types of walking machine",
-    "walking machines"
-  ],
-  "what-does-speed-10-mean-on-a-treadmill": [
-    "what does speed 10 mean on a treadmill",
-    "speed 10 on a treadmill",
-    "what speed is the 10 on the treadmill"
-  ],
-  "best-walking-pads-with-speakers": [
-    "walking pads with Bluetooth speakers",
-    "walking pad with a built-in speaker",
-    "best walking pad with speaker"
-  ],
-  "fyc-treadmills": [
-    "FYC treadmill reviews",
-    "FYC treadmills",
-    "FYC treadmill"
-  ],
-  "borgusi-treadmills": [
-    "BORGUSI treadmills",
-    "BORGUSI treadmill reviews",
-    "BORGUSI treadmill"
-  ],
-  "spring-vs-bungee-rebounders": [
-    "spring vs bungee rebounders",
-    "bungee or spring rebounder",
-    "springs vs bungees"
-  ],
-  "kassadin-walking-pad": [
-    "KASSADIN walking pad",
-    "KASSADIN walking pad review",
-    "is KASSADIN a good brand"
-  ],
-  "vitalwalk-walking-pad": [
-    "Vitalwalk walking pad",
-    "Vitalwalk treadmill",
-    "Vitalwalk Apollo 11"
-  ],
-  "best-resistance-band-bars": [
-    "best resistance band bars",
-    "resistance band bar kit",
-    "resistance band bar"
-  ],
-  "do-shoes-cause-treadmill-static-shock": [
-    "do shoes cause treadmill static shock",
-    "rubber soles and treadmill static",
-    "heel grounders on a treadmill"
-  ],
-  "best-budget-treadmills-without-subscription": [
-    "best budget treadmills without subscription",
-    "cheap treadmills with no subscription",
-    "budget treadmill without a monthly subscription"
-  ],
-  "treadmill-speeds-up-on-its-own": [
-    "treadmill speeds up on its own",
-    "treadmill speed changing by itself",
-    "belt that surges on its own"
-  ],
-  "fousae-walking-pad": [
-    "FOUSAE walking pad review",
-    "FOUSAE walking pad",
-    "FOUSAE 10% incline walking pad"
-  ],
-  "resistance-band-bar-vs-curl-bar": [
-    "resistance band bar vs curl bar",
-    "band bar vs EZ curl bar",
-    "resistance bands vs weights"
-  ],
-  "can-you-use-a-nordictrack-bike-without-ifit": [
-    "NordicTrack bike without iFIT",
-    "NordicTrack bike manual mode"
-  ],
-  "proform-treadmill-display-not-working": [
-    "ProForm treadmill display not working",
-    "ProForm 485 PI display",
-    "ProForm screen will not light up"
-  ],
-  "acezoe-treadmills": [
-    "Acezoe treadmill reviews",
-    "Acezoe walking pad",
-    "Acezoe 2-in-1 walking pad"
-  ],
-  "best-heavy-duty-incline-treadmills": [
-    "best heavy-duty incline treadmills",
-    "heavy duty incline treadmill",
-    "heavy-duty treadmill with incline"
-  ],
-  "best-15-percent-incline-walking-pads": [
-    "best 15% incline walking pads",
-    "15% incline walking pad",
-    "highest incline on a walking pad"
-  ],
-  "best-incline-treadmills-without-subscription": [
-    "best incline treadmills without subscription",
-    "treadmills with steep inclines that don't require a subscription",
-    "treadmills with greater than 15% incline"
-  ],
-  "how-long-can-a-treadmill-run-continuously": [
-    "how long a treadmill can run continuously",
-    "treadmills rated for 2 hours of continuous walking",
-    "treadmill run-time limits"
-  ],
-  "proform-treadmill-wont-turn-on": [
-    "ProForm treadmill won't turn on",
-    "ProForm treadmill no power",
-    "where the safety key goes on a ProForm"
-  ],
-  "goplus-treadmills": [
-    "Goplus treadmill reviews",
-    "Goplus treadmills",
-    "is Goplus a good brand"
-  ],
-  "best-running-treadmills-without-subscription": [
-    "best running treadmills without a subscription",
-    "running treadmills with no app needed",
-    "12 mph treadmills without a subscription"
-  ],
-  "best-25-percent-incline-treadmills": [
-    "best 25 percent incline treadmill",
-    "25% incline treadmill",
-    "treadmills with 25% incline"
-  ],
-  "proform-treadmill-humming-but-wont-move": [
-    "ProForm treadmill humming but won't move",
-    "ProForm treadmill hums but won't start",
-    "ProForm motor hums but the belt doesn't move"
-  ],
-  "best-40-percent-incline-treadmills": [
-    "40% incline treadmills",
-    "treadmill with 40% incline",
-    "40% incline treadmill with a 15-inch deck height"
-  ],
-  "best-auto-incline-walking-pads": [
-    "best auto incline walking pads",
-    "auto incline walking pad",
-    "walking pads with automatic incline"
-  ],
-  "jumpsport-rebounders": [
-    "JumpSport rebounders",
-    "JumpSport rebounder reviews",
-    "JumpSport 350 vs 350 PRO"
-  ],
-  "mini-trampoline-vs-rebounder": [
-    "mini trampoline vs rebounder",
-    "is a rebounder the same as a mini trampoline",
-    "kids' trampoline vs adult rebounder"
-  ],
-  "best-treadmills-for-long-walks": [
-    "best treadmills for long walks",
-    "treadmills rated for 2 hours of walking",
-    "treadmill for walking all day"
-  ],
-  "best-48-inch-rebounders": [
-    "best 48-inch rebounders",
-    "large rebounders for tall users",
-    "48-inch rebounder"
-  ],
-  "best-dog-treadmills-for-medium-dogs": [
-    "best dog treadmills for medium dogs",
-    "dog treadmill for medium dogs",
-    "dog treadmill belt length chart"
-  ],
-  "best-treadmills-without-apps": [
-    "best treadmills without apps",
-    "treadmills with no app needed",
-    "treadmill without apps"
-  ],
-  "how-much-does-a-dog-treadmill-cost": [
-    "how much does a dog treadmill cost",
-    "dog treadmill cost",
-    "why are non-motorized dog treadmills so expensive"
-  ],
-  "treadmill-price-list": [
-    "treadmill price list 2026",
-    "current treadmill prices",
-    "treadmill prices by brand"
-  ],
-  "fastest-walking-pads-with-incline": [
-    "fastest walking pads with incline",
-    "walking pad with incline that goes faster",
-    "fast walking pads with incline"
-  ],
-  "best-cheap-walking-pads-with-incline": [
-    "best cheap walking pads with incline",
-    "budget walking pad with incline",
-    "cheap auto incline walking pad"
-  ],
-  "best-mini-trampolines": [
-    "best mini trampolines",
-    "mini trampoline for adults",
-    "mini trampoline with handle"
-  ],
-  "best-spring-rebounders": [
-    "best rebounder with springs",
-    "best spring rebounders",
-    "spring rebounder"
-  ],
-  "what-is-3-incline-on-a-treadmill": [
-    "what is 3% incline on a treadmill",
-    "3% incline in degrees",
-    "what does 3% incline look like"
-  ],
-  "best-rebounder-brands": [
-    "best rebounder brands",
-    "rebounder brands compared",
-    "which rebounder brand is best"
-  ],
-  "best-time-to-buy-exercise-equipment": [
-    "best time to buy exercise equipment",
-    "when to buy home fitness equipment",
-    "exercise equipment sale calendar"
-  ],
-  "types-of-home-exercise-equipment": [
-    "types of home exercise equipment",
-    "home exercise equipment types compared",
-    "which exercise equipment to buy first"
-  ],
-  "proform-xp-550-treadmill-troubleshooting": [
-    "ProForm XP 550 treadmill troubleshooting",
-    "ProForm XP 550 belt slipping",
-    "XP 550 incline recalibration"
-  ],
-  "what-is-apple-gymkit": [
-    "what is Apple GymKit",
-    "how GymKit works on a treadmill",
-    "what data GymKit syncs"
-  ],
-  "best-rebounders-for-women": [
-    "best rebounders for women",
-    "rebounder for women",
-    "mini trampoline for women"
-  ],
-  "livestrong-elliptical": [
-    "LIVESTRONG elliptical",
-    "LIVESTRONG LS13.0E",
-    "LIVESTRONG elliptical parts"
-  ],
-  "proform-xp-542-treadmill-troubleshooting": [
-    "ProForm XP 542 troubleshooting",
-    "ProForm XP 542 stuck on incline",
-    "XP 542 incline recalibration"
-  ],
-  "proform-680-lt-treadmill-troubleshooting": [
-    "ProForm 680 LT troubleshooting",
-    "ProForm 680 LT belt slipping",
-    "ProForm 680 LT manual fixes"
-  ],
-  "proform-treadmill-speeds-up-on-its-own": [
-    "ProForm treadmill speeds up on its own",
-    "ProForm treadmill running on its own",
-    "ProForm changing speed by itself"
-  ],
-  "gymproluxe-exercises": [
-    "GymProLuxe exercises",
-    "GymProLuxe leg press",
-    "what height is GymProLuxe best for"
-  ],
-  "best-incline-treadmills-for-home": [
-    "best incline treadmills for home",
-    "home treadmill with incline",
-    "incline treadmill ceiling height"
-  ],
-  "best-walking-treadmills-for-home": [
-    "best walking treadmills for home",
-    "walking treadmill for home",
-    "best home treadmills for walking"
-  ],
-  "trisomy-walking-pad": [
-    "Trisomy walking pad review",
-    "Trisomy treadmill",
-    "Trisomy 15% incline walking pad"
-  ],
-  "lifesmart-tm5000-vs-tm6500": [
-    "LifeSmart TM5000 vs TM6500",
-    "TM5000 vs TM6500 comparison",
-    "LifeSmart TM6500 vs TM5000"
-  ],
-  "cardirun-walking-pad": [
-    "Cardirun walking pad",
-    "Cardirun treadmill",
-    "Cardirun 12% auto incline walking pad"
-  ],
-  "lastforever-treadmills": [
-    "Lastforever treadmill reviews",
-    "Lastforever walking treadmill with handrails",
-    "Lastforever treadmills"
-  ],
-  "how-much-does-a-small-treadmill-cost": [
-    "how much does a small treadmill cost",
-    "small treadmill cost",
-    "compact treadmill prices"
-  ],
-  "best-incline-treadmills-for-seniors": [
-    "best incline treadmills for seniors",
-    "treadmills for seniors with incline",
-    "incline treadmill for seniors"
-  ],
-  "jagjog-treadmills": [
-    "JAGJOG treadmill reviews",
-    "JAGJOG treadmills",
-    "JAGJOG 24% incline treadmill"
-  ],
-  "lifesmart-tm6500-vs-yesoul-t5-plus": [
-    "LifeSmart TM6500 vs Yesoul T5",
-    "TM6500 vs Yesoul T5 Plus",
-    "Yesoul T5 Plus vs LifeSmart TM6500"
-  ],
-  "best-walking-pads-with-auto-incline-and-handle": [
-    "best walking pad with auto incline and handle",
-    "walking pad with incline and handle",
-    "auto incline walking pad with handle bar"
-  ],
-  "best-treadmills-for-seniors-with-handrails": [
-    "senior treadmill with rails",
-    "treadmills with handrails for seniors",
-    "safest treadmills for seniors"
-  ],
-  "flimder-treadmills": [
-    "FLIMDER treadmill reviews",
-    "FLIMDER walking pad",
-    "FLIMDER senior treadmill"
-  ],
-  "best-small-treadmills-for-seniors": [
-    "best small treadmills for seniors",
-    "small treadmill for seniors",
-    "compact treadmill for seniors"
-  ],
-  "nordictrack-t-series-16-vs-commercial-2450": [
-    "Commercial 2450 vs T Series 16",
-    "T16 vs 2450",
-    "difference between the T Series 16 and Commercial 2450"
-  ],
-  "exerpeutic-senior-fitness-treadmill": [
-    "Exerpeutic Senior Fitness Treadmill review",
-    "senior fitness treadmill reviews",
-    "Exerpeutic 4002 treadmill"
-  ],
-  "landice-l7-vs-l8": [
-    "Landice L7 vs L8",
-    "difference between the Landice L7 and L8",
-    "what makes a Landice L7 desirable"
-  ],
-  "best-walking-treadmills-without-subscription": [
-    "best walking treadmills without a subscription",
-    "walking treadmill without a subscription",
-    "walking treadmills with no membership required"
-  ],
-  "can-you-use-nordictrack-2450-without-ifit": [
-    "NordicTrack 2450 without iFIT",
-    "use the NordicTrack 2450 without iFIT",
-    "what the 2450 screen shows without iFIT"
-  ],
-  "yesoul-t5-max-treadmill": [
-    "Yesoul T5 Max",
-    "Yesoul T5 Max review",
-    "T5 Max treadmill"
-  ],
-  "ciihi-treadmills": [
-    "CIIHI treadmill reviews",
-    "CIIHI treadmill",
-    "CIIHI auto incline treadmill"
-  ],
-  "average-jogging-speed-by-age": [
-    "average jogging speed by age",
-    "average running speed by age",
-    "jogging pace by age"
-  ],
-  "best-walking-pad-lubricant": [
-    "best walking pad lubricant",
-    "walking pad lubricant",
-    "silicone oil for a walking pad"
-  ],
-  "which-treadmill-has-the-best-deck-and-motor": [
-    "which treadmill has the best deck and motor",
-    "best treadmill deck and motor",
-    "treadmill roller size and deck thickness"
-  ],
-  "livestrong-treadmill-dimensions": [
-    "LIVESTRONG treadmill dimensions",
-    "livestrong treadmill 10 dimensions",
-    "LIVESTRONG treadmill size"
-  ],
-  "walking-pad-brands-compared": [
-    "compare brands of walking pads",
-    "walking pad brands compared",
-    "best walking pad brands"
-  ],
-  "treadmill-walking-when-overweight": [
-    "treadmill walking when overweight",
-    "walking on a treadmill when you're overweight",
-    "treadmill walking for overweight beginners"
-  ],
-  "how-many-miles-should-i-walk-on-a-treadmill-a-day": [
-    "how many miles should I walk on a treadmill a day",
-    "miles to walk on a treadmill a day",
-    "how many miles to walk a day"
-  ],
-  "treadmill-motor-voltage": [
-    "treadmill motor voltage",
-    "are treadmill motors 12V",
-    "what voltage is a treadmill motor"
-  ],
-  "heart-rate-too-high-on-treadmill": [
-    "heart rate so high on the treadmill",
-    "heart rate too high on a treadmill",
-    "high heart rate on the treadmill"
-  ],
-  "how-much-does-a-famistar-treadmill-cost": [
-    "how much does a Famistar treadmill cost",
-    "Famistar treadmill price",
-    "Famistar treadmill prices"
-  ],
-  "how-to-adjust-a-walking-pad-belt": [
-    "how to adjust a walking pad belt",
-    "how to tighten a walking pad belt",
-    "walking pad belt adjustment"
-  ],
-  "walking-on-a-treadmill-with-a-weighted-vest": [
-    "walking on a treadmill with a weighted vest",
-    "how heavy a weighted vest should be",
-    "weighted vest on a treadmill"
-  ],
-  "can-you-use-nordictrack-2950-without-ifit": [
-    "NordicTrack 2950 without iFIT",
-    "what can you use on a NordicTrack 2950 without iFIT",
-    "Commercial 2950 manual mode"
-  ],
-  "is-1-hp-enough-for-a-treadmill": [
-    "is 1 hp enough for a treadmill",
-    "is a 1.0 HP motor enough",
-    "is 1 hp enough for a walking pad"
-  ],
-  "best-cushioned-treadmills-under-1500": [
-    "softest deck treadmill under $1500",
-    "best cushioned treadmill under $1,500",
-    "softest treadmill deck"
-  ],
-  "gym-treadmill-incline-settings": [
-    "gym treadmill incline settings",
-    "gym treadmill incline percentages",
-    "Technogym incline in percent"
-  ],
-  "best-foot-pods-for-garmin": [
-    "best foot pods for Garmin",
-    "foot pod for a Garmin watch",
-    "Stryd on a Garmin"
-  ],
-  "walking-pad-workouts": [
-    "walking pad workouts",
-    "walking pad workout plan",
-    "under desk treadmill workout"
-  ],
-  "best-walking-pads-with-decline": [
-    "best walking pads with decline",
-    "walking pad with decline",
-    "walking pads with incline and decline"
-  ],
-  "best-treadmills-for-arthritis": [
-    "best treadmills for arthritis",
-    "treadmill for arthritis",
-    "best treadmill for arthritic knees"
-  ],
-  "can-you-use-echelon-treadmill-without-membership": [
-    "echelon treadmill without membership",
-    "echelon stride without membership",
-    "echelon treadmill without subscription"
-  ],
-  "horizon-treadmill-belt-not-moving": [
-    "Horizon treadmill belt not moving",
-    "Horizon treadmill belt won't start",
-    "Horizon belt starts then stops"
-  ],
-  "nordictrack-incline-not-working": [
-    "NordicTrack incline not working",
-    "NordicTrack incline calibration",
-    "NordicTrack incline stuck"
-  ],
-  "can-you-use-nordictrack-rower-without-ifit": [
-    "NordicTrack rowing machine without a subscription",
-    "NordicTrack rower manual mode",
-    "use a NordicTrack rower without iFIT"
-  ],
-  "yesoul-t5-ultra-treadmill": [
-    "Yesoul T5 Ultra treadmill",
-    "Yesoul T5 Ultra review",
-    "T5 Ultra"
-  ],
-  "merach-vs-kingsmith-walking-pad": [
-    "Merach vs KingSmith walking pad",
-    "Merach vs WalkingPad",
-    "Merach W50 vs WalkingPad Z1"
-  ],
-  "best-incline-treadmills-for-women": [
-    "incline treadmills for women",
-    "best incline treadmill for women",
-    "incline treadmill for women prices"
-  ],
-  "can-you-use-nordictrack-t-series-without-ifit": [
-    "can you use a NordicTrack T Series without iFIT",
-    "NordicTrack T Series without iFIT",
-    "start a NordicTrack T Series without an iFIT account"
-  ],
-  "apple-fitness-plus-on-a-treadmill": [
-    "Apple Fitness+ on a treadmill",
-    "Fitness+ treadmill workouts",
-    "use Apple Fitness+ on any treadmill"
-  ],
-  "walking-pad-burning-smell": [
-    "walking pad burning smell",
-    "walking pad smells like burning rubber",
-    "new walking pad smell"
-  ],
-  "livestrong-ls15-0t-treadmill": [
-    "livestrong ls15.0t treadmill",
-    "livestrong 15.0t treadmill",
-    "LS15.0T motor cuts out"
-  ],
-  "nordictrack-treadmill-error-codes": [
-    "NordicTrack treadmill error codes",
-    "NordicTrack E1 error",
-    "NordicTrack error code"
-  ],
-  "best-commercial-walking-pads": [
-    "commercial walking pad",
-    "professional walking pad",
-    "heavy duty walking pad for office"
-  ],
-  "how-much-does-a-yesoul-treadmill-cost": [
-    "how much does a Yesoul treadmill cost",
-    "Yesoul treadmill price",
-    "Yesoul T5 price"
-  ],
-  "how-often-to-lubricate-a-walking-pad": [
-    "how often to lubricate a walking pad",
-    "when to add lube to a walking pad",
-    "lubricate a walking pad before first use"
-  ],
-  "best-treadmills-for-seniors-without-subscription": [
-    "best treadmill for seniors without subscription",
-    "simple treadmill for seniors no app",
-    "senior treadmill with no subscription"
-  ],
-  "yesoul-t3s-treadmill": [
-    "Yesoul T3S",
-    "Yesoul T3S review",
-    "Yesoul T3S treadmill"
-  ],
-  "livestrong-ls8-0t-treadmill": [
-    "LiveStrong LS8.0T treadmill",
-    "LS 8.0T treadmill",
-    "LS8.0T manual"
-  ],
-  "how-much-does-a-walkingpad-cost": [
-    "how much does a WalkingPad cost",
-    "WalkingPad price",
-    "WalkingPad Z1 price"
-  ],
-  "best-walking-pads-under-150": [
-    "best walking pads under $150",
-    "walking pad under $150",
-    "walking pads under 150 dollars"
-  ],
-  "walking-pad-extension-cord": [
-    "walking pad extension cord",
-    "plug a walking pad into an extension cord",
-    "walking pad power strip"
-  ],
-  "best-time-to-buy-a-walking-pad": [
-    "best time to buy a walking pad",
-    "when do walking pads go on sale",
-    "best time of year to purchase a walking treadmill"
-  ],
-  "best-treadmills-with-decline-under-1000": [
-    "best treadmill with decline under 1000",
-    "cheap decline treadmill",
-    "treadmill with decline under $1000"
-  ],
-  "best-incline-walking-pads-under-300": [
-    "best incline walking pad under 300",
-    "walking pad with incline under $300",
-    "incline walking pads under $300"
-  ],
-  "proform-treadmill-error-codes": [
-    "ProForm treadmill error codes",
-    "ProForm error code",
-    "ProForm treadmill stuck on hello screen"
-  ],
-  "sole-treadmill-error-codes": [
-    "Sole treadmill error codes",
-    "Sole E1 error",
-    "Sole error code table"
-  ],
-  "best-walking-pads-with-cooling-fan": [
-    "walking pad with fan",
-    "best walking pad with cooling fan",
-    "walking pad with a cooling fan"
-  ],
-  "does-nordictrack-require-a-subscription": [
-    "does NordicTrack require a subscription",
-    "NordicTrack subscription",
-    "does NordicTrack have an app"
-  ],
-  "proform-735-cs-treadmill": [
-    "ProForm 735CS troubleshooting",
-    "ProForm 735 CS treadmill",
-    "ProForm 735 CS manual"
-  ],
-  "best-treadmills-with-15-percent-incline": [
-    "best treadmill with 15% incline",
-    "treadmill with high incline",
-    "high incline treadmill"
-  ],
-  "best-folding-treadmills-under-500": [
-    "best folding treadmill under $500",
-    "folding treadmill under $500",
-    "cheap folding treadmill"
-  ],
-  "best-folding-treadmills-for-seniors": [
-    "best folding treadmill for seniors",
-    "senior treadmill that folds",
-    "folding treadmill for seniors"
-  ],
-  "best-low-step-up-walking-pads": [
-    "low step up walking pad",
-    "lowest walking pad",
-    "walking pad with low deck height"
-  ],
-  "best-foldable-walking-pads-with-incline": [
-    "best foldable walking pads with incline",
-    "foldable walking pad with incline",
-    "folding walking pad with incline"
-  ],
-  "treadmill-trips-afci-breaker": [
-    "treadmill trips an AFCI breaker",
-    "arc fault breaker treadmill",
-    "can a treadmill be on an AFCI circuit"
-  ],
-  "how-much-does-a-technogym-treadmill-cost": [
-    "how much does a technogym treadmill cost",
-    "technogym treadmill price",
-    "technogym myrun price"
-  ],
-  "best-commercial-incline-treadmills": [
-    "commercial incline treadmill",
-    "commercial treadmills with incline",
-    "commercial grade treadmill with incline"
-  ],
-  "best-20-inch-wide-walking-pads": [
-    "20 inch wide walking pads",
-    "walking pad with 20 inch belt",
-    "20-inch walking pad"
-  ],
-  "wellfit-treadmills": [
-    "WELLFIT treadmill reviews",
-    "WELLFIT treadmill complaints",
-    "is WELLFIT a good brand"
-  ],
-  "ifit-train-vs-pro": [
-    "iFIT Train vs Pro",
-    "difference between iFIT Train and Pro",
-    "how much an iFIT family plan costs"
-  ],
-  "best-walking-treadmills-with-incline": [
-    "walking treadmill with incline",
-    "best walking treadmill with incline",
-    "best hiking and walking treadmill"
-  ],
-  "do-walking-pads-need-electricity": [
-    "do walking pads need electricity",
-    "do walking pads need to be plugged in",
-    "non-electric walking pad"
-  ],
-  "walking-pad-dimensions": [
-    "walking pad dimensions",
-    "typical size of a walking pad",
-    "how big is a walking pad"
-  ],
-  "can-you-use-nordictrack-commercial-1750-without-ifit": [
-    "NordicTrack 1750 without iFIT",
-    "NordicTrack 1750 manual mode",
-    "what the NordicTrack 1750 screen shows without iFIT"
-  ],
-  "stryd-vs-garmin-foot-pod": [
-    "stryd vs garmin foot pod",
-    "Stryd vs HRM-Pro Plus",
-    "Running Dynamics Pod vs COROS POD 2 vs Stryd"
   ]
 }

@@ -89,7 +89,7 @@ export default {
             because it states a 2-year warranty and the WELLFIT listing states none. Our
             <a href="/cardirun-walking-pad/" class="text-[#0F62FE] font-medium">Cardirun walking pad review</a>
             covers its cheaper manual-incline models.
-          </p>`,
+           Only three WalkingPads tilt at all (the G5i, the Massage Step and the W1 Plus), and our guide to <a href="/does-walkingpad-have-incline/" class="text-[#0F62FE] font-medium">whether WalkingPad has an incline option</a> checks every model, manual or powered, with 2 Jan 2027 prices.</p>`,
     },
     {
       id: 'picks',

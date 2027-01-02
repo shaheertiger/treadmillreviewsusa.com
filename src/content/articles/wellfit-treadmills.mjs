@@ -281,7 +281,7 @@ export default {
             Delaware, so it tells you where the company is incorporated rather than where anyone works. Our
             <a href="/walking-pad-brands-compared/" class="${a}">walking pad brands compared</a> guide puts WELLFIT beside UREVO,
             WalkingPad and other pad makers on price, incline and warranty.
-          </p>
+           If you are choosing between two near-identical budget pads, our <a href="/cardirun-vs-wellfit-walking-pad/" class="text-[#0F62FE] font-medium">Cardirun vs Wellfit walking pad</a> comparison lines up both brands' 10% and 12% pads on price, incline, capacity and the warranty each listing actually states.</p>
           ${table(560, ['What WELLFIT states', 'Where', 'Detail (31 Dec 2026)'], [
             ['Company name', 'About page', 'WELLFITNESS INC'],
             ['Address', 'About page', '8 The Green, Ste D, Dover, DE 19901'],
